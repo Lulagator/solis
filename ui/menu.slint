@@ -41,8 +41,8 @@ export component Menu inherits Window {
     // Izgarada farenin altındaki simge, simgenin üst kenarının ortası. -1: hiçbiri.
     callback hovered(int, length, length);
     callback shaped(length, length, length);
-    // Klasörden çekilen simge: sırası, kutunun dışında mı, bırakıldı mı?
-    callback pulled(int, bool, bool);
+    // Klasörden çekilen simge: sırası, pencerede yeri, kutunun dışında mı, bırakıldı mı?
+    callback pulled(int, length, length, bool, bool);
     property <int> pulling: -1;
     property <length> pull-x;
     property <length> pull-y;
@@ -206,7 +206,7 @@ export component Menu inherits Window {
                                 if (root.pulling == i) {
                                     root.pull-x = self.absolute-position.x + self.mouse-x;
                                     root.pull-y = self.absolute-position.y + self.mouse-y;
-                                    root.pulled(i, root.outside, false);
+                                    root.pulled(i, root.pull-x, root.pull-y, root.outside, false);
                                 }
                             }
                         }
@@ -229,7 +229,7 @@ export component Menu inherits Window {
                             }
                             if (root.pulling == i && (event.kind == PointerEventKind.cancel || (event.button == PointerEventButton.left && event.kind == PointerEventKind.up))) {
                                 root.pulling = -1;
-                                root.pulled(i, event.kind == PointerEventKind.up && root.outside, true);
+                                root.pulled(i, root.pull-x, root.pull-y, event.kind == PointerEventKind.up && root.outside, true);
                             }
                         }
                     }

@@ -142,7 +142,7 @@ impl MenuBox {
         ui.on_hovered(|row, x, y| {
             with_app(|app| app.menu.hovered(app, usize::try_from(row).ok(), x, y));
         });
-        ui.on_pulled(|row, out, dropped| {
+        ui.on_pulled(|row, x, y, out, dropped| {
             with_app(|app| {
                 let Some(folder) = app.menu.folder() else { return };
                 // Çekilen simge kutunun dışında da görünsün diye pencerenin tamamı açılır.
@@ -154,7 +154,9 @@ impl MenuBox {
                 }
                 app.menu.label_timer.stop();
                 app.hide_tooltip();
-                crate::folders::dragged(app, &folder, row as usize, out, dropped);
+                let (corner, scale) = (app.menu.corner.get(), app.menu.ui.window().scale_factor());
+                let at = (corner.0 + (x * scale) as i32, corner.1 + (y * scale) as i32);
+                crate::folders::dragged(app, &folder, row as usize, at, out, dropped);
             });
         });
         ui.on_renamed(|name| {

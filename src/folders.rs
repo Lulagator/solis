@@ -61,13 +61,11 @@ pub fn land(app: &App, program: String, at: f32) {
     }
 }
 
-/// Klasörün kutusundan çekilen uygulama; kutunun dışına çıkınca barda yeri görünür.
-pub fn dragged(app: &App, folder: &str, row: usize, out: bool, dropped: bool) {
+/// Klasörün kutusundan ekranın `x`, `y` noktasına çekilen uygulama; kutunun dışına çıkınca barda yeri görünür.
+pub fn dragged(app: &App, folder: &str, row: usize, (x, y): (i32, i32), out: bool, dropped: bool) {
     let Some(inside) = app.apps.folder_apps(folder).and_then(|(_, apps)| apps.into_iter().nth(row)) else { return };
     let bar = app.here();
-    let mut at = windows::Win32::Foundation::POINT::default();
-    let _ = unsafe { windows::Win32::UI::WindowsAndMessaging::GetCursorPos(&mut at) };
-    let over = (out && bar.rect().contains(at.x, at.y)).then(|| bar.along_at(at.x, at.y) as f32 / app.scale());
+    let over = (out && bar.rect().contains(x, y)).then(|| bar.along_at(x, y) as f32 / app.scale());
     app.here_ui(|ui| {
         ui.set_visitor(if over.is_some() && !dropped { inside.icon.clone() } else { Default::default() });
         ui.set_visitor_x(over.unwrap_or_default());
