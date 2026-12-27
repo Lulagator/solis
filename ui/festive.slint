@@ -134,7 +134,7 @@ export component Lights inherits Rectangle {
     // Tel bu kadar parçadan sarkar, her parçada üç ampul vardır.
     property <int> spans: max(1, round(root.full / 58px));
     property <length> span: root.full / root.spans;
-    property <length> sag: 5px;
+    property <length> sag: 3px;
     property <int> beat;
     property <[color]> hues: [#ff5d5d, #ffc94d, #4fd98a, #55b7ff, #ff7ac6];
     Timer {
@@ -162,7 +162,7 @@ export component Lights inherits Rectangle {
     for i in root.spans * 3: Rectangle {
         property <int> place: mod(i, 3);
         property <length> along: root.inset + (floor(i / 3) + 0.2 + self.place * 0.3) * root.span;
-        property <length> hang: (self.place == 1 ? root.sag : root.sag * 0.64) + 1.5px;
+        property <length> hang: (self.place == 1 ? root.sag : root.sag * 0.64) + 1px;
         property <color> hue: root.hues[mod(i, 5)];
         // Komşular aynı anda değil, dalga gibi sırayla parlar.
         property <float> glow: 0.5 + 0.5 * sin((root.beat * 10 + i * 72) * 1deg);

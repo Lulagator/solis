@@ -20,36 +20,66 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Download for Windows</a></h3>
 
-<sub><b>English</b> · <a href="docs/readme/README.tr.md">Türkçe</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.pt.md">Português</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.fa.md">فارسی</a> · <a href="docs/readme/README.zh.md">中文</a></sub>
+<sub><b>English</b> · <a href="docs/readme/README.tr.md">Türkçe</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.pt.md">Português</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.fa.md">فارسی</a> · <a href="docs/readme/README.zh.md">中文</a> · <a href="docs/readme/README.ko.md">한국어</a></sub>
 
 <br><br>
 
-<img src="docs/img/solis-en.png" alt="Solis bar, its dynamic island panel and quick panel" width="100%">
+<img src="docs/img/ust-en.webp" alt="Solis bar, its dynamic island panel and quick panel" width="100%">
+
+<sub>The pictures show version 1.2, which is on its way.</sub>
 
 </div>
 
 ## Why Solis
 
+### 🏝️ Dynamic island
+
+Your music plays on a little spinning record and the island takes on a dark shade of the album's color. Volume, new notifications, timers, the stopwatch and alarms show up in the same place, and you can stop an alarm right there.
+
+<img src="docs/img/ada-en.webp" alt="Dynamic island" width="100%">
+
+### 🔎 Start and search
+
+Pinned apps, the ones you use most and the full list, the way you know it from Windows. Start typing and it finds apps, files, Windows settings, sums and currencies. Right-click an app to pin it, run it as administrator, open its folder or uninstall it.
+
+<img src="docs/img/baslat-en.webp" alt="Start and search" width="100%">
+
+### 🎨 Your look
+
+32 themes, seven of them in two colors, and ready-made bar styles: liquid glass, frosted glass, crystal, frosted strip, reflection, fully clear and a Windows 11 look. Every widget can have its own color. Bottom, top, left or right, on every screen.
+
+<img src="docs/img/stiller-en.webp" alt="Your look" width="100%">
+
+<img src="docs/img/temalar-en.webp" alt="Your look" width="100%">
+
+### 🗂️ Little apps above the bar
+
+Agenda, notes, calculator, mail, notifications and window layouts open in a card right above the bar. No new window, no account.
+
+<img src="docs/img/kartlar-en.webp" alt="Little apps above the bar" width="100%">
+
+### 📋 Clipboard history
+
+Text, images and files with Win+V, next to emoji and symbols. Kept in memory only; pinned items are stored encrypted.
+
+<img src="docs/img/pano-en.webp" alt="Clipboard history" width="100%">
+
+### And more
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>🧩 A bar you arrange</b><br>Over 100 widgets: clock, weather, calendar, tasks, system, markets, news, notes and more. Drag them onto the bar, drag them off to remove.</td>
-<td width="50%" valign="top"><b>🏝️ Dynamic island</b><br>Clock, music and timer in the middle of the bar, plus volume and new notifications. Click it to open a panel whose sun or moon moves through your day.</td>
+<td width="50%" valign="top"><b>📌 Your apps, your order</b><br>Drag apps into folders and back out, or put them right next to Start and Files. Turn the wheel over an app to change only its volume.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🔎 Find anything</b><br>Apps, files, Windows settings, sums and currencies in one box. Opens with the Win key if you like.</td>
 <td width="50%" valign="top"><b>🎛️ Quick panel</b><br>Sound, network, Bluetooth, brightness, power mode and app volumes.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📋 Clipboard history</b><br>Text, images and files with Win+V, next to emoji and symbols. Kept in memory only; pinned items are stored encrypted.</td>
 <td width="50%" valign="top"><b>🪟 Window tools</b><br>Live previews, saved layouts, a window switcher and a separate bar for work, games or school.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎨 Your look</b><br>18 themes including glass, accent colors, corners and a classic full-width style. Bottom, top, left or right, on every screen.</td>
-<td width="50%" valign="top"><b>🌍 10 languages</b><br>The app follows your Windows language, or pick one yourself.</td>
+<td width="50%" valign="top"><b>🎄 A little fun</b><br>Put Christmas lights on the bar, or the smiling sun that dances to your music. Both are off until you want them.</td>
+<td width="50%" valign="top"><b>🌍 11 languages</b><br>The app follows your Windows language, or pick one yourself.</td>
 </tr>
 </table>
-
-<img src="docs/img/duzen-en.png" alt="Your look" width="100%">
 
 ## Install
 

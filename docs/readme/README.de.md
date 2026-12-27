@@ -20,36 +20,66 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Für Windows herunterladen</a></h3>
 
-<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <b>Deutsch</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a></sub>
+<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <b>Deutsch</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
-<img src="../../docs/img/solis-en.png" alt="Solis-Leiste, dynamische Insel und Schnellzugriff" width="100%">
+<img src="../../docs/img/ust-en.webp" alt="Solis-Leiste, dynamische Insel und Schnellzugriff" width="100%">
+
+<sub>Die Bilder zeigen Version 1.2, die bald erscheint.</sub>
 
 </div>
 
 ## Warum Solis
 
+### 🏝️ Dynamische Insel
+
+Deine Musik läuft auf einer kleinen, sich drehenden Schallplatte, und die Insel nimmt einen dunklen Ton der Albumfarbe an. Lautstärke, neue Benachrichtigungen, Timer, Stoppuhr und Wecker erscheinen am selben Ort, und einen klingelnden Wecker stoppst du direkt dort.
+
+<img src="../../docs/img/ada-en.webp" alt="Dynamische Insel" width="100%">
+
+### 🔎 Start und Suche
+
+Angeheftete Apps, deine meistgenutzten und die ganze Liste, so wie du es von Windows kennst. Tippe einfach los: gefunden werden Apps, Dateien, Windows-Einstellungen, Rechnungen und Währungen. Mit einem Rechtsklick heftest du eine App an, startest sie als Administrator, öffnest ihren Ordner oder deinstallierst sie.
+
+<img src="../../docs/img/baslat-en.webp" alt="Start und Suche" width="100%">
+
+### 🎨 Dein Aussehen
+
+32 Designs, sieben davon zweifarbig, und fertige Leistenstile: flüssiges Glas, Milchglas, Kristall, Milchglasstreifen, Spiegelung, ganz durchsichtig und ein Windows-11-Look. Jedes Widget kann seine eigene Farbe haben. Unten, oben, links oder rechts, auf jedem Bildschirm.
+
+<img src="../../docs/img/stiller-en.webp" alt="Dein Aussehen" width="100%">
+
+<img src="../../docs/img/temalar-en.webp" alt="Dein Aussehen" width="100%">
+
+### 🗂️ Kleine Apps über der Leiste
+
+Agenda, Notizen, Rechner, E-Mail, Benachrichtigungen und Fensterlayouts öffnen sich in einer Karte direkt über der Leiste. Kein neues Fenster, kein Konto.
+
+<img src="../../docs/img/kartlar-en.webp" alt="Kleine Apps über der Leiste" width="100%">
+
+### 📋 Zwischenablageverlauf
+
+Text, Bilder und Dateien mit Win+V, daneben Emojis und Symbole. Nur im Arbeitsspeicher; Angeheftetes wird verschlüsselt gespeichert.
+
+<img src="../../docs/img/pano-en.webp" alt="Zwischenablageverlauf" width="100%">
+
+### Und noch mehr
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>🧩 Deine Anordnung</b><br>Über 100 Widgets: Uhr, Wetter, Kalender, Aufgaben, System, Märkte, Nachrichten, Notizen und mehr. Auf die Leiste ziehen, zum Entfernen herunterziehen.</td>
-<td width="50%" valign="top"><b>🏝️ Dynamische Insel</b><br>Uhr, Musik und Timer in der Mitte der Leiste, dazu Lautstärke und neue Benachrichtigungen. Ein Klick öffnet einen Bereich, in dem Sonne oder Mond durch deinen Tag wandern.</td>
+<td width="50%" valign="top"><b>📌 Deine Apps, deine Ordnung</b><br>Ziehe Apps in Ordner und wieder heraus oder lege sie direkt neben Start und Dateien. Dreh das Mausrad über einer App, um nur ihre Lautstärke zu ändern.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🔎 Alles finden</b><br>Apps, Dateien, Windows-Einstellungen, Rechnungen und Währungen in einem Feld. Auf Wunsch per Win-Taste.</td>
 <td width="50%" valign="top"><b>🎛️ Schnellzugriff</b><br>Ton, Netzwerk, Bluetooth, Helligkeit, Energiemodus und App-Lautstärken.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📋 Zwischenablageverlauf</b><br>Text, Bilder und Dateien mit Win+V, daneben Emojis und Symbole. Nur im Arbeitsspeicher; Angeheftetes wird verschlüsselt gespeichert.</td>
 <td width="50%" valign="top"><b>🪟 Fensterwerkzeuge</b><br>Live-Vorschau, gespeicherte Layouts, Fensterwechsler und eigene Leisten für Arbeit, Spiele oder Schule.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎨 Dein Aussehen</b><br>18 Designs mit Glas, Akzentfarben, Ecken und ein klassischer Stil in voller Breite. Unten, oben, links oder rechts, auf jedem Bildschirm.</td>
-<td width="50%" valign="top"><b>🌍 10 Sprachen</b><br>Die App folgt der Windows-Sprache, oder du wählst selbst.</td>
+<td width="50%" valign="top"><b>🎄 Ein bisschen Spaß</b><br>Häng Lichterketten an die Leiste oder hol dir die lächelnde Sonne, die zu deiner Musik tanzt. Beides ist aus, bis du es möchtest.</td>
+<td width="50%" valign="top"><b>🌍 11 Sprachen</b><br>Die App folgt der Windows-Sprache, oder du wählst selbst.</td>
 </tr>
 </table>
-
-<img src="../../docs/img/duzen-en.png" alt="Dein Aussehen" width="100%">
 
 ## Installation
 

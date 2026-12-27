@@ -20,36 +20,66 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ 下载 Windows 版</a></h3>
 
-<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <b>中文</b></sub>
+<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <b>中文</b> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
-<img src="../../docs/img/solis-en.png" alt="Solis 任务栏、动态岛和快速面板" width="100%">
+<img src="../../docs/img/ust-en.webp" alt="Solis 任务栏、动态岛和快速面板" width="100%">
+
+<sub>图片展示的是即将推出的 1.2 版本。</sub>
 
 </div>
 
 ## 为什么选择 Solis
 
+### 🏝️ 动态岛
+
+音乐在一张小小的旋转唱片上播放，灵动岛也会染上专辑颜色的深色调。音量、新通知、计时器、秒表和闹钟都显示在同一处，响铃的闹钟可以直接在那里关掉。
+
+<img src="../../docs/img/ada-en.webp" alt="动态岛" width="100%">
+
+### 🔎 开始与搜索
+
+固定的应用、最常用的应用和完整列表，和你熟悉的 Windows 一样。直接输入即可查找应用、文件、Windows 设置、算式和汇率。右键点击应用可以固定、以管理员身份运行、打开所在文件夹或卸载。
+
+<img src="../../docs/img/baslat-en.webp" alt="开始与搜索" width="100%">
+
+### 🎨 你的外观
+
+32 个主题，其中 7 个是双色，还有现成的任务栏样式：液态玻璃、磨砂玻璃、水晶、磨砂条、倒影、全透明和 Windows 11 外观。每个小组件都可以有自己的颜色。可放在每块屏幕的下、上、左、右。
+
+<img src="../../docs/img/stiller-en.webp" alt="你的外观" width="100%">
+
+<img src="../../docs/img/temalar-en.webp" alt="你的外观" width="100%">
+
+### 🗂️ 任务栏上方的小应用
+
+日程、笔记、计算器、邮件、通知和窗口布局都在任务栏上方的卡片中打开。不弹新窗口，也不需要账号。
+
+<img src="../../docs/img/kartlar-en.webp" alt="任务栏上方的小应用" width="100%">
+
+### 📋 剪贴板历史记录
+
+用 Win+V 查看文字、图片和文件，旁边还有表情和符号。只保存在内存中；固定的内容会加密保存。
+
+<img src="../../docs/img/pano-en.webp" alt="剪贴板历史记录" width="100%">
+
+### 还有更多
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>🧩 布局由你决定</b><br>100 多个小组件：时钟、天气、日历、待办、系统、市场、新闻、笔记等。拖到任务栏上即可添加，拖出即可移除。</td>
-<td width="50%" valign="top"><b>🏝️ 动态岛</b><br>任务栏中央的时钟、音乐和计时器，还会显示音量和新通知。点击即可打开面板，太阳或月亮随你的一天移动。</td>
+<td width="50%" valign="top"><b>📌 你的应用，你的顺序</b><br>把应用拖进文件夹，也能拖出来，或直接放在“开始”和“文件”旁边。在应用上滚动滚轮，只改变它的音量。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🔎 一处查找</b><br>应用、文件、Windows 设置、计算和汇率都在一个搜索框里。也可以用 Win 键打开。</td>
 <td width="50%" valign="top"><b>🎛️ 快速面板</b><br>声音、网络、蓝牙、亮度、电源模式和各应用音量。</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📋 剪贴板历史记录</b><br>用 Win+V 查看文字、图片和文件，旁边还有表情和符号。只保存在内存中；固定的内容会加密保存。</td>
 <td width="50%" valign="top"><b>🪟 窗口工具</b><br>实时预览、已保存的布局、窗口切换器，以及工作、游戏、学习各用一套任务栏。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎨 你的外观</b><br>18 个主题（含玻璃）、强调色、圆角和经典全宽样式。可放在底部、顶部、左侧或右侧，支持每个显示器。</td>
-<td width="50%" valign="top"><b>🌍 10 种语言</b><br>应用跟随 Windows 语言，也可自行选择。</td>
+<td width="50%" valign="top"><b>🎄 一点乐趣</b><br>给任务栏挂上圣诞彩灯，或放一个随音乐起舞的笑脸太阳。两者默认关闭，想要时再打开。</td>
+<td width="50%" valign="top"><b>🌍 11 种语言</b><br>应用跟随 Windows 语言，也可自行选择。</td>
 </tr>
 </table>
-
-<img src="../../docs/img/duzen-en.png" alt="你的外观" width="100%">
 
 ## 安装
 

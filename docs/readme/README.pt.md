@@ -20,36 +20,66 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Baixar para Windows</a></h3>
 
-<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Português</b> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a></sub>
+<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Português</b> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
-<img src="../../docs/img/solis-en.png" alt="Barra do Solis, ilha dinâmica e painel rápido" width="100%">
+<img src="../../docs/img/ust-en.webp" alt="Barra do Solis, ilha dinâmica e painel rápido" width="100%">
+
+<sub>As imagens mostram a versão 1.2, que está a caminho.</sub>
 
 </div>
 
 ## Por que Solis
 
+### 🏝️ Ilha dinâmica
+
+A sua música toca num pequeno disco que gira e a ilha ganha um tom escuro da cor do álbum. Volume, novas notificações, temporizadores, cronómetro e alarmes aparecem no mesmo lugar, e pode parar um alarme ali mesmo.
+
+<img src="../../docs/img/ada-en.webp" alt="Ilha dinâmica" width="100%">
+
+### 🔎 Iniciar e pesquisa
+
+Aplicações fixadas, as mais usadas e a lista completa, como já conhece do Windows. Comece a escrever e encontra aplicações, ficheiros, definições do Windows, contas e moedas. Clique com o botão direito numa aplicação para a fixar, abrir como administrador, ver a pasta ou desinstalar.
+
+<img src="../../docs/img/baslat-en.webp" alt="Iniciar e pesquisa" width="100%">
+
+### 🎨 Seu visual
+
+32 temas, sete deles em duas cores, e estilos de barra já prontos: vidro líquido, vidro fosco, cristal, faixa fosca, reflexo, totalmente transparente e aspeto Windows 11. Cada widget pode ter a sua cor. Em baixo, em cima, à esquerda ou à direita, em todos os ecrãs.
+
+<img src="../../docs/img/stiller-en.webp" alt="Seu visual" width="100%">
+
+<img src="../../docs/img/temalar-en.webp" alt="Seu visual" width="100%">
+
+### 🗂️ Pequenas aplicações sobre a barra
+
+Agenda, notas, calculadora, correio, notificações e disposições de janelas abrem num cartão logo acima da barra. Sem janela nova, sem conta.
+
+<img src="../../docs/img/kartlar-en.webp" alt="Pequenas aplicações sobre a barra" width="100%">
+
+### 📋 Histórico da área de transferência
+
+Textos, imagens e arquivos com Win+V, ao lado de emojis e símbolos. Só na memória; os itens fixados são guardados com criptografia.
+
+<img src="../../docs/img/pano-en.webp" alt="Histórico da área de transferência" width="100%">
+
+### E ainda mais
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>🧩 Você organiza</b><br>Mais de 100 widgets: relógio, tempo, calendário, tarefas, sistema, mercados, notícias, notas e mais. Arraste para a barra ou para fora para remover.</td>
-<td width="50%" valign="top"><b>🏝️ Ilha dinâmica</b><br>Relógio, música e temporizador no meio da barra, além do volume e das novas notificações. Clique e abre um painel onde o sol ou a lua acompanha o seu dia.</td>
+<td width="50%" valign="top"><b>📌 As suas aplicações, a sua ordem</b><br>Arraste aplicações para pastas e volte a tirá-las, ou ponha-as mesmo ao lado de Iniciar e Ficheiros. Rode a roda do rato sobre uma aplicação para mudar só o volume dela.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🔎 Encontre tudo</b><br>Aplicativos, arquivos, configurações do Windows, contas e moedas em uma só caixa. Com a tecla Win, se quiser.</td>
 <td width="50%" valign="top"><b>🎛️ Painel rápido</b><br>Som, rede, Bluetooth, brilho, modo de energia e volume por aplicativo.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📋 Histórico da área de transferência</b><br>Textos, imagens e arquivos com Win+V, ao lado de emojis e símbolos. Só na memória; os itens fixados são guardados com criptografia.</td>
 <td width="50%" valign="top"><b>🪟 Ferramentas de janelas</b><br>Prévias ao vivo, layouts salvos, alternador de janelas e uma barra para trabalho, jogos ou estudos.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎨 Seu visual</b><br>18 temas, incluindo vidro, cores de destaque, cantos e um estilo clássico de largura total. Embaixo, em cima, à esquerda ou à direita, em cada tela.</td>
-<td width="50%" valign="top"><b>🌍 10 idiomas</b><br>O aplicativo segue o idioma do Windows, ou você escolhe.</td>
+<td width="50%" valign="top"><b>🎄 Um pouco de diversão</b><br>Ponha luzes de Natal na barra, ou o sol sorridente que dança ao som da sua música. Ambos ficam desligados até os querer.</td>
+<td width="50%" valign="top"><b>🌍 11 idiomas</b><br>O aplicativo segue o idioma do Windows, ou você escolhe.</td>
 </tr>
 </table>
-
-<img src="../../docs/img/duzen-en.png" alt="Seu visual" width="100%">
 
 ## Instalação
 

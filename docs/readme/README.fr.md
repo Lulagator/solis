@@ -20,36 +20,66 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Télécharger pour Windows</a></h3>
 
-<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a></sub>
+<sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
-<img src="../../docs/img/solis-en.png" alt="Barre Solis, île dynamique et panneau rapide" width="100%">
+<img src="../../docs/img/ust-en.webp" alt="Barre Solis, île dynamique et panneau rapide" width="100%">
+
+<sub>Les images montrent la version 1.2, qui arrive bientôt.</sub>
 
 </div>
 
 ## Pourquoi Solis
 
+### 🏝️ Île dynamique
+
+Votre musique joue sur un petit disque qui tourne et l'île prend une teinte sombre de la couleur de l'album. Le volume, les nouvelles notifications, les minuteurs, le chronomètre et les alarmes s'affichent au même endroit, et vous pouvez y arrêter une alarme.
+
+<img src="../../docs/img/ada-en.webp" alt="Île dynamique" width="100%">
+
+### 🔎 Démarrer et recherche
+
+Les applications épinglées, les plus utilisées et la liste complète, comme vous en avez l'habitude dans Windows. Commencez à écrire : applications, fichiers, paramètres Windows, calculs et devises. Un clic droit permet d'épingler une application, de l'ouvrir en administrateur, d'afficher son dossier ou de la désinstaller.
+
+<img src="../../docs/img/baslat-en.webp" alt="Démarrer et recherche" width="100%">
+
+### 🎨 Votre style
+
+32 thèmes, dont sept en deux couleurs, et des styles de barre tout prêts : verre liquide, verre dépoli, cristal, bande dépolie, reflet, transparence totale et aspect Windows 11. Chaque widget peut avoir sa couleur. En bas, en haut, à gauche ou à droite, sur chaque écran.
+
+<img src="../../docs/img/stiller-en.webp" alt="Votre style" width="100%">
+
+<img src="../../docs/img/temalar-en.webp" alt="Votre style" width="100%">
+
+### 🗂️ De petites applications au-dessus de la barre
+
+Agenda, notes, calculatrice, courrier, notifications et dispositions de fenêtres s'ouvrent dans une carte juste au-dessus de la barre. Pas de nouvelle fenêtre, pas de compte.
+
+<img src="../../docs/img/kartlar-en.webp" alt="De petites applications au-dessus de la barre" width="100%">
+
+### 📋 Historique du presse-papiers
+
+Textes, images et fichiers avec Win+V, à côté des emojis et des symboles. En mémoire seulement ; les éléments épinglés sont chiffrés.
+
+<img src="../../docs/img/pano-en.webp" alt="Historique du presse-papiers" width="100%">
+
+### Et bien plus
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>🧩 Vous l'organisez</b><br>Plus de 100 widgets : horloge, météo, calendrier, tâches, système, marchés, actualités, notes et plus. Glissez-les sur la barre, sortez-les pour les retirer.</td>
-<td width="50%" valign="top"><b>🏝️ Île dynamique</b><br>Horloge, musique et minuteur au centre de la barre, avec le volume et les nouvelles notifications. Un clic ouvre un panneau où le soleil ou la lune suit votre journée.</td>
+<td width="50%" valign="top"><b>📌 Vos applications, votre ordre</b><br>Glissez des applications dans des dossiers et ressortez-les, ou placez-les juste à côté de Démarrer et Fichiers. Tournez la molette sur une application pour changer seulement son volume.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🔎 Tout trouver</b><br>Applications, fichiers, paramètres Windows, calculs et devises dans un seul champ. Avec la touche Win si vous le souhaitez.</td>
 <td width="50%" valign="top"><b>🎛️ Panneau rapide</b><br>Son, réseau, Bluetooth, luminosité, mode d'alimentation et volume par application.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📋 Historique du presse-papiers</b><br>Textes, images et fichiers avec Win+V, à côté des emojis et des symboles. En mémoire seulement ; les éléments épinglés sont chiffrés.</td>
 <td width="50%" valign="top"><b>🪟 Outils de fenêtres</b><br>Aperçus en direct, dispositions enregistrées, sélecteur de fenêtres et une barre pour le travail, les jeux ou l'école.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎨 Votre style</b><br>18 thèmes dont le verre, couleurs d'accent, coins et un style classique pleine largeur. En bas, en haut, à gauche ou à droite, sur chaque écran.</td>
-<td width="50%" valign="top"><b>🌍 10 langues</b><br>L'application suit la langue de Windows, ou celle que vous choisissez.</td>
+<td width="50%" valign="top"><b>🎄 Un peu de fantaisie</b><br>Accrochez des guirlandes de Noël à la barre, ou le soleil souriant qui danse sur votre musique. Les deux restent éteints tant que vous ne les voulez pas.</td>
+<td width="50%" valign="top"><b>🌍 11 langues</b><br>L'application suit la langue de Windows, ou celle que vous choisissez.</td>
 </tr>
 </table>
-
-<img src="../../docs/img/duzen-en.png" alt="Votre style" width="100%">
 
 ## Installation
 

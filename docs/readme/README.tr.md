@@ -20,36 +20,66 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Windows için indir</a></h3>
 
-<sub><a href="../../README.md">English</a> · <b>Türkçe</b> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a></sub>
+<sub><a href="../../README.md">English</a> · <b>Türkçe</b> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
-<img src="../../docs/img/solis-tr.png" alt="Solis barı, dinamik ada ve hızlı panel" width="100%">
+<img src="../../docs/img/ust-tr.webp" alt="Solis barı, dinamik ada ve hızlı panel" width="100%">
+
+<sub>Görseller yolda olan 1.2 sürümünü gösteriyor.</sub>
 
 </div>
 
 ## Neden Solis
 
+### 🏝️ Dinamik ada
+
+Müziğin küçük, dönen bir plakta çalar; ada da albümün renginin koyu bir tonuna bürünür. Ses düzeyi, yeni bildirimler, zamanlayıcı, kronometre ve alarm da aynı yerde görünür, çalan alarmı oradan kapatırsın.
+
+<img src="../../docs/img/ada-tr.webp" alt="Dinamik ada" width="100%">
+
+### 🔎 Başlat ve arama
+
+Sabitlediklerin, en çok kullandıkların ve bütün uygulamalar, Windows'tan alıştığın düzende. Yazmaya başla; uygulamaları, dosyaları, Windows ayarlarını, hesapları ve kurları bulur. Uygulamaya sağ tıklayıp sabitle, yönetici olarak aç, klasörünü göster ya da kaldır.
+
+<img src="../../docs/img/baslat-tr.webp" alt="Başlat ve arama" width="100%">
+
+### 🎨 Senin görünümün
+
+Yedisi iki renkli 32 tema ve hazır bar stilleri: sıvı cam, buzlu cam, kristal, buzlu şerit, yansıma, tam saydam ve Windows 11 görünümü. Her widget'ın kendi rengi olabilir. Altta, üstte, solda ya da sağda, her ekranda.
+
+<img src="../../docs/img/stiller-tr.webp" alt="Senin görünümün" width="100%">
+
+<img src="../../docs/img/temalar-tr.webp" alt="Senin görünümün" width="100%">
+
+### 🗂️ Barın üstünde küçük uygulamalar
+
+Ajanda, notlar, hesap makinesi, posta, bildirimler ve pencere düzenleri barın hemen üstünde bir kartta açılır. Yeni pencere yok, hesap yok.
+
+<img src="../../docs/img/kartlar-tr.webp" alt="Barın üstünde küçük uygulamalar" width="100%">
+
+### 📋 Kopyalama geçmişi
+
+Win+V ile yazı, resim ve dosyalar, yanında emoji ve semboller. Yalnızca bellekte durur; sabitlediklerin şifreli saklanır.
+
+<img src="../../docs/img/pano-tr.webp" alt="Kopyalama geçmişi" width="100%">
+
+### Dahası da var
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>🧩 Düzeni senin</b><br>100'den fazla widget: saat, hava, takvim, yapılacaklar, sistem, piyasalar, haberler, not ve daha fazlası. Bara sürükle, kaldırmak için dışarı çek.</td>
-<td width="50%" valign="top"><b>🏝️ Dinamik ada</b><br>Barın ortasında saat, müzik ve zamanlayıcı; ses ve yeni bildirimler de burada belirir. Tıklayınca, güneşin ve ayın gününle birlikte ilerlediği panel açılır.</td>
+<td width="50%" valign="top"><b>📌 Uygulamaların, senin düzeninde</b><br>Uygulamaları klasörlere sürükle, geri çıkar ya da Başlat ve Dosyalar'ın hemen yanına koy. Bir uygulamanın üstünde tekerleği çevirince yalnızca onun sesi değişir.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🔎 Her şeyi bul</b><br>Uygulamalar, dosyalar, Windows ayarları, hesaplama ve döviz tek kutuda. İstersen Win tuşuyla açılır.</td>
 <td width="50%" valign="top"><b>🎛️ Hızlı panel</b><br>Ses, ağ, Bluetooth, parlaklık, güç modu ve uygulama sesleri.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📋 Kopyalama geçmişi</b><br>Win+V ile yazı, resim ve dosyalar, yanında emoji ve semboller. Yalnızca bellekte durur; sabitlediklerin şifreli saklanır.</td>
 <td width="50%" valign="top"><b>🪟 Pencere araçları</b><br>Canlı önizleme, kayıtlı düzenler, pencere değiştirici; iş, oyun ve okul için ayrı barlar.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎨 Senin görünümün</b><br>Cam dahil 18 tema, vurgu renkleri, köşeler ve klasik tam boy düzen. Altta, üstte, solda ya da sağda, her ekranda.</td>
-<td width="50%" valign="top"><b>🌍 10 dil</b><br>Uygulama Windows'un dilini izler, istersen kendin seçersin.</td>
+<td width="50%" valign="top"><b>🎄 Biraz da eğlence</b><br>Bara yılbaşı ışıkları as ya da müziğinle dans eden gülen güneşi koy. Sen isteyene kadar ikisi de kapalıdır.</td>
+<td width="50%" valign="top"><b>🌍 11 dil</b><br>Uygulama Windows'un dilini izler, istersen kendin seçersin.</td>
 </tr>
 </table>
-
-<img src="../../docs/img/duzen-tr.png" alt="Senin görünümün" width="100%">
 
 ## Kurulum
 
