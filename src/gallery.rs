@@ -484,6 +484,7 @@ fn gallery() {
         let shaped = name.starts_with("sekil");
         let editing = name == "edit";
         let bar = Bar::new().unwrap();
+        bar.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&bar));
         // Barın arkasına resim konmaz, duvar kağıdının kendisi görünür.
         Theme::get(&bar).set_behind(Image::default());
@@ -558,7 +559,7 @@ fn gallery() {
         let own = |kind: Kind| {
             let face = kind.program().filter(|_| name.starts_with("ada")).and_then(|program| crate::icon::shell_pixels(program, 48));
             let face = face.map(|pixels| crate::icon::Face::of(&Image::from_rgba8_premultiplied(pixels))).unwrap_or_default();
-            Tile { icon: face.icon, grown: face.grown, ..tile(kind) }
+            Tile { icon: face.icon, ..tile(kind) }
         };
         Data::get(&bar).set_tiles(list(kinds.iter().map(|(k, _)| own(*k)).collect()));
         match name.as_str() {
@@ -640,6 +641,7 @@ fn gallery() {
 
     for (page, cards) in Card::ALL.chunks(5).enumerate() {
         let panel = Panel::new().unwrap();
+        panel.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&panel));
         data(Data::get(&panel));
         panel_data(PanelData::get(&panel));
@@ -690,6 +692,7 @@ fn gallery() {
     // Uygulama gibi kullanılan kartlar tek başına.
     for card in [Card::Agenda, Card::Notes, Card::Calculator, Card::Scenes, Card::Mail, Card::Inbox] {
         let panel = Panel::new().unwrap();
+        panel.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&panel));
         data(Data::get(&panel));
         panel_data(PanelData::get(&panel));
@@ -730,6 +733,7 @@ fn gallery() {
     // Şehir seçilmemişken hava kartı: önce arama kutusu, sonra bulunan yerler.
     for (name, found) in [("sehir", 0), ("sehir-bulundu", 4)] {
         let panel = Panel::new().unwrap();
+        panel.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&panel));
         data(Data::get(&panel));
         let info = Card::Hourly.info();
@@ -750,6 +754,7 @@ fn gallery() {
     }
 
     let quick = Quick::new().unwrap();
+    quick.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&quick));
     data(Data::get(&quick));
     let names = [("\u{E839}", "Ethernet", "Bağlı"), ("\u{E702}", "Bluetooth", "Yok"), ("\u{E708}", "Gece ışığı", "Açık"), ("\u{E793}", "Koyu tema", ""), ("\u{E7E8}", "Güç", "Dengeli"), ("\u{E720}", "Mikrofon", "Açık"), ("\u{E722}", "Ekran al", "")];
@@ -781,6 +786,7 @@ fn gallery() {
     small!(quick, "tuslar-duzen", 364, 620);
 
     let quick = Quick::new().unwrap();
+    quick.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&quick));
     quick.set_page("Ses çıkışı".into());
     quick.set_page_has_switch(true);
@@ -812,6 +818,7 @@ fn gallery() {
     for (at, start) in [(0, true), (1, false), (2, false)] {
         let grid = at < 2;
         let search = Search::new().unwrap();
+        search.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&search));
         search.set_grid(grid);
         search.set_start(start);
@@ -849,6 +856,7 @@ fn gallery() {
     }
 
     let menu = Menu::new().unwrap();
+    menu.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&menu));
     let row = |glyph: &str, text: &str| MenuRow { glyph: glyph.into(), text: text.into(), ..Default::default() };
     menu.set_rows(list(vec![
@@ -868,6 +876,7 @@ fn gallery() {
     small!(menu, "kucuk-menu", 268, 400);
 
     let tray = Menu::new().unwrap();
+    tray.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&tray));
     tray.set_columns(4);
     tray.set_rows(list((0..11u8).map(|i| MenuRow { icon: crate::icon::fit(&icon(90 + i * 12, 220 - i * 10, 120), 16.0), ..row("", "Uygulama") }).collect()));
@@ -877,6 +886,7 @@ fn gallery() {
 
     for page in 0..3 {
         let studio = Studio::new().unwrap();
+        studio.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&studio));
         studio.set_groups(list(crate::studio::beads()));
         let mut place = -1;
@@ -914,6 +924,7 @@ fn gallery() {
     }
 
     let folder = Menu::new().unwrap();
+    folder.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&folder));
     folder.set_columns(3);
     folder.set_foldered(true);
@@ -924,6 +935,7 @@ fn gallery() {
     shoot("klasor", 268, 220, || folder.show().unwrap());
 
     let level = Tooltip::new().unwrap();
+    level.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&level));
     level.set_board_width(240.0);
     level.set_anchor(120.0);
@@ -933,6 +945,7 @@ fn gallery() {
     shoot("ses", 240, 36, || level.show().unwrap());
 
     let notice = Notice::new().unwrap();
+    notice.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&notice));
     notice.set_glyph("\u{E7F6}".into());
     notice.set_name("Kulaklık".into());
@@ -943,6 +956,7 @@ fn gallery() {
 
     for (name, count, chosen) in [("switcher", 3, 1), ("switcher-cok", 9, 4)] {
         let switcher = Switcher::new().unwrap();
+        switcher.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&switcher));
         let ratios: Vec<f32> = (0..count).map(|i| [1.78, 1.5, 0.8, 1.6][i % 4]).collect();
         let (items, board, height) = crate::switcher::sample(&ratios, chosen, 1766.0);
@@ -960,6 +974,7 @@ fn gallery() {
     }
 
     let preview = Preview::new().unwrap();
+    preview.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&preview));
     preview.set_board_width(260.0);
     preview.set_board_height(198.0);
@@ -968,6 +983,7 @@ fn gallery() {
     shoot("preview", 260, 198, || preview.show().unwrap());
 
     let clips = Clips::new().unwrap();
+    clips.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&clips));
     let mut y = 0.0;
     let row = |(glyph, text, detail, height): (&str, &str, &str, f32)| {
@@ -1022,6 +1038,7 @@ fn gallery() {
     small!(clips, "semboller", 420, 580);
 
     let welcome = Welcome::new().unwrap();
+    welcome.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&welcome));
     let config = crate::config::Config::default();
     welcome.set_switches(list([0, 2, 3, 10, 8].map(|at| crate::studio::switch_card(&crate::studio::SWITCHES[at], &config)).to_vec()));
@@ -1029,12 +1046,14 @@ fn gallery() {
     small!(welcome, "mini-karsilama", 460, 287);
 
     let capture = Capture::new().unwrap();
+    capture.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&capture));
     capture.set_picture(icon(90, 160, 240));
     capture.set_open(true);
     shoot("goruntu", 300, 230, || capture.show().unwrap());
 
     let lens = Lens::new().unwrap();
+    lens.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&lens));
     lens.set_board_width(900.0);
     lens.set_board_height(420.0);

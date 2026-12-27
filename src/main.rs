@@ -363,6 +363,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
     let (config, first) = Config::open(&config_path);
 
     let ui = Bar::new()?;
+    ui.global::<crate::Resize>().on_at(crate::icon::sized);
     lang::start(config.language);
     show_edge(&ui, config.edge);
     ui.window().on_close_requested(|| {
@@ -391,6 +392,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
 
     // Bar artık ekranda; kullanıcı açana kadar görünmeyen pencereler arkadan hazırlanır.
     let tooltip = Tooltip::new()?;
+    tooltip.global::<crate::Resize>().on_at(crate::icon::sized);
     let tooltip_hwnd = popup::hwnd(tooltip.window()).await?;
     popup::prepare(tooltip_hwnd, true);
     let preview = PreviewBox::new().await?;

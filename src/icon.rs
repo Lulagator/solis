@@ -15,11 +15,12 @@ use windows::Win32::UI::Shell::{IShellItemImageFactory, SHCreateItemFromParsingN
 use windows::Win32::UI::WindowsAndMessaging::*;
 use windows::core::{HRESULT, HSTRING, PWSTR};
 
-const SIZE_PX: i32 = 32;
+/// Boyu öğrenilemeyen simgenin sayılacağı boy.
+const USUAL: i32 = 32;
+/// Uygulama simgelerinin saklandığı boy; gösterileceği yer kendi boyuna küçültür.
+const KEPT: f32 = 48.0;
 /// Pencere simgelerinin arayüzdeki boyu.
 pub const APP: f32 = 22.0;
-/// Fare üstündeyken çıkabildiği en büyük boy.
-const GROWN: u32 = 30;
 
 type Pixels = SharedPixelBuffer<Rgba8Pixel>;
 
@@ -27,7 +28,15 @@ type Pixels = SharedPixelBuffer<Rgba8Pixel>;
 pub fn of_window(hwnd: HWND, store_app: bool) -> (Face, isize) {
     let own = window_icon(hwnd);
     // Mağaza uygulamalarının penceresi ortak bir çerçeveye ait, simgesi kimliğinden bulunur.
-    let from_window = || own.and_then(pixels_of).map(|p| Image::from_rgba8_premultiplied(plate(p)));
+    let from_window = || {
+        let pixels = own.and_then(pixels_of)?;
+        let most = kept() as u32;
+        let given = plate(if pixels.width() > most { shrink(&pixels, most) } else { pixels });
+        // Pencerelerin verdiği simge çoğu zaman programın dosyasındakinin küçük ya da
+        // kaba bir hali. Aynı simgeyse dosyadaki alınır, rozet taşıyorsa penceredeki kalır.
+        let own = exe_path(hwnd).and_then(|path| square(&path, kept(), SIIGBF_ICONONLY, 1)).filter(|file| alike(&given, file));
+        Some(Image::from_rgba8_premultiplied(own.unwrap_or(given)))
+    };
     let from_app = || app_id(hwnd).and_then(|id| shell_image(&format!("shell:AppsFolder\\{id}")));
     let from_exe = || exe_path(hwnd).and_then(|path| shell_image(&path));
     let image = if store_app { from_app().or_else(from_window) } else { from_window().or_else(from_app) };
@@ -126,16 +135,21 @@ pub fn header(width: i32, height: i32) -> BITMAPINFO {
     }
 }
 
-const BYTES: usize = (SIZE_PX * SIZE_PX * 4) as usize;
+/// Simgelerin saklandığı boy, ekranın noktalarıyla.
+pub fn kept() -> i32 {
+    (KEPT * scale().max(1.0)).round() as i32
+}
 
 fn shell_image(name: &str) -> Option<Image> {
-    square(name, SIZE_PX, SIIGBF_ICONONLY, 1).map(Image::from_rgba8_premultiplied)
+    square(name, kept(), SIIGBF_ICONONLY, 1).map(Image::from_rgba8_premultiplied)
 }
 
 /// Dosyanın veya `shell:` adının simgesi. Windows hazır değilse kısa süre bekler;
 /// arayüzün iş parçacığından çağrılmaz.
 pub fn shell_pixels(name: &str, size: i32) -> Option<Pixels> {
-    square(name, size, SIIGBF_ICONONLY, 3)
+    let pixels = square(name, size, SIIGBF_ICONONLY, 3)?;
+    // Büyüğü olmayan simgeyi Windows geniş bir boşluğun ortasına koyar.
+    if size > KEPT as i32 && is_lost(&pixels) { square(name, KEPT as i32, SIIGBF_ICONONLY, 3) } else { Some(pixels) }
 }
 
 /// Resim dosyasının ortasından kare bir küçük görüntü.
@@ -173,14 +187,63 @@ fn square(name: &str, size: i32, flags: SIIGBF, tries: u32) -> Option<Pixels> {
 
 /// Simge siyah ve beyaz zemine çizilir, aradaki fark saydamlığı verir. Böylece
 /// saydamlık bilgisi olmayan eski simgeler de doğru çıkar.
+///
+/// Windows simgeyi başka boyda çizerken noktaları atlar, o yüzden kendi boyunda
+/// çizilir; çok küçük olanı ancak tam katına büyütülür.
 pub fn pixels_of(icon: HICON) -> Option<Pixels> {
-    let black = unsafe { draw_on(icon, 0x00)? };
-    let white = unsafe { draw_on(icon, 0xff)? };
+    let real = real_size(icon);
+    let size = real * (USUAL + real - 1).div_euclid(real);
+    let black = unsafe { draw_on(icon, size, 0x00)? };
+    let white = unsafe { draw_on(icon, size, 0xff)? };
     let mut pixels = black;
     for (pixel, white) in pixels.as_chunks_mut::<4>().0.iter_mut().zip(white.as_chunks::<4>().0) {
         pixel[3] = alpha([pixel[0], pixel[1], pixel[2]], [white[0], white[1], white[2]]);
     }
-    pixels.iter().any(|b| *b != 0).then(|| pixels_from(&pixels, SIZE_PX))
+    pixels.iter().any(|b| *b != 0).then(|| pixels_from(&pixels, size))
+}
+
+/// Simgenin kendi boyu.
+fn real_size(icon: HICON) -> i32 {
+    unsafe {
+        let mut info = ICONINFO::default();
+        if GetIconInfo(icon, &mut info).is_err() {
+            return USUAL;
+        }
+        let shape = if info.hbmColor.is_invalid() { info.hbmMask } else { info.hbmColor };
+        let mut map = BITMAP::default();
+        let known = GetObjectW(shape.into(), size_of::<BITMAP>() as i32, Some((&raw mut map).cast())) != 0;
+        for bitmap in [info.hbmColor, info.hbmMask] {
+            if !bitmap.is_invalid() {
+                let _ = DeleteObject(bitmap.into());
+            }
+        }
+        if known && (1..=256).contains(&map.bmWidth) { map.bmWidth } else { USUAL }
+    }
+}
+
+/// Çizim, görüntünün yarısından küçük mü?
+fn is_lost(pixels: &Pixels) -> bool {
+    let width = pixels.width();
+    let far = pixels.as_slice().iter().enumerate().filter(|(_, p)| p.a > 24).map(|(i, _)| {
+        let (x, y) = (i as u32 % width, i as u32 / width);
+        x.abs_diff(width / 2).max(y.abs_diff(pixels.height() / 2))
+    });
+    // Windows'un çizdiği ince çerçeve sayılmaz.
+    let edge = width / 2 - width / 16;
+    far.filter(|far| *far < edge).max().unwrap_or(0) * 4 < width * 3 / 2
+}
+
+/// İki görüntü aynı simgenin küçüğü ve büyüğü mü? Köşesindeki bir okunmadı
+/// sayısı bile onu başka bir simge yapar.
+fn alike(one: &Pixels, other: &Pixels) -> bool {
+    let (one, other) = (shrink(one, 12), shrink(other, 12));
+    let apart = one.as_slice().iter().zip(other.as_slice()).map(|(a, b)| [(a.r, b.r), (a.g, b.g), (a.b, b.b), (a.a, b.a)].map(|(a, b)| a.abs_diff(b) as u32));
+    let (mut sum, mut far) = (0, 0);
+    for cell in apart {
+        sum += cell.iter().sum::<u32>();
+        far += (cell.into_iter().max() > Some(100)) as u32;
+    }
+    sum / (12 * 12 * 4) < 22 && far < 6
 }
 
 fn alpha(on_black: [u8; 3], on_white: [u8; 3]) -> u8 {
@@ -189,16 +252,17 @@ fn alpha(on_black: [u8; 3], on_white: [u8; 3]) -> u8 {
     (255 - see_through).max(on_black.into_iter().max().unwrap_or(0))
 }
 
-unsafe fn draw_on(icon: HICON, background: u8) -> Option<Vec<u8>> {
+unsafe fn draw_on(icon: HICON, size: i32, background: u8) -> Option<Vec<u8>> {
     unsafe {
         let dc = CreateCompatibleDC(None);
         let mut bits: *mut c_void = std::ptr::null_mut();
-        let pixels = CreateDIBSection(Some(dc), &header(SIZE_PX, SIZE_PX), DIB_RGB_COLORS, &mut bits, None, 0).ok().and_then(|bitmap| {
+        let pixels = CreateDIBSection(Some(dc), &header(size, size), DIB_RGB_COLORS, &mut bits, None, 0).ok().and_then(|bitmap| {
             let old = SelectObject(dc, bitmap.into());
-            std::ptr::write_bytes(bits.cast::<u8>(), background, BYTES);
-            let drawn = DrawIconEx(dc, 0, 0, icon, SIZE_PX, SIZE_PX, 0, None, DI_NORMAL);
+            let bytes = (size * size * 4) as usize;
+            std::ptr::write_bytes(bits.cast::<u8>(), background, bytes);
+            let drawn = DrawIconEx(dc, 0, 0, icon, size, size, 0, None, DI_NORMAL);
             let _ = GdiFlush();
-            let pixels = std::slice::from_raw_parts(bits.cast::<u8>(), BYTES).to_vec();
+            let pixels = std::slice::from_raw_parts(bits.cast::<u8>(), bytes).to_vec();
             SelectObject(dc, old);
             let _ = DeleteObject(bitmap.into());
             drawn.ok().map(|()| pixels)
@@ -208,9 +272,18 @@ unsafe fn draw_on(icon: HICON, background: u8) -> Option<Vec<u8>> {
     }
 }
 
-/// Ekranda bu boyda duracak görüntü. Çizici küçültürken nokta atladığı için
-/// kenarlar tırtıklı olmasın diye küçültme burada, alan ortalamasıyla yapılır.
-/// Kare olmayan görüntünün ortası alınır. Büyütme yapılmaz.
+/// Ekranda `width` x `height` nokta tutacak görüntü. Çizici boyu uymayan resimde
+/// nokta atlar ya da tekrarlar; bu yüzden arayüzdeki her simge `Photo` ile çizilir,
+/// o da resmi buradan ister. Oranı uymayanın ortası alınır.
+pub fn sized(image: Image, width: i32, height: i32) -> Image {
+    let (Ok(width @ 1..), Ok(height @ 1..)) = (u32::try_from(width), u32::try_from(height)) else { return image };
+    match image.to_rgba8_premultiplied() {
+        Some(pixels) if pixels.width() > 0 && (pixels.width(), pixels.height()) != (width, height) => Image::from_rgba8_premultiplied(resize(&pixels, width, height)),
+        _ => image,
+    }
+}
+
+/// Görüntünün `size` boyunda duracak hali. Büyütme yapılmaz.
 pub fn fit(image: &Image, size: f32) -> Image {
     let size = (size * scale()).round() as u32;
     match image.to_rgba8_premultiplied() {
@@ -219,11 +292,10 @@ pub fn fit(image: &Image, size: f32) -> Image {
     }
 }
 
-/// Barda duran simge: olağan hali, fare üstündeyken büyüyen halleri ve rengi.
+/// Barda duran simge, yansıması ve rengi.
 #[derive(Clone, Default, PartialEq)]
 pub struct Face {
     pub icon: Image,
-    pub grown: Image,
     /// Simgenin aşağı doğru solan yansıması.
     pub mirror: Image,
     pub glow: slint::Color,
@@ -232,33 +304,16 @@ pub struct Face {
 impl Face {
     pub fn of(image: &Image) -> Self {
         let Some(pixels) = image.to_rgba8_premultiplied().filter(|p| p.width() > 0) else { return Self::default() };
-        let icon = fit(image, APP);
-        Self { mirror: mirror(&icon), icon, grown: steps(|size| shrink(&pixels, size)), glow: glow(&pixels) }
+        Self { mirror: mirror(&fit(image, APP)), icon: image.clone(), glow: glow(&pixels) }
     }
 
     /// Klasörün içindeki ilk dört uygulama.
     pub fn group(icons: &[Image]) -> Self {
-        let side = |size: f32| (size * scale()).round() as u32;
-        let icon = group(icons, side(APP));
-        let glow = glow(&icon);
-        let icon = Image::from_rgba8_premultiplied(icon);
-        Self { glow, mirror: mirror(&icon), icon, grown: steps(|size| group(icons, size)) }
+        // Tam iki katı: yarıya inerken kenarlar keskin kalır.
+        let pixels = group(icons, (APP * scale()).round() as u32 * 2);
+        let icon = Image::from_rgba8_premultiplied(pixels.clone());
+        Self { glow: glow(&pixels), mirror: mirror(&fit(&icon, APP)), icon }
     }
-}
-
-/// `APP`ten büyük her boy, en büyüğünün eninde kareler halinde alt alta.
-fn steps(draw: impl Fn(u32) -> Pixels) -> Image {
-    let sizes: Vec<u32> = (APP as u32 + 1..=GROWN).map(|size| (size as f32 * scale()).round() as u32).collect();
-    let side = sizes[sizes.len() - 1];
-    let mut whole = Pixels::new(side, side * sizes.len() as u32);
-    for (i, size) in sizes.iter().enumerate() {
-        let step = draw(*size);
-        let rows = whole.make_mut_slice().chunks_mut(side as usize).skip(i * side as usize);
-        for (to, from) in rows.zip(step.as_slice().chunks(*size as usize)) {
-            to[..from.len()].copy_from_slice(from);
-        }
-    }
-    Image::from_rgba8_premultiplied(whole)
 }
 
 /// Alttaki satırlar ters sırayla, giderek saydam.
@@ -371,25 +426,36 @@ fn scale() -> f32 {
 }
 
 fn shrink(from: &Pixels, size: u32) -> Pixels {
-    let (width, height) = (from.width(), from.height());
-    let side = width.min(height);
-    let (left, top) = ((width - side) / 2, (height - side) / 2);
-    let step = side as f32 / size as f32;
+    resize(from, size, size)
+}
+
+/// Küçültürken alan ortalaması, büyütürken komşu noktaların arası.
+fn resize(from: &Pixels, width: u32, height: u32) -> Pixels {
+    // Kaynağın, istenen orandaki ortası.
+    let step = (from.width() as f32 / width as f32).min(from.height() as f32 / height as f32);
     // Hedef noktanın kapladığı kaynak noktalar ve payları.
-    let spans: Vec<Vec<(u32, f32)>> = (0..size)
-        .map(|i| {
-            let (start, end) = (i as f32 * step, ((i + 1) as f32 * step).min(side as f32));
-            (start as u32..end.ceil() as u32).map(|p| (p, end.min(p as f32 + 1.0) - start.max(p as f32))).collect()
-        })
-        .collect();
+    let spans = |size: u32, whole: u32| -> Vec<Vec<(u32, f32)>> {
+        let first = ((whole as f32 - size as f32 * step) / 2.0).max(0.0);
+        let last = whole as f32 - 1.0;
+        let span = |i: u32| {
+            if step < 1.0 {
+                let at = (first + (i as f32 + 0.5) * step - 0.5).clamp(0.0, last);
+                return vec![(at as u32, 1.0 - at.fract()), ((at + 1.0).min(last) as u32, at.fract())];
+            }
+            let (start, end) = (first + i as f32 * step, (first + (i + 1) as f32 * step).min(whole as f32));
+            (start as u32..(end.ceil() as u32).min(whole)).map(|p| (p, end.min(p as f32 + 1.0) - start.max(p as f32))).filter(|(_, share)| *share > 0.001).collect()
+        };
+        (0..size).map(span).collect()
+    };
+    let (across, down) = (spans(width, from.width()), spans(height, from.height()));
     let source = from.as_slice();
-    let mut to = Pixels::new(size, size);
+    let mut to = Pixels::new(width, height);
     for (at, pixel) in to.make_mut_slice().iter_mut().enumerate() {
         let mut sum = [0f32; 4];
         let mut weight = 0f32;
-        for (y, share_y) in &spans[at / size as usize] {
-            for (x, share_x) in &spans[at % size as usize] {
-                let p = source[((top + y) * width + left + x) as usize];
+        for (y, share_y) in &down[at / width as usize] {
+            for (x, share_x) in &across[at % width as usize] {
+                let p = source[(y * from.width() + x) as usize];
                 let share = share_x * share_y;
                 weight += share;
                 for (total, value) in sum.iter_mut().zip([p.r, p.g, p.b, p.a]) {
@@ -597,6 +663,56 @@ mod tests {
         assert_eq!((small.width(), small.height()), (2, 2));
         assert!(small.as_slice().iter().all(|p| *p == Rgba8Pixel { r: 150, g: 0, b: 9, a: 255 }));
         assert_eq!(shrink(&wide, 3).as_slice()[4].b, 9);
+    }
+
+    #[test]
+    fn every_size_is_drawn_without_skipping_a_dot() {
+        // Tek noktalık çizgiler: nokta atlayan bir küçültme bazılarını yok ederdi.
+        let mut lines = Pixels::new(48, 48);
+        for (i, p) in lines.make_mut_slice().iter_mut().enumerate() {
+            *p = if i % 48 % 4 == 0 { Rgba8Pixel::new(255, 255, 255, 255) } else { Rgba8Pixel::new(0, 0, 0, 255) };
+        }
+        let source = Image::from_rgba8_premultiplied(lines);
+        for size in [16, 20, 22, 28, 30, 33, 47] {
+            let small = sized(source.clone(), size, size).to_rgba8_premultiplied().unwrap();
+            assert_eq!((small.width(), small.height()), (size as u32, size as u32));
+            let light: u32 = small.as_slice()[..size as usize].iter().map(|p| p.r as u32).sum();
+            assert!((light as f32 / size as f32 - 63.75).abs() < 2.0, "{size}: {light}");
+        }
+        // Büyütürken basamak değil geçiş olur.
+        let large = sized(source.clone(), 96, 96).to_rgba8_premultiplied().unwrap();
+        assert!(large.as_slice()[..96].iter().any(|p| (40..200).contains(&p.r)));
+        assert_eq!(sized(source.clone(), 48, 48), source);
+        assert_eq!(sized(source.clone(), 0, 5), source);
+        let wide = sized(source, 30, 10).to_rgba8_premultiplied().unwrap();
+        assert_eq!((wide.width(), wide.height()), (30, 10));
+    }
+
+    #[test]
+    fn a_small_icon_is_recognised_in_its_larger_copy() {
+        let disc = |size: u32, color: Rgba8Pixel, part: f32| {
+            let mut pixels = Pixels::new(size, size);
+            let half = size as f32 / 2.0;
+            for (i, p) in pixels.make_mut_slice().iter_mut().enumerate() {
+                let far = ((i as u32 % size) as f32 + 0.5 - half).hypot((i as u32 / size) as f32 + 0.5 - half);
+                if far < half * part {
+                    *p = color;
+                }
+            }
+            pixels
+        };
+        let (red, blue) = (Rgba8Pixel::new(220, 30, 30, 255), Rgba8Pixel::new(20, 60, 230, 255));
+        assert!(alike(&disc(16, red, 1.0), &disc(48, red, 1.0)));
+        assert!(!alike(&disc(16, red, 1.0), &disc(48, blue, 1.0)));
+        // Sağ altında rozet olan.
+        let mut marked = disc(48, red, 1.0);
+        for (i, p) in marked.make_mut_slice().iter_mut().enumerate() {
+            if (i % 48) as f32 > 30.0 && i / 48 > 30 {
+                *p = Rgba8Pixel::new(250, 250, 250, 255);
+            }
+        }
+        assert!(!alike(&marked, &disc(48, red, 1.0)));
+        assert!(is_lost(&disc(96, red, 0.5)) && !is_lost(&disc(96, red, 0.95)));
     }
 
     #[test]

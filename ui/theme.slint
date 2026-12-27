@@ -109,6 +109,27 @@ export global Theme {
 }
 
 // Dışarı açılmaz: Rust tarafında easing türü yok.
+// Resmi istenen boya düzgünce getiren işlev; Rust tarafı bağlar.
+export global Resize {
+    pure callback at(image, int, int) -> image;
+    at(source, width, height) => { return source; }
+}
+
+// Uygulama simgeleri ve kapaklar. Çizici, boyu ekrandaki yerine uymayan resimde
+// nokta atlar; bu yüzden boy ekranın tam noktalarına oturtulur, resim de o boyda istenir.
+export component Photo inherits Rectangle {
+    in property <image> source;
+    property <int> across: round(root.width / 1phx);
+    property <int> down: round(root.height / 1phx);
+    Image {
+        x: (root.width - self.width) / 2;
+        y: (root.height - self.height) / 2;
+        width: root.across * 1phx;
+        height: root.down * 1phx;
+        source: Resize.at(root.source, root.across, root.down);
+    }
+}
+
 export global Motion {
     out property <easing> ease: cubic-bezier(0.2, 0.9, 0.3, 1);
     // Gerçek yay: yarıda yön değişse de hızını koruyarak döner, hedefi biraz

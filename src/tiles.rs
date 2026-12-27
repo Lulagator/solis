@@ -312,7 +312,7 @@ impl Tiles {
         if tile.icon.size().width == 0
             && let Some(old) = self.model.row_data(row)
         {
-            (tile.icon, tile.grown) = (old.icon, old.grown);
+            tile.icon = old.icon;
         }
         if self.model.row_data(row).as_ref() != Some(&tile) {
             self.model.set_row_data(row, tile);
@@ -345,9 +345,9 @@ impl Tiles {
         catalog::icons(vec![program.to_owned()], move |_, pixels| {
             let Some(pixels) = pixels else { return };
             crate::on_app(move |app| {
-                let crate::icon::Face { icon, grown, .. } = crate::icon::Face::of(&slint::Image::from_rgba8_premultiplied(pixels));
+                let icon = Image::from_rgba8_premultiplied(pixels);
                 if let Some(tile) = app.tiles.model.row_data(kind as usize) {
-                    app.tiles.set(kind, Tile { icon, grown, ..tile });
+                    app.tiles.set(kind, Tile { icon, ..tile });
                 }
             });
         });
@@ -1215,7 +1215,7 @@ impl Tiles {
                 trayhost::click(&live, Click::Right);
             }
             Some(tray::Row::Known(entry)) => {
-                let icon = icon::fit(&icon::visible(Image::load_from_data(&entry.icon, None).unwrap_or_default()), icon::APP);
+                let icon = icon::visible(Image::load_from_data(&entry.icon, None).unwrap_or_default());
                 app.menu.open(app, crate::menu::tray_items(app, &entry.name, icon, entry.path));
             }
             None => {}
@@ -1532,11 +1532,10 @@ fn password() -> String {
 }
 
 fn tray_icon(row: &tray::Row) -> Image {
-    let image = match row {
+    match row {
         tray::Row::Known(entry) => icon::visible(Image::load_from_data(&entry.icon, None).unwrap_or_default()),
         tray::Row::Live(live) => live.pixels.clone().map(|p| Image::from_rgba8_premultiplied(p.0)).unwrap_or_default(),
-    };
-    icon::fit(&image, 16.0)
+    }
 }
 
 #[cfg(test)]

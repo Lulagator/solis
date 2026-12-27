@@ -220,6 +220,7 @@ impl Twin {
         let config = with_app(|app| app.bar.config()).unwrap_or_default();
         let config = config_of(name, config);
         let ui = Bar::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         crate::show_edge(&ui, config.edge);
         let hwnd = popup::hwnd(ui.window()).await?;
         // winit her pencerede bunu yeniden ister.
@@ -284,8 +285,6 @@ copied! {
     get_media_title set_media_title,
     get_media_artist set_media_artist,
     get_media_cover set_media_cover,
-    get_media_cover_middle set_media_cover_middle,
-    get_media_cover_small set_media_cover_small,
     get_media_record set_media_record,
     get_media_hue set_media_hue,
     get_media_progress set_media_progress,

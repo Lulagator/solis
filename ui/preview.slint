@@ -1,4 +1,4 @@
-import { Bezel, Theme, Icon, Glass } from "theme.slint";
+import { Bezel, Theme, Icon, Glass, Photo } from "theme.slint";
 
 // Bardaki simgenin üstünde duran kart. Ortasındaki boşluğa pencerenin canlı
 // görüntüsünü Windows çizer.
@@ -60,13 +60,12 @@ export component Preview inherits Window {
                 if (event.button == PointerEventButton.middle && event.kind == PointerEventKind.up) { root.closed(); }
             }
         }
-        if root.picture.width > 0: Image {
+        if root.picture.width > 0: Photo {
             x: 11px;
             y: 9px;
             width: 22px;
             height: 22px;
             source: root.picture;
-            image-rendering: smooth;
         }
         Text {
             x: root.picture.width > 0 ? 41px : 12px;

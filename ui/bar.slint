@@ -1,4 +1,4 @@
-import { Theme, Motion, Glass, Rim } from "theme.slint";
+import { Theme, Motion, Glass, Rim, Photo, Resize } from "theme.slint";
 import { WidgetHost, WidgetItem, WidgetStyle, PillItem } from "widgets.slint";
 import { Data, Flash, AppItem, SideApps, Tile, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour } from "data.slint";
 import { Panel, PanelData, CardKind, CardItem } from "panel.slint";
@@ -16,7 +16,7 @@ import { Welcome } from "welcome.slint";
 
 export { Panel, PanelData, CardKind, CardItem, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour }
 export { Search, SearchRow, Letter, Switcher, SwitchItem, Preview, Lens, Quick, QuickTile, QuickRow, Menu, MenuRow, Clips, ClipRow, Capture, Welcome }
-export { Theme, Data, Flash, SideApps, Tile, WidgetItem, WidgetStyle, PillItem, AppItem, Tooltip, Notice, Studio, PaletteItem, Bead, ThemeCard, SwitchCard }
+export { Theme, Resize, Data, Flash, SideApps, Tile, WidgetItem, WidgetStyle, PillItem, AppItem, Tooltip, Notice, Studio, PaletteItem, Bead, ThemeCard, SwitchCard }
 
 // Tahta. Üstünde ne olacağını ve nerede duracağını kullanıcı belirler.
 export component Bar inherits Window {
@@ -205,7 +205,7 @@ export component Bar inherits Window {
         height: 32px;
         border-radius: 10px;
         background: Theme.hover;
-        Image { width: 22px; height: 22px; source: root.visitor; image-rendering: smooth; }
+        Photo { width: 22px; height: 22px; source: root.visitor; }
     }
 
     if root.desktop-width > 0: Rectangle {

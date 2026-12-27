@@ -49,6 +49,7 @@ pub struct LensBox {
 impl LensBox {
     pub async fn new() -> Result<Self, Box<dyn Error>> {
         let ui = Lens::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         // Bütün ekranı kaplasa da tam ekran oyun sayılmasın, bar kaçışmasın.

@@ -275,7 +275,7 @@ pub fn icons(names: Vec<String>, each: impl Fn(String, Option<Pixels>) + Send + 
                 let Some((mut names, each)): Option<IconJob> = jobs.pop_front() else { continue };
                 let Some(name) = names.pop_front() else { continue };
                 // Uygulama güncellenip eski klasörünü silmiş olabilir.
-                let pixels = icon::shell_pixels(&crate::apps::newest(&name), 48);
+                let pixels = icon::shell_pixels(&crate::apps::newest(&name), icon::kept());
                 each(name, pixels);
                 jobs.push_back((names, each));
             }

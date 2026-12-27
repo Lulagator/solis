@@ -4,8 +4,6 @@ export struct AppItem {
     // Ekran okuyucu için.
     name: string,
     icon: image,
-    // Fare üstündeyken büyüyen halleri alt alta: 23'ten 30'a kadar.
-    grown: image,
     // Aşağı doğru solan yansıması.
     mirror: image,
     // Simgenin baskın rengi.
@@ -34,9 +32,8 @@ export struct SideApps {
 // Bir widget'ın o an gösterdikleri. Hangisinin kullanıldığı görünüşüne bağlı.
 export struct Tile {
     glyph: string,
-    // Windows'un özgün simgesi ve büyüyen halleri; varsa işaretin yerine geçer.
+    // Windows'un özgün simgesi; varsa işaretin yerine geçer.
     icon: image,
-    grown: image,
     text: string,
     sub: string,
     // 0 ile 1 arası.
@@ -256,8 +253,6 @@ export global Data {
     in property <string> media-artist;
     // Aynı kapak üç boyda; çizici küçültürken bozmasın.
     in property <image> media-cover;
-    in property <image> media-cover-middle;
-    in property <image> media-cover-small;
     // Kapağı ortasında taşıyan plak; dönüşünün 48 karesi alt alta.
     in property <image> media-record;
     // Kapağın baskın tonu, renksizse -1. Yalnızca bardaki ada kullanır.

@@ -374,7 +374,7 @@ impl Board {
             crate::catalog::icons(vec![program.to_owned()], move |_, pixels| {
                 let Some(pixels) = pixels else { return };
                 crate::on_app(move |app| {
-                    let icon = crate::icon::fit(&Image::from_rgba8_premultiplied(pixels), 32.0);
+                    let icon = Image::from_rgba8_premultiplied(pixels);
                     update(&app.board.palette, index(kind), |item| item.icon = icon);
                 });
             });

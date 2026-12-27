@@ -30,8 +30,6 @@ const FADE: Duration = Duration::from_millis(210);
 const FILE_DELAY: Duration = Duration::from_millis(180);
 const SHOWN: usize = 8;
 const FILES: usize = 5;
-/// Simgelerin ekrandaki boyu, `search.slint` ile aynı.
-const ICON: f32 = 34.0;
 /// Çok kullanılanlar: Başlat'ta bir sıra, aramada iki.
 const TOPS: usize = 8;
 const RECENTS: usize = 9;
@@ -168,6 +166,7 @@ pub struct SearchBox {
 impl SearchBox {
     pub async fn new(dir: &std::path::Path) -> Result<Self, Box<dyn Error>> {
         let ui = Search::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);
@@ -785,30 +784,26 @@ impl SearchBox {
     fn icons_loaded(&self, icons: Vec<(String, Pixels)>) {
         self.icons
             .borrow_mut()
-            .extend(icons.into_iter().map(|(name, pixels)| (name, crate::icon::fit(&Image::from_rgba8_premultiplied(pixels), ICON))));
+            .extend(icons.into_iter().map(|(name, pixels)| (name, Image::from_rgba8_premultiplied(pixels))));
         self.publish();
         with_app(|app| app.switcher.icons_changed(app));
     }
 
     fn publish(&self) {
-        let (icons, known, small) = (self.icons.borrow(), self.pinned_as.borrow(), self.ui.get_grid());
+        let (icons, known) = (self.icons.borrow(), self.pinned_as.borrow());
         let inside: Vec<String> = with_app(|app| app.apps.folder_apps(self.folder.borrow().as_deref()?)).flatten().map(|(_, apps)| apps.into_iter().map(|a| a.program).collect()).unwrap_or_default();
         let base = self.base.get();
         let mut rows: Vec<Row> = self
             .entries
             .borrow()
             .iter()
-            .enumerate()
-            .map(|(i, entry)| {
+            .map(|entry| {
                 let (kind, on) = match &entry.target {
                     Target::Program(id) => (1, known.get(id).is_some_and(|program| inside.iter().any(|p| crate::apps::same(p, program)))),
                     Target::Open(_) if entry.icon.is_some() => (2, false),
                     _ => (0, false),
                 };
-                let mut icon = entry.icon.as_ref().and_then(|name| icons.get(name)).cloned().unwrap_or_default();
-                if small && i >= base {
-                    icon = crate::icon::fit(&icon, 30.0);
-                }
+                let icon = entry.icon.as_ref().and_then(|name| icons.get(name)).cloned().unwrap_or_default();
                 Row {
                     icon,
                     glyph: entry.glyph.into(),

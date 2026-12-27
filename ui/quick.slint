@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, IconButton, Slider, Field, Chip, Toggle, Trail, Glass } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, IconButton, Slider, Field, Chip, Toggle, Trail, Glass, Photo } from "theme.slint";
 import { Data } from "data.slint";
 
 export struct QuickTile {
@@ -152,7 +152,7 @@ component Voice inherits Rectangle {
         spacing: 12px;
         if root.app.icon.width > 0: VerticalLayout {
             alignment: center;
-            Image { width: 20px; height: 20px; source: root.app.icon; opacity: root.app.muted ? 0.45 : 1; }
+            Photo { width: 20px; height: 20px; source: root.app.icon; opacity: root.app.muted ? 0.45 : 1; }
         }
         if root.app.icon.width == 0: Icon { width: 20px; text: "\u{E7F4}"; font-size: 16px; }
         VerticalLayout {
@@ -421,7 +421,7 @@ export component Quick inherits Window {
                                 background: push.pressed ? Theme.tint(key.hue).with-alpha(26%) : push.has-hover ? Theme.tint(key.hue).with-alpha(15%) : root.editing && key.chosen ? Theme.pill : transparent;
                                 opacity: root.editing && !key.chosen ? 0.4 : 1;
                                 animate background { duration: 120ms; }
-                                if key.icon.width > 0: Image { y: 10px; width: 24px; height: 24px; source: key.icon; image-fit: contain; opacity: push.pressed ? 0.8 : 1; }
+                                if key.icon.width > 0: Photo { y: 10px; width: 24px; height: 24px; source: key.icon; opacity: push.pressed ? 0.8 : 1; }
                                 if key.icon.width == 0: Icon {
                                     y: 8px;
                                     height: 28px;

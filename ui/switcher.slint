@@ -1,4 +1,4 @@
-import { Bezel, Theme, Icon, Glass } from "theme.slint";
+import { Bezel, Theme, Icon, Glass, Photo } from "theme.slint";
 
 export struct SwitchItem {
     // Görüntünün yeri; isim altındadır.
@@ -94,7 +94,7 @@ export component Switcher inherits Window {
                 height: item.height;
                 border-radius: 9px;
                 background: Theme.pill;
-                Image { width: 24px; height: 24px; source: item.icon; image-rendering: smooth; }
+                Photo { width: 24px; height: 24px; source: item.icon; }
             }
 
             // İsim görüntünün altında, ortada.
@@ -106,11 +106,10 @@ export component Switcher inherits Window {
                 spacing: 8px;
                 if item.icon.width > 0: VerticalLayout {
                     alignment: center;
-                    Image {
+                    Photo {
                         width: current ? 20px : 16px;
                         height: self.width;
                         source: item.icon;
-                        image-rendering: smooth;
                         opacity: current || over ? 1 : 0.75;
                     }
                 }

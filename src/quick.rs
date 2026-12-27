@@ -107,6 +107,7 @@ fn later(action: fn(&App)) {
 impl QuickBox {
     pub async fn new() -> Result<Self, Box<dyn Error>> {
         let ui = Quick::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);

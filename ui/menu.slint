@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, Mark, Field, Glass } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, Mark, Field, Glass, Photo } from "theme.slint";
 
 export struct MenuRow {
     text: string,
@@ -169,7 +169,7 @@ export component Menu inherits Window {
                         border-radius: root.foldered ? 14px : 9px;
                         background: spot.pressed ? Theme.pill : i == root.selected ? Theme.hover : transparent;
                     }
-                    if !root.foldered && row.icon.width > 0: Image { width: 16px; height: 16px; source: row.icon; image-rendering: smooth; }
+                    if !root.foldered && row.icon.width > 0: Photo { width: 16px; height: 16px; source: row.icon; }
                     if !root.foldered && row.icon.width == 0: Icon { text: "\u{E737}"; font-size: 16px; color: Theme.muted; }
                     if !root.foldered && row.mark != "": Rectangle { y: parent.height - 7px; width: 4px; height: 4px; border-radius: 2px; background: Theme.accent; }
                     if root.foldered: Rectangle {
@@ -180,7 +180,7 @@ export component Menu inherits Window {
                         height: 34px;
                         border-radius: 11px;
                         background: row.icon.width > 0 ? transparent : Theme.pill;
-                        if row.icon.width > 0: Image { width: 22px; height: 22px; source: row.icon; image-rendering: smooth; }
+                        if row.icon.width > 0: Photo { width: 22px; height: 22px; source: row.icon; }
                         if row.icon.width == 0: Mark { glyph: row.glyph; size: 16px; tint: Theme.accent; }
                         if row.mark != "": Rectangle { y: 33px; width: 4px; height: 4px; border-radius: 2px; background: Theme.accent; }
                     }
@@ -259,7 +259,7 @@ export component Menu inherits Window {
                             spacing: 11px;
                             if row.icon.width > 0: VerticalLayout {
                                 alignment: center;
-                                Image { width: 22px; height: 22px; source: row.icon; image-rendering: smooth; }
+                                Photo { width: 22px; height: 22px; source: row.icon; }
                             }
                             if row.icon.width == 0: Rectangle {
                                 width: 22px;
@@ -299,6 +299,6 @@ export component Menu inherits Window {
         height: 34px;
         border-radius: 11px;
         background: Theme.ground-solid.with-alpha(70%);
-        Image { width: 22px; height: 22px; source: root.rows[root.pulling].icon; image-rendering: smooth; }
+        Photo { width: 22px; height: 22px; source: root.rows[root.pulling].icon; }
     }
 }

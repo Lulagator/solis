@@ -1,4 +1,4 @@
-import { Bezel, Theme, Trail, Icon, IconButton, Badge, Mark, Chip, Slider, Field, Toggle, Glass } from "theme.slint";
+import { Bezel, Theme, Trail, Icon, IconButton, Badge, Mark, Chip, Slider, Field, Toggle, Glass, Photo } from "theme.slint";
 
 export struct PaletteItem {
     icon: image,
@@ -317,7 +317,7 @@ export component Studio inherits Window {
                 border-color: Theme.tint(item.hue).with-alpha(45%);
 
                 if item.icon.width == 0: Badge { x: 12px; size: 36px; glyph: item.glyph; tint: Theme.tint(item.hue); }
-                if item.icon.width > 0: Image { x: 14px; width: 32px; height: 32px; source: item.icon; image-fit: contain; }
+                if item.icon.width > 0: Photo { x: 14px; width: 32px; height: 32px; source: item.icon; }
                 Text {
                     x: 60px;
                     y: 11px;

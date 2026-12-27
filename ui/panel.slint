@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, Mark, IconButton, Chip, Slider, Glass, Trail, DayPath, Daylight } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, Mark, IconButton, Chip, Slider, Glass, Trail, DayPath, Daylight, Photo } from "theme.slint";
 import { Data } from "data.slint";
 import { PanelData, CardKind, CardBody } from "cards.slint";
 export { PanelData, CardKind }
@@ -30,8 +30,8 @@ component Player inherits Rectangle {
             border-radius: 12px;
             clip: true;
             background: Theme.pill;
-            if Data.media-cover-middle.width > 0: Image { width: 100%; height: 100%; source: Data.media-cover-middle; image-fit: cover; }
-            if Data.media-cover-middle.width == 0: Icon { text: "\u{E8D6}"; font-size: 24px; color: Theme.muted; }
+            if Data.media-cover.width > 0: Photo { width: 100%; height: 100%; source: Data.media-cover; }
+            if Data.media-cover.width == 0: Icon { text: "\u{E8D6}"; font-size: 24px; color: Theme.muted; }
         }
         VerticalLayout {
             horizontal-stretch: 1;

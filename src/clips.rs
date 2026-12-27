@@ -201,6 +201,7 @@ pub struct ClipsBox {
 impl ClipsBox {
     pub async fn new(dir: &Path) -> Result<Self, Box<dyn Error>> {
         let ui = Clips::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);

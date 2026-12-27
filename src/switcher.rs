@@ -115,6 +115,7 @@ pub struct WindowSwitcher {
 impl WindowSwitcher {
     pub async fn new() -> Result<Self, Box<dyn Error>> {
         let ui = Switcher::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);
@@ -198,7 +199,7 @@ impl WindowSwitcher {
     pub fn icons_changed(&self, app: &App) {
         for (row, target) in self.targets.borrow().iter().enumerate() {
             if let (Target::Program { id, .. }, Some(item)) = (target, self.items.row_data(row)) {
-                self.items.set_row_data(row, SwitchItem { icon: crate::icon::fit(&app.search.icon(id), crate::icon::APP), ..item });
+                self.items.set_row_data(row, SwitchItem { icon: app.search.icon(id), ..item });
             }
         }
     }
@@ -379,7 +380,7 @@ impl WindowSwitcher {
             .map(|(target, preview)| {
                 let (title, icon) = match target {
                     Target::Window(hwnd) => app.apps.describe(*hwnd),
-                    Target::Program { id, name } => (name.as_str().into(), crate::icon::fit(&app.search.icon(id), crate::icon::APP)),
+                    Target::Program { id, name } => (name.as_str().into(), app.search.icon(id)),
                 };
                 SwitchItem { icon, title, blank: preview.is_none(), closable: matches!(target, Target::Window(_)), ..Default::default() }
             })

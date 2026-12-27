@@ -65,7 +65,7 @@ impl Live {
                 let Some(pixels) = pixels else { return };
                 crate::on_app(move |app| {
                     if app.live.turn.get() == turn {
-                        let icon = crate::icon::fit(&Image::from_rgba8_premultiplied(pixels), 24.0);
+                        let icon = Image::from_rgba8_premultiplied(pixels);
                         app.each_data(|data| data.set_flash(Flash { icon: icon.clone(), ..data.get_flash() }));
                     }
                 });

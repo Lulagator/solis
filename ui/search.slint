@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, IconButton, Badge, Chip, Trail, Glass } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, IconButton, Badge, Chip, Trail, Glass, Photo } from "theme.slint";
 
 export struct SearchRow {
     icon: image,
@@ -21,7 +21,7 @@ component Face inherits Rectangle {
     in property <length> size: 34px;
     width: root.size;
     height: root.size;
-    if root.item.icon.width > 0: Image { width: 100%; height: 100%; source: root.item.icon; image-rendering: smooth; }
+    if root.item.icon.width > 0: Photo { width: 100%; height: 100%; source: root.item.icon; }
     if root.item.icon.width == 0: Badge { size: root.size; glyph: root.item.glyph; }
 }
 

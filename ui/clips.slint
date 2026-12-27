@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, IconButton, Badge, Trail, Glass, Chip, Field } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, IconButton, Badge, Trail, Glass, Chip, Field, Photo } from "theme.slint";
 
 export struct ClipRow {
     y: length,
@@ -181,7 +181,7 @@ export component Clips inherits Window {
                     height: self.width * (row.picture.height / row.picture.width);
                     border-radius: 9px;
                     clip: true;
-                    Image { width: 100%; height: 100%; source: row.picture; image-rendering: smooth; }
+                    Photo { width: 100%; height: 100%; source: row.picture; }
                 }
                 if row.picture.width > 0: Rectangle {
                     x: parent.width - self.width - 12px;
@@ -454,7 +454,7 @@ export component Capture inherits Window {
             height: parent.height - 48px;
             border-radius: 12px;
             clip: true;
-            Image { width: 100%; height: 100%; source: root.picture; image-rendering: smooth; }
+            Photo { width: 100%; height: 100%; source: root.picture; }
         }
         Text {
             x: 14px;

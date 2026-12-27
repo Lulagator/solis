@@ -151,6 +151,7 @@ fn between(share: f32, least: u32, most: u32) -> u32 {
 impl StudioBox {
     pub async fn new() -> Result<Self, Box<dyn Error>> {
         let ui = Studio::new()?;
+        ui.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);

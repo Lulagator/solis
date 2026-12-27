@@ -168,6 +168,7 @@ struct Counting {
 impl Island {
     pub async fn new(bar: &Bar, dir: &std::path::Path) -> Result<Self, Box<dyn Error>> {
         let panel = Panel::new()?;
+        panel.global::<crate::Resize>().on_at(crate::icon::sized);
         let hwnd = popup::hwnd(panel.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &panel);
@@ -651,13 +652,11 @@ impl Island {
             }
             Update::Cover(bytes) => {
                 let cover = bytes.and_then(|bytes| Image::load_from_data(&bytes, None).ok()).unwrap_or_default();
-                let [large, middle, small] = [124.0, 64.0, 24.0].map(|size| crate::icon::fit(&cover, size));
+                let large = crate::icon::fit(&cover, 124.0);
                 let record = crate::icon::record(&cover);
-                let hue = crate::icon::tone(&middle).hue().unwrap_or(-1.0);
+                let hue = crate::icon::tone(&large).hue().unwrap_or(-1.0);
                 self.each(|data| {
                     data.set_media_cover(large.clone());
-                    data.set_media_cover_middle(middle.clone());
-                    data.set_media_cover_small(small.clone());
                     data.set_media_record(record.clone());
                     data.set_media_hue(hue);
                 });

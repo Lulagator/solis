@@ -1,4 +1,4 @@
-import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath } from "theme.slint";
+import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath, Photo } from "theme.slint";
 import { Data, Flash, AppItem, Tile, Hour, Equalizer } from "data.slint";
 import { SkyIcon } from "sky.slint";
 import { SunnyFace } from "festive.slint";
@@ -142,11 +142,9 @@ component TileWidget inherits Cell {
 
 component AppFace inherits Rectangle {
     in property <AppItem> app;
-    // Simgenin boyu, 22 ile 30 arası. Büyük hallerin her biri hazır durur:
-    // çizici resmi kendisi büyütürse kenarlar tırtıklanır.
+    // Simgenin boyu, 22 ile 30 arası.
     in property <float> size: 22;
-    property <int> step: app.grown.width == 0 ? 0 : clamp(round(root.size) - 22, 0, 8);
-    property <length> side: (22 + root.step) * 1px;
+    property <length> side: clamp(round(root.size), 22, 30) * 1px;
     if app.folder: Rectangle {
         width: min(30px, root.width, root.height);
         height: self.width;
@@ -155,15 +153,7 @@ component AppFace inherits Rectangle {
         border-width: 1px;
         border-color: Theme.line;
     }
-    if app.icon.width > 0: Image {
-        width: root.side;
-        height: root.side;
-        source: root.step == 0 ? app.icon : app.grown;
-        source-clip-y: root.step == 0 ? 0 : (root.step - 1) * app.grown.width;
-        // Şerit asıl ekranın ölçeğinde hazırlanır; bu bar başka ölçekte olabilir.
-        source-clip-width: root.step == 0 ? app.icon.width : round(app.grown.width * (22 + root.step) / 30);
-        source-clip-height: root.step == 0 ? app.icon.height : round(app.grown.width * (22 + root.step) / 30);
-    }
+    if app.icon.width > 0: Photo { width: root.side; height: root.side; source: app.icon; }
     if app.icon.width == 0: Icon { text: app.folder ? "\u{E8B7}" : "\u{E737}"; font-size: app.folder ? 14px : 16px; color: app.folder ? Theme.muted : Theme.text; }
 }
 
@@ -175,7 +165,7 @@ component OwnIcon inherits Rectangle {
     width: 26px;
     height: 26px;
     AppFace {
-        app: { icon: tile.icon, grown: tile.grown };
+        app: { icon: tile.icon };
         size: root.down ? 22 : root.up ? 28 : 24;
         animate size { duration: 200ms; easing: Motion.bounce; }
     }
@@ -434,8 +424,8 @@ component MusicWidget inherits Cell {
             border-radius: 6px;
             clip: true;
             background: Theme.pill;
-            if Data.media-cover-small.width > 0: Image { width: 100%; height: 100%; source: Data.media-cover-small; image-fit: cover; }
-            if Data.media-cover-small.width == 0: Icon { text: "\u{E8D6}"; font-size: 12px; }
+            if Data.media-cover.width > 0: Photo { width: 100%; height: 100%; source: Data.media-cover; }
+            if Data.media-cover.width == 0: Icon { text: "\u{E8D6}"; font-size: 12px; }
         }
     }
     if Data.media-active && !root.bare: Label { text: Data.media-title; max-width: root.tight ? 1000px : 150px; overflow: elide; }
@@ -908,7 +898,7 @@ component FlashView inherits Rectangle {
             Rectangle {
                 width: 24px;
                 height: 24px;
-                if flash.icon.width > 0: Image { width: 24px; height: 24px; source: flash.icon; image-fit: contain; }
+                if flash.icon.width > 0: Photo { width: 24px; height: 24px; source: flash.icon; }
                 if flash.icon.width == 0: Badge { glyph: flash.glyph; tint: Theme.tint(flash.hue); size: 24px; }
             }
         }
@@ -1391,8 +1381,8 @@ component UprightWidget inherits VerticalLayout {
                     border-radius: 9px;
                     clip: true;
                     background: Theme.pill;
-                    if Data.media-active && Data.media-cover-middle.width > 0: Image { width: 100%; height: 100%; source: Data.media-cover-middle; image-fit: cover; }
-                    if !Data.media-active || Data.media-cover-middle.width == 0: Icon { text: "\u{E8D6}"; font-size: 14px; color: cell.tint; }
+                    if Data.media-active && Data.media-cover.width > 0: Photo { width: 100%; height: 100%; source: Data.media-cover; }
+                    if !Data.media-active || Data.media-cover.width == 0: Icon { text: "\u{E8D6}"; font-size: 14px; color: cell.tint; }
                 }
                 if root.style == WidgetStyle.agenda: Rectangle {
                     width: 32px;
