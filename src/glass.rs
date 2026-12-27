@@ -293,7 +293,8 @@ impl Slab {
     /// Duvar kağıdına bakar. Yavaş olabilir, arayüz iş parçacığında çağrılmaz.
     pub fn paint(&self) -> Option<SharedPixelBuffer<Rgb8Pixel>> {
         let area = self.area();
-        (area.right > area.left && area.bottom > area.top).then(|| crate::appearance::behind(area)).flatten().map(|pixels| self.bend(&pixels))
+        let whole = |r: Rect| r.right > r.left && r.bottom > r.top;
+        (whole(area) && whole(self.bar)).then(|| crate::appearance::behind(area)).flatten().map(|pixels| self.bend(&pixels))
     }
 
     /// `pixels`: `area` kadar duvar kağıdı; mavi, yeşil, kırmızı sırasıyla.

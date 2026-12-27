@@ -1,6 +1,7 @@
 //! Hoparlör ve mikrofon seviyesi. Değişiklikleri Windows haber verir.
 
 use std::cell::RefCell;
+use std::time::{Duration, Instant};
 
 use windows::Win32::Foundation::PROPERTYKEY;
 use windows::Win32::Media::Audio::Endpoints::*;
@@ -40,7 +41,8 @@ pub struct Audio {
     speaker: RefCell<Option<Endpoint>>,
     microphone: RefCell<Option<Endpoint>>,
     /// Varsayılan mikrofon bir programın sanal aygıtıysa onu besleyen gerçek mikrofonlar.
-    sources: RefCell<Vec<IAudioEndpointVolume>>,
+    /// Ne zaman arandığı ve bulunanlar.
+    sources: RefCell<Option<(Instant, Vec<IAudioEndpointVolume>)>>,
     on_level: fn(),
 }
 
@@ -107,11 +109,13 @@ impl Audio {
             v.SetMasterVolumeLevelScalar(volume, std::ptr::null())
         });
         if device == Device::Microphone {
-            // Program mikrofonu sonradan açmış olabilir; bulunana kadar her ayarda bakılır.
-            if self.sources.borrow().is_empty() {
-                self.sources.replace(self.sources().unwrap_or_default());
+            // Program mikrofonu sonradan açmış olabilir: boşsa yine bakılır, ama
+            // sürgü kayarken her adımda değil.
+            let known = |(at, found): &(Instant, Vec<_>)| !found.is_empty() || at.elapsed() < Duration::from_secs(3);
+            if !self.sources.borrow().as_ref().is_some_and(known) {
+                self.sources.replace(Some((Instant::now(), self.sources().unwrap_or_default())));
             }
-            for source in self.sources.borrow().iter() {
+            for source in self.sources.borrow().iter().flat_map(|(_, found)| found) {
                 let _ = unsafe { source.SetMasterVolumeLevelScalar(volume, std::ptr::null()) };
             }
         }

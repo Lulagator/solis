@@ -516,7 +516,6 @@ impl Apps {
         crate::with_app(|app| {
             let used = std::array::from_fn(|i| self.pins.borrow().iter().any(|p| p.side == i + 1));
             app.board.drop_empty_sides(used);
-            app.board.refresh();
         });
     }
 

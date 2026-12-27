@@ -89,9 +89,10 @@ component PinTile inherits Rectangle {
         }
         pointer-event(event) => {
             if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.was = false; }
-            if (root.dragging && event.kind != PointerEventKind.move && event.kind != PointerEventKind.down) {
+            if (root.dragging && (event.kind == PointerEventKind.cancel || (event.kind == PointerEventKind.up && event.button == PointerEventButton.left))) {
                 root.dragging = false;
-                root.dropped(self.mouse-x - self.pressed-x, self.mouse-y - self.pressed-y);
+                // Yarıda kesilen sürükleme yerine döner.
+                root.dropped(event.kind == PointerEventKind.cancel ? 0px : self.mouse-x - self.pressed-x, event.kind == PointerEventKind.cancel ? 0px : self.mouse-y - self.pressed-y);
             }
             if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.menu(); }
         }
@@ -196,6 +197,10 @@ export component Search inherits Window {
                     : floor(root.selected / root.across) < floor((root.pins - 1) / root.across) ? root.pins - 1
                     : min(root.pins + mod(root.selected, root.across), root.total - 1);
             }
+        } else if (root.selected < root.base && floor((root.selected - root.pins) / root.across) + by >= 0
+            && floor((root.selected - root.pins) / root.across) + by <= floor((root.tops - 1) / root.across)) {
+            // Kendi bölümünün öteki satırı.
+            root.selected = min(root.selected + by * root.across, root.base - 1);
         } else if (root.selected < root.base) {
             root.selected = by < 0 ? (root.pins > 0 ? min(root.pins - 1, floor((root.pins - 1) / root.across) * root.across + mod(root.selected - root.pins, root.across)) : root.selected)
                 : min(root.total - 1, root.base + floor(mod(root.selected - root.pins, root.across) * root.columns / root.across));

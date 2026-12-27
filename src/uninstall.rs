@@ -86,12 +86,12 @@ fn entries() -> Vec<Entry> {
 /// aynı olmalı, ad bir sürümle sürmeli ya da kayıt programın dosyasını göstermeli.
 fn find(entries: &[Entry], name: &str, program: &str) -> Option<Entry> {
     let (name, program) = (fold(name.trim()), program.to_lowercase());
-    let versioned = |entry: &Entry| fold(&entry.name).strip_prefix(&name).is_some_and(|rest| rest.starts_with([' ', '(']) && rest.trim_start_matches([' ', '(', 'v']).starts_with(|c: char| c.is_ascii_digit()));
+    let versioned = |entry: &Entry| fold(&entry.name).strip_prefix(&name).is_some_and(|rest| is_version(rest));
     let icon = |entry: &Entry| entry.icon.trim_matches('"').rsplit_once(',').map_or(entry.icon.as_str(), |(path, _)| path).trim_matches('"').to_lowercase();
     // "C:\Program Files" gibi ortak bir klasör kimseyi göstermez.
     let inside = |entry: &Entry| {
         let folder = entry.folder.trim_matches('"').trim_end_matches('\\').to_lowercase();
-        folder.matches('\\').count() >= 2 && program.strip_prefix(&folder).is_some_and(|rest| rest.starts_with('\\'))
+        folder.matches('\\').count() >= 2 && program.strip_prefix(&folder).is_some_and(|rest| rest.starts_with('\\') && rest.matches('\\').count() <= 2)
     };
     let only = |fits: &dyn Fn(&Entry) -> bool| {
         let mut all = entries.iter().filter(|e| fits(e));
@@ -104,13 +104,23 @@ fn find(entries: &[Entry], name: &str, program: &str) -> Option<Entry> {
     only(&|e| fold(e.name.trim()) == name).or_else(|| only(&|e| program.ends_with(".exe") && icon(e) == program)).or_else(|| only(&inside)).or_else(|| only(&versioned))
 }
 
+/// Adın sonunda kalan, `5.1 (64-bit)` ya da `v3` gibi bir sürüm mü? Tek başına bir
+/// sayı serinin başka bir ürünü olabilir.
+fn is_version(rest: &str) -> bool {
+    let marked = rest.trim_start_matches([' ', '(', 'v']);
+    let number = marked.trim_start_matches(|c: char| c.is_ascii_digit());
+    rest.starts_with([' ', '(']) && number.len() < marked.len() && (number.starts_with('.') || marked.len() + 1 < rest.len())
+}
+
 /// Kaldırma komutunun programı ve ona verilenler. Yolu tırnaksız yazanlar da var.
 fn split(command: &str) -> Option<(String, String)> {
     let command = command.trim();
     let (file, rest) = match command.strip_prefix('"') {
         Some(inside) => inside.split_once('"')?,
         None => {
-            let end = command.to_ascii_lowercase().find(".exe").map(|at| at + 4)?;
+            // Adında `.exe` geçen klasörde kesilmesin.
+            let ends = |at: &usize| command[*at..].chars().next().is_none_or(char::is_whitespace);
+            let end = command.to_ascii_lowercase().match_indices(".exe").map(|(at, _)| at + 4).find(ends)?;
             command.split_at(end)
         }
     };
@@ -145,6 +155,8 @@ mod tests {
             entry("Oyun", "C:\\Oyunlar\\Oyun\\", "", "o1"),
             entry("Oyun Deluxe", "C:\\Oyunlar\\Deluxe", "", "o2"),
             entry("Ortak", "C:\\Program Files", "", "x"),
+            entry("Mağaza", "C:\\Oyunlar\\Mağaza", "", "m"),
+            entry("Yarış 2 (64-bit)", "", "", "y"),
             entry("İkiz", "", "", "i1"),
             entry("İkiz", "", "", "i2"),
         ];
@@ -155,6 +167,9 @@ mod tests {
         assert_eq!(command("Oyun", ""), Some("o1".into()));
         assert_eq!(command("Başlatıcı", "C:\\Oyunlar\\Deluxe\\bin\\a.exe"), Some("o2".into()));
         assert_eq!(command("Başka", "C:\\Program Files\\Başka\\b.exe"), None);
+        // Mağazanın indirdiği oyun mağazanın kendisi, birinci oyun da ikincisi değildir.
+        assert_eq!(command("Kayıtsız oyun", "C:\\Oyunlar\\Mağaza\\ortak\\oyun\\oyun.exe"), None);
+        assert_eq!(command("Yarış", ""), None);
         assert_eq!(command("Paint", ""), None);
         assert_eq!(command("İkiz", ""), None);
         assert_eq!(command("", ""), None);
@@ -166,6 +181,7 @@ mod tests {
         assert_eq!(split("\"C:\\A B\\unins000.exe\" /x"), pair("C:\\A B\\unins000.exe", "/x"));
         assert_eq!(split("C:\\Program Files\\A\\Uninstall.EXE -y"), pair("C:\\Program Files\\A\\Uninstall.EXE", "-y"));
         assert_eq!(split("MsiExec.exe /I{12}"), pair("MsiExec.exe", "/X{12}"));
+        assert_eq!(split("C:\\A.exe.d\\kaldir.exe /s"), pair("C:\\A.exe.d\\kaldir.exe", "/s"));
         assert_eq!(split("rundll32 a.dll"), None);
     }
 

@@ -243,7 +243,7 @@ fn alike(one: &Pixels, other: &Pixels) -> bool {
         sum += cell.iter().sum::<u32>();
         far += (cell.into_iter().max() > Some(100)) as u32;
     }
-    sum / (12 * 12 * 4) < 22 && far < 6
+    sum / (12 * 12 * 4) < 22 && far < 4
 }
 
 fn alpha(on_black: [u8; 3], on_white: [u8; 3]) -> u8 {
@@ -278,7 +278,7 @@ unsafe fn draw_on(icon: HICON, size: i32, background: u8) -> Option<Vec<u8>> {
 pub fn sized(image: Image, width: i32, height: i32) -> Image {
     let (Ok(width @ 1..), Ok(height @ 1..)) = (u32::try_from(width), u32::try_from(height)) else { return image };
     match image.to_rgba8_premultiplied() {
-        Some(pixels) if pixels.width() > 0 && (pixels.width(), pixels.height()) != (width, height) => Image::from_rgba8_premultiplied(resize(&pixels, width, height)),
+        Some(pixels) if pixels.width().min(pixels.height()) > 0 && (pixels.width(), pixels.height()) != (width, height) => Image::from_rgba8_premultiplied(resize(&pixels, width, height)),
         _ => image,
     }
 }

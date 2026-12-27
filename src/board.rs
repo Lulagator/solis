@@ -729,11 +729,13 @@ impl Board {
         Some(turned(&ui, (x as f32 / scale, y as f32 / scale)))
     }
 
-    /// İçi boşalan yan gruplar bardan kalkar.
-    pub fn drop_empty_sides(&self, used: [bool; 3]) {
+    /// Uygulamalar değişti: içi boşalan yan gruplar bardan kalkar, bar yeniden dizilir.
+    pub fn drop_empty_sides(&self, used: [bool; Kind::SIDES.len()]) {
         let empty = |kind: &Kind| kind.side() > 0 && !used[kind.side() - 1];
         if Kind::SIDES.iter().any(|kind| empty(kind) && self.shows(*kind)) {
             self.change(|layout| Kind::SIDES.iter().filter(|k| empty(k)).for_each(|k| layout.remove(*k)));
+        } else {
+            self.refresh();
         }
     }
 
