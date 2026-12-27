@@ -79,7 +79,7 @@ export global Theme {
     }
     // Sakin zemin; bildirim gibi küçük pencereler için.
     public pure function calm(hue: float) -> brush {
-        root.glass ? root.pane(hue) : !root.colorful ? root.panel
+        root.glass ? root.pane(hue) : hue >= 1000 ? root.surface(hue) : !root.colorful ? root.panel
             : root.light ? @linear-gradient(165deg, oklch(0.955, 0.022, hue) 0%, oklch(0.982, 0.01, hue) 100%)
             : @linear-gradient(165deg, oklch(0.245, 0.026, hue) 0%, oklch(0.18, 0.018, hue) 100%)
     }
@@ -407,6 +407,43 @@ export component Lift inherits Rectangle {
     }
 }
 
+// Müziğin sağ ve sol tuşu: basınca simge gittiği yöne atlar, ardında solan bir
+// izi kalır, sonra yaylanarak yerine döner. Oynat tuşu yerinde nabız atar.
+export component Hop inherits Rectangle {
+    in property <string> glyph;
+    in property <length> size: 12px;
+    in property <color> tint: Theme.text;
+    property <int> way: root.glyph == "\u{E893}" || root.glyph == "\u{E7A6}" ? 1 : root.glyph == "\u{E892}" || root.glyph == "\u{E7A7}" ? -1 : 0;
+    property <bool> kicked;
+    property <float> push;
+    property <float> trail: 1;
+    animate push { duration: root.kicked ? 0ms : 460ms; easing: Motion.bounce; }
+    animate trail { duration: root.kicked ? 0ms : 380ms; easing: ease-out; }
+    public function go() {
+        root.kicked = true;
+        root.push = 1;
+        root.trail = 0;
+        settle.running = true;
+    }
+    settle := Timer {
+        interval: 30ms;
+        running: false;
+        triggered => { self.running = false; root.kicked = false; root.push = 0; root.trail = 1; }
+    }
+    if root.way != 0 && root.trail < 1: Icon {
+        x: (parent.width - self.width) / 2 + root.way * (4px + root.trail * root.size * 0.9);
+        text: root.glyph;
+        font-size: root.size;
+        color: root.tint.with-alpha(0.55 * (1 - root.trail));
+    }
+    Icon {
+        x: (parent.width - self.width) / 2 + root.way * root.push * root.size * 0.42;
+        text: root.glyph;
+        font-size: root.way == 0 ? root.size * (1 + root.push * 0.35) : root.size;
+        color: root.tint;
+    }
+}
+
 // Yalnızca simgeden oluşan yuvarlak düğme.
 // Yalnızca simgesi olan düğmelerin ekran okuyucuya söylenen adı.
 export global Spoken {
@@ -457,12 +494,22 @@ export component IconButton inherits Rectangle {
     background: root.filled ? (touch.has-hover ? root.accent.brighter(10%) : root.accent)
         : touch.pressed ? Theme.pill : touch.has-hover ? Theme.hover : transparent;
     animate background { duration: 120ms; }
-    Icon {
+    // Müzik tuşları basınca gittiği yönü belli eder.
+    property <bool> plays: root.glyph == "\u{E892}" || root.glyph == "\u{E893}" || root.glyph == "\u{E768}" || root.glyph == "\u{E769}";
+    hop := Hop {
+        visible: root.plays;
+        glyph: root.glyph;
+        size: root.glyph-size;
+        tint: root.filled ? root.on-accent : root.tint;
+    }
+    if !root.plays: Icon {
         text: root.glyph;
         font-size: touch.pressed ? root.glyph-size - 2px : root.glyph-size;
         animate font-size { duration: 240ms; easing: Motion.bounce; }
         color: root.filled ? root.on-accent : root.tint;
     }
+    changed pressed => { if (root.pressed && root.plays) { hop.go(); } }
+    property <bool> pressed: touch.pressed;
     touch := TouchArea { enabled: root.enabled; }
 }
 

@@ -24,12 +24,13 @@ pub struct Live {
 }
 
 impl Live {
-    fn has_room(app: &App) -> bool {
+    pub fn has_room(app: &App) -> bool {
         let bar = app.here();
         app.board.shows(Kind::Island)
             && !bar.config().edge.is_upright()
             && !(bar.is_hidden() || bar.is_tucked() || bar.editing.get())
             && !app.island.countdown().is_some_and(|(.., over)| over)
+            && !app.island.is_alarming()
     }
 
     fn put(&self, app: &App, flash: Flash, stay: Duration) {

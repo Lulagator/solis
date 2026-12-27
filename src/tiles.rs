@@ -496,10 +496,11 @@ impl Tiles {
         if running {
             app.quick.refresh(app);
         }
+        app.island.show_counter(app);
         let asleep = app.is_asleep();
         let every_second = self.shows(app, &[Kind::Seconds]) || (clock_ticks(app) && self.shows(app, &[Kind::Clock])) || face;
         let ticking = (every_second
-            || ((self.shows(app, &[Kind::Stopwatch]) || cards.contains(&Card::Stopwatch)) && watch.since.is_some()))
+            || ((self.shows(app, &[Kind::Stopwatch]) || cards.contains(&Card::Stopwatch) || self.shows(app, &[Kind::Island])) && watch.since.is_some()))
             && !asleep;
         // Pomodoro kimse bakmıyorken de bitince haber vermeli, ama arada uyandırmaz.
         if ticking || running {
@@ -749,7 +750,9 @@ impl Tiles {
         // Bilgisayar o saatte kapalıysa saatler sonra çalmasın.
         if now - at <= 30 {
             let time = hm(self.saved.borrow().alarm);
-            app.island.ring();
+            if app.island.alarm(app, &time) {
+                return;
+            }
             app.notice.show(app, crate::notice::News {
                 glyph: "\u{EA8F}",
                 name: time,
@@ -842,12 +845,29 @@ impl Tiles {
 
     pub fn toggle_alarm(&self, app: &App) {
         // Çalarken basan kurmak değil susturmak ister.
+        if app.island.is_alarming() {
+            return app.island.stop_alarm();
+        }
         if app.notice.is_staying() {
             app.island.stop_ringing();
             return app.notice.close();
         }
         let now = local_minutes();
         self.change_saved(|s| s.alarm_at = if s.alarm_at.is_some() { None } else { Some(next_alarm(now, s.alarm)) });
+    }
+
+    /// Kurulu alarmın saati, yoksa boş.
+    pub fn alarm_text(&self) -> String {
+        self.saved.borrow().alarm_at.map(|at| hm(at.rem_euclid(DAY) as u32)).unwrap_or_default()
+    }
+
+    pub fn snooze(&self) {
+        self.change_saved(|s| s.alarm_at = Some(local_minutes() + 5));
+    }
+
+    /// Durdurulmuş ama sıfırlanmamış kronometre.
+    pub fn stopwatch_waits(&self) -> bool {
+        !self.stopwatch.get().before.is_zero()
     }
 
     /// Saat değişince kurulu alarm da yeni saate geçer.
@@ -1055,6 +1075,8 @@ impl Tiles {
         let day = Date::today();
         let done = saved.habits.iter().filter(|h| h.done(day)).count();
         self.set(Kind::Habit, ring(done as f32 / saved.habits.len().max(1) as f32, if saved.habits.is_empty() { tr("Alışkanlık ekle").into() } else { format!("{done}/{}", saved.habits.len()) }));
+        drop(saved);
+        with_app(|app| app.island.show_counter(app));
     }
 
     pub fn change_saved(&self, change: impl FnOnce(&mut Saved)) {
@@ -1284,7 +1306,7 @@ impl Tiles {
     fn clicked(&self, app: &App, kind: Kind) {
         app.hide_tooltip();
         match kind {
-            Kind::Start | Kind::SearchBox => app.search.toggle(app),
+            Kind::Start | Kind::SearchBox => app.search.toggle(app, kind == Kind::Start),
             Kind::Tray => self.toggle_tray(app),
             Kind::QuickPanel | Kind::Brightness => app.quick.toggle(app, self.center.get()),
             Kind::Edit => app.set_editing(!app.bar.editing.get()),
@@ -1402,6 +1424,7 @@ impl Tiles {
             let card = if WEATHER.contains(&kind) && !app.island.has_place() { Card::Hourly } else { card };
             cards::prepare(app, kind);
             let center = app.board.center_of(kind).unwrap_or_else(|| self.center.get());
+            app.board.tint_card(card, Some(kind));
             app.island.toggle_card(app, card, center);
         }
     }

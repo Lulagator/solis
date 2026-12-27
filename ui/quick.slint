@@ -239,15 +239,15 @@ export component Quick inherits Window {
     property <int> levels: (root.volume-present ? 1 : 0) + (root.microphone-present ? 1 : 0) + (root.brightness-present ? 1 : 0);
     property <length> levels-height: root.levels > 0 && !root.editing ? 8px + root.levels * 40px : 0px;
     // Sığmayan sıralar kaydırılır.
-    property <int> lines: max(1, min(min(root.editing ? 8 : 5, ceil(root.tiles.length / 2)), floor((root.space-height - 80px - root.levels-height) / 64px)));
+    property <int> lines: max(1, min(min(root.editing ? 8 : 5, ceil(root.tiles.length / 2)), floor((root.space-height - 108px - root.levels-height) / 64px)));
     property <length> tiles-height: root.lines * 64px - 8px;
     // Sayfa içeriği kadar uzar; parola istenirken en uzun haline gelir.
     property <length> page-height: root.asking ? 440px
         : 74px + (root.page-status != "" ? 42px : 0px) + root.rows.length * 50px + (root.page-action != "" ? 42px : 0px)
             + (root.page-mixes ? 42px + max(34px, root.mixer.length * 60px) : 0px);
-    property <length> natural: root.page != "" ? clamp(root.page-height, 176px, 464px) : root.body + 88px;
+    property <length> natural: root.page != "" ? clamp(root.page-height, 176px, 464px) : root.body + 112px;
     // Tuş sayfası kendi içeriği kadar yer tutar.
-    property <length> body: root.side == 1 && !root.editing ? min(max(3, ceil(root.keys.length / 7)) * 46px, root.space-height - 88px) : root.tiles-height + root.levels-height;
+    property <length> body: root.side == 1 && !root.editing ? min(max(3, ceil(root.keys.length / 5)) * 72px, root.space-height - 112px) : root.tiles-height + root.levels-height;
     property <length> full-height: min(root.natural, root.space-height);
     public function report-shape() {
         root.shaped(root.at-top ? 0px : root.height - root.full-height, root.full-height);
@@ -307,6 +307,36 @@ export component Quick inherits Window {
                 padding-bottom: 10px;
                 spacing: 8px;
                 alignment: start;
+
+                // İki sayfa, adlarıyla; seçili olanın zemini kayarak yer değiştirir.
+                Rectangle {
+                    height: 36px;
+                    border-radius: 18px;
+                    background: Theme.pill;
+                    Bezel { thin: true; corner: parent.border-radius; }
+                    Rectangle {
+                        x: 3px + strip.at * (parent.width / 2 - 3px);
+                        width: parent.width / 2 - 3px;
+                        height: 30px;
+                        border-radius: 15px;
+                        background: Theme.accent;
+                    }
+                    for name[i] in [@tr("Hızlı ayarlar"), @tr("Tuşlar")]: leaf := TouchArea {
+                        x: i * parent.width / 2;
+                        width: parent.width / 2;
+                        accessible-role: tab;
+                        accessible-label: name;
+                        accessible-action-default => { root.side = i; }
+                        clicked => { root.side = i; }
+                        HorizontalLayout {
+                            alignment: center;
+                            spacing: 7px;
+                            property <color> ink: root.side == i ? Theme.on-accent : leaf.has-hover ? Theme.text : Theme.muted;
+                            Icon { text: i == 0 ? "\u{E9E9}" : "\u{F0E2}"; font-size: 14px; color: parent.ink; }
+                            Text { text: name; color: parent.ink; font-size: 12px; font-weight: 600; vertical-alignment: center; }
+                        }
+                    }
+                }
 
                 strip := Rectangle {
                     height: root.body;
@@ -376,27 +406,42 @@ export component Quick inherits Window {
                         swiped => { if (self.current-position.x - self.pressed-position.x > 40px) { root.side = 0; } }
                         if root.keys.length == 0: Text { text: @tr("Kaleme bas, istediğin tuşları seç."); color: Theme.muted; font-size: 12px; }
                         board := Flickable {
-                            property <length> cell: self.width / 7;
+                            property <length> cell: self.width / 5;
                             interactive: false;
-                            content-height: max(self.height, ceil(root.keys.length / 7) * 46px);
+                            content-height: max(self.height, ceil(root.keys.length / 5) * 72px);
                             for key[i] in root.keys: Rectangle {
                                 accessible-role: button;
                                 accessible-label: key.name;
                                 accessible-action-default => { root.key-clicked(i); }
-                                x: mod(i, 7) * board.cell + (board.cell - self.width) / 2;
-                                y: floor(i / 7) * 46px + 2px;
-                                width: 42px;
-                                height: 42px;
+                                x: mod(i, 5) * board.cell + 1px;
+                                y: floor(i / 5) * 72px + 1px;
+                                width: board.cell - 2px;
+                                height: 70px;
                                 border-radius: 14px;
                                 background: push.pressed ? Theme.tint(key.hue).with-alpha(26%) : push.has-hover ? Theme.tint(key.hue).with-alpha(15%) : root.editing && key.chosen ? Theme.pill : transparent;
                                 opacity: root.editing && !key.chosen ? 0.4 : 1;
                                 animate background { duration: 120ms; }
-                                if key.icon.width > 0: Image { width: 24px; height: 24px; source: key.icon; image-fit: contain; opacity: push.pressed ? 0.8 : 1; }
+                                if key.icon.width > 0: Image { y: 10px; width: 24px; height: 24px; source: key.icon; image-fit: contain; opacity: push.pressed ? 0.8 : 1; }
                                 if key.icon.width == 0: Icon {
+                                    y: 8px;
+                                    height: 28px;
                                     text: key.glyph;
                                     font-size: push.pressed ? 17px : push.has-hover ? 21px : 19px;
                                     color: Theme.tint(key.hue);
                                     animate font-size { duration: 220ms; easing: Motion.bounce; }
+                                }
+                                Text {
+                                    x: 2px;
+                                    y: 39px;
+                                    width: parent.width - 4px;
+                                    height: 28px;
+                                    text: key.name;
+                                    color: push.has-hover ? Theme.text : Theme.muted;
+                                    font-size: 10px;
+                                    horizontal-alignment: center;
+                                    vertical-alignment: top;
+                                    wrap: word-wrap;
+                                    overflow: elide;
                                 }
                                 push := TouchArea {
                                     changed has-hover => {
@@ -407,25 +452,6 @@ export component Quick inherits Window {
                             }
                         }
                         Trail { x: parent.width - 3px; view: board.height; full: board.content-height; at: board.content-y; }
-                    }
-                }
-
-                // Hangi sayfadayız; tıklayınca ötekine geçer.
-                HorizontalLayout {
-                    height: 12px;
-                    alignment: center;
-                    for which in [0, 1]: dot := TouchArea {
-                        width: 26px;
-                        accessible-role: button;
-                        accessible-label: which == 0 ? @tr("Hızlı ayarlar") : @tr("Tuşlar");
-                        clicked => { root.side = which; }
-                        Rectangle {
-                            width: root.side == which ? 18px : 6px;
-                            height: 6px;
-                            border-radius: 3px;
-                            background: root.side == which ? Theme.accent : dot.has-hover ? Theme.muted : Theme.track;
-                            animate width { duration: 240ms; easing: Motion.soft; }
-                        }
                     }
                 }
 

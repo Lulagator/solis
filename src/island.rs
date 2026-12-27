@@ -53,6 +53,10 @@ pub struct Island {
     media: Media,
     playing: RefCell<Option<(Playing, Instant)>>,
     countdown: Cell<Option<Countdown>>,
+    /// Bitişi haber verildi.
+    told: Cell<bool>,
+    /// Çalan alarmın saati; kapatılana kadar adada durur.
+    alarm: RefCell<Option<String>>,
     todos: RefCell<Todos>,
     /// Takvimde görünen ay ve seçili gün.
     month: Cell<Date>,
@@ -111,7 +115,28 @@ pub fn connect_media(data: &Data) {
     data.on_media_volume_scrolled(|by| {
         with_app(|app| app.mixer.nudge_music(app, by as f32 * 0.02));
     });
-    data.on_timer_cancel(|| call(|i, _| i.cancel_timer()));
+    data.on_timer_toggle(|| {
+        with_app(|app| match app.island.counting(app).map(|c| c.kind) {
+            Some(1) => app.tiles.toggle_stopwatch(app),
+            Some(2) => app.tiles.toggle_pomodoro(app),
+            Some(0) => app.tiles.toggle_timer(app),
+            _ => {}
+        });
+    });
+    data.on_timer_cancel(|| {
+        with_app(|app| match app.island.counting(app).map(|c| c.kind) {
+            Some(1) => app.tiles.reset_stopwatch(app),
+            Some(2) => app.tiles.reset_pomodoro(app),
+            Some(3) => app.island.stop_alarm(),
+            _ => app.island.cancel_timer(),
+        });
+    });
+    data.on_timer_snooze(|| {
+        with_app(|app| {
+            app.island.stop_alarm();
+            app.tiles.snooze();
+        });
+    });
 }
 
 pub fn connect_hover(data: &Data) {
@@ -128,6 +153,16 @@ pub fn connect_hover(data: &Data) {
             i.clicked(app);
         })
     });
+}
+
+/// Adada görünen sayaç.
+#[derive(Default)]
+struct Counting {
+    kind: i32,
+    running: bool,
+    over: bool,
+    text: String,
+    progress: f32,
 }
 
 impl Island {
@@ -158,6 +193,8 @@ impl Island {
             media,
             playing: RefCell::default(),
             countdown: Cell::default(),
+            told: Cell::default(),
+            alarm: RefCell::default(),
             todos: RefCell::new(Todos::load(dir.join("todos.toml"))),
             month: Cell::new(today),
             day: Cell::default(),
@@ -410,11 +447,13 @@ impl Island {
         if self.panel.get_open() && self.panel.get_solo() == card as i32 {
             return;
         }
+        app.board.tint_card(card, Some(kind));
         self.toggle_card(app, card, center);
     }
 
     /// Açık kartın yerine başkasını gösterir.
     pub fn switch_card(&self, app: &App, card: Card) {
+        app.board.tint_card(card, None);
         self.panel.set_solo(card as i32);
         self.panel.invoke_report_shape();
         self.cards_opened(app);
@@ -686,12 +725,6 @@ impl Island {
         let now = Instant::now();
         let countdown = self.countdown.get();
         let over = countdown.is_some_and(|c| c.is_over(now));
-        self.each(|data| {
-            data.set_timer_active(countdown.is_some());
-            data.set_timer_running(countdown.is_some_and(|c| c.is_running()));
-            data.set_timer_text(countdown.map(|c| c.text(now)).unwrap_or_default().into());
-            data.set_timer_progress(countdown.map_or(0.0, |c| c.progress(now)));
-        });
         match countdown {
             Some(countdown) if countdown.is_running() && !over => {
                 self.countdown_timer.start(TimerMode::SingleShot, countdown.next_tick(now), || {
@@ -700,11 +733,71 @@ impl Island {
             }
             _ => self.countdown_timer.stop(),
         }
-        with_app(|app| app.tiles.timer_changed(app));
-        if over && !Data::get(&self.panel).get_timer_over() {
-            self.each(|data| data.set_timer_over(true));
+        with_app(|app| {
+            app.tiles.timer_changed(app);
+            self.show_counter(app);
+        });
+        if self.told.replace(over) != over && over {
             self.ring();
         }
+    }
+
+    /// En çok dikkat isteyen sayaç: çalan alarm, biten ya da süren zamanlayıcı,
+    /// çalışan kronometre ve pomodoro, en son duraklatılmış kronometre.
+    fn counting(&self, app: &App) -> Option<Counting> {
+        if let Some(time) = self.alarm.borrow().clone() {
+            return Some(Counting { kind: 3, over: true, text: time, ..Default::default() });
+        }
+        if let Some((progress, text, over)) = self.countdown() {
+            return Some(Counting { kind: 0, running: self.countdown_runs(), over, text, progress });
+        }
+        let (text, running) = app.tiles.stopwatch_state();
+        let stopwatch = || Counting { kind: 1, running, text: text.clone(), ..Default::default() };
+        let (progress, left, works, _) = app.tiles.pomodoro_state();
+        if running {
+            Some(stopwatch())
+        } else if works {
+            Some(Counting { kind: 2, running: true, text: left, progress, ..Default::default() })
+        } else {
+            app.tiles.stopwatch_waits().then(stopwatch)
+        }
+    }
+
+    pub fn show_counter(&self, app: &App) {
+        let shown = self.counting(app);
+        let alarm = app.tiles.alarm_text();
+        self.each(|data| {
+            data.set_timer_active(shown.is_some());
+            data.set_alarm_text(alarm.as_str().into());
+            if let Some(shown) = &shown {
+                data.set_timer_kind(shown.kind);
+                data.set_timer_running(shown.running);
+                data.set_timer_text(shown.text.as_str().into());
+                data.set_timer_progress(shown.progress);
+            }
+            data.set_timer_over(shown.as_ref().is_some_and(|c| c.over));
+        });
+    }
+
+    /// Alarm çaldı. Ada görünüyorsa orada durur ve doğru döner.
+    pub fn alarm(&self, app: &App, time: &str) -> bool {
+        self.ring();
+        if !crate::live::Live::has_room(app) {
+            return false;
+        }
+        self.alarm.replace(Some(time.into()));
+        self.show_counter(app);
+        true
+    }
+
+    pub fn is_alarming(&self) -> bool {
+        self.alarm.borrow().is_some()
+    }
+
+    pub fn stop_alarm(&self) {
+        self.silence();
+        self.alarm.take();
+        with_app(|app| self.show_counter(app));
     }
 
     pub fn ring(&self) {
@@ -731,7 +824,7 @@ impl Island {
 
     pub fn stop_ringing(&self) {
         self.silence();
-        self.each(|data| data.set_timer_over(false));
+        self.told.set(false);
     }
 
     // Takvim ve yapılacaklar

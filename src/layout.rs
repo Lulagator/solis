@@ -257,6 +257,13 @@ impl Layout {
         self.colors.get(&kind).and_then(|color| color.hue()).unwrap_or(kind.info().hue)
     }
 
+    /// Kartın tonu: onu açan widget'a, o renksizse aynı kartı açan bardaki bir
+    /// widget'a seçilen renk; hiçbirine seçilmediyse kartın kendisininki.
+    pub fn card_hue(&self, card: Card, opener: Option<Kind>) -> f32 {
+        let chosen = |kind: Kind| (kind.info().card == Some(card)).then(|| self.colors.get(&kind)?.hue()).flatten();
+        opener.and_then(chosen).or_else(|| Kind::ALL.iter().copied().filter(|k| self.zone(*k).is_some()).find_map(chosen)).unwrap_or(card.info().hue)
+    }
+
     pub fn set_color(&mut self, kind: Kind, color: Accent) {
         match color {
             Accent::Auto => drop(self.colors.remove(&kind)),

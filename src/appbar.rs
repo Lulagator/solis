@@ -3,12 +3,10 @@
 //! Her şey pencereye gelen mesajlarla yürür, yoklama yoktur.
 
 use std::cell::Cell;
-use std::ffi::c_void;
 use std::time::Duration;
 
 use slint::{Timer, TimerMode};
 use windows::Win32::Foundation::{HANDLE, HWND, LPARAM, LRESULT, POINT, RECT, WPARAM};
-use windows::Win32::Graphics::Dwm::*;
 
 use windows::Win32::System::DataExchange::{AddClipboardFormatListener, RemoveClipboardFormatListener};
 use windows::Win32::System::Power::{POWERBROADCAST_SETTING, RegisterPowerSettingNotification};
@@ -149,10 +147,7 @@ impl AppBar {
             }
             // WM_STYLECHANGING bizim bitleri eklediği için aynı değeri yazmak yeterli.
             SetWindowLongPtrW(hwnd, GWL_EXSTYLE, GetWindowLongPtrW(hwnd, GWL_EXSTYLE));
-            let corner = DWMWCP_DONOTROUND.0;
-            let border = DWMWA_COLOR_NONE;
-            let _ = DwmSetWindowAttribute(hwnd, DWMWA_WINDOW_CORNER_PREFERENCE, (&raw const corner).cast::<c_void>(), 4);
-            let _ = DwmSetWindowAttribute(hwnd, DWMWA_BORDER_COLOR, (&raw const border).cast::<c_void>(), 4);
+            crate::popup::no_backdrop(hwnd);
         }
         bar.register();
         bar

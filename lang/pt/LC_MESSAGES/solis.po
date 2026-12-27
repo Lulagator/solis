@@ -3082,3 +3082,18 @@ msgstr "Mostrar notificações na ilha"
 
 msgid "Gelen bildirim adada birkaç saniye görünür"
 msgstr "Uma nova notificação aparece na ilha por alguns segundos"
+
+msgid "Sabitlenenler"
+msgstr "Fixados"
+
+msgid "Tümü"
+msgstr "Todos"
+
+msgid "Başlat'a sabitle"
+msgstr "Fixar no Iniciar"
+
+msgid "Başlat'tan kaldır"
+msgstr "Desafixar do Iniciar"
+
+msgid "5 dk sonra"
+msgstr "Em 5 min"

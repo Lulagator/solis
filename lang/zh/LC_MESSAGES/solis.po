@@ -3082,3 +3082,18 @@ msgstr "在灵动岛显示通知"
 
 msgid "Gelen bildirim adada birkaç saniye görünür"
 msgstr "新通知会在灵动岛显示几秒"
+
+msgid "Sabitlenenler"
+msgstr "已固定"
+
+msgid "Tümü"
+msgstr "全部"
+
+msgid "Başlat'a sabitle"
+msgstr "固定到开始屏幕"
+
+msgid "Başlat'tan kaldır"
+msgstr "从开始屏幕取消固定"
+
+msgid "5 dk sonra"
+msgstr "5 分钟后"

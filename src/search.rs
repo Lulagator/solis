@@ -20,10 +20,10 @@ use crate::lang::tr;
 use crate::catalog::{self, Pixels, Program, SETTINGS};
 use crate::matching::{fold, score};
 use crate::widgets::Kind;
-use crate::{App, Letter, Search, SearchRow as Row, calculator, files, popup, recent, with_app};
+use crate::{App, Letter, Search, SearchRow as Row, calculator, files, menu, popup, recent, with_app};
 
-const WIDTH: f32 = 860.0;
-const HEIGHT: f32 = 600.0;
+const WIDTH: f32 = 760.0;
+const HEIGHT: f32 = 700.0;
 const GAP: f32 = 12.0;
 const FADE: Duration = Duration::from_millis(210);
 /// Yazı durduktan bu kadar sonra dosyalar aranır.
@@ -32,9 +32,22 @@ const SHOWN: usize = 8;
 const FILES: usize = 5;
 /// Simgelerin ekrandaki boyu, `search.slint` ile aynı.
 const ICON: f32 = 34.0;
-/// Boş aramada sol sütun: mozaikteki uygulamalar ve son dosyalar.
-const TOPS: usize = 10;
-const RECENTS: usize = 4;
+/// Çok kullanılanlar: Başlat'ta bir sıra, aramada iki.
+const TOPS: usize = 8;
+const RECENTS: usize = 9;
+/// Kullanıcı daha bir şey sabitlemediyse duracaklar.
+const FIRST_PINS: [&str; 10] = [
+    "Microsoft.Windows.Explorer",
+    "windows.immersivecontrolpanel_cw5n1h2txyewy!microsoft.windows.immersivecontrolpanel",
+    "MSEdge",
+    "Microsoft.WindowsStore_8wekyb3d8bbwe!App",
+    "Microsoft.Windows.Photos_8wekyb3d8bbwe!App",
+    "Microsoft.WindowsNotepad_8wekyb3d8bbwe!App",
+    "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App",
+    "Microsoft.WindowsTerminal_8wekyb3d8bbwe!App",
+    "Microsoft.Paint_8wekyb3d8bbwe!App",
+    "Microsoft.ScreenSketch_8wekyb3d8bbwe!App",
+];
 /// Her aramanın sonunda duran satırlar.
 const ALWAYS: usize = 2;
 
@@ -117,6 +130,11 @@ struct Entry {
     target: Target,
 }
 
+#[derive(serde::Serialize, serde::Deserialize)]
+struct Pins {
+    pins: Vec<String>,
+}
+
 pub struct SearchBox {
     ui: Search,
     hwnd: HWND,
@@ -127,11 +145,12 @@ pub struct SearchBox {
     usage_file: PathBuf,
     /// Windows'un tuttuğu açılış sayıları; bizimkiler birikene kadar sıralamaya yarar.
     habits: HashMap<String, u32>,
-    /// Mozaiğin iki büyük kutusundaki simgelerin iri halleri.
-    large: RefCell<HashMap<String, Image>>,
-    /// Önce sol sütun, sonra liste.
+    /// Başlat'a sabitlenenlerin kimlikleri, sırasıyla.
+    pins: RefCell<Vec<String>>,
+    pins_file: PathBuf,
+    /// Önce ızgaralar, sonra liste.
     entries: RefCell<Vec<Entry>>,
-    /// `entries`in kaçı sol sütunda?
+    /// `entries`in kaçı ızgaralarda?
     base: Cell<usize>,
     aside: Rc<VecModel<Row>>,
     rows: Rc<VecModel<Row>>,
@@ -153,8 +172,16 @@ impl SearchBox {
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);
         popup::on_leave(hwnd, || {
-            with_app(|app| app.search.close(false));
+            with_app(|app| {
+                // Bir uygulamanın sağ tık menüsü açılınca Başlat yerinde kalsın.
+                if !app.menu.is_open() {
+                    app.search.close(false);
+                }
+            });
         });
+        let pins_file = dir.join("start.toml");
+        let pins = fs::read_to_string(&pins_file).ok().and_then(|text| toml::from_str::<Pins>(&text).ok());
+        let pins = pins.map_or_else(|| FIRST_PINS.map(String::from).to_vec(), |p| p.pins);
         let usage_file = dir.join("usage.toml");
         let usage = fs::read_to_string(&usage_file).ok().and_then(|text| toml::from_str(&text).ok()).unwrap_or_default();
         let habits = crate::habits::read();
@@ -166,7 +193,8 @@ impl SearchBox {
             usage: RefCell::new(usage),
             usage_file,
             habits,
-            large: RefCell::default(),
+            pins: RefCell::new(pins),
+            pins_file,
             entries: RefCell::default(),
             base: Cell::default(),
             aside: Rc::default(),
@@ -193,6 +221,25 @@ impl SearchBox {
         search.ui.on_dismissed(|| {
             with_app(|app| app.search.close(true));
         });
+        search.ui.on_row_menu(|row| {
+            with_app(|app| app.search.row_menu(app, row as usize));
+        });
+        search.ui.on_pin_moved(|from, to| {
+            with_app(|app| app.search.move_pin(from as usize, to as usize));
+        });
+        search.ui.on_open_settings(|| {
+            with_app(|app| {
+                open_now("ms-settings:", false);
+                app.search.close(false);
+            });
+        });
+        search.ui.on_open_person(|| {
+            with_app(|app| {
+                open_now("ms-settings:yourinfo", false);
+                app.search.close(false);
+            });
+        });
+        search.ui.set_person(std::env::var("USERNAME").unwrap_or_default().into());
         search.ui.on_power(|which| {
             with_app(|app| {
                 app.search.close(true);
@@ -218,11 +265,16 @@ impl SearchBox {
     /// Aynı yazıyı yeniden arar, kullanıcının seçtiği satır seçili kalır.
     fn again(&self) {
         let chosen = |entry: &Entry| (entry.title.clone(), entry.icon.clone());
-        let selected = self.ui.get_selected().max(0) as usize;
-        let before = self.entries.borrow().get(selected).map(chosen).filter(|_| selected > 0);
+        let (selected, grid) = (self.ui.get_selected(), self.ui.get_grid());
+        let before = usize::try_from(selected).ok().filter(|row| *row > 0).and_then(|row| self.entries.borrow().get(row).map(chosen));
         self.edited(&self.ui.get_query());
-        if let Some(row) = before.and_then(|before| self.entries.borrow().iter().skip(1).position(|e| chosen(e) == before)) {
-            self.ui.set_selected(row as i32 + 1);
+        // Izgarada aynı uygulama iki yerde durabilir, ilk uyan ötekine kaymasın.
+        let entries = self.entries.borrow();
+        let same = |row: &i32| before.is_some() && entries.get(*row as usize).map(chosen) == before;
+        let row = Some(selected).filter(same).or_else(|| (0..entries.len() as i32).find(same));
+        drop(entries);
+        if let Some(row) = row.or(Some(selected).filter(|_| grid && selected == 0)) {
+            self.ui.set_selected(row);
         }
     }
 
@@ -299,7 +351,7 @@ impl SearchBox {
     /// Klasöre konacak uygulamaları seçtirir.
     pub fn pick_for(&self, app: &App, folder: &str) {
         let Some((name, _)) = app.apps.folder_apps(folder) else { return };
-        self.open(app);
+        self.open(app, true);
         self.folder.replace(Some(folder.to_owned()));
         self.ui.set_picking(name.into());
         self.edited("");
@@ -333,27 +385,19 @@ impl SearchBox {
         let Some(entry) = self.entries.borrow().get(row).cloned() else { return };
         self.close(true);
         match (which, entry.target) {
-            (0, Target::Program(id)) => {
-                let name = entry.title;
-                catalog::worker(move || {
-                    let program = catalog::program_of(&id);
-                    crate::on_app(move |app| {
-                        if !app.apps.is_pinned(&program) {
-                            app.apps.toggle_pin(&program, &name);
-                        }
-                    });
-                });
-            }
+            (0, Target::Program(id)) => pin_to_bar(id, entry.title),
             (_, Target::Open(path)) => crate::menu::reveal(&path),
             _ => {}
         }
     }
 
-    pub fn toggle(&self, app: &App) {
-        if self.ui.get_open() { self.close(true) } else { self.open(app) }
+    /// `start`: Başlat ekranı mı, yalnızca arama mı?
+    pub fn toggle(&self, app: &App, start: bool) {
+        if self.ui.get_open() { self.close(true) } else { self.open(app, start) }
     }
 
-    fn open(&self, app: &App) {
+    fn open(&self, app: &App, start: bool) {
+        self.ui.set_start(start);
         self.hide_timer.stop();
         app.close_popups();
         let center = if app.here().config().edge.is_upright() { app.board.center_of(Kind::Start).or_else(|| app.board.center_of(Kind::SearchBox)).unwrap_or(0.0) } else { app.bar_length() / 2.0 };
@@ -378,7 +422,7 @@ impl SearchBox {
                 if *search.recents.borrow() != files {
                     search.recents.replace(files);
                     // Kullanıcı bu arada yazmaya ya da gezmeye başladıysa liste oynamasın.
-                    if search.ui.get_open() && search.ui.get_grid() && search.ui.get_selected() == 0 {
+                    if search.ui.get_open() && !search.ui.get_start() && search.ui.get_grid() && search.ui.get_selected() < 0 {
                         search.show_programs();
                     }
                 }
@@ -388,6 +432,72 @@ impl SearchBox {
 
     pub fn is_open(&self) -> bool {
         self.ui.get_open()
+    }
+
+    /// Menü kapandı ve klavye bize dönmediyse Başlat da kapanır.
+    pub fn close_if_left(&self) {
+        if self.ui.get_open() && unsafe { windows::Win32::UI::WindowsAndMessaging::GetForegroundWindow() } != self.hwnd {
+            self.close(false);
+        }
+    }
+
+    fn change_pins(&self, change: impl FnOnce(&mut Vec<String>)) {
+        change(&mut self.pins.borrow_mut());
+        crate::config::save_toml(&self.pins_file, &Pins { pins: self.pins.borrow().clone() }, "Başlat'a sabitlenenler");
+        if self.ui.get_open() && self.ui.get_grid() {
+            self.show_programs();
+        }
+    }
+
+    /// Görünen sıradaki yerler; kaldırılmış uygulamalar listede durur ama görünmez.
+    fn move_pin(&self, from: usize, to: usize) {
+        let id = |row: usize| match self.entries.borrow().get(row).map(|e| e.target.clone()) {
+            Some(Target::Program(id)) if row < self.ui.get_pins() as usize => Some(id),
+            _ => None,
+        };
+        let (Some(moved), Some(there)) = (id(from), id(to)) else { return };
+        self.change_pins(|pins| move_beside(pins, &moved, &there));
+    }
+
+    fn row_menu(&self, app: &App, row: usize) {
+        let Some(entry) = self.entries.borrow().get(row).cloned() else { return };
+        if self.folder.borrow().is_some() {
+            return;
+        }
+        let items = match entry.target {
+            Target::Program(id) => {
+                let pinned = self.pins.borrow().contains(&id);
+                let (pin, bar, admin) = (id.clone(), id.clone(), id.clone());
+                let name = entry.title.clone();
+                let mut items = vec![
+                    menu::item(if pinned { "\u{E77A}" } else { "\u{E718}" }, if pinned { tr("Başlat'tan kaldır") } else { tr("Başlat'a sabitle") }, move |app| {
+                        app.search.change_pins(|pins| match pins.iter().position(|p| *p == pin) {
+                            Some(at) => drop(pins.remove(at)),
+                            None => pins.push(pin.clone()),
+                        });
+                    }),
+                    menu::item("\u{E840}", tr("Bara sabitle"), move |_| pin_to_bar(bar.clone(), name.clone())),
+                    menu::separator(),
+                    menu::item("\u{E7EF}", tr("Yönetici olarak aç"), move |app| {
+                        app.search.close(false);
+                        open(&catalog::shell_name(&admin), true);
+                    }),
+                ];
+                if catalog::is_shortcut(&id) {
+                    items.push(menu::item("\u{E838}", tr("Dosya konumunu aç"), move |app| {
+                        app.search.close(false);
+                        menu::reveal(&id);
+                    }));
+                }
+                items
+            }
+            Target::Open(path) if entry.icon.is_some() => vec![menu::item("\u{E838}", tr("Klasörünü göster"), move |app| {
+                app.search.close(false);
+                menu::reveal(&path);
+            })],
+            _ => return,
+        };
+        app.menu.open_at_pointer(app, items);
     }
 
     /// `give_back`: klavye, arama açılmadan önceki pencereye dönsün mü?
@@ -407,7 +517,6 @@ impl SearchBox {
                 // Görülen her dosyanın simgesi sonsuza kadar saklanmaz.
                 if search.icons.borrow().len() > 600 {
                     search.icons.borrow_mut().clear();
-                    search.large.borrow_mut().clear();
                 }
             });
         });
@@ -430,7 +539,8 @@ impl SearchBox {
             }
             self.show(entries);
         }
-        self.ui.set_selected(0);
+        // Boş ekranda hiçbir şey seçili durmaz; ilk ok tuşu seçer.
+        self.ui.set_selected(if text.is_empty() { -1 } else { 0 });
         self.ui.invoke_rewind();
         if text.chars().count() >= 2 && self.folder.borrow().is_none() {
             self.file_timer.start(TimerMode::SingleShot, FILE_DELAY, move || {
@@ -449,21 +559,37 @@ impl SearchBox {
         self.usage.borrow().get(id).copied().unwrap_or(0)
     }
 
-    /// Boş arama: çok açılanlar, son dosyalar ve alfabetik bütün uygulamalar.
+    /// Boş kutu. Başlat: sabitlenenler, çok açılanlar ve alfabetik hepsi.
+    /// Arama: çok açılanlar ve son dosyalar.
     fn show_programs(&self) {
-        let mut entries: Vec<Entry> = self.favorites(TOPS).into_iter().map(|(name, id)| program_entry(&Program { name, id })).collect();
-        self.ui.set_tops(entries.len() as i32);
-        if self.folder.borrow().is_none() {
+        let start = self.ui.get_start();
+        let picking = self.folder.borrow().is_some();
+        let programs = self.programs.borrow();
+        let mut entries: Vec<Entry> = if start && !picking {
+            self.pins.borrow().iter().filter_map(|id| programs.iter().find(|(_, p)| p.id == *id)).map(|(_, p)| program_entry(p)).collect()
+        } else {
+            vec![]
+        };
+        self.ui.set_pins(entries.len() as i32);
+        if !picking {
+            let tops = self.favorites(TOPS * 2 + entries.len()).into_iter().map(|(name, id)| Program { name, id });
+            let pinned = if start { self.pins.borrow().clone() } else { vec![] };
+            entries.extend(tops.filter(|p| !pinned.contains(&p.id)).take(if start { TOPS } else { TOPS * 2 }).map(|p| program_entry(&p)));
+        }
+        let base = entries.len();
+        self.base.set(base);
+        let mut letters = vec![];
+        if start {
+            let firsts = first_letters(programs.iter().map(|(_, p)| p.name.as_str()));
+            entries.extend(programs.iter().map(|(_, p)| program_entry(p)));
+            for (row, letter) in firsts {
+                letters.push(Letter { name: letter.as_str().into(), row: row as i32 });
+                entries[base + row].letter = letter;
+            }
+        } else {
             entries.extend(self.recents.borrow().iter().map(|file| Entry { detail: recent::ago(file.changed), ..file_entry(file.name.clone(), file.path.clone()) }));
         }
-        self.base.set(entries.len());
-        let programs = self.programs.borrow();
-        let firsts = first_letters(programs.iter().map(|(_, p)| p.name.as_str()));
-        self.ui.set_letters(ModelRc::new(VecModel::from(firsts.iter().map(|(row, name)| Letter { name: name.as_str().into(), row: *row as i32 }).collect::<Vec<_>>())));
-        entries.extend(programs.iter().map(|(_, p)| program_entry(p)));
-        for (row, letter) in firsts {
-            entries[self.base.get() + row].letter = letter;
-        }
+        self.ui.set_letters(ModelRc::new(VecModel::from(letters)));
         drop(programs);
         self.show(entries);
     }
@@ -611,10 +737,6 @@ impl SearchBox {
     }
 
     fn icons_loaded(&self, icons: Vec<(String, Pixels)>) {
-        let first: Vec<String> = self.entries.borrow().iter().take(TOPS).filter_map(|e| e.icon.clone()).collect();
-        for (name, pixels) in icons.iter().filter(|(name, _)| first.contains(name)) {
-            self.large.borrow_mut().insert(name.clone(), crate::icon::fit(&Image::from_rgba8_premultiplied(pixels.clone()), 48.0));
-        }
         self.icons
             .borrow_mut()
             .extend(icons.into_iter().map(|(name, pixels)| (name, crate::icon::fit(&Image::from_rgba8_premultiplied(pixels), ICON))));
@@ -623,7 +745,7 @@ impl SearchBox {
     }
 
     fn publish(&self) {
-        let (icons, large, known) = (self.icons.borrow(), self.large.borrow(), self.pinned_as.borrow());
+        let (icons, known, small) = (self.icons.borrow(), self.pinned_as.borrow(), self.ui.get_grid());
         let inside: Vec<String> = with_app(|app| app.apps.folder_apps(self.folder.borrow().as_deref()?)).flatten().map(|(_, apps)| apps.into_iter().map(|a| a.program).collect()).unwrap_or_default();
         let base = self.base.get();
         let mut rows: Vec<Row> = self
@@ -632,15 +754,14 @@ impl SearchBox {
             .iter()
             .enumerate()
             .map(|(i, entry)| {
-                let big = entry.icon.as_ref().filter(|_| base > 0 && (i == 0 || i == TOPS - 1)).and_then(|name| large.get(name));
                 let (kind, on) = match &entry.target {
                     Target::Program(id) => (1, known.get(id).is_some_and(|program| inside.iter().any(|p| crate::apps::same(p, program)))),
                     Target::Open(_) if entry.icon.is_some() => (2, false),
                     _ => (0, false),
                 };
-                let mut icon = big.or_else(|| icons.get(entry.icon.as_ref()?)).cloned().unwrap_or_default();
-                if (TOPS..base).contains(&i) {
-                    icon = crate::icon::fit(&icon, 24.0);
+                let mut icon = entry.icon.as_ref().and_then(|name| icons.get(name)).cloned().unwrap_or_default();
+                if small && i >= base {
+                    icon = crate::icon::fit(&icon, 30.0);
                 }
                 Row {
                     icon,
@@ -707,6 +828,25 @@ impl SearchBox {
         let usage: std::collections::BTreeMap<_, _> = self.usage.borrow().clone().into_iter().collect();
         crate::config::save_toml(&self.usage_file, &usage, "kullanım sayıları");
     }
+}
+
+/// `moved` artık `there`in durduğu yerde durur, aradakiler kayar.
+fn move_beside(pins: &mut Vec<String>, moved: &str, there: &str) {
+    let at = |name: &str| pins.iter().position(|p| p == name);
+    let (Some(from), Some(to)) = (at(moved), at(there)) else { return };
+    let pin = pins.remove(from);
+    pins.insert(to, pin);
+}
+
+fn pin_to_bar(id: String, name: String) {
+    catalog::worker(move || {
+        let program = catalog::program_of(&id);
+        crate::on_app(move |app| {
+            if !app.apps.is_pinned(&program) {
+                app.apps.toggle_pin(&program, &name);
+            }
+        });
+    });
 }
 
 fn program_entry(program: &Program) -> Entry {
@@ -840,6 +980,18 @@ mod tests {
         let names = ["7-Zip", "Ayarlar", "Araçlar", "Çizim", "Cursor", "Word"];
         let found = first_letters(names.into_iter());
         assert_eq!(found, [(0, "#".into()), (1, "A".into()), (3, "C".into()), (5, "W".into())]);
+    }
+
+    #[test]
+    fn a_dragged_pin_takes_the_place_it_is_dropped_on() {
+        let order = |moved: &str, there: &str| {
+            let mut pins: Vec<String> = ["a", "b", "c", "d"].map(String::from).to_vec();
+            move_beside(&mut pins, moved, there);
+            pins.concat()
+        };
+        assert_eq!(order("a", "c"), "bcad");
+        assert_eq!(order("d", "b"), "adbc");
+        assert_eq!(order("a", "yok"), "abcd");
     }
 
     #[test]

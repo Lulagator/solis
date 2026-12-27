@@ -3082,3 +3082,18 @@ msgstr "Benachrichtigungen in der Insel zeigen"
 
 msgid "Gelen bildirim adada birkaç saniye görünür"
 msgstr "Neue Benachrichtigungen erscheinen einige Sekunden in der Insel"
+
+msgid "Sabitlenenler"
+msgstr "Angeheftet"
+
+msgid "Tümü"
+msgstr "Alle"
+
+msgid "Başlat'a sabitle"
+msgstr "An Start anheften"
+
+msgid "Başlat'tan kaldır"
+msgstr "Von Start lösen"
+
+msgid "5 dk sonra"
+msgstr "In 5 Min."

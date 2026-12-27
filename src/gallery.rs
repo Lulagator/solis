@@ -722,10 +722,14 @@ fn gallery() {
     shoot("mixer", 364, 620, || quick.show().unwrap());
     small!(quick, "kucuk-ses", 364, 300);
 
-    for grid in [true, false] {
+    for (at, start) in [(0, true), (1, false), (2, false)] {
+        let grid = at < 2;
         let search = Search::new().unwrap();
         tint(Theme::get(&search));
         search.set_grid(grid);
+        search.set_start(start);
+        search.set_person("Deniz".into());
+        search.set_selected(if grid { -1 } else { 0 });
         if !grid {
             search.set_query("not".into());
         }
@@ -738,19 +742,23 @@ fn gallery() {
             kind: 1,
             ..Default::default()
         };
-        search.set_results(list((0..if grid { 24 } else { 6u8 }).map(|i| row(i, 34.0)).collect()));
+        search.set_results(list((0..[24, 9, 6u8][at]).map(|i| SearchRow { letter: if start { row(i, 34.0).letter } else { "".into() }, ..row(i, if grid { 30.0 } else { 34.0 }) }).collect()));
         if grid {
-            search.set_tops(10);
+            search.set_pins(if start { 10 } else { 0 });
+        }
+        if start {
             search.set_letters(list("#ABCDEFGHIKLMNOPRSTUVWXYZ".chars().map(|c| Letter { name: c.to_string().into(), row: 0 }).collect()));
-            search.set_aside(list((0..14u8).map(|i| SearchRow { detail: "5 dk önce".into(), ..row(i, if i == 0 || i == 9 { 48.0 } else if i > 9 { 24.0 } else { 34.0 }) }).collect()));
+        }
+        if grid {
+            search.set_aside(list((0..if start { 18u8 } else { 16 }).map(|i| row(i, 34.0)).collect()));
         }
         search.set_open(true);
-        shoot(if grid { "search" } else { "search2" }, 860, 600, || search.show().unwrap());
+        shoot(["baslat", "search", "search2"][at], 760, 700, || search.show().unwrap());
         search.set_powering(true);
-        shoot(if grid { "guc" } else { "guc2" }, 860, 600, || {});
+        shoot(["guc", "guc1", "guc2"][at], 760, 700, || {});
         search.set_powering(false);
-        small!(search, if grid { "kucuk-arama" } else { "kucuk-arama2" }, 760, 440);
-        small!(search, if grid { "mini-arama" } else { "mini-arama2" }, 545, 300);
+        small!(search, ["kucuk-baslat", "kucuk-arama", "kucuk-arama2"][at], 760, 440);
+        small!(search, ["mini-baslat", "mini-arama", "mini-arama2"][at], 545, 300);
     }
 
     let menu = Menu::new().unwrap();

@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, IconButton, Badge, Chip, Trail, Glass, WinLogo } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, IconButton, Badge, Chip, Trail, Glass } from "theme.slint";
 
 export struct SearchRow {
     icon: image,
@@ -43,23 +43,83 @@ component Caption inherits Text {
     overflow: elide;
 }
 
-// Win tuşunun ekranı. Boş arama: solda çok kullanılanların mozaiği ve son
-// dosyalar, sağda harf cetvelli uygulama listesi. Dolu arama: sonuçlar ve seçilenin ayrıntısı.
+component PinTile inherits Rectangle {
+    in property <SearchRow> item;
+    in property <bool> chosen;
+    in property <bool> movable;
+    accessible-role: button;
+    accessible-label: root.item.title;
+    accessible-action-default => { root.clicked(); }
+    callback clicked();
+    callback menu();
+    // Sürüklenirken nereye kaydığı ve bırakılması.
+    callback dragged(length, length);
+    callback dropped(length, length);
+    out property <bool> dragging;
+    border-radius: 14px;
+    background: root.chosen ? Theme.accent.with-alpha(24%) : touch.has-hover && !root.dragging ? Theme.pill : transparent;
+    animate background { duration: 120ms; }
+    Face {
+        y: 13px - (touch.pressed ? -1px : touch.has-hover ? 3px : 0px);
+        animate y { duration: 220ms; easing: Motion.bounce; }
+        size: 34px;
+        item: root.item;
+    }
+    Text {
+        x: 4px;
+        y: 55px;
+        width: parent.width - 8px;
+        height: 18px;
+        text: root.item.title;
+        color: Theme.text;
+        font-size: 11px;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        overflow: elide;
+    }
+    touch := TouchArea {
+        property <bool> was;
+        clicked => { if (!self.was) { root.clicked(); } }
+        moved => {
+            if (self.pressed && root.movable && (root.dragging || abs(self.mouse-x - self.pressed-x) + abs(self.mouse-y - self.pressed-y) > 8px)) {
+                root.dragging = true;
+                self.was = true;
+                root.dragged(self.mouse-x - self.pressed-x, self.mouse-y - self.pressed-y);
+            }
+        }
+        pointer-event(event) => {
+            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.was = false; }
+            if (root.dragging && event.kind != PointerEventKind.move && event.kind != PointerEventKind.down) {
+                root.dragging = false;
+                root.dropped(self.mouse-x - self.pressed-x, self.mouse-y - self.pressed-y);
+            }
+            if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.menu(); }
+        }
+    }
+}
+
+// Win tuşunun ekranı. Başlat: sabitlenenler, en çok kullanılanlar ve tümü.
+// Arama: kutu boşken çok kullanılanlar ve son dosyalar, yazınca sonuçlar ve
+// seçilenin ayrıntısı. Başlat açıkken bir harfe basmak aramaya geçirir.
 export component Search inherits Window {
     // Pencerenin boyu; küçük ekranda daha azı verilir.
-    in property <length> space-width: 860px;
-    in property <length> space-height: 600px;
+    in property <length> space-width: 760px;
+    in property <length> space-height: 700px;
     in property <bool> open;
     in property <bool> at-top;
+    // Bir şey yazılmadı: ızgaralar görünür.
     in property <bool> grid;
-    // Sıra tektir: önce mozaik, sonra son dosyalar, sonra liste.
+    // Başlat ekranı; değilse arama.
+    in property <bool> start;
+    // Sıra tektir: önce sabitlenenler, sonra çok kullanılanlar, sonra liste.
     in property <[SearchRow]> aside;
-    in property <int> tops;
+    in property <int> pins;
     in property <[SearchRow]> results;
     in property <[Letter]> letters;
     // Klasöre uygulama seçiliyorsa klasörün adı.
     in property <string> picking;
-    in-out property <int> selected;
+    in property <string> person;
+    in-out property <int> selected: -1;
     in-out property <string> query <=> input.text;
     // Güç menüsü açık mı, klavyeyle seçilen satırı hangisi?
     in-out property <bool> powering;
@@ -71,32 +131,53 @@ export component Search inherits Window {
     callback chosen(int, bool);
     // Seçilenin yan düğmeleri: 0 bara sabitle, 1 klasörünü göster.
     callback aside-action(int, int);
+    callback row-menu(int);
+    callback pin-moved(int, int);
+    callback open-settings();
+    callback open-person();
     callback dismissed();
     callback power(int);
 
     public function reset() {
         input.text = "";
-        root.selected = 0;
         root.powering = false;
-        list.content-y = 0px;
+        view.content-y = 0px;
         input.focus();
     }
-    public function rewind() { list.content-y = 0px; }
+    public function rewind() { view.content-y = 0px; }
 
     property <int> base: root.aside.length;
     property <int> total: root.base + root.results.length;
-    property <int> columns: root.grid && root.width >= 640px ? 2 : 1;
-    property <length> line: root.grid ? 46px : 54px;
-    // Fare mozaiğin üstündeyken adı başlıkta görünür.
-    property <int> pointed: -1;
+    property <int> tops: root.base - root.pins;
+    // Izgaranın ve listenin sütunları.
+    property <int> across: max(3, floor(view.width / 82px));
+    property <int> columns: !root.grid ? 1 : max(1, min(3, floor(view.width / 210px)));
+    property <length> line: root.grid ? 44px : 54px;
+    property <length> cell: view.width / root.across;
+    property <length> tall: 82px;
+    // Bölümlerin yerleri: her birinin başlığı 30 nokta.
+    property <length> pins-at: root.pins > 0 ? 30px : 0px;
+    property <length> tops-at: root.pins-at + ceil(root.pins / root.across) * root.tall + (root.tops > 0 ? (root.pins > 0 ? 44px : 30px) : 0px);
+    property <length> list-at: !root.grid ? 0px : root.tops-at + ceil(root.tops / root.across) * root.tall + (root.base > 0 ? 44px : 30px);
     property <SearchRow> current: root.results[max(0, root.selected - root.base)];
+    // Sürüklenen sabit simge, kaydığı yol ve bırakılacağı sıra.
+    property <int> from: -1;
+    property <length> shift-x;
+    property <length> shift-y;
+    property <int> to: clamp(floor((floor(max(0, root.from) / root.across) * root.tall + root.shift-y + root.tall / 2) / root.tall), 0, floor((root.pins - 1) / root.across)) * root.across
+        + clamp(floor((mod(max(0, root.from), root.across) * root.cell + root.shift-x + root.cell / 2) / root.cell), 0, root.across - 1);
+    property <int> spot: min(root.to, root.pins - 1);
+    function row-top(i: int) -> length {
+        i < root.pins ? root.pins-at + floor(i / root.across) * root.tall
+            : i < root.base ? root.tops-at + floor((i - root.pins) / root.across) * root.tall
+            : root.list-at + floor((i - root.base) / root.columns) * root.line
+    }
     function reveal() {
-        if (root.selected >= root.base) {
-            if (floor((root.selected - root.base) / root.columns) * root.line < -list.content-y) {
-                list.content-y = -floor((root.selected - root.base) / root.columns) * root.line;
-            } else if ((floor((root.selected - root.base) / root.columns) + 1) * root.line > list.height - list.content-y) {
-                list.content-y = list.height - (floor((root.selected - root.base) / root.columns) + 1) * root.line;
-            }
+        if (root.selected < 0) { return; }
+        if (row-top(root.selected) < -view.content-y + 30px) {
+            view.content-y = -max(0px, row-top(root.selected) - (root.grid ? 30px : 0px));
+        } else if (row-top(root.selected) + (root.selected < root.base ? root.tall : root.line) > view.height - view.content-y) {
+            view.content-y = view.height - row-top(root.selected) - (root.selected < root.base ? root.tall : root.line);
         }
     }
     function step(by: int) {
@@ -106,27 +187,29 @@ export component Search inherits Window {
         }
     }
     function down(by: int) {
-        if (root.selected < root.base) {
-            // Sol sütunda aşağı ve yukarı, sıradakine geçer.
-            root.selected = clamp(root.selected + by, 0, root.base - 1);
-        } else {
-            root.selected = clamp(root.selected + by * root.columns, root.base, root.total - 1);
-            root.reveal();
-        }
-    }
-    function sideways(by: int) {
-        if (root.selected < root.base) {
-            if (by > 0 && root.results.length > 0) { root.selected = root.base; root.reveal(); }
-        } else if (by < 0 && mod(root.selected - root.base, 2) == 0 && root.base > 0) {
+        if (root.total == 0) { return; }
+        if (root.selected < 0) {
             root.selected = 0;
-        } else {
-            root.step(by);
+        } else if (root.selected < root.pins) {
+            if (root.selected + by * root.across >= 0) {
+                root.selected = root.selected + by * root.across < root.pins ? root.selected + by * root.across
+                    : floor(root.selected / root.across) < floor((root.pins - 1) / root.across) ? root.pins - 1
+                    : min(root.pins + mod(root.selected, root.across), root.total - 1);
+            }
+        } else if (root.selected < root.base) {
+            root.selected = by < 0 ? (root.pins > 0 ? min(root.pins - 1, floor((root.pins - 1) / root.across) * root.across + mod(root.selected - root.pins, root.across)) : root.selected)
+                : min(root.total - 1, root.base + floor(mod(root.selected - root.pins, root.across) * root.columns / root.across));
+        } else if (root.selected + by * root.columns >= root.base) {
+            root.selected = min(root.selected + by * root.columns, root.total - 1);
+        } else if (root.base > 0) {
+            root.selected = root.base - 1;
         }
+        root.reveal();
     }
     function jump(at: float) {
         if (root.letters.length > 0) {
-            list.content-y = -min(max(0px, list.content-height - list.height),
-                floor(root.letters[clamp(floor(at * root.letters.length), 0, root.letters.length - 1)].row / root.columns) * root.line);
+            view.content-y = -min(max(0px, view.content-height - view.height),
+                root.list-at + floor(root.letters[clamp(floor(at * root.letters.length), 0, root.letters.length - 1)].row / root.columns) * root.line);
         }
     }
 
@@ -151,113 +234,144 @@ export component Search inherits Window {
         animate y { duration: root.open ? 340ms : 200ms; easing: Motion.soft; }
         animate opacity { duration: 120ms; }
 
-        board := Rectangle {
-            x: 20px;
-            y: root.at-top ? 82px : 16px;
-            width: parent.width - 40px;
-            height: parent.height - 98px;
-
-            // Sol sütun.
-            if root.grid: Flickable {
-                x: 0px;
-                width: 292px;
-                interactive: false;
-                content-width: self.width;
-                content-height: max(self.height, root.base > root.tops ? 354px + (root.base - root.tops) * 37px : 320px);
-                Caption {
-                    y: 0px;
-                    width: 100%;
-                    text: root.pointed >= 0 && root.pointed < root.tops ? root.aside[root.pointed].title
-                        : root.selected < root.tops && root.selected > 0 ? root.aside[root.selected].title : @tr("En çok kullandıkların");
-                }
-                for tile[i] in root.aside: Rectangle {
-                    accessible-role: button;
-                    accessible-label: tile.title;
-                    accessible-action-default => { root.chosen(i, false); }
-                    // İki büyük kutu çaprazda durur, küçükler aralarını doldurur.
-                    property <bool> top: i < root.tops;
-                    property <bool> large: i == 0 || i == 9;
-                    x: !self.top ? 0px : i == 0 ? 0px : i == 9 ? 150px : i < 5 ? 150px + mod(i - 1, 2) * 75px : mod(i - 5, 2) * 75px;
-                    y: !self.top ? 354px + (i - root.tops) * 37px
-                        : i == 0 ? 28px : i == 9 ? 178px : i < 5 ? 28px + floor((i - 1) / 2) * 75px : 178px + floor((i - 5) / 2) * 75px;
-                    width: !self.top ? 292px : self.large ? 142px : 67px;
-                    height: !self.top ? 35px : self.large ? 142px : 67px;
-                    border-radius: !self.top ? 12px : self.large ? 26px : 18px;
-                    background: i == root.selected ? Theme.accent.with-alpha(26%) : over.has-hover ? Theme.hover
-                        : !self.top ? transparent : self.large ? Theme.accent.with-alpha(12%) : Theme.pill;
-                    if self.top: Face {
-                        y: (parent.large ? 32px : (parent.height - self.height) / 2) - (over.pressed ? -1px : over.has-hover ? 4px : 0px);
-                        animate y { duration: 220ms; easing: Motion.bounce; }
-                        size: parent.large ? 48px : 34px;
-                        item: tile;
-                    }
-                    if self.large && self.top: Text {
-                        x: 10px;
-                        y: 98px;
-                        width: parent.width - 20px;
-                        text: tile.title;
-                        color: Theme.text;
-                        font-size: 13px;
-                        font-weight: 600;
-                        horizontal-alignment: center;
-                        overflow: elide;
-                    }
-                    if !self.top: HorizontalLayout {
-                        padding-left: 8px;
-                        padding-right: 10px;
-                        spacing: 10px;
-                        VerticalLayout { alignment: center; Face { size: 24px; item: tile; } }
-                        Text { horizontal-stretch: 1; text: tile.title; color: Theme.text; font-size: 12px; vertical-alignment: center; overflow: elide; }
-                        Text { text: tile.detail; color: Theme.muted; font-size: 11px; vertical-alignment: center; }
-                    }
-                    if tile.on: Tick { x: parent.width - 20px; y: 2px; }
-                    over := TouchArea {
-                        changed has-hover => {
-                            if (self.has-hover) { root.pointed = i; } else if (root.pointed == i) { root.pointed = -1; }
-                        }
-                        clicked => { root.chosen(i, false); }
-                    }
-                }
-                if root.base > root.tops: Caption { x: 0px; y: 330px; width: 100%; text: @tr("Son dosyalar"); }
-            }
-
-            // Sağ sütun: bütün uygulamalar ya da sonuçlar.
-            Caption {
-                visible: root.grid;
-                x: 316px;
-                y: 0px;
-                width: parent.width - 316px;
+        // Arama kutusu.
+        Rectangle {
+            x: 22px;
+            y: 20px;
+            width: parent.width - 44px;
+            height: 42px;
+            border-radius: 21px;
+            background: Theme.pill;
+            border-width: 1px;
+            border-color: root.start && root.grid ? Theme.line : Theme.accent.with-alpha(70%);
+            Icon { x: 14px; width: 18px; text: "\u{E721}"; font-size: 14px; color: root.start && root.grid ? Theme.muted : Theme.accent; }
+            if input.text == "": Text {
+                x: 42px;
+                width: parent.width - (root.picking != "" ? 150px : 60px);
+                text: root.picking != "" ? @tr("Uygulama ara") : @tr("Uygulama, dosya, ayar ara veya hesap yap");
+                color: Theme.muted;
+                font-size: 14px;
+                horizontal-alignment: left;
                 overflow: elide;
-                text: root.picking != "" ? @tr("“{}” içine koymak istediklerine tıkla", root.picking) : @tr("Bütün uygulamalar");
-                color: root.picking != "" ? Theme.accent : Theme.muted;
             }
-            if root.results.length == 0: Text { text: root.grid ? "" : @tr("Sonuç yok"); color: Theme.muted; font-size: 13px; }
-            list := Flickable {
-                x: root.grid ? 316px : 0px;
-                y: root.grid ? 28px : 0px;
-                width: root.grid ? parent.width - 346px : min(530px, parent.width - 210px);
-                height: parent.height - self.y;
+            input := TextInput {
+                x: 42px;
+                width: parent.width - (root.picking != "" ? 150px : 60px);
+                height: 100%;
+                vertical-alignment: center;
+                single-line: true;
+                accessible-label: @tr("Uygulama, dosya, ayar ara veya hesap yap");
+                color: Theme.text;
+                selection-background-color: Theme.accent;
+                selection-foreground-color: Theme.on-accent;
+                font-size: 14px;
+                edited => { root.edited(self.text); }
+                accepted => {
+                    root.chosen(root.selected, false);
+                }
+                key-pressed(event) => {
+                    if (root.powering) {
+                        if (event.text == Key.DownArrow || event.text == Key.Tab) { root.power-row = mod(root.power-row + 1, 4); return accept; }
+                        if (event.text == Key.UpArrow || event.text == Key.Backtab) { root.power-row = root.power-row < 0 ? 3 : mod(root.power-row + 3, 4); return accept; }
+                        if ((event.text == Key.Return || event.text == " ") && root.power-row >= 0) { root.power(root.power-row); return accept; }
+                        root.powering = false;
+                        if (event.text == Key.Escape || event.text == Key.Return) { return accept; }
+                    }
+                    if (event.text == Key.Escape) { root.dismissed(); return accept; }
+                    if (event.text == Key.DownArrow) { root.down(1); return accept; }
+                    if (event.text == Key.UpArrow) { root.down(-1); return accept; }
+                    if (root.grid && event.text == Key.RightArrow) { root.step(1); return accept; }
+                    if (root.grid && event.text == Key.LeftArrow) { root.step(-1); return accept; }
+                    if (event.text == Key.Tab) { root.step(1); return accept; }
+                    if (event.text == Key.Backtab) { root.step(-1); return accept; }
+                    if (event.text == Key.Return && event.modifiers.control) {
+                        root.chosen(root.selected, true);
+                        return accept;
+                    }
+                    reject
+                }
+            }
+            if root.picking != "": Chip { x: parent.width - 92px; width: 84px; text: @tr("Bitti"); filled: true; clicked => { root.dismissed(); } }
+        }
+
+        board := Rectangle {
+            x: 28px;
+            y: 74px;
+            width: parent.width - 50px;
+            height: parent.height - self.y - (root.picking != "" ? 14px : 56px);
+
+            if root.results.length == 0 && !root.grid: Text { text: @tr("Sonuç yok"); color: Theme.muted; font-size: 13px; }
+            view := Flickable {
+                x: 0px;
+                width: root.grid ? parent.width - (root.letters.length > 3 ? 28px : 8px) : max(200px, min(470px, parent.width - 210px));
+                height: 100%;
                 interactive: false;
                 content-width: self.width;
-                content-height: max(self.height, ceil(root.results.length / root.columns) * root.line);
+                content-height: max(self.height, root.list-at + ceil(root.results.length / root.columns) * root.line + 6px);
+
+                if root.pins > 0: Caption { x: 6px; y: 4px; width: parent.width - 12px; text: @tr("Sabitlenenler"); color: Theme.text; font-size: 13px; }
+                if root.tops > 0: Caption { x: 6px; y: root.tops-at - 26px; width: parent.width - 12px; text: @tr("En çok kullandıkların"); color: Theme.text; font-size: 13px; }
+                if root.grid && root.results.length > 0: Caption {
+                    x: 6px;
+                    y: root.list-at - 26px;
+                    width: parent.width - 12px;
+                    text: root.picking != "" ? @tr("“{}” içine koymak istediklerine tıkla", root.picking) : root.start ? @tr("Tümü") : @tr("Son dosyalar");
+                    color: root.picking != "" ? Theme.accent : Theme.text;
+                    font-size: 13px;
+                }
+                // Sürüklenen simge buraya düşecek.
+                if root.from >= 0: Rectangle {
+                    x: mod(root.spot, root.across) * root.cell + 2px;
+                    y: root.pins-at + floor(root.spot / root.across) * root.tall;
+                    width: root.cell - 4px;
+                    height: root.tall - 4px;
+                    border-radius: 14px;
+                    background: Theme.accent.with-alpha(16%);
+                    animate x, y { duration: 200ms; easing: Motion.soft; }
+                }
+                for tile[i] in root.aside: PinTile {
+                    property <bool> pinned: i < root.pins;
+                    property <int> at: self.pinned ? i : i - root.pins;
+                    x: mod(self.at, root.across) * root.cell + 2px + (root.from == i ? root.shift-x : 0px);
+                    y: (self.pinned ? root.pins-at : root.tops-at) + floor(self.at / root.across) * root.tall + (root.from == i ? root.shift-y : 0px);
+                    width: root.cell - 4px;
+                    height: root.tall - 4px;
+                    opacity: root.from >= 0 && root.from != i ? 0.7 : 1;
+                    item: tile;
+                    chosen: i == root.selected;
+                    movable: self.pinned;
+                    clicked => { root.chosen(i, false); }
+                    menu => { root.row-menu(i); }
+                    dragged(x, y) => {
+                        root.from = i;
+                        root.shift-x = x;
+                        root.shift-y = y;
+                    }
+                    dropped(x, y) => {
+                        if (root.spot != root.from) { root.pin-moved(root.from, root.spot); }
+                        root.from = -1;
+                    }
+                }
+
                 for result[i] in root.results: Rectangle {
                     accessible-role: button;
                     accessible-label: result.title;
                     accessible-description: result.detail;
                     accessible-action-default => { root.chosen(i + root.base, false); }
                     property <bool> chosen: i + root.base == root.selected;
-                    x: mod(i, root.columns) * list.width / root.columns;
-                    y: floor(i / root.columns) * root.line;
-                    width: list.width / root.columns;
+                    x: mod(i, root.columns) * view.width / root.columns;
+                    y: root.list-at + floor(i / root.columns) * root.line;
+                    width: view.width / root.columns;
                     height: root.line;
                     Rectangle {
                         x: 0px;
                         y: 1px;
                         width: parent.width - 6px;
                         height: parent.height - 2px;
-                        border-radius: 14px;
+                        border-radius: 13px;
                         background: parent.chosen ? Theme.accent.with-alpha(20%) : touch.has-hover ? Theme.pill : transparent;
                     }
+                    property <length> inset: root.grid ? (root.letters.length > 0 ? 24px : 8px) : 12px;
                     if root.grid && result.letter != "": Text {
                         x: 0px;
                         width: 24px;
@@ -267,15 +381,13 @@ export component Search inherits Window {
                         font-weight: 700;
                         horizontal-alignment: center;
                     }
-                    Face { x: root.grid ? 26px : 12px; size: 34px; item: result; }
-                    if root.grid: Text {
-                        x: 70px;
-                        width: parent.width - 70px - (result.on ? 34px : 14px);
-                        text: result.title;
-                        color: Theme.text;
-                        font-size: 13px;
-                        horizontal-alignment: left;
-                        overflow: elide;
+                    Face { x: parent.inset; size: root.grid ? 30px : 34px; item: result; }
+                    if root.grid: VerticalLayout {
+                        x: parent.inset + 40px;
+                        width: parent.width - self.x - (result.on ? 34px : 12px);
+                        alignment: center;
+                        Text { text: result.title; color: Theme.text; font-size: 12px; horizontal-alignment: left; overflow: elide; }
+                        if !root.start && root.picking == "": Text { text: result.detail; color: Theme.muted; font-size: 10px; overflow: elide; }
                     }
                     if !root.grid: VerticalLayout {
                         x: 62px;
@@ -285,16 +397,21 @@ export component Search inherits Window {
                         Text { text: result.detail; color: Theme.muted; font-size: 11px; overflow: elide; }
                     }
                     if result.on: Tick { x: parent.width - 32px; }
-                    touch := TouchArea { clicked => { root.chosen(i + root.base, false); } }
+                    touch := TouchArea {
+                        clicked => { root.chosen(i + root.base, false); }
+                        pointer-event(event) => {
+                            if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.row-menu(i + root.base); }
+                        }
+                    }
                 }
             }
 
             // Harf cetveli.
             if root.grid && root.letters.length > 3 && root.height > 400px: Rectangle {
-                x: parent.width - 22px;
-                y: 28px;
-                width: 22px;
-                height: parent.height - 28px;
+                x: parent.width - 20px;
+                y: 4px;
+                width: 20px;
+                height: parent.height - 8px;
                 for letter[i] in root.letters: Text {
                     y: (i + 0.5) * parent.height / root.letters.length - self.height / 2;
                     width: 100%;
@@ -314,11 +431,11 @@ export component Search inherits Window {
                 }
             }
 
-            if !root.grid: Trail { x: list.width + 6px; view: list.height; full: list.content-height; at: list.content-y; }
+            if !root.grid || root.letters.length <= 3: Trail { x: view.width + 4px; view: view.height; full: view.content-height; at: view.content-y; }
 
             // Seçilen sonucun ayrıntısı.
             if !root.grid && root.results.length > 0: Rectangle {
-                x: list.width + 20px;
+                x: view.width + 20px;
                 width: parent.width - self.x;
                 border-radius: 24px;
                 background: Theme.pill;
@@ -340,70 +457,44 @@ export component Search inherits Window {
             }
         }
 
-        // Arama alanı barın tarafında durur, güç düğmeleri yanında.
-        Rectangle {
-            x: 14px;
-            y: root.at-top ? 14px : parent.height - 68px;
-            width: parent.width - 28px;
+        // Alt şerit: kullanıcı solda, ayarlar ve güç sağda.
+        if root.picking == "": Rectangle {
+            y: parent.height - self.height;
             height: 54px;
-            border-radius: 18px;
-            background: Theme.pill;
-            Bezel { thin: true; corner: parent.border-radius; }
-            WinLogo { x: 12px; size: 30px; shown: root.open; }
-            if input.text == "": Text {
-                x: 52px;
-                width: parent.width - (root.picking != "" ? 160px : 110px);
-                text: root.picking != "" ? @tr("Uygulama ara") : @tr("Uygulama, dosya, ayar ara veya hesap yap");
-                color: Theme.muted;
-                font-size: 17px;
-                horizontal-alignment: left;
-                overflow: elide;
-            }
-            input := TextInput {
-                x: 52px;
-                width: parent.width - (root.picking != "" ? 160px : 110px);
-                height: 100%;
-                vertical-alignment: center;
-                single-line: true;
-                accessible-label: @tr("Uygulama, dosya, ayar ara veya hesap yap");
-                color: Theme.text;
-                selection-background-color: Theme.accent;
-                selection-foreground-color: Theme.on-accent;
-                font-size: 17px;
-                edited => { root.edited(self.text); }
-                accepted => {
-                    root.chosen(root.selected, false);
+            background: Theme.light ? #0b0d140a : #ffffff08;
+            Rectangle { y: 0px; height: 1px; background: Theme.line; }
+            who := TouchArea {
+                x: 18px;
+                width: min(260px, face-name.preferred-width + 52px);
+                height: 40px;
+                accessible-role: button;
+                accessible-label: root.person;
+                accessible-action-default => { root.open-person(); }
+                clicked => { root.open-person(); }
+                Rectangle { border-radius: 14px; background: who.has-hover ? Theme.pill : transparent; }
+                Rectangle {
+                    x: 6px;
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 14px;
+                    background: @linear-gradient(135deg, Theme.accent.brighter(12%) 0%, Theme.accent.darker(14%) 100%);
+                    Icon { text: "\u{E77B}"; font-size: 14px; color: Theme.on-accent; }
                 }
-                key-pressed(event) => {
-                    if (root.powering) {
-                        if (event.text == Key.DownArrow || event.text == Key.Tab) { root.power-row = mod(root.power-row + 1, 4); return accept; }
-                        if (event.text == Key.UpArrow || event.text == Key.Backtab) { root.power-row = root.power-row < 0 ? 3 : mod(root.power-row + 3, 4); return accept; }
-                        if ((event.text == Key.Return || event.text == " ") && root.power-row >= 0) { root.power(root.power-row); return accept; }
-                        root.powering = false;
-                        if (event.text == Key.Escape || event.text == Key.Return) { return accept; }
-                    }
-                    if (event.text == Key.Escape) { root.dismissed(); return accept; }
-                    if (event.text == Key.DownArrow) { root.down(1); return accept; }
-                    if (event.text == Key.UpArrow) { root.down(-1); return accept; }
-                    if (root.grid && event.text == Key.RightArrow) { root.sideways(1); return accept; }
-                    if (root.grid && event.text == Key.LeftArrow) { root.sideways(-1); return accept; }
-                    if (event.text == Key.Tab) { root.step(1); return accept; }
-                    if (event.text == Key.Backtab) { root.step(-1); return accept; }
-                    if (event.text == Key.Return && event.modifiers.control) {
-                        root.chosen(root.selected, true);
-                        return accept;
-                    }
-                    reject
-                }
+                face-name := Text { x: 42px; width: parent.width - 48px; height: 100%; text: root.person; color: Theme.text; font-size: 12px; font-weight: 600; vertical-alignment: center; overflow: elide; }
             }
-            if root.picking != "": Chip { x: parent.width - 96px; width: 84px; text: @tr("Bitti"); filled: true; clicked => { root.dismissed(); } }
-            if root.picking == "": IconButton {
-                x: parent.width - self.width - 10px;
-                size: 34px;
-                glyph: "\u{E7E8}";
-                label: @tr("Güç");
-                tint: root.powering ? Theme.accent : Theme.text;
-                clicked => { root.power-row = -1; root.powering = !root.powering; input.focus(); }
+            HorizontalLayout {
+                x: parent.width - self.width - 18px;
+                width: self.preferred-width;
+                height: 34px;
+                spacing: 4px;
+                IconButton { size: 34px; glyph: "\u{E713}"; clicked => { root.open-settings(); } }
+                IconButton {
+                    size: 34px;
+                    glyph: "\u{E7E8}";
+                    label: @tr("Güç");
+                    tint: root.powering ? Theme.accent : Theme.text;
+                    clicked => { root.power-row = -1; root.powering = !root.powering; input.focus(); }
+                }
             }
         }
 
@@ -411,7 +502,7 @@ export component Search inherits Window {
         if root.powering: TouchArea { clicked => { root.powering = false; input.focus(); } }
         if root.powering: Rectangle {
             x: parent.width - self.width - 14px;
-            y: root.at-top ? 76px : parent.height - self.height - 76px;
+            y: parent.height - self.height - 62px;
             width: 220px;
             height: 4 * 42px + 21px;
             border-radius: 18px;

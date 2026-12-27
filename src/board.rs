@@ -533,6 +533,12 @@ impl Board {
         self.change(|layout| layout.set_color(kind, color));
     }
 
+    /// Kart, kendisini açan widget'ın rengini alır.
+    pub fn tint_card(&self, card: Card, opener: Option<Kind>) {
+        let hue = self.laid().card_hue(card, opener);
+        update(&self.cards, card as usize, |item| item.hue = hue);
+    }
+
     fn resize_started(&self, kind: Kind) {
         let (Some((start, _)), Some(zone)) = (self.pointer(), self.layout.borrow().zone(kind)) else { return };
         let share = self.laid().growth(zone);
@@ -744,6 +750,7 @@ impl Board {
             let place = layout.panel.iter().position(|c| c == card).map(|slot| grid[slot]);
             update(&self.cards, row, |item| {
                 item.shown = place.is_some();
+                item.hue = layout.card_hue(*card, None);
                 if let Some((column, line)) = place {
                     (item.column, item.row) = (column as i32, line as i32);
                 }

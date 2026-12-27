@@ -292,6 +292,8 @@ copied! {
     get_media_volume set_media_volume,
     get_media_muted set_media_muted,
     get_media_volume_glyph set_media_volume_glyph,
+    get_timer_kind set_timer_kind,
+    get_alarm_text set_alarm_text,
     get_timer_active set_timer_active,
     get_timer_running set_timer_running,
     get_timer_over set_timer_over,

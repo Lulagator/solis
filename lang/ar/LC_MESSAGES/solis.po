@@ -3082,3 +3082,18 @@ msgstr "إظهار الإشعارات في الجزيرة"
 
 msgid "Gelen bildirim adada birkaç saniye görünür"
 msgstr "يظهر الإشعار الجديد في الجزيرة لبضع ثوانٍ"
+
+msgid "Sabitlenenler"
+msgstr "المثبّتة"
+
+msgid "Tümü"
+msgstr "الكل"
+
+msgid "Başlat'a sabitle"
+msgstr "تثبيت في ابدأ"
+
+msgid "Başlat'tan kaldır"
+msgstr "إزالة من ابدأ"
+
+msgid "5 dk sonra"
+msgstr "بعد 5 د"

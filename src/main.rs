@@ -1183,7 +1183,7 @@ fn on_key(action: keys::Action) {
         keys::Action::Start => {
             app.tuck.reveal(app);
             app.twins.sit_by_pointer(app);
-            app.search.toggle(app);
+            app.search.toggle(app, true);
         }
         keys::Action::Clips => {
             app.tuck.reveal(app);

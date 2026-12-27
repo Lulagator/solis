@@ -260,12 +260,20 @@ export global Data {
     callback media-mute();
     callback media-volume-scrolled(int);
 
+    // Adada sayan şey: 0 zamanlayıcı, 1 kronometre, 2 pomodoro, 3 çalan alarm.
+    in property <int> timer-kind;
+    // Kurulu alarmın saati, yoksa boş.
+    in property <string> alarm-text;
     in property <bool> timer-active;
     in property <bool> timer-running;
     in property <bool> timer-over;
     in property <string> timer-text;
     in property <float> timer-progress;
+    // Sürdürür ya da duraklatır.
+    callback timer-toggle();
     callback timer-cancel();
+    // Çalan alarm beş dakika sonra yine çalar.
+    callback timer-snooze();
 }
 
 // Müzik çalarken oynayan üç çubuk. Her kare barın baştan çizilmesi demek, bu

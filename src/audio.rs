@@ -6,7 +6,7 @@ use windows::Win32::Foundation::PROPERTYKEY;
 use windows::Win32::Media::Audio::Endpoints::*;
 use windows::Win32::Media::Audio::*;
 use windows::Win32::System::Com::{CLSCTX_ALL, CoCreateInstance, CoTaskMemFree, STGM_READ};
-use windows::core::{GUID, HRESULT, HSTRING, IUnknown, PCWSTR, Result, implement, interface};
+use windows::core::{GUID, HRESULT, HSTRING, IUnknown, Interface, PCWSTR, Result, implement, interface};
 
 #[derive(Clone, Copy, Debug, Default, PartialEq)]
 pub struct Level {
@@ -39,6 +39,8 @@ pub struct Audio {
     devices: Option<IMMDeviceEnumerator>,
     speaker: RefCell<Option<Endpoint>>,
     microphone: RefCell<Option<Endpoint>>,
+    /// Varsayılan mikrofon bir programın sanal aygıtıysa onu besleyen gerçek mikrofonlar.
+    sources: RefCell<Vec<IAudioEndpointVolume>>,
     on_level: fn(),
 }
 
@@ -57,7 +59,7 @@ impl Audio {
             }
             std::mem::forget(watcher);
         }
-        let audio = Self { devices, speaker: RefCell::default(), microphone: RefCell::default(), on_level };
+        let audio = Self { devices, speaker: RefCell::default(), microphone: RefCell::default(), sources: RefCell::default(), on_level };
         audio.reconnect();
         audio
     }
@@ -66,6 +68,7 @@ impl Audio {
     pub fn reconnect(&self) {
         self.speaker.replace(self.connect(eRender));
         self.microphone.replace(self.connect(eCapture));
+        self.sources.take();
     }
 
     fn connect(&self, flow: EDataFlow) -> Option<Endpoint> {
@@ -103,6 +106,38 @@ impl Audio {
             }
             v.SetMasterVolumeLevelScalar(volume, std::ptr::null())
         });
+        if device == Device::Microphone {
+            // Program mikrofonu sonradan açmış olabilir; bulunana kadar her ayarda bakılır.
+            if self.sources.borrow().is_empty() {
+                self.sources.replace(self.sources().unwrap_or_default());
+            }
+            for source in self.sources.borrow().iter() {
+                let _ = unsafe { source.SetMasterVolumeLevelScalar(volume, std::ptr::null()) };
+            }
+        }
+    }
+
+    /// Sonar gibi programların sanal mikrofonu, kendisine yazılan seviyeyi kabul
+    /// eder ama sese uygulamaz. Ses o programın dinlediği gerçek mikrofondan gelir.
+    fn sources(&self) -> Result<Vec<IAudioEndpointVolume>> {
+        let devices = self.devices.as_ref().ok_or_else(windows::core::Error::empty)?;
+        let mut found = Vec::new();
+        unsafe {
+            let chosen = devices.GetDefaultAudioEndpoint(eCapture, eMultimedia)?;
+            if !is_virtual(&chosen) {
+                return Ok(found);
+            }
+            let maker = text(&chosen, &CARD);
+            let processes = crate::apps::processes();
+            let list = devices.EnumAudioEndpoints(eCapture, DEVICE_STATE_ACTIVE)?;
+            for i in 0..list.GetCount()? {
+                let device = list.Item(i)?;
+                if !is_virtual(&device) && listeners(&device, &processes).unwrap_or_default().iter().any(|program| makes(program, &maker)) {
+                    found.push(device.Activate(CLSCTX_ALL, None)?);
+                }
+            }
+        }
+        Ok(found)
     }
 
     pub fn toggle_mute(&self, device: Device) {
@@ -123,6 +158,41 @@ pub struct Output {
 
 const NAME: PROPERTYKEY = PROPERTYKEY { fmtid: GUID::from_u128(0xa45c254e_df1c_4efd_8020_67d146a850e0), pid: 2 };
 const CARD: PROPERTYKEY = PROPERTYKEY { fmtid: GUID::from_u128(0x026e516e_b814_414b_83cd_856d6fef4822), pid: 2 };
+
+const BUS: PROPERTYKEY = PROPERTYKEY { fmtid: GUID::from_u128(0xa45c254e_df1c_4efd_8020_67d146a850e0), pid: 24 };
+
+fn text(device: &IMMDevice, key: &PROPERTYKEY) -> String {
+    unsafe { device.OpenPropertyStore(STGM_READ).and_then(|store| store.GetValue(key)) }.map(|v| v.to_string()).unwrap_or_default()
+}
+
+/// Bir yuvaya takılı değil, bir program tarafından kurulmuş.
+fn is_virtual(device: &IMMDevice) -> bool {
+    text(device, &BUS).eq_ignore_ascii_case("ROOT")
+}
+
+/// Mikrofonu dinleyen programların dosya adları.
+fn listeners(device: &IMMDevice, processes: &std::collections::HashMap<u32, (u32, String)>) -> Result<Vec<String>> {
+    unsafe {
+        let manager: IAudioSessionManager2 = device.Activate(CLSCTX_ALL, None)?;
+        let sessions = manager.GetSessionEnumerator()?;
+        let mut names = Vec::new();
+        for i in 0..sessions.GetCount()? {
+            let session: IAudioSessionControl2 = sessions.GetSession(i)?.cast()?;
+            if let Some((_, name)) = processes.get(&session.GetProcessId()?).filter(|_| session.GetState() != Ok(AudioSessionStateExpired)) {
+                names.push(name.clone());
+            }
+        }
+        Ok(names)
+    }
+}
+
+/// "SteelSeriesSonar.exe", "SteelSeries Sonar Virtual Audio Device"ı kuran programdır:
+/// adları aynı sözcükle başlar.
+fn makes(program: &str, device: &str) -> bool {
+    let plain = |text: &str| text.chars().filter(|c| c.is_alphanumeric()).flat_map(char::to_lowercase).collect::<String>();
+    let (program, first) = (plain(program), plain(device.split_whitespace().next().unwrap_or_default()));
+    first.chars().count() >= 4 && program.starts_with(&first)
+}
 
 impl Audio {
     pub fn outputs(&self) -> Vec<Output> {
@@ -230,5 +300,33 @@ impl IMMNotificationClient_Impl for DeviceWatcher_Impl {
     }
     fn OnPropertyValueChanged(&self, _: &PCWSTR, _: &PROPERTYKEY) -> Result<()> {
         Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_virtual_microphone_finds_its_program() {
+        assert!(makes("SteelSeriesSonar.exe", "SteelSeries Sonar Virtual Audio Device"));
+        assert!(makes("NVIDIA Broadcast.exe", "NVIDIA Broadcast"));
+        assert!(!makes("Discord.exe", "SteelSeries Sonar Virtual Audio Device"));
+        assert!(!makes("a.exe", "A B") && !makes("a.exe", ""));
+    }
+
+    /// Yalnızca okur: `cargo test -- --ignored who_listens`.
+    #[test]
+    #[ignore]
+    fn who_listens_to_the_microphones() {
+        let _ = unsafe { windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED) };
+        let devices: IMMDeviceEnumerator = unsafe { CoCreateInstance(&MMDeviceEnumerator, None, CLSCTX_ALL) }.unwrap();
+        let list = unsafe { devices.EnumAudioEndpoints(eCapture, DEVICE_STATE_ACTIVE) }.unwrap();
+        let processes = crate::apps::processes();
+        for i in 0..unsafe { list.GetCount() }.unwrap() {
+            let device = unsafe { list.Item(i) }.unwrap();
+            println!("MIK|{}|{}|{}|{:?}", text(&device, &NAME), text(&device, &CARD), is_virtual(&device), listeners(&device, &processes));
+        }
+        println!("KAYNAK|{:?}", Audio::start(|| (), || ()).sources().map(|s| s.len()));
     }
 }

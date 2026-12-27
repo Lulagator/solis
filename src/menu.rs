@@ -7,7 +7,7 @@ use std::rc::Rc;
 use std::time::Duration;
 
 use slint::{ComponentHandle, Global, Image, Model, ModelRc, Timer, TimerMode, VecModel};
-use windows::Win32::Foundation::HWND;
+use windows::Win32::Foundation::{HWND, POINT};
 use windows::Win32::UI::WindowsAndMessaging::*;
 
 use crate::lang::tr;
@@ -112,6 +112,7 @@ impl MenuBox {
             with_app(|app| {
                 app.menu.close(false);
                 app.quick.close_if_left();
+                app.search.close_if_left();
             });
         });
         ui.on_chosen(|row| {
@@ -289,6 +290,21 @@ impl MenuBox {
         self.ui.set_foldered(false);
         // Boş yer içeriğin öbür ucundadır; pencere yine de ekranda kalsın.
         let y = if from_top { y.min(screen.bottom - height) } else { (y - height).max(screen.top) };
+        self.open_at(items, 0, Spot { x, y, from_top });
+    }
+
+    /// Bir pencerenin içinde, farenin yanında açılır; aşağıda yer yoksa yukarı doğru.
+    pub fn open_at_pointer(&self, app: &App, items: Vec<Item>) {
+        let mut at = POINT::default();
+        let _ = unsafe { windows::Win32::UI::WindowsAndMessaging::GetCursorPos(&mut at) };
+        let scale = app.scale();
+        let [width, height, gap] = [WIDTH, self.height(app), GAP].map(|v| (v * scale) as i32);
+        let screen = app.here().monitor().map_or(app.here().rect(), |m| m.area);
+        let tall = (items.len() as f32 * 38.0 * scale) as i32 + gap;
+        let from_top = at.y + tall < screen.bottom - gap;
+        self.ui.set_foldered(false);
+        let x = at.x.min(screen.right - width - gap).max(screen.left + gap);
+        let y = if from_top { at.y.min(screen.bottom - height) } else { (at.y - height).max(screen.top) };
         self.open_at(items, 0, Spot { x, y, from_top });
     }
 

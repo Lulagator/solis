@@ -5,6 +5,7 @@ use std::error::Error;
 use raw_window_handle::{HasWindowHandle, RawWindowHandle};
 use slint::winit_030::WinitWindowAccessor;
 use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, WPARAM};
+use windows::Win32::Graphics::Dwm::*;
 use windows::Win32::Graphics::Gdi::{CreateRectRgn, CreateRoundRectRgn, RDW_INTERNALPAINT, RedrawWindow, SetWindowRgn};
 use windows::Win32::System::Ole::RevokeDragDrop;
 use windows::Win32::UI::Shell::{DefSubclassProc, SetWindowSubclass};
@@ -33,10 +34,28 @@ pub fn prepare(hwnd: HWND, click_through: bool) {
         if !SetWindowSubclass(hwnd, Some(subclass), 2, style.0 as usize).as_bool() {
             crate::log("açılır pencere bağlanamadı");
         }
+        no_backdrop(hwnd);
         // winit her pencereye dosya bırakmayı açar; bırakılanı kullanmıyoruz.
         let _ = RevokeDragDrop(hwnd);
         SetWindowLongPtrW(hwnd, GWL_EXSTYLE, GetWindowLongPtrW(hwnd, GWL_EXSTYLE));
     }
+}
+
+/// winit saydam pencerede Windows'un arka bulanıklığını boş bir bölgeyle açar.
+/// Bazı bilgisayarlarda, örneğin pencereleri buzlu yapan bir araç varken, bölge
+/// sayılmaz ve pencerenin bütün boş yeri bulanık bir dikdörtgen olur. Saydamlığı
+/// zaten kendimiz çizdiğimiz için hiçbirine gerek yok.
+pub fn no_backdrop(hwnd: HWND) {
+    let blur = DWM_BLURBEHIND { dwFlags: DWM_BB_ENABLE, fEnable: false.into(), ..Default::default() };
+    let set = |what: DWMWINDOWATTRIBUTE, to: i32| {
+        // Eski Windows'ta bu ayarlar yoktur, orada hata beklenir.
+        let _ = unsafe { DwmSetWindowAttribute(hwnd, what, (&raw const to).cast(), 4) };
+    };
+    let _ = unsafe { DwmEnableBlurBehindWindow(hwnd, &blur) };
+    set(DWMWA_SYSTEMBACKDROP_TYPE, DWMSBT_NONE.0);
+    set(DWMWA_NCRENDERING_POLICY, DWMNCRP_DISABLED.0);
+    set(DWMWA_WINDOW_CORNER_PREFERENCE, DWMWCP_DONOTROUND.0);
+    set(DWMWA_BORDER_COLOR, DWMWA_COLOR_NONE as i32);
 }
 
 /// Pencerenin yalnızca verilen parçası var olur; kalanına tıklamak altındaki

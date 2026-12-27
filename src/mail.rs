@@ -35,6 +35,9 @@ pub struct Account {
     pub address: String,
     pub imap: String,
     pub smtp: String,
+    /// Bildirimler listesinden silinen, kutuda okunmamış duran mektuplar.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub cleared: Vec<u32>,
 }
 
 /// Bilinen posta hizmetleri: adresin sonu, sunucular, uygulama şifresinin
@@ -70,7 +73,7 @@ fn service(address: &str) -> Option<&'static Service> {
 /// Tanınmayan adreste sunucu adı, en yaygın düzene göre tahmin edilir.
 fn account(address: &str) -> Account {
     let (imap, smtp) = service(address).map_or_else(|| (format!("imap.{}", domain(address)), format!("smtp.{}", domain(address))), |s| (s.imap.into(), s.smtp.into()));
-    Account { address: address.trim().into(), imap, smtp }
+    Account { address: address.trim().into(), imap, smtp, ..Default::default() }
 }
 
 fn dial(server: &str, port: u16) -> Result<(TcpStream, String, u16), String> {
@@ -239,6 +242,8 @@ pub struct Mail {
     /// 1970'ten beri saniye.
     pub time: i64,
     pub seen: bool,
+    /// Kullanıcı bildirimini sildi.
+    pub cleared: bool,
     id: String,
     references: String,
 }
@@ -255,6 +260,7 @@ fn mail(answer: &Answer) -> Option<Mail> {
         subject: headers.text("subject"),
         time: mime::date(&headers.text("date")).unwrap_or_default(),
         seen: answer.text.contains("\\Seen"),
+        cleared: false,
         id: headers.text("message-id"),
         references: headers.text("references"),
     })
@@ -552,7 +558,12 @@ impl Post {
         self.draw(app);
     }
 
-    fn arrived(&self, app: &App, mails: Vec<Mail>) {
+    fn arrived(&self, app: &App, mut mails: Vec<Mail>) {
+        // Listeden düşen mektubun işareti de unutulur.
+        self.store.change(|saved| saved.cleared.retain(|uid| mails.iter().any(|m| m.uid == *uid && !m.seen)));
+        for mail in &mut mails {
+            mail.cleared = self.store.get().cleared.contains(&mail.uid);
+        }
         let before = self.newest.replace(Some(mails.iter().map(|m| m.uid).max().unwrap_or(0)));
         // İlk bağlanışta eskiler haber verilmez.
         if let Some(before) = before {
@@ -615,13 +626,17 @@ impl Post {
         });
     }
 
-    /// Bildirimden kapatılan mektup okundu sayılır.
-    pub fn mark_read(&self, app: &App, uid: u32) {
-        if let Some(mail) = self.mails.borrow_mut().iter_mut().find(|m| m.uid == uid) {
-            mail.seen = true;
+    /// Bildirimler listesinden siler; mektup kutuda okunmamış kalır.
+    pub fn clear(&self, app: &App, uids: &[u32]) {
+        let mut mails = self.mails.borrow_mut();
+        let gone: Vec<&mut Mail> = mails.iter_mut().filter(|m| uids.contains(&m.uid) && !m.cleared).collect();
+        if gone.is_empty() {
+            return;
         }
+        self.store.change(|saved| saved.cleared.extend(gone.iter().map(|m| m.uid)));
+        gone.into_iter().for_each(|m| m.cleared = true);
+        drop(mails);
         self.draw(app);
-        self.visit(move |imap| imap.ask(&format!("UID STORE {uid} +FLAGS.SILENT (\\Seen)")), |_, _| {});
     }
 
     /// Dinleyen bağlantıyı meşgul etmeyen kısa bir uğrayış.

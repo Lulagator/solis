@@ -3082,3 +3082,18 @@ msgstr "Показывать уведомления в островке"
 
 msgid "Gelen bildirim adada birkaç saniye görünür"
 msgstr "Новое уведомление на несколько секунд появляется в островке"
+
+msgid "Sabitlenenler"
+msgstr "Закреплённые"
+
+msgid "Tümü"
+msgstr "Все"
+
+msgid "Başlat'a sabitle"
+msgstr "Закрепить в меню «Пуск»"
+
+msgid "Başlat'tan kaldır"
+msgstr "Открепить из меню «Пуск»"
+
+msgid "5 dk sonra"
+msgstr "Через 5 мин"

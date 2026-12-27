@@ -203,7 +203,7 @@ impl Inbox {
                 time: toast.time,
             });
         }
-        for mail in app.mail.mails().into_iter().filter(|m| !m.seen) {
+        for mail in app.mail.mails().into_iter().filter(|m| !m.seen && !m.cleared) {
             items.push(Item {
                 row: NoticeRow { glyph: "\u{E715}".into(), app: tr("Posta").into(), title: mail.name.into(), text: mail.subject.into(), hue: 215.0, ..Default::default() },
                 source: Source::Mail(mail.uid),
@@ -220,7 +220,7 @@ impl Inbox {
     pub fn show(&self, app: &App) {
         let visible = app.island.visible_cards(app).contains(&Card::Inbox);
         if app.board.shows(Kind::Notifications) {
-            let count = self.toasts.borrow().len() + app.mail.unread();
+            let count = self.toasts.borrow().len() + app.mail.mails().iter().filter(|m| !m.seen && !m.cleared).count();
             app.tiles.show_inbox(count);
         }
         if visible {
@@ -275,7 +275,8 @@ impl Inbox {
     fn dismiss(&self, app: &App, source: Source) {
         match source {
             Source::Computer(id, _) => self.remove(vec![id]),
-            Source::Mail(uid) => app.mail.mark_read(app, uid),
+            // Silinen bildirim, okunmuş posta değildir; kutuda okunmamış durur.
+            Source::Mail(uid) => app.mail.clear(app, &[uid]),
         }
     }
 
@@ -284,9 +285,10 @@ impl Inbox {
             0..3 => self.filter.set(which),
             // Yalnızca listede görünenler.
             10 => {
-                // Mektuplar toplu işaretlenmez: silinen bildirim, okunmuş posta değildir.
-                let ids = self.rows.borrow().iter().filter_map(|s| if let Source::Computer(id, _) = s { Some(*id) } else { None }).collect();
-                self.remove(ids);
+                let rows = self.rows.take();
+                self.remove(rows.iter().filter_map(|s| if let Source::Computer(id, _) = s { Some(*id) } else { None }).collect());
+                let mails: Vec<u32> = rows.iter().filter_map(|s| if let Source::Mail(uid) = s { Some(*uid) } else { None }).collect();
+                app.mail.clear(app, &mails);
             }
             11 => {
                 let on = !self.quiet.get();

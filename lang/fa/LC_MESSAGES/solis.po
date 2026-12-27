@@ -3082,3 +3082,18 @@ msgstr "نمایش اعلان‌ها در جزیره"
 
 msgid "Gelen bildirim adada birkaç saniye görünür"
 msgstr "اعلان تازه چند ثانیه در جزیره دیده می‌شود"
+
+msgid "Sabitlenenler"
+msgstr "سنجاق‌شده‌ها"
+
+msgid "Tümü"
+msgstr "همه"
+
+msgid "Başlat'a sabitle"
+msgstr "سنجاق به شروع"
+
+msgid "Başlat'tan kaldır"
+msgstr "برداشتن از شروع"
+
+msgid "5 dk sonra"
+msgstr "۵ دقیقه بعد"

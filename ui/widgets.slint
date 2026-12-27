@@ -1,4 +1,4 @@
-import { Theme, Rim, Motion, Icon, IconButton, Badge, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath } from "theme.slint";
+import { Theme, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath } from "theme.slint";
 import { Data, Flash, AppItem, Tile, Hour, Equalizer } from "data.slint";
 import { SkyIcon } from "sky.slint";
 import { SunnyFace } from "festive.slint";
@@ -105,7 +105,7 @@ component TileWidget inherits Cell {
     property <bool> stacked: tile.glyph == "" && tile.sub != "" && tile.text != "";
     if tile.glyph != "": VerticalLayout {
         alignment: center;
-        Pop { glyph: tile.glyph; tint: tile.warn ? Theme.warning : root.tint; on-tint: Theme.on-tint(root.hue); filled: tile.on; up: root.has-hover; down: root.held; }
+        Pop { glyph: tile.glyph; tint: tile.warn && root.hue < 1000 ? Theme.warning : root.tint; on-tint: Theme.on-tint(root.hue); filled: tile.on; up: root.has-hover; down: root.held; }
     }
     if root.stacked: VerticalLayout {
         alignment: center;
@@ -161,7 +161,6 @@ component AppFace inherits Rectangle {
         // Şerit asıl ekranın ölçeğinde hazırlanır; bu bar başka ölçekte olabilir.
         source-clip-width: root.step == 0 ? app.icon.width : round(app.grown.width * (22 + root.step) / 30);
         source-clip-height: root.step == 0 ? app.icon.height : round(app.grown.width * (22 + root.step) / 30);
-        opacity: app.minimized ? 0.55 : app.closed && !app.folder ? 0.8 : 1;
     }
     if app.icon.width == 0: Icon { text: app.folder ? "\u{E8B7}" : "\u{E737}"; font-size: app.folder ? 14px : 16px; color: app.folder ? Theme.muted : Theme.text; }
 }
@@ -185,7 +184,7 @@ component ButtonWidget inherits Cell {
     pad: 6px;
     VerticalLayout {
         alignment: center;
-        if tile.icon.width == 0: Pop { glyph: tile.glyph; tint: tile.warn ? Theme.warning : root.tint; up: root.has-hover; down: root.held; }
+        if tile.icon.width == 0: Pop { glyph: tile.glyph; tint: tile.warn && root.hue < 1000 ? Theme.warning : root.tint; up: root.has-hover; down: root.held; }
         if tile.icon.width > 0: OwnIcon { tile: root.tile; up: root.has-hover; down: root.held; }
     }
     if tile.text != "": Label { text: tile.text; }
@@ -231,7 +230,7 @@ component RingWidget inherits Cell {
     in property <Tile> tile;
     VerticalLayout {
         alignment: center;
-        Ring { size: 20px; thickness: 3; value: tile.value; tint: tile.warn ? Theme.warning : root.tint; }
+        Ring { size: 20px; thickness: 3; value: tile.value; tint: tile.warn && root.hue < 1000 ? Theme.warning : root.tint; }
     }
     if !root.bare: Label { text: tile.text; tight: root.tight; min-width: root.tight ? 0px : tile.chars * 7.8px; }
     if tile.sub != "" && !root.brief: Small { text: tile.sub; tight: root.tight; }
@@ -914,6 +913,8 @@ component IslandWidget inherits Rectangle {
     property <length> timer-room: Data.timer-active ? 34px + Data.timer-text.character-count * 8px : 0px;
     // Ses ya da haber: ada büyür, işi bitince eski haline döner.
     property <bool> flash: Data.flash.kind > 0 && !Data.timer-over;
+    // Süren sayacın kendi düğmeleri: duraklat ve kapat. Müzik çalarken yer onundur.
+    property <bool> keys: Data.timer-active && !Data.timer-over && !Data.media-active && !(root.limit > 0px && root.limit < 132px);
     property <bool> buttons: Data.media-active && !Data.timer-over && !(root.limit > 0px && root.limit - root.timer-room < 132px);
     // Dar adada önce "önceki" düğmesi gider.
     property <bool> three: root.buttons && !(root.limit > 0px && root.limit - root.timer-room < 176px);
@@ -921,7 +922,7 @@ component IslandWidget inherits Rectangle {
     property <length> title-room: root.limit > 0px
         ? root.limit - (root.three ? 172px : root.buttons ? 144px : 76px) - root.timer-room
         : 170px;
-    property <bool> hovered: touch.has-hover || previous.has-hover || toggle.has-hover || next.has-hover;
+    property <bool> hovered: touch.has-hover || previous.has-hover || toggle.has-hover || next.has-hover || pause.has-hover || cancel.has-hover || later.has-hover;
     preferred-width: root.flash ? max(content.preferred-width, Data.flash.kind == 1 ? 210px : 300px) : content.preferred-width + (root.hovered ? 10px : 0px);
 
     Rectangle {
@@ -953,10 +954,19 @@ component IslandWidget inherits Rectangle {
             visible: self.opacity > 0;
             animate opacity { duration: 180ms; }
             padding-left: Data.media-active && !Data.timer-over ? 5px : 16px;
-            padding-right: Data.media-active && !Data.timer-over ? 6px : 16px;
+            padding-right: Data.timer-over || root.keys ? 8px : Data.media-active ? 6px : 16px;
             spacing: 9px;
 
-            if Data.timer-over: Label { text: @tr("Süre doldu"); color: Theme.on-accent; }
+            if Data.timer-over: Rectangle {
+                width: 16px;
+                // Çalarken titreyen zil: kısa bir titreme, sonra es.
+                property <int> beat;
+                Icon { x: (parent.width - self.width) / 2 + (parent.beat < 12 ? 1.5px * sin(parent.beat * 90deg) : 0px); text: "\u{EA8F}"; font-size: 14px; color: Theme.on-accent; }
+                Timer { interval: 60ms; running: !Data.asleep; triggered => { parent.beat = mod(parent.beat + 1, 30); } }
+            }
+            if Data.timer-over: Label { text: Data.timer-kind == 3 ? @tr("Alarm") + " " + Data.timer-text : @tr("Süre doldu"); color: Theme.on-accent; }
+            // Düğmelerin yeri; kendileri tıklamayı alsın diye en üstte durur.
+            if Data.timer-over: Rectangle { width: off.width + (later.visible ? later.width + 4px : 0px); }
 
             if !Data.timer-over && Data.media-active: VerticalLayout {
                 alignment: center;
@@ -975,14 +985,20 @@ component IslandWidget inherits Rectangle {
                     if Data.media-cover-small.width == 0: Icon { text: "\u{E8D6}"; font-size: 12px; }
                 }
             }
-            if !Data.timer-over && Data.media-active && root.title-room >= 30px: Text {
-                max-width: root.title-room;
-                text: Data.media-title;
-                overflow: elide;
-                color: Theme.text;
-                font-size: 12px;
-                font-weight: 600;
-                vertical-alignment: center;
+            if !Data.timer-over && Data.media-active && root.title-room >= 30px: Rectangle {
+                width: min(root.title-room, song.preferred-width);
+                clip: true;
+                song := Text {
+                    x: root.slide * 26px;
+                    width: parent.width;
+                    height: 100%;
+                    text: Data.media-title;
+                    overflow: elide;
+                    color: Theme.text.with-alpha(1 - abs(root.slide));
+                    font-size: 12px;
+                    font-weight: 600;
+                    vertical-alignment: center;
+                }
             }
             if !Data.timer-over && Data.media-active: VerticalLayout {
                 alignment: center;
@@ -990,7 +1006,8 @@ component IslandWidget inherits Rectangle {
             }
             if !Data.timer-over && Data.timer-active: VerticalLayout {
                 alignment: center;
-                Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Theme.muted; }
+                if Data.timer-kind != 1: Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Theme.muted; }
+                if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Theme.muted; }
             }
             // Sabit genişlik: rakam değiştikçe ada saniyede bir oynamasın.
             if !Data.timer-over && Data.timer-active: Label {
@@ -1003,7 +1020,14 @@ component IslandWidget inherits Rectangle {
                 DayPath { width: 26px; horizon: 14px; body: 8px; stroke: 1.5px; sun: Data.sun; night: Data.night; }
             }
             if !Data.timer-over && !Data.media-active && !Data.timer-active: Label { text: Data.time; }
+            // Kurulu alarm saatin yanında sessizce durur.
+            if !Data.timer-over && !Data.media-active && !Data.timer-active && Data.alarm-text != "" && !(root.limit > 0px && root.limit < 176px): HorizontalLayout {
+                spacing: 4px;
+                Icon { text: "\u{EA8F}"; font-size: 10px; color: root.tint; }
+                Small { text: Data.alarm-text; }
+            }
             if root.buttons: Rectangle { width: root.three ? 86px : 58px; }
+            if root.keys: Rectangle { width: 54px; }
         }
 
         FlashView {
@@ -1014,6 +1038,64 @@ component IslandWidget inherits Rectangle {
         }
 
         // Düğmeler içeriğin üstünde dursun ki tıklamayı alsın.
+        off := Rectangle {
+            visible: Data.timer-over && !root.flash;
+            x: parent.width - self.width - 5px;
+            width: off-text.preferred-width + 20px;
+            height: 24px;
+            border-radius: 12px;
+            background: Theme.on-accent.with-alpha(cancel-over.has-hover ? 30% : 18%);
+            off-text := Text { text: @tr("Kapat"); color: Theme.on-accent; font-size: 12px; font-weight: 700; }
+            cancel-over := TouchArea { enabled: parent.visible; clicked => { Data.timer-cancel(); } }
+        }
+        later := TouchArea {
+            accessible-role: button;
+            accessible-label: @tr("5 dk sonra");
+            accessible-action-default => { Data.timer-snooze(); }
+            visible: off.visible && Data.timer-kind == 3 && !(root.limit > 0px && root.limit < 260px);
+            enabled: self.visible;
+            x: off.x - self.width - 4px;
+            width: later-text.preferred-width + 20px;
+            height: 24px;
+            clicked => { Data.timer-snooze(); }
+            Rectangle {
+                border-radius: 12px;
+                background: later.has-hover ? Theme.on-accent.with-alpha(18%) : transparent;
+                later-text := Text { text: @tr("5 dk sonra"); color: Theme.on-accent; font-size: 12px; font-weight: 600; }
+            }
+        }
+        pause := TouchArea {
+            accessible-role: button;
+            accessible-label: Data.timer-running ? @tr("Duraklat") : @tr("Sürdür");
+            accessible-action-default => { Data.timer-toggle(); }
+            x: parent.width - 60px;
+            width: 28px;
+            height: 26px;
+            enabled: root.keys && !root.flash;
+            visible: self.enabled;
+            clicked => { ticks.go(); Data.timer-toggle(); }
+            Rectangle {
+                border-radius: 13px;
+                background: pause.has-hover ? Theme.hover : transparent;
+                ticks := Hop { glyph: Data.timer-running ? "\u{E769}" : "\u{E768}"; }
+            }
+        }
+        cancel := TouchArea {
+            accessible-role: button;
+            accessible-label: @tr("Kapat");
+            accessible-action-default => { Data.timer-cancel(); }
+            x: parent.width - 32px;
+            width: 28px;
+            height: 26px;
+            enabled: root.keys && !root.flash;
+            visible: self.enabled;
+            clicked => { Data.timer-cancel(); }
+            Rectangle {
+                border-radius: 13px;
+                background: cancel.has-hover ? Theme.hover : transparent;
+                Icon { text: "\u{E711}"; font-size: 10px; }
+            }
+        }
         previous := TouchArea {
             accessible-role: button;
             accessible-label: @tr("Önceki");
@@ -1024,11 +1106,11 @@ component IslandWidget inherits Rectangle {
             height: 26px;
             enabled: root.three && !root.flash && Data.media-can-previous;
             visible: root.three && !root.flash;
-            clicked => { Data.media-previous(); }
+            clicked => { back.go(); root.leave(-1); Data.media-previous(); }
             Rectangle {
                 border-radius: 13px;
                 background: previous.has-hover ? Theme.hover : transparent;
-                Icon { text: "\u{E892}"; font-size: 12px; opacity: Data.media-can-previous ? 1 : 0.35; }
+                back := Hop { glyph: "\u{E892}"; opacity: Data.media-can-previous ? 1 : 0.35; }
             }
         }
         toggle := TouchArea {
@@ -1041,11 +1123,11 @@ component IslandWidget inherits Rectangle {
             height: 26px;
             enabled: root.buttons && !root.flash;
             visible: self.enabled;
-            clicked => { Data.media-toggle(); }
+            clicked => { beat.go(); Data.media-toggle(); }
             Rectangle {
                 border-radius: 13px;
                 background: toggle.has-hover ? Theme.hover : transparent;
-                Icon { text: Data.media-playing ? "\u{E769}" : "\u{E768}"; font-size: 12px; }
+                beat := Hop { glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; }
             }
         }
         next := TouchArea {
@@ -1058,14 +1140,26 @@ component IslandWidget inherits Rectangle {
             height: 26px;
             enabled: root.buttons && !root.flash && Data.media-can-next;
             visible: root.buttons && !root.flash;
-            clicked => { Data.media-next(); }
+            clicked => { forth.go(); root.leave(1); Data.media-next(); }
             Rectangle {
                 border-radius: 13px;
                 background: next.has-hover ? Theme.hover : transparent;
-                Icon { text: "\u{E893}"; font-size: 12px; opacity: Data.media-can-next ? 1 : 0.35; }
+                forth := Hop { glyph: "\u{E893}"; opacity: Data.media-can-next ? 1 : 0.35; }
             }
         }
     }
+
+    // Parça değişince adı gidilen yöne kayıp solar, yenisi öbür yandan gelir.
+    property <int> way: 1;
+    property <float> slide;
+    property <bool> jumping;
+    property <string> title: Data.media-title;
+    animate slide { duration: root.jumping ? 0ms : 260ms; easing: ease-out; }
+    function leave(way: int) { root.way = way; root.jumping = false; root.slide = -way * 0.6; back-in.running = true; }
+    changed title => { back-in.running = false; root.jumping = true; root.slide = root.way; arrive.running = true; root.way = 1; }
+    arrive := Timer { interval: 30ms; running: false; triggered => { self.running = false; root.jumping = false; root.slide = 0; } }
+    // Parça değişmediyse adı yerine döner.
+    back-in := Timer { interval: 900ms; running: false; triggered => { self.running = false; root.jumping = false; root.slide = 0; } }
 
     changed hovered => {
         Data.island-hovered(self.hovered, self.absolute-position.x + self.width / 2, self.width);
@@ -1104,7 +1198,7 @@ component UprightIsland inherits Rectangle {
         padding-top: root.media ? 6px : 10px;
         padding-bottom: root.media ? 4px : 10px;
         spacing: 6px;
-        if Data.timer-over: Text { text: @tr("Süre doldu"); color: Theme.on-accent; font-size: 10px; font-weight: 600; horizontal-alignment: center; overflow: elide; }
+        if Data.timer-over: Text { text: Data.timer-kind == 3 ? Data.timer-text : @tr("Süre doldu"); color: Theme.on-accent; font-size: 10px; font-weight: 600; horizontal-alignment: center; overflow: elide; }
         if root.media: HorizontalLayout {
             alignment: center;
             Rectangle {
@@ -1118,7 +1212,7 @@ component UprightIsland inherits Rectangle {
             }
         }
         if root.media: HorizontalLayout { alignment: center; Equalizer { playing: Data.media-playing; tint: root.tint; } }
-        if !Data.timer-over && Data.timer-active: HorizontalLayout { alignment: center; Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Theme.muted; } }
+        if !Data.timer-over && Data.timer-active: HorizontalLayout { alignment: center; if Data.timer-kind != 1: Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Theme.muted; } if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Theme.muted; } }
         if !Data.timer-over && Data.timer-active: Text { text: Data.timer-text; color: Theme.text; font-size: 11px; font-weight: 600; horizontal-alignment: center; }
         if !Data.timer-over && !Data.media-active && !Data.timer-active: HorizontalLayout {
             alignment: center;
@@ -1138,11 +1232,11 @@ component UprightIsland inherits Rectangle {
         height: 26px;
         enabled: root.media;
         visible: self.enabled;
-        clicked => { Data.media-toggle(); }
+        clicked => { beat.go(); Data.media-toggle(); }
         Rectangle {
             border-radius: 13px;
             background: toggle.has-hover ? Theme.hover : transparent;
-            Icon { text: Data.media-playing ? "\u{E769}" : "\u{E768}"; font-size: 12px; }
+            beat := Hop { glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; }
         }
     }
     changed hovered => {
@@ -1183,7 +1277,7 @@ component UprightWidget inherits VerticalLayout {
         property <bool> drawn: (root.style != WidgetStyle.tile || tile.glyph != "") && root.style != WidgetStyle.date && root.style != WidgetStyle.net && root.style != WidgetStyle.hours;
         property <bool> worded: root.style == WidgetStyle.tile || root.style == WidgetStyle.button || root.style == WidgetStyle.ring || root.style == WidgetStyle.graph
             || root.style == WidgetStyle.weather || root.style == WidgetStyle.moon || root.style == WidgetStyle.quote || root.style == WidgetStyle.date;
-        property <color> ink: tile.warn && root.style != WidgetStyle.quote ? Theme.warning : root.style == WidgetStyle.quote ? Theme.text : self.tint;
+        property <color> ink: tile.warn && item.hue < 1000 && root.style != WidgetStyle.quote ? Theme.warning : root.style == WidgetStyle.quote ? Theme.text : self.tint;
         index: root.index;
         hue: item.hue;
         pad: 4px;
