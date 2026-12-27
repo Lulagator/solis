@@ -18,7 +18,7 @@ const SHOWN: Duration = Duration::from_secs(5);
 const STAY: Duration = Duration::from_secs(60);
 const FADE: Duration = Duration::from_millis(360);
 
-type Action = fn(&App);
+pub type Action = fn(&App);
 
 #[derive(Default)]
 pub struct News {

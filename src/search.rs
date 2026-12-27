@@ -483,11 +483,57 @@ impl SearchBox {
                         open(&catalog::shell_name(&admin), true);
                     }),
                 ];
-                if catalog::is_shortcut(&id) {
+                // Sabitlenenlerin ilk sırasındakinin taşınacak yeri yok.
+                if pinned && self.pins.borrow().first() != Some(&id) {
+                    let id = id.clone();
+                    items.insert(1, menu::item("\u{E74A}", tr("Başa taşı"), move |app| {
+                        app.search.change_pins(|pins| {
+                            pins.retain(|p| *p != id);
+                            pins.insert(0, id.clone());
+                        });
+                    }));
+                }
+                let family = crate::uninstall::family(&id).map(str::to_owned);
+                if family.is_none() {
+                    let id = id.clone();
                     items.push(menu::item("\u{E838}", tr("Dosya konumunu aç"), move |app| {
                         app.search.close(false);
-                        menu::reveal(&id);
+                        let id = id.clone();
+                        // Kısayolun kendisi, kısayolu yoksa programın dosyası.
+                        catalog::worker(move || {
+                            let place = if catalog::is_shortcut(&id) { id } else { catalog::program_of(&id) };
+                            if !place.starts_with("shell:") {
+                                menu::reveal(&place);
+                            }
+                        });
                     }));
+                }
+                items.push(menu::separator());
+                items.push(menu::item("\u{E713}", tr("Uygulama ayarları"), move |app| {
+                    app.search.close(false);
+                    match &family {
+                        Some(family) => crate::launch(&format!("ms-settings:appsfeatures-app?{family}")),
+                        None => crate::launch("ms-settings:appsfeatures"),
+                    }
+                }));
+                if !crate::uninstall::is_part_of_windows(&id) {
+                    let name = entry.title.clone();
+                    items.push(
+                        menu::item("\u{E74D}", tr("Kaldır"), move |app| {
+                            let (id, name) = (id.clone(), name.clone());
+                            app.menu.show_page(None, vec![
+                                menu::header(Image::default(), "\u{E74D}", trf!("{} kaldırılsın mı?", name)),
+                                menu::item("\u{E74D}", tr("Evet, kaldır"), move |app| {
+                                    app.search.close(false);
+                                    crate::uninstall::start(id.clone(), name.clone());
+                                })
+                                .danger(),
+                                menu::item("\u{E711}", tr("Vazgeç"), |_| {}),
+                            ]);
+                        })
+                        .danger()
+                        .page(),
+                    );
                 }
                 items
             }
@@ -925,14 +971,24 @@ pub fn open(what: &str, admin: bool) {
 /// Windows cevap verene kadar bekler. Arama kutusu öne geçme hakkını kapanmadan
 /// önce yeni pencereye böyle devreder.
 fn open_now(what: &str, admin: bool) {
+    run(what, "", admin);
+}
+
+/// Programı verilen bilgiyle başlatır.
+pub fn open_with(what: &str, arguments: &str) {
+    run(what, arguments, false);
+}
+
+fn run(what: &str, arguments: &str, admin: bool) {
     let verb = HSTRING::from(if admin { "runas" } else { "open" });
-    let file = HSTRING::from(what);
+    let (file, arguments) = (HSTRING::from(what), HSTRING::from(arguments));
     let mut order = SHELLEXECUTEINFOW {
         cbSize: size_of::<SHELLEXECUTEINFOW>() as u32,
         // Çağıran iş parçacığı hemen bitebilir; iş yarım kalmasın.
         fMask: SEE_MASK_NOASYNC,
         lpVerb: PCWSTR(verb.as_ptr()),
         lpFile: PCWSTR(file.as_ptr()),
+        lpParameters: PCWSTR(arguments.as_ptr()),
         nShow: SW_SHOWNORMAL.0,
         ..Default::default()
     };

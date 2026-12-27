@@ -1,6 +1,6 @@
 import { Theme, Motion, Glass, Rim } from "theme.slint";
 import { WidgetHost, WidgetItem, WidgetStyle, PillItem } from "widgets.slint";
-import { Data, Flash, AppItem, Tile, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour } from "data.slint";
+import { Data, Flash, AppItem, SideApps, Tile, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour } from "data.slint";
 import { Panel, PanelData, CardKind, CardItem } from "panel.slint";
 import { Search, SearchRow, Letter } from "search.slint";
 import { Tooltip, Notice } from "popups.slint";
@@ -16,7 +16,7 @@ import { Welcome } from "welcome.slint";
 
 export { Panel, PanelData, CardKind, CardItem, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour }
 export { Search, SearchRow, Letter, Switcher, SwitchItem, Preview, Lens, Quick, QuickTile, QuickRow, Menu, MenuRow, Clips, ClipRow, Capture, Welcome }
-export { Theme, Data, Flash, Tile, WidgetItem, WidgetStyle, PillItem, AppItem, Tooltip, Notice, Studio, PaletteItem, Bead, ThemeCard, SwitchCard }
+export { Theme, Data, Flash, SideApps, Tile, WidgetItem, WidgetStyle, PillItem, AppItem, Tooltip, Notice, Studio, PaletteItem, Bead, ThemeCard, SwitchCard }
 
 // Tahta. Üstünde ne olacağını ve nerede duracağını kullanıcı belirler.
 export component Bar inherits Window {
@@ -40,6 +40,9 @@ export component Bar inherits Window {
     // Sürüklenen widget bırakılınca buraya oturacak.
     in property <length> slot-x;
     in property <length> slot-width: 0px;
+    // Klasörden çekilen uygulamanın simgesi ve bar boyunca yeri.
+    in property <image> visitor;
+    in property <length> visitor-x;
 
     callback resized();
     callback widget-width(int, length);
@@ -153,12 +156,16 @@ export component Bar inherits Window {
     }
 
     if root.slot-width > 0: Rectangle {
-        x: root.upright ? 4px : root.slot-x;
-        y: root.upright ? root.slot-x : 4px;
-        width: root.upright ? root.depth : root.slot-width;
-        height: root.upright ? root.slot-width : root.depth;
-        border-radius: Theme.corner;
-        background: Theme.accent.with-alpha(12%);
+        // İki simgenin arasına girecekse ince bir çizgi yeter.
+        property <bool> line: root.slot-width < 8px;
+        property <length> inset: self.line ? 8px : 4px;
+        property <length> long: root.depth - 2 * (self.inset - 4px);
+        x: root.upright ? self.inset : root.slot-x;
+        y: root.upright ? root.slot-x : self.inset;
+        width: root.upright ? self.long : root.slot-width;
+        height: root.upright ? root.slot-width : self.long;
+        border-radius: self.line ? 1.5px : Theme.corner;
+        background: Theme.accent.with-alpha(self.line ? 100% : 20%);
         animate x, y { duration: 260ms; easing: Motion.soft; }
     }
 
@@ -189,6 +196,16 @@ export component Bar inherits Window {
         depth: root.depth;
         editing: true;
         ghost: true;
+    }
+
+    if root.visitor.width > 0: Rectangle {
+        x: root.upright ? (parent.width - self.width) / 2 : root.visitor-x - self.width / 2;
+        y: root.upright ? root.visitor-x - self.height / 2 : (parent.height - self.height) / 2;
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+        background: Theme.hover;
+        Image { width: 22px; height: 22px; source: root.visitor; image-rendering: smooth; }
     }
 
     if root.desktop-width > 0: Rectangle {

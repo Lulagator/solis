@@ -60,7 +60,7 @@ pub fn separator() -> Item {
 }
 
 impl Item {
-    fn danger(mut self) -> Self {
+    pub fn danger(mut self) -> Self {
         self.row.danger = true;
         self
     }
@@ -70,7 +70,7 @@ impl Item {
         self
     }
 
-    fn page(mut self) -> Self {
+    pub fn page(mut self) -> Self {
         self.row.mark = MORE.into();
         self.keeps_open = true;
         self
@@ -140,6 +140,21 @@ impl MenuBox {
         });
         ui.on_hovered(|row, x, y| {
             with_app(|app| app.menu.hovered(app, usize::try_from(row).ok(), x, y));
+        });
+        ui.on_pulled(|row, out, dropped| {
+            with_app(|app| {
+                let Some(folder) = app.menu.folder() else { return };
+                // Çekilen simge kutunun dışında da görünsün diye pencerenin tamamı açılır.
+                if dropped {
+                    app.menu.ui.invoke_report_shape();
+                } else {
+                    let size = app.menu.ui.window().size();
+                    popup::clip(app.menu.hwnd, 0, 0, size.width as i32, size.height as i32);
+                }
+                app.menu.label_timer.stop();
+                app.hide_tooltip();
+                crate::folders::dragged(app, &folder, row as usize, out, dropped);
+            });
         });
         ui.on_renamed(|name| {
             with_app(|app| {
@@ -386,7 +401,7 @@ impl MenuBox {
         }
     }
 
-    fn show_page(&self, parent: Option<fn(&App) -> Vec<Item>>, items: Vec<Item>) {
+    pub fn show_page(&self, parent: Option<fn(&App) -> Vec<Item>>, items: Vec<Item>) {
         self.fill(items);
         self.parent.set(parent);
     }
@@ -396,7 +411,7 @@ impl MenuBox {
 pub fn open_for_pointer(app: &App) {
     app.close_popups();
     let kind = app.board.under_pointer();
-    if kind == Some(Kind::Apps)
+    if kind.is_some_and(|kind| kind == Kind::Apps || kind.side() > 0)
         && let Some(row) = app.here().hovered.get()
     {
         if let Some(folder) = app.apps.folder(row) {

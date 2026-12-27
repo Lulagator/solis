@@ -3160,3 +3160,33 @@ msgstr "Leistenstil"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "Hängt bunte Lichter an die Leiste"
+
+msgid "Yan uygulamalar"
+msgstr "Seitliche Apps"
+
+msgid "Yan uygulamalar 2"
+msgstr "Seitliche Apps 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Seitliche Apps 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Apps, die du hierher gezogen hast."
+
+msgid "Kaldır"
+msgstr "Deinstallieren"
+
+msgid "{} kaldırılsın mı?"
+msgstr "{} deinstallieren?"
+
+msgid "Evet, kaldır"
+msgstr "Ja, deinstallieren"
+
+msgid "Başa taşı"
+msgstr "An den Anfang"
+
+msgid "Uygulama ayarları"
+msgstr "App-Einstellungen"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows hat diese App nicht deinstalliert"

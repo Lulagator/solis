@@ -3160,3 +3160,33 @@ msgstr "바 스타일"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "바를 따라 색색의 전구를 답니다"
+
+msgid "Yan uygulamalar"
+msgstr "옆 앱"
+
+msgid "Yan uygulamalar 2"
+msgstr "옆 앱 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "옆 앱 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "여기로 끌어온 앱입니다."
+
+msgid "Kaldır"
+msgstr "제거"
+
+msgid "{} kaldırılsın mı?"
+msgstr "{}을(를) 제거할까요?"
+
+msgid "Evet, kaldır"
+msgstr "네, 제거합니다"
+
+msgid "Başa taşı"
+msgstr "맨 앞으로 이동"
+
+msgid "Uygulama ayarları"
+msgstr "앱 설정"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows가 이 앱을 제거하지 못했습니다"

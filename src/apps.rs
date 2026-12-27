@@ -17,7 +17,8 @@ use windows::core::{BOOL, PCWSTR, w};
 use crate::lang::tr;
 use crate::icon::Face;
 use crate::trayhost::Progress;
-use crate::{AppItem, icon, popup};
+use crate::widgets::Kind;
+use crate::{AppItem, SideApps, icon, popup};
 
 /// `HSHELL_REDRAW`, pencere dikkat isterken gelen biçimi.
 const HSHELL_FLASH: u32 = HSHELL_REDRAW | 0x8000;
@@ -68,6 +69,9 @@ pub struct Pin {
     pub name: String,
     /// Klasörlerde "folder:" ile başlayan bir numara.
     pub program: String,
+    /// Hangi yan grupta durduğu (`Kind::SIDES`), 0 ise öteki uygulamaların arasında.
+    #[serde(default, skip_serializing_if = "is_zero")]
+    pub side: usize,
     /// Klasörün içindekiler.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub apps: Vec<Pin>,
@@ -75,7 +79,7 @@ pub struct Pin {
 
 impl Pin {
     fn app(name: &str, program: &str) -> Self {
-        Self { name: name.to_owned(), program: program.to_owned(), apps: Vec::new() }
+        Self { name: name.to_owned(), program: program.to_owned(), ..Default::default() }
     }
 
     fn is_folder(&self) -> bool {
@@ -83,9 +87,14 @@ impl Pin {
     }
 }
 
+fn is_zero(side: &usize) -> bool {
+    *side == 0
+}
+
 const FOLDER: &str = "folder:";
 /// Bir klasöre sığan uygulama sayısı.
 pub const FOLDER_ROOM: usize = 18;
+const SIDES: usize = Kind::SIDES.len();
 /// Sırası hatırlanan program sayısı.
 const REMEMBERED: usize = 80;
 
@@ -204,6 +213,11 @@ pub struct Apps {
     /// Barda olmasa da haber gönderen pencerelerin işaretleri.
     marks: RefCell<HashMap<isize, Mark>>,
     model: Rc<VecModel<AppItem>>,
+    /// Yan grupların simgeleri ve arayüze giden hali.
+    side_models: [Rc<VecModel<AppItem>>; SIDES],
+    sides: Rc<VecModel<SideApps>>,
+    /// Hangi yan gruplar barda? Kaldırılanın uygulamaları ötekilerin arasına döner.
+    open_sides: Cell<[bool; SIDES]>,
     refresh: Timer,
     pins: RefCell<Vec<Pin>>,
     order: RefCell<Vec<String>>,
@@ -263,11 +277,15 @@ impl Apps {
             crate::config::set_aside(&pin_file);
             Pins::default()
         });
+        let side_models: [Rc<VecModel<AppItem>>; SIDES] = Default::default();
         let apps = Rc::new(Self {
             windows: RefCell::default(),
             active: Cell::default(),
             marks: RefCell::default(),
             model: Rc::default(),
+            sides: Rc::new(side_models.iter().map(|m| SideApps { first: 0, items: m.clone().into() }).collect::<Vec<_>>().into()),
+            side_models,
+            open_sides: Cell::default(),
             refresh: Timer::default(),
             pins: RefCell::new(saved.apps),
             order: RefCell::new(saved.order),
@@ -303,6 +321,76 @@ impl Apps {
         self.model.clone().into()
     }
 
+    pub fn sides(&self) -> ModelRc<SideApps> {
+        self.sides.clone().into()
+    }
+
+    /// Programın durduğu grup; penceresi sabit simgesinin yanındadır.
+    fn side_of(&self, program: &str) -> usize {
+        let side = self.pins.borrow().iter().find(|p| same(&p.program, program)).map_or(0, |p| p.side);
+        if side > 0 && self.open_sides.get().get(side - 1) == Some(&true) { side } else { 0 }
+    }
+
+    /// Gruptaki simge sayısı.
+    pub fn count(&self, side: usize) -> usize {
+        side.checked_sub(1).map_or(self.model.row_count(), |at| self.side_models[at].row_count())
+    }
+
+    /// Simge kendi yan grubunda tek başınaysa o grup.
+    pub fn alone(&self, program: &str) -> Option<usize> {
+        let side = self.side_of(program);
+        (side > 0 && self.pins.borrow().iter().filter(|p| p.side == side).count() == 1).then_some(side)
+    }
+
+    /// Simgenin programı ya da klasörünün numarası.
+    pub fn program_at(&self, index: usize) -> Option<String> {
+        self.slot(index).map(|slot| slot.program)
+    }
+
+    /// Yeni bir yan grup açılacak: başka düzenden kalan kayıtlar oraya doluşmasın.
+    pub fn clear_side(&self, side: usize) {
+        self.pins.borrow_mut().iter_mut().filter(|p| p.side == side).for_each(|p| p.side = 0);
+    }
+
+    /// Uygulamayı ya da klasörü `side` grubunun `at` numaralı yerine koyar. Klasörün
+    /// içindeyse oradan çıkar. Yan grupta ancak sabitlenmiş olanlar durur.
+    pub fn settle(&self, program: &str, name: &str, side: usize, at: usize) {
+        self.held.set(false);
+        {
+            let mut pins = self.pins.borrow_mut();
+            let mut inside = None;
+            for pin in pins.iter_mut() {
+                if let Some(at) = pin.apps.iter().position(|a| same(&a.program, program)) {
+                    inside = Some(pin.apps.remove(at));
+                }
+            }
+            match pins.iter_mut().find(|p| same(&p.program, program)) {
+                Some(pin) => pin.side = side,
+                None if inside.is_some() || side > 0 => pins.push(Pin { side, ..inside.unwrap_or_else(|| Pin::app(name, program)) }),
+                None => {}
+            }
+        }
+        {
+            let sides: Vec<usize> = self.slots.borrow().iter().map(|s| self.side_of(&s.program)).collect();
+            let mut slots = self.slots.borrow_mut();
+            let mut mine = Vec::new();
+            let mut others = Vec::new();
+            for (slot, side) in slots.drain(..).zip(sides) {
+                if same(&slot.program, program) { mine.push(slot) } else { others.push((slot, side)) }
+            }
+            if mine.is_empty() {
+                mine.push(Slot { hwnd: HWND::default(), program: program.to_owned() });
+            }
+            // Grubun `at` numaralı simgesinin önü, grup kısaysa sonu.
+            let members: Vec<usize> = others.iter().enumerate().filter(|(_, (_, s))| *s == side).map(|(i, _)| i).collect();
+            let to = members.get(at).copied().or(members.last().map(|last| last + 1)).unwrap_or(others.len());
+            slots.extend(others.into_iter().map(|(slot, _)| slot));
+            slots.splice(to..to, mine);
+        }
+        self.remember_order();
+        self.change_pins(|_| {});
+    }
+
     fn slot(&self, index: usize) -> Option<Slot> {
         self.slots.borrow().get(index).cloned()
     }
@@ -325,7 +413,7 @@ impl Apps {
     }
 
     pub fn icon(&self, index: usize) -> Image {
-        self.model.row_data(index).map(|row| row.icon).unwrap_or_default()
+        self.slot(index).and_then(|slot| self.row(&slot)).map(|row| row.icon).unwrap_or_default()
     }
 
     /// Simgenin programı. Klasörlerde yoktur.
@@ -336,7 +424,7 @@ impl Apps {
     /// `from` ve sonrasında duran simgeler: penceresi, programı, adı ve görünüşü.
     pub fn rest(&self, from: usize) -> Vec<(Option<HWND>, String, String, AppItem)> {
         let slots = self.slots.borrow();
-        let rest = slots.iter().skip(from).filter_map(|slot| {
+        let rest = slots.iter().take(self.model.row_count()).skip(from).filter_map(|slot| {
             let face = self.row(slot)?;
             let window = Some(slot.hwnd).filter(|hwnd| !hwnd.is_invalid());
             let name = window.map_or_else(|| face.name.to_string(), |hwnd| title(hwnd).into());
@@ -425,7 +513,11 @@ impl Apps {
         self.save();
         self.publish();
         // Orta bölgenin yeri sabitlenenlerin sayısına bağlı.
-        crate::with_app(|app| app.board.refresh());
+        crate::with_app(|app| {
+            let used = std::array::from_fn(|i| self.pins.borrow().iter().any(|p| p.side == i + 1));
+            app.board.drop_empty_sides(used);
+            app.board.refresh();
+        });
     }
 
     fn save(&self) {
@@ -487,6 +579,7 @@ impl Apps {
         let taken: Vec<u32> = self.pins.borrow().iter().filter_map(|p| p.program.strip_prefix(FOLDER)?.parse().ok()).collect();
         let number = (1..).find(|n| !taken.contains(n)).unwrap_or(1);
         let folder = format!("{FOLDER}{number}");
+        let side = apps.first().map_or(0, |(program, _)| self.side_of(program));
         // Klasör, kendisine çevrilen simgenin yerinde dursun.
         if let Some((program, _)) = apps.first()
             && let Some(slot) = self.slots.borrow_mut().iter_mut().find(|s| same(&s.program, program))
@@ -500,7 +593,7 @@ impl Apps {
                 pin.apps.retain(|a| !apps.iter().any(|(program, _)| same(program, &a.program)));
             }
             let inside = apps.iter().map(|(program, name)| Pin::app(name, program)).collect();
-            pins.push(Pin { name: tr("Klasör").into(), program: folder.clone(), apps: inside });
+            pins.push(Pin { name: tr("Klasör").into(), program: folder.clone(), side, apps: inside });
         });
         folder
     }
@@ -837,9 +930,19 @@ impl Apps {
             let open: Vec<(HWND, &str)> = windows.iter().map(|w| (w.hwnd, w.program.as_str())).collect();
             arrange(&self.slots.borrow(), &open, &self.pins.borrow(), &self.order.borrow())
         };
-        let (slots, rows): (Vec<Slot>, Vec<AppItem>) = slots.into_iter().filter_map(|slot| self.row(&slot).map(|row| (slot, row))).unzip();
-        self.slots.replace(slots);
+        let mut slots = slots;
+        slots.sort_by_cached_key(|slot| self.side_of(&slot.program));
+        let (slots, mut rows): (Vec<Slot>, Vec<AppItem>) = slots.into_iter().filter_map(|slot| self.row(&slot).map(|row| (slot, row))).unzip();
+        let start = |side: usize| slots.iter().position(|slot| self.side_of(&slot.program) >= side).unwrap_or(slots.len());
+        for side in (1..=SIDES).rev() {
+            let (first, model) = (start(side), &self.side_models[side - 1]);
+            crate::cards::sync_rows(model, rows.split_off(first));
+            if self.sides.row_data(side - 1).is_some_and(|old| old.first != first as i32) {
+                self.sides.set_row_data(side - 1, SideApps { first: first as i32, items: model.clone().into() });
+            }
+        }
         crate::cards::sync_rows(&self.model, rows);
+        self.slots.replace(slots);
     }
 
     fn handle(&self, event: u32, hwnd: HWND) {
@@ -907,8 +1010,17 @@ pub fn shell_event(code: usize, hwnd: HWND) {
 /// Kapalıyken de barda duran simgelerin sayısı.
 pub fn pinned() -> usize {
     let mut count = 0;
-    with(|apps| count = apps.pins.borrow().len());
+    with(|apps| count = apps.pins.borrow().iter().filter(|p| p.side == 0 || !apps.open_sides.get()[p.side - 1]).count());
     count
+}
+
+/// Barda duran yan gruplar değişmiş olabilir.
+pub fn set_sides(open: [bool; SIDES]) {
+    with(|apps| {
+        if apps.open_sides.replace(open) != open {
+            apps.publish();
+        }
+    });
 }
 
 fn with(action: impl FnOnce(&Apps)) {
@@ -1277,7 +1389,7 @@ mod tests {
 
     #[test]
     fn windows_of_a_folder_stay_inside_it() {
-        let folder = Pin { name: "Oyunlar".into(), program: "folder:1".into(), apps: vec![pin("a"), pin("c")] };
+        let folder = Pin { name: "Oyunlar".into(), program: "folder:1".into(), side: 0, apps: vec![pin("a"), pin("c")] };
         let open = [(hwnd(1), "a"), (hwnd(2), "b")];
         let slots = arrange(&[], &open, &[pin("z"), folder.clone()], &[]);
         assert_eq!(text(&slots), "z folder:1 b2");

@@ -279,9 +279,69 @@ fn mirror(icon: &Image) -> Image {
 
 /// Simgenin baskın rengi, koyu ve açık zeminde görünecek parlaklıkta.
 fn glow(pixels: &Pixels) -> slint::Color {
-    let tone = crate::palette::from_pixels(pixels.as_slice().iter().filter(|p| p.a > 200).map(|p| [p.r, p.g, p.b]));
-    let [r, g, b] = tone.glow();
+    let [r, g, b] = tone_of(pixels).glow();
     slint::Color::from_rgb_u8(r, g, b)
+}
+
+fn tone_of(pixels: &Pixels) -> crate::palette::Tone {
+    crate::palette::from_pixels(pixels.as_slice().iter().filter(|p| p.a > 200).map(|p| [p.r, p.g, p.b]))
+}
+
+/// Görüntünün baskın tonu.
+pub fn tone(image: &Image) -> crate::palette::Tone {
+    image.to_rgba8_premultiplied().map(|pixels| tone_of(&pixels)).unwrap_or_default()
+}
+
+/// Plağın adadaki eni ve bir dönüşündeki kare sayısı; `Disc` ile aynı.
+const RECORD: f32 = 28.0;
+const TURNS: u32 = 48;
+
+/// Kapağı ortasında taşıyan plak, dönüşünün bütün kareleriyle alt alta. Işığın
+/// yansıması dönmez: plak döner, lamba yerinde durur.
+pub fn record(cover: &Image) -> Image {
+    let Some(cover) = cover.to_rgba8_premultiplied().filter(|p| p.width().min(p.height()) > 0) else { return Image::default() };
+    let side = (RECORD * scale()).round().max(8.0) as u32;
+    let (label, fine) = (0.74, 3);
+    let cover = shrink(&cover, ((side as f32 * label).ceil() as u32 * 2).min(cover.width().min(cover.height())));
+    let (texels, edge) = (cover.as_slice(), cover.width() as i32);
+    // Noktaların içindeki örnekler: merkezden yönü, uzaklığı ve üstüne vuran ışık.
+    let mut spots = Vec::with_capacity((side * side * fine * fine) as usize);
+    for i in 0..side * side * fine * fine {
+        let along = |v: u32| (v as f32 + 0.5) / (side * fine) as f32 * 2.0 - 1.0;
+        let (within, at) = (i % (fine * fine), i / (fine * fine));
+        let (x, y) = (along(at % side * fine + within % fine), along(at / side * fine + within / fine));
+        let shine = (2.0 * (y.atan2(x) - 0.9)).cos().max(0.0).powi(6);
+        spots.push((x, y, x.hypot(y), shine));
+    }
+    let mut whole = Pixels::new(side, side * TURNS);
+    for (at, pixel) in whole.make_mut_slice().iter_mut().enumerate() {
+        let (turn, at) = (at as u32 / (side * side), at as u32 % (side * side));
+        let (sin, cos) = (-(turn as f32) / TURNS as f32 * std::f32::consts::TAU).sin_cos();
+        let mut sum = [0f32; 4];
+        for (x, y, far, shine) in &spots[(at * fine * fine) as usize..((at + 1) * fine * fine) as usize] {
+            let color = if *far > 1.0 {
+                continue;
+            } else if *far > label {
+                // Oluklar: iç içe ince halkalar.
+                let groove = ((far - label) * 46.0).sin() * 5.0;
+                [24.0 + groove + shine * 84.0; 3]
+            } else if *far < 0.09 {
+                [14.0; 3]
+            } else if *far < 0.14 {
+                [208.0; 3]
+            } else {
+                let texel = |v: f32| (((v / label + 1.0) / 2.0 * edge as f32) as i32).clamp(0, edge - 1);
+                let texel = texels[(texel(x * sin + y * cos) * edge + texel(x * cos - y * sin)) as usize];
+                [texel.r, texel.g, texel.b].map(|c| c as f32 * (1.0 - shine * 0.16) + shine * 41.0)
+            };
+            for (sum, c) in sum.iter_mut().zip([color[0], color[1], color[2], 255.0]) {
+                *sum += c;
+            }
+        }
+        let [r, g, b, a] = sum.map(|c| (c / (fine * fine) as f32).round() as u8);
+        *pixel = Rgba8Pixel { r, g, b, a };
+    }
+    Image::from_rgba8_premultiplied(whole)
 }
 
 /// En çok dört küçük simge, `side` boyunda tek bir simgede.
@@ -448,7 +508,7 @@ pub fn rim(pixels: Pixels) -> Pixels {
 
 #[cfg(test)]
 mod tests {
-    use super::{Pixels, Rgba8Pixel, alpha, pixels_from, plate, rim, shrink};
+    use super::*;
 
     #[test]
     fn white_icons_get_a_dark_rim_and_colored_ones_stay() {
@@ -506,6 +566,24 @@ mod tests {
         assert_eq!(first([255, 100, 0, 128]), Rgba8Pixel { r: 0, g: 50, b: 128, a: 128 });
         assert_eq!(first([60, 100, 0, 128]), Rgba8Pixel { r: 0, g: 100, b: 60, a: 128 });
         assert_eq!(first([60, 100, 0, 0]), Rgba8Pixel { r: 0, g: 100, b: 60, a: 255 });
+    }
+
+    #[test]
+    fn the_record_turns_and_its_light_stays() {
+        let mut cover = Pixels::new(200, 200);
+        for (i, p) in cover.make_mut_slice().iter_mut().enumerate() {
+            *p = if i < 200 * 100 { Rgba8Pixel { r: 220, g: 20, b: 20, a: 255 } } else { Rgba8Pixel { r: 20, g: 20, b: 220, a: 255 } };
+        }
+        let disc = record(&Image::from_rgba8_premultiplied(cover)).to_rgba8_premultiplied().unwrap();
+        let side = disc.width();
+        assert_eq!(disc.height(), side * TURNS);
+        let at = |turn: u32, x: u32, y: u32| disc.as_slice()[((turn * side + y) * side + x) as usize];
+        // Yarım dönüşte üstteki renk alta iner; köşeler saydam, kenar yerinde kalır.
+        let top = side * 3 / 10;
+        assert!(at(0, side / 2, top).r > 150 && at(TURNS / 2, side / 2, top).b > 150);
+        assert_eq!(at(7, 0, 0).a, 0);
+        assert_eq!(at(0, 2, side / 2), at(TURNS / 4, 2, side / 2));
+        assert_eq!(record(&Image::default()).size().width, 0);
     }
 
     #[test]

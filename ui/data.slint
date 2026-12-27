@@ -24,6 +24,13 @@ export struct AppItem {
     progress-state: int,
 }
 
+// Uygulamaların bir kısmı başka widget'ların yanında durur: her grubun
+// ilkinin bütün sıradaki yeri ve simgeleri.
+export struct SideApps {
+    first: int,
+    items: [AppItem],
+}
+
 // Bir widget'ın o an gösterdikleri. Hangisinin kullanıldığı görünüşüne bağlı.
 export struct Tile {
     glyph: string,
@@ -175,11 +182,12 @@ export global Data {
     in property <Flash> flash;
     callback flash-clicked();
     in property <[AppItem]> apps;
+    in property <[SideApps]> side-apps;
     in property <bool> files-over;
     // Sürüklenen dosyanın bar boyunca yeri, bu barın üstünde değilse eksi.
     in property <length> files-at: -1px;
     // Dosyanın üstünde durduğu simgenin sırası ve ortası, yoksa -1.
-    callback files-aimed(int, length);
+    callback files-aimed(int, int, length);
     // Bar tam ekran bir uygulamanın arkasında: hiçbir şey oynamasın.
     in property <bool> asleep;
     // Bar solda ya da sağda: widget'lar alt alta durur.
@@ -197,6 +205,10 @@ export global Data {
     // Simge sürükleniyor: sıra o sırada dışarıdan değişmesin.
     callback app-drag(bool);
     callback app-moved(int, int);
+    // Simge kendi grubunun dışında geziyor: sırası ve bar boyunca yeri, içerideyse -1.
+    callback app-over(int, length);
+    // Grubunun dışına, bar boyunca verilen yere bırakıldı.
+    callback app-left(int, length);
     // Simge bir başkasının ya da klasörün üstüne bırakıldı.
     callback app-joined(int, int);
     callback show-desktop();
@@ -246,6 +258,10 @@ export global Data {
     in property <image> media-cover;
     in property <image> media-cover-middle;
     in property <image> media-cover-small;
+    // Kapağı ortasında taşıyan plak; dönüşünün 48 karesi alt alta.
+    in property <image> media-record;
+    // Kapağın baskın tonu, renksizse -1. Yalnızca bardaki ada kullanır.
+    in property <float> media-hue: -1;
     in property <float> media-progress;
     in property <string> media-position;
     in property <string> media-length;

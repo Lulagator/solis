@@ -256,6 +256,7 @@ macro_rules! copied {
 copied! {
     get_flash set_flash,
     get_apps set_apps,
+    get_side_apps set_side_apps,
     get_files_over set_files_over,
     get_asleep set_asleep,
     get_tiles set_tiles,
@@ -285,6 +286,8 @@ copied! {
     get_media_cover set_media_cover,
     get_media_cover_middle set_media_cover_middle,
     get_media_cover_small set_media_cover_small,
+    get_media_record set_media_record,
+    get_media_hue set_media_hue,
     get_media_progress set_media_progress,
     get_media_position set_media_position,
     get_media_length set_media_length,

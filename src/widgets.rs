@@ -75,7 +75,15 @@ impl Kind {
     /// Çiziminde kendi rengini kullanıyor mu? Ötekilerde renk seçmek bir şey değiştirmez.
     pub fn has_color(self) -> bool {
         use WidgetStyle::*;
-        !matches!(self.info().style, Search | Apps | Space | Separator | Tray | Moon | Weather | Hours | Music | Sunny)
+        !matches!(self.info().style, Search | Apps | Side | Space | Separator | Tray | Moon | Weather | Hours | Music | Sunny)
+    }
+
+    /// Başka widget'ların yanında duran uygulamaların grupları.
+    pub const SIDES: [Kind; 3] = [Kind::Side, Kind::Side2, Kind::Side3];
+
+    /// Kaçıncı yan grup, birden başlar; değilse 0.
+    pub fn side(self) -> usize {
+        Self::SIDES.iter().position(|k| *k == self).map_or(0, |at| at + 1)
     }
 
     /// Yalnızca yazıdan oluşan, simgeye indirilemeyen widget'lar.
@@ -108,7 +116,7 @@ macro_rules! cards {
 
 kinds! {
     Apps Apps 0 -1 (Favorites) "\u{E737}" "Açık pencereler" "Açık pencerelerin simgeleri.";
-    Island Island 0 285 () "\u{E8D6}" "Dinamik ada" "Saat, müzik ve sayaç. Tıklayınca panel açılır.";
+    Island Island 0 -1 () "\u{E8D6}" "Dinamik ada" "Saat, müzik ve sayaç. Tıklayınca panel açılır.";
     Start Start 0 255 () "\u{E71D}" "Başlat" "Uygulama aramasını açar.";
     SearchBox Search 0 -1 () "\u{E721}" "Arama kutusu" "Uygulama, dosya ve ayar arar.";
     QuickPanel Quick 0 255 () "\u{E9E9}" "Hızlı panel" "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir.";
@@ -118,6 +126,9 @@ kinds! {
     Separator2 Separator 0 -1 () "\u{E784}" "Ayraç 2" "İki widget'ın arasına ince çizgi.";
     Separator3 Separator 0 -1 () "\u{E784}" "Ayraç 3" "İki widget'ın arasına ince çizgi.";
     Space Space 0 -1 () "\u{E76F}" "Boşluk" "İki widget'ın arasına boş yer.";
+    Side Side 0 -1 () "\u{E737}" "Yan uygulamalar" "Buraya sürüklediğin uygulamalar.";
+    Side2 Side 0 -1 () "\u{E737}" "Yan uygulamalar 2" "Buraya sürüklediğin uygulamalar.";
+    Side3 Side 0 -1 () "\u{E737}" "Yan uygulamalar 3" "Buraya sürüklediğin uygulamalar.";
     Space2 Space 0 -1 () "\u{E76F}" "Boşluk 2" "İki widget'ın arasına boş yer.";
 
     Clock Tile 1 265 (Clock) "\u{E823}" "Saat ve tarih" "Saat ve tarih.";

@@ -49,6 +49,42 @@ pub fn tell_full(app: &App) {
     app.notice.show(app, crate::notice::News { glyph: "\u{E8B7}", name: tr("Klasör dolu").into(), detail: trf!("En çok {} uygulama sığar", crate::apps::FOLDER_ROOM), ..Default::default() });
 }
 
+/// Sürüklenen simge barda `at` noktasına bırakıldı.
+pub fn land(app: &App, program: String, at: f32) {
+    if app.apps.folder_apps(&program).is_some() || app.apps.is_pinned(&program) || app.apps.folder_of(&program).is_some() {
+        app.board.land(app, &program, "", at);
+    } else if can_hold(&program) {
+        named(program, move |app, program, name| app.board.land(app, &program, &name, at));
+    } else {
+        app.board.mark(app, None, 0.0);
+        app.apps.hold(false);
+    }
+}
+
+/// Klasörün kutusundan çekilen uygulama; kutunun dışına çıkınca barda yeri görünür.
+pub fn dragged(app: &App, folder: &str, row: usize, out: bool, dropped: bool) {
+    let Some(inside) = app.apps.folder_apps(folder).and_then(|(_, apps)| apps.into_iter().nth(row)) else { return };
+    let bar = app.here();
+    let mut at = windows::Win32::Foundation::POINT::default();
+    let _ = unsafe { windows::Win32::UI::WindowsAndMessaging::GetCursorPos(&mut at) };
+    let over = (out && bar.rect().contains(at.x, at.y)).then(|| bar.along_at(at.x, at.y) as f32 / app.scale());
+    app.here_ui(|ui| {
+        ui.set_visitor(if over.is_some() && !dropped { inside.icon.clone() } else { Default::default() });
+        ui.set_visitor_x(over.unwrap_or_default());
+    });
+    if !dropped {
+        return app.board.mark(app, over.map(|_| inside.program.as_str()), over.unwrap_or_default());
+    }
+    app.board.mark(app, None, 0.0);
+    match over {
+        Some(at) => app.board.land(app, &inside.program, &inside.name, at),
+        None if out => app.apps.take_out(&inside.program, true),
+        None => return,
+    }
+    // Son uygulaması da çıkan klasörün kutusu kapanır.
+    if app.apps.folder_apps(folder).is_some_and(|(_, apps)| apps.is_empty()) { app.menu.close(true) } else { refresh(app) }
+}
+
 /// Klasörün kutusu, simgesinin hizasında.
 pub fn open(app: &App, folder: &str) {
     let Some((name, items)) = contents(app, folder) else { return };

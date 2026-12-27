@@ -11,7 +11,7 @@ use slint::{ComponentHandle, Global, Image, Model, ModelRc, Timer, TimerMode, Ve
 use crate::config::Config;
 use crate::layout::{self, Accent, Align, Card, Kind, Layout, Switch, Zone};
 use crate::matching::fold;
-use crate::{Bar, CardItem, Data, PaletteItem, PillItem, WidgetItem};
+use crate::{App, Bar, CardItem, Data, PaletteItem, PillItem, WidgetItem};
 
 /// Bu kadar uzaklaşınca widget bardan çıkmış sayılır (mantıksal piksel).
 const LEAVE_DISTANCE: f32 = 24.0;
@@ -42,6 +42,14 @@ enum Hold {
     /// Süre doldu; fare oynarsa yerinden çekilir, oynamazsa sıradan bir tıklamadır.
     Ready(Kind, (f32, f32)),
     Dragging,
+}
+
+/// Sürüklenen bir uygulama simgesinin gireceği yer.
+enum Landing {
+    /// Var olan bir gruba (0 bütün uygulamalar), kaçıncı sıraya.
+    Group(usize, usize),
+    /// Yeni açılacak yan grup ve bardaki yeri.
+    New(usize, Zone, usize),
 }
 
 /// Kenarından tutulan widget.
@@ -168,7 +176,7 @@ fn index(kind: Kind) -> usize {
 }
 
 fn item(kind: Kind) -> WidgetItem {
-    WidgetItem { style: kind.info().style, hue: kind.info().hue, x: 0.0, shown: false, ..Default::default() }
+    WidgetItem { style: kind.info().style, hue: kind.info().hue, side: kind.side() as i32, ..Default::default() }
 }
 
 fn card(kind: Kind) -> PaletteItem {
@@ -307,7 +315,8 @@ impl Board {
         let mut found = 0;
         for kind in Kind::ALL.iter().copied() {
             let info = kind.info();
-            let fits = if query.is_empty() { info.group == group } else { fold(info.title).contains(&query) || fold(info.hint).contains(&query) };
+            // Yan gruplar uygulama sürüklenince kendiliğinden açılır.
+            let fits = if kind.side() > 0 { false } else if query.is_empty() { info.group == group } else { fold(info.title).contains(&query) || fold(info.hint).contains(&query) };
             update(&self.palette, index(kind), |card| card.place = if fits { found } else { -1 });
             found += fits as i32;
         }
@@ -720,8 +729,88 @@ impl Board {
         Some(turned(&ui, (x as f32 / scale, y as f32 / scale)))
     }
 
+    /// İçi boşalan yan gruplar bardan kalkar.
+    pub fn drop_empty_sides(&self, used: [bool; 3]) {
+        let empty = |kind: &Kind| kind.side() > 0 && !used[kind.side() - 1];
+        if Kind::SIDES.iter().any(|kind| empty(kind) && self.shows(*kind)) {
+            self.change(|layout| Kind::SIDES.iter().filter(|k| empty(k)).for_each(|k| layout.remove(*k)));
+        }
+    }
+
+    /// Bara, `x` noktasına bırakılan `program` nereye girer? Gösterilecek izin yeri ve eniyle.
+    fn landing(&self, app: &App, program: &str, x: f32) -> (Landing, f32, f32) {
+        let (face, layout, reserved) = (self.here(), self.laid(), self.reserved.get());
+        let (total, alone) = (face.total(), app.apps.alone(program));
+        let each = if app.here().config().edge.is_upright() { 38.0 } else { 42.0 };
+        let group = |kind: Kind| (kind == Kind::Apps || kind.side() > 0) && Some(kind.side()) != alone;
+        let placed = layout.positions(total, reserved, |k| face.width(k));
+        // Bir grubun içi: iki simgenin arası.
+        let join = |kind: Kind, at: usize| {
+            let left = placed.iter().find(|(k, _)| *k == kind).map_or(0.0, |(_, left)| *left);
+            let step = face.width(kind) / app.apps.count(kind.side()).max(1) as f32;
+            (Landing::Group(kind.side(), at), left + at as f32 * step - 1.5, 3.0)
+        };
+        if let Some((kind, left)) = placed.iter().find(|(k, left)| group(*k) && (*left..left + face.width(*k)).contains(&x)) {
+            let count = app.apps.count(kind.side());
+            let at = (x - left) / face.width(*kind) * count as f32;
+            return join(*kind, (at.round() as usize).min(count));
+        }
+        let free = alone.or_else(|| Kind::SIDES.iter().position(|k| !layout.contains(*k)).map(|at| at + 1));
+        let Some(side) = free else {
+            // Yan grupların hepsi dolu: en yakınına katılır.
+            let middle = |(kind, left): &(Kind, f32)| (left + face.width(*kind) / 2.0 - x).abs();
+            let near = placed.iter().filter(|(k, _)| k.side() > 0).min_by(|a, b| middle(a).total_cmp(&middle(b)));
+            return near.map_or((Landing::Group(0, usize::MAX), 0.0, 0.0), |(kind, _)| join(*kind, app.apps.count(kind.side())));
+        };
+        let kind = Kind::SIDES[side - 1];
+        let width = |k: Kind| if k == kind && alone.is_none() { each } else { face.width(k) };
+        let (zone, at) = layout.target(kind, x, total, reserved, width);
+        let mut after = layout;
+        after.put(kind, zone, at);
+        let beside = after.beside(kind);
+        // Komşusu zaten bir uygulama grubuysa ayrı bir grup açılmaz.
+        if let Some(before) = beside[0].filter(|k| group(*k)) {
+            return join(before, app.apps.count(before.side()));
+        }
+        if let Some(next) = beside[1].filter(|k| group(*k)) {
+            return join(next, 0);
+        }
+        let left = after.positions(total, reserved, width).into_iter().find(|(k, _)| *k == kind).map_or(0.0, |(_, left)| left);
+        (Landing::New(side, zone, at), left, width(kind))
+    }
+
+    /// Sürüklenen simgenin bırakılırsa gireceği yeri gösterir; program yoksa izi siler.
+    pub fn mark(&self, app: &App, program: Option<&str>, x: f32) {
+        let (left, width) = program.map_or((0.0, 0.0), |program| {
+            let (_, left, width) = self.landing(app, program, x);
+            (left, width)
+        });
+        app.here_ui(|ui| {
+            ui.set_slot_x(left);
+            ui.set_slot_width(width);
+        });
+    }
+
+    /// Simge `x` noktasına bırakıldı.
+    pub fn land(&self, app: &App, program: &str, name: &str, x: f32) {
+        let (landing, ..) = self.landing(app, program, x);
+        self.mark(app, None, 0.0);
+        match landing {
+            Landing::Group(side, at) => app.apps.settle(program, name, side, at),
+            Landing::New(side, zone, at) => {
+                if app.apps.alone(program) != Some(side) {
+                    app.apps.clear_side(side);
+                    app.apps.settle(program, name, side, 0);
+                }
+                app.apps.hold(false);
+                self.change(|layout| layout.put(Kind::SIDES[side - 1], zone, at));
+            }
+        }
+    }
+
     pub fn refresh(&self) {
         let Some(ui) = self.ui.upgrade() else { return };
+        crate::apps::set_sides(Kind::SIDES.map(|kind| self.shows(kind)));
         let layout = self.laid();
         let drag = self.drag.borrow();
         let drag = drag.as_ref().filter(|drag| drag.moved);

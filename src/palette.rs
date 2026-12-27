@@ -88,6 +88,17 @@ impl Tone {
         Hsl { h: self.h, s: self.accent_s, l: 0.62 }.to_rgb()
     }
 
+    /// Arayüzün `oklch` renklerindeki karşılığı, derece. Renksizse yoktur.
+    pub fn hue(self) -> Option<f32> {
+        let rgb = Hsl { h: self.h, s: 0.8, l: 0.5 }.to_rgb();
+        let [r, g, b] = rgb.map(linear);
+        let l = (0.412_221_46 * r + 0.536_332_55 * g + 0.051_445_995 * b).cbrt();
+        let m = (0.211_903_5 * r + 0.680_699_5 * g + 0.107_396_96 * b).cbrt();
+        let s = (0.088_302_46 * r + 0.281_718_85 * g + 0.629_978_7 * b).cbrt();
+        let (a, b) = (1.977_998_5 * l - 2.428_592_2 * m + 0.450_593_7 * s, 0.025_904_037 * l + 0.782_771_77 * m - 0.808_675_77 * s);
+        (self.accent_s > 0.0).then(|| b.atan2(a).to_degrees().rem_euclid(360.0))
+    }
+
     pub fn light(self) -> Colors {
         let rgb = |s, l| Hsl { h: self.h, s, l }.to_rgb();
         let panel = rgb((self.surface_s * 3.0).min(0.6), 0.972);
@@ -100,14 +111,15 @@ impl Tone {
     }
 }
 
+fn linear(c: u8) -> f32 {
+    let c = c as f32 / 255.0;
+    if c <= 0.04045 { c / 12.92 } else { ((c + 0.055) / 1.055).powf(2.4) }
+}
+
 /// İki rengin okunaklılık oranı, 1 ile 21 arası.
 pub fn contrast(a: [u8; 3], b: [u8; 3]) -> f32 {
     let light = |[r, g, b]: [u8; 3]| {
-        let lin = |c: u8| {
-            let c = c as f32 / 255.0;
-            if c <= 0.04045 { c / 12.92 } else { ((c + 0.055) / 1.055).powf(2.4) }
-        };
-        0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
+        0.2126 * linear(r) + 0.7152 * linear(g) + 0.0722 * linear(b)
     };
     let (a, b) = (light(a) + 0.05, light(b) + 0.05);
     a.max(b) / a.min(b)
@@ -156,6 +168,15 @@ mod tests {
         for rgb in [[255, 0, 0], [12, 200, 90], [40, 60, 200], [128, 128, 128], [0, 0, 0]] {
             assert_eq!(Hsl::from_rgb(rgb).to_rgb(), rgb);
         }
+    }
+
+    #[test]
+    fn hues_match_the_interface() {
+        let hue = |rgb| from_pixels([rgb; 40]).hue();
+        assert!((hue([220, 30, 30]).unwrap() - 27.0).abs() < 6.0);
+        assert!((hue([40, 180, 60]).unwrap() - 143.0).abs() < 6.0);
+        assert!((hue([40, 70, 220]).unwrap() - 265.0).abs() < 6.0);
+        assert_eq!(hue([120; 3]), None);
     }
 
     #[test]

@@ -3160,3 +3160,33 @@ msgstr "栏样式"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "在栏上挂起彩灯"
+
+msgid "Yan uygulamalar"
+msgstr "旁边的应用"
+
+msgid "Yan uygulamalar 2"
+msgstr "旁边的应用 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "旁边的应用 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "你拖到这里的应用。"
+
+msgid "Kaldır"
+msgstr "卸载"
+
+msgid "{} kaldırılsın mı?"
+msgstr "要卸载 {} 吗?"
+
+msgid "Evet, kaldır"
+msgstr "是，卸载"
+
+msgid "Başa taşı"
+msgstr "移到最前"
+
+msgid "Uygulama ayarları"
+msgstr "应用设置"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows 未能卸载此应用"

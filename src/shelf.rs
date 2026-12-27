@@ -51,12 +51,14 @@ pub struct Shelf {
     store: Store<Files>,
     /// Sürüklenen dosyanın üstünde durduğu simge.
     aimed: RefCell<Option<String>>,
+    /// O simgenin bulunduğu grup.
+    aimed_group: Cell<i32>,
     timer: Timer,
 }
 
 impl Shelf {
     pub fn new(dir: &Path) -> Self {
-        Self { store: Store::new(dir, "shelf.toml", "dosya rafı"), aimed: RefCell::default(), timer: Timer::default() }
+        Self { store: Store::new(dir, "shelf.toml", "dosya rafı"), aimed: RefCell::default(), aimed_group: Cell::default(), timer: Timer::default() }
     }
 
     pub fn reload(&self) -> bool {
@@ -82,7 +84,12 @@ impl Shelf {
     }
 
     /// Dosya bir simgenin üstüne geldi ya da üstünden ayrıldı.
-    pub fn aim(&self, app: &App, row: Option<usize>, center: f32) {
+    pub fn aim(&self, app: &App, group: i32, row: Option<usize>, center: f32) {
+        // Dosya bir gruptan ötekine geçince ikisi de haber verir; geç kalan ayrılık sayılmaz.
+        if row.is_none() && self.aimed_group.get() != group {
+            return;
+        }
+        self.aimed_group.set(group);
         // Sıra değil program tutulur: sürüklerken pencereler değişebilir.
         let program = row.and_then(|row| app.apps.program(row)).filter(|p| !p.is_empty());
         self.aimed.replace(program.clone());

@@ -280,6 +280,13 @@ impl Layout {
         self.zones().iter().any(|zone| zone.contains(&kind))
     }
 
+    /// Widget'ın kendi bölgesindeki iki komşusu.
+    pub fn beside(&self, kind: Kind) -> [Option<Kind>; 2] {
+        let zones = self.zones();
+        let Some((zone, at)) = zones.iter().find_map(|zone| Some((*zone, zone.iter().position(|k| *k == kind)?))) else { return [None; 2] };
+        [at.checked_sub(1).map(|before| zone[before]), zone.get(at + 1).copied()]
+    }
+
     pub fn is_empty(&self) -> bool {
         self.zones().iter().all(|zone| zone.is_empty())
     }

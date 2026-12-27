@@ -1,4 +1,4 @@
-import { Theme, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath } from "theme.slint";
+import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath } from "theme.slint";
 import { Data, Flash, AppItem, Tile, Hour, Equalizer } from "data.slint";
 import { SkyIcon } from "sky.slint";
 import { SunnyFace } from "festive.slint";
@@ -6,7 +6,7 @@ import { SunnyFace } from "festive.slint";
 export enum WidgetStyle {
     apps, island, tile, button, ring, analog, date, graph, net, battery,
     music, controls, weather, moon, separator, space, tray,
-    flip, binary, hours, quote, bars, quick, agenda, start, search, sunny
+    flip, binary, hours, quote, bars, quick, agenda, start, search, sunny, side
 }
 
 export struct WidgetItem {
@@ -23,6 +23,8 @@ export struct WidgetItem {
     // Genişlik tutamağı: 1 sağ kenarda, -1 sol kenarda, 0 yok.
     handle: int,
     resizing: bool,
+    // Başka widget'ların yanında duran uygulamaların kaçıncı grubu; değilse 0.
+    side: int,
 }
 
 // Yan yana duran widget'ların ortak koyu zemini.
@@ -705,22 +707,27 @@ component AppButton inherits Rectangle {
 }
 
 component AppsWidget inherits Rectangle {
+    // 0 bütün uygulamalar, ötekiler başka widget'ların yanına taşınanlar.
+    in property <int> group;
+    property <[AppItem]> apps: root.group == 0 ? Data.apps : Data.side-apps[root.group - 1].items;
+    property <int> first: root.group == 0 ? 0 : Data.side-apps[root.group - 1].first;
     // Alt alta dururken simgeler biraz daha sık. Yer daralınca önce simgeler sıklaşır,
     // o da yetmezse kalanlar sondaki düğmede toplanır.
     property <length> loose: Data.upright ? 38px : 42px;
-    property <length> button: Data.apps.length == 0 ? root.loose : clamp(floor(root.room / 1px / Data.apps.length) * 1px, 30px, root.loose);
+    property <length> button: root.apps.length == 0 ? root.loose : clamp(floor(root.room / 1px / root.apps.length) * 1px, 30px, root.loose);
     // Kullanıcının seçtiği en büyük genişlik, 0 ise yer yettiğince.
     in property <length> limit;
-    property <length> room: root.limit > 0px ? min(Data.apps-max-width, max(1, floor(root.limit / root.loose)) * root.loose) : Data.apps-max-width;
-    property <length> wanted: Data.apps.length * root.button;
-    property <bool> crowded: Data.apps.length > 1 && root.wanted > root.room;
+    property <length> room: root.group > 0 ? 4000px : root.limit > 0px ? min(Data.apps-max-width, max(1, floor(root.limit / root.loose)) * root.loose) : Data.apps-max-width;
+    property <length> wanted: root.apps.length * root.button;
+    property <bool> crowded: root.apps.length > 1 && root.wanted > root.room;
     // Yerinde görünenler.
-    property <int> shown: root.crowded ? max(0, floor(root.room / root.button) - 1) : Data.apps.length;
+    property <int> shown: root.crowded ? max(0, floor(root.room / root.button) - 1) : root.apps.length;
     // Bar boyunca kapladığı yer.
-    property <length> extent: Data.apps.length == 0 ? (Data.upright ? 38px : 132px) : (root.shown + (root.crowded ? 1 : 0)) * root.button;
+    property <length> extent: root.apps.length == 0 ? (root.group > 0 ? 0px : Data.upright ? 38px : 132px) : (root.shown + (root.crowded ? 1 : 0)) * root.button;
     preferred-width: Data.upright ? 0px : root.extent;
     preferred-height: Data.upright ? root.extent : 0px;
-    clip: true;
+    // Sürüklenen simge grubunun dışına da çıkar.
+    clip: !root.dragging;
 
     // Sürüklenen simge ve basıldığından beri kaydığı yol. Tıklama ile
     // karışmasın diye birkaç nokta oynamadan sürükleme başlamaz.
@@ -728,6 +735,9 @@ component AppsWidget inherits Rectangle {
     property <length> grabbed;
     property <length> shift;
     property <bool> dragging;
+    // Sürüklenen simgenin ortası grubun dışında mı?
+    property <length> middle: (root.from + 0.5) * root.button + root.shift;
+    property <bool> out: root.dragging && (root.middle < -root.button * 0.35 || root.middle > root.extent + root.button * 0.35);
     // Sürüklenenin ortası, simge sırası cinsinden.
     property <float> place: clamp(root.from + root.shift / root.button, 0, root.shown - 1);
     // Bir komşu, ortası dörtte bir kadar geçilince kenara çekilir.
@@ -736,14 +746,14 @@ component AppsWidget inherits Rectangle {
         : root.from - max(0, floor(root.from - root.place - 0.25));
     // Tam üstünde durulan simge. Biraz beklenirse ikisi klasör olur.
     property <int> under: round(root.place);
-    property <bool> over: root.dragging && root.under != root.from && abs(root.place - root.under) < 0.25 && !Data.apps[root.from].folder;
+    property <bool> over: root.dragging && !root.out && root.under != root.from && abs(root.place - root.under) < 0.25 && !root.apps[root.from].folder;
     property <int> join: -1;
     // Farenin altındaki simge, yoksa -1.
     property <int> near: -1;
     changed wanted => { root.near = -1; }
     changed shown => { root.near = -1; }
     changed under => { root.join = -1; }
-    changed over => { root.join = root.over && Data.apps[root.under].folder ? root.under : -1; }
+    changed over => { root.join = root.over && root.apps[root.under].folder ? root.under : -1; }
     Timer {
         interval: 420ms;
         running: root.over && root.join < 0;
@@ -751,9 +761,10 @@ component AppsWidget inherits Rectangle {
     }
     function finish() {
         if (root.dragging) {
-            if (root.join >= 0) { Data.app-joined(root.from, root.join); }
-            else if (root.over) { Data.app-moved(root.from, root.under); }
-            else if (root.to != root.from) { Data.app-moved(root.from, root.to); }
+            if (root.out) { Data.app-left(root.first + root.from, root.start + root.middle); }
+            else if (root.join >= 0) { Data.app-joined(root.first + root.from, root.first + root.join); }
+            else if (root.over) { Data.app-moved(root.first + root.from, root.first + root.under); }
+            else if (root.to != root.from) { Data.app-moved(root.first + root.from, root.first + root.to); }
             else { Data.app-drag(false); }
         }
         root.dragging = false;
@@ -762,15 +773,15 @@ component AppsWidget inherits Rectangle {
         root.from = -1;
     }
 
-    if Data.apps.length == 0 && !Data.upright: Text {
+    if root.group == 0 && root.apps.length == 0 && !Data.upright: Text {
         text: @tr("Açık pencere yok");
         color: Theme.muted;
         font-size: 12px;
     }
-    if Data.apps.length == 0 && Data.upright: Icon { text: "\u{E737}"; color: Theme.muted; }
+    if root.group == 0 && root.apps.length == 0 && Data.upright: Icon { text: "\u{E737}"; color: Theme.muted; }
 
     Rectangle {
-        for app[i] in Data.apps: button := AppButton {
+        for app[i] in root.apps: button := AppButton {
             // Aradaki simgeler sürüklenene yer açar.
             property <length> at: (i + (!root.dragging || i == root.from ? 0 : i > root.from && i <= root.to ? -1 : i < root.from && i >= root.to ? 1 : 0)) * root.button;
             x: Data.upright ? 0px : self.at;
@@ -784,12 +795,12 @@ component AppsWidget inherits Rectangle {
             joining: root.join == i || root.taker == i;
             away: root.near < 0 || root.dragging ? 9 : abs(i - root.near);
             // Sürükleyip bırakmak tıklamak değildir.
-            clicked => { if (!root.dragged) { Data.app-clicked(i); } }
-            another => { Data.app-another(i); }
-            scrolled(by) => { Data.app-scrolled(i, by); }
+            clicked => { if (!root.dragged) { Data.app-clicked(root.first + i); } }
+            another => { Data.app-another(root.first + i); }
+            scrolled(by) => { Data.app-scrolled(root.first + i, by); }
             hover-changed(on) => {
                 if (on) { root.near = i; } else if (root.near == i) { root.near = -1; }
-                if (!root.dragging) { Data.app-hovered(on ? i : -1, Data.upright ? button.absolute-position.y + button.height / 2 : button.absolute-position.x + button.width / 2); }
+                if (!root.dragging) { Data.app-hovered(on ? root.first + i : -1, Data.upright ? button.absolute-position.y + button.height / 2 : button.absolute-position.x + button.width / 2); }
             }
             pressed(x) => {
                 root.dragged = false;
@@ -800,12 +811,13 @@ component AppsWidget inherits Rectangle {
             moved(x) => {
                 if (root.from == i) {
                     root.shift = x - root.grabbed;
-                    if (!root.dragging && abs(root.shift / 1px) > 5 && Data.apps.length > 1) {
+                    if (!root.dragging && abs(root.shift / 1px) > 5) {
                         root.dragged = true;
                         root.dragging = true;
                         Data.app-hovered(-1, 0px);
                         Data.app-drag(true);
                     }
+                    if (root.dragging) { Data.app-over(root.first + i, root.out ? root.start + root.middle : -1px); }
                 }
             }
             released => { root.finish(); }
@@ -820,11 +832,11 @@ component AppsWidget inherits Rectangle {
         width: Data.upright ? root.width : root.button;
         height: Data.upright ? root.button : root.height;
         Rectangle {
-            width: min(rest.width, Data.apps.length - root.shown > 9 ? 30px : 26px);
+            width: min(rest.width, root.apps.length - root.shown > 9 ? 30px : 26px);
             height: 26px;
             border-radius: 9px;
             background: rest-touch.has-hover ? Theme.hover : Theme.pill;
-            Text { text: "+" + (Data.apps.length - root.shown); color: Theme.text; font-size: 11px; font-weight: 600; horizontal-alignment: center; vertical-alignment: center; }
+            Text { text: "+" + (root.apps.length - root.shown); color: Theme.text; font-size: 11px; font-weight: 600; horizontal-alignment: center; vertical-alignment: center; }
         }
         rest-touch := TouchArea {
             clicked => { Data.apps-more(root.shown, Data.upright ? rest.absolute-position.y + rest.height / 2 : rest.absolute-position.x + rest.width / 2); }
@@ -835,15 +847,15 @@ component AppsWidget inherits Rectangle {
     property <length> reach: Data.files-at - root.start;
     property <int> aimed: Data.files-over && Data.files-at >= 0px && root.reach >= 0px && root.reach < root.extent
         ? floor(root.reach / root.button) : -1;
-    property <int> taker: root.aimed >= 0 && root.aimed < root.shown && !Data.apps[root.aimed].folder ? root.aimed : -1;
+    property <int> taker: root.aimed >= 0 && root.aimed < root.shown && !root.apps[root.aimed].folder ? root.aimed : -1;
     changed taker => {
-        Data.files-aimed(root.taker, root.start + (root.taker + 0.5) * root.button);
+        Data.files-aimed(root.group, root.taker < 0 ? -1 : root.first + root.taker, root.start + (root.taker + 0.5) * root.button);
     }
     // Son basışta sürükleme oldu mu? Tıklama haberi bırakmadan sonra da gelebilir.
     property <bool> dragged;
 
     if root.dragging: Rectangle {
-        property <length> at: clamp(root.from * root.button + root.shift, 0px, (root.shown - 1) * root.button);
+        property <length> at: root.from * root.button + root.shift;
         x: Data.upright ? 0px : self.at + 1.5px;
         y: (Data.upright ? self.at : 0px) + (root.join >= 0 ? 2px : 0px);
         width: Data.upright ? parent.width : root.button - 3px;
@@ -855,7 +867,7 @@ component AppsWidget inherits Rectangle {
             border-radius: 10px;
             background: Theme.hover;
         }
-        AppFace { app: Data.apps[root.from]; }
+        AppFace { app: root.apps[root.from]; }
     }
 }
 
@@ -868,7 +880,7 @@ component FlashView inherits Rectangle {
         padding-left: 14px;
         padding-right: 14px;
         spacing: 11px;
-        Icon { width: 18px; text: flash.glyph; font-size: 16px; color: Theme.text; }
+        Icon { width: 18px; text: flash.glyph; font-size: 16px; color: Mood.ink; }
         VerticalLayout {
             horizontal-stretch: 1;
             alignment: center;
@@ -885,7 +897,7 @@ component FlashView inherits Rectangle {
                 }
             }
         }
-        Text { width: 38px; text: flash.value; color: Theme.text; font-size: 13px; font-weight: 700; horizontal-alignment: right; vertical-alignment: center; }
+        Text { width: 38px; text: flash.value; color: Mood.ink; font-size: 13px; font-weight: 700; horizontal-alignment: right; vertical-alignment: center; }
     }
     if !root.level: HorizontalLayout {
         padding-left: 7px;
@@ -903,20 +915,81 @@ component FlashView inherits Rectangle {
         VerticalLayout {
             horizontal-stretch: 1;
             alignment: center;
-            Text { text: flash.title; color: Theme.text; font-size: 12px; font-weight: 700; overflow: elide; }
-            if flash.text != "": Text { text: flash.text; color: Theme.muted; font-size: 11px; overflow: elide; }
+            Text { text: flash.title; color: Mood.ink; font-size: 12px; font-weight: 700; overflow: elide; }
+            if flash.text != "": Text { text: flash.text; color: Mood.faint; font-size: 11px; overflow: elide; }
         }
         if flash.value != "": Text { text: flash.value; color: Theme.tint(flash.hue); font-size: 13px; font-weight: 700; vertical-alignment: center; }
     }
 }
 
-// Ada: boştayken saat, müzik çalarken kapak ve kontroller, sayaç varken kalan süre.
+// Adanın çalan parçaya uyan renkleri. Kapağın tonu yalnızca burada, her temada
+// koyu bir zemin olarak görünür; üstündekiler o yüzden hep açık renktir.
+global Mood {
+    out property <bool> dyed: Data.media-active && Data.media-hue >= 0 && !Data.timer-over;
+    out property <color> ink: root.dyed ? #f4f5f8 : Theme.text;
+    out property <color> faint: root.dyed ? #ffffffa8 : Theme.muted;
+    out property <color> hover: root.dyed ? #ffffff26 : Theme.hover;
+    property <float> depth: !Theme.glass ? 1 : Theme.light ? 0.9 : 0.74;
+    out property <brush> ground: @linear-gradient(120deg, oklch(0.37, 0.085, Data.media-hue).with-alpha(root.depth) 0%, oklch(0.25, 0.05, Data.media-hue).with-alpha(root.depth) 100%);
+    public pure function tint(own: color) -> color { root.dyed ? oklch(0.86, 0.12, Data.media-hue) : own }
+    // Kullanıcı renk seçmediyse ada barın geri kalanıyla aynı zemindedir.
+    public pure function base(hue: float) -> brush {
+        hue >= 1000 ? Theme.surface(hue) : Theme.plain || Theme.strip || Theme.bare ? Theme.pill : Theme.base
+    }
+}
+
+// Adanın zemini: barınkiyle aynı cam, üstünde çalan parçanın rengi.
+component IslandGround inherits Rectangle {
+    in property <float> hue;
+    if Theme.glass && root.hue < 1000 && !Theme.strip && !Theme.bare && !Data.timer-over: Glass { bare: Theme.haze; sheen: 0.16; }
+    Rectangle {
+        background: Mood.ground;
+        opacity: Mood.dyed ? 1 : 0;
+        visible: self.opacity > 0;
+        animate opacity { duration: 320ms; }
+    }
+}
+
+// Çalan parçanın kapağı bir plağın ortasında döner. Saniyede on kare: bar her
+// karede yalnızca bu kadarını çizer, durunca ya da görünmezken hiç çizmez.
+component Disc inherits Rectangle {
+    property <int> turn;
+    property <int> side: Data.media-record.width;
+    // Alçak barda adanın kenarına değmesin.
+    in property <length> room: 28px;
+    width: 28px;
+    height: 28px;
+    if root.side > 0: Image {
+        x: (parent.width - self.width) / 2;
+        y: (parent.height - self.height) / 2;
+        width: min(28px, root.room);
+        height: self.width;
+        source: Data.media-record;
+        image-rendering: smooth;
+        source-clip-width: root.side;
+        source-clip-height: root.side;
+        source-clip-y: root.turn * root.side;
+    }
+    if root.side == 0: Rectangle {
+        border-radius: self.height / 2;
+        background: Theme.pill;
+        Icon { text: "\u{E8D6}"; font-size: 13px; color: Mood.ink; }
+    }
+    Timer {
+        interval: 100ms;
+        running: Data.media-playing && root.side > 0 && !Data.asleep;
+        triggered => { root.turn = mod(root.turn + 1, 48); }
+    }
+}
+
+// Ada: boştayken saat, müzik çalarken plak ve kontroller, sayaç varken kalan süre.
 component IslandWidget inherits Rectangle {
     accessible-role: button;
     accessible-action-default => { touch.clicked(); }
     accessible-label: Data.timer-active ? Data.timer-text : Data.media-active ? Data.media-title : @tr("Dinamik ada");
-    in property <color> tint: Theme.accent;
-    in property <brush> surface: Theme.island;
+    in property <color> own: Theme.accent;
+    property <color> tint: Mood.tint(root.own);
+    in property <float> hue: -1;
     // Kullanıcının seçtiği en büyük genişlik, 0 ise kendi ölçüsü.
     in property <length> limit;
     property <length> timer-room: Data.timer-active ? 34px + Data.timer-text.character-count * 8px : 0px;
@@ -929,7 +1002,7 @@ component IslandWidget inherits Rectangle {
     property <bool> three: root.buttons && !(root.limit > 0px && root.limit - root.timer-room < 176px);
     // Parça adına kalan yer: kapak, dalga, düğmeler, sayaç ve aralar çıkınca.
     property <length> title-room: root.limit > 0px
-        ? root.limit - (root.three ? 172px : root.buttons ? 144px : 76px) - root.timer-room
+        ? root.limit - (root.three ? 175px : root.buttons ? 147px : 79px) - root.timer-room
         : 170px;
     property <bool> hovered: touch.has-hover || previous.has-hover || toggle.has-hover || next.has-hover || pause.has-hover || cancel.has-hover || later.has-hover;
     preferred-width: root.flash ? max(content.preferred-width, Data.flash.kind == 1 ? 210px : 300px) : content.preferred-width + (root.hovered ? 10px : 0px);
@@ -938,11 +1011,12 @@ component IslandWidget inherits Rectangle {
         width: 100%;
         height: 100%;
         border-radius: self.height / 2;
-        background: Data.timer-over ? Theme.accent : root.surface;
+        background: Data.timer-over ? Theme.accent : Mood.base(root.hue);
         border-width: 1px;
-        border-color: root.hovered ? Theme.hover : Theme.plain ? Theme.line : transparent;
+        border-color: root.hovered ? Mood.hover : Theme.plain ? Theme.line : transparent;
         clip: true;
         animate border-color { duration: 200ms; }
+        IslandGround { hue: root.hue; }
         if !Theme.plain: Rim { thin: true; corner: parent.border-radius; }
 
         touch := TouchArea {
@@ -962,7 +1036,7 @@ component IslandWidget inherits Rectangle {
             opacity: root.flash ? 0 : 1;
             visible: self.opacity > 0;
             animate opacity { duration: 180ms; }
-            padding-left: Data.media-active && !Data.timer-over ? 5px : 16px;
+            padding-left: Data.media-active && !Data.timer-over ? 4px : 16px;
             padding-right: Data.timer-over || root.keys ? 8px : Data.media-active ? 6px : 16px;
             spacing: 9px;
 
@@ -979,20 +1053,7 @@ component IslandWidget inherits Rectangle {
 
             if !Data.timer-over && Data.media-active: VerticalLayout {
                 alignment: center;
-                Rectangle {
-                    width: 24px;
-                    height: 24px;
-                    border-radius: 12px;
-                    clip: true;
-                    background: Theme.pill;
-                    if Data.media-cover-small.width > 0: Image {
-                        width: 100%;
-                        height: 100%;
-                        source: Data.media-cover-small;
-                        image-fit: cover;
-                    }
-                    if Data.media-cover-small.width == 0: Icon { text: "\u{E8D6}"; font-size: 12px; }
-                }
+                Disc { room: root.height - 6px; }
             }
             if !Data.timer-over && Data.media-active && root.title-room >= 30px: Rectangle {
                 width: min(root.title-room, song.preferred-width);
@@ -1003,7 +1064,7 @@ component IslandWidget inherits Rectangle {
                     height: 100%;
                     text: Data.media-title;
                     overflow: elide;
-                    color: Theme.text.with-alpha(1 - abs(root.slide));
+                    color: Mood.ink.with-alpha(1 - abs(root.slide));
                     font-size: 12px;
                     font-weight: 600;
                     vertical-alignment: center;
@@ -1015,13 +1076,14 @@ component IslandWidget inherits Rectangle {
             }
             if !Data.timer-over && Data.timer-active: VerticalLayout {
                 alignment: center;
-                if Data.timer-kind != 1: Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Theme.muted; }
-                if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Theme.muted; }
+                if Data.timer-kind != 1: Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Mood.faint; }
+                if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Mood.faint; }
             }
             // Sabit genişlik: rakam değiştikçe ada saniyede bir oynamasın.
             if !Data.timer-over && Data.timer-active: Label {
                 width: Data.timer-text.character-count * 8px;
                 horizontal-alignment: center;
+                color: Mood.ink;
                 text: Data.timer-text;
             }
             if !Data.timer-over && !Data.media-active && !Data.timer-active && !(root.limit > 0px && root.limit < 116px): VerticalLayout {
@@ -1085,8 +1147,8 @@ component IslandWidget inherits Rectangle {
             clicked => { ticks.go(); Data.timer-toggle(); }
             Rectangle {
                 border-radius: 13px;
-                background: pause.has-hover ? Theme.hover : transparent;
-                ticks := Hop { glyph: Data.timer-running ? "\u{E769}" : "\u{E768}"; }
+                background: pause.has-hover ? Mood.hover : transparent;
+                ticks := Hop { tint: Mood.ink; glyph: Data.timer-running ? "\u{E769}" : "\u{E768}"; }
             }
         }
         cancel := TouchArea {
@@ -1101,8 +1163,8 @@ component IslandWidget inherits Rectangle {
             clicked => { Data.timer-cancel(); }
             Rectangle {
                 border-radius: 13px;
-                background: cancel.has-hover ? Theme.hover : transparent;
-                Icon { text: "\u{E711}"; font-size: 10px; }
+                background: cancel.has-hover ? Mood.hover : transparent;
+                Icon { text: "\u{E711}"; font-size: 10px; color: Mood.ink; }
             }
         }
         previous := TouchArea {
@@ -1118,8 +1180,8 @@ component IslandWidget inherits Rectangle {
             clicked => { back.go(); root.leave(-1); Data.media-previous(); }
             Rectangle {
                 border-radius: 13px;
-                background: previous.has-hover ? Theme.hover : transparent;
-                back := Hop { glyph: "\u{E892}"; opacity: Data.media-can-previous ? 1 : 0.35; }
+                background: previous.has-hover ? Mood.hover : transparent;
+                back := Hop { tint: Mood.ink; glyph: "\u{E892}"; opacity: Data.media-can-previous ? 1 : 0.35; }
             }
         }
         toggle := TouchArea {
@@ -1135,8 +1197,8 @@ component IslandWidget inherits Rectangle {
             clicked => { beat.go(); Data.media-toggle(); }
             Rectangle {
                 border-radius: 13px;
-                background: toggle.has-hover ? Theme.hover : transparent;
-                beat := Hop { glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; }
+                background: toggle.has-hover ? Mood.hover : transparent;
+                beat := Hop { tint: Mood.ink; glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; }
             }
         }
         next := TouchArea {
@@ -1152,8 +1214,8 @@ component IslandWidget inherits Rectangle {
             clicked => { forth.go(); root.leave(1); Data.media-next(); }
             Rectangle {
                 border-radius: 13px;
-                background: next.has-hover ? Theme.hover : transparent;
-                forth := Hop { glyph: "\u{E893}"; opacity: Data.media-can-next ? 1 : 0.35; }
+                background: next.has-hover ? Mood.hover : transparent;
+                forth := Hop { tint: Mood.ink; glyph: "\u{E893}"; opacity: Data.media-can-next ? 1 : 0.35; }
             }
         }
     }
@@ -1180,16 +1242,19 @@ component UprightIsland inherits Rectangle {
     accessible-role: button;
     accessible-action-default => { touch.clicked(); }
     accessible-label: Data.timer-active ? Data.timer-text : Data.media-active ? Data.media-title : @tr("Dinamik ada");
-    in property <color> tint: Theme.accent;
-    in property <brush> surface: Theme.island;
+    in property <color> own: Theme.accent;
+    property <color> tint: Mood.tint(root.own);
+    in property <float> hue: -1;
     property <bool> media: Data.media-active && !Data.timer-over;
     property <bool> hovered: touch.has-hover || toggle.has-hover;
     preferred-height: column.preferred-height;
     border-radius: min(18px, self.width / 2);
-    background: Data.timer-over ? Theme.accent : root.surface;
+    background: Data.timer-over ? Theme.accent : Mood.base(root.hue);
     border-width: 1px;
-    border-color: root.hovered ? Theme.hover : Theme.plain ? Theme.line : transparent;
+    clip: true;
+    border-color: root.hovered ? Mood.hover : Theme.plain ? Theme.line : transparent;
     animate border-color { duration: 200ms; }
+    IslandGround { hue: root.hue; }
     if !Theme.plain: Rim { thin: true; corner: root.border-radius; }
 
     touch := TouchArea {
@@ -1210,19 +1275,11 @@ component UprightIsland inherits Rectangle {
         if Data.timer-over: Text { text: Data.timer-kind == 3 ? Data.timer-text : @tr("Süre doldu"); color: Theme.on-accent; font-size: 10px; font-weight: 600; horizontal-alignment: center; overflow: elide; }
         if root.media: HorizontalLayout {
             alignment: center;
-            Rectangle {
-                width: 36px;
-                height: 36px;
-                border-radius: 12px;
-                clip: true;
-                background: Theme.pill;
-                if Data.media-cover-middle.width > 0: Image { width: 100%; height: 100%; source: Data.media-cover-middle; image-fit: cover; }
-                if Data.media-cover-middle.width == 0: Icon { text: "\u{E8D6}"; font-size: 15px; }
-            }
+            Disc { }
         }
         if root.media: HorizontalLayout { alignment: center; Equalizer { playing: Data.media-playing; tint: root.tint; } }
-        if !Data.timer-over && Data.timer-active: HorizontalLayout { alignment: center; if Data.timer-kind != 1: Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Theme.muted; } if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Theme.muted; } }
-        if !Data.timer-over && Data.timer-active: Text { text: Data.timer-text; color: Theme.text; font-size: 11px; font-weight: 600; horizontal-alignment: center; }
+        if !Data.timer-over && Data.timer-active: HorizontalLayout { alignment: center; if Data.timer-kind != 1: Ring { thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Mood.faint; } if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Mood.faint; } }
+        if !Data.timer-over && Data.timer-active: Text { text: Data.timer-text; color: Mood.ink; font-size: 11px; font-weight: 600; horizontal-alignment: center; }
         if !Data.timer-over && !Data.media-active && !Data.timer-active: HorizontalLayout {
             alignment: center;
             DayPath { width: 30px; horizon: 15px; body: 8px; stroke: 1.5px; sun: Data.sun; night: Data.night; }
@@ -1244,8 +1301,8 @@ component UprightIsland inherits Rectangle {
         clicked => { beat.go(); Data.media-toggle(); }
         Rectangle {
             border-radius: 13px;
-            background: toggle.has-hover ? Theme.hover : transparent;
-            beat := Hop { glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; }
+            background: toggle.has-hover ? Mood.hover : transparent;
+            beat := Hop { tint: Mood.ink; glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; }
         }
     }
     changed hovered => {
@@ -1268,7 +1325,7 @@ component UprightWidget inherits VerticalLayout {
     in property <int> index;
     in property <Tile> tile;
     property <WidgetStyle> style: item.style;
-    if root.style == WidgetStyle.island: UprightIsland { tint: Theme.tint(item.hue); surface: Theme.surface(item.hue); }
+    if root.style == WidgetStyle.island: UprightIsland { own: Theme.tint(item.hue); hue: item.hue; }
     if root.style == WidgetStyle.space: Rectangle { height: item.limit > 0px ? item.limit : 28px; }
     if root.style == WidgetStyle.separator: Rectangle { height: 9px; Rectangle { width: 24px; height: 1px; background: Theme.muted.with-alpha(35%); } }
     if root.style == WidgetStyle.controls: HorizontalLayout {
@@ -1480,7 +1537,8 @@ export component WidgetHost inherits Rectangle {
     property <bool> flat: item.shown && !Data.upright;
     content := HorizontalLayout {
         if root.flat && item.style == WidgetStyle.apps: AppsWidget { limit: item.limit; }
-        if root.flat && item.style == WidgetStyle.island: IslandWidget { limit: item.limit; tint: Theme.tint(item.hue); surface: Theme.surface(item.hue); }
+        if root.flat && item.style == WidgetStyle.side: AppsWidget { group: item.side; }
+        if root.flat && item.style == WidgetStyle.island: IslandWidget { limit: item.limit; own: Theme.tint(item.hue); hue: item.hue; }
         if root.flat && item.style == WidgetStyle.tile: TileWidget { index: root.index; limit: item.limit; hue: item.hue; tile: Data.tiles[root.index]; }
         if root.flat && item.style == WidgetStyle.button: ButtonWidget { index: root.index; hue: item.hue; tile: Data.tiles[root.index]; }
         if root.flat && item.style == WidgetStyle.start: StartWidget { index: root.index; hue: item.hue; }
@@ -1509,7 +1567,8 @@ export component WidgetHost inherits Rectangle {
     }
     stack := VerticalLayout {
         if item.shown && Data.upright && item.style == WidgetStyle.apps: AppsWidget { limit: item.limit; }
-        if item.shown && Data.upright && item.style != WidgetStyle.apps: UprightWidget { item: root.item; index: root.index; tile: Data.tiles[root.index]; }
+        if item.shown && Data.upright && item.style == WidgetStyle.side: AppsWidget { group: item.side; }
+        if item.shown && Data.upright && item.style != WidgetStyle.apps && item.style != WidgetStyle.side: UprightWidget { item: root.item; index: root.index; tile: Data.tiles[root.index]; }
     }
 
     if editing: Rectangle {

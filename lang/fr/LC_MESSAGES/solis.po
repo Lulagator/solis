@@ -3160,3 +3160,33 @@ msgstr "Style de la barre"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "Accroche des lumières colorées à la barre"
+
+msgid "Yan uygulamalar"
+msgstr "Apps à côté"
+
+msgid "Yan uygulamalar 2"
+msgstr "Apps à côté 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Apps à côté 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Les apps que vous avez glissées ici."
+
+msgid "Kaldır"
+msgstr "Désinstaller"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Désinstaller {} ?"
+
+msgid "Evet, kaldır"
+msgstr "Oui, désinstaller"
+
+msgid "Başa taşı"
+msgstr "Mettre en premier"
+
+msgid "Uygulama ayarları"
+msgstr "Paramètres de l'app"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows n'a pas désinstallé cette app"

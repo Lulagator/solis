@@ -108,6 +108,7 @@ mod tray;
 mod trayhost;
 mod tuck;
 mod twins;
+mod uninstall;
 mod update;
 mod usage;
 mod watch;
@@ -381,6 +382,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
     }
     let data = Data::get(&ui);
     data.set_apps(apps.model());
+    data.set_side_apps(apps.sides());
     connect(&data);
     let board = Board::new(&ui, &dir, &config);
     let tiles = Tiles::new(&dir);
@@ -562,7 +564,7 @@ fn connect(data: &Data) {
         with_app(|app| app.app_hovered(usize::try_from(row).ok(), center));
     });
 
-    data.on_files_aimed(|row, center| _ = with_app(|app| app.shelf.aim(app, usize::try_from(row).ok(), center)));
+    data.on_files_aimed(|group, row, center| _ = with_app(|app| app.shelf.aim(app, group, usize::try_from(row).ok(), center)));
 
     data.on_app_another(|row| {
         with_app(|app| {
@@ -586,6 +588,15 @@ fn connect(data: &Data) {
     });
     data.on_app_moved(|from, to| {
         with_app(|app| app.apps.move_slot(from as usize, to as usize));
+    });
+    data.on_app_over(|row, at| {
+        with_app(|app| app.board.mark(app, app.apps.program_at(row as usize).as_deref().filter(|_| at >= 0.0), at));
+    });
+    data.on_app_left(|row, at| {
+        with_app(|app| match app.apps.program_at(row as usize) {
+            Some(program) => folders::land(app, program, at),
+            None => app.apps.hold(false),
+        });
     });
     data.on_app_joined(|from, into| {
         with_app(|app| folders::join(app, from as usize, into as usize));

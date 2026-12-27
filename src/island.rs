@@ -652,10 +652,14 @@ impl Island {
             Update::Cover(bytes) => {
                 let cover = bytes.and_then(|bytes| Image::load_from_data(&bytes, None).ok()).unwrap_or_default();
                 let [large, middle, small] = [124.0, 64.0, 24.0].map(|size| crate::icon::fit(&cover, size));
+                let record = crate::icon::record(&cover);
+                let hue = crate::icon::tone(&middle).hue().unwrap_or(-1.0);
                 self.each(|data| {
                     data.set_media_cover(large.clone());
                     data.set_media_cover_middle(middle.clone());
                     data.set_media_cover_small(small.clone());
+                    data.set_media_record(record.clone());
+                    data.set_media_hue(hue);
                 });
             }
         }

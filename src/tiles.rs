@@ -1360,7 +1360,7 @@ impl Tiles {
             Kind::Coin => self.set(kind, tile("\u{E8C7}", [tr("Yazı"), tr("Tura")][random_below(2)])),
             Kind::Decide => self.set(kind, tile("\u{E897}", [tr("Evet"), tr("Hayır")][random_below(2)])),
             // Güneşin sevinci çiziminde.
-            Kind::Apps | Kind::Island | Kind::Sunny => {}
+            Kind::Apps | Kind::Side | Kind::Side2 | Kind::Side3 | Kind::Island | Kind::Sunny => {}
             // Kendi işi olmayan her widget kendi kartını açar.
             _ => self.open_card(app, kind),
         }

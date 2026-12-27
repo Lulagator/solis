@@ -3160,3 +3160,33 @@ msgstr "سبک نوار"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "چراغ‌های رنگی روی نوار می‌آویزد"
+
+msgid "Yan uygulamalar"
+msgstr "برنامه‌های کناری"
+
+msgid "Yan uygulamalar 2"
+msgstr "برنامه‌های کناری 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "برنامه‌های کناری 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "برنامه‌هایی که به اینجا کشیده‌ای."
+
+msgid "Kaldır"
+msgstr "حذف نصب"
+
+msgid "{} kaldırılsın mı?"
+msgstr "{} حذف نصب شود؟"
+
+msgid "Evet, kaldır"
+msgstr "بله، حذف نصب کن"
+
+msgid "Başa taşı"
+msgstr "انتقال به ابتدا"
+
+msgid "Uygulama ayarları"
+msgstr "تنظیمات برنامه"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "ویندوز این برنامه را حذف نکرد"

@@ -41,6 +41,14 @@ export component Menu inherits Window {
     // Izgarada farenin altındaki simge, simgenin üst kenarının ortası. -1: hiçbiri.
     callback hovered(int, length, length);
     callback shaped(length, length, length);
+    // Klasörden çekilen simge: sırası, kutunun dışında mı, bırakıldı mı?
+    callback pulled(int, bool, bool);
+    property <int> pulling: -1;
+    property <length> pull-x;
+    property <length> pull-y;
+    // Kutunun pencere içindeki yeri.
+    property <length> box-y: root.upward ? root.height - root.full - 12px : 0px;
+    property <bool> outside: root.pull-x < 0px || root.pull-x > root.across || root.pull-y < root.box-y || root.pull-y > root.box-y + root.full + 12px;
     public function reset() {
         root.selected = -1;
         root.settle();
@@ -165,6 +173,7 @@ export component Menu inherits Window {
                     if !root.foldered && row.icon.width == 0: Icon { text: "\u{E737}"; font-size: 16px; color: Theme.muted; }
                     if !root.foldered && row.mark != "": Rectangle { y: parent.height - 7px; width: 4px; height: 4px; border-radius: 2px; background: Theme.accent; }
                     if root.foldered: Rectangle {
+                        opacity: root.pulling == i ? 0.25 : 1;
                         y: i == root.selected && !spot.pressed ? 7px : 11px;
                         animate y { duration: 220ms; easing: Motion.bounce; }
                         width: 34px;
@@ -185,6 +194,22 @@ export component Menu inherits Window {
                         overflow: elide;
                     }
                     spot := TouchArea {
+                        property <bool> pulled;
+                        property <length> from-x;
+                        property <length> from-y;
+                        moved => {
+                            if (root.foldered && row.glyph != "\u{E710}") {
+                                if (root.pulling < 0 && abs((self.mouse-x - self.from-x) / 1px) + abs((self.mouse-y - self.from-y) / 1px) > 7) {
+                                    root.pulling = i;
+                                    self.pulled = true;
+                                }
+                                if (root.pulling == i) {
+                                    root.pull-x = self.absolute-position.x + self.mouse-x;
+                                    root.pull-y = self.absolute-position.y + self.mouse-y;
+                                    root.pulled(i, root.outside, false);
+                                }
+                            }
+                        }
                         changed has-hover => {
                             if (self.has-hover) {
                                 root.selected = i;
@@ -194,9 +219,18 @@ export component Menu inherits Window {
                                 root.hovered(-1, 0px, 0px);
                             }
                         }
-                        clicked => { root.chosen(i); }
+                        clicked => { if (!self.pulled) { root.chosen(i); } }
                         pointer-event(event) => {
                             if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.alternate(i); }
+                            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) {
+                                self.pulled = false;
+                                self.from-x = self.mouse-x;
+                                self.from-y = self.mouse-y;
+                            }
+                            if (root.pulling == i && (event.kind == PointerEventKind.cancel || (event.button == PointerEventButton.left && event.kind == PointerEventKind.up))) {
+                                root.pulling = -1;
+                                root.pulled(i, event.kind == PointerEventKind.up && root.outside, true);
+                            }
                         }
                     }
                 }
@@ -256,5 +290,15 @@ export component Menu inherits Window {
                 }
             }
         }
+    }
+
+    if root.pulling >= 0: Rectangle {
+        x: root.pull-x - 17px;
+        y: root.pull-y - 17px;
+        width: 34px;
+        height: 34px;
+        border-radius: 11px;
+        background: Theme.ground-solid.with-alpha(70%);
+        Image { width: 22px; height: 22px; source: root.rows[root.pulling].icon; image-rendering: smooth; }
     }
 }

@@ -3160,3 +3160,33 @@ msgstr "Bar style"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "Strings colorful lights along the bar"
+
+msgid "Yan uygulamalar"
+msgstr "Side apps"
+
+msgid "Yan uygulamalar 2"
+msgstr "Side apps 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Side apps 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Apps you dragged here."
+
+msgid "Kaldır"
+msgstr "Uninstall"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Uninstall {}?"
+
+msgid "Evet, kaldır"
+msgstr "Yes, uninstall"
+
+msgid "Başa taşı"
+msgstr "Move to front"
+
+msgid "Uygulama ayarları"
+msgstr "App settings"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows did not uninstall this app"

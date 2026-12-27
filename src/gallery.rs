@@ -42,6 +42,23 @@ fn icon(r: u8, g: u8, b: u8) -> Image {
     Image::from_rgba8(pixels)
 }
 
+/// Örnek albüm kapağı: iki tonlu zemin, açık bir güneş.
+fn album(r: u8, g: u8, b: u8) -> Image {
+    let mut pixels = SharedPixelBuffer::<Rgba8Pixel>::new(160, 160);
+    for (i, p) in pixels.make_mut_slice().iter_mut().enumerate() {
+        let (x, y) = ((i % 160) as i32, (i / 160) as i32);
+        let sun = (x - 104).pow(2) + (y - 56).pow(2) < 900;
+        let dim = |c: u8| if x + 2 * y > 230 { c / 3 } else { c };
+        *p = if sun { Rgba8Pixel::new(250, 236, 200, 255) } else { Rgba8Pixel::new(dim(r), dim(g), dim(b), 255) };
+    }
+    Image::from_rgba8(pixels)
+}
+
+fn play(data: &Data<'_>, cover: Image) {
+    data.set_media_record(crate::icon::record(&cover));
+    data.set_media_hue(crate::icon::tone(&cover).hue().unwrap_or(-1.0));
+}
+
 /// Çizgili bir duvar kağıdı: camın ne yaptığı çizgilerde görünür.
 fn wall(x: u32, y: u32) -> [u8; 4] {
     let line = (x + y) % 60 < 14;
@@ -137,6 +154,7 @@ fn data(data: Data<'_>) {
     ));
     data.set_media_active(true);
     data.set_media_playing(true);
+    play(&data, album(40, 150, 84));
     data.set_media_can_next(true);
     data.set_media_can_previous(true);
     data.set_media_title("Gece Yarısı".into());
@@ -448,6 +466,9 @@ fn gallery() {
     for name in ["ada-ses", "ada-haber", "ada-krono", "ada-durmus", "ada-sayac", "ada-alarm", "ada-bitti"] {
         boards.push((name.into(), [Start, Explorer, Settings, Downloads, Recycle, Apps, Sunny, Island, Clock].map(|k| (k, 0.0)).to_vec()));
     }
+    for name in ["ada-plak-yesil", "ada-plak-kirmizi", "ada-plak-gri", "ada-plak-cam", "ada-plak-cam-acik", "ada-plak-acik"] {
+        boards.push((name.into(), [Start, Explorer, Apps, Island, Clock, Volume, Music].map(|k| (k, 0.0)).to_vec()));
+    }
     for name in ["kar", "kar-acik", "kar-serit", "kar-cam", "dik-kar"] {
         boards.push((name.into(), [Apps, Sunny, FreeGame, Deals, AppTime, Clock, Island].map(|k| (k, 0.0)).to_vec()));
     }
@@ -473,6 +494,14 @@ fn gallery() {
         if shaped {
             let theme = Theme::get(&bar);
             theme.set_corner(20.0);
+            theme.set_glass(name.contains("cam"));
+            if name.contains("acik") {
+                theme.set_light(true);
+                theme.set_panel(slint::Color::from_rgb_u8(246, 247, 250));
+            }
+        }
+        if name.contains("plak") {
+            let theme = Theme::get(&bar);
             theme.set_glass(name.contains("cam"));
             if name.contains("acik") {
                 theme.set_light(true);
@@ -516,6 +545,12 @@ fn gallery() {
             Theme::get(&bar).set_plain(true);
         }
         data(Data::get(&bar));
+        match name.as_str() {
+            "ada-plak-kirmizi" | "ada-plak-acik" => play(&Data::get(&bar), album(214, 40, 44)),
+            "ada-plak-gri" => play(&Data::get(&bar), album(120, 120, 120)),
+            "ada-plak-cam" => play(&Data::get(&bar), album(60, 90, 226)),
+            _ => {}
+        }
         // Boştaki ada: günün yolu ve saat.
         Data::get(&bar).set_media_active(!matches!(name.as_str(), "klasik" | "edit" | "dar84" | "dar130"));
         Data::get(&bar).set_night(name == "klasik");
@@ -557,7 +592,7 @@ fn gallery() {
         };
         let aimed = Rc::new(std::cell::Cell::new(-1));
         let told = aimed.clone();
-        Data::get(&bar).on_files_aimed(move |row, _| told.set(row));
+        Data::get(&bar).on_files_aimed(move |_, row, _| told.set(row));
         if name == "dik-dosya" {
             Data::get(&bar).set_files_over(true);
             Data::get(&bar).set_files_at(330.0);

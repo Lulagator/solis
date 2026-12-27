@@ -1,4 +1,4 @@
-//! Kayıt defterinin `HKEY_CURRENT_USER` bölümünden küçük okumalar ve yazmalar.
+//! Kayıt defterinden küçük okumalar; yazma yalnızca `HKEY_CURRENT_USER`a.
 
 use windows::Win32::Foundation::{ERROR_FILE_NOT_FOUND, ERROR_SUCCESS};
 use windows::Win32::System::Registry::*;
@@ -6,21 +6,29 @@ use windows::core::{HSTRING, PWSTR};
 
 /// Ham değer; türüne bakılmaz.
 pub fn bytes(path: &str, name: &str) -> Option<Vec<u8>> {
+    bytes_of(HKEY_CURRENT_USER, path, name)
+}
+
+fn bytes_of(root: HKEY, path: &str, name: &str) -> Option<Vec<u8>> {
     let (path, name) = (HSTRING::from(path), HSTRING::from(name));
     let mut len = 0;
     unsafe {
-        if RegGetValueW(HKEY_CURRENT_USER, &path, &name, RRF_RT_ANY, None, None, Some(&mut len)) != ERROR_SUCCESS {
+        if RegGetValueW(root, &path, &name, RRF_RT_ANY, None, None, Some(&mut len)) != ERROR_SUCCESS {
             return None;
         }
         let mut data = vec![0u8; len as usize];
-        let result = RegGetValueW(HKEY_CURRENT_USER, &path, &name, RRF_RT_ANY, None, Some(data.as_mut_ptr().cast()), Some(&mut len));
+        let result = RegGetValueW(root, &path, &name, RRF_RT_ANY, None, Some(data.as_mut_ptr().cast()), Some(&mut len));
         data.truncate(len as usize);
         (result == ERROR_SUCCESS).then_some(data)
     }
 }
 
 pub fn text(path: &str, name: &str) -> Option<String> {
-    let wide: Vec<u16> = bytes(path, name)?.as_chunks::<2>().0.iter().map(|b| u16::from_le_bytes(*b)).collect();
+    text_of(HKEY_CURRENT_USER, path, name)
+}
+
+pub fn text_of(root: HKEY, path: &str, name: &str) -> Option<String> {
+    let wide: Vec<u16> = bytes_of(root, path, name)?.as_chunks::<2>().0.iter().map(|b| u16::from_le_bytes(*b)).collect();
     Some(String::from_utf16_lossy(&wide).trim_end_matches('\0').to_owned())
 }
 
@@ -48,10 +56,14 @@ pub fn remove(path: &str, name: &str) -> windows::core::Result<()> {
 }
 
 pub fn children(path: &str) -> Vec<String> {
+    children_of(HKEY_CURRENT_USER, path)
+}
+
+pub fn children_of(root: HKEY, path: &str) -> Vec<String> {
     let mut names = Vec::new();
     unsafe {
         let mut key = HKEY::default();
-        if RegOpenKeyExW(HKEY_CURRENT_USER, &HSTRING::from(path), None, KEY_READ, &mut key) != ERROR_SUCCESS {
+        if RegOpenKeyExW(root, &HSTRING::from(path), None, KEY_READ, &mut key) != ERROR_SUCCESS {
             return names;
         }
         loop {

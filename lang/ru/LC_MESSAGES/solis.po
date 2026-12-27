@@ -3160,3 +3160,33 @@ msgstr "Стиль панели"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "Развешивает на панели цветные огоньки"
+
+msgid "Yan uygulamalar"
+msgstr "Приложения сбоку"
+
+msgid "Yan uygulamalar 2"
+msgstr "Приложения сбоку 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Приложения сбоку 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Приложения, которые вы сюда перетащили."
+
+msgid "Kaldır"
+msgstr "Удалить"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Удалить {}?"
+
+msgid "Evet, kaldır"
+msgstr "Да, удалить"
+
+msgid "Başa taşı"
+msgstr "В начало"
+
+msgid "Uygulama ayarları"
+msgstr "Параметры приложения"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows не удалила это приложение"

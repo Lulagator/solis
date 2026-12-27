@@ -3160,3 +3160,33 @@ msgstr "نمط الشريط"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "يعلّق أضواء ملوّنة على الشريط"
+
+msgid "Yan uygulamalar"
+msgstr "تطبيقات جانبية"
+
+msgid "Yan uygulamalar 2"
+msgstr "تطبيقات جانبية 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "تطبيقات جانبية 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "التطبيقات التي سحبتها إلى هنا."
+
+msgid "Kaldır"
+msgstr "إلغاء التثبيت"
+
+msgid "{} kaldırılsın mı?"
+msgstr "إلغاء تثبيت {}؟"
+
+msgid "Evet, kaldır"
+msgstr "نعم، ألغِ التثبيت"
+
+msgid "Başa taşı"
+msgstr "نقل إلى البداية"
+
+msgid "Uygulama ayarları"
+msgstr "إعدادات التطبيق"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "لم يقم Windows بإلغاء تثبيت هذا التطبيق"
