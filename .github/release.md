@@ -38,7 +38,7 @@
 
 - **A color for each widget:** right-click a widget on the bar and choose *Color*
 - New shape in every theme: a bright thin edge, a soft shadow and a rounded glass ground behind the icon you point at
-- Fixed closed pinned apps showing a blank icon until you opened them. Found and fixed by [@ItsReZNuM](https://github.com/ItsReZNuM), thank you!
+- Fixed closed pinned apps showing a blank icon until you opened them.
 
 ### New in 1.0.6
 
