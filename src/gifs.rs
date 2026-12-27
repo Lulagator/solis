@@ -44,6 +44,7 @@ fn locale() -> String {
         "ar" => "SA".into(),
         "fa" => "IR".into(),
         "zh" => "CN".into(),
+        "ko" => "KR".into(),
         code => code.to_uppercase(),
     };
     format!("{code}_{land}")

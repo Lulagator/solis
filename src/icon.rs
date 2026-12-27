@@ -224,20 +224,25 @@ pub fn fit(image: &Image, size: f32) -> Image {
 pub struct Face {
     pub icon: Image,
     pub grown: Image,
+    /// Simgenin aşağı doğru solan yansıması.
+    pub mirror: Image,
     pub glow: slint::Color,
 }
 
 impl Face {
     pub fn of(image: &Image) -> Self {
         let Some(pixels) = image.to_rgba8_premultiplied().filter(|p| p.width() > 0) else { return Self::default() };
-        Self { icon: fit(image, APP), grown: steps(|size| shrink(&pixels, size)), glow: glow(&pixels) }
+        let icon = fit(image, APP);
+        Self { mirror: mirror(&icon), icon, grown: steps(|size| shrink(&pixels, size)), glow: glow(&pixels) }
     }
 
     /// Klasörün içindeki ilk dört uygulama.
     pub fn group(icons: &[Image]) -> Self {
         let side = |size: f32| (size * scale()).round() as u32;
         let icon = group(icons, side(APP));
-        Self { glow: glow(&icon), icon: Image::from_rgba8_premultiplied(icon), grown: steps(|size| group(icons, size)) }
+        let glow = glow(&icon);
+        let icon = Image::from_rgba8_premultiplied(icon);
+        Self { glow, mirror: mirror(&icon), icon, grown: steps(|size| group(icons, size)) }
     }
 }
 
@@ -251,6 +256,22 @@ fn steps(draw: impl Fn(u32) -> Pixels) -> Image {
         let rows = whole.make_mut_slice().chunks_mut(side as usize).skip(i * side as usize);
         for (to, from) in rows.zip(step.as_slice().chunks(*size as usize)) {
             to[..from.len()].copy_from_slice(from);
+        }
+    }
+    Image::from_rgba8_premultiplied(whole)
+}
+
+/// Alttaki satırlar ters sırayla, giderek saydam.
+fn mirror(icon: &Image) -> Image {
+    let Some(pixels) = icon.to_rgba8_premultiplied().filter(|p| p.width() > 0) else { return Image::default() };
+    let (width, rows) = (pixels.width() as usize, pixels.height() as usize / 2);
+    let mut whole = Pixels::new(width as u32, rows as u32);
+    let from = pixels.as_slice().chunks(width).rev();
+    for (y, (to, from)) in whole.make_mut_slice().chunks_mut(width).zip(from).enumerate() {
+        let share = 0.5 * (1.0 - y as f32 / rows as f32);
+        for (to, from) in to.iter_mut().zip(from) {
+            let dim = |v: u8| (v as f32 * share) as u8;
+            *to = slint::Rgba8Pixel { r: dim(from.r), g: dim(from.g), b: dim(from.b), a: dim(from.a) };
         }
     }
     Image::from_rgba8_premultiplied(whole)

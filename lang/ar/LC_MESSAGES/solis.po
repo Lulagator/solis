@@ -2753,9 +2753,6 @@ msgstr "ألعاب مجانية"
 msgid "Yılbaşı efekti"
 msgstr "تأثير رأس السنة"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "يتساقط الثلج على الشريط ويتراكم فوق الجزر"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "تعذر الوصول إلى المتجر"
 
@@ -3097,3 +3094,69 @@ msgstr "إزالة من ابدأ"
 
 msgid "5 dk sonra"
 msgstr "بعد 5 د"
+
+msgid "Petrol"
+msgstr "بترولي"
+
+msgid "Zeytin"
+msgstr "زيتوني"
+
+msgid "Kehribar"
+msgstr "كهرماني"
+
+msgid "Çelik"
+msgstr "فولاذي"
+
+msgid "Kum"
+msgstr "رملي"
+
+msgid "Gökyüzü"
+msgstr "سماوي"
+
+msgid "Limon"
+msgstr "ليموني"
+
+msgid "Kutup ışığı"
+msgstr "الشفق"
+
+msgid "Lagün"
+msgstr "بحيرة"
+
+msgid "Neon"
+msgstr "نيون"
+
+msgid "Böğürtlen"
+msgstr "توت"
+
+msgid "Pamuk şeker"
+msgstr "غزل البنات"
+
+msgid "Limonata"
+msgstr "ليموناضة"
+
+msgid "Sıvı cam"
+msgstr "زجاج سائل"
+
+msgid "Buzlu cam"
+msgstr "زجاج مثلّج"
+
+msgid "Kristal"
+msgstr "كريستال"
+
+msgid "Buzlu şerit"
+msgstr "شريط مثلّج"
+
+msgid "Yansıma"
+msgstr "انعكاس"
+
+msgid "Tam saydam"
+msgstr "شفاف تمامًا"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "نمط الشريط"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "يعلّق أضواء ملوّنة على الشريط"

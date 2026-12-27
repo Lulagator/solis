@@ -53,6 +53,21 @@ choices!(Theme {
     Lavender "lavender" "Lavanta";
     Peach "peach" "Şeftali";
     Rose "rose" "Gül";
+    Petrol "petrol" "Petrol";
+    Olive "olive" "Zeytin";
+    Amber "amber" "Kehribar";
+    Steel "steel" "Çelik";
+    Sand "sand" "Kum";
+    Sky "sky" "Gökyüzü";
+    Lemon "lemon" "Limon";
+    // İki renkliler: zemin birinden ötekine geçer, widget'lar iki vurguyu paylaşır.
+    Sunset "sunset" "Gün batımı";
+    Aurora "aurora" "Kutup ışığı";
+    Lagoon "lagoon" "Lagün";
+    Neon "neon" "Neon";
+    Berry "berry" "Böğürtlen";
+    Candy "candy" "Pamuk şeker";
+    Lemonade "lemonade" "Limonata";
 });
 
 choices!(Accent {
@@ -87,16 +102,42 @@ choices!(
     }
 );
 
+choices!(
+    /// Barın hazır görünüşleri. Yalnızca barı değiştirir, renkler temadan gelir.
+    Style {
+        Own "own" "Temanınki";
+        Liquid "liquid" "Sıvı cam";
+        Frosted "frosted" "Buzlu cam";
+        Crystal "crystal" "Kristal";
+        Flat "flat" "Buzlu şerit";
+        Mirror "mirror" "Yansıma";
+        Clear "clear" "Tam saydam";
+        Windows "windows" "Windows 11";
+    }
+);
+
+impl Style {
+    /// Barın arkasında işlenmiş bir duvar kağıdı mı durur?
+    pub fn is_pane(self) -> bool {
+        matches!(self, Self::Liquid | Self::Frosted | Self::Flat)
+    }
+}
+
 const fn hex(rgb: u32) -> [u8; 3] {
     [(rgb >> 16) as u8, (rgb >> 8) as u8, rgb as u8]
 }
 
 const fn dark(board: u32, panel: u32, accent: u32) -> Colors {
-    Colors { light: false, board: hex(board), panel: hex(panel), accent: hex(accent), on_accent: hex(0x101114) }
+    Colors { light: false, board: hex(board), panel: hex(panel), accent: hex(accent), on_accent: hex(0x101114), other: None }
 }
 
 const fn light(board: u32, panel: u32, accent: u32) -> Colors {
-    Colors { light: true, board: hex(board), panel: hex(panel), accent: hex(accent), on_accent: hex(0xffffff) }
+    Colors { light: true, board: hex(board), panel: hex(panel), accent: hex(accent), on_accent: hex(0xffffff), other: None }
+}
+
+/// Zeminin ve vurgunun ikinci rengi.
+const fn with(colors: Colors, panel: u32, accent: u32) -> Colors {
+    Colors { other: Some([hex(panel), hex(accent)]), ..colors }
 }
 
 impl Surface {
@@ -136,6 +177,20 @@ impl Theme {
             Self::Lavender => light(0xe6def3, 0xf8f4fe, 0x7246c8),
             Self::Peach => light(0xf5e0d2, 0xfff6f0, 0xb84a20),
             Self::Rose => light(0xf5dde3, 0xfff4f6, 0xb8325a),
+            Self::Petrol => dark(0x081517, 0x0f2225, 0x6fdbe0),
+            Self::Olive => dark(0x12140b, 0x1d2013, 0xcfd97a),
+            Self::Amber => dark(0x171207, 0x251d0e, 0xf6c65a),
+            Self::Steel => dark(0x10151b, 0x1a222b, 0xa9c7e6),
+            Self::Sand => light(0xece3d3, 0xfaf5ea, 0x7d5a10),
+            Self::Sky => light(0xd9e9f5, 0xf2f9ff, 0x0b6799),
+            Self::Lemon => light(0xf2ecc4, 0xfffceb, 0x6f5b00),
+            Self::Sunset => with(dark(0x1c0e1c, 0x341632, 0xffb27a), 0x3a2010, 0xff9fcf),
+            Self::Aurora => with(dark(0x09161f, 0x0b2b33, 0x7fe3c4), 0x28194a, 0xb9a6ff),
+            Self::Lagoon => with(dark(0x08142a, 0x10234c, 0x8ab4ff), 0x0a3634, 0x6fdbc8),
+            Self::Neon => with(dark(0x120a22, 0x32104a, 0xff8fd0), 0x092c44, 0x6fe0f0),
+            Self::Berry => with(dark(0x180a14, 0x3a1226, 0xff9fb2), 0x1f1a4a, 0xc3b0ff),
+            Self::Candy => with(light(0xf1e6f4, 0xffe6f1, 0xb4307c), 0xe2eeff, 0x2a62e0),
+            Self::Lemonade => with(light(0xeaf0d6, 0xfff6cf, 0x7a5600), 0xdcf5e4, 0x1c6e38),
         }
     }
 }
@@ -176,6 +231,7 @@ pub fn fonts() -> [&'static str; 3] {
         // Bu yazılar Windows'un yeni yazı tipinde yoktur.
         match crate::lang::current() {
             Language::Arabic | Language::Persian => ["Segoe UI", "Segoe UI", icons],
+            Language::Korean => ["Malgun Gothic", "Malgun Gothic", icons],
             Language::Chinese => ["Microsoft YaHei UI", "Microsoft YaHei UI", icons],
             _ => [text, display, icons],
         }
@@ -239,6 +295,14 @@ mod tests {
                     assert!(of(text, c.panel) > 10.0, "{theme:?}");
                     assert!(of(c.accent, c.panel) > 4.5, "{theme:?} {accent:?}: {}", of(c.accent, c.panel));
                     assert!(of(c.accent, c.on_accent) > 4.5, "{theme:?} {accent:?}: {}", of(c.accent, c.on_accent));
+                    // İki renkli temada her vurgu zeminin her yerinde okunur.
+                    if let Some([panel, twin]) = c.other {
+                        assert!(of(text, panel) > 10.0, "{theme:?}: {}", of(text, panel));
+                        assert!(of(twin, c.on_accent) > 4.5, "{theme:?}");
+                        for (ink, back) in [(c.accent, panel), (twin, panel), (twin, c.panel)] {
+                            assert!(of(ink, back) > 4.5, "{theme:?} {accent:?}: {}", of(ink, back));
+                        }
+                    }
                 }
             }
         }
@@ -256,5 +320,6 @@ mod tests {
         all(Accent::ALL, Accent::id);
         all(Shape::ALL, Shape::id);
         all(Surface::ALL, Surface::id);
+        all(Style::ALL, Style::id);
     }
 }

@@ -42,6 +42,13 @@ fn icon(r: u8, g: u8, b: u8) -> Image {
     Image::from_rgba8(pixels)
 }
 
+/// Çizgili bir duvar kağıdı: camın ne yaptığı çizgilerde görünür.
+fn wall(x: u32, y: u32) -> [u8; 4] {
+    let line = (x + y) % 60 < 14;
+    let [r, g, b] = [70 + x * 120 / 1920, 92 + (x / 9) % 90, 150 - x * 60 / 1920].map(|c| if line { c + 70 } else { c } as u8);
+    [b, g, r, 0]
+}
+
 fn shoot(name: &str, width: u32, height: u32, show: impl Fn()) {
     let window = LAST.with_borrow(|w| w.clone()).unwrap();
     window.set_size(PhysicalSize::new(width, height));
@@ -60,7 +67,8 @@ fn shoot(name: &str, width: u32, height: u32, show: impl Fn()) {
     for (i, p) in pixels.iter().enumerate() {
         // Arkada duvar kağıdı varmış gibi yumuşak bir geçiş.
         let (x, y) = (i as u32 % width, i as u32 / width);
-        let back = [70 + x * 60 / width, 92 + y * 50 / height, 110 + (x + y) * 40 / (width + height)];
+        let striped = name.starts_with("stil-");
+        let back = if striped { let [b, g, r, _] = wall(x, y + 44); [r, g, b].map(u32::from) } else { [70 + x * 60 / width, 92 + y * 50 / height, 110 + (x + y) * 40 / (width + height)] };
         for (c, b) in [p.red, p.green, p.blue].into_iter().zip(back) {
             out.push((c as u32 + b * (255 - p.alpha as u32) / 255).min(255) as u8);
         }
@@ -437,11 +445,19 @@ fn gallery() {
     for name in ["sekil", "sekil-acik", "sekil-cam", "sekil-cam-acik"] {
         boards.push((name.into(), [Apps, Clock, QuickPanel, Volume, Ram, Net, Bars, Island, Date].map(|k| (k, 0.0)).to_vec()));
     }
-    for name in ["ada-ses", "ada-haber"] {
+    for name in ["ada-ses", "ada-haber", "ada-krono", "ada-durmus", "ada-sayac", "ada-alarm", "ada-bitti"] {
         boards.push((name.into(), [Start, Explorer, Settings, Downloads, Recycle, Apps, Sunny, Island, Clock].map(|k| (k, 0.0)).to_vec()));
     }
     for name in ["kar", "kar-acik", "kar-serit", "kar-cam", "dik-kar"] {
         boards.push((name.into(), [Apps, Sunny, FreeGame, Deals, AppTime, Clock, Island].map(|k| (k, 0.0)).to_vec()));
+    }
+    for style in themes::Style::ALL {
+        for light in [false, true] {
+            boards.push((format!("stil-{}{}", style.id(), if light { "-acik" } else { "" }), [Start, Apps, Clock, QuickPanel, Volume, Ram, Net, Island, Date].map(|k| (k, 0.0)).to_vec()));
+        }
+    }
+    for theme in &themes::Theme::ALL[18..] {
+        boards.push((format!("tema-{}", theme.id()), [Start, Apps, Clock, QuickPanel, Volume, Ram, Net, Bars, Island, Date].map(|k| (k, 0.0)).to_vec()));
     }
     for (name, kinds) in boards {
         let shaped = name.starts_with("sekil");
@@ -473,6 +489,28 @@ fn gallery() {
                 theme.set_panel(slint::Color::from_rgb_u8(246, 247, 250));
             }
         }
+        if let Some(theme) = name.strip_prefix("tema-") {
+            let config = Config { height: 40, ..Config::parse(&format!("theme = \"{theme}\"")).unwrap() };
+            paint(Theme::get(&bar), &config, config.theme.colors(Tone::default(), false));
+        }
+        if let Some(style) = name.strip_prefix("stil-") {
+            let light = style.ends_with("-acik");
+            let config = Config { height: 40, ..Config::parse(&format!("style = \"{}\"\ntheme = \"{}\"", style.trim_end_matches("-acik"), if light { "cloud" } else { "graphite" })).unwrap() };
+            let colors = config.theme.colors(Tone::default(), false);
+            paint(Theme::get(&bar), &config, colors);
+            dress(Theme::get(&bar), &config, colors);
+            if config.style.is_pane() {
+                let bar_at = crate::geometry::Rect { left: 0, top: 1040, right: 1920, bottom: 1080 };
+                let slab = crate::glass::Slab { bar: bar_at, screen: crate::geometry::Rect { left: 0, top: 0, right: 1920, bottom: 1080 }, upright: false, style: config.style, light, scale: 1.0 };
+                // `shoot`un zeminiyle aynı renkler, üstünde çapraz çizgiler.
+                let rows = 40 + 44;
+                let pixels: Vec<[u8; 4]> = (0..rows * 1920u32).map(|i| wall(i % 1920, i / 1920)).collect();
+                let theme = Theme::get(&bar);
+                theme.set_behind(Image::from_rgb8(slab.bend(&pixels)));
+                theme.set_behind_width(1920.0);
+                theme.set_behind_height(40.0);
+            }
+        }
         if name == "klasik" {
             Theme::get(&bar).set_strip(true);
             Theme::get(&bar).set_plain(true);
@@ -490,6 +528,20 @@ fn gallery() {
         Data::get(&bar).set_tiles(list(kinds.iter().map(|(k, _)| own(*k)).collect()));
         match name.as_str() {
             "ada-ses" => Data::get(&bar).set_flash(crate::Flash { kind: 1, glyph: "\u{E995}".into(), value: "%45".into(), level: 0.45, ..Default::default() }),
+            "ada-krono" | "ada-durmus" | "ada-sayac" | "ada-alarm" | "ada-bitti" => {
+                let data = Data::get(&bar);
+                data.set_timer_kind(match name.as_str() {
+                    "ada-krono" | "ada-durmus" => 1,
+                    "ada-alarm" => 3,
+                    _ => 0,
+                });
+                data.set_timer_active(true);
+                data.set_timer_running(name != "ada-durmus");
+                data.set_timer_over(matches!(name.as_str(), "ada-alarm" | "ada-bitti"));
+                data.set_timer_text(if name == "ada-krono" { "12:48" } else { "4:05" }.into());
+                data.set_timer_progress(0.4);
+                data.set_alarm_text("07:30".into());
+            }
             "ada-haber" => Data::get(&bar).set_flash(crate::Flash { kind: 2, icon: icon(80, 190, 120), title: "Elif".into(), text: "Akşam sekizde buluşuyoruz, geç kalma!".into(), hue: 150.0, ..Default::default() }),
             _ => {}
         }

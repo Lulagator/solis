@@ -35,6 +35,7 @@ tongues! {
     Arabic "ar" "ar-EG";
     Persian "fa" "fa-IR";
     Chinese "zh" "zh-CN";
+    Korean "ko" "ko-KR";
 }
 
 fn tongue(language: Language) -> Option<&'static (Language, &'static str, &'static str, &'static str)> {
@@ -124,17 +125,21 @@ fn arranged(language: Language, pattern: &str) -> &str {
         ("d MMMM dddd", Spanish | Portuguese) => "dddd, d 'de' MMMM",
         ("d MMMM dddd", Arabic | Persian) => "dddd، d MMMM",
         ("d MMMM dddd", Chinese) => "M月d日 dddd",
+        ("d MMMM dddd", Korean) => "M월 d일 dddd",
         ("d MMMM dddd", _) => "dddd, d MMMM",
         ("d MMM ddd", French | Arabic | Persian) => "ddd d MMM",
         ("d MMM ddd", German) => "ddd, d. MMM",
         ("d MMM ddd", Chinese) => "M月d日 ddd",
+        ("d MMM ddd", Korean) => "M월 d일 (ddd)",
         ("d MMM ddd", _) => "ddd, d MMM",
         ("d MMMM", German) => "d. MMMM",
         ("d MMMM", Spanish | Portuguese) => "d 'de' MMMM",
         ("d MMM", German) => "d. MMM",
         ("d MMMM" | "d MMM", Chinese) => "M月d日",
+        ("d MMMM" | "d MMM", Korean) => "M월 d일",
         ("MMMM yyyy", Spanish | Portuguese) => "MMMM 'de' yyyy",
         ("MMMM yyyy", Chinese) => "yyyy年M月",
+        ("MMMM yyyy", Korean) => "yyyy년 M월",
         _ => pattern,
     }
 }
@@ -142,7 +147,7 @@ fn arranged(language: Language, pattern: &str) -> &str {
 /// Binlik ve ondalık ayracı.
 pub fn separators() -> (char, char) {
     match current() {
-        Language::English | Language::Chinese | Language::Arabic | Language::Persian => (',', '.'),
+        Language::English | Language::Chinese | Language::Korean | Language::Arabic | Language::Persian => (',', '.'),
         // Satır sonunda bölünmeyen dar boşluk.
         Language::French | Language::Russian => ('\u{202f}', ','),
         _ => ('.', ','),

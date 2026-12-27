@@ -1155,7 +1155,7 @@ fn file_name(program: &str) -> String {
 }
 
 pub fn item(face: Face) -> AppItem {
-    AppItem { icon: face.icon, grown: face.grown, glow: face.glow, ..Default::default() }
+    AppItem { icon: face.icon, grown: face.grown, mirror: face.mirror, glow: face.glow, ..Default::default() }
 }
 
 #[cfg(test)]

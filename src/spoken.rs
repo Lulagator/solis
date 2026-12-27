@@ -12,6 +12,7 @@ pub fn time(language: Language, hour: u32, minute: u32) -> String {
         Language::Arabic => arabic(hour, minute),
         Language::Persian => persian(hour, minute),
         Language::Chinese => chinese(hour, minute),
+        Language::Korean => korean(hour, minute),
         _ => english(hour, minute),
     }
 }
@@ -202,6 +203,21 @@ fn chinese(hour: u32, minute: u32) -> String {
     }
 }
 
+/// Saat Korece sayılarla, dakika Çince kökenli sayılarla söylenir.
+fn korean(hour: u32, minute: u32) -> String {
+    const HOURS: [&str; 13] = ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉", "열", "열한", "열두"];
+    const ONES: [&str; 10] = ["", "일", "이", "삼", "사", "오", "육", "칠", "팔", "구"];
+    const TENS: [&str; 6] = ["", "십", "이십", "삼십", "사십", "오십"];
+    let hours = HOURS[twelve(hour) as usize];
+    match (hour, minute) {
+        (0, 0) => "자정".into(),
+        (12, 0) => "정오".into(),
+        (_, 0) => format!("{hours} 시 정각"),
+        (_, 30) => format!("{hours} 시 반"),
+        _ => format!("{hours} 시 {}{} 분", TENS[minute as usize / 10], ONES[minute as usize % 10]),
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -221,6 +237,7 @@ mod tests {
                 "الثانية وخمس وعشرون دقيقة",
                 "چهارده و بیست و پنج دقیقه",
                 "十四点二十五分",
+                "두 시 이십오 분",
             ]
         );
         assert_eq!(read(1, 0)[1..5], ["ein Uhr", "la una en punto", "une heure", "uma hora"]);

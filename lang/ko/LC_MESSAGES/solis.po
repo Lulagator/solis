@@ -1,0 +1,3162 @@
+# Solis arayüzünün Korecesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} 결과: {}"
+
+msgid "Yeni ay"
+msgstr "삭"
+
+msgid "Hilal"
+msgstr "초승달"
+
+msgid "İlk dördün"
+msgstr "상현달"
+
+msgid "Şişkin ay"
+msgstr "차오르는 달"
+
+msgid "Dolunay"
+msgstr "보름달"
+
+msgid "Son dördün"
+msgstr "하현달"
+
+msgid "Günaydın"
+msgstr "좋은 아침이에요"
+
+msgid "İyi günler"
+msgstr "좋은 하루예요"
+
+msgid "İyi akşamlar"
+msgstr "좋은 저녁이에요"
+
+msgid "İyi geceler"
+msgstr "편안한 밤 되세요"
+
+msgid "Londra"
+msgstr "런던"
+
+msgid "Seul"
+msgstr "서울"
+
+msgid "Sidney"
+msgstr "시드니"
+
+msgid "Bakü"
+msgstr "바쿠"
+
+msgid "{} dk"
+msgstr "{}분"
+
+msgid "{} sa {} dk"
+msgstr "{}시간 {}분"
+
+msgid "{} g {} sa"
+msgstr "{}일 {}시간"
+
+msgid "Klasör"
+msgstr "폴더"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "이 헤드셋은 USB 수신기를 사용합니다. 헤드셋의 전원 버튼으로 켜세요."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "기기를 켜기만 하면 자동으로 연결됩니다."
+
+msgid "ayrılıyor…"
+msgstr "연결 끊는 중…"
+
+msgid "bağlanıyor…"
+msgstr "연결 중…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "기기를 페어링 모드로 전환하세요. 검색 중…"
+
+msgid "Eşleştiriliyor…"
+msgstr "페어링 중…"
+
+msgid "Bağlandı"
+msgstr "연결됨"
+
+msgid "Bağlantı kesildi"
+msgstr "연결 끊김"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "연결하지 못했습니다. 기기가 켜져 있고 가까이 있는지 확인하세요."
+
+msgid "Eşleştirildi."
+msgstr "페어링했습니다."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "페어링하지 못했습니다. 기기가 코드를 요구하면 오른쪽 위 톱니바퀴에서 Windows 설정을 이용하세요."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "스크린샷 {}.png"
+
+msgid "Gün doğumu"
+msgstr "일출"
+
+msgid "Gün batımı"
+msgstr "일몰"
+
+msgid "Gün uzunluğu"
+msgstr "낮 길이"
+
+msgid "En yüksek UV"
+msgstr "최고 자외선"
+
+msgid "Bugün"
+msgstr "오늘"
+
+msgid "{}, {} gün"
+msgstr "{}, {}일"
+
+msgid "Aydınlık"
+msgstr "밝은 부분"
+
+msgid "{} gün kaldı"
+msgstr "{}일 남음"
+
+msgid "Hissedilen {}°"
+msgstr "체감 {}°"
+
+msgid "Nem %{}"
+msgstr "습도 {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "초미세먼지 (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "미세먼지 (PM10)"
+
+msgid "Ozon"
+msgstr "오존"
+
+msgid "Süre"
+msgstr "시간"
+
+msgid "Bitti"
+msgstr "완료"
+
+msgid "Tamam"
+msgstr "확인"
+
+msgid "Duraklat"
+msgstr "일시정지"
+
+msgid "Sürdür"
+msgstr "계속"
+
+msgid "Bitir"
+msgstr "끝내기"
+
+msgid "Başlat"
+msgstr "시작"
+
+msgid "Mola"
+msgstr "휴식"
+
+msgid "Çalışma"
+msgstr "집중"
+
+msgid "Kendiliğinden sürsün"
+msgstr "자동으로 이어가기"
+
+msgid "Sıfırla"
+msgstr "초기화"
+
+msgid "Durdur"
+msgstr "중지"
+
+msgid "Kurulu"
+msgstr "설정됨"
+
+msgid "Kapalı"
+msgstr "꺼짐"
+
+msgid "{} sonra çalacak"
+msgstr "{} 후 울림"
+
+msgid "Saat"
+msgstr "시"
+
+msgid "Dakika"
+msgstr "분"
+
+msgid "Her gün çalsın"
+msgstr "매일 울리기"
+
+msgid "Alarmı kapat"
+msgstr "알람 끄기"
+
+msgid "Alarmı kur"
+msgstr "알람 켜기"
+
+msgid "sonra mesai bitiyor"
+msgstr "퇴근까지"
+
+msgid "Bugünkü mesai"
+msgstr "오늘 근무"
+
+msgid "Çıkış saati"
+msgstr "퇴근 시간"
+
+msgid "Bugün {}"
+msgstr "오늘 {}"
+
+msgid "Haber ver"
+msgstr "알려 주기"
+
+msgid "Ara verdim"
+msgstr "휴식했어요"
+
+msgid "Adım"
+msgstr "단위"
+
+msgid "Artır"
+msgstr "늘리기"
+
+msgid "Azalt"
+msgstr "줄이기"
+
+msgid "Bugün başla"
+msgstr "오늘 시작하세요"
+
+msgid "{} günlük seri"
+msgstr "{}일 연속"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "새 습관을 쓰고 Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "독서, 운동… 매일 체크하며 연속 기록을 늘려 보세요."
+
+msgid "/ {} bardak"
+msgstr "/ {}잔"
+
+msgid "Günlük hedef"
+msgstr "하루 목표"
+
+msgid "{} açık"
+msgstr "{} 동안 켜짐"
+
+msgid "İşlemci"
+msgstr "프로세서"
+
+msgid "Bellek"
+msgstr "메모리"
+
+msgid "Ekran kartı"
+msgstr "그래픽 카드"
+
+msgid "Disk"
+msgstr "디스크"
+
+msgid "{} işlem"
+msgstr "프로세스 {}개"
+
+msgid "Yerel disk"
+msgstr "로컬 디스크"
+
+msgid "{} toplam"
+msgstr "전체 {}"
+
+msgid "{} boş"
+msgstr "남은 공간 {}"
+
+msgid "Bağlantı yok"
+msgstr "연결 없음"
+
+msgid "Bağlı"
+msgstr "연결됨"
+
+msgid "Bağlı değil"
+msgstr "연결되지 않음"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "연결됨, 배터리 정보를 제공하지 않음"
+
+msgid "%{} şarj"
+msgstr "배터리 {}%"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "이 컴퓨터에는 Bluetooth가 없습니다."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "페어링된 기기가 없습니다. 빠른 패널의 Bluetooth 타일에 있는 화살표에서 추가할 수 있습니다."
+
+msgid "Gecikmeli"
+msgstr "지연됨"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "가격이 지연될 수 있음"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "가격을 가져오지 못했습니다. 잠시 후 다시 시도합니다."
+
+msgid "Yükleniyor…"
+msgstr "불러오는 중…"
+
+msgid "Okunuyor…"
+msgstr "읽는 중…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "금"
+
+msgid "ALTIN"
+msgstr "금"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "행을 클릭하면 결과가 복사됩니다."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "뉴스를 가져오지 못했습니다. 잠시 후 다시 시도합니다."
+
+msgid "Son indirilenler"
+msgstr "최근 다운로드"
+
+msgid "Son dosyalar"
+msgstr "최근 파일"
+
+msgid "Henüz dosya yok"
+msgstr "아직 파일이 없음"
+
+msgid "Aç"
+msgstr "열기"
+
+msgid "Hepsi bitti"
+msgstr "모두 완료"
+
+msgid "{} iş kaldı"
+msgstr "할 일 {}개 남음"
+
+msgid "Yerel IP"
+msgstr "로컬 IP"
+
+msgid "Ağ geçidi"
+msgstr "게이트웨이"
+
+msgid "Bağlantı hızı"
+msgstr "링크 속도"
+
+msgid "Gecikme"
+msgstr "지연 시간"
+
+msgid "Cevap yok"
+msgstr "응답 없음"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "날씨를 기다리는 중…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "먼저 \"5일 예보\" 카드에서 도시를 입력하세요."
+
+msgid "düşük"
+msgstr "낮음"
+
+msgid "orta"
+msgstr "보통"
+
+msgid "yüksek"
+msgstr "높음"
+
+msgid "çok yüksek"
+msgstr "매우 높음"
+
+msgid "aşırı"
+msgstr "위험"
+
+msgid "Aynı saat"
+msgstr "같은 시각"
+
+msgid " {} dk"
+msgstr " {}분"
+
+msgid "{} sa{} {}"
+msgstr "{}시간{} {}"
+
+msgid "ileri"
+msgstr "빠름"
+
+msgid "geri"
+msgstr "느림"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1분"
+
+msgid "Ayarlar"
+msgstr "설정"
+
+msgid "settings windows"
+msgstr "설정 windows"
+
+msgid "Ekran"
+msgstr "디스플레이"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "해상도 배율 모니터 주사율 화면"
+
+msgid "Gece ışığı"
+msgstr "야간 모드"
+
+msgid "mavi ışık night light"
+msgstr "블루라이트 청색광"
+
+msgid "Ses"
+msgstr "소리"
+
+msgid "hoparlör mikrofon sound"
+msgstr "스피커 마이크 오디오"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "볼륨 믹서"
+
+msgid "uygulama sesi mixer"
+msgstr "앱 볼륨"
+
+msgid "Bildirimler"
+msgstr "알림"
+
+msgid "rahatsız etme notifications"
+msgstr "방해 금지"
+
+msgid "Güç ve pil"
+msgstr "전원 및 배터리"
+
+msgid "uyku ekran kapanma power"
+msgstr "절전 화면 끄기"
+
+msgid "Depolama"
+msgstr "저장소"
+
+msgid "disk alanı temizlik storage"
+msgstr "디스크 공간 정리"
+
+msgid "Çoklu görev"
+msgstr "멀티태스킹"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "창 맞춤 가상 데스크톱"
+
+msgid "Pano"
+msgstr "클립보드"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "복사 기록"
+
+msgid "Sistem hakkında"
+msgstr "정보"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "컴퓨터 이름 버전 프로세서 시스템"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth 및 장치"
+
+msgid "kulaklık eşleştir"
+msgstr "헤드폰 페어링"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "프린터 및 스캐너"
+
+msgid "Fare"
+msgstr "마우스"
+
+msgid "imleç hızı mouse"
+msgstr "커서 속도 포인터"
+
+msgid "Dokunmatik yüzey"
+msgstr "터치패드"
+
+msgid "Klavye ve yazma"
+msgstr "입력"
+
+msgid "typing keyboard"
+msgstr "키보드"
+
+msgid "Ağ ve internet"
+msgstr "네트워크 및 인터넷"
+
+msgid "network bağlantı"
+msgstr "연결"
+
+msgid "kablosuz wifi internet"
+msgstr "무선 와이파이 wifi 인터넷"
+
+msgid "kablolu ip dns"
+msgstr "유선 ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "모바일 핫스팟"
+
+msgid "hotspot internet paylaş"
+msgstr "인터넷 공유"
+
+msgid "Kişiselleştirme"
+msgstr "개인 설정"
+
+msgid "tema personalization"
+msgstr "테마"
+
+msgid "Arka plan"
+msgstr "배경"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "배경화면"
+
+msgid "Renkler"
+msgstr "색"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "다크 라이트 모드 강조색"
+
+msgid "Kilit ekranı"
+msgstr "잠금 화면"
+
+msgid "Yazı tipleri"
+msgstr "글꼴"
+
+msgid "Yüklü uygulamalar"
+msgstr "설치된 앱"
+
+msgid "kaldır sil program ekle apps"
+msgstr "제거 삭제 추가 프로그램"
+
+msgid "Varsayılan uygulamalar"
+msgstr "기본 앱"
+
+msgid "tarayıcı default apps"
+msgstr "브라우저"
+
+msgid "Başlangıç uygulamaları"
+msgstr "시작프로그램"
+
+msgid "açılışta startup"
+msgstr "로그인할 때 실행"
+
+msgid "Hesap bilgileri"
+msgstr "사용자 정보"
+
+msgid "account kullanıcı"
+msgstr "계정 사용자"
+
+msgid "Oturum açma seçenekleri"
+msgstr "로그인 옵션"
+
+msgid "parola pin parmak izi"
+msgstr "비밀번호 암호 pin 지문"
+
+msgid "Tarih ve saat"
+msgstr "날짜 및 시간"
+
+msgid "saat dilimi time"
+msgstr "표준 시간대 시계"
+
+msgid "Dil ve bölge"
+msgstr "언어 및 지역"
+
+msgid "language klavye düzeni"
+msgstr "키보드 배열"
+
+msgid "Oyun modu"
+msgstr "게임 모드"
+
+msgid "Erişilebilirlik"
+msgstr "접근성"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "돋보기 글자 크기"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "개인 정보 및 보안"
+
+msgid "izinler privacy"
+msgstr "권한"
+
+msgid "Windows Güvenliği"
+msgstr "Windows 보안"
+
+msgid "virüs defender antivirüs security"
+msgstr "바이러스 defender 백신"
+
+msgid "güncelleme güncelle"
+msgstr "업데이트"
+
+msgid "Kurtarma"
+msgstr "복구"
+
+msgid "sıfırla format recovery"
+msgstr "초기화 포맷"
+
+msgid "Kopyala"
+msgstr "복사"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "숨김, 비밀번호일 수 있음"
+
+msgid "{} satır"
+msgstr "{}줄"
+
+msgid "{} dosya"
+msgstr "파일 {}개"
+
+msgid "Dosya"
+msgstr "파일"
+
+msgid "Yapıştırılamadı"
+msgstr "붙여넣지 못함"
+
+msgid "Dolar"
+msgstr "달러"
+
+msgid "Sterlin"
+msgstr "파운드"
+
+msgid "Gram altın"
+msgstr "금 1그램"
+
+msgid "Gün"
+msgstr "일"
+
+msgid "Hafta"
+msgstr "주"
+
+msgid "Ay"
+msgstr "월"
+
+msgid "Yıl"
+msgstr "년"
+
+msgid "fiyat bulunamadı"
+msgstr "가격을 찾을 수 없음"
+
+msgid "Klasör dolu"
+msgstr "폴더가 가득 찼습니다"
+
+msgid "En çok {} uygulama sığar"
+msgstr "앱을 최대 {}개까지 넣을 수 있습니다"
+
+msgid "Ekle"
+msgstr "추가"
+
+msgid "Klasörden bara taşı"
+msgstr "폴더에서 바로 옮기기"
+
+msgid "Klasörden sil"
+msgstr "폴더에서 제거"
+
+msgid "Aç ve adını değiştir"
+msgstr "열고 이름 바꾸기"
+
+msgid "Uygulama ekle"
+msgstr "앱 추가"
+
+msgid "Klasörü dağıt"
+msgstr "폴더 풀기"
+
+msgid "Hangi klasöre?"
+msgstr "어느 폴더에 넣을까요?"
+
+msgid "Yeni klasör"
+msgstr "새 폴더"
+
+msgid "Cevap çok büyük"
+msgstr "결과가 너무 큽니다"
+
+msgid "{} iş seni bekliyor"
+msgstr "할 일 {}개가 기다리고 있어요"
+
+msgid "Şehir seç"
+msgstr "도시 선택"
+
+msgid "Ulaşılamadı"
+msgstr "사용할 수 없음"
+
+msgid "Aranıyor…"
+msgstr "검색 중…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "이 이름의 장소를 찾지 못했습니다."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "날씨 서비스에 연결하지 못했습니다."
+
+msgid "Hava durumu alınamadı."
+msgstr "날씨를 가져오지 못했습니다."
+
+msgid "Dün"
+msgstr "어제"
+
+msgid "Yarın"
+msgstr "내일"
+
+msgid "Renk kopyalanamadı"
+msgstr "색을 복사하지 못함"
+
+msgid "Renk kopyalandı"
+msgstr "색 복사됨"
+
+msgid "Yazı bulunamadı"
+msgstr "글자를 찾지 못함"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "조금 더 넓게 선택해 보세요"
+
+msgid "Yazı kopyalandı"
+msgstr "글자 복사됨"
+
+msgid "Yazı kopyalanamadı"
+msgstr "글자를 복사하지 못함"
+
+msgid "Yazı okunamadı"
+msgstr "글자를 읽지 못함"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Windows에 텍스트 인식 언어가 설치되어 있지 않습니다"
+
+msgid "Seçilen alan çok büyük"
+msgstr "선택한 영역이 너무 큽니다"
+
+msgid "Şarj oluyor"
+msgstr "충전 중"
+
+msgid "Pille çalışıyor"
+msgstr "배터리 사용 중"
+
+msgid "Pil"
+msgstr "배터리"
+
+msgid "Masaüstünü göster"
+msgstr "바탕 화면 보기"
+
+msgid "Hepsi"
+msgstr "전체"
+
+msgid "En çok 3 simge"
+msgstr "아이콘 최대 3개"
+
+msgid "En çok 5 simge"
+msgstr "아이콘 최대 5개"
+
+msgid "En çok 8 simge"
+msgstr "아이콘 최대 8개"
+
+msgid "En çok 12 simge"
+msgstr "아이콘 최대 12개"
+
+msgid "Yalnızca kapak"
+msgstr "커버만"
+
+msgid "Kısa"
+msgstr "짧게"
+
+msgid "Orta"
+msgstr "보통"
+
+msgid "Uzun"
+msgstr "길게"
+
+msgid "Dar"
+msgstr "좁게"
+
+msgid "Geniş"
+msgstr "넓게"
+
+msgid "Çok geniş"
+msgstr "아주 넓게"
+
+msgid "Bir saat"
+msgstr "1시간"
+
+msgid "İki saat"
+msgstr "2시간"
+
+msgid "Üç saat"
+msgstr "3시간"
+
+msgid "Yalnızca sayı"
+msgstr "숫자만"
+
+msgid "Yalnızca grafik"
+msgstr "그래프만"
+
+msgid "Yazısız"
+msgstr "글자 없음"
+
+msgid "Yalnızca simge"
+msgstr "아이콘만"
+
+msgid "Kendiliğinden"
+msgstr "자동"
+
+msgid "Kenarından tutup ayarla"
+msgstr "가장자리를 끌어 크기 조절"
+
+msgid "Kartını aç"
+msgstr "카드 열기"
+
+msgid "Paneli aç"
+msgstr "패널 열기"
+
+msgid "Windows tepsisini göster"
+msgstr "Windows 트레이 보기"
+
+msgid "Baştan başlat"
+msgstr "처음부터 다시"
+
+msgid "Bir bardak azalt"
+msgstr "한 잔 빼기"
+
+msgid "Hisse listesini düzenle"
+msgstr "주식 목록 편집"
+
+msgid "Genişlik"
+msgstr "너비"
+
+msgid "Bardan kaldır"
+msgstr "바에서 제거"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "날짜 및 시간 설정"
+
+msgid "Ses ayarlarına git"
+msgstr "소리 설정"
+
+msgid "Ekran ayarlarına git"
+msgstr "디스플레이 설정"
+
+msgid "Renk ayarlarına git"
+msgstr "색 설정"
+
+msgid "Ağ ayarlarına git"
+msgstr "네트워크 설정"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth 설정"
+
+msgid "Güç ayarlarına git"
+msgstr "전원 설정"
+
+msgid "Bildirim ayarlarına git"
+msgstr "알림 설정"
+
+msgid "Pano ayarlarına git"
+msgstr "클립보드 설정"
+
+msgid "Depolama ayarlarına git"
+msgstr "저장소 설정"
+
+msgid "Ayarlara git"
+msgstr "설정 열기"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "작업 관리자 열기"
+
+msgid "Profiller"
+msgstr "프로필"
+
+msgid "Profil ekle veya sil"
+msgstr "프로필 추가 또는 삭제"
+
+msgid "Pencere düzenleri"
+msgstr "창 배치"
+
+msgid "Düzen kaydet veya sil"
+msgstr "배치 저장 또는 삭제"
+
+msgid "Barı düzenle"
+msgstr "바 편집"
+
+msgid "Görünüm ve davranış"
+msgstr "모양 및 동작"
+
+msgid "Görev Yöneticisi"
+msgstr "작업 관리자"
+
+msgid "Solis'i kapat"
+msgstr "Solis 종료"
+
+msgid "Yeni pencere"
+msgstr "새 창"
+
+msgid "Yönetici olarak aç"
+msgstr "관리자 권한으로 실행"
+
+msgid "Dosya konumunu aç"
+msgstr "파일 위치 열기"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "고정 해제"
+
+msgid "Bara sabitle"
+msgstr "바에 고정"
+
+msgid "Klasöre koy"
+msgstr "폴더에 넣기"
+
+msgid "Geri getir"
+msgstr "복원"
+
+msgid "Küçült"
+msgstr "최소화"
+
+msgid "Önceki boyuta getir"
+msgstr "이전 크기로"
+
+msgid "Ekranı kapla"
+msgstr "최대화"
+
+msgid "Pencereyi kapat"
+msgstr "창 닫기"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "창 {}개 모두 닫기"
+
+msgid "Kapanmaya zorla"
+msgstr "강제 종료"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "저장하지 않은 작업은 사라집니다"
+
+msgid "Evet, zorla kapat"
+msgstr "네, 강제 종료"
+
+msgid "Vazgeç"
+msgstr "취소"
+
+msgid "Arka planda çalışan yok"
+msgstr "백그라운드에서 실행 중인 앱이 없음"
+
+msgid "Sistem sesleri"
+msgstr "시스템 소리"
+
+msgid "Gündem"
+msgstr "주요 뉴스"
+
+msgid "Dünya"
+msgstr "세계"
+
+msgid "Ekonomi"
+msgstr "경제"
+
+msgid "Spor"
+msgstr "스포츠"
+
+msgid "Bilim ve teknoloji"
+msgstr "과학 및 기술"
+
+msgid "Sağlık"
+msgstr "건강"
+
+msgid "Kültür ve sanat"
+msgstr "문화 및 예술"
+
+msgid "Profil eklenemedi"
+msgstr "프로필을 추가하지 못함"
+
+msgid "En çok {} profil olabilir"
+msgstr "프로필은 최대 {}개까지 만들 수 있습니다"
+
+msgid "Açık"
+msgstr "켜짐"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "지금 바를 새 이름으로 저장, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "지금의 바가 첫 번째 프로필이 됩니다. 두 번째를 추가한 뒤 바를 바꿔 보세요. 프로필마다 구성이 따로 저장됩니다."
+
+msgid "Ağ"
+msgstr "네트워크"
+
+msgid "Ses çıkışı"
+msgstr "오디오 출력"
+
+msgid "Güç modu"
+msgstr "전원 모드"
+
+msgid "Koyu mod"
+msgstr "다크 모드"
+
+msgid "Uyanık tut"
+msgstr "절전 방지"
+
+msgid "Mikrofon"
+msgstr "마이크"
+
+msgid "Ekran alıntısı"
+msgstr "화면 캡처"
+
+msgid "Yansıt"
+msgstr "화면 연결"
+
+msgid "Odaklan"
+msgstr "집중"
+
+msgid "Simgeler"
+msgstr "아이콘"
+
+msgid "Ekranı kapat"
+msgstr "화면 끄기"
+
+msgid "Masaüstü"
+msgstr "바탕 화면"
+
+msgid "Kilitle"
+msgstr "잠금"
+
+msgid "Dosyalar"
+msgstr "파일"
+
+msgid "Kopyalandı."
+msgstr "복사했습니다."
+
+msgid "Kopyalandı"
+msgstr "복사됨"
+
+msgid "Yeni cihaz ekle"
+msgstr "새 기기 추가"
+
+msgid "Ağları yeniden ara"
+msgstr "네트워크 다시 검색"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi 꺼짐"
+
+msgid "Alıcı yok"
+msgstr "어댑터 없음"
+
+msgid "Cihaz yok"
+msgstr "기기 없음"
+
+msgid "Verimli"
+msgstr "효율"
+
+msgid "Dengeli"
+msgstr "균형"
+
+msgid "Performans"
+msgstr "성능"
+
+msgid "Bilinmiyor"
+msgstr "알 수 없음"
+
+msgid "Uyumayacak"
+msgstr "절전 안 함"
+
+msgid "Takılı değil"
+msgstr "연결되지 않음"
+
+msgid "{} dakika"
+msgstr "{}분"
+
+msgid "Görünüyor"
+msgstr "표시"
+
+msgid "Gizli"
+msgstr "숨김"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "연결됨, 클릭하면 연결 해제"
+
+msgid "Parolalı"
+msgstr "보안"
+
+msgid "Parolasız"
+msgstr "개방형"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "유선, 인터넷 사용 가능"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "유선, 인터넷 없음"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi가 꺼져 있습니다."
+
+msgid "Ağ bağlantısı yok."
+msgstr "네트워크에 연결되어 있지 않습니다."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "주소를 클릭하면 복사됩니다."
+
+msgid "{}, şarj %{}"
+msgstr "{}, 배터리 {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "이 컴퓨터에서 Bluetooth 어댑터를 찾지 못했습니다."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth가 꺼져 있습니다."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "페어링된 기기가 없습니다."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "클릭하여 페어링"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "연결된 오디오 출력 장치가 없습니다."
+
+msgid "Güç planı"
+msgstr "전원 관리 옵션"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "연결된 두 번째 화면이 없습니다."
+
+msgid "Yeni cihaz"
+msgstr "새 기기"
+
+msgid "Güç"
+msgstr "전원"
+
+msgid "Az önce"
+msgstr "방금"
+
+msgid "{} dk önce"
+msgstr "{}분 전"
+
+msgid "{} sa önce"
+msgstr "{}시간 전"
+
+msgid "{} gün önce"
+msgstr "{}일 전"
+
+msgid "Düzen kaydedilemedi"
+msgstr "배치를 저장하지 못함"
+
+msgid "En çok {} düzen olabilir"
+msgstr "배치는 최대 {}개까지 만들 수 있습니다"
+
+msgid "Açılıyor"
+msgstr "여는 중"
+
+msgid "Yerleşti"
+msgstr "자리 잡음"
+
+msgid "{} pencere"
+msgstr "창 {}개"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "배치 이름을 쓰고 Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "PC 화면만"
+
+msgid "Yinele"
+msgstr "복제"
+
+msgid "Genişlet"
+msgstr "확장"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "두 번째 화면만"
+
+msgid "En iyi güç verimliliği"
+msgstr "최고의 전원 효율성"
+
+msgid "En iyi performans"
+msgstr "최고 성능"
+
+msgid "Sesi kapat veya aç"
+msgstr "음소거 또는 해제"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "소리 볼륨 무음"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "다크 모드 전환"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "라이트 밝은 테마"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "야간 모드 전환"
+
+msgid "gece ışığı mavi göz"
+msgstr "블루라이트 눈"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "컴퓨터 절전 방지"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "잠자기 카페인"
+
+msgid "ekran kapat monitör"
+msgstr "디스플레이 모니터"
+
+msgid "Bilgisayarı kilitle"
+msgstr "컴퓨터 잠그기"
+
+msgid "kilitle kilit lock"
+msgstr "잠금"
+
+msgid "masaüstü küçült hepsini"
+msgstr "모든 창 최소화"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "포모도로 시작 또는 일시정지"
+
+msgid "pomodoro odaklan çalış"
+msgstr "집중 공부 타이머"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} 결과. Enter로 복사합니다."
+
+msgid "Zamanlayıcı: {}"
+msgstr "타이머: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter로 시작합니다"
+
+msgid "Parlaklık"
+msgstr "밝기"
+
+msgid "Enter uygular"
+msgstr "Enter로 적용합니다"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter로 복사합니다."
+
+msgid "Kurlar alınıyor…"
+msgstr "환율을 가져오는 중…"
+
+msgid "Birazdan burada görünür"
+msgstr "잠시 후 여기에 표시됩니다"
+
+msgid "Komut"
+msgstr "명령"
+
+msgid "Uygulama"
+msgstr "앱"
+
+msgid "Windows ayarı"
+msgstr "Windows 설정"
+
+msgid "Web'de ara: {}"
+msgstr "웹에서 검색: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "기본 브라우저에서 열립니다"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "할 일에 추가: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "다이내믹 아일랜드의 목록에 추가합니다"
+
+msgid "Bugün boş"
+msgstr "오늘은 일정이 없음"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "파일을 바에 놓으면 여기서 기다립니다. 나중에 원하는 곳으로 끌어가세요."
+
+msgid "Boşalt"
+msgstr "비어 있음"
+
+msgid "Yapıştırıldı"
+msgstr "붙여넣음"
+
+msgid "Eklenemedi"
+msgstr "추가하지 못함"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "클립보드에 사용할 글자가 없습니다"
+
+msgid "Eklenmedi"
+msgstr "추가하지 않음"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "비밀번호일 수 있습니다. 아니라면 카드의 입력란에 붙여넣으세요."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "클립보드의 글이 너무 깁니다"
+
+msgid "Metin kopyalanamadı"
+msgstr "글자를 복사하지 못했습니다"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "새 문구를 쓰고 Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "자주 쓰는 글을 추가하세요: 주소, 서명, 정해진 답장. 클릭하면 입력 중인 곳에 붙여넣습니다."
+
+msgid "Panodakini ekle"
+msgstr "클립보드에서 추가"
+
+msgid "Alt"
+msgstr "아래"
+
+msgid "Üst"
+msgstr "위"
+
+msgid "Sol"
+msgstr "왼쪽"
+
+msgid "Sağ"
+msgstr "오른쪽"
+
+msgid "Barın yeri"
+msgstr "바 위치"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Windows 작업 표시줄 숨기기"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Solis를 닫으면 다시 나타납니다"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "창이 최대화되면 숨기기"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "마우스를 화면 가장자리로 옮기면 다시 나타납니다"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win 키로 앱 열기"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "끄면 Windows 시작 메뉴가 열립니다"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Alt+Tab을 Solis로 표시"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "검색과 닫기 버튼이 있습니다"
+
+msgid "Her widget kendi renginde"
+msgstr "위젯마다 고유한 색 사용"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "끄면 모두 강조색을 사용합니다"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "게이지를 항상 갱신"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "끄면 마우스가 바 위에 있을 때만 갱신합니다"
+
+msgid "Masaüstü düğmesi"
+msgstr "바탕 화면 버튼"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "바 끝에 있는 얇은 띠"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "알람과 타이머 소리"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "시간이 되면 짧은 소리를 냅니다"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "컴퓨터와 함께 시작"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "로그인하면 바가 준비되어 있습니다"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "모든 화면에 바 표시"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "여러 화면이 연결되면 각각에 표시합니다"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Win+V를 Solis로 열기"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "복사한 내용은 메모리에만 남고, 고정한 것은 보관됩니다"
+
+msgid "Ekran görüntüsü dinamik adada belirsin"
+msgstr "스크린샷을 다이내믹 아일랜드에 표시"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "거기서 원하는 곳으로 끌어가세요"
+
+msgid "Otomatik"
+msgstr "자동"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "해당하는 창이나 앱이 없음"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "열려 있지 않음, 놓으면 열립니다"
+
+msgid "Duvar kağıdı"
+msgstr "배경화면"
+
+msgid "Duvar kağıdı, açık"
+msgstr "배경화면, 밝게"
+
+msgid "Windows'a uyan"
+msgstr "Windows에 맞춤"
+
+msgid "Cam"
+msgstr "유리"
+
+msgid "Cam, açık"
+msgstr "유리, 밝게"
+
+msgid "Grafit"
+msgstr "그래파이트"
+
+msgid "Tam siyah"
+msgstr "완전한 검정"
+
+msgid "Gece mavisi"
+msgstr "한밤"
+
+msgid "Orman"
+msgstr "숲"
+
+msgid "Mürdüm"
+msgstr "자두"
+
+msgid "Kahve"
+msgstr "커피"
+
+msgid "Vişne"
+msgstr "체리"
+
+msgid "Kâğıt"
+msgstr "종이"
+
+msgid "Bulut"
+msgstr "구름"
+
+msgid "Nane"
+msgstr "민트"
+
+msgid "Lavanta"
+msgstr "라벤더"
+
+msgid "Şeftali"
+msgstr "복숭아"
+
+msgid "Gül"
+msgstr "장미"
+
+msgid "Temanınki"
+msgstr "테마 색"
+
+msgid "Mavi"
+msgstr "파랑"
+
+msgid "Turkuaz"
+msgstr "청록"
+
+msgid "Yeşil"
+msgstr "초록"
+
+msgid "Sarı"
+msgstr "노랑"
+
+msgid "Turuncu"
+msgstr "주황"
+
+msgid "Kırmızı"
+msgstr "빨강"
+
+msgid "Pembe"
+msgstr "분홍"
+
+msgid "Mor"
+msgstr "보라"
+
+msgid "Renksiz"
+msgstr "무채색"
+
+msgid "Yumuşak"
+msgstr "부드럽게"
+
+msgid "Yuvarlak"
+msgstr "둥글게"
+
+msgid "Köşeli"
+msgstr "각지게"
+
+msgid "Adacıklar"
+msgstr "아일랜드"
+
+msgid "Tek şerit"
+msgstr "띠"
+
+msgid "Zeminsiz"
+msgstr "배경 없음"
+
+msgid "Klasik"
+msgstr "클래식"
+
+msgid "Zar at"
+msgstr "주사위 굴리기"
+
+msgid "Yazı tura"
+msgstr "동전 던지기"
+
+msgid "Karar ver"
+msgstr "결정하기"
+
+msgid "gün"
+msgstr "일"
+
+msgid "yılbaşına"
+msgstr "새해까지"
+
+msgid "{} gün"
+msgstr "{}일"
+
+msgid "Mola zamanı"
+msgstr "쉴 시간이에요"
+
+msgid "Pomodoro bitti"
+msgstr "포모도로가 끝났습니다"
+
+msgid "Çalışma zamanı"
+msgstr "집중할 시간이에요"
+
+msgid "Mola bitti"
+msgstr "휴식이 끝났습니다"
+
+msgid "çalış"
+msgstr "집중"
+
+msgid "mola"
+msgstr "휴식"
+
+msgid "DİSK"
+msgstr "디스크"
+
+msgid "işlem"
+msgstr "프로세스"
+
+msgid "boş"
+msgstr "남음"
+
+msgid "{} disk"
+msgstr "디스크 {}개"
+
+msgid "Dosya yok"
+msgstr "파일 없음"
+
+msgid "Habere ulaşılamadı"
+msgstr "뉴스를 가져올 수 없음"
+
+msgid "Yazı yok"
+msgstr "글자 없음"
+
+msgid "Gizli yazı"
+msgstr "숨겨진 글"
+
+msgid "Biraz ara ver"
+msgstr "잠깐 쉬어 가세요"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "{}분 동안 쉬지 않고 작업했습니다"
+
+msgid "Kapat"
+msgstr "닫기"
+
+msgid "Yok"
+msgstr "없음"
+
+msgid "Sessiz"
+msgstr "음소거"
+
+msgid "İş yok"
+msgstr "할 일 없음"
+
+msgid "bugün"
+msgstr "오늘"
+
+msgid "yarın"
+msgstr "내일"
+
+msgid "gecikti"
+msgstr "지남"
+
+msgid "Tarihli iş yok"
+msgstr "날짜가 있는 할 일 없음"
+
+msgid "{}, {} sonra"
+msgstr "{}, {} 후"
+
+msgid "yağış"
+msgstr "비"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "측정값 없음"
+
+msgid "doğuş"
+msgstr "일출"
+
+msgid "batış"
+msgstr "일몰"
+
+msgid "Süre doldu"
+msgstr "시간이 다 됐습니다"
+
+msgid "Not ekle"
+msgstr "메모 추가"
+
+msgid "kapalı"
+msgstr "꺼짐"
+
+msgid "{} çıkış"
+msgstr "{} 종료"
+
+msgid "Mesai bitti"
+msgstr "퇴근 시간이에요"
+
+msgid "{}/{} dk"
+msgstr "{}/{}분"
+
+msgid "Alışkanlık ekle"
+msgstr "습관 추가"
+
+msgid "Yazı"
+msgstr "앞면"
+
+msgid "Tura"
+msgstr "뒷면"
+
+msgid "Evet"
+msgstr "네"
+
+msgid "Hayır"
+msgstr "아니요"
+
+msgid "Bir bardak ekle"
+msgstr "한 잔 추가"
+
+msgid "Bakılıyor…"
+msgstr "확인 중…"
+
+msgid "İndiriliyor…"
+msgstr "다운로드 중…"
+
+msgid "{} hazır"
+msgstr "{} 준비됨"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "최신 버전입니다"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "게시된 버전을 읽지 못함"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "아직 게시된 버전이 없음"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub 응답: {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "받은 파일이 손상되어 설치하지 않았습니다"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "새 버전을 제자리에 넣지 못했습니다"
+
+msgid "İyi"
+msgstr "좋음"
+
+msgid "Makul"
+msgstr "보통"
+
+msgid "Kötü"
+msgstr "나쁨"
+
+msgid "Çok kötü"
+msgstr "매우 나쁨"
+
+msgid "Tehlikeli"
+msgstr "위험"
+
+msgid "Güneşli"
+msgstr "맑음"
+
+msgid "Parçalı bulutlu"
+msgstr "구름 조금"
+
+msgid "Az bulutlu"
+msgstr "대체로 맑음"
+
+msgid "Bulutlu"
+msgstr "흐림"
+
+msgid "Sisli"
+msgstr "안개"
+
+msgid "Çisenti"
+msgstr "이슬비"
+
+msgid "Yağmurlu"
+msgstr "비"
+
+msgid "Karlı"
+msgstr "눈"
+
+msgid "Sağanak yağışlı"
+msgstr "소나기"
+
+msgid "Fırtınalı"
+msgstr "뇌우"
+
+msgid "Temel"
+msgstr "기본"
+
+msgid "Saatler"
+msgstr "시계"
+
+msgid "Hava durumu"
+msgstr "날씨"
+
+msgid "Üretkenlik"
+msgstr "생산성"
+
+msgid "Sistem"
+msgstr "시스템"
+
+msgid "Finans"
+msgstr "금융"
+
+msgid "Haber"
+msgstr "뉴스"
+
+msgid "Uygulama ve dosya"
+msgstr "앱 및 파일"
+
+msgid "Ses ve ekran"
+msgstr "소리 및 화면"
+
+msgid "Araçlar"
+msgstr "도구"
+
+msgid "Açık pencereler"
+msgstr "열린 창"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "열려 있는 창의 아이콘입니다."
+
+msgid "Uygulamalar"
+msgstr "앱"
+
+msgid "Dinamik ada"
+msgstr "다이내믹 아일랜드"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "시계, 음악, 타이머. 클릭하면 패널이 열립니다."
+
+msgid "Uygulama aramasını açar."
+msgstr "앱 검색을 엽니다."
+
+msgid "Arama kutusu"
+msgstr "검색 상자"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "앱, 파일, 설정을 찾습니다."
+
+msgid "Hızlı panel"
+msgstr "빠른 패널"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "네트워크, Bluetooth, 소리, 밝기. 휠로 볼륨을 조절합니다."
+
+msgid "Tepsi"
+msgstr "트레이"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "백그라운드에서 실행 중인 앱입니다."
+
+msgid "Düzenle"
+msgstr "편집"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "바 편집기를 엽니다."
+
+msgid "Ayraç"
+msgstr "구분선"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "두 위젯 사이의 얇은 선입니다."
+
+msgid "Ayraç 2"
+msgstr "구분선 2"
+
+msgid "Ayraç 3"
+msgstr "구분선 3"
+
+msgid "Boşluk"
+msgstr "간격"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "두 위젯 사이의 빈 공간입니다."
+
+msgid "Boşluk 2"
+msgstr "간격 2"
+
+msgid "Saat ve tarih"
+msgstr "시계와 날짜"
+
+msgid "Saat ve tarih."
+msgstr "시간과 날짜입니다."
+
+msgid "Saniyeli saat"
+msgstr "초가 있는 시계"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "초까지 보여 주는 시계입니다."
+
+msgid "Akrepli saat"
+msgstr "아날로그 시계"
+
+msgid "Küçük akrepli saat."
+msgstr "바늘이 있는 작은 시계입니다."
+
+msgid "Yaprak saat"
+msgstr "플립 시계"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "옛 기차역의 넘어가는 시계입니다."
+
+msgid "Yazıyla saat"
+msgstr "글자 시계"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "시간을 말로 적어 줍니다."
+
+msgid "İkili saat"
+msgstr "이진 시계"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "시와 분을 숫자 대신 불빛으로 보여 줍니다."
+
+msgid "Dünya saati"
+msgstr "세계 시계"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "다른 도시의 시간입니다. 휠로 도시를 바꾸고 클릭하면 모두 봅니다."
+
+msgid "Dünya ortak saati."
+msgstr "협정 세계시입니다."
+
+msgid "Takvim yaprağı"
+msgstr "달력 한 장"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "오늘의 요일과 날짜입니다."
+
+msgid "Hafta numarası"
+msgstr "주 번호"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "올해의 몇 번째 주인지 보여 줍니다."
+
+msgid "Günün ilerleyişi"
+msgstr "하루 진행률"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "오늘이 얼마나 지났는지 보여 줍니다."
+
+msgid "Yılın ilerleyişi"
+msgstr "한 해 진행률"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "올해가 얼마나 지났는지 보여 줍니다."
+
+msgid "Yılbaşına kalan"
+msgstr "새해 카운트다운"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "새해까지 남은 날입니다."
+
+msgid "Ay evresi"
+msgstr "달의 위상"
+
+msgid "Ayın bu geceki hali."
+msgstr "오늘 밤의 달입니다."
+
+msgid "Kronometre"
+msgstr "스톱워치"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "클릭하면 열리고, 가운데 버튼으로 시작하거나 멈춥니다."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "클릭해 시간을 정하고, 가운데 버튼으로 켜거나 끕니다."
+
+msgid "Mesai bitimi"
+msgstr "퇴근"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "퇴근까지 남은 시간입니다. 클릭해 시간을 정하세요."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "현재 기온과 시간별 예보입니다."
+
+msgid "Yarının havası"
+msgstr "내일 날씨"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "내일의 최고 기온과 최저 기온입니다."
+
+msgid "Saatlik hava"
+msgstr "시간별 날씨"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "앞으로 네 시간의 날씨입니다."
+
+msgid "Yağış ihtimali"
+msgstr "강수 확률"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "앞으로 몇 시간 동안의 최고 강수 확률입니다."
+
+msgid "Rüzgar"
+msgstr "바람"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "바람의 속도와 방향입니다."
+
+msgid "Nem"
+msgstr "습도"
+
+msgid "Havadaki nem oranı."
+msgstr "공기 중 습도입니다."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "오늘의 최고 자외선 지수입니다."
+
+msgid "Gün doğumu ve batımı"
+msgstr "일출과 일몰"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "다음 일출 또는 일몰입니다."
+
+msgid "Hava kalitesi"
+msgstr "대기질"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "유럽 대기질 지수입니다. 낮을수록 좋습니다."
+
+msgid "Ajanda"
+msgstr "일정"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "달력과 할 일을 한곳에: 다음 할 일과 오늘의 흐름입니다."
+
+msgid "Sıradaki iş"
+msgstr "다음 할 일"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "할 일 목록의 첫 번째 항목입니다."
+
+msgid "İşlerin ilerleyişi"
+msgstr "할 일 진행률"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "할 일을 몇 개 끝냈는지 보여 줍니다."
+
+msgid "Bugünün işleri"
+msgstr "오늘의 할 일"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "오늘 적어 둔 할 일의 수입니다."
+
+msgid "Yaklaşan gün"
+msgstr "다가오는 날"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "날짜가 있는 할 일 중 가장 가까운 것과 남은 날입니다."
+
+msgid "Zamanlayıcı"
+msgstr "타이머"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "클릭해 시간을 정하고, 가운데 버튼으로 시작하거나 일시정지합니다."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "집중과 휴식 타이머입니다. 클릭해 시간을 정하고 가운데 버튼으로 시작합니다."
+
+msgid "Alışkanlıklar"
+msgstr "습관"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "오늘 마친 습관입니다."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "쉬지 않고 작업한 시간입니다. 때가 되면 알려 줍니다. 클릭해 시간을 정하세요."
+
+msgid "Ekran süresi"
+msgstr "화면 사용 시간"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "오늘 컴퓨터 앞에서 보낸 시간입니다."
+
+msgid "Son kopyalanan"
+msgstr "마지막 복사"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "클립보드의 글입니다. 메모리에만 남으며 클릭하면 기록이 열립니다."
+
+msgid "Not"
+msgstr "메모"
+
+msgid "Su"
+msgstr "물"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "마신 물의 잔 수입니다. 가운데 버튼으로 추가하고 클릭해 목표를 정하세요."
+
+msgid "Sayaç"
+msgstr "카운터"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "휠이나 가운데 버튼으로 세고, 클릭해 설정합니다."
+
+msgid "Selamlama"
+msgstr "인사말"
+
+msgid "Saate göre kısa bir selam."
+msgstr "시간에 맞는 짧은 인사입니다."
+
+msgid "Bellek kullanımı."
+msgstr "메모리 사용량입니다."
+
+msgid "İşlemci kullanımı."
+msgstr "프로세서 사용량입니다."
+
+msgid "Ekran kartı kullanımı."
+msgstr "그래픽 카드 사용량입니다."
+
+msgid "İşlemci grafiği"
+msgstr "프로세서 그래프"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "최근 프로세서 사용량입니다."
+
+msgid "Sistem çubukları"
+msgstr "시스템 막대"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "프로세서, 메모리, 그래픽 카드, 디스크를 한눈에 봅니다."
+
+msgid "En çok bellek"
+msgstr "메모리 최다 사용"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "메모리를 가장 많이 쓰는 앱입니다."
+
+msgid "İşlem sayısı"
+msgstr "프로세스 수"
+
+msgid "Çalışan işlem sayısı."
+msgstr "실행 중인 프로세스의 수입니다."
+
+msgid "Windows diskinde boş yer."
+msgstr "Windows 디스크의 남은 공간입니다."
+
+msgid "Diskler"
+msgstr "디스크"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "모든 디스크의 남은 공간입니다."
+
+msgid "Ağ hızı"
+msgstr "네트워크 속도"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "현재 다운로드 및 업로드 속도입니다."
+
+msgid "Bağlantı"
+msgstr "연결"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "연결된 네트워크의 이름입니다."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "인터넷 왕복 시간입니다."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "이 컴퓨터의 네트워크 주소입니다. 클릭하면 자세히 봅니다."
+
+msgid "Kulaklık şarjı"
+msgstr "헤드폰 배터리"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "무선 또는 Bluetooth 헤드폰의 배터리입니다."
+
+msgid "Pil yüzdesi."
+msgstr "배터리 잔량입니다."
+
+msgid "Açık kalma süresi"
+msgstr "가동 시간"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "컴퓨터가 켜져 있던 시간입니다."
+
+msgid "Piyasalar"
+msgstr "시장"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "환율, 금, 암호화폐, 주식을 한곳에서 봅니다."
+
+msgid "Dolar kaç lira."
+msgstr "달러의 리라 환율입니다."
+
+msgid "Euro kaç lira."
+msgstr "유로의 리라 환율입니다."
+
+msgid "Sterlin kaç lira."
+msgstr "파운드의 리라 환율입니다."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "온스 가격으로 계산한 금 1그램의 가격입니다."
+
+msgid "Bitcoin kaç dolar."
+msgstr "비트코인의 달러 가격입니다."
+
+msgid "Ethereum kaç dolar."
+msgstr "이더리움의 달러 가격입니다."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "보르사 이스탄불 지수입니다."
+
+msgid "Hisse"
+msgstr "주식"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "한 종목입니다. 휠로 종목을 바꿉니다."
+
+msgid "Döviz çevirici"
+msgstr "환율 계산기"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "금액을 쓰면 다른 통화로 보여 줍니다."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "최신 뉴스입니다. 휠로 넘기고 클릭하면 목록이 열립니다."
+
+msgid "Dünya haberleri"
+msgstr "세계 뉴스"
+
+msgid "Dünyadan son haberler."
+msgstr "세계의 최신 뉴스입니다."
+
+msgid "Ekonomi haberleri"
+msgstr "경제 뉴스"
+
+msgid "Ekonomiden son haberler."
+msgstr "최신 경제 뉴스입니다."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "최신 과학 기술 뉴스입니다."
+
+msgid "Spor haberleri"
+msgstr "스포츠 뉴스"
+
+msgid "Spordan son haberler."
+msgstr "최신 스포츠 뉴스입니다."
+
+msgid "Sağlık haberleri"
+msgstr "건강 뉴스"
+
+msgid "Sağlıktan son haberler."
+msgstr "최신 건강 뉴스입니다."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "최신 문화 예술 뉴스입니다."
+
+msgid "Sık açtıkların"
+msgstr "자주 여는 앱"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "가장 많이 여는 앱입니다."
+
+msgid "Son dosya"
+msgstr "마지막 파일"
+
+msgid "En son açtığın dosya."
+msgstr "마지막으로 연 파일입니다."
+
+msgid "Son indirilen"
+msgstr "마지막 다운로드"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "마지막으로 받은 파일입니다. 클릭하면 목록이 열립니다."
+
+msgid "Pencere sayısı"
+msgstr "창 개수"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "열려 있는 창의 수입니다. 클릭하면 창 전환이 열립니다."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "파일 탐색기를 엽니다."
+
+msgid "İndirilenler"
+msgstr "다운로드"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "다운로드 폴더를 엽니다."
+
+msgid "Belgeler"
+msgstr "문서"
+
+msgid "Belgeler klasörünü açar."
+msgstr "문서 폴더를 엽니다."
+
+msgid "Resimler"
+msgstr "사진"
+
+msgid "Resimler klasörünü açar."
+msgstr "사진 폴더를 엽니다."
+
+msgid "Ekran görüntüleri"
+msgstr "스크린샷"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "스크린샷 폴더를 엽니다."
+
+msgid "Çöp kutusu"
+msgstr "휴지통"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "안에 있는 파일 수입니다. 클릭하면 열리며 비우지는 않습니다."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "모든 창을 내리고, 다시 클릭하면 되돌립니다."
+
+msgid "Görev görünümü"
+msgstr "작업 보기"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Windows 작업 보기를 엽니다."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "작업 관리자를 엽니다."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "휠로 볼륨을 조절하고 클릭하면 음소거합니다."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "클릭하면 마이크를 끄거나 켭니다."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "휠로 화면 밝기를 조절합니다."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Windows를 어둡거나 밝게 전환합니다."
+
+msgid "Çalan parça"
+msgstr "재생 중"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "재생 중인 곡의 커버와 제목입니다. 클릭하면 일시정지합니다."
+
+msgid "Müzik düğmeleri"
+msgstr "음악 버튼"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "이전, 일시정지, 다음."
+
+msgid "Windows ayarlarını açar."
+msgstr "Windows 설정을 엽니다."
+
+msgid "Bilgisayarı kilitler."
+msgstr "컴퓨터를 잠급니다."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "선택한 영역을 캡처합니다."
+
+msgid "Hesap makinesi"
+msgstr "계산기"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "바 위에서 바로 열리는 계산기입니다."
+
+msgid "Pano geçmişi"
+msgstr "클립보드 기록"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "복사한 내용의 목록을 엽니다."
+
+msgid "Şifre üret"
+msgstr "비밀번호 생성"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "무작위 16자 비밀번호를 클립보드에 넣습니다."
+
+msgid "Zar"
+msgstr "주사위"
+
+msgid "Tıklayınca zar atar."
+msgstr "클릭하면 주사위를 굴립니다."
+
+msgid "Tıklayınca para atar."
+msgstr "클릭하면 동전을 던집니다."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "결정하기 어려우면 클릭하세요: 할까, 말까?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "일, 게임, 공부: 각각 다른 바를 쓰세요. 휠로 바꾸고 클릭하면 목록이 열립니다."
+
+msgid "Dosya rafı"
+msgstr "파일 선반"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "파일을 바에 놓으면 여기서 기다립니다. 나중에 원하는 곳으로 끌어가세요."
+
+msgid "Hazır metinler"
+msgstr "자주 쓰는 문구"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "자주 쓰는 글입니다. 클릭하면 입력 중인 곳에 붙여넣습니다."
+
+msgid "Renk seçici"
+msgstr "색 추출기"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "화면에 있는 색의 코드를 복사합니다."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "화면에서 글자 복사"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "선택한 영역의 글자를 읽어 복사합니다. 이미지는 컴퓨터 밖으로 나가지 않습니다."
+
+msgid "Dünya saatleri"
+msgstr "세계 시계"
+
+msgid "Takvim"
+msgstr "달력"
+
+msgid "Güneş"
+msgstr "해"
+
+msgid "Beş günlük hava"
+msgstr "5일 예보"
+
+msgid "Yapılacaklar"
+msgstr "할 일"
+
+msgid "Bellek kullananlar"
+msgstr "메모리 사용 앱"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "헤드폰 및 기기"
+
+msgid "Grafik"
+msgstr "차트"
+
+msgid "Haberler"
+msgstr "뉴스"
+
+msgid "Müzik"
+msgstr "음악"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "네트워크를 읽지 못했습니다. Windows에서 위치 접근을 허용해야 할 수 있습니다."
+
+msgid "Ağlar aranamadı."
+msgstr "네트워크를 검색하지 못했습니다."
+
+msgid "Parola yanlış."
+msgstr "비밀번호가 틀렸습니다."
+
+msgid "Bağlanılamadı."
+msgstr "연결하지 못했습니다."
+
+msgid "Ağlar aranıyor…"
+msgstr "네트워크 검색 중…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "{}에 연결 중…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "위젯을 여기로 끌어 놓으세요."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "빈 보드입니다. 오른쪽 클릭으로 편집하세요."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "도시를 쓰고 Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "날씨는 open-meteo.com에서 가져옵니다. 입력한 도시만 전송됩니다."
+
+msgid "Yeniden dene"
+msgstr "다시 시도"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "새 할 일을 쓰고 Enter"
+
+msgid "{} için görev"
+msgstr "{} 할 일"
+
+msgid "Liste boş."
+msgstr "목록이 비어 있습니다."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "생각나는 것을 적으세요. 자동으로 저장됩니다."
+
+msgid "Bir bardak daha"
+msgstr "한 잔 더"
+
+msgid "Tutar"
+msgstr "금액"
+
+msgid "Çalan bir şey yok"
+msgstr "재생 중인 음악 없음"
+
+msgid "Burası boş"
+msgstr "아무것도 없음"
+
+msgid "Sonuç yok"
+msgstr "결과 없음"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "복사한 글, 사진, 파일이 여기서 기다립니다. 메모리에만 남으며, 고정한 것은 다시 시작해도 보관됩니다."
+
+msgid "Kopyaladıklarında ara"
+msgstr "복사한 내용 검색"
+
+msgid "Tut ve sürükle"
+msgstr "누른 채 끌기"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "클릭하면 색이 복사됩니다. Esc로 취소합니다."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "글자 위를 끌어 선택하세요. Esc로 취소합니다."
+
+msgid "Klasör adı"
+msgstr "폴더 이름"
+
+msgid "Paneli düzenle"
+msgstr "패널 편집"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "카드를 끌어 옮기고, 아래에서 새 카드를 고르세요."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "패널이 비어 있습니다. 연필로 카드를 추가하세요."
+
+msgid "Göstermek istediklerini seç"
+msgstr "표시할 항목 선택"
+
+msgid "Pil %{}"
+msgstr "배터리 {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "배터리 {}%, 충전 중"
+
+msgid "Ağ parolası"
+msgstr "네트워크 비밀번호"
+
+msgid "Bağlan"
+msgstr "연결"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "지금 소리를 내는 앱이 없습니다."
+
+msgid "Uygulama sesleri"
+msgstr "앱 볼륨"
+
+msgid "En çok kullandıkların"
+msgstr "가장 많이 사용"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "“{}”에 넣을 항목을 클릭하세요"
+
+msgid "Bütün uygulamalar"
+msgstr "모든 앱"
+
+msgid "Klasörden çıkar"
+msgstr "폴더에서 제거"
+
+msgid "Klasöre ekle"
+msgstr "폴더에 추가"
+
+msgid "Uygula"
+msgstr "적용"
+
+msgid "Klasörünü göster"
+msgstr "폴더에서 보기"
+
+msgid "Uygulama ara"
+msgstr "앱 검색"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "앱, 파일, 설정을 검색하거나 계산하세요"
+
+msgid "Widget'lar"
+msgstr "위젯"
+
+msgid "Görünüm"
+msgstr "모양"
+
+msgid "Davranış"
+msgstr "동작"
+
+msgid "Widget ara"
+msgstr "위젯 검색"
+
+msgid "Bu adda bir widget yok"
+msgstr "이 이름의 위젯이 없음"
+
+msgid "Vurgu rengi"
+msgstr "강조색"
+
+msgid "Köşeler"
+msgstr "모서리"
+
+msgid "Bar düzeni"
+msgstr "바 구성"
+
+msgid "Doluluk"
+msgstr "불투명도"
+
+msgid "Kalınlık"
+msgstr "두께"
+
+msgid "{} piksel"
+msgstr "{}픽셀"
+
+msgid "Dil"
+msgstr "언어"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "업데이트는 Microsoft Store에서 받습니다."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "클릭할 때만 새 버전을 확인합니다. 어떤 정보도 보내지 않습니다."
+
+msgid "Güncelle"
+msgstr "업데이트"
+
+msgid "Denetle"
+msgstr "확인"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "바로 끌거나 클릭하세요. 제거하려면 바 밖으로 끌어내세요."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "클래식 스타일은 자체 위젯을 사용합니다. 되돌아가면 이전 위젯이 그대로 나타납니다."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "선택하면 바로 적용됩니다."
+
+msgid "Ayar dosyasını aç"
+msgstr "설정 파일 열기"
+
+msgid "Ara"
+msgstr "검색"
+
+msgid "Pil yok"
+msgstr "배터리 없음"
+
+msgid "Müzik yok"
+msgstr "음악 없음"
+
+msgid "Açık pencere yok"
+msgstr "열린 창 없음"
+
+msgid "Önceki"
+msgstr "이전"
+
+msgid "Sonraki"
+msgstr "다음"
+
+msgid "Oynat"
+msgstr "재생"
+
+msgid "Sil"
+msgstr "삭제"
+
+msgid "Hepsini sil"
+msgstr "모두 삭제"
+
+msgid "Geri"
+msgstr "뒤로"
+
+msgid "Geri al"
+msgstr "실행 취소"
+
+msgid "İleri al"
+msgstr "다시 실행"
+
+msgid "Uyut"
+msgstr "절전"
+
+msgid "Yeniden başlat"
+msgstr "다시 시작"
+
+msgid "Bilgisayarı kapat"
+msgstr "시스템 종료"
+
+msgid "Resim"
+msgstr "사진"
+
+msgid "UV endeksi"
+msgstr "자외선 지수"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "주"
+
+msgid "nem"
+msgstr "습도"
+
+msgid "bardak"
+msgstr "잔"
+
+msgid "kurulu"
+msgstr "설정됨"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "타이머"
+
+msgid "Alarm"
+msgstr "알람"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "설치됨, 다시 시작하는 중"
+
+msgid "Ekran görüntüsü"
+msgstr "스크린샷"
+
+msgid "Dikkat istiyor"
+msgstr "확인 필요"
+
+msgid "Etkin"
+msgstr "활성"
+
+msgid "Simge durumunda"
+msgstr "최소화됨"
+
+msgid "Açık değil"
+msgstr "열려 있지 않음"
+
+msgid "{} ile aç"
+msgstr "{}(으)로 열기"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "이 앱으로 파일을 열지 못했습니다"
+
+msgid "Hizalama"
+msgstr "정렬"
+
+msgid "Solda"
+msgstr "왼쪽"
+
+msgid "Ortada"
+msgstr "가운데"
+
+msgid "Sağda"
+msgstr "오른쪽"
+
+msgid "Üstte"
+msgstr "위"
+
+msgid "Altta"
+msgstr "아래"
+
+msgid "Sabitle"
+msgstr "고정"
+
+msgid "Sabitlenemedi"
+msgstr "고정하지 못함"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "고정할 공간이 남아 있지 않습니다"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "고정한 것만 빼고 지우기"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "비밀번호처럼 보이는 글은 디스크에 저장하지 않습니다"
+
+msgid "Açılamadı"
+msgstr "열지 못함"
+
+msgid "Solis'e hoş geldin"
+msgstr "Solis에 오신 것을 환영합니다"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Solis가 Windows 대신 맡을 일을 고르세요"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
+msgstr "사용해 보는 동안 Windows 작업 표시줄과 키는 그대로입니다. 나중에 편집 > 동작에서 모두 바꿀 수 있습니다."
+
+msgid "Önce dene"
+msgstr "먼저 써 보기"
+
+msgid "Başla"
+msgstr "시작"
+
+msgid "Dosya Gezgini"
+msgstr "파일 탐색기"
+
+msgid "Renk"
+msgstr "색"
+
+msgid "Kendi rengi"
+msgstr "고유 색"
+
+msgid "Bedava oyun"
+msgstr "무료 게임"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "지금 Epic Games에서 무료인 게임과 남은 시간입니다."
+
+msgid "Steam indirimleri"
+msgstr "Steam 할인"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Steam의 주요 할인입니다. 휠로 넘기고 클릭하면 목록이 열립니다."
+
+msgid "Uygulama süreleri"
+msgstr "앱 사용 시간"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "앱마다 얼마나 썼는지 보여 줍니다. PC 밖으로 나가지 않습니다."
+
+msgid "Bedava oyunlar"
+msgstr "무료 게임"
+
+msgid "Yılbaşı efekti"
+msgstr "새해 효과"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "스토어에 연결할 수 없음"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "스토어에 연결하지 못했습니다. 잠시 후 다시 시도합니다."
+
+msgid "Şu an bedava oyun yok"
+msgstr "지금은 무료 게임이 없음"
+
+msgid "Şu an indirim yok"
+msgstr "지금은 할인이 없음"
+
+msgid "Saymaya başladı"
+msgstr "기록을 시작했습니다"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "기록을 시작했습니다. 1분 이상 사용한 앱이 여기에 표시됩니다."
+
+msgid "Bedava"
+msgstr "무료"
+
+msgid "Sırada"
+msgstr "다음 차례"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% 할인, 정가 {}"
+
+msgid "Son 7 gün"
+msgstr "최근 7일"
+
+msgid "{} kaldı"
+msgstr "{} 남음"
+
+msgid "{} sonra"
+msgstr "{} 후"
+
+msgid "Diğer uygulamalar"
+msgstr "다른 앱"
+
+msgid "Saniyeyi göster"
+msgstr "초 표시"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "이 앱은 소리를 내지 않습니다"
+
+msgid "Yeni not"
+msgstr "새 메모"
+
+msgid "{} harf"
+msgstr "{}자"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "이날은 비어 있습니다. 아래에 써 보세요: 내일 15:00 치과"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "새 할 일: 내일 15:00 치과"
+
+msgid "Henüz not yok"
+msgstr "아직 메모가 없음"
+
+msgid "Bulunamadı"
+msgstr "찾지 못함"
+
+msgid "Not rengi {}"
+msgstr "메모 색 {}"
+
+msgid "Üstte tut"
+msgstr "항상 위에 표시"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "나만의 메모장입니다. 클릭하면 메모가 색깔별로 열립니다."
+
+msgid "Notlar"
+msgstr "메모"
+
+msgid "Tuşlar"
+msgstr "버튼"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "연필을 눌러 원하는 버튼을 고르세요."
+
+msgid "Hızlı ayarlar"
+msgstr "빠른 설정"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "공부, 게임, 일: 용도마다 앱을 화면에 배치해 두세요. 클릭 한 번으로 열리고 제자리를 찾습니다."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "공부, 게임, 일: 클릭 한 번으로 앱이 열리고 제자리를 찾습니다."
+
+msgid "Yeni düzen"
+msgstr "새 배치"
+
+msgid "Diğerlerini küçült"
+msgstr "나머지 최소화"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "또는 지금의 창을 이름으로 저장"
+
+msgid "Bölünüş {}"
+msgstr "분할 {}"
+
+msgid "Uygulama seç"
+msgstr "앱 선택"
+
+msgid "Düzenin adı"
+msgstr "배치 이름"
+
+msgid "Ders"
+msgstr "공부"
+
+msgid "Oyun"
+msgstr "게임"
+
+msgid "İş"
+msgstr "일"
+
+msgid "Kaydet"
+msgstr "저장"
+
+msgid "Aranıyor"
+msgstr "검색 중"
+
+msgid "GIF indirilemedi"
+msgstr "GIF를 받지 못함"
+
+msgid "Emoji grubu {}"
+msgstr "이모지 그룹 {}"
+
+msgid "Ten rengi"
+msgstr "피부색"
+
+msgid "Emoji"
+msgstr "이모지"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "카오모지"
+
+msgid "Semboller"
+msgstr "기호"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "이모지 검색, 오른쪽 클릭으로 모으기"
+
+msgid "KLIPY'de ara"
+msgstr "KLIPY 검색"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Windows 알림 읽기 권한이 꺼져 있음"
+
+msgid "{} bildirim"
+msgstr "알림 {}개"
+
+msgid "Gönderildi"
+msgstr "보냄"
+
+msgid "Gönderiliyor"
+msgstr "보내는 중"
+
+msgid "Sunucu bulunamadı"
+msgstr "서버를 찾지 못함"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "주소 또는 앱 비밀번호가 맞지 않습니다"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "서버가 연결을 끊었습니다"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "받는 사람 주소가 올바르지 않은 것 같습니다"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "앱 비밀번호를 다시 입력하세요"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "주소와 앱 비밀번호를 입력하세요"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook과 Hotmail은 앱 비밀번호를 더 이상 지원하지 않아 연결할 수 없습니다"
+
+msgid "Bağlanıyor"
+msgstr "연결 중"
+
+msgid "Bu postada yazı yok"
+msgstr "이 메일에는 글이 없음"
+
+msgid "Konu yok"
+msgstr "제목 없음"
+
+msgid "{} yeni posta"
+msgstr "새 메일 {}개"
+
+msgid "Ekler: {}"
+msgstr "첨부 파일: {}"
+
+msgid "Gönder"
+msgstr "보내기"
+
+msgid "Postanı bağla"
+msgstr "메일 연결"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "PC가 메일 서버에 직접 연결합니다. 비밀번호는 Windows 자격 증명 보관소에 저장되며 다른 누구도 메일을 볼 수 없습니다."
+
+msgid "Posta adresin"
+msgstr "메일 주소"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "앱 비밀번호 (평소 비밀번호가 아님)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "어디서 받나요?"
+
+msgid "Sunucular"
+msgstr "서버"
+
+msgid "Yeni posta"
+msgstr "새 메일"
+
+msgid "Tarayıcıda aç"
+msgstr "브라우저에서 열기"
+
+msgid "Hesaptan çık"
+msgstr "로그아웃"
+
+msgid "Gelen kutusu boş"
+msgstr "받은 편지함이 비어 있음"
+
+msgid "Okumak için bir posta seç"
+msgstr "읽을 메일을 고르세요"
+
+msgid "Kime: {}"
+msgstr "받는 사람: {}"
+
+msgid "Kime"
+msgstr "받는 사람"
+
+msgid "Konu"
+msgstr "제목"
+
+msgid "Cevapla"
+msgstr "답장"
+
+msgid "Yazını buraya yaz"
+msgstr "여기에 메시지를 쓰세요"
+
+msgid "Her şeye baktın"
+msgstr "모두 확인했습니다"
+
+msgid "Bildirim ayarları"
+msgstr "알림 설정"
+
+msgid "Rahatsız etme"
+msgstr "방해 금지"
+
+msgid "Hepsini temizle"
+msgstr "모두 지우기"
+
+msgid "Bildirim yok"
+msgstr "알림 없음"
+
+msgid "İzin sayfasını aç"
+msgstr "권한 페이지 열기"
+
+msgid "Bildirimi kaldır"
+msgstr "알림 닫기"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "PC와 메일의 알림을 한곳에서 봅니다."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "받은 편지함: 읽고, 답장하고, 새 메일을 쓰세요."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "이모지, GIF, 기호 창을 엽니다."
+
+msgid "Posta"
+msgstr "메일"
+
+msgid "Bilgisayar"
+msgstr "PC"
+
+msgid "Bu deftere ad ver"
+msgstr "이 메모장의 이름"
+
+msgid "Defter {}, {} not"
+msgstr "메모장 {}, 메모 {}개"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "항목을 쓰고 Enter"
+
+msgid "Liste"
+msgstr "체크리스트"
+
+msgid "Hatırlat"
+msgstr "알림 설정"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "언제? 예: 내일 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "지금은 GIF를 불러올 수 없음"
+
+msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
+msgstr "검색이 너무 많습니다. 잠시 후 다시 시도하세요"
+
+msgid "Güneş arkadaş"
+msgstr "햇님 친구"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solis의 햇님이 바에 삽니다. 뛰고, 윙크하고, 음악에 춤추고, 밤에는 잡니다. 클릭하면 신나 합니다."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "볼륨 키에 Solis 표시 사용"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Windows 볼륨 상자 대신 아일랜드에 표시합니다"
+
+msgid "Bildirimler adada belirsin"
+msgstr "알림을 아일랜드에 표시"
+
+msgid "Gelen bildirim adada birkaç saniye görünür"
+msgstr "새 알림이 몇 초 동안 아일랜드에 나타납니다"
+
+msgid "Sabitlenenler"
+msgstr "고정됨"
+
+msgid "Tümü"
+msgstr "모두"
+
+msgid "Başlat'a sabitle"
+msgstr "시작에 고정"
+
+msgid "Başlat'tan kaldır"
+msgstr "시작에서 고정 해제"
+
+msgid "5 dk sonra"
+msgstr "5분 후"
+
+msgid "Petrol"
+msgstr "페트롤"
+
+msgid "Zeytin"
+msgstr "올리브"
+
+msgid "Kehribar"
+msgstr "앰버"
+
+msgid "Çelik"
+msgstr "스틸"
+
+msgid "Kum"
+msgstr "모래"
+
+msgid "Gökyüzü"
+msgstr "하늘"
+
+msgid "Limon"
+msgstr "레몬"
+
+msgid "Kutup ışığı"
+msgstr "오로라"
+
+msgid "Lagün"
+msgstr "라군"
+
+msgid "Neon"
+msgstr "네온"
+
+msgid "Böğürtlen"
+msgstr "베리"
+
+msgid "Pamuk şeker"
+msgstr "솜사탕"
+
+msgid "Limonata"
+msgstr "레모네이드"
+
+msgid "Sıvı cam"
+msgstr "리퀴드 글래스"
+
+msgid "Buzlu cam"
+msgstr "반투명 유리"
+
+msgid "Kristal"
+msgstr "크리스털"
+
+msgid "Buzlu şerit"
+msgstr "반투명 띠"
+
+msgid "Yansıma"
+msgstr "반사"
+
+msgid "Tam saydam"
+msgstr "완전 투명"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "바 스타일"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "바를 따라 색색의 전구를 답니다"

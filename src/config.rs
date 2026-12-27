@@ -10,7 +10,7 @@ use std::{fs, io};
 use serde::{Deserialize, Serialize};
 
 use crate::lang::tr;
-use crate::themes::{Accent, Shape, Surface, Theme};
+use crate::themes::{Accent, Shape, Style, Surface, Theme};
 
 pub const MIN_HEIGHT: u32 = 28;
 pub const MAX_HEIGHT: u32 = 96;
@@ -86,6 +86,7 @@ pub enum Language {
     Arabic,
     Persian,
     Chinese,
+    Korean,
 }
 
 impl Language {
@@ -101,6 +102,7 @@ impl Language {
         Self::Arabic,
         Self::Persian,
         Self::Chinese,
+        Self::Korean,
     ];
 
     pub fn id(self) -> &'static str {
@@ -116,6 +118,7 @@ impl Language {
             Self::Arabic => "arabic",
             Self::Persian => "persian",
             Self::Chinese => "chinese",
+            Self::Korean => "korean",
         }
     }
 
@@ -133,6 +136,7 @@ impl Language {
             Self::Arabic => "العربية",
             Self::Persian => "فارسی",
             Self::Chinese => "中文",
+            Self::Korean => "한국어",
         }
     }
 }
@@ -189,6 +193,7 @@ pub struct Config {
     pub accent: Accent,
     pub shape: Shape,
     pub surface: Surface,
+    pub style: Style,
     /// Bar zemininin doluluğu, yüzde. 100 saydam değil.
     pub solid: u32,
     /// Her widget kendi renginde mi olsun?
@@ -212,7 +217,7 @@ pub struct Config {
     pub show_news: bool,
     /// Saat widget'ı saniyeyi de göstersin. Dik bara sığmaz.
     pub clock_seconds: bool,
-    /// Yılbaşı süsü: barda kar.
+    /// Yılbaşı süsü: barda renkli ışıklar.
     pub snow: bool,
     pub language: Language,
     /// Karşılamada "Önce dene" seçildi: sonraki açılışta yeniden sorulur.
@@ -233,6 +238,7 @@ impl Default for Config {
             accent: Accent::default(),
             shape: Shape::default(),
             surface: Surface::default(),
+            style: Style::default(),
             solid: 100,
             widget_colors: true,
             show_desktop: true,
@@ -298,6 +304,10 @@ impl Config {
              # Zemin: islands (adacıklar), strip (tek şerit), bare (zeminsiz),\n\
              # classic (Windows'un kendi çubuğu gibi; yerleşimi layout-classic.toml dosyasında)\n\
              surface = \"{}\"\n\n\
+             # Barın hazır görünüşü: own (temanınki), liquid (sıvı cam), frosted (buzlu cam),\n\
+             # crystal (kristal), flat (buzlu şerit), mirror (yansıma), clear (tam saydam),\n\
+             # windows (Windows 11)\n\
+             style = \"{}\"\n\n\
              # Zeminin doluluğu, {MIN_SOLID} (saydam) ile 100 arası\n\
              solid = {}\n\n\
              # Her widget kendi renginde mi olsun\n\
@@ -325,7 +335,7 @@ impl Config {
              show_news = {}\n\n\
              # Saat saniyeyi de göstersin mi\n\
              clock_seconds = {}\n\n\
-             # Yılbaşı efekti: bara kar yağsın mı\n\
+             # Yılbaşı efekti: bara renkli ışıklar asılsın mı\n\
              snow = {}\n\n\
              # Dil: {}\n\
              language = \"{}\"\n{}",
@@ -341,6 +351,7 @@ impl Config {
             names(Shape::ALL, Shape::id),
             self.shape.id(),
             self.surface.id(),
+            self.style.id(),
             self.solid,
             self.widget_colors,
             self.show_desktop,
@@ -563,6 +574,7 @@ mod tests {
                 accent: if top { Accent::Violet } else { Accent::Auto },
                 shape: if top { Shape::Round } else { Shape::Sharp },
                 surface: if top { Surface::Classic } else { Surface::Bare },
+                style: if top { Style::Liquid } else { Style::Mirror },
                 solid: if top { 60 } else { 100 },
                 widget_colors: !top,
                 show_desktop: top,

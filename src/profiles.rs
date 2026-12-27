@@ -10,7 +10,7 @@ use crate::cards::line;
 use crate::config::{Align, Config};
 use crate::layout::Layout;
 use crate::store::{Store, drop_row};
-use crate::themes::{Accent, Shape, Surface, Theme};
+use crate::themes::{Accent, Shape, Style, Surface, Theme};
 use crate::widgets::Card;
 use crate::{App, CardState, Line, change_config};
 
@@ -23,6 +23,8 @@ pub struct Profile {
     accent: Accent,
     shape: Shape,
     surface: Surface,
+    #[serde(default)]
+    style: Style,
     #[serde(default)]
     align: Align,
     solid: u32,
@@ -40,12 +42,12 @@ pub struct Book {
 
 impl Profile {
     fn of(name: &str, layout: Layout, c: Config) -> Self {
-        Self { name: name.into(), theme: c.theme, accent: c.accent, shape: c.shape, surface: c.surface, align: c.align, solid: c.solid, height: c.height, layout: Layout { classic: false, ..layout } }
+        Self { name: name.into(), theme: c.theme, accent: c.accent, shape: c.shape, surface: c.surface, style: c.style, align: c.align, solid: c.solid, height: c.height, layout: Layout { classic: false, ..layout } }
     }
 
     /// Profil yalnızca görünüşü değiştirir; tuşlar ve başlangıç gibi ayarlar herkeste aynı kalır.
     fn dress(&self, c: &mut Config) {
-        (c.theme, c.accent, c.shape, c.surface, c.align, c.solid, c.height) = (self.theme, self.accent, self.shape, self.surface, self.align, self.solid, self.height);
+        (c.theme, c.accent, c.shape, c.surface, c.style, c.align, c.solid, c.height) = (self.theme, self.accent, self.shape, self.surface, self.style, self.align, self.solid, self.height);
     }
 }
 

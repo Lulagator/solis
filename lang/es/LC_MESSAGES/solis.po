@@ -2753,9 +2753,6 @@ msgstr "Juegos gratis"
 msgid "Yılbaşı efekti"
 msgstr "Efecto de Año Nuevo"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "Nieva sobre la barra y se acumula en las islas"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "Tienda no disponible"
 
@@ -3097,3 +3094,69 @@ msgstr "Desanclar de Inicio"
 
 msgid "5 dk sonra"
 msgstr "En 5 min"
+
+msgid "Petrol"
+msgstr "Petróleo"
+
+msgid "Zeytin"
+msgstr "Oliva"
+
+msgid "Kehribar"
+msgstr "Ámbar"
+
+msgid "Çelik"
+msgstr "Acero"
+
+msgid "Kum"
+msgstr "Arena"
+
+msgid "Gökyüzü"
+msgstr "Cielo"
+
+msgid "Limon"
+msgstr "Limón"
+
+msgid "Kutup ışığı"
+msgstr "Aurora"
+
+msgid "Lagün"
+msgstr "Laguna"
+
+msgid "Neon"
+msgstr "Neón"
+
+msgid "Böğürtlen"
+msgstr "Mora"
+
+msgid "Pamuk şeker"
+msgstr "Algodón de azúcar"
+
+msgid "Limonata"
+msgstr "Limonada"
+
+msgid "Sıvı cam"
+msgstr "Vidrio líquido"
+
+msgid "Buzlu cam"
+msgstr "Esmerilado"
+
+msgid "Kristal"
+msgstr "Cristal"
+
+msgid "Buzlu şerit"
+msgstr "Franja esmerilada"
+
+msgid "Yansıma"
+msgstr "Reflejo"
+
+msgid "Tam saydam"
+msgstr "Transparente"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "Estilo de la barra"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Cuelga luces de colores en la barra"

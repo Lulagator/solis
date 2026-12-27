@@ -6,6 +6,10 @@ export global Theme {
     in-out property <color> panel: #15171c;
     in-out property <color> accent: #8ab4ff;
     in-out property <color> on-accent: #0d0e11;
+    // İki renkli tema: zemin `panel`den `second`a geçer, widget'lar iki vurguyu paylaşır.
+    in-out property <bool> duo;
+    in-out property <color> second;
+    in-out property <color> twin;
     // Barın biçimi: köşeler, zeminin doluluğu, tek şerit ya da zeminsiz.
     in-out property <length> corner: 13px;
     out property <length> inner: max(4px, root.corner - 3px);
@@ -23,7 +27,13 @@ export global Theme {
     // üstüne `veil` kadar tema rengi biner. Görüntünün yeri pencereye göredir.
     // Barın arkasında masaüstünün kendisi görünür, ona `haze` kadar renk biner.
     in-out property <bool> glass;
-    // Yılbaşı süsü: barda kar.
+    // Bar tek parça, yuvarlak ve kenarlardan ayrık.
+    in-out property <bool> floating;
+    // Simgelerin altında yansıması görünür.
+    in-out property <bool> mirror;
+    // Simgenin çizilmiş logosu; yoksa boş görüntü.
+    pure callback logo(string) -> image;
+    // Yılbaşı süsü: barda renkli ışıklar.
     in-out property <bool> snow;
     in-out property <float> veil: 0.1;
     in-out property <float> haze: 0.5;
@@ -59,14 +69,18 @@ export global Theme {
     // fazlasıyla gelir (2000: renksiz) ve temanın ayarlarından önce sayılır.
     public pure function tint(hue: float) -> color {
         hue >= 2000 ? root.text : hue >= 1000 ? (root.light ? oklch(0.5, 0.13, hue - 1000) : oklch(0.84, 0.125, hue - 1000))
-            : root.plain ? root.text : hue < 0 || !root.colorful ? root.accent : root.light ? oklch(0.5, 0.13, hue) : oklch(0.84, 0.125, hue)
+            : root.plain ? root.text : root.duo && hue >= 0 && mod(floor(hue / 45), 2) == 1 ? root.twin : root.duo || hue < 0 || !root.colorful ? root.accent : root.light ? oklch(0.5, 0.13, hue) : oklch(0.84, 0.125, hue)
     }
     public pure function on-tint(hue: float) -> color {
         hue >= 2000 ? root.panel : hue >= 1000 ? (root.light ? oklch(0.985, 0.012, hue - 1000) : oklch(0.22, 0.06, hue - 1000))
-            : root.plain ? root.panel : hue < 0 || !root.colorful ? root.on-accent : root.light ? oklch(0.985, 0.012, hue) : oklch(0.22, 0.06, hue)
+            : root.plain ? root.panel : root.duo || hue < 0 || !root.colorful ? root.on-accent : root.light ? oklch(0.985, 0.012, hue) : oklch(0.22, 0.06, hue)
     }
     public pure function surface(hue: float) -> brush {
-        root.plain && hue < 1000 ? root.pill : root.glass ? root.pane(hue) : hue >= 2000 ? root.panel : hue >= 1000 ? root.ground-of(hue - 1000) : hue < 0 || !root.colorful ? root.panel : root.ground-of(hue)
+        root.plain && hue < 1000 ? root.pill : root.glass ? root.pane(hue) : hue >= 2000 ? root.panel : hue >= 1000 ? root.ground-of(hue - 1000) : root.duo ? root.blend(1) : hue < 0 || !root.colorful ? root.panel : root.ground-of(hue)
+    }
+    // İki renkli temanın zemini.
+    public pure function blend(solid: float) -> brush {
+        @linear-gradient(135deg, root.panel.with-alpha(solid) 0%, root.second.with-alpha(solid) 100%)
     }
     pure function ground-of(hue: float) -> brush {
         root.light ? @linear-gradient(160deg, oklch(0.955, 0.028, hue) 0%, oklch(0.975, 0.015, hue) 45%, oklch(0.985, 0.008, hue) 100%)
@@ -79,17 +93,19 @@ export global Theme {
     }
     // Sakin zemin; bildirim gibi küçük pencereler için.
     public pure function calm(hue: float) -> brush {
-        root.glass ? root.pane(hue) : hue >= 1000 ? root.surface(hue) : !root.colorful ? root.panel
+        root.glass ? root.pane(hue) : hue >= 1000 ? root.surface(hue) : root.duo ? root.blend(1) : !root.colorful ? root.panel
             : root.light ? @linear-gradient(165deg, oklch(0.955, 0.022, hue) 0%, oklch(0.982, 0.01, hue) 100%)
             : @linear-gradient(165deg, oklch(0.245, 0.026, hue) 0%, oklch(0.18, 0.018, hue) 100%)
     }
     // Vurgu renginden hafif bir iz taşıyan zemin; hızlı ayarlar gibi geniş yüzeyler için.
     out property <brush> wash: root.glass ? @linear-gradient(165deg, root.accent.with-alpha(10%) 0%, transparent 100%)
-        : @linear-gradient(165deg, root.panel.mix(root.accent, 91%) 0%, root.panel 100%);
+        : root.duo ? root.blend(1) : @linear-gradient(165deg, root.panel.mix(root.accent, 91%) 0%, root.panel 100%);
     // Camda da saydam olmayan zemin; üst üste binen küçük resimler için.
     out property <color> ground-solid: root.panel;
     // Bir pencerenin en alttaki düz zemini; camda yerini `Glass` tutar.
-    out property <color> ground: root.glass ? transparent : root.panel;
+    out property <brush> ground: root.glass ? transparent : root.duo ? root.blend(1) : root.panel;
+    // Barın zemini.
+    out property <brush> base: root.glass ? transparent : root.duo ? @linear-gradient(90deg, root.panel.with-alpha(root.solid) 0%, root.second.with-alpha(root.solid) 100%) : root.panel.with-alpha(root.solid);
 }
 
 // Dışarı açılmaz: Rust tarafında easing türü yok.
@@ -297,7 +313,10 @@ export component WinLogo inherits Rectangle {
     // Kullanıcının seçtiği renk, 1000'den küçükse logonun kendi renkleri.
     in property <float> tone: -1;
     property <bool> own: root.tone < 1000;
-    property <color> ink: Theme.tint(root.tone);
+    // Seçilen rengin açık tonları: parçalar parlak, ortadaki güneş neredeyse beyaz.
+    pure function shade(light: float, strength: float) -> color {
+        oklch(light - (Theme.light ? 0.1 : 0), root.tone >= 2000 ? 0 : strength, root.tone >= 2000 ? 0 : root.tone - 1000)
+    }
     width: root.size;
     height: root.size;
     for part[i] in [
@@ -319,7 +338,7 @@ export component WinLogo inherits Rectangle {
         border-top-right-radius: i == 2 ? self.inside : self.outer;
         border-bottom-left-radius: i == 1 ? self.inside : self.outer;
         border-bottom-right-radius: i == 0 ? self.inside : self.outer;
-        background: @linear-gradient(135deg, root.own ? part.from : root.ink.darker(i * 9%) 0%, root.own ? part.to : root.ink.darker(i * 9% + 16%) 100%);
+        background: @linear-gradient(135deg, root.own ? part.from : root.shade(0.9 - i * 0.035, 0.11) 0%, root.own ? part.to : root.shade(0.8 - i * 0.045, 0.15) 100%);
         animate share { duration: root.shown ? 420ms : 0ms; delay: root.shown ? i * 45ms : 0ms; easing: Motion.bounce; }
         animate gap { duration: 260ms; easing: Motion.bounce; }
     }
@@ -327,7 +346,7 @@ export component WinLogo inherits Rectangle {
         width: root.size * (!root.shown ? 0 : root.apart ? 0.3 : 0.23);
         height: self.width;
         border-radius: self.width / 2;
-        background: !root.own ? Theme.on-tint(root.tone) : Theme.light ? #e5532d : #fff0c2;
+        background: !root.own ? oklch(0.985, root.tone >= 2000 ? 0 : 0.03, root.tone >= 2000 ? 0 : root.tone - 1000) : Theme.light ? #e5532d : #fff0c2;
         animate width { duration: root.shown ? 320ms : 0ms; delay: root.shown && !root.apart ? 160ms : 0ms; easing: Motion.bounce; }
     }
 }
@@ -352,21 +371,36 @@ export component Mark inherits Rectangle {
     Icon { text: root.glyph; font-size: root.size; color: root.tint; }
 }
 
-// Renkli küçük karo içinde simge. Widget ve kartların ortak işareti.
+// Renkli küçük karo içinde logo. Widget ve kartların ortak işareti.
+// `filled`: açık ya da çalışıyor, karonun kenarı parlar.
 export component Badge inherits Rectangle {
     in property <string> glyph;
     in property <color> tint: Theme.accent;
     in property <length> size: 24px;
     in property <bool> filled;
     in property <color> on-tint: Theme.on-accent;
+    property <image> logo: Theme.logo(root.glyph);
+    property <float> strength: min(root.tint.to-oklch().chroma * 1.5, 0.17);
+    pure function tone(light: float, turn: float) -> color { oklch(light, root.strength, root.tint.to-oklch().hue + turn) }
     width: root.size;
     height: root.size;
-    border-radius: root.size * 0.32;
-    background: root.filled ? root.tint : root.tint.with-alpha(18%);
-    Mark {
+    border-radius: root.size * 0.31;
+    background: @linear-gradient(150deg, root.tone(0.74, 0) 0%, root.tone(0.54, 12) 100%);
+    // Üstten vuran ışık.
+    Rectangle {
+        border-radius: parent.border-radius;
+        border-width: root.filled ? 1.5px : 1px;
+        border-color: root.filled ? #ffffffe0 : #ffffff38;
+    }
+    if root.logo.width > 0: Image {
+        width: root.size * 0.68;
+        height: self.width;
+        source: root.logo;
+    }
+    if root.logo.width == 0: Mark {
         glyph: root.glyph;
         size: root.size >= 36px ? 20px : root.size >= 28px ? 16px : root.size >= 24px ? 14px : 12px;
-        tint: root.filled ? root.on-tint : root.tint;
+        tint: #ffffff;
     }
 }
 

@@ -61,6 +61,7 @@ pub fn gifts() -> Result<Vec<Gift>, String> {
         Language::Russian => "ru",
         Language::Arabic => "ar",
         Language::Chinese => "zh-CN",
+        Language::Korean => "ko",
         _ => "en-US",
     };
     let country = country();
@@ -78,6 +79,7 @@ pub fn deals() -> Result<Vec<Deal>, String> {
         Language::Russian => "russian",
         Language::Arabic => "arabic",
         Language::Chinese => "schinese",
+        Language::Korean => "koreana",
         _ => "english",
     };
     let country = country();

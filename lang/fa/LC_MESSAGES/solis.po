@@ -2753,9 +2753,6 @@ msgstr "بازی‌های رایگان"
 msgid "Yılbaşı efekti"
 msgstr "جلوه سال نو"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "روی نوار برف می‌بارد و روی جزیره‌ها می‌نشیند"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "فروشگاه در دسترس نیست"
 
@@ -3097,3 +3094,69 @@ msgstr "برداشتن از شروع"
 
 msgid "5 dk sonra"
 msgstr "۵ دقیقه بعد"
+
+msgid "Petrol"
+msgstr "نفتی"
+
+msgid "Zeytin"
+msgstr "زیتونی"
+
+msgid "Kehribar"
+msgstr "کهربایی"
+
+msgid "Çelik"
+msgstr "فولادی"
+
+msgid "Kum"
+msgstr "شنی"
+
+msgid "Gökyüzü"
+msgstr "آسمانی"
+
+msgid "Limon"
+msgstr "لیمویی"
+
+msgid "Kutup ışığı"
+msgstr "شفق قطبی"
+
+msgid "Lagün"
+msgstr "مرداب"
+
+msgid "Neon"
+msgstr "نئون"
+
+msgid "Böğürtlen"
+msgstr "تمشک"
+
+msgid "Pamuk şeker"
+msgstr "پشمک"
+
+msgid "Limonata"
+msgstr "لیموناد"
+
+msgid "Sıvı cam"
+msgstr "شیشهٔ مایع"
+
+msgid "Buzlu cam"
+msgstr "شیشهٔ مات"
+
+msgid "Kristal"
+msgstr "کریستال"
+
+msgid "Buzlu şerit"
+msgstr "نوار مات"
+
+msgid "Yansıma"
+msgstr "بازتاب"
+
+msgid "Tam saydam"
+msgstr "کاملاً شفاف"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "سبک نوار"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "چراغ‌های رنگی روی نوار می‌آویزد"

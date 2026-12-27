@@ -2753,9 +2753,6 @@ msgstr "免费游戏"
 msgid "Yılbaşı efekti"
 msgstr "新年效果"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "雪花飘落在任务栏上，积在各个小岛上"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "无法连接商店"
 
@@ -3097,3 +3094,69 @@ msgstr "从开始屏幕取消固定"
 
 msgid "5 dk sonra"
 msgstr "5 分钟后"
+
+msgid "Petrol"
+msgstr "石油蓝"
+
+msgid "Zeytin"
+msgstr "橄榄"
+
+msgid "Kehribar"
+msgstr "琥珀"
+
+msgid "Çelik"
+msgstr "钢铁"
+
+msgid "Kum"
+msgstr "沙色"
+
+msgid "Gökyüzü"
+msgstr "天空"
+
+msgid "Limon"
+msgstr "柠檬"
+
+msgid "Kutup ışığı"
+msgstr "极光"
+
+msgid "Lagün"
+msgstr "潟湖"
+
+msgid "Neon"
+msgstr "霓虹"
+
+msgid "Böğürtlen"
+msgstr "浆果"
+
+msgid "Pamuk şeker"
+msgstr "棉花糖"
+
+msgid "Limonata"
+msgstr "柠檬水"
+
+msgid "Sıvı cam"
+msgstr "液态玻璃"
+
+msgid "Buzlu cam"
+msgstr "磨砂"
+
+msgid "Kristal"
+msgstr "水晶"
+
+msgid "Buzlu şerit"
+msgstr "磨砂条"
+
+msgid "Yansıma"
+msgstr "倒影"
+
+msgid "Tam saydam"
+msgstr "全透明"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "栏样式"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "在栏上挂起彩灯"

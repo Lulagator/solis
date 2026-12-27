@@ -2753,9 +2753,6 @@ msgstr "Free games"
 msgid "Yılbaşı efekti"
 msgstr "New Year effect"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "Snow falls on the bar and settles on the islands"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "Store unreachable"
 
@@ -3097,3 +3094,69 @@ msgstr "Unpin from Start"
 
 msgid "5 dk sonra"
 msgstr "In 5 min"
+
+msgid "Petrol"
+msgstr "Petrol"
+
+msgid "Zeytin"
+msgstr "Olive"
+
+msgid "Kehribar"
+msgstr "Amber"
+
+msgid "Çelik"
+msgstr "Steel"
+
+msgid "Kum"
+msgstr "Sand"
+
+msgid "Gökyüzü"
+msgstr "Sky"
+
+msgid "Limon"
+msgstr "Lemon"
+
+msgid "Kutup ışığı"
+msgstr "Aurora"
+
+msgid "Lagün"
+msgstr "Lagoon"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Berry"
+
+msgid "Pamuk şeker"
+msgstr "Cotton candy"
+
+msgid "Limonata"
+msgstr "Lemonade"
+
+msgid "Sıvı cam"
+msgstr "Liquid glass"
+
+msgid "Buzlu cam"
+msgstr "Frosted"
+
+msgid "Kristal"
+msgstr "Crystal"
+
+msgid "Buzlu şerit"
+msgstr "Frosted strip"
+
+msgid "Yansıma"
+msgstr "Reflection"
+
+msgid "Tam saydam"
+msgstr "Fully clear"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "Bar style"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Strings colorful lights along the bar"

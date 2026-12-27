@@ -634,8 +634,17 @@ component AppButton inherits Rectangle {
         }
         if !Theme.plain: Rim { thin: true; corner: parent.border-radius; opacity: root.away == 0 ? 1 : app.active ? 0.7 : 0; visible: self.opacity > 0; animate opacity { duration: 140ms; } }
 
+        // Yansıma: simge yukarı çekilir, altında kendi görüntüsü solar.
+        if Theme.mirror && app.mirror.width > 0: Image {
+            x: (parent.width - self.width) / 2;
+            y: parent.height / 2 + 8px;
+            width: 22px;
+            height: 11px;
+            source: app.mirror;
+            opacity: root.away == 0 ? 0.6 : 1;
+        }
         AppFace {
-            y: root.away == 0 && !touch.pressed && !Theme.plain ? -2px : 0px;
+            y: (root.away == 0 && !touch.pressed && !Theme.plain ? -2px : 0px) - (Theme.mirror ? 4px : 0px);
             height: parent.height;
             app: root.app;
             size: min(touch.pressed ? 24 : root.away == 0 ? (Theme.plain ? 24 : 27) : root.away == 1 && !Theme.plain ? 24 : 22, parent.height / 1px - 3, parent.width / 1px - 1);
@@ -666,7 +675,7 @@ component AppButton inherits Rectangle {
             }
         }
         if !app.closed && app.progress-state == 0: Rectangle {
-            y: parent.height - self.height - 1px;
+            y: parent.height - self.height - (Theme.mirror ? 0px : 1px);
             width: app.active ? 14px : root.away == 0 ? 10px : 4px;
             height: 3px;
             border-radius: 1.5px;

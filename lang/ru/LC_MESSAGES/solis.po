@@ -2753,9 +2753,6 @@ msgstr "Бесплатные игры"
 msgid "Yılbaşı efekti"
 msgstr "Новогодний эффект"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "На панель падает снег и ложится на островки"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "Магазин недоступен"
 
@@ -3097,3 +3094,69 @@ msgstr "Открепить из меню «Пуск»"
 
 msgid "5 dk sonra"
 msgstr "Через 5 мин"
+
+msgid "Petrol"
+msgstr "Петроль"
+
+msgid "Zeytin"
+msgstr "Олива"
+
+msgid "Kehribar"
+msgstr "Янтарь"
+
+msgid "Çelik"
+msgstr "Сталь"
+
+msgid "Kum"
+msgstr "Песок"
+
+msgid "Gökyüzü"
+msgstr "Небо"
+
+msgid "Limon"
+msgstr "Лимон"
+
+msgid "Kutup ışığı"
+msgstr "Сияние"
+
+msgid "Lagün"
+msgstr "Лагуна"
+
+msgid "Neon"
+msgstr "Неон"
+
+msgid "Böğürtlen"
+msgstr "Ежевика"
+
+msgid "Pamuk şeker"
+msgstr "Сахарная вата"
+
+msgid "Limonata"
+msgstr "Лимонад"
+
+msgid "Sıvı cam"
+msgstr "Жидкое стекло"
+
+msgid "Buzlu cam"
+msgstr "Матовое"
+
+msgid "Kristal"
+msgstr "Кристалл"
+
+msgid "Buzlu şerit"
+msgstr "Матовая полоса"
+
+msgid "Yansıma"
+msgstr "Отражение"
+
+msgid "Tam saydam"
+msgstr "Прозрачный"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "Стиль панели"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Развешивает на панели цветные огоньки"

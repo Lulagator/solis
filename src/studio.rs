@@ -11,7 +11,7 @@ use crate::lang::tr;
 use crate::cards::list;
 use crate::config::{Align, Config, Edge, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID};
 use crate::layout::Layout;
-use crate::themes::{Accent, Shape, Surface, Theme};
+use crate::themes::{Accent, Shape, Style, Surface, Theme};
 use crate::widgets::{GROUPS, Kind};
 use crate::{App, Bead, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
 
@@ -39,7 +39,7 @@ pub const SWITCHES: [Switch; 15] = [
     ("\u{E7F4}", "Bar bütün ekranlarda dursun", "Birden çok ekran bağlıyken her birinde", |c| c.every_screen, |c| c.every_screen = !c.every_screen),
     ("\u{E77F}", "Win+V'yi Solis açsın", "Kopyaladıkların bellekte durur, sabitlediklerin kalır", |c| c.replace_clipboard, |c| c.replace_clipboard = !c.replace_clipboard),
     ("\u{E722}", "Ekran görüntüsü dinamik adada belirsin", "Oradan istediğin yere sürüklenir", |c| c.show_captures, |c| c.show_captures = !c.show_captures),
-    ("\u{F133}", "Yılbaşı efekti", "Bara kar yağar, adacıkların üstünde birikir", |c| c.snow, |c| c.snow = !c.snow),
+    ("\u{F133}", "Yılbaşı efekti", "Barın üstüne renkli ışıklar asılır", |c| c.snow, |c| c.snow = !c.snow),
     ("\u{E995}", "Ses tuşlarında Solis göstergesi", "Windows'un ses kutusu çıkmaz, ses adada görünür", |c| c.replace_volume, |c| c.replace_volume = !c.replace_volume),
     ("\u{EA8F}", "Bildirimler adada belirsin", "Gelen bildirim adada birkaç saniye görünür", |c| c.show_news, |c| c.show_news = !c.show_news),
 ];
@@ -112,7 +112,7 @@ pub fn switch_card((glyph, name, detail, on, _): &Switch, config: &Config) -> Sw
 pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: bool) {
     let cards = Theme::ALL.iter().map(|theme| {
         let c = theme.colors(tone, light);
-        ThemeCard { name: theme.title().into(), board: color(c.board), panel: color(c.panel), accent: color(config.accent.apply(c).accent), light: c.light, glass: theme.is_glass() }
+        ThemeCard { name: theme.title().into(), board: color(c.board), panel: color(c.panel), accent: color(config.accent.apply(c).accent), light: c.light, glass: theme.is_glass(), duo: c.other.is_some(), second: color(c.other.map_or(c.panel, |o| o[0])), twin: color(c.other.map_or(c.accent, |o| o[1])) }
     });
     ui.set_themes(list(cards.collect()));
     ui.set_theme(place(Theme::ALL, config.theme));
@@ -124,6 +124,8 @@ pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: boo
     ui.set_shape(place(Shape::ALL, config.shape));
     ui.set_surfaces(names(Surface::ALL, Surface::title));
     ui.set_surface(place(Surface::ALL, config.surface));
+    ui.set_styles(names(Style::ALL, Style::title));
+    ui.set_style(place(Style::ALL, config.style));
     ui.set_least_solid(MIN_SOLID as i32);
     ui.set_least_size(MIN_HEIGHT as i32);
     ui.set_most_size(MAX_HEIGHT as i32);
@@ -162,7 +164,9 @@ impl StudioBox {
         ui.on_pick_theme(|i| pick(move |c| c.theme = Theme::ALL[i as usize]));
         ui.on_pick_accent(|i| pick(move |c| c.accent = Accent::ALL[i as usize]));
         ui.on_pick_shape(|i| pick(move |c| c.shape = Shape::ALL[i as usize]));
-        ui.on_pick_surface(|i| pick(move |c| c.surface = Surface::ALL[i as usize]));
+        // Düzen seçilince hazır görünüş bırakılır, yoksa seçilen görünmezdi.
+        ui.on_pick_surface(|i| pick(move |c| (c.surface, c.style) = (Surface::ALL[i as usize], Style::Own)));
+        ui.on_pick_style(|i| pick(move |c| c.style = Style::ALL[i as usize]));
         ui.on_set_solid(|to| pick(move |c| c.solid = between(to, MIN_SOLID, 100)));
         ui.on_set_size(|to| pick(move |c| c.height = between(to, MIN_HEIGHT, MAX_HEIGHT)));
         ui.on_flip(|i| pick(SWITCHES[i as usize].4));

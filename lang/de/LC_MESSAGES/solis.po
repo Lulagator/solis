@@ -2753,9 +2753,6 @@ msgstr "Gratisspiele"
 msgid "Yılbaşı efekti"
 msgstr "Neujahrseffekt"
 
-msgid "Bara kar yağar, adacıkların üstünde birikir"
-msgstr "Schnee fällt auf die Leiste und bleibt auf den Inseln liegen"
-
 msgid "Mağazaya ulaşılamadı"
 msgstr "Shop nicht erreichbar"
 
@@ -3097,3 +3094,69 @@ msgstr "Von Start lösen"
 
 msgid "5 dk sonra"
 msgstr "In 5 Min."
+
+msgid "Petrol"
+msgstr "Petrol"
+
+msgid "Zeytin"
+msgstr "Olive"
+
+msgid "Kehribar"
+msgstr "Bernstein"
+
+msgid "Çelik"
+msgstr "Stahl"
+
+msgid "Kum"
+msgstr "Sand"
+
+msgid "Gökyüzü"
+msgstr "Himmel"
+
+msgid "Limon"
+msgstr "Zitrone"
+
+msgid "Kutup ışığı"
+msgstr "Polarlicht"
+
+msgid "Lagün"
+msgstr "Lagune"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Brombeere"
+
+msgid "Pamuk şeker"
+msgstr "Zuckerwatte"
+
+msgid "Limonata"
+msgstr "Limonade"
+
+msgid "Sıvı cam"
+msgstr "Flüssiges Glas"
+
+msgid "Buzlu cam"
+msgstr "Milchglas"
+
+msgid "Kristal"
+msgstr "Kristall"
+
+msgid "Buzlu şerit"
+msgstr "Milchglasleiste"
+
+msgid "Yansıma"
+msgstr "Spiegelung"
+
+msgid "Tam saydam"
+msgstr "Ganz klar"
+
+msgid "Windows 11"
+msgstr "Windows 11"
+
+msgid "Bar stili"
+msgstr "Leistenstil"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Hängt bunte Lichter an die Leiste"

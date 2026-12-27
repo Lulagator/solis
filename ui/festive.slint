@@ -125,49 +125,54 @@ export component SunnyFace inherits Rectangle {
     }
 }
 
-// Yılbaşı karı: ağır ağır inen taneler. Yazıların arkasında kalır.
-export component Snowfall inherits Rectangle {
-    property <int> beat;
-    property <color> flake: Theme.light ? #7fa9d8 : #ffffff;
-    Timer {
-        interval: 125ms;
-        running: !Data.asleep;
-        triggered => { root.beat = mod(root.beat + 1, 1000000); }
-    }
-    for i in floor(max(root.width, root.height) / 56px): Rectangle {
-        property <length> size: mod(i, 3) == 0 ? 3px : 2px;
-        property <length> fall: (0.45 + mod(i * 7, 10) / 16) * 1px;
-        x: mod((i + 1) * 0.618, 1) * root.width + 2px * sin((root.beat * 5 + i * 47) * 1deg);
-        y: mod(i * 11px + root.beat * self.fall, root.height + 6px) - 4px;
-        width: self.size;
-        height: self.size;
-        border-radius: self.size / 2;
-        background: root.flake.with-alpha(mod(i, 3) == 0 ? 80% : 45%);
-    }
-}
-
-// Zeminlerin üstünde birikmiş kar: ince bir örtü ve yer yer tümsekler.
-// Tek şeritte üstte yer olmadığı için aşağı doğru birikir.
-export component Snowcap inherits Rectangle {
+// Yılbaşı ışıkları: barın kenarından sarkan bir tel ve ucunda sırayla parlayan
+// renkli ampuller. Yazıların arkasında kalır; bar gizliyken durur.
+export component Lights inherits Rectangle {
     in property <length> inset;
-    in property <bool> hangs;
-    property <length> room: max(0px, root.width - 2 * root.inset);
-    property <color> snow: Theme.light ? #b9d2ee : #f4f8ff;
-    Rectangle {
-        x: root.inset;
-        y: root.hangs ? 0px : -1px;
-        width: root.room;
-        height: 2px;
-        border-radius: 1px;
-        background: root.snow;
+    in property <bool> upright;
+    property <length> full: max(0px, (root.upright ? root.height : root.width) - 2 * root.inset);
+    // Tel bu kadar parçadan sarkar, her parçada üç ampul vardır.
+    property <int> spans: max(1, round(root.full / 58px));
+    property <length> span: root.full / root.spans;
+    property <length> sag: 5px;
+    property <int> beat;
+    property <[color]> hues: [#ff5d5d, #ffc94d, #4fd98a, #55b7ff, #ff7ac6];
+    Timer {
+        interval: 160ms;
+        running: !Data.asleep;
+        triggered => { root.beat = mod(root.beat + 1, 360); }
     }
-    for i in floor(max(0px, root.room - 22px) / 17px): Rectangle {
-        property <length> tall: (3 + mod(i * 5, 3)) * 1px;
-        x: root.inset + i * 17px + mod(i * 7, 5) * 1px;
-        y: root.hangs ? 0px : 1px - self.tall;
-        width: (11 + mod(i * 11, 10)) * 1px;
-        height: self.tall;
-        border-radius: self.height / 2;
-        background: root.snow;
+    for i in root.spans: Path {
+        x: root.upright ? 0px : root.inset + i * root.span;
+        y: root.upright ? root.inset + i * root.span : 0px;
+        width: root.upright ? root.sag + 2px : root.span;
+        height: root.upright ? root.span : root.sag + 2px;
+        viewbox-width: self.width / 1px;
+        viewbox-height: self.height / 1px;
+        stroke: Theme.light ? #3f7a55 : #5f9a74;
+        stroke-width: 1px;
+        MoveTo { x: root.upright ? 1 : 0; y: root.upright ? 0 : 1; }
+        QuadraticTo {
+            x: root.upright ? 1 : root.span / 1px;
+            y: root.upright ? root.span / 1px : 1;
+            control-x: root.upright ? root.sag / 1px * 2 : root.span / 2px;
+            control-y: root.upright ? root.span / 2px : root.sag / 1px * 2;
+        }
+    }
+    for i in root.spans * 3: Rectangle {
+        property <int> place: mod(i, 3);
+        property <length> along: root.inset + (floor(i / 3) + 0.2 + self.place * 0.3) * root.span;
+        property <length> hang: (self.place == 1 ? root.sag : root.sag * 0.64) + 1.5px;
+        property <color> hue: root.hues[mod(i, 5)];
+        // Komşular aynı anda değil, dalga gibi sırayla parlar.
+        property <float> glow: 0.5 + 0.5 * sin((root.beat * 10 + i * 72) * 1deg);
+        x: (root.upright ? self.hang : self.along) - self.width / 2;
+        y: (root.upright ? self.along : self.hang) - 3px;
+        width: 14px;
+        height: 14px;
+        Rectangle { width: 14px; height: 14px; border-radius: 7px; background: @radial-gradient(circle, parent.hue.with-alpha(0.15 + 0.5 * parent.glow) 0%, parent.hue.with-alpha(0) 72%); }
+        // Duyu ve ampul.
+        Rectangle { y: 3px; width: 3px; height: 2px; background: Theme.light ? #2f5c40 : #3f6b51; }
+        Rectangle { y: 5px; width: 4px; height: 5px; border-radius: 2px; background: parent.hue.mix(#ffffff, 100% - parent.glow * 45%).with-alpha(0.55 + 0.45 * parent.glow); }
     }
 }

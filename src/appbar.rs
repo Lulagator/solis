@@ -68,6 +68,8 @@ pub struct AppBar {
     shell_hook: u32,
     on_event: Box<dyn Fn(Event)>,
     /// Farenin üstünde durduğu pencere düğmesinin sırası. Sağ tık menüsü buna göre açılır.
+    /// Camlı stillerde arkasına konan görüntünün hazırlandığı hal.
+    pub slab: Cell<Option<crate::glass::Slab>>,
     pub hovered: Cell<Option<usize>>,
     /// En son üstünde durulan simgenin ortası, bara göre mantıksal piksel.
     pub hover_center: Cell<f32>,
@@ -122,6 +124,7 @@ impl AppBar {
             calls: Cell::new(crate::trayhost::calls()),
             shell_hook: unsafe { RegisterWindowMessageW(w!("SHELLHOOK")) },
             on_event,
+            slab: Cell::default(),
             hovered: Cell::new(None),
             hover_center: Cell::default(),
             hover_row: Cell::default(),

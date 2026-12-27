@@ -52,6 +52,8 @@ pub struct Colors {
     pub panel: [u8; 3],
     pub accent: [u8; 3],
     pub on_accent: [u8; 3],
+    /// İki renkli temada zeminin öbür ucu ve ikinci vurgu.
+    pub other: Option<[[u8; 3]; 2]>,
 }
 
 /// Duvar kağıdının baskın tonu.
@@ -77,6 +79,7 @@ impl Tone {
             panel: rgb(self.surface_s, 0.09),
             accent: rgb(self.accent_s, if self.accent_s == 0.0 { 0.92 } else { 0.74 }),
             on_accent: rgb(self.surface_s, 0.08),
+            other: None,
         }
     }
 
@@ -93,7 +96,7 @@ impl Tone {
             .map(|step| rgb(self.accent_s, 0.44 - step as f32 * 0.01))
             .find(|accent| contrast(*accent, panel) > 5.0)
             .unwrap_or([40, 42, 50]);
-        Colors { light: true, board: rgb((self.surface_s * 2.0).min(0.4), 0.92), panel, accent, on_accent: [255; 3] }
+        Colors { light: true, board: rgb((self.surface_s * 2.0).min(0.4), 0.92), panel, accent, on_accent: [255; 3], other: None }
     }
 }
 

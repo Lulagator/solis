@@ -66,6 +66,7 @@ mod keys;
 mod layout;
 mod lens;
 mod live;
+mod logos;
 mod leftovers;
 mod matching;
 mod media;
@@ -169,6 +170,8 @@ const LEVEL_SHOWN: Duration = Duration::from_millis(1300);
 const TOOLTIP_DELAY: Duration = Duration::from_millis(350);
 /// Duvar kağıdı değişirken art arda gelen haberler tek seferde işlenir.
 const APPEARANCE_DELAY: Duration = Duration::from_millis(700);
+/// Duvar kağıdının eskisinden yenisine geçişi bu kadarda biter.
+const WALLPAPER_SETTLES: Duration = Duration::from_millis(1500);
 const PEEK_CHECK: Duration = Duration::from_millis(400);
 /// Etiket şeridinin boyu.
 const LABEL: f32 = 36.0;
@@ -225,6 +228,7 @@ struct App {
     welcome: RefCell<Option<WelcomeBox>>,
     clock_timer: Timer,
     appearance_timer: Timer,
+    settle_timer: Timer,
     peek_timer: Timer,
     tooltip_timer: Timer,
     /// Sol tuşa basıldığında açık bir kutu vardı ve ona daha dokunulmadı.
@@ -452,6 +456,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         welcome: RefCell::new(welcome),
         clock_timer: Timer::default(),
         appearance_timer: Timer::default(),
+        settle_timer: Timer::default(),
         peek_timer: Timer::default(),
         tooltip_timer: Timer::default(),
         armed: Cell::default(),
@@ -829,6 +834,9 @@ impl App {
         self.appearance_timer.start(TimerMode::SingleShot, APPEARANCE_DELAY, || {
             with_app(|app| {
                 app.update_colors();
+                app.dress_bars(true);
+                // Duvar kağıdı eskisinden yenisine yumuşakça geçer; geçiş bitince bir daha.
+                app.settle_timer.start(TimerMode::SingleShot, WALLPAPER_SETTLES, || _ = with_app(|app| app.dress_bars(true)));
                 app.tiles.levels_changed(app);
             });
         });
@@ -846,6 +854,46 @@ impl App {
                 });
             });
         }
+    }
+
+    /// Camlı stillerde barların arkasını hazırlar. `anew`: duvar kağıdı değişmiş olabilir.
+    fn dress_bars(&self, anew: bool) {
+        self.dress_bar(&self.ui, self.bar, anew);
+        self.twins.each(|twin| self.dress_bar(&twin.ui, twin.bar, anew));
+    }
+
+    fn dress_bar(&self, ui: &Bar, bar: &AppBar, anew: bool) {
+        let config = self.bar.config();
+        let theme = Theme::get(ui);
+        if !config.style.is_pane() {
+            bar.slab.set(None);
+            return theme.set_behind(Default::default());
+        }
+        let Some(monitor) = bar.monitor() else { return };
+        let slab = glass::Slab { bar: bar.rect(), screen: monitor.area, upright: config.edge.is_upright(), style: config.style, light: theme.get_light(), scale: monitor.scale() };
+        if bar.slab.replace(Some(slab)) == Some(slab) && !anew {
+            return;
+        }
+        catalog::worker(move || {
+            let picture = slab.paint();
+            on_app(move |app| {
+                let picture = picture.map(slint::Image::from_rgb8).unwrap_or_default();
+                // Bu arada bar taşındıysa ya da başka stile geçildiyse eskisi konmaz.
+                let wear = |ui: &Bar, bar: &AppBar| {
+                    if bar.slab.get() != Some(slab) {
+                        return;
+                    }
+                    let theme = Theme::get(ui);
+                    theme.set_behind_x(0.0);
+                    theme.set_behind_y(0.0);
+                    theme.set_behind_width((slab.bar.right - slab.bar.left) as f32 / slab.scale);
+                    theme.set_behind_height((slab.bar.bottom - slab.bar.top) as f32 / slab.scale);
+                    theme.set_behind(picture.clone());
+                };
+                wear(&app.ui, app.bar);
+                app.twins.each(|twin| wear(&twin.ui, twin.bar));
+            });
+        });
     }
 
     fn apply_colors(&self) {
@@ -872,6 +920,8 @@ impl App {
         if let Some(welcome) = self.welcome.borrow().as_ref() {
             paint(Theme::get(&welcome.ui), &config, colors);
         }
+        self.each_bar(|ui| dress(Theme::get(ui), &config, colors));
+        self.dress_bars(false);
         // Klasik barın simgeleri Windows'unkiler gibi tek renktir.
         self.each_bar(|ui| Theme::get(ui).set_plain(config.surface.is_classic()));
         glass::set(config.theme.is_glass().then_some(colors.light));
@@ -1140,6 +1190,7 @@ impl App {
 
     fn bar_moved(&self) {
         self.shown_changed();
+        self.dress_bars(false);
         self.tuck.sync(self);
         self.close_popups();
         self.tiles.sync(self);
@@ -1165,6 +1216,11 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_panel(color(colors.panel));
     theme.set_accent(color(colors.accent));
     theme.set_on_accent(color(colors.on_accent));
+    theme.on_logo(|glyph| logos::of(&glyph));
+    let [second, twin] = colors.other.unwrap_or([colors.panel, colors.accent]);
+    theme.set_duo(colors.other.is_some());
+    theme.set_second(color(second));
+    theme.set_twin(color(twin));
     theme.set_colorful(config.widget_colors);
     // Widget'lar bardan 4'er nokta içeride durur.
     theme.set_corner(config.shape.radius(config.thickness() as f32 - 8.0));
@@ -1175,6 +1231,36 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_snow(config.snow);
     theme.set_haze(glass::haze(config.solid));
     theme.set_bare(config.surface == themes::Surface::Bare);
+}
+
+/// Barın hazır görünüşü; yalnızca barlara uygulanır, açılan pencereler temada kalır.
+fn dress(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
+    use themes::Style;
+    let style = config.style;
+    let clear = matches!(style, Style::Mirror | Style::Clear);
+    theme.set_mirror(style == Style::Mirror);
+    theme.set_floating(style == Style::Windows);
+    if style == Style::Own {
+        return;
+    }
+    theme.set_strip(matches!(style, Style::Flat | Style::Windows));
+    theme.set_bare(clear);
+    theme.set_glass(!matches!(style, Style::Windows));
+    // Duvar kağıdı okunamazsa zemin biraz daha dolu olur; kristalde arkası hep nettir.
+    theme.set_haze(if style == Style::Crystal { 0.16 } else { 0.55 });
+    if style == Style::Windows {
+        // Windows'un kendi çubuğunun rengi; açık mı koyu mu olduğunu da o söyler.
+        let light = !quick::is_dark();
+        let colors = if light == colors.light { colors } else { config.accent.apply(if light { themes::Theme::Cloud } else { themes::Theme::Graphite }.colors(Default::default(), light)) };
+        let grey = if light { 238 } else { 30 };
+        let color = |[r, g, b]: [u8; 3]| slint::Color::from_rgb_u8(r, g, b);
+        theme.set_light(light);
+        theme.set_duo(false);
+        theme.set_panel(color([grey, grey, grey + 2]));
+        theme.set_accent(color(colors.accent));
+        theme.set_on_accent(color(colors.on_accent));
+        theme.set_solid(1.0);
+    }
 }
 
 /// Klavye kancasının yakaladıkları.

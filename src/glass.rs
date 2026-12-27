@@ -4,7 +4,9 @@
 //! yuvarlak köşelere ve açılış hareketine uymuyor, miktarı da ayarlanamıyor.
 //! Onun yerine pencere açılırken ekrana bir kez bakılır; açık durdukça iş
 //! yapmaz, kapanınca görüntü bırakılır. Görüntü yalnızca bellekte durur.
-//! Barın arkasında ise bulanıklık yoktur, duvar kağıdı canlı görünür.
+//! Barın arkasında ise bulanıklık yoktur, duvar kağıdı canlı görünür. Barın
+//! camlı stillerinde arkaya duvar kağıdının işlenmiş bir parçası konur; o da
+//! yalnızca duvar kağıdı, stil ya da barın yeri değişince yeniden hazırlanır.
 
 use std::cell::{Cell, RefCell};
 use std::time::{Duration, Instant};
@@ -15,6 +17,7 @@ use windows::Win32::UI::WindowsAndMessaging::IsWindowVisible;
 
 use crate::Theme;
 use crate::geometry::Rect;
+use crate::themes::Style;
 use crate::{lens, monitors};
 
 /// Yumuşatma yarı boyda yapılır: sonuç aynı görünür, iş dörtte bire iner.
@@ -268,6 +271,100 @@ pub fn haze(solid: u32) -> f32 {
     0.14 + 0.28 * solid as f32 / 100.0
 }
 
+/// Barın arkasına konacak görüntünün bağlı olduğu her şey.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Slab {
+    pub bar: Rect,
+    pub screen: Rect,
+    pub upright: bool,
+    pub style: Style,
+    pub light: bool,
+    pub scale: f32,
+}
+
+impl Slab {
+    /// Camın kenarı dışarıdan da ışık toplar, bulanıklık da komşusuna bakar.
+    fn area(&self) -> Rect {
+        let more = (44.0 * self.scale) as i32;
+        let (bar, screen) = (self.bar, self.screen);
+        Rect { left: (bar.left - more).max(screen.left), top: (bar.top - more).max(screen.top), right: (bar.right + more).min(screen.right), bottom: (bar.bottom + more).min(screen.bottom) }
+    }
+
+    /// Duvar kağıdına bakar. Yavaş olabilir, arayüz iş parçacığında çağrılmaz.
+    pub fn paint(&self) -> Option<SharedPixelBuffer<Rgb8Pixel>> {
+        let area = self.area();
+        (area.right > area.left && area.bottom > area.top).then(|| crate::appearance::behind(area)).flatten().map(|pixels| self.bend(&pixels))
+    }
+
+    /// `pixels`: `area` kadar duvar kağıdı; mavi, yeşil, kırmızı sırasıyla.
+    pub fn bend(&self, pixels: &[[u8; 4]]) -> SharedPixelBuffer<Rgb8Pixel> {
+        let area = self.area();
+        let columns = (area.right - area.left) as usize;
+        let rows = pixels.len() / columns;
+        let liquid = self.style == Style::Liquid;
+        let reach = (if liquid { 1.6 } else { 9.0 } * self.scale).round().max(1.0) as usize;
+        let mut cells: Vec<[u8; 3]> = pixels.iter().map(|p| [p[2], p[1], p[0]]).collect();
+        // Üç düz ortalama üst üste binince yumuşak bir bulanıklık olur.
+        for _ in 0..3 {
+            blur(&mut cells, columns, 1, reach);
+            blur(&mut cells, columns, columns, reach);
+        }
+        let levels: [(f32, f32); 256] = std::array::from_fn(|i| level(i as f32, self.light));
+        cells.iter_mut().for_each(|c| *c = calm(*c, &levels));
+
+        let (width, height) = ((self.bar.right - self.bar.left) as usize, (self.bar.bottom - self.bar.top) as usize);
+        let (left, top) = ((self.bar.left - area.left) as f32, (self.bar.top - area.top) as f32);
+        // Barın kalınlığı boyunca her noktanın camın içinden gördüğü yer; üç renk
+        // kenarda birbirinden biraz ayrılır.
+        let thick = if self.upright { width } else { height };
+        let half = (thick as f32 / 2.0 - 4.0 * self.scale).max(1.0);
+        let seen: Vec<[f32; 3]> = (0..thick)
+            .map(|i| {
+                let off = (i as f32 + 0.5 - thick as f32 / 2.0) / half;
+                let bent = |more: f32| if liquid { off.signum() * off.abs().min(1.0).powi(5) * half * more } else { 0.0 };
+                [0.72, 0.8, 0.9].map(|more| i as f32 + bent(more))
+            })
+            .collect();
+        let at = |x: f32, y: f32, c: usize| {
+            let (x, y) = (x.clamp(0.0, (columns - 1) as f32), y.clamp(0.0, (rows - 1) as f32));
+            let (x0, y0) = (x as usize, y as usize);
+            let (x1, y1) = ((x0 + 1).min(columns - 1), (y0 + 1).min(rows - 1));
+            let (fx, fy) = (x.fract(), y.fract());
+            let cell = |x: usize, y: usize| cells[y * columns + x][c] as f32;
+            let (a, b) = (cell(x0, y0) * (1.0 - fx) + cell(x1, y0) * fx, cell(x0, y1) * (1.0 - fx) + cell(x1, y1) * fx);
+            (a * (1.0 - fy) + b * fy) as u8
+        };
+        let mut picture = SharedPixelBuffer::<Rgb8Pixel>::new(width as u32, height as u32);
+        for (i, to) in picture.make_mut_slice().iter_mut().enumerate() {
+            let (x, y) = (i % width, i / width);
+            let color = |c: usize| if self.upright { at(left + seen[x][c], top + y as f32, c) } else { at(left + x as f32, top + seen[y][c], c) };
+            *to = Rgb8Pixel { r: color(0), g: color(1), b: color(2) };
+        }
+        picture
+    }
+}
+
+/// Satır (`step` 1) ya da sütun (`step` bir satır) boyunca kayan ortalama.
+fn blur(cells: &mut [[u8; 3]], columns: usize, step: usize, reach: usize) {
+    let rows = cells.len() / columns;
+    let (lines, length, stride) = if step == 1 { (rows, columns, columns) } else { (columns, rows, 1) };
+    let whole = (2 * reach + 1) as u32;
+    let mut line = vec![[0u8; 3]; length];
+    for l in 0..lines {
+        let from = l * stride;
+        (0..length).for_each(|i| line[i] = cells[from + i * step]);
+        // Kenarda son nokta sürer.
+        let near = |i: isize| line[i.clamp(0, length as isize - 1) as usize].map(u32::from);
+        let mut sum = [0u32; 3];
+        (-(reach as isize)..=reach as isize).for_each(|i| (0..3).for_each(|c| sum[c] += near(i)[c]));
+        for i in 0..length {
+            cells[from + i * step] = sum.map(|v| (v / whole) as u8);
+            let (new, old) = (near((i + reach + 1) as isize), near(i as isize - reach as isize));
+            (0..3).for_each(|c| sum[c] = sum[c] + new[c] - old[c]);
+        }
+    }
+}
+
 /// Resim galerisi için örnek bir ekran.
 #[cfg(test)]
 pub fn sample(theme: &Theme<'_>, area: Rect, light: bool) {
@@ -291,6 +388,28 @@ mod tests {
     use crate::config::MIN_SOLID;
     use crate::palette::{Tone, contrast};
     use crate::themes::Theme;
+
+    #[test]
+    fn liquid_glass_bends_only_its_edges() {
+        let screen = Rect { left: 0, top: 0, right: 300, bottom: 200 };
+        let bar = Rect { left: 0, top: 156, right: 300, bottom: 200 };
+        let slab = |style| Slab { bar, screen, upright: false, style, light: false, scale: 1.0 };
+        let paint = |style| {
+            let slab = slab(style);
+            let rows = (slab.area().bottom - slab.area().top) as usize;
+            // Aşağı indikçe açılan bir zemin.
+            slab.bend(&(0..rows * 300).map(|i| [(i / 300 * 2) as u8; 4]).collect::<Vec<_>>())
+        };
+        let (liquid, frosted) = (paint(Style::Liquid), paint(Style::Frosted));
+        assert_eq!((liquid.width(), liquid.height()), (300, 44));
+        let at = |picture: &SharedPixelBuffer<Rgb8Pixel>, y: usize| picture.as_slice()[y * 300 + 150].g as i32;
+        assert!((at(&liquid, 22) - at(&frosted, 22)).abs() <= 3);
+        assert!(at(&frosted, 5) - at(&liquid, 5) > 5, "{} {}", at(&frosted, 5), at(&liquid, 5));
+        // Dik barda da taşma olmaz.
+        let side = Slab { bar: Rect { left: 0, top: 0, right: 64, bottom: 200 }, upright: true, ..slab(Style::Liquid) };
+        let area = side.area();
+        assert_eq!(side.bend(&vec![[9; 4]; ((area.right - area.left) * (area.bottom - area.top)) as usize]).width(), 64);
+    }
 
     const AREA: Rect = Rect { left: 100, top: 50, right: 420, bottom: 210 };
 
