@@ -26,8 +26,6 @@
 
 <img src="../../docs/img/ust-en.webp" alt="Solis 바와 다이내믹 아일랜드 패널" width="100%">
 
-<sub>그림은 곧 나올 1.2 버전의 모습입니다.</sub>
-
 </div>
 
 ## Solis를 쓰는 이유

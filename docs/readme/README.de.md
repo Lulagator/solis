@@ -26,8 +26,6 @@
 
 <img src="../../docs/img/ust-en.webp" alt="Solis-Leiste, dynamische Insel und Schnellzugriff" width="100%">
 
-<sub>Die Bilder zeigen Version 1.2, die bald erscheint.</sub>
-
 </div>
 
 ## Warum Solis

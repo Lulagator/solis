@@ -26,8 +26,6 @@
 
 <img src="../../docs/img/ust-tr.webp" alt="Solis barı, dinamik ada ve hızlı panel" width="100%">
 
-<sub>Görseller yolda olan 1.2 sürümünü gösteriyor.</sub>
-
 </div>
 
 ## Neden Solis

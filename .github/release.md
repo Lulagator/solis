@@ -2,6 +2,22 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.2.0
+
+- **A new Start screen:** pinned apps, the ones you use most and the full list, like you know it from Windows. Start typing and it searches. Right-click an app to pin it, run it as administrator, open its folder or uninstall it
+- **Bar styles:** pick a ready-made look in *Edit the bar*: liquid glass, frosted, crystal, frosted strip, reflection, fully clear or Windows 11
+- **32 themes,** seven of them in two colors
+- **The dynamic island does more:** the cover of your music spins like a record and the island takes on a dark shade of the album's color. The stopwatch and alarms show up there, and you can dismiss a ringing alarm from it. The previous and next buttons have small animations
+- **New widget logos:** the widgets have their own drawn logos instead of simple symbols
+- **Korean:** Solis now speaks 11 languages
+- **Lights instead of snow:** the New Year effect is now a string of glowing lights. Turn it on in *Behavior*
+- Drag apps out of folders, and put them right next to Start and Files
+- The quick panel has two clear tabs, and its shortcut buttons have names
+- A widget's color now also applies to the card it opens, and more widgets follow their color
+- App icons are sharp at every size and no longer look dark
+- Fixed: the microphone level slider, the clear button in notifications and the hat of the sun
+- A blurred square could show around cards on some PCs. The likely cause is fixed; please report it if you still see it
+
 ### New in 1.1.0
 
 - **Liquid glass:** the glass themes have a new look, with a bright edge and soft light on the bar, the panels, the cards and every window

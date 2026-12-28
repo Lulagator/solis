@@ -26,8 +26,6 @@
 
 <img src="docs/img/ust-en.webp" alt="Solis bar, its dynamic island panel and quick panel" width="100%">
 
-<sub>The pictures show version 1.2, which is on its way.</sub>
-
 </div>
 
 ## Why Solis

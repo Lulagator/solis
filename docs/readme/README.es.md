@@ -26,8 +26,6 @@
 
 <img src="../../docs/img/ust-en.webp" alt="Barra de Solis, isla dinámica y panel rápido" width="100%">
 
-<sub>Las imágenes muestran la versión 1.2, que está en camino.</sub>
-
 </div>
 
 ## Por qué Solis

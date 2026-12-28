@@ -26,8 +26,6 @@
 
 <img src="../../docs/img/ust-en.webp" alt="Solis 任务栏、动态岛和快速面板" width="100%">
 
-<sub>图片展示的是即将推出的 1.2 版本。</sub>
-
 </div>
 
 ## 为什么选择 Solis
