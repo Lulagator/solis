@@ -20,15 +20,46 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Für Windows herunterladen</a></h3>
 
+<p>🔄 Neue Versionen kommen direkt über die Leiste: Rechtsklick, prüfen, aktualisieren. Keine Website nötig.</p>
+
 <sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <b>Deutsch</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.pt.md">Português</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
 <img src="../../docs/img/ust-en.webp" alt="Solis-Leiste, dynamische Insel und Schnellzugriff" width="100%">
 
+<br><br>
+
+<h3><a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4">▶ Die 95-Sekunden-Tour ansehen</a></h3>
+
+<a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4"><img src="../../docs/img/video-en.webp" alt="Die 95-Sekunden-Tour ansehen" width="100%"></a>
+
 </div>
 
 ## Warum Solis
+
+### 🪟 Alt+Tab, live
+
+Das gewählte Fenster gleitet in die Mitte und wird größer, seine Nachbarn treten zurück. Du siehst Live-Bilder deiner Fenster, ein laufendes Video läuft also weiter.
+
+<img src="../../docs/img/alttab-en.webp" alt="Alt+Tab, live" width="100%">
+
+- Tippe los, um deine Fenster zu durchsuchen. Passt keines, schlägt Solis eine installierte App vor.
+- Drücke eine Zahl und spring direkt zu diesem Fenster.
+- Schließe Fenster, ohne die Ansicht zu verlassen.
+- Ein kurzer Druck bringt dich weiterhin sofort zum vorherigen Fenster.
+
+### 🔄 Updates direkt auf der Leiste
+
+Für eine neue Version musst du keine Website besuchen. Solis prüft, lädt und installiert sie dort, wo du gerade bist:
+
+1. Klicke mit rechts auf die Leiste und wähle **Aussehen und Verhalten**.
+2. Öffne **Verhalten** und drücke unten auf **Prüfen**.
+3. Gibt es eine neue Version, drücke **Aktualisieren**. Solis lädt sie, installiert sie und startet von selbst neu.
+
+<img src="../../docs/img/guncelle-en.webp" alt="Updates direkt auf der Leiste" width="100%">
+
+Deine Einstellungen bleiben, wie sie sind. Solis sucht nur dann nach einer neuen Version, wenn du den Knopf drückst, und sendet keine Daten über dich. Die Datei wird mit der Prüfsumme auf GitHub verglichen und bei Abweichung nicht installiert.
 
 ### 🏝️ Dynamische Insel
 
@@ -36,50 +67,103 @@ Deine Musik läuft auf einer kleinen, sich drehenden Schallplatte, und die Insel
 
 <img src="../../docs/img/ada-en.webp" alt="Dynamische Insel" width="100%">
 
+- Drehe das Mausrad über der Insel, um die Lautstärke des PCs zu ändern.
+- Ein Klick öffnet deinen Tag: Musik, Wetter, Kalender und Aufgaben. Mit dem Stift wählst du die Karten.
+- Ein Screenshot erscheint dort und lässt sich überallhin ziehen.
+
+### 🌞 Der Sonnenfreund
+
+Auf deiner Leiste kann eine kleine Sonne wohnen. Sie ist aus, bis du sie über **Leiste bearbeiten** hinzufügst.
+
+<img src="../../docs/img/gunes-en.webp" alt="Der Sonnenfreund" width="100%">
+
+- Sie zwinkert, hüpft, schaut sich um und folgt deiner Maus mit den Augen.
+- Läuft Musik, setzt sie die Sonnenbrille auf und tanzt.
+- Klickst du sie an, springt sie vor Freude.
+- Nachts schläft sie ein.
+
 ### 🔎 Start und Suche
 
 Angeheftete Apps, deine meistgenutzten und die ganze Liste, so wie du es von Windows kennst. Tippe einfach los: gefunden werden Apps, Dateien, Windows-Einstellungen, Rechnungen und Währungen. Mit einem Rechtsklick heftest du eine App an, startest sie als Administrator, öffnest ihren Ordner oder deinstallierst sie.
 
+Es öffnet sich mit der Win-Taste. Magst du das von Windows lieber, gibt ein Schalter die Taste zurück.
+
 <img src="../../docs/img/baslat-en.webp" alt="Start und Suche" width="100%">
-
-### 🎨 Dein Aussehen
-
-32 Designs, sieben davon zweifarbig, und fertige Leistenstile: Tropfen, Dunst, Quarz, Nebel, See, Luft und Klassisch. Jedes Widget kann seine eigene Farbe haben. Unten, oben, links oder rechts, auf jedem Bildschirm.
-
-<img src="../../docs/img/stiller-en.webp" alt="Dein Aussehen" width="100%">
-
-<img src="../../docs/img/temalar-en.webp" alt="Dein Aussehen" width="100%">
-
-### 🗂️ Kleine Apps über der Leiste
-
-Agenda, Notizen, Rechner, E-Mail, Benachrichtigungen und Fensterlayouts öffnen sich in einer Karte direkt über der Leiste. Kein neues Fenster, kein Konto.
-
-<img src="../../docs/img/kartlar-en.webp" alt="Kleine Apps über der Leiste" width="100%">
 
 ### 📋 Zwischenablageverlauf
 
 Text, Bilder und Dateien mit Win+V, daneben Emojis und Symbole. Nur im Arbeitsspeicher; Angeheftetes wird verschlüsselt gespeichert.
 
+Dazu kommen eine Suche für Emojis und GIFs, eine Seite mit Kaomoji und Symbolen sowie deine Favoriten. Text, der wie ein Passwort aussieht, wird nie auf die Festplatte geschrieben.
+
 <img src="../../docs/img/pano-en.webp" alt="Zwischenablageverlauf" width="100%">
+
+### 🧩 Deine Anordnung
+
+Über 100 Widgets: Uhr, Wetter, Kalender, Aufgaben, System, Märkte, Nachrichten, Notizen und mehr. Auf die Leiste ziehen, zum Entfernen herunterziehen.
+
+<img src="../../docs/img/widget-en.webp" alt="Deine Anordnung" width="100%">
+
+Halte ein Widget gedrückt und zieh es, ganz ohne Bearbeitungsansicht. Gib jedem seine eigene Farbe oder sammle mehrere in einem Ordner.
+
+### 🗂️ Kleine Apps über der Leiste
+
+Agenda, Notizen, Rechner, E-Mail, Benachrichtigungen und Fensterlayouts öffnen sich in einer Karte direkt über der Leiste. Kein neues Fenster, kein Konto.
+
+Notizen haben Farben und speichern sich selbst. Die Agenda versteht Eingaben wie „morgen 15:00 Zahnarzt“. Mails kannst du lesen, beantworten und schreiben, direkt verbunden mit deinem eigenen Anbieter.
+
+<img src="../../docs/img/kartlar-en.webp" alt="Kleine Apps über der Leiste" width="100%">
+
+### 🎛️ Schnellzugriff
+
+Ton, Netzwerk, Bluetooth, Helligkeit, Energiemodus und App-Lautstärken.
+
+Der Energiesparmodus ist einen Klick entfernt, und eine zweite Seite enthält die Tastenkürzel deiner Wahl. Das Mausrad über dem Panel-Knopf ändert die Lautstärke.
+
+**🍃 Ruhemodus.** Ein Schalter hält alle Verzierungen still. Im Energiesparmodus macht Solis das von selbst.
+
+<img src="../../docs/img/hizli-en.webp" alt="Schnellzugriff" width="100%">
+
+### 📊 KI-Limits
+
+Sieh direkt in der Leiste, wie viel deiner Limits in Claude Code, Codex und Antigravity verbraucht ist und wann sie zurückgesetzt werden.
+
+Die Zahlen kommen von den Programmen, die schon auf deinem PC sind. Solis verlangt keinen Schlüssel und liest deine Anmeldung nie.
+
+<img src="../../docs/img/limit-en.webp" alt="KI-Limits" width="100%">
+
+### 🎨 Dein Aussehen
+
+32 Designs, sieben davon zweifarbig, und fertige Leistenstile: Tropfen, Dunst, Quarz, Nebel, See, Luft und Klassisch. Jedes Widget kann seine eigene Farbe haben. Unten, oben, links oder rechts, auf jedem Bildschirm.
+
+Mit dem eigenen Aussehen von Solis sind das acht, und ein Klick wechselt zwischen ihnen.
+
+<img src="../../docs/img/stiller-en.webp" alt="Dein Aussehen" width="100%">
+
+<img src="../../docs/img/temalar-en.webp" alt="Dein Aussehen" width="100%">
+
+### 🗔 Fensterlayouts und Profile
+
+Speichere die Apps für Lernen, Spiele oder Arbeit samt ihrem Platz auf dem Bildschirm. Ein Klick öffnet alle und stellt jede an ihren Ort. Profile machen dasselbe mit der Leiste: eigene Widgets für jeden Teil deines Tages.
+
+<img src="../../docs/img/duzen-en.webp" alt="Fensterlayouts und Profile" width="100%">
+
+### 🎄 Neujahrslichter
+
+Eine Kette kleiner Lichter leuchtet nacheinander an der Leiste auf. Standardmäßig ist sie aus; der Schalter heißt **Neujahrseffekt** unter **Verhalten**.
+
+<img src="../../docs/img/isik-en.webp" alt="Neujahrslichter" width="100%">
 
 ### Und noch mehr
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>🧩 Deine Anordnung</b><br>Über 100 Widgets: Uhr, Wetter, Kalender, Aufgaben, System, Märkte, Nachrichten, Notizen und mehr. Auf die Leiste ziehen, zum Entfernen herunterziehen.</td>
 <td width="50%" valign="top"><b>📌 Deine Apps, deine Ordnung</b><br>Ziehe Apps in Ordner und wieder heraus oder lege sie direkt neben Start und Dateien. Dreh das Mausrad über einer App, um nur ihre Lautstärke zu ändern.</td>
+<td width="50%" valign="top"><b>🖥️ Für mehrere Bildschirme</b><br>Eine Leiste auf jedem Bildschirm. Auf Wunsch blendet sich jede nur aus, wenn ein Fenster ihren eigenen Bildschirm füllt, und kommt zurück, sobald die Maus den Rand berührt.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎛️ Schnellzugriff</b><br>Ton, Netzwerk, Bluetooth, Helligkeit, Energiemodus und App-Lautstärken.</td>
-<td width="50%" valign="top"><b>🪟 Fensterwerkzeuge</b><br>Live-Vorschau, gespeicherte Layouts, Fensterwechsler und eigene Leisten für Arbeit, Spiele oder Schule.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>🎄 Ein bisschen Spaß</b><br>Häng Lichterketten an die Leiste oder hol dir die lächelnde Sonne, die zu deiner Musik tanzt. Beides ist aus, bis du es möchtest.</td>
+<td width="50%" valign="top"><b>🧰 Praktische Werkzeuge</b><br>Kopiere Text von jeder Stelle des Bildschirms, nimm Farben auf, lege Dateien ab, sieh den Akku deiner Kopfhörer und wie lange du jede App benutzt hast. Alles bleibt auf deinem PC.</td>
 <td width="50%" valign="top"><b>🌍 11 Sprachen</b><br>Die App folgt der Windows-Sprache, oder du wählst selbst.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📊 KI-Limits</b><br>Sieh direkt in der Leiste, wie viel deiner Limits in Claude Code, Codex und Antigravity verbraucht ist und wann sie zurückgesetzt werden.</td>
-<td width="50%" valign="top"><b>🍃 Ruhemodus</b><br>Ein Schalter hält alle Verzierungen still. Im Energiesparmodus macht Solis das von selbst.</td>
 </tr>
 </table>
 

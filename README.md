@@ -20,15 +20,46 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Download for Windows</a></h3>
 
+<p>🔄 New versions arrive through the bar: right-click, check, update. No website needed.</p>
+
 <sub><b>English</b> · <a href="docs/readme/README.tr.md">Türkçe</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.pt.md">Português</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.fa.md">فارسی</a> · <a href="docs/readme/README.zh.md">中文</a> · <a href="docs/readme/README.ko.md">한국어</a></sub>
 
 <br><br>
 
 <img src="docs/img/ust-en.webp" alt="Solis bar, its dynamic island panel and quick panel" width="100%">
 
+<br><br>
+
+<h3><a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4">▶ Watch the 95-second tour</a></h3>
+
+<a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4"><img src="docs/img/video-en.webp" alt="Watch the 95-second tour" width="100%"></a>
+
 </div>
 
 ## Why Solis
+
+### 🪟 Alt+Tab, live
+
+The window you pick glides to the middle and grows, its neighbors step back. These are live pictures of your windows, so a playing video keeps playing.
+
+<img src="docs/img/alttab-en.webp" alt="Alt+Tab, live" width="100%">
+
+- Start typing to search your windows. If none matches, Solis suggests an installed app.
+- Press a number to jump straight to that window.
+- Close windows without leaving the screen.
+- A quick tap still takes you to the previous window at once.
+
+### 🔄 Updates, right from the bar
+
+You never have to visit a website for a new version. Solis checks, downloads and installs it where you are:
+
+1. Right-click the bar and choose **Look & behavior**.
+2. Open **Behavior** and press **Check** at the bottom.
+3. If there is a new version, press **Update**. Solis downloads it, installs it and restarts by itself.
+
+<img src="docs/img/guncelle-en.webp" alt="Updates, right from the bar" width="100%">
+
+Your settings stay as they are. Solis looks for a new version only when you press the button and sends no information about you. The downloaded file is compared with the checksum on GitHub and is not installed if they differ.
 
 ### 🏝️ Dynamic island
 
@@ -36,50 +67,103 @@ Your music plays on a little spinning record and the island takes on a dark shad
 
 <img src="docs/img/ada-en.webp" alt="Dynamic island" width="100%">
 
+- Turn the wheel over the island to change the volume of your PC.
+- Click it to open a panel with your day: music, weather, calendar and to-dos. Use the pencil to choose the cards.
+- A screenshot you take appears there, ready to be dragged anywhere.
+
+### 🌞 The sunny friend
+
+A small sun can live on your bar. It is off until you add it from **Edit the bar**.
+
+<img src="docs/img/gunes-en.webp" alt="The sunny friend" width="100%">
+
+- It winks, hops and looks around, and follows your mouse with its eyes.
+- When music plays it puts on sunglasses and dances.
+- Click it and it jumps for joy.
+- At night it falls asleep.
+
 ### 🔎 Start and search
 
 Pinned apps, the ones you use most and the full list, the way you know it from Windows. Start typing and it finds apps, files, Windows settings, sums and currencies. Right-click an app to pin it, run it as administrator, open its folder or uninstall it.
 
+It opens with the Win key. If you like the Windows one better, a single switch gives the key back.
+
 <img src="docs/img/baslat-en.webp" alt="Start and search" width="100%">
-
-### 🎨 Your look
-
-32 themes, seven of them in two colors, and ready-made bar styles: Droplet, Mist, Quartz, Fog, Lake, Air and Classic. Every widget can have its own color. Bottom, top, left or right, on every screen.
-
-<img src="docs/img/stiller-en.webp" alt="Your look" width="100%">
-
-<img src="docs/img/temalar-en.webp" alt="Your look" width="100%">
-
-### 🗂️ Little apps above the bar
-
-Agenda, notes, calculator, mail, notifications and window layouts open in a card right above the bar. No new window, no account.
-
-<img src="docs/img/kartlar-en.webp" alt="Little apps above the bar" width="100%">
 
 ### 📋 Clipboard history
 
 Text, images and files with Win+V, next to emoji and symbols. Kept in memory only; pinned items are stored encrypted.
 
+There is a search for emoji and GIFs, a page of kaomoji and symbols, and your favorites stay at hand. Text that looks like a password is never saved to disk.
+
 <img src="docs/img/pano-en.webp" alt="Clipboard history" width="100%">
+
+### 🧩 A bar you arrange
+
+Over 100 widgets: clock, weather, calendar, tasks, system, markets, news, notes and more. Drag them onto the bar, drag them off to remove.
+
+<img src="docs/img/widget-en.webp" alt="A bar you arrange" width="100%">
+
+Hold a widget and drag it, no edit screen needed. Give each one its own color, or group several in a folder.
+
+### 🗂️ Little apps above the bar
+
+Agenda, notes, calculator, mail, notifications and window layouts open in a card right above the bar. No new window, no account.
+
+Notes have colors and save themselves. The agenda understands "tomorrow 15:00 dentist". Mail lets you read, reply and write, and connects straight to your own provider.
+
+<img src="docs/img/kartlar-en.webp" alt="Little apps above the bar" width="100%">
+
+### 🎛️ Quick panel
+
+Sound, network, Bluetooth, brightness, power mode and app volumes.
+
+The energy saver is one click away, and a second page holds the shortcut keys you pick. Turn the wheel over the panel button to change the volume.
+
+**🍃 Calm mode.** One switch keeps every decoration still. Solis does the same on its own while energy saver is on.
+
+<img src="docs/img/hizli-en.webp" alt="Quick panel" width="100%">
+
+### 📊 AI limits
+
+See how much of your Claude Code, Codex and Antigravity limits is used and when they reset, right on the bar.
+
+The numbers come from the programs already on your PC. Solis asks for no key and never reads your sign-in.
+
+<img src="docs/img/limit-en.webp" alt="AI limits" width="100%">
+
+### 🎨 Your look
+
+32 themes, seven of them in two colors, and ready-made bar styles: Droplet, Mist, Quartz, Fog, Lake, Air and Classic. Every widget can have its own color. Bottom, top, left or right, on every screen.
+
+Together with Solis's own look that makes eight, and you change between them with one click.
+
+<img src="docs/img/stiller-en.webp" alt="Your look" width="100%">
+
+<img src="docs/img/temalar-en.webp" alt="Your look" width="100%">
+
+### 🗔 Window layouts and profiles
+
+Save the apps you use for study, games or work together with their places on the screen. One click opens them all and puts each one where it belongs. Profiles do the same for the bar: a different set of widgets for each part of your day.
+
+<img src="docs/img/duzen-en.webp" alt="Window layouts and profiles" width="100%">
+
+### 🎄 New Year lights
+
+A string of small lights glows along the bar, one after another. It is off by default; the switch is **New Year effect** in **Behavior**.
+
+<img src="docs/img/isik-en.webp" alt="New Year lights" width="100%">
 
 ### And more
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>🧩 A bar you arrange</b><br>Over 100 widgets: clock, weather, calendar, tasks, system, markets, news, notes and more. Drag them onto the bar, drag them off to remove.</td>
 <td width="50%" valign="top"><b>📌 Your apps, your order</b><br>Drag apps into folders and back out, or put them right next to Start and Files. Turn the wheel over an app to change only its volume.</td>
+<td width="50%" valign="top"><b>🖥️ Made for several screens</b><br>A bar on every screen. If you like, each one hides only when a window fills its own screen, and returns when the mouse touches the edge.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎛️ Quick panel</b><br>Sound, network, Bluetooth, brightness, power mode and app volumes.</td>
-<td width="50%" valign="top"><b>🪟 Window tools</b><br>Live previews, saved layouts, a window switcher and a separate bar for work, games or school.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>🎄 A little fun</b><br>Put Christmas lights on the bar, or the smiling sun that dances to your music. Both are off until you want them.</td>
+<td width="50%" valign="top"><b>🧰 Handy tools</b><br>Copy text from any spot on the screen, pick a color, keep files on a shelf, and see the battery of your headphones and how long you used each app. All of it stays on your PC.</td>
 <td width="50%" valign="top"><b>🌍 11 languages</b><br>The app follows your Windows language, or pick one yourself.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📊 AI limits</b><br>See how much of your Claude Code, Codex and Antigravity limits is used and when they reset, right on the bar.</td>
-<td width="50%" valign="top"><b>🍃 Calm mode</b><br>One switch keeps every decoration still. Solis does the same on its own while energy saver is on.</td>
 </tr>
 </table>
 

@@ -20,15 +20,46 @@
 
 <h3><a href="https://github.com/canraenn9/solis/releases/latest">⬇ Baixar para Windows</a></h3>
 
+<p>🔄 As novas versões chegam pela própria barra: clique direito, verificar, atualizar. Sem visitar nenhum site.</p>
+
 <sub><a href="../../README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Português</b> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.fa.md">فارسی</a> · <a href="README.zh.md">中文</a> · <a href="README.ko.md">한국어</a></sub>
 
 <br><br>
 
 <img src="../../docs/img/ust-en.webp" alt="Barra do Solis, ilha dinâmica e painel rápido" width="100%">
 
+<br><br>
+
+<h3><a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4">▶ Ver o tour de 95 segundos</a></h3>
+
+<a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4"><img src="../../docs/img/video-en.webp" alt="Ver o tour de 95 segundos" width="100%"></a>
+
 </div>
 
 ## Por que Solis
+
+### 🪟 Alt+Tab ao vivo
+
+A janela escolhida desliza para o centro e cresce, e as vizinhas recuam. São imagens ao vivo das suas janelas, então um vídeo em reprodução continua rodando.
+
+<img src="../../docs/img/alttab-en.webp" alt="Alt+Tab ao vivo" width="100%">
+
+- Digite para buscar entre as janelas. Se nenhuma combinar, o Solis sugere um aplicativo instalado.
+- Pressione um número para ir direto àquela janela.
+- Feche janelas sem sair desta tela.
+- Um toque rápido continua levando na hora à janela anterior.
+
+### 🔄 Atualizações direto na barra
+
+Você não precisa visitar nenhum site para ter a versão nova. O Solis procura, baixa e instala ali mesmo:
+
+1. Clique com o botão direito na barra e escolha **Aparência e comportamento**.
+2. Abra **Comportamento** e pressione **Verificar**, lá embaixo.
+3. Se houver uma versão nova, pressione **Atualizar**. O Solis baixa, instala e reinicia sozinho.
+
+<img src="../../docs/img/guncelle-en.webp" alt="Atualizações direto na barra" width="100%">
+
+Seus ajustes ficam como estão. O Solis só procura uma versão nova quando você pressiona o botão e não envia nenhuma informação sobre você. O arquivo é comparado com a soma de verificação do GitHub e não é instalado se for diferente.
 
 ### 🏝️ Ilha dinâmica
 
@@ -36,50 +67,103 @@ A sua música toca num pequeno disco que gira e a ilha ganha um tom escuro da co
 
 <img src="../../docs/img/ada-en.webp" alt="Ilha dinâmica" width="100%">
 
+- Gire a roda do mouse sobre a ilha para mudar o volume do PC.
+- Clique e o seu dia se abre: música, tempo, calendário e tarefas. O lápis permite escolher os cartões.
+- As capturas de tela aparecem ali, prontas para arrastar para qualquer lugar.
+
+### 🌞 O amigo sol
+
+Um pequeno sol pode morar na sua barra. Ele fica desligado até você adicioná-lo em **Editar a barra**.
+
+<img src="../../docs/img/gunes-en.webp" alt="O amigo sol" width="100%">
+
+- Ele pisca, pula, olha em volta e segue o mouse com os olhos.
+- Quando toca música, põe os óculos escuros e dança.
+- Clique nele e ele pula de alegria.
+- À noite, ele dorme.
+
 ### 🔎 Iniciar e pesquisa
 
 Aplicações fixadas, as mais usadas e a lista completa, como já conhece do Windows. Comece a escrever e encontra aplicações, ficheiros, definições do Windows, contas e moedas. Clique com o botão direito numa aplicação para a fixar, abrir como administrador, ver a pasta ou desinstalar.
 
+Abre com a tecla Win. Se preferir o do Windows, um único botão devolve a tecla.
+
 <img src="../../docs/img/baslat-en.webp" alt="Iniciar e pesquisa" width="100%">
-
-### 🎨 Seu visual
-
-32 temas, sete deles em duas cores, e estilos de barra já prontos: Gota, Vapor, Quartzo, Névoa, Lago, Ar e Clássico. Cada widget pode ter a sua cor. Em baixo, em cima, à esquerda ou à direita, em todos os ecrãs.
-
-<img src="../../docs/img/stiller-en.webp" alt="Seu visual" width="100%">
-
-<img src="../../docs/img/temalar-en.webp" alt="Seu visual" width="100%">
-
-### 🗂️ Pequenas aplicações sobre a barra
-
-Agenda, notas, calculadora, correio, notificações e disposições de janelas abrem num cartão logo acima da barra. Sem janela nova, sem conta.
-
-<img src="../../docs/img/kartlar-en.webp" alt="Pequenas aplicações sobre a barra" width="100%">
 
 ### 📋 Histórico da área de transferência
 
 Textos, imagens e arquivos com Win+V, ao lado de emojis e símbolos. Só na memória; os itens fixados são guardados com criptografia.
 
+Há também busca de emojis e GIFs, uma página de kaomojis e símbolos, e seus favoritos sempre à mão. Texto que parece senha nunca é gravado no disco.
+
 <img src="../../docs/img/pano-en.webp" alt="Histórico da área de transferência" width="100%">
+
+### 🧩 Você organiza
+
+Mais de 100 widgets: relógio, tempo, calendário, tarefas, sistema, mercados, notícias, notas e mais. Arraste para a barra ou para fora para remover.
+
+<img src="../../docs/img/widget-en.webp" alt="Você organiza" width="100%">
+
+Segure um widget e arraste, sem tela de edição. Dê a cada um a sua cor ou reúna vários em uma pasta.
+
+### 🗂️ Pequenas aplicações sobre a barra
+
+Agenda, notas, calculadora, correio, notificações e disposições de janelas abrem num cartão logo acima da barra. Sem janela nova, sem conta.
+
+As notas têm cores e se salvam sozinhas. A agenda entende "amanhã 15:00 dentista". No e-mail você lê, responde e escreve, conectado direto ao seu provedor.
+
+<img src="../../docs/img/kartlar-en.webp" alt="Pequenas aplicações sobre a barra" width="100%">
+
+### 🎛️ Painel rápido
+
+Som, rede, Bluetooth, brilho, modo de energia e volume por aplicativo.
+
+A economia de energia está a um clique, e uma segunda página guarda os atalhos que você escolher. Gire a roda sobre o botão do painel para mudar o volume.
+
+**🍃 Modo leve.** Um botão deixa todos os enfeites parados. Com a economia de energia ligada, o Solis faz isso sozinho.
+
+<img src="../../docs/img/hizli-en.webp" alt="Painel rápido" width="100%">
+
+### 📊 Limites de IA
+
+Veja na barra quanto dos seus limites do Claude Code, Codex e Antigravity já foi usado e quando reiniciam.
+
+Os números vêm dos programas que já estão no seu PC. O Solis não pede chave e nunca lê o seu login.
+
+<img src="../../docs/img/limit-en.webp" alt="Limites de IA" width="100%">
+
+### 🎨 Seu visual
+
+32 temas, sete deles em duas cores, e estilos de barra já prontos: Gota, Vapor, Quartzo, Névoa, Lago, Ar e Clássico. Cada widget pode ter a sua cor. Em baixo, em cima, à esquerda ou à direita, em todos os ecrãs.
+
+Com a aparência própria do Solis são oito, e você troca com um clique.
+
+<img src="../../docs/img/stiller-en.webp" alt="Seu visual" width="100%">
+
+<img src="../../docs/img/temalar-en.webp" alt="Seu visual" width="100%">
+
+### 🗔 Layouts de janelas e perfis
+
+Salve os aplicativos que você usa para estudar, jogar ou trabalhar com o lugar de cada um na tela. Um clique abre todos e põe cada um no lugar. Os perfis fazem o mesmo com a barra: widgets diferentes para cada parte do dia.
+
+<img src="../../docs/img/duzen-en.webp" alt="Layouts de janelas e perfis" width="100%">
+
+### 🎄 Luzes de Ano Novo
+
+Um cordão de luzinhas brilha ao longo da barra, uma após a outra. Vem desligado; a opção é **Efeito de Ano Novo**, em **Comportamento**.
+
+<img src="../../docs/img/isik-en.webp" alt="Luzes de Ano Novo" width="100%">
 
 ### E ainda mais
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>🧩 Você organiza</b><br>Mais de 100 widgets: relógio, tempo, calendário, tarefas, sistema, mercados, notícias, notas e mais. Arraste para a barra ou para fora para remover.</td>
 <td width="50%" valign="top"><b>📌 As suas aplicações, a sua ordem</b><br>Arraste aplicações para pastas e volte a tirá-las, ou ponha-as mesmo ao lado de Iniciar e Ficheiros. Rode a roda do rato sobre uma aplicação para mudar só o volume dela.</td>
+<td width="50%" valign="top"><b>🖥️ Feito para várias telas</b><br>Uma barra em cada tela. Se quiser, cada uma só se esconde quando uma janela ocupa a própria tela e volta quando o mouse toca a borda.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>🎛️ Painel rápido</b><br>Som, rede, Bluetooth, brilho, modo de energia e volume por aplicativo.</td>
-<td width="50%" valign="top"><b>🪟 Ferramentas de janelas</b><br>Prévias ao vivo, layouts salvos, alternador de janelas e uma barra para trabalho, jogos ou estudos.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>🎄 Um pouco de diversão</b><br>Ponha luzes de Natal na barra, ou o sol sorridente que dança ao som da sua música. Ambos ficam desligados até os querer.</td>
+<td width="50%" valign="top"><b>🧰 Ferramentas úteis</b><br>Copie texto de qualquer ponto da tela, capture uma cor, deixe arquivos em uma prateleira, veja a bateria do fone e quanto tempo usou cada aplicativo. Tudo fica no seu PC.</td>
 <td width="50%" valign="top"><b>🌍 11 idiomas</b><br>O aplicativo segue o idioma do Windows, ou você escolhe.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>📊 Limites de IA</b><br>Veja na barra quanto dos seus limites do Claude Code, Codex e Antigravity já foi usado e quando reiniciam.</td>
-<td width="50%" valign="top"><b>🍃 Modo leve</b><br>Um botão deixa todos os enfeites parados. Com a economia de energia ligada, o Solis faz isso sozinho.</td>
 </tr>
 </table>
 
