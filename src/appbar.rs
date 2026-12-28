@@ -602,7 +602,7 @@ fn power_state(wparam: WPARAM, lparam: LPARAM, which: &GUID) -> Option<u32> {
     }
     // Windows'un verdiği yapı mesaj boyunca geçerli.
     let setting = unsafe { &*(lparam.0 as *const POWERBROADCAST_SETTING) };
-    (setting.PowerSetting == *which).then(|| setting.Data[0].into())
+    (setting.PowerSetting == *which && setting.DataLength > 0).then(|| setting.Data[0].into())
 }
 
 fn to_win(r: Rect) -> RECT {

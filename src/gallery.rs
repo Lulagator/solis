@@ -331,7 +331,7 @@ fn state(card: Card) -> CardState {
             state.lines = rows(vec![
                 line("", "Claude Code", "5 saatlik limit · 2 sa 10 dk sonra sıfırlanır", "%42", 0.42),
                 Line { warn: true, ..line("", "Claude Code", "Haftalık limit · 3 gün sonra sıfırlanır", "%93", 0.93) },
-                line("", "Codex", "Giriş yapılmamış, yapmak için tıkla", "", -1.0),
+                line("", "Codex", "Giriş yapılmamış, yapmak için tıkla", "›", -1.0),
                 line("", "Antigravity", "5 saatlik limit · 1 sa 14 dk sonra sıfırlanır", "%8", 0.08),
                 line("", "Antigravity", "Haftalık limit · 6 gün sonra sıfırlanır", "%31", 0.31),
             ]);

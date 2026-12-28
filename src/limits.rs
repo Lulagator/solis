@@ -3,6 +3,7 @@
 //! Solis onların anahtarlarını okumaz, ayarlarına dokunmaz; sormak limitten yemez.
 
 use std::io::{BufRead, BufReader, Read, Write};
+use std::os::windows::io::AsRawHandle;
 use std::os::windows::process::CommandExt;
 use std::path::{Path, PathBuf};
 use std::process::{Child, Command, Stdio};
@@ -10,7 +11,10 @@ use std::sync::mpsc;
 use std::time::{Duration, SystemTime};
 
 use serde_json::{Value, json};
+use windows::Win32::Foundation::HANDLE;
+use windows::Win32::System::JobObjects::*;
 use windows::Win32::System::Threading::{CREATE_NEW_CONSOLE, CREATE_NO_WINDOW};
+use windows::core::{Owned, PCWSTR};
 
 use crate::games::minute;
 use crate::lang::tr;
@@ -84,17 +88,18 @@ impl Tool {
                 let args = ["-p", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose", "--setting-sources", "", "--strict-mcp-config", "--no-session-persistence"];
                 let question = json!({"type": "control_request", "request_id": "1", "request": {"subtype": "get_usage", "skip_behaviors": true}});
                 let answer = talk(exe, &args, &[question], |line| line["type"] == "control_response")?;
-                claude(&answer).ok_or(Problem::SignedOut)
+                let signed_in = answer["response"]["response"]["subscription_type"].is_string();
+                claude(&answer).ok_or(if signed_in { Problem::Silent } else { Problem::SignedOut })
             }
             Self::Codex => {
                 let hello = json!({"id": 1, "method": "initialize", "params": {"clientInfo": {"name": "solis", "version": env!("CARGO_PKG_VERSION")}}});
                 let questions = [hello, json!({"method": "initialized"}), json!({"id": 2, "method": "account/rateLimits/read"})];
                 let answer = talk(exe, &["app-server"], &questions, |line| line["id"] == 2)?;
-                codex(&answer).ok_or(Problem::SignedOut)
+                codex(&answer).ok_or_else(|| reason(&answer["error"]["message"]))
             }
             Self::Antigravity => {
                 let answer = talk(exe, &["usage", "--json"], &[], |line| line["status"].is_string())?;
-                antigravity(&answer).ok_or(Problem::SignedOut)
+                antigravity(&answer).ok_or_else(|| reason(&answer))
             }
         }
     }
@@ -174,11 +179,31 @@ fn newest(dir: &Path, name: &str) -> Option<PathBuf> {
     std::fs::read_dir(dir).ok()?.flatten().map(|entry| entry.path().join(name)).filter(|exe| exe.is_file()).max_by_key(made)
 }
 
-/// Cevap gelince ya da vazgeçilince program açık kalmaz.
-struct Running(Child);
+/// Cevap gelince ya da vazgeçilince program ve onun açtıkları açık kalmaz.
+struct Running(Child, Option<Owned<HANDLE>>);
+
+impl Running {
+    fn new(child: Child) -> Self {
+        let job = fenced(&child).inspect_err(|e| crate::log(&format!("alt programlar izlenemiyor: {e}"))).ok();
+        Self(child, job)
+    }
+}
+
+/// Kapanınca içindeki her programı kapatan bir iş nesnesi.
+fn fenced(child: &Child) -> windows::core::Result<Owned<HANDLE>> {
+    unsafe {
+        let job = Owned::new(CreateJobObjectW(None, PCWSTR::null())?);
+        let mut limits = JOBOBJECT_EXTENDED_LIMIT_INFORMATION::default();
+        limits.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+        SetInformationJobObject(*job, JobObjectExtendedLimitInformation, (&raw const limits).cast(), size_of_val(&limits) as u32)?;
+        AssignProcessToJobObject(*job, HANDLE(child.as_raw_handle()))?;
+        Ok(job)
+    }
+}
 
 impl Drop for Running {
     fn drop(&mut self) {
+        self.1.take();
         let _ = self.0.kill();
         let _ = self.0.wait();
     }
@@ -189,10 +214,10 @@ fn talk(exe: &Path, args: &[&str], questions: &[Value], wanted: impl Fn(&Value) 
     let mut command = Command::new(exe);
     command.args(args).current_dir(std::env::temp_dir()).stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::null()).creation_flags(CREATE_NO_WINDOW.0);
     let failed = |e: std::io::Error| {
-        crate::log(&format!("limit sorulamadı ({}): {e}", exe.display()));
+        crate::log(&format!("limit sorulamadı ({}): {e}", exe.file_name().unwrap_or_default().display()));
         Problem::Silent
     };
-    let mut running = Running(command.spawn().map_err(failed)?);
+    let mut running = Running::new(command.spawn().map_err(failed)?);
     // Girişi kapanan program cevap vermeden çıkabiliyor; soru varken açık tutulur.
     let mut input = running.0.stdin.take().filter(|_| !questions.is_empty());
     if let Some(input) = &mut input {
@@ -209,10 +234,16 @@ fn talk(exe: &Path, args: &[&str], questions: &[Value], wanted: impl Fn(&Value) 
     receive.recv_timeout(PATIENCE).ok().flatten().ok_or(Problem::Silent)
 }
 
+/// Girişi olmayan da hata döner, internete çıkamayan da.
+fn reason(error: &Value) -> Problem {
+    let text = error.to_string().to_lowercase();
+    if ["auth", "sign in", "log in", "login"].iter().any(|word| text.contains(word)) { Problem::SignedOut } else { Problem::Silent }
+}
+
 fn claude(answer: &Value) -> Option<Vec<Limit>> {
     let limits = &answer["response"]["response"]["rate_limits"];
     let read = |key: &str, span| {
-        let used = limits[key]["utilization"].as_f64()? as f32 / 100.0;
+        let used = limits[key]["utilization"].as_f64()?.clamp(0.0, 100.0) as f32 / 100.0;
         Some(Limit { span, used, resets: minute(&limits[key]["resets_at"]) })
     };
     some([read("five_hour", Span::Hours(5)), read("seven_day", Span::Week)])
@@ -222,7 +253,7 @@ fn codex(answer: &Value) -> Option<Vec<Limit>> {
     let limits = &answer["result"]["rateLimits"];
     some(["primary", "secondary"].map(|key| {
         let window = &limits[key];
-        let used = window["usedPercent"].as_f64()? as f32 / 100.0;
+        let used = window["usedPercent"].as_f64()?.clamp(0.0, 100.0) as f32 / 100.0;
         Some(Limit { span: Span::of_minutes(window["windowDurationMins"].as_i64()?), used, resets: window["resetsAt"].as_i64().map(|s| s / 60) })
     }))
 }
@@ -271,6 +302,8 @@ mod tests {
         assert_eq!((all[0].span, all[0].percent(), all[0].resets), (Span::Hours(5), 12, Some(100)));
         assert_eq!((all[1].span, all[1].resets), (Span::Week, None));
         assert_eq!(codex(&json!({"id": 2, "error": {}})), None);
+        assert_eq!(reason(&json!("codex account authentication required to read rate limits")), Problem::SignedOut);
+        assert_eq!(reason(&json!("error sending request")), Problem::Silent);
         assert_eq!(Span::of_minutes(43_200), Span::Days(30));
 
         let bucket = |window, left| json!({"window": window, "remaining_fraction": left, "reset_time": "1970-01-01T05:00:00Z"});

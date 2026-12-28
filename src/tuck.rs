@@ -9,8 +9,8 @@ use std::cell::{Cell, RefCell};
 use std::time::{Duration, Instant};
 
 use slint::{Timer, TimerMode};
-use windows::Win32::Foundation::{COLORREF, HINSTANCE, HWND, LPARAM, LRESULT, POINT, WPARAM};
-use windows::Win32::Graphics::Gdi::{HMONITOR, MONITOR_DEFAULTTONEAREST, MONITOR_DEFAULTTONULL, MonitorFromPoint, MonitorFromWindow};
+use windows::Win32::Foundation::{COLORREF, HINSTANCE, HWND, LPARAM, LRESULT, POINT, RECT, WPARAM};
+use windows::Win32::Graphics::Gdi::{HMONITOR, MONITOR_DEFAULTTONEAREST, MONITOR_DEFAULTTONULL, MonitorFromPoint, MonitorFromRect, MonitorFromWindow};
 use windows::Win32::System::LibraryLoader::GetModuleHandleW;
 use windows::Win32::UI::Accessibility::{HWINEVENTHOOK, SetWinEventHook, UnhookWinEvent};
 use windows::Win32::UI::WindowsAndMessaging::*;
@@ -257,21 +257,22 @@ fn screen_of(bar: &AppBar) -> HMONITOR {
     unsafe { MonitorFromPoint(POINT { x: (left + right) / 2, y: (top + bottom) / 2 }, MONITOR_DEFAULTTONEAREST) }
 }
 
-/// Barın çekildiği yönde başka bir ekran var mı?
+/// Barın çekildiği yönde, bir ucunda bile olsa, başka bir ekran var mı?
 fn has_neighbour(bar: &AppBar) -> bool {
-    let (x, y) = beyond(bar.rect(), bar.config().edge);
-    !unsafe { MonitorFromPoint(POINT { x, y }, MONITOR_DEFAULTTONULL) }.is_invalid()
+    let Rect { left, top, right, bottom } = beyond(bar.rect(), bar.config().edge);
+    !unsafe { MonitorFromRect(&RECT { left, top, right, bottom }, MONITOR_DEFAULTTONULL) }.is_invalid()
 }
 
-/// Barın ortası hizasında, durduğu kenarın hemen dışındaki nokta.
-fn beyond(Rect { left, top, right, bottom }: Rect, edge: Edge) -> (i32, i32) {
-    let (x, y) = ((left + right) / 2, (top + bottom) / 2);
-    match edge {
-        Edge::Top => (x, top - 1),
-        Edge::Bottom => (x, bottom),
-        Edge::Left => (left - 1, y),
-        Edge::Right => (right, y),
-    }
+/// Barın kayarken geçeceği, durduğu kenarın hemen dışındaki alan.
+fn beyond(Rect { left, top, right, bottom }: Rect, edge: Edge) -> Rect {
+    let (width, height) = (right - left, bottom - top);
+    let (x, y) = match edge {
+        Edge::Top => (0, -height),
+        Edge::Bottom => (0, height),
+        Edge::Left => (-width, 0),
+        Edge::Right => (width, 0),
+    };
+    Rect { left: left + x, top: top + y, right: right + x, bottom: bottom + y }
 }
 
 unsafe extern "system" fn on_resized(_: HWINEVENTHOOK, _: u32, hwnd: HWND, object: i32, _: i32, _: u32, _: u32) {
@@ -279,9 +280,9 @@ unsafe extern "system" fn on_resized(_: HWINEVENTHOOK, _: u32, hwnd: HWND, objec
         return;
     }
     with_app(|app| {
-        let changed = app.tuck.hook.borrow().as_ref().is_some_and(|h| {
+        let changed = app.tuck.hook.borrow().as_ref().filter(|h| h.window == hwnd).is_some_and(|h| {
             let now = filled_screen(hwnd);
-            h.window == hwnd && h.fills.replace(now) != now
+            h.fills.replace(now) != now
         });
         if changed {
             app.tuck.sync(app);
@@ -333,12 +334,12 @@ mod tests {
     }
 
     #[test]
-    fn the_point_beyond_lies_just_outside_the_edge() {
+    fn the_place_beyond_touches_the_edge() {
         let bar = Rect { left: 1920, top: 0, right: 3840, bottom: 45 };
-        assert_eq!(beyond(bar, Edge::Top), (2880, -1));
-        assert_eq!(beyond(bar, Edge::Bottom), (2880, 45));
+        assert_eq!(beyond(bar, Edge::Top), Rect { top: -45, bottom: 0, ..bar });
+        assert_eq!(beyond(bar, Edge::Bottom), Rect { top: 45, bottom: 90, ..bar });
         let side = Rect { left: 1920, top: 0, right: 1965, bottom: 1080 };
-        assert_eq!(beyond(side, Edge::Left), (1919, 540));
-        assert_eq!(beyond(side, Edge::Right), (1965, 540));
+        assert_eq!(beyond(side, Edge::Left), Rect { left: 1875, right: 1920, ..side });
+        assert_eq!(beyond(side, Edge::Right), Rect { left: 1965, right: 2010, ..side });
     }
 }

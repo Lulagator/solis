@@ -8,7 +8,7 @@ use std::time::{Duration, Instant};
 use crate::finance::{self, Asset, Quote, Range};
 use crate::games::{self, Deal, Gift};
 use crate::news::{self, Item, Topic};
-use crate::limits::{self, Report};
+use crate::limits::{self, Problem, Report};
 use crate::{App, catalog};
 
 const QUOTE_AGE: Duration = Duration::from_secs(5 * 60);
@@ -135,7 +135,10 @@ impl Feeds {
         let Some(turn) = self.limits.borrow_mut().ask(&(), age, Instant::now()) else { return };
         catalog::worker(move || {
             let reports = limits::ask();
-            arrived(move |app| app.feeds.limits.borrow_mut().answer((), turn, Ok(reports), Instant::now()));
+            // İnternet yoksa eldekiler kalsın ve kısa süre sonra yeniden sorulsun.
+            let silent = !reports.is_empty() && reports.iter().all(|r| r.limits == Err(Problem::Silent));
+            let answer = if silent { Err(String::new()) } else { Ok(reports) };
+            arrived(move |app| app.feeds.limits.borrow_mut().answer((), turn, answer, Instant::now()));
         });
     }
 

@@ -212,6 +212,11 @@ fn ring(value: f32, text: String) -> Tile {
     Tile { value, text: text.into(), ..Default::default() }
 }
 
+/// Tek program varken "en dolu" olan da odur, tekerlek boşuna dönmesin.
+fn limit_views(tools: usize) -> usize {
+    if tools > 1 { tools + 1 } else { 1 }
+}
+
 fn percent(value: i32) -> Tile {
     Tile { warn: value >= 90, chars: 4, ..ring(value as f32 / 100.0, trf!("%{}", value)) }
 }
@@ -640,7 +645,7 @@ impl Tiles {
         if app.board.shows(Kind::Limits) {
             let reports = app.feeds.limits();
             // Önce dolmaya en yakın olan, tekerlekle programlar tek tek.
-            let shown = reports.as_ref().and_then(|reports| match at(Kind::Limits, reports.len() + 1) {
+            let shown = reports.as_ref().and_then(|reports| match at(Kind::Limits, limit_views(reports.len())) {
                 0 => reports.iter().filter(|r| r.fullest().is_some()).max_by(|a, b| a.fullest().map_or(0.0, |l| l.used).total_cmp(&b.fullest().map_or(0.0, |l| l.used))),
                 which => reports.get(which - 1),
             });
@@ -1481,7 +1486,7 @@ impl Tiles {
                 let count = match kind {
                     Kind::FreeGame => app.feeds.gifts().map_or(0, |g| g.len()),
                     Kind::Deals => app.feeds.deals().map_or(0, |d| d.len()),
-                    Kind::Limits => app.feeds.limits().map_or(0, |r| r.len() + 1),
+                    Kind::Limits => app.feeds.limits().map_or(0, |r| limit_views(r.len())),
                     _ => cards::topic_of(kind).map_or(0, |t| app.feeds.news(t).len()),
                 }
                 .max(1);

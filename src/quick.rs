@@ -97,13 +97,15 @@ pub struct QuickBox {
     tiles: RefCell<Vec<QuickTile>>,
     rows: RefCell<Vec<QuickRow>>,
     awake: Cell<bool>,
+    /// Son istenen tasarruf halinin uygulanıp uygulanmadığına bakar.
+    saver: Timer,
 }
 
 /// Windows ayarı uygulayınca haber verir ve kutu yenilenir. Uygulamadıysa
 /// (yönetici kapatmış olabilir) kullanıcı ayar sayfasında bulsun.
-fn toggle_saver(on: bool) {
+fn toggle_saver(check: &Timer, on: bool) {
     screen::set_saving(on);
-    Timer::single_shot(Duration::from_millis(1500), move || {
+    check.start(TimerMode::SingleShot, Duration::from_millis(1500), move || {
         if screen::is_saving() != on {
             launch("ms-settings:powersleep");
         }
@@ -162,6 +164,7 @@ impl QuickBox {
             tiles: RefCell::default(),
             rows: RefCell::default(),
             awake: Cell::default(),
+            saver: Timer::default(),
         };
         quick.connect();
         quick.brightness.read();
@@ -334,7 +337,7 @@ impl QuickBox {
                 crate::lock();
             }
             Switch::Files => self.leave_to("explorer.exe"),
-            Switch::Saver => toggle_saver(!screen::is_saving()),
+            Switch::Saver => toggle_saver(&self.saver, !screen::is_saving()),
         }
         self.refresh(app);
     }

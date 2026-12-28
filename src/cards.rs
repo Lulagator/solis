@@ -1073,7 +1073,7 @@ fn limit_rows(reports: &[Report]) -> Vec<(Option<Tool>, Line)> {
                 let detail = left.map_or(limit.span.text(), |left| format!("{} · {left}", limit.span.text()));
                 (None, Line { detail: detail.into(), value: trf!("%{}", limit.percent()).into(), share: limit.used.min(1.0), warn: limit.is_low(), ..line("", tool.name()) })
             })),
-            Err(Problem::SignedOut) => rows.push((Some(*tool), Line { detail: tr("Giriş yapılmamış, yapmak için tıkla").into(), ..line("", tool.name()) })),
+            Err(Problem::SignedOut) => rows.push((Some(*tool), Line { detail: tr("Giriş yapılmamış, yapmak için tıkla").into(), value: "›".into(), ..line("", tool.name()) })),
             Err(Problem::Silent) => rows.push((None, Line { detail: tr("Şu an cevap vermiyor").into(), ..line("", tool.name()) })),
         }
     }
