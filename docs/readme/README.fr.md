@@ -30,9 +30,9 @@
 
 <br><br>
 
-<h3><a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4">▶ Voir la visite en 95 secondes</a></h3>
+<h3><a href="https://github.com/canraenn9/solis/raw/main/docs/video/solis-tour-en.mp4">▶ Voir la visite en 95 secondes</a> <sub>(MP4, 9 MB)</sub></h3>
 
-<a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tour-en.mp4"><img src="../../docs/img/video-en.webp" alt="Voir la visite en 95 secondes" width="100%"></a>
+<a href="https://github.com/canraenn9/solis/raw/main/docs/video/solis-tour-en.mp4"><img src="../../docs/img/video-en.webp" alt="Voir la visite en 95 secondes" width="100%"></a>
 
 </div>
 

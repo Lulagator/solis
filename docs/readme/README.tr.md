@@ -30,9 +30,9 @@
 
 <br><br>
 
-<h3><a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tanitim-tr.mp4">▶ 95 saniyelik tanıtımı izle</a></h3>
+<h3><a href="https://github.com/canraenn9/solis/raw/main/docs/video/solis-tanitim-tr.mp4">▶ 95 saniyelik tanıtımı izle</a> <sub>(MP4, 9 MB)</sub></h3>
 
-<a href="https://github.com/canraenn9/solis/blob/main/docs/video/solis-tanitim-tr.mp4"><img src="../../docs/img/video-tr.webp" alt="95 saniyelik tanıtımı izle" width="100%"></a>
+<a href="https://github.com/canraenn9/solis/raw/main/docs/video/solis-tanitim-tr.mp4"><img src="../../docs/img/video-tr.webp" alt="95 saniyelik tanıtımı izle" width="100%"></a>
 
 </div>
 
