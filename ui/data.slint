@@ -1,4 +1,5 @@
 // Rust tarafından doldurulan canlı veriler. Her pencerenin kendi kopyası var.
+import { Theme } from "theme.slint";
 
 export struct AppItem {
     // Ekran okuyucu için.
@@ -300,7 +301,7 @@ export component Equalizer inherits Rectangle {
     height: 14px;
     Timer {
         interval: 250ms;
-        running: root.playing && !Data.asleep;
+        running: root.playing && !Data.asleep && !Theme.still;
         triggered => { root.step = mod(root.step + 1, 11); }
     }
     for i in 3: Rectangle {

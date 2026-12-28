@@ -77,6 +77,10 @@ Win+V로 텍스트, 이미지, 파일을 이모지와 기호 옆에서 볼 수 �
 <td width="50%" valign="top"><b>🎄 작은 재미</b><br>바에 크리스마스 조명을 달거나, 음악에 맞춰 춤추는 웃는 해를 올려 보세요. 둘 다 원할 때까지 꺼져 있습니다.</td>
 <td width="50%" valign="top"><b>🌍 11개 언어</b><br>Windows 언어를 따르며, 직접 고를 수도 있습니다.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>📊 AI 한도</b><br>Claude Code, Codex, Antigravity 한도를 얼마나 썼고 언제 초기화되는지 바에서 바로 볼 수 있습니다.</td>
+<td width="50%" valign="top"><b>🍃 가벼운 모드</b><br>스위치 하나로 모든 장식이 멈춥니다. 에너지 절약 중에는 Solis가 알아서 멈춥니다.</td>
+</tr>
 </table>
 
 ## 설치
@@ -120,6 +124,7 @@ Solis에는 서버도, 계정도, 원격 측정도 없습니다. 아무것도 �
 | 지연 시간 | 1.1.1.1 | 핑 |
 | 메일 | 사용 중인 메일 서비스 | 주소와 앱 비밀번호, 암호화된 연결로 |
 | Win+V의 GIF | api.klipy.com, GIF 탭을 열 때만 | 검색어와 언어 |
+| AI 한도 | PC에 설치된 Claude Code, Codex 또는 Antigravity 프로그램이 자체 서비스에 직접 묻습니다 | Solis는 아무것도 보내지 않으며 로그인 정보를 읽지 않습니다 |
 | 업데이트 | github.com | 확인을 누를 때만 |
 
 ## 직접 빌드하기

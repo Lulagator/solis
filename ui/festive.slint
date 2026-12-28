@@ -15,7 +15,7 @@ export component SunnyFace inherits Rectangle {
     property <int> beat;
     property <int> spin;
     property <int> joy;
-    property <bool> dancing: Data.media-active && Data.media-playing;
+    property <bool> dancing: Data.media-active && Data.media-playing && !Theme.still;
     property <bool> sleeping: (Data.hour >= 23 || Data.hour < 7) && !root.dancing && !root.noticed && root.joy == 0;
     // Boştayken 48 vuruşluk turlar: önce sakin durur, sonra sıradaki hareketini yapar.
     property <int> phase: mod(root.beat, 48);
@@ -34,7 +34,7 @@ export component SunnyFace inherits Rectangle {
     property <int> face: root.joy > 0 ? 7
         : root.dancing ? (mod(root.beat, 96) < 72 ? 10 : 7)
         : root.sleeping ? 9
-        : root.noticed ? (mod(root.beat, 40) < 2 ? 5 : root.look < 0.36 ? 2 : root.look > 0.64 ? 3 : 1)
+        : root.noticed ? (mod(root.beat, 40) < 2 && !Theme.still ? 5 : root.look < 0.36 ? 2 : root.look > 0.64 ? 3 : 1)
         : root.acting ? [7, 6, 0, root.part < 0.5 ? 2 : 3, 0, 8, 4][root.act]
         : root.phase == 9 || root.phase == 19 ? 5
         : mod(root.act, 2) == 0 ? 1 : 0;
@@ -111,12 +111,16 @@ export component SunnyFace inherits Rectangle {
         font-weight: 700;
         color: Theme.text.with-alpha(0.9 - self.rise * 0.7);
     }
+    property <bool> still: Theme.still;
+    changed still => { root.beat = 0; root.spin = 0; }
     changed petted => { if (root.petted) { root.joy = 22; } }
     Timer {
         interval: root.sleeping ? 900ms : root.joy > 0 || root.dancing || root.acting ? 50ms : root.noticed ? 70ms : 110ms;
-        running: !Data.asleep;
+        // Hafif modda yalnızca basılınca canlanır.
+        running: !Data.asleep && (!Theme.still || root.joy > 0);
         triggered => {
             if (root.joy > 0) { root.joy -= 1; }
+            if (Theme.still) { root.spin = root.joy > 0 ? mod(root.spin + 2, 9) : 0; return; }
             root.beat = mod(root.beat + 1, 48 * 7 * 2);
             if (!root.sleeping) {
                 root.spin = mod(root.spin + (root.joy > 0 || (root.acting && root.act == 4) ? 2 : root.dancing || root.acting ? mod(root.beat, 2) : 1), 9);
@@ -139,7 +143,7 @@ export component Lights inherits Rectangle {
     property <[color]> hues: [#ff5d5d, #ffc94d, #4fd98a, #55b7ff, #ff7ac6];
     Timer {
         interval: 160ms;
-        running: !Data.asleep;
+        running: !Data.asleep && !Theme.still;
         triggered => { root.beat = mod(root.beat + 1, 360); }
     }
     for i in root.spans: Path {

@@ -77,6 +77,10 @@ Text, images and files with Win+V, next to emoji and symbols. Kept in memory onl
 <td width="50%" valign="top"><b>🎄 A little fun</b><br>Put Christmas lights on the bar, or the smiling sun that dances to your music. Both are off until you want them.</td>
 <td width="50%" valign="top"><b>🌍 11 languages</b><br>The app follows your Windows language, or pick one yourself.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>📊 AI limits</b><br>See how much of your Claude Code, Codex and Antigravity limits is used and when they reset, right on the bar.</td>
+<td width="50%" valign="top"><b>🍃 Calm mode</b><br>One switch keeps every decoration still. Solis does the same on its own while energy saver is on.</td>
+</tr>
 </table>
 
 ## Install
@@ -120,6 +124,7 @@ Solis has no server, no account and no telemetry. It collects nothing. Widgets t
 | Latency | 1.1.1.1 | a ping |
 | Mail | your own mail provider | your address and app password, over an encrypted connection |
 | GIFs in Win+V | api.klipy.com, only when you open the GIF tab | the words you search and your language |
+| AI limits | the Claude Code, Codex or Antigravity program on your PC, which asks its own service | nothing by Solis; it never reads your sign-in |
 | Updates | github.com | only when you press Check |
 
 ## Build it yourself

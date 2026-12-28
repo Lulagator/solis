@@ -77,6 +77,10 @@
 <td width="50%" valign="top"><b>🎄 一点乐趣</b><br>给任务栏挂上圣诞彩灯，或放一个随音乐起舞的笑脸太阳。两者默认关闭，想要时再打开。</td>
 <td width="50%" valign="top"><b>🌍 11 种语言</b><br>应用跟随 Windows 语言，也可自行选择。</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>📊 AI 额度</b><br>直接在任务栏上查看 Claude Code、Codex 和 Antigravity 的额度用了多少、何时重置。</td>
+<td width="50%" valign="top"><b>🍃 轻量模式</b><br>一个开关让所有装饰静止。开启节能模式时，Solis 会自动这样做。</td>
+</tr>
 </table>
 
 ## 安装
@@ -120,6 +124,7 @@ Solis 没有服务器、没有账户、没有遥测，不收集任何信息。�
 | 延迟 | 1.1.1.1 | 一次 ping |
 | 邮件 | 你自己的邮件服务商 | 你的地址和应用专用密码，通过加密连接 |
 | Win+V 中的 GIF | api.klipy.com，仅在你打开 GIF 标签时 | 你搜索的词和你的语言 |
+| AI 额度 | 你电脑上的 Claude Code、Codex 或 Antigravity 程序，由它询问自己的服务 | Solis 不发送任何内容，也从不读取你的登录信息 |
 | 更新 | github.com | 仅在点击“检查”时 |
 
 ## 自行构建

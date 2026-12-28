@@ -113,7 +113,7 @@ export component Bar inherits Window {
         y: root.upright ? pill.x : 4px;
         width: root.upright ? root.depth : pill.width;
         height: root.upright ? pill.width : root.depth;
-        animate x, y, width, height { duration: 340ms; easing: Motion.soft; }
+        animate x, y, width, height { duration: 240ms; easing: Motion.soft; }
         // Altına düşen yumuşak gölge; barın payı dört nokta olduğu için iki ince halka.
         for ring in [1, 2]: Rectangle {
             x: -ring * 1px;
@@ -166,7 +166,7 @@ export component Bar inherits Window {
         height: root.upright ? root.slot-width : self.long;
         border-radius: self.line ? 1.5px : Theme.corner;
         background: Theme.accent.with-alpha(self.line ? 100% : 20%);
-        animate x, y { duration: 260ms; easing: Motion.soft; }
+        animate x, y { duration: 180ms; easing: Motion.soft; }
     }
 
     property <bool> opened;

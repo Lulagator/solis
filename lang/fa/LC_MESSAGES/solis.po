@@ -3220,3 +3220,9 @@ msgstr "وارد نشده‌اید، برای ورود کلیک کنید"
 
 msgid "Şu an cevap vermiyor"
 msgstr "فعلاً پاسخ نمی‌دهد"
+
+msgid "Hafif mod"
+msgstr "حالت سبک"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "تزئینات حرکت نمی‌کنند، هنگام صرفه‌جویی انرژی هم همین‌طور"

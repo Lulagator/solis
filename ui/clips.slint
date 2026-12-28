@@ -126,7 +126,7 @@ export component Clips inherits Window {
         clip: true;
         Glass { }
         Bezel { corner: parent.border-radius; }
-        animate y, height { duration: root.open ? 340ms : 200ms; easing: Motion.soft; }
+        animate y, height { duration: root.open ? 240ms : 140ms; easing: Motion.soft; }
         animate opacity { duration: 120ms; }
 
         list := Flickable {
@@ -310,7 +310,7 @@ export component Clips inherits Window {
                 horizontal-stretch: self.here ? 1 : 0;
                 visible: root.gifs || i != 2;
                 width: !self.visible ? 0px : self.here ? (parent.width - 16px) - (root.gifs ? 4 : 3) * 56px : 56px;
-                animate width { duration: 260ms; easing: Motion.soft; }
+                animate width { duration: 180ms; easing: Motion.soft; }
                 clicked => { root.tab-chosen(i); input.focus(); }
                 Rectangle {
                     border-radius: 14px;
@@ -431,7 +431,7 @@ export component Capture inherits Window {
     property <float> ratio: root.picture.width > 0 ? root.picture.height / root.picture.width : 0.6;
     property <length> wide: min(208px, 118px / root.ratio);
     property <float> size: root.open ? 1 : 0;
-    animate size { duration: root.open ? 520ms : 260ms; easing: Motion.soft; }
+    animate size { duration: root.open ? 360ms : 180ms; easing: Motion.soft; }
 
     Rectangle {
         // Kapalıyken adaya doğru büzülür.
@@ -443,7 +443,7 @@ export component Capture inherits Window {
         border-width: Theme.glass && !touch.has-hover ? 0px : 1px;
         border-color: touch.has-hover ? Theme.accent : Theme.edge;
         opacity: root.open ? 1 : 0;
-        animate opacity { duration: 180ms; }
+        animate opacity { duration: 130ms; }
         clip: true;
         Glass { }
         Bezel { corner: parent.border-radius; }

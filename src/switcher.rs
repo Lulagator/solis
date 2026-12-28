@@ -33,7 +33,7 @@ const HEIGHTS: [f32; 4] = [360.0, 320.0, 285.0, 250.0];
 /// Yanındakiler ve daha arkadakiler, öndekine göre.
 const NEAR: f32 = 0.6;
 const FAR: f32 = 0.46;
-const GLIDE: Duration = Duration::from_millis(190);
+const GLIDE: Duration = Duration::from_millis(130);
 
 /// Barın üstündeki önizleme kartında görüntünün çevresi: yanlar ve alt 10, üstte başlık 38.
 pub const SIDE: f32 = 10.0;

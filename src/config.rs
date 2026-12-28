@@ -219,6 +219,8 @@ pub struct Config {
     pub clock_seconds: bool,
     /// Yılbaşı süsü: barda renkli ışıklar.
     pub snow: bool,
+    /// Hafif mod: süsler kıpırdamaz.
+    pub calm: bool,
     pub language: Language,
     /// Karşılamada "Önce dene" seçildi: sonraki açılışta yeniden sorulur.
     pub trial: bool,
@@ -252,6 +254,7 @@ impl Default for Config {
             show_news: true,
             clock_seconds: true,
             snow: false,
+            calm: false,
             language: Language::System,
             trial: false,
         }
@@ -259,6 +262,11 @@ impl Default for Config {
 }
 
 impl Config {
+    /// Süsler dursun mu? Windows enerji tasarrufundayken de durur.
+    pub fn is_still(&self) -> bool {
+        self.calm || crate::screen::is_saving()
+    }
+
     pub fn parse(text: &str) -> Result<Self, toml::de::Error> {
         let mut config: Self = toml::from_str(text)?;
         config.height = config.height.clamp(MIN_HEIGHT, MAX_HEIGHT);
@@ -337,6 +345,8 @@ impl Config {
              clock_seconds = {}\n\n\
              # Yılbaşı efekti: bara renkli ışıklar asılsın mı\n\
              snow = {}\n\n\
+             # Hafif mod: güneş, ışıklar ve müzik çubukları kıpırdamasın mı\n\
+             calm = {}\n\n\
              # Dil: {}\n\
              language = \"{}\"\n{}",
             self.height,
@@ -365,6 +375,7 @@ impl Config {
             self.show_news,
             self.clock_seconds,
             self.snow,
+            self.calm,
             names(Language::ALL, Language::id),
             self.language.id(),
             if self.trial { "\n# \"Önce dene\" seçildi; Solis açılınca yeniden sorar\ntrial = true\n" } else { "" }
@@ -588,6 +599,7 @@ mod tests {
                 show_news: top,
                 clock_seconds: !top,
                 snow: true,
+                calm: top,
                 language: if top { Language::English } else { Language::Turkish },
                 trial: top,
             };

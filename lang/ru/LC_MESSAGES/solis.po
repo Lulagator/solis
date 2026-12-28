@@ -3220,3 +3220,9 @@ msgstr "Вход не выполнен, щёлкните, чтобы войти"
 
 msgid "Şu an cevap vermiyor"
 msgstr "Сейчас не отвечает"
+
+msgid "Hafif mod"
+msgstr "Спокойный режим"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Украшения не двигаются, как и при экономии энергии"

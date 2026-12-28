@@ -3220,3 +3220,9 @@ msgstr "Not signed in, click to sign in"
 
 msgid "Şu an cevap vermiyor"
 msgstr "Not answering right now"
+
+msgid "Hafif mod"
+msgstr "Calm mode"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Decorations stay still, also while energy saver is on"

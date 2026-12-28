@@ -92,8 +92,12 @@ impl Facts {
         kinds.iter().any(|k| app.board.shows(*k)) || cards.iter().any(|c| open.contains(c))
     }
 
+    fn live(app: &App) -> bool {
+        app.bar.config().live_gauges && !crate::screen::is_saving()
+    }
+
     fn sampling(app: &App) -> bool {
-        let live = app.bar.config().live_gauges || app.here().has_pointer() || app.facts.beat.get() < FIRST;
+        let live = Self::live(app) || app.here().has_pointer() || app.facts.beat.get() < FIRST;
         !app.is_asleep()
             && (Self::wanted(app, &[], &[Card::System, Card::Processes, Card::Network]) || live && Self::wanted(app, METERS, &[]))
     }
@@ -118,7 +122,7 @@ impl Facts {
         }
         if !self.timer.running() {
             self.sample(app);
-            let every = if app.bar.config().live_gauges { SAMPLE } else { WATCHED };
+            let every = if Self::live(app) { SAMPLE } else { WATCHED };
             self.timer.start(TimerMode::Repeated, every, || {
                 with_app(|app| {
                     app.facts.sample(app);

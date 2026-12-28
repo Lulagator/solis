@@ -32,7 +32,7 @@ const EDGE: f32 = 10.0;
 /// Widget'a tıklanarak açılan panel, fare içine girmezse bu kadar bekler.
 const LINGER: Duration = Duration::from_secs(4);
 /// Kapanma animasyonu bu sürede biter.
-const FADE: Duration = Duration::from_millis(270);
+const FADE: Duration = Duration::from_millis(190);
 const SECOND: Duration = Duration::from_secs(1);
 const RING: Duration = Duration::from_secs(30);
 const WEATHER_AGE: Duration = Duration::from_secs(30 * 60);

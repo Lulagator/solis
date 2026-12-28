@@ -3220,3 +3220,9 @@ msgstr "未登录，点击登录"
 
 msgid "Şu an cevap vermiyor"
 msgstr "暂时没有响应"
+
+msgid "Hafif mod"
+msgstr "轻量模式"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "装饰保持静止，开启节能模式时也一样"

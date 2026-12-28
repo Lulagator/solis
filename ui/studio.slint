@@ -531,10 +531,11 @@ export component Studio inherits Window {
                 Toggle { x: parent.width - 50px; on: card.on; }
                 switch-touch := TouchArea { clicked => { root.flip(i); } }
             }
-            // Barın yeri ilk sırayı kaplar, düğmeler altında ikişer ikişer durur.
+            // Barın yeri ve dil ilk sırada, düğmeler altında ikişer ikişer durur.
             Rectangle {
                 x: 0;
                 y: 0;
+                width: (parent.width - 8px) / 2;
                 height: 35px;
                 border-radius: 13px;
                 background: Theme.pill;
@@ -548,10 +549,10 @@ export component Studio inherits Window {
                     picked(i) => { root.pick-edge(i); }
                 }
             }
-            // Dil, düğmelerin son sırasındaki boş yerde.
+            // Dil, barın yerinin yanında.
             Rectangle {
                 x: (parent.width + 8px) / 2;
-                y: 8 * 38px;
+                y: 0;
                 width: (parent.width - 8px) / 2;
                 height: 35px;
                 border-radius: 13px;
@@ -593,12 +594,12 @@ export component Studio inherits Window {
                     clicked => { root.update(); }
                 }
             }
-            // Dil listesi, kutusunun hemen üstünde açılır; başka yere tıklamak kapatır.
+            // Dil listesi, kutusunun hemen altında açılır; başka yere tıklamak kapatır.
             if root.choosing-language: TouchArea {
                 clicked => { root.choosing-language = false; }
                 Rectangle {
                     x: (parent.width + 8px) / 2;
-                    y: 8 * 38px - self.height - 4px;
+                    y: 39px;
                     width: (parent.width - 8px) / 2;
                     height: 4 * 36px + 10px;
                     border-radius: 15px;

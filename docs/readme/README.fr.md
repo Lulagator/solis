@@ -77,6 +77,10 @@ Textes, images et fichiers avec Win+V, à côté des emojis et des symboles. En 
 <td width="50%" valign="top"><b>🎄 Un peu de fantaisie</b><br>Accrochez des guirlandes de Noël à la barre, ou le soleil souriant qui danse sur votre musique. Les deux restent éteints tant que vous ne les voulez pas.</td>
 <td width="50%" valign="top"><b>🌍 11 langues</b><br>L'application suit la langue de Windows, ou celle que vous choisissez.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>📊 Limites d’IA</b><br>Voyez sur la barre la part utilisée de vos limites Claude Code, Codex et Antigravity, et quand elles se réinitialisent.</td>
+<td width="50%" valign="top"><b>🍃 Mode léger</b><br>Un interrupteur immobilise toutes les décorations. En économie d’énergie, Solis le fait tout seul.</td>
+</tr>
 </table>
 
 ## Installation
@@ -120,6 +124,7 @@ Solis n'a ni serveur, ni compte, ni télémétrie, et ne collecte rien. Les widg
 | Latence | 1.1.1.1 | un ping |
 | Courrier | votre propre fournisseur de messagerie | votre adresse et votre mot de passe d'application, par connexion chiffrée |
 | GIF dans Win+V | api.klipy.com, seulement quand vous ouvrez l'onglet GIF | les mots recherchés et votre langue |
+| Limites d’IA | le programme Claude Code, Codex ou Antigravity de votre PC, qui interroge son propre service | rien de la part de Solis ; il ne lit jamais vos identifiants |
 | Mises à jour | github.com | seulement quand vous cliquez sur Vérifier |
 
 ## Compiler soi-même

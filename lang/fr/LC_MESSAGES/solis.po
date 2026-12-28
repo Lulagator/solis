@@ -3220,3 +3220,9 @@ msgstr "Non connecté, cliquez pour vous connecter"
 
 msgid "Şu an cevap vermiyor"
 msgstr "Ne répond pas pour le moment"
+
+msgid "Hafif mod"
+msgstr "Mode léger"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Les décorations restent immobiles, aussi en économie d’énergie"

@@ -96,8 +96,8 @@ export component Notice inherits Window {
         border-color: Theme.glass ? transparent : Theme.tint(root.hue).with-alpha(30%);
         clip: true;
         opacity: root.open ? 1 : 0;
-        animate y, width { duration: 460ms; easing: Motion.soft; }
-        animate opacity { duration: 160ms; }
+        animate y, width { duration: 320ms; easing: Motion.soft; }
+        animate opacity { duration: 110ms; }
         Glass { }
         Bezel { corner: parent.border-radius; }
         if Theme.glass: Rectangle { background: Theme.calm(root.hue); }

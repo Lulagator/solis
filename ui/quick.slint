@@ -74,7 +74,7 @@ component Switch inherits Rectangle {
         height: 34px;
         border-radius: 17px;
         background: root.lit ? Theme.on-accent.with-alpha(16%) : Theme.pill;
-        animate background { duration: 160ms; }
+        animate background { duration: 110ms; }
         Icon { text: root.tile.glyph; font-size: 16px; color: root.lit ? Theme.on-accent : Theme.text; }
     }
     VerticalLayout {
@@ -286,7 +286,7 @@ export component Quick inherits Window {
         Glass { }
         Bezel { corner: parent.border-radius; }
         Rectangle { background: Theme.wash; }
-        animate y { duration: root.open ? 340ms : 200ms; easing: Motion.soft; }
+        animate y { duration: root.open ? 240ms : 140ms; easing: Motion.soft; }
         animate opacity { duration: 120ms; }
 
         // Tuşlardan artan yerde tekerlek de sayfa değiştirir.
@@ -342,7 +342,7 @@ export component Quick inherits Window {
                     height: root.body;
                     clip: true;
                     property <float> at: root.side;
-                    animate at { duration: 320ms; easing: Motion.soft; }
+                    animate at { duration: 220ms; easing: Motion.soft; }
 
                     Rectangle {
                         x: -strip.at * (strip.width + 16px);
@@ -428,7 +428,7 @@ export component Quick inherits Window {
                                     text: key.glyph;
                                     font-size: push.pressed ? 17px : push.has-hover ? 21px : 19px;
                                     color: Theme.tint(key.hue);
-                                    animate font-size { duration: 220ms; easing: Motion.bounce; }
+                                    animate font-size { duration: 150ms; easing: Motion.bounce; }
                                 }
                                 Text {
                                     x: 2px;
@@ -515,7 +515,7 @@ export component Quick inherits Window {
                     vertical-stretch: 1;
                     interactive: false;
                     content-height: max(self.height, list.preferred-height);
-                    animate content-y { duration: self.jumping ? 260ms : 0ms; easing: Motion.ease; }
+                    animate content-y { duration: self.jumping ? 180ms : 0ms; easing: Motion.ease; }
                     property <bool> jumping;
                     list := VerticalLayout {
                         alignment: start;

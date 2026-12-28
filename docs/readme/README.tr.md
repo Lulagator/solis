@@ -77,6 +77,10 @@ Win+V ile yazı, resim ve dosyalar, yanında emoji ve semboller. Yalnızca belle
 <td width="50%" valign="top"><b>🎄 Biraz da eğlence</b><br>Bara yılbaşı ışıkları as ya da müziğinle dans eden gülen güneşi koy. Sen isteyene kadar ikisi de kapalıdır.</td>
 <td width="50%" valign="top"><b>🌍 11 dil</b><br>Uygulama Windows'un dilini izler, istersen kendin seçersin.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>📊 Yapay zekâ limitleri</b><br>Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu ve ne zaman sıfırlanacak, barda görürsün.</td>
+<td width="50%" valign="top"><b>🍃 Hafif mod</b><br>Tek düğmeyle bütün süsler durur. Enerji tasarrufu açıkken Solis bunu kendiliğinden yapar.</td>
+</tr>
 </table>
 
 ## Kurulum
@@ -120,6 +124,7 @@ Solis'in sunucusu, hesabı ve izleme kodu yoktur; hiçbir bilgi toplamaz. Widget
 | Gecikme | 1.1.1.1 | bir ping |
 | Posta | kendi posta sağlayıcın | adresin ve uygulama parolan, şifreli bağlantıyla |
 | Win+V'deki GIF'ler | api.klipy.com, yalnızca GIF bölümünü açınca | aradığın kelimeler ve dilin |
+| Yapay zekâ limitleri | bilgisayarındaki Claude Code, Codex ya da Antigravity programı; kendi servisine o sorar | Solis hiçbir şey göndermez, giriş bilgilerini okumaz |
 | Güncelleme | github.com | yalnızca Denetle'ye basınca |
 
 ## Kendin derle

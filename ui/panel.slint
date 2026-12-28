@@ -205,8 +205,8 @@ export component Panel inherits Window {
         Bezel { corner: parent.border-radius; }
         opacity: root.open ? 1 : 0;
         // Eni boyundan önce açılır; yüzey esneyerek oturur. Kapanırken taşmaz.
-        animate width { duration: root.open ? 340ms : 260ms; easing: Motion.soft; }
-        animate height { duration: root.open ? 430ms : 260ms; easing: Motion.soft; }
+        animate width { duration: root.open ? 240ms : 180ms; easing: Motion.soft; }
+        animate height { duration: root.open ? 300ms : 180ms; easing: Motion.soft; }
         animate opacity { duration: 140ms; }
 
         if root.alone: Rectangle {
@@ -276,11 +276,11 @@ export component Panel inherits Window {
                         border-width: root.editing ? 1.5px : 1px;
                         border-color: root.editing ? Theme.tint(card.hue).with-alpha(grip.pressed ? 100% : 45%) : Theme.edge;
                         if !root.editing: Bezel { thin: true; corner: parent.border-radius; }
-                        animate x, y { duration: grip.pressed ? 0ms : 340ms; easing: Motion.soft; }
+                        animate x, y { duration: grip.pressed ? 0ms : 240ms; easing: Motion.soft; }
 
                         // Panel açılırken içerik arkadan, sırayla yerine oturur.
                         property <length> lift: root.open ? 0px : root.at-top ? -26px : 26px;
-                        animate lift { duration: 460ms; delay: root.open ? 30ms * (card.column + card.row) : 0ms; easing: Motion.soft; }
+                        animate lift { duration: 320ms; delay: root.open ? 20ms * (card.column + card.row) : 0ms; easing: Motion.soft; }
                         if card.shown: CardBody {
                             x: 16px;
                             y: 12px + parent.lift;

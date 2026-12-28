@@ -22,7 +22,7 @@ const STEPS: usize = 60;
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config));
 
-pub const SWITCHES: [Switch; 15] = [
+pub const SWITCHES: [Switch; 16] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }),
@@ -42,6 +42,7 @@ pub const SWITCHES: [Switch; 15] = [
     ("\u{F133}", "Yılbaşı efekti", "Barın üstüne renkli ışıklar asılır", |c| c.snow, |c| c.snow = !c.snow),
     ("\u{E995}", "Ses tuşlarında Solis göstergesi", "Windows'un ses kutusu çıkmaz, ses adada görünür", |c| c.replace_volume, |c| c.replace_volume = !c.replace_volume),
     ("\u{EA8F}", "Bildirimler adada belirsin", "Gelen bildirim adada birkaç saniye görünür", |c| c.show_news, |c| c.show_news = !c.show_news),
+    ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm),
 ];
 
 #[derive(Clone, PartialEq)]

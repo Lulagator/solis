@@ -461,7 +461,7 @@ component Lines inherits Rectangle {
                             width: parent.width * clamp(line.share, 0, 1);
                             border-radius: 2px;
                             background: line.warn ? Theme.warning : root.tint;
-                            animate width { duration: 300ms; easing: ease-out; }
+                            animate width { duration: 210ms; easing: ease-out; }
                         }
                     }
                 }
@@ -1136,7 +1136,7 @@ component ScenesCard inherits StateCard {
                     background: root.tint.with-alpha(current ? 24% : slot.filled ? 14% : 6%);
                     border-width: current ? 2px : 1px;
                     border-color: root.tint.with-alpha(current ? 100% : 28%);
-                    animate x, y, width, height { duration: 240ms; easing: Motion.soft; }
+                    animate x, y, width, height { duration: 170ms; easing: Motion.soft; }
                     seat := TouchArea { clicked => { PanelData.card-action(root.index, 30 + i); } }
                     VerticalLayout {
                         alignment: center;
@@ -1288,7 +1288,7 @@ component NotesCard inherits StateCard {
                             border-radius: 11px;
                             clip: true;
                             background: line.on ? tone.with-alpha(20%) : row.has-hover ? Theme.hover : transparent;
-                            Rectangle { x: 5px; width: 3px; height: line.on ? 24px : 10px; border-radius: 1.5px; background: tone; animate height { duration: 160ms; } }
+                            Rectangle { x: 5px; width: 3px; height: line.on ? 24px : 10px; border-radius: 1.5px; background: tone; animate height { duration: 110ms; } }
                             VerticalLayout {
                                 x: 15px;
                                 width: parent.width - 15px - (line.warn ? 22px : 8px);
@@ -1316,7 +1316,7 @@ component NotesCard inherits StateCard {
             border-width: 1px;
             border-color: root.ink.with-alpha(note.has-focus ? 70% : 22%);
             clip: true;
-            animate background, border-color { duration: 160ms; }
+            animate background, border-color { duration: 110ms; }
             HorizontalLayout {
                 x: 10px;
                 y: 6px;
@@ -1563,7 +1563,7 @@ component WaterCard inherits StateCard {
                 // Üstündeki yazı iki temada da okunmalı.
                 background: Theme.light ? @linear-gradient(180deg, root.tint.with-alpha(20%) 0%, root.tint.with-alpha(42%) 100%)
                     : @linear-gradient(180deg, root.tint.darker(100%) 0%, root.tint.darker(170%) 100%);
-                animate height { duration: 420ms; easing: Motion.ease; }
+                animate height { duration: 290ms; easing: Motion.ease; }
             }
             VerticalLayout {
                 alignment: center;

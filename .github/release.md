@@ -2,6 +2,16 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.3.0
+
+- **AI limits:** a new widget shows how much of your Claude Code, Codex and Antigravity limits is used and when they reset. It asks the programs already on your PC: no key, no permission windows, and Solis never reads your sign-in. Add it from *Edit the bar > Tools*
+- **Energy saver** button for the quick panel, turned on and off with one click like in Windows
+- **Calm mode** in *Behavior*: the sun, the lights and the music bars stay still, and Solis uses far less CPU. It is off by default. While energy saver is on, this happens on its own
+- **Quicker feel:** panels, menus and icons move about 30% faster
+- Turn the mouse wheel over the dynamic island to change the volume of your PC, also while music plays
+- With several screens, each bar now hides only when a window fills its own screen
+- The bar styles have new names: Droplet, Mist, Quartz, Fog, Lake, Air and Classic
+
 ### New in 1.2.0
 
 - **A new Start screen:** pinned apps, the ones you use most and the full list, like you know it from Windows. Start typing and it searches. Right-click an app to pin it, run it as administrator, open its folder or uninstall it

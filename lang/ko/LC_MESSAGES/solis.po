@@ -3220,3 +3220,9 @@ msgstr "로그인하지 않음, 클릭해서 로그인"
 
 msgid "Şu an cevap vermiyor"
 msgstr "지금 응답하지 않음"
+
+msgid "Hafif mod"
+msgstr "가벼운 모드"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "장식이 움직이지 않습니다. 에너지 절약 중에도 마찬가지입니다"

@@ -25,7 +25,7 @@ use crate::{App, Letter, Search, SearchRow as Row, calculator, files, menu, popu
 const WIDTH: f32 = 760.0;
 const HEIGHT: f32 = 700.0;
 const GAP: f32 = 12.0;
-const FADE: Duration = Duration::from_millis(210);
+const FADE: Duration = Duration::from_millis(150);
 /// Yazı durduktan bu kadar sonra dosyalar aranır.
 const FILE_DELAY: Duration = Duration::from_millis(180);
 const SHOWN: usize = 8;

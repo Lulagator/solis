@@ -3220,3 +3220,9 @@ msgstr "لم تسجّل الدخول، انقر للتسجيل"
 
 msgid "Şu an cevap vermiyor"
 msgstr "لا يستجيب الآن"
+
+msgid "Hafif mod"
+msgstr "الوضع الهادئ"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "تبقى الزينة ثابتة، وكذلك عند توفير الطاقة"

@@ -61,7 +61,7 @@ component PinTile inherits Rectangle {
     animate background { duration: 120ms; }
     Face {
         y: 13px - (touch.pressed ? -1px : touch.has-hover ? 3px : 0px);
-        animate y { duration: 220ms; easing: Motion.bounce; }
+        animate y { duration: 150ms; easing: Motion.bounce; }
         size: 34px;
         item: root.item;
     }
@@ -236,7 +236,7 @@ export component Search inherits Window {
         clip: true;
         Glass { }
         Bezel { corner: parent.border-radius; }
-        animate y { duration: root.open ? 340ms : 200ms; easing: Motion.soft; }
+        animate y { duration: root.open ? 240ms : 140ms; easing: Motion.soft; }
         animate opacity { duration: 120ms; }
 
         // Arama kutusu.
@@ -332,7 +332,7 @@ export component Search inherits Window {
                     height: root.tall - 4px;
                     border-radius: 14px;
                     background: Theme.accent.with-alpha(16%);
-                    animate x, y { duration: 200ms; easing: Motion.soft; }
+                    animate x, y { duration: 140ms; easing: Motion.soft; }
                 }
                 for tile[i] in root.aside: PinTile {
                     property <bool> pinned: i < root.pins;

@@ -3220,3 +3220,9 @@ msgstr "Sem sessão iniciada, clique para entrar"
 
 msgid "Şu an cevap vermiyor"
 msgstr "Não responde neste momento"
+
+msgid "Hafif mod"
+msgstr "Modo leve"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Os enfeites ficam parados, também com a economia de energia"

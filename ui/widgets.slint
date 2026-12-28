@@ -167,7 +167,7 @@ component OwnIcon inherits Rectangle {
     AppFace {
         app: { icon: tile.icon };
         size: root.down ? 22 : root.up ? 28 : 24;
-        animate size { duration: 200ms; easing: Motion.bounce; }
+        animate size { duration: 140ms; easing: Motion.bounce; }
     }
 }
 
@@ -193,7 +193,7 @@ component StartWidget inherits Cell {
                 size: min(root.held ? 18px : root.has-hover ? 23px : 20px, root.height - 6px);
                 apart: root.has-hover;
                 tone: root.hue;
-                animate size { duration: 220ms; easing: Motion.bounce; }
+                animate size { duration: 150ms; easing: Motion.bounce; }
             }
         }
     }
@@ -334,7 +334,7 @@ component BarsWidget inherits Cell {
                     height: max(3px, parent.height * clamp(value, 0, 1));
                     border-radius: 2.5px;
                     background: value >= 0.9 ? Theme.warning : root.tint;
-                    animate height { duration: 300ms; easing: ease-out; }
+                    animate height { duration: 210ms; easing: ease-out; }
                 }
             }
         }
@@ -501,7 +501,7 @@ component QuickWidget inherits Cell {
                     height: 7px;
                     border-radius: 3.5px;
                     background: Theme.on-tint(root.hue);
-                    animate x { duration: 320ms; easing: Motion.bounce; }
+                    animate x { duration: 220ms; easing: Motion.bounce; }
                 }
             }
             Rectangle {
@@ -517,7 +517,7 @@ component QuickWidget inherits Cell {
                     height: 7px;
                     border-radius: 3.5px;
                     background: root.tint;
-                    animate x { duration: 320ms; easing: Motion.bounce; }
+                    animate x { duration: 220ms; easing: Motion.bounce; }
                 }
             }
         }
@@ -640,7 +640,7 @@ component AppButton inherits Rectangle {
             height: parent.height;
             app: root.app;
             size: min(touch.pressed ? 24 : root.away == 0 ? (Theme.plain ? 24 : 27) : root.away == 1 && !Theme.plain ? 24 : 22, parent.height / 1px - 3, parent.width / 1px - 1);
-            animate size, y { duration: 200ms; easing: Motion.bounce; }
+            animate size, y { duration: 140ms; easing: Motion.bounce; }
         }
 
         if app.progress-state != 0: Rectangle {
@@ -656,7 +656,7 @@ component AppButton inherits Rectangle {
                 width: max(4px, parent.width * clamp(app.progress, 0, 1));
                 border-radius: 2px;
                 background: parent.ink;
-                animate width { duration: 200ms; easing: ease-out; }
+                animate width { duration: 140ms; easing: ease-out; }
             }
             // Ne kadar kaldığı bilinmiyor: üç kısa parça.
             for i in app.progress-state == 1 ? 3 : 0: Rectangle {
@@ -672,7 +672,7 @@ component AppButton inherits Rectangle {
             height: 3px;
             border-radius: 1.5px;
             background: app.calling ? Theme.warning : app.active ? Theme.accent : root.away == 0 ? (Theme.light ? root.glow.darker(40%) : root.glow) : Theme.muted;
-            animate width { duration: 280ms; easing: Motion.bounce; }
+            animate width { duration: 200ms; easing: Motion.bounce; }
         }
     }
 
@@ -775,7 +775,7 @@ component AppsWidget inherits Rectangle {
             // Aradaki simgeler sürüklenene yer açar.
             property <length> at: (i + (!root.dragging || i == root.from ? 0 : i > root.from && i <= root.to ? -1 : i < root.from && i >= root.to ? 1 : 0)) * root.button;
             x: Data.upright ? 0px : self.at;
-            animate at { duration: root.dragging ? 280ms : 0ms; easing: Motion.soft; }
+            animate at { duration: root.dragging ? 200ms : 0ms; easing: Motion.soft; }
             y: Data.upright ? self.at : 0px;
             width: Data.upright ? root.width : root.button;
             height: Data.upright ? root.button : root.height;
@@ -883,7 +883,7 @@ component FlashView inherits Rectangle {
                     width: flash.level <= 0 ? 0px : max(8px, parent.width * min(1, flash.level));
                     border-radius: 4px;
                     background: @linear-gradient(90deg, root.tint.darker(12%) 0%, root.tint.brighter(18%) 100%);
-                    animate width { duration: 160ms; easing: ease-out; }
+                    animate width { duration: 110ms; easing: ease-out; }
                 }
             }
         }
@@ -936,7 +936,7 @@ component IslandGround inherits Rectangle {
         background: Mood.ground;
         opacity: Mood.dyed ? 1 : 0;
         visible: self.opacity > 0;
-        animate opacity { duration: 320ms; }
+        animate opacity { duration: 220ms; }
     }
 }
 
@@ -967,7 +967,7 @@ component Disc inherits Rectangle {
     }
     Timer {
         interval: 100ms;
-        running: Data.media-playing && root.side > 0 && !Data.asleep;
+        running: Data.media-playing && root.side > 0 && !Data.asleep && !Theme.still;
         triggered => { root.turn = mod(root.turn + 1, 48); }
     }
 }
@@ -1005,7 +1005,7 @@ component IslandWidget inherits Rectangle {
         border-width: 1px;
         border-color: root.hovered ? Mood.hover : Theme.plain ? Theme.line : transparent;
         clip: true;
-        animate border-color { duration: 200ms; }
+        animate border-color { duration: 140ms; }
         IslandGround { hue: root.hue; }
         if !Theme.plain: Rim { thin: true; corner: parent.border-radius; }
 
@@ -1025,7 +1025,7 @@ component IslandWidget inherits Rectangle {
             x: (parent.width - self.width) / 2;
             opacity: root.flash ? 0 : 1;
             visible: self.opacity > 0;
-            animate opacity { duration: 180ms; }
+            animate opacity { duration: 130ms; }
             padding-left: Data.media-active && !Data.timer-over ? 4px : 16px;
             padding-right: Data.timer-over || root.keys ? 8px : Data.media-active ? 6px : 16px;
             spacing: 9px;
@@ -1095,7 +1095,7 @@ component IslandWidget inherits Rectangle {
             tint: root.tint;
             opacity: root.flash ? 1 : 0;
             visible: self.opacity > 0;
-            animate opacity { duration: 220ms; }
+            animate opacity { duration: 150ms; }
         }
 
         // Düğmeler içeriğin üstünde dursun ki tıklamayı alsın.
@@ -1215,7 +1215,7 @@ component IslandWidget inherits Rectangle {
     property <float> slide;
     property <bool> jumping;
     property <string> title: Data.media-title;
-    animate slide { duration: root.jumping ? 0ms : 260ms; easing: ease-out; }
+    animate slide { duration: root.jumping ? 0ms : 180ms; easing: ease-out; }
     function leave(way: int) { root.way = way; root.jumping = false; root.slide = -way * 0.6; back-in.running = true; }
     changed title => { back-in.running = false; root.jumping = true; root.slide = root.way; arrive.running = true; root.way = 1; }
     arrive := Timer { interval: 30ms; running: false; triggered => { self.running = false; root.jumping = false; root.slide = 0; } }
@@ -1243,7 +1243,7 @@ component UprightIsland inherits Rectangle {
     border-width: 1px;
     clip: true;
     border-color: root.hovered ? Mood.hover : Theme.plain ? Theme.line : transparent;
-    animate border-color { duration: 200ms; }
+    animate border-color { duration: 140ms; }
     IslandGround { hue: root.hue; }
     if !Theme.plain: Rim { thin: true; corner: root.border-radius; }
 
@@ -1350,7 +1350,7 @@ component UprightWidget inherits VerticalLayout {
                 if root.style == WidgetStyle.start: Rectangle {
                     width: 24px;
                     height: 24px;
-                    WinLogo { tone: item.hue; size: cell.held ? 18px : cell.has-hover ? 24px : 21px; apart: cell.has-hover; animate size { duration: 220ms; easing: Motion.bounce; } }
+                    WinLogo { tone: item.hue; size: cell.held ? 18px : cell.has-hover ? 24px : 21px; apart: cell.has-hover; animate size { duration: 150ms; easing: Motion.bounce; } }
                 }
                 if root.style == WidgetStyle.search: Rectangle {
                     width: 34px;
@@ -1429,7 +1429,7 @@ component UprightWidget inherits VerticalLayout {
                             height: max(3px, parent.height * clamp(value, 0, 1));
                             border-radius: 3px;
                             background: value >= 0.9 ? Theme.warning : cell.tint;
-                            animate height { duration: 300ms; easing: ease-out; }
+                            animate height { duration: 210ms; easing: ease-out; }
                         }
                     }
                 }
@@ -1517,9 +1517,9 @@ export component WidgetHost inherits Rectangle {
     changed shown => { if (!self.shown) { root.settled = false; } }
     property <bool> shown: item.shown;
     Timer { interval: root.late ? 160ms : 80ms; running: root.shown && !root.settled && root.target > 0px; triggered => { root.settled = true; } }
-    animate opacity { duration: root.late && root.settled && !item.dragging && !item.leaving ? 180ms : 0ms; }
-    animate x, y { duration: !root.settled || item.dragging || item.resizing ? 0ms : 340ms; easing: Motion.soft; }
-    animate width, height { duration: !root.settled || item.resizing ? 0ms : 340ms; easing: Motion.soft; }
+    animate opacity { duration: root.late && root.settled && !item.dragging && !item.leaving ? 130ms : 0ms; }
+    animate x, y { duration: !root.settled || item.dragging || item.resizing ? 0ms : 240ms; easing: Motion.soft; }
+    animate width, height { duration: !root.settled || item.resizing ? 0ms : 240ms; easing: Motion.soft; }
 
     changed target => { root.width-changed(self.target); }
     init => { root.width-changed(self.target); }

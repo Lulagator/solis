@@ -1244,6 +1244,7 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_glass(config.theme.is_glass());
     theme.set_veil(glass::veil(config.solid));
     theme.set_snow(config.snow);
+    theme.set_still(config.is_still());
     theme.set_haze(glass::haze(config.solid));
     theme.set_bare(config.surface == themes::Surface::Bare);
 }
@@ -1384,6 +1385,10 @@ fn on_event(event: Event) {
             app.update_clock();
             app.update_battery();
             app.quick.refresh(app);
+            if Theme::get(&app.ui).get_still() != app.bar.config().is_still() {
+                app.apply_colors();
+            }
+            app.facts.sync(app);
             screen::refresh_warm();
         }
         Event::Moved => app.bar_moved(),

@@ -27,7 +27,7 @@ const LINGER: Duration = Duration::from_millis(450);
 const CALL: Duration = Duration::from_secs(4);
 const FRAME: Duration = Duration::from_millis(15);
 /// Kayarak gelip gitme bu kadar karede biter.
-const STEPS: i32 = 9;
+const STEPS: i32 = 6;
 /// Kenardaki pencerenin kalınlığı, fiziksel piksel.
 const THIN: i32 = 2;
 const CLASS: PCWSTR = w!("SolisEdge");

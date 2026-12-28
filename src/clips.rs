@@ -25,7 +25,7 @@ use crate::{App, ClipRow, Clips, PickItem, catalog, emoji, pins, popup, shelf, s
 const WIDTH: f32 = 420.0;
 const HEIGHT: f32 = 580.0;
 const GAP: f32 = 8.0;
-const FADE: Duration = Duration::from_millis(210);
+const FADE: Duration = Duration::from_millis(150);
 /// Bu kadar kopya hatırlanır.
 const MOST: usize = 60;
 /// Resimlerin toplamı, bayt. Dolunca en eskisi unutulur.

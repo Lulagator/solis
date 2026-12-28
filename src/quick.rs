@@ -22,7 +22,7 @@ use crate::{App, Data, Quick, QuickKey, QuickRow, QuickTile, cards, keys, launch
 const WIDTH: f32 = 364.0;
 const HEIGHT: f32 = 620.0;
 const GAP: f32 = 10.0;
-const FADE: Duration = Duration::from_millis(210);
+const FADE: Duration = Duration::from_millis(150);
 const PERSONALIZE: &str = "Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize";
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

@@ -16,7 +16,7 @@ const GAP: f32 = 6.0;
 const SHOWN: Duration = Duration::from_secs(5);
 /// Kullanıcının kapatması beklenen haberler de sonsuza kadar durmaz.
 const STAY: Duration = Duration::from_secs(60);
-const FADE: Duration = Duration::from_millis(360);
+const FADE: Duration = Duration::from_millis(250);
 
 pub type Action = fn(&App);
 

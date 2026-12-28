@@ -18,7 +18,7 @@ const WIDTH: f32 = 300.0;
 const HEIGHT: f32 = 230.0;
 const GAP: f32 = 6.0;
 const SHOWN: Duration = Duration::from_secs(8);
-const FADE: Duration = Duration::from_millis(300);
+const FADE: Duration = Duration::from_millis(210);
 /// Ekran görüntüsü alan programlar.
 const TOOLS: [&str; 9] =
     ["snippingtool.exe", "screenclippinghost.exe", "screensketch.exe", "sharex.exe", "lightshot.exe", "greenshot.exe", "flameshot.exe", "picpick.exe", "snipaste.exe"];

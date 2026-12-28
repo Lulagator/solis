@@ -35,6 +35,8 @@ export global Theme {
     pure callback logo(string) -> image;
     // Yılbaşı süsü: barda renkli ışıklar.
     in-out property <bool> snow;
+    // Hafif mod ya da enerji tasarrufu: süsler kıpırdamaz.
+    in-out property <bool> still;
     in-out property <float> veil: 0.1;
     in-out property <float> haze: 0.5;
     in-out property <image> behind;
@@ -360,15 +362,15 @@ export component WinLogo inherits Rectangle {
         border-bottom-left-radius: i == 1 ? self.inside : self.outer;
         border-bottom-right-radius: i == 0 ? self.inside : self.outer;
         background: @linear-gradient(135deg, root.own ? part.from : root.shade(0.9 - i * 0.035, 0.11) 0%, root.own ? part.to : root.shade(0.8 - i * 0.045, 0.15) 100%);
-        animate share { duration: root.shown ? 420ms : 0ms; delay: root.shown ? i * 45ms : 0ms; easing: Motion.bounce; }
-        animate gap { duration: 260ms; easing: Motion.bounce; }
+        animate share { duration: root.shown ? 290ms : 0ms; delay: root.shown ? i * 30ms : 0ms; easing: Motion.bounce; }
+        animate gap { duration: 180ms; easing: Motion.bounce; }
     }
     Rectangle {
         width: root.size * (!root.shown ? 0 : root.apart ? 0.3 : 0.23);
         height: self.width;
         border-radius: self.width / 2;
         background: !root.own ? oklch(0.985, root.tone >= 2000 ? 0 : 0.03, root.tone >= 2000 ? 0 : root.tone - 1000) : Theme.light ? #e5532d : #fff0c2;
-        animate width { duration: root.shown ? 320ms : 0ms; delay: root.shown && !root.apart ? 160ms : 0ms; easing: Motion.bounce; }
+        animate width { duration: root.shown ? 220ms : 0ms; delay: root.shown && !root.apart ? 110ms : 0ms; easing: Motion.bounce; }
     }
 }
 
@@ -441,7 +443,7 @@ export component Pop inherits Rectangle {
         on-tint: root.on-tint;
         filled: root.filled;
         size: root.down ? 22px : root.up ? 28px : 24px;
-        animate size { duration: 200ms; easing: Motion.bounce; }
+        animate size { duration: 140ms; easing: Motion.bounce; }
     }
 }
 
@@ -458,7 +460,7 @@ export component Lift inherits Rectangle {
         text: root.glyph;
         color: root.tint;
         font-size: root.up ? root.size + 4px : root.size;
-        animate font-size, y { duration: 200ms; easing: Motion.bounce; }
+        animate font-size, y { duration: 140ms; easing: Motion.bounce; }
     }
 }
 
@@ -472,8 +474,8 @@ export component Hop inherits Rectangle {
     property <bool> kicked;
     property <float> push;
     property <float> trail: 1;
-    animate push { duration: root.kicked ? 0ms : 460ms; easing: Motion.bounce; }
-    animate trail { duration: root.kicked ? 0ms : 380ms; easing: ease-out; }
+    animate push { duration: root.kicked ? 0ms : 320ms; easing: Motion.bounce; }
+    animate trail { duration: root.kicked ? 0ms : 270ms; easing: ease-out; }
     public function go() {
         root.kicked = true;
         root.push = 1;
@@ -560,7 +562,7 @@ export component IconButton inherits Rectangle {
     if !root.plays: Icon {
         text: root.glyph;
         font-size: touch.pressed ? root.glyph-size - 2px : root.glyph-size;
-        animate font-size { duration: 240ms; easing: Motion.bounce; }
+        animate font-size { duration: 170ms; easing: Motion.bounce; }
         color: root.filled ? root.on-accent : root.tint;
     }
     changed pressed => { if (root.pressed && root.plays) { hop.go(); } }
@@ -613,7 +615,7 @@ export component Toggle inherits Rectangle {
         height: 18px;
         border-radius: 9px;
         background: root.on ? root.on-accent : Theme.text;
-        animate x { duration: 300ms; easing: Motion.bounce; }
+        animate x { duration: 210ms; easing: Motion.bounce; }
     }
 }
 
@@ -661,7 +663,7 @@ export component Slider inherits Rectangle {
         height: touch.pressed ? 26px : touch.has-hover ? 24px : 20px;
         border-radius: 2px;
         background: Theme.text;
-        animate height { duration: 260ms; easing: Motion.bounce; }
+        animate height { duration: 180ms; easing: Motion.bounce; }
     }
     touch := TouchArea {
         moved => { if (self.pressed) { root.moved(clamp(self.mouse-x / self.width, 0, 1)); } }
