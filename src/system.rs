@@ -55,6 +55,12 @@ pub fn battery() -> Battery {
     battery_from(status.BatteryFlag, status.ACLineStatus, status.BatteryLifePercent)
 }
 
+/// Pil tasarrufu açık mı?
+pub fn saves_battery() -> bool {
+    let mut status = SYSTEM_POWER_STATUS::default();
+    unsafe { GetSystemPowerStatus(&mut status) }.is_ok() && status.SystemStatusFlag == 1
+}
+
 /// Bayrak: 128 pil yok, 255 bilinmiyor. Yüzde: 255 bilinmiyor.
 fn battery_from(flag: u8, ac: u8, percent: u8) -> Battery {
     let present = flag & 128 == 0 && percent <= 100;

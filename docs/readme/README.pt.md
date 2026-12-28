@@ -44,7 +44,7 @@ Aplicações fixadas, as mais usadas e a lista completa, como já conhece do Win
 
 ### 🎨 Seu visual
 
-32 temas, sete deles em duas cores, e estilos de barra já prontos: vidro líquido, vidro fosco, cristal, faixa fosca, reflexo, totalmente transparente e aspeto Windows 11. Cada widget pode ter a sua cor. Em baixo, em cima, à esquerda ou à direita, em todos os ecrãs.
+32 temas, sete deles em duas cores, e estilos de barra já prontos: Gota, Vapor, Quartzo, Névoa, Lago, Ar e Clássico. Cada widget pode ter a sua cor. Em baixo, em cima, à esquerda ou à direita, em todos os ecrãs.
 
 <img src="../../docs/img/stiller-en.webp" alt="Seu visual" width="100%">
 

@@ -3134,26 +3134,23 @@ msgstr "Cotton candy"
 msgid "Limonata"
 msgstr "Lemonade"
 
-msgid "Sıvı cam"
-msgstr "Liquid glass"
+msgid "Damla"
+msgstr "Droplet"
 
-msgid "Buzlu cam"
-msgstr "Frosted"
+msgid "Buğu"
+msgstr "Mist"
 
-msgid "Kristal"
-msgstr "Crystal"
+msgid "Billur"
+msgstr "Quartz"
 
-msgid "Buzlu şerit"
-msgstr "Frosted strip"
+msgid "Sis"
+msgstr "Fog"
 
-msgid "Yansıma"
-msgstr "Reflection"
+msgid "Göl"
+msgstr "Lake"
 
-msgid "Tam saydam"
-msgstr "Fully clear"
-
-msgid "Windows 11"
-msgstr "Windows 11"
+msgid "Hava"
+msgstr "Air"
 
 msgid "Bar stili"
 msgstr "Bar style"
@@ -3190,3 +3187,36 @@ msgstr "App settings"
 
 msgid "Windows bu uygulamayı kaldırmadı"
 msgstr "Windows did not uninstall this app"
+
+msgid "Enerji tasarrufu"
+msgstr "Energy saver"
+
+msgid "Yapay zekâ limitleri"
+msgstr "AI limits"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "How much of your Claude Code, Codex and Antigravity limits is used. Scroll to pick the program, click to see them all."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex or Antigravity (agy) was not found on this PC."
+
+msgid "Soruluyor…"
+msgstr "Asking…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Resets in {}"
+
+msgid "{} saatlik limit"
+msgstr "{}-hour limit"
+
+msgid "{} günlük limit"
+msgstr "{}-day limit"
+
+msgid "Haftalık limit"
+msgstr "Weekly limit"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Not signed in, click to sign in"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Not answering right now"

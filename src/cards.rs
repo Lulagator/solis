@@ -11,6 +11,8 @@ use crate::lang::tr;
 use crate::almanac::{self, CITIES};
 use crate::calendar::Date;
 use crate::catalog::{self, Pixels};
+use crate::feeds::FRESH_LIMITS;
+use crate::limits::{Problem, Report, Tool};
 use crate::finance::{self, Asset, Range};
 use crate::gauges::link_speed;
 use crate::meters::size;
@@ -715,6 +717,12 @@ impl Cards {
                     .collect();
                 (CardState { note: note.into(), ..none }, lines)
             }
+            Card::Limits => {
+                app.feeds.want_limits(FRESH_LIMITS);
+                let reports = app.feeds.limits();
+                let note = if reports.is_some() { tr("Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı.") } else { tr("Soruluyor…") };
+                (CardState { note: note.into(), ..none }, limit_rows(&reports.unwrap_or_default()).into_iter().map(|(_, line)| line).collect())
+            }
             Card::Usage => {
                 app.usage.settle(app);
                 let week = app.usage.week.get();
@@ -810,6 +818,16 @@ impl Cards {
                 let title = self.title_of(card, row);
                 let link = app.feeds.deals().and_then(|deals| deals.into_iter().find(|d| d.title == title).map(|d| d.link));
                 self.leave_to(app, link);
+            }
+            // Yalnızca girişi olmayan programın satırı bir şey açar.
+            Card::Limits => {
+                let tool = limit_rows(&app.feeds.limits().unwrap_or_default()).get(row).and_then(|(tool, _)| *tool);
+                if let Some(tool) = tool {
+                    self.leave_to(app, None);
+                    if let Err(e) = tool.sign_in() {
+                        crate::log(&format!("giriş penceresi açılamadı: {e}"));
+                    }
+                }
             }
             Card::Favorites => {
                 let id = app.search.favorites(row + 1).pop().map(|(_, id)| catalog::shell_name(&id));
@@ -1044,6 +1062,24 @@ impl Cards {
 }
 
 /// Bedava oyunun bitmesine ya da başlamasına kalan süre.
+/// Limit kartının satırları; girişi eksik olanın yanında açılacak program durur.
+fn limit_rows(reports: &[Report]) -> Vec<(Option<Tool>, Line)> {
+    let now = crate::games::now();
+    let mut rows = Vec::new();
+    for Report { tool, limits } in reports {
+        match limits {
+            Ok(limits) => rows.extend(limits.iter().map(|limit| {
+                let left = limit.resets.map(|at| trf!("{} sonra sıfırlanır", almanac::duration((at - now).max(1) as u64)));
+                let detail = left.map_or(limit.span.text(), |left| format!("{} · {left}", limit.span.text()));
+                (None, Line { detail: detail.into(), value: trf!("%{}", limit.percent()).into(), share: limit.used.min(1.0), warn: limit.is_low(), ..line("", tool.name()) })
+            })),
+            Err(Problem::SignedOut) => rows.push((Some(*tool), Line { detail: tr("Giriş yapılmamış, yapmak için tıkla").into(), ..line("", tool.name()) })),
+            Err(Problem::Silent) => rows.push((None, Line { detail: tr("Şu an cevap vermiyor").into(), ..line("", tool.name()) })),
+        }
+    }
+    rows
+}
+
 pub fn gift_time(gift: &crate::games::Gift) -> String {
     let now = crate::games::now();
     let left = |until: i64| almanac::duration((until - now).max(0) as u64);

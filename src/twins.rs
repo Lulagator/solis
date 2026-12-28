@@ -38,6 +38,7 @@ pub struct Twins {
 
 impl Drop for Twin {
     fn drop(&mut self) {
+        self.bar.hiding.forget();
         self.bar.remove();
         let _ = self.ui.hide();
     }
@@ -150,6 +151,7 @@ impl Twins {
                 app.apply_colors();
                 self.show();
                 app.sync_sleep();
+                app.tuck.sync(app);
             }
             Err(e) => crate::log(&format!("öteki ekrandaki bar açılamadı: {e}")),
         }
@@ -188,6 +190,7 @@ impl Twins {
             Event::Moved => {
                 self.show();
                 app.sync_sleep();
+                app.tuck.sync(app);
                 if self.seat.borrow().as_ref().is_some_and(|t| t.name == name) {
                     app.close_popups();
                 }

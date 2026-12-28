@@ -25,6 +25,7 @@ use crate::calendar::Date;
 use crate::cards::{self, clock as hm};
 use crate::catalog;
 use crate::countdown::Countdown;
+use crate::feeds::SLOW_LIMITS;
 use crate::finance::{self, Asset, Range};
 use crate::lens::Job;
 use crate::matching::one_line;
@@ -636,6 +637,18 @@ impl Tiles {
                 None => tile("\u{E8EC}", missing(deals_failed)),
             });
         }
+        if app.board.shows(Kind::Limits) {
+            let reports = app.feeds.limits();
+            // Önce dolmaya en yakın olan, tekerlekle programlar tek tek.
+            let shown = reports.as_ref().and_then(|reports| match at(Kind::Limits, reports.len() + 1) {
+                0 => reports.iter().filter(|r| r.fullest().is_some()).max_by(|a, b| a.fullest().map_or(0.0, |l| l.used).total_cmp(&b.fullest().map_or(0.0, |l| l.used))),
+                which => reports.get(which - 1),
+            });
+            self.set(Kind::Limits, match shown {
+                Some(report) => Tile { sub: report.tool.short().into(), ..report.fullest().map_or(ring(0.0, "–".into()), |limit| percent(limit.percent())) },
+                None => ring(0.0, if reports.is_some() { "–" } else { "…" }.into()),
+            });
+        }
     }
 
     /// Bugün en çok kullanılan uygulama.
@@ -661,6 +674,9 @@ impl Tiles {
         }
         if app.board.shows(Kind::Deals) {
             app.feeds.want_deals();
+        }
+        if app.board.shows(Kind::Limits) {
+            app.feeds.want_limits(SLOW_LIMITS);
         }
         self.feeds_changed(app);
     }
@@ -1461,10 +1477,11 @@ impl Tiles {
                 self.change_saved(|s| s.stock = cards::step(s.stock, by, s.stocks.len().max(1)));
                 self.update_feeds(app);
             }
-            _ if STORIES.contains(&kind) || matches!(kind, Kind::FreeGame | Kind::Deals) => {
+            _ if STORIES.contains(&kind) || matches!(kind, Kind::FreeGame | Kind::Deals | Kind::Limits) => {
                 let count = match kind {
                     Kind::FreeGame => app.feeds.gifts().map_or(0, |g| g.len()),
                     Kind::Deals => app.feeds.deals().map_or(0, |d| d.len()),
+                    Kind::Limits => app.feeds.limits().map_or(0, |r| r.len() + 1),
                     _ => cards::topic_of(kind).map_or(0, |t| app.feeds.news(t).len()),
                 }
                 .max(1);

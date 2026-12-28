@@ -44,7 +44,7 @@ Les applications épinglées, les plus utilisées et la liste complète, comme v
 
 ### 🎨 Votre style
 
-32 thèmes, dont sept en deux couleurs, et des styles de barre tout prêts : verre liquide, verre dépoli, cristal, bande dépolie, reflet, transparence totale et aspect Windows 11. Chaque widget peut avoir sa couleur. En bas, en haut, à gauche ou à droite, sur chaque écran.
+32 thèmes, dont sept en deux couleurs, et des styles de barre tout prêts : Goutte, Buée, Quartz, Brume, Lac, Air et Classique. Chaque widget peut avoir sa couleur. En bas, en haut, à gauche ou à droite, sur chaque écran.
 
 <img src="../../docs/img/stiller-en.webp" alt="Votre style" width="100%">
 

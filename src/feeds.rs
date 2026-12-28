@@ -8,12 +8,17 @@ use std::time::{Duration, Instant};
 use crate::finance::{self, Asset, Quote, Range};
 use crate::games::{self, Deal, Gift};
 use crate::news::{self, Item, Topic};
+use crate::limits::{self, Report};
 use crate::{App, catalog};
 
 const QUOTE_AGE: Duration = Duration::from_secs(5 * 60);
 const NEWS_AGE: Duration = Duration::from_secs(15 * 60);
 /// Mağazaların listeleri günde bir iki kez değişir.
 const GAMES_AGE: Duration = Duration::from_secs(60 * 60);
+/// Limitleri sormak birkaç program açar; bardaki sayı için sık sorulmaz.
+pub const SLOW_LIMITS: Duration = Duration::from_secs(10 * 60);
+/// Kartı açan güncelini görmek ister.
+pub const FRESH_LIMITS: Duration = Duration::from_secs(60);
 /// Hata sonrası bu kadar beklenir.
 const RETRY: Duration = Duration::from_secs(60);
 
@@ -66,6 +71,7 @@ pub struct Feeds {
     news: RefCell<Shelf<Topic, Vec<Item>>>,
     gifts: RefCell<Shelf<(), Vec<Gift>>>,
     deals: RefCell<Shelf<(), Vec<Deal>>>,
+    limits: RefCell<Shelf<(), Vec<Report>>>,
 }
 
 impl Feeds {
@@ -116,6 +122,20 @@ impl Feeds {
         catalog::worker(move || {
             let deals = games::deals().inspect_err(|e| crate::log(&format!("indirimler alınamadı: {e}")));
             arrived(move |app| app.feeds.deals.borrow_mut().answer((), turn, deals, Instant::now()));
+        });
+    }
+
+    /// Kurulu yapay zekâ programlarının limitleri. Daha sorulmadıysa `None`.
+    pub fn limits(&self) -> Option<Vec<Report>> {
+        let now = games::now();
+        self.limits.borrow().ready.get(&()).map(|(reports, _)| reports.iter().map(|r| r.clone().at(now)).collect())
+    }
+
+    pub fn want_limits(&self, age: Duration) {
+        let Some(turn) = self.limits.borrow_mut().ask(&(), age, Instant::now()) else { return };
+        catalog::worker(move || {
+            let reports = limits::ask();
+            arrived(move |app| app.feeds.limits.borrow_mut().answer((), turn, Ok(reports), Instant::now()));
         });
     }
 

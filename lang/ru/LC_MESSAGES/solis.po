@@ -3134,26 +3134,23 @@ msgstr "Сахарная вата"
 msgid "Limonata"
 msgstr "Лимонад"
 
-msgid "Sıvı cam"
-msgstr "Жидкое стекло"
+msgid "Damla"
+msgstr "Капля"
 
-msgid "Buzlu cam"
-msgstr "Матовое"
+msgid "Buğu"
+msgstr "Дымка"
 
-msgid "Kristal"
-msgstr "Кристалл"
+msgid "Billur"
+msgstr "Кварц"
 
-msgid "Buzlu şerit"
-msgstr "Матовая полоса"
+msgid "Sis"
+msgstr "Туман"
 
-msgid "Yansıma"
-msgstr "Отражение"
+msgid "Göl"
+msgstr "Озеро"
 
-msgid "Tam saydam"
-msgstr "Прозрачный"
-
-msgid "Windows 11"
-msgstr "Windows 11"
+msgid "Hava"
+msgstr "Воздух"
 
 msgid "Bar stili"
 msgstr "Стиль панели"
@@ -3190,3 +3187,36 @@ msgstr "Параметры приложения"
 
 msgid "Windows bu uygulamayı kaldırmadı"
 msgstr "Windows не удалила это приложение"
+
+msgid "Enerji tasarrufu"
+msgstr "Экономия энергии"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Лимиты ИИ"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Сколько израсходовано из лимитов Claude Code, Codex и Antigravity. Колесо выбирает программу, щелчок показывает все."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex или Antigravity (agy) не найдены на этом компьютере."
+
+msgid "Soruluyor…"
+msgstr "Запрос…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Сброс через {}"
+
+msgid "{} saatlik limit"
+msgstr "Лимит на {} ч"
+
+msgid "{} günlük limit"
+msgstr "Лимит на {} дн."
+
+msgid "Haftalık limit"
+msgstr "Недельный лимит"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Вход не выполнен, щёлкните, чтобы войти"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Сейчас не отвечает"

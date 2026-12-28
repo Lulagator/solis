@@ -1012,8 +1012,8 @@ component IslandWidget inherits Rectangle {
         touch := TouchArea {
             clicked => { if (Data.timer-over) { Data.timer-cancel(); } else if (Data.flash.kind == 2) { Data.flash-clicked(); } else { Data.island-clicked(root.absolute-position.x + root.width / 2, root.width); } }
             scroll-event(event) => {
-                if (Data.media-active && event.delta-y != 0) {
-                    Data.media-volume-scrolled(event.delta-y > 0 ? 1 : -1);
+                if (event.delta-y != 0) {
+                    Data.island-scrolled(event.delta-y > 0 ? 1 : -1);
                     return accept;
                 }
                 reject
@@ -1250,8 +1250,8 @@ component UprightIsland inherits Rectangle {
     touch := TouchArea {
         clicked => { if (Data.timer-over) { Data.timer-cancel(); } else { Data.island-clicked(root.absolute-position.y + root.height / 2, root.width); } }
         scroll-event(event) => {
-            if (Data.media-active && event.delta-y != 0) {
-                Data.media-volume-scrolled(event.delta-y > 0 ? 1 : -1);
+            if (event.delta-y != 0) {
+                Data.island-scrolled(event.delta-y > 0 ? 1 : -1);
                 return accept;
             }
             reject

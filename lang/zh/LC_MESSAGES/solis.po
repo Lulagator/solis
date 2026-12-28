@@ -3134,26 +3134,23 @@ msgstr "棉花糖"
 msgid "Limonata"
 msgstr "柠檬水"
 
-msgid "Sıvı cam"
-msgstr "液态玻璃"
+msgid "Damla"
+msgstr "水滴"
 
-msgid "Buzlu cam"
-msgstr "磨砂"
+msgid "Buğu"
+msgstr "薄雾"
 
-msgid "Kristal"
-msgstr "水晶"
+msgid "Billur"
+msgstr "石英"
 
-msgid "Buzlu şerit"
-msgstr "磨砂条"
+msgid "Sis"
+msgstr "浓雾"
 
-msgid "Yansıma"
-msgstr "倒影"
+msgid "Göl"
+msgstr "湖面"
 
-msgid "Tam saydam"
-msgstr "全透明"
-
-msgid "Windows 11"
-msgstr "Windows 11"
+msgid "Hava"
+msgstr "空气"
 
 msgid "Bar stili"
 msgstr "栏样式"
@@ -3190,3 +3187,36 @@ msgstr "应用设置"
 
 msgid "Windows bu uygulamayı kaldırmadı"
 msgstr "Windows 未能卸载此应用"
+
+msgid "Enerji tasarrufu"
+msgstr "节能模式"
+
+msgid "Yapay zekâ limitleri"
+msgstr "AI 额度"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Claude Code、Codex 和 Antigravity 的额度已用多少。滚动滚轮选择程序，点击查看全部。"
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "这台电脑上没有找到 Claude Code、Codex 或 Antigravity (agy)。"
+
+msgid "Soruluyor…"
+msgstr "正在查询…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "{}后重置"
+
+msgid "{} saatlik limit"
+msgstr "{} 小时额度"
+
+msgid "{} günlük limit"
+msgstr "{} 天额度"
+
+msgid "Haftalık limit"
+msgstr "每周额度"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "未登录，点击登录"
+
+msgid "Şu an cevap vermiyor"
+msgstr "暂时没有响应"

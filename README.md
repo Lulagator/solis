@@ -44,7 +44,7 @@ Pinned apps, the ones you use most and the full list, the way you know it from W
 
 ### 🎨 Your look
 
-32 themes, seven of them in two colors, and ready-made bar styles: liquid glass, frosted glass, crystal, frosted strip, reflection, fully clear and a Windows 11 look. Every widget can have its own color. Bottom, top, left or right, on every screen.
+32 themes, seven of them in two colors, and ready-made bar styles: Droplet, Mist, Quartz, Fog, Lake, Air and Classic. Every widget can have its own color. Bottom, top, left or right, on every screen.
 
 <img src="docs/img/stiller-en.webp" alt="Your look" width="100%">
 

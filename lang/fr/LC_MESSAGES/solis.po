@@ -3134,26 +3134,23 @@ msgstr "Barbe à papa"
 msgid "Limonata"
 msgstr "Limonade"
 
-msgid "Sıvı cam"
-msgstr "Verre liquide"
+msgid "Damla"
+msgstr "Goutte"
 
-msgid "Buzlu cam"
-msgstr "Verre dépoli"
+msgid "Buğu"
+msgstr "Buée"
 
-msgid "Kristal"
-msgstr "Cristal"
+msgid "Billur"
+msgstr "Quartz"
 
-msgid "Buzlu şerit"
-msgstr "Bande dépolie"
+msgid "Sis"
+msgstr "Brume"
 
-msgid "Yansıma"
-msgstr "Reflet"
+msgid "Göl"
+msgstr "Lac"
 
-msgid "Tam saydam"
-msgstr "Transparent"
-
-msgid "Windows 11"
-msgstr "Windows 11"
+msgid "Hava"
+msgstr "Air"
 
 msgid "Bar stili"
 msgstr "Style de la barre"
@@ -3190,3 +3187,36 @@ msgstr "Paramètres de l'app"
 
 msgid "Windows bu uygulamayı kaldırmadı"
 msgstr "Windows n'a pas désinstallé cette app"
+
+msgid "Enerji tasarrufu"
+msgstr "Économiseur d’énergie"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Limites d’IA"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "La part utilisée de vos limites Claude Code, Codex et Antigravity. Molette pour choisir le programme, clic pour tout voir."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex ou Antigravity (agy) est introuvable sur ce PC."
+
+msgid "Soruluyor…"
+msgstr "Interrogation…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Réinitialisation dans {}"
+
+msgid "{} saatlik limit"
+msgstr "Limite de {} h"
+
+msgid "{} günlük limit"
+msgstr "Limite de {} jours"
+
+msgid "Haftalık limit"
+msgstr "Limite hebdomadaire"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Non connecté, cliquez pour vous connecter"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Ne répond pas pour le moment"

@@ -77,6 +77,7 @@ fn info(switch: Switch) -> SwitchInfo {
         Switch::Desktop => ("\u{E7F4}", tr("Masaüstü"), "ms-settings:multitasking", None),
         Switch::Lock => ("\u{E72E}", tr("Kilitle"), "ms-settings:signinoptions", None),
         Switch::Files => ("\u{E8B7}", tr("Dosyalar"), "ms-settings:storagesense", None),
+        Switch::Saver => ("\u{E8BE}", tr("Enerji tasarrufu"), "ms-settings:powersleep", None),
     };
     SwitchInfo { glyph, name, settings, page }
 }
@@ -96,6 +97,17 @@ pub struct QuickBox {
     tiles: RefCell<Vec<QuickTile>>,
     rows: RefCell<Vec<QuickRow>>,
     awake: Cell<bool>,
+}
+
+/// Windows ayarı uygulayınca haber verir ve kutu yenilenir. Uygulamadıysa
+/// (yönetici kapatmış olabilir) kullanıcı ayar sayfasında bulsun.
+fn toggle_saver(on: bool) {
+    screen::set_saving(on);
+    Timer::single_shot(Duration::from_millis(1500), move || {
+        if screen::is_saving() != on {
+            launch("ms-settings:powersleep");
+        }
+    });
 }
 
 fn later(action: fn(&App)) {
@@ -322,6 +334,7 @@ impl QuickBox {
                 crate::lock();
             }
             Switch::Files => self.leave_to("explorer.exe"),
+            Switch::Saver => toggle_saver(!screen::is_saving()),
         }
         self.refresh(app);
     }
@@ -477,6 +490,7 @@ impl QuickBox {
             }
             Switch::Dark => (is_dark(), on_off(is_dark())),
             Switch::Night => (screen::is_warm(), on_off(screen::is_warm())),
+            Switch::Saver => (screen::is_saving(), on_off(screen::is_saving())),
             Switch::Awake => (self.awake.get(), if self.awake.get() { tr("Uyumayacak").into() } else { tr("Kapalı").into() }),
             Switch::Mic => {
                 let level = self.level(Device::Microphone);

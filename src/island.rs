@@ -112,8 +112,8 @@ pub fn connect_media(data: &Data) {
     data.on_media_mute(|| {
         with_app(|app| app.mixer.toggle_music());
     });
-    data.on_media_volume_scrolled(|by| {
-        with_app(|app| app.mixer.nudge_music(app, by as f32 * 0.02));
+    data.on_island_scrolled(|by| {
+        with_app(|app| app.quick.change_volume(app, crate::audio::Device::Speaker, by as f32 * 0.02));
     });
     data.on_timer_toggle(|| {
         with_app(|app| match app.island.counting(app).map(|c| c.kind) {

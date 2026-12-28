@@ -46,10 +46,11 @@ pub enum Switch {
     Desktop,
     Lock,
     Files,
+    Saver,
 }
 
 impl Switch {
-    pub const ALL: [Switch; 16] = [
+    pub const ALL: [Switch; 17] = [
         Switch::Network,
         Switch::Bluetooth,
         Switch::Output,
@@ -66,6 +67,7 @@ impl Switch {
         Switch::Desktop,
         Switch::Lock,
         Switch::Files,
+        Switch::Saver,
     ];
 }
 
@@ -664,7 +666,7 @@ mod tests {
 
     #[test]
     fn widgets_that_no_longer_exist_are_skipped() {
-        let old = "left = [\"gemini\", \"clock\", \"instagram\"]\npanel = [\"x\", \"limits\", \"calendar\", \"todos\"]\nquick = [\"yok\", \"dark\"]\n[widths]\ngoogle = 90\nclock = 96";
+        let old = "left = [\"gemini\", \"clock\", \"instagram\"]\npanel = [\"x\", \"deepseek\", \"calendar\", \"todos\"]\nquick = [\"yok\", \"dark\"]\n[widths]\ngoogle = 90\nclock = 96";
         let layout = Layout::parse(old).unwrap();
         assert_eq!((layout.left, layout.panel, layout.quick), (vec![Clock], vec![Card::Calendar, Card::Todos], vec![Switch::Dark]));
         assert_eq!(layout.widths, BTreeMap::from([(Clock, 96)]));

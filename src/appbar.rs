@@ -15,7 +15,7 @@ use windows::Win32::System::SystemServices::*;
 use windows::Win32::UI::Controls::WM_MOUSELEAVE;
 use windows::Win32::UI::Shell::*;
 use windows::Win32::UI::WindowsAndMessaging::*;
-use windows::core::{PCWSTR, w};
+use windows::core::{GUID, PCWSTR, w};
 
 use crate::config::{Config, Edge};
 use crate::geometry::{self, Rect};
@@ -76,6 +76,8 @@ pub struct AppBar {
     /// `hover_center`daki simgenin sırası; fare ayrılınca da durur.
     pub hover_row: Cell<usize>,
     pub editing: Cell<bool>,
+    /// Ekranı kaplayan pencere varken çekilmesi.
+    pub hiding: crate::tuck::Hiding,
     /// Windows'a göre öndeki pencere ekranı kaplıyor.
     covered: Cell<bool>,
     fullscreen: Cell<bool>,
@@ -129,6 +131,7 @@ impl AppBar {
             hover_center: Cell::default(),
             hover_row: Cell::default(),
             editing: Cell::new(false),
+            hiding: Default::default(),
             covered: Cell::new(false),
             fullscreen: Cell::new(false),
             aside: Cell::new(false),
@@ -161,7 +164,7 @@ impl AppBar {
         if !unsafe { RegisterShellHookWindow(hwnd) }.as_bool() {
             crate::log("açılan pencereler izlenemiyor");
         }
-        for setting in [&GUID_BATTERY_PERCENTAGE_REMAINING, &GUID_ACDC_POWER_SOURCE, &GUID_CONSOLE_DISPLAY_STATE] {
+        for setting in [&GUID_BATTERY_PERCENTAGE_REMAINING, &GUID_ACDC_POWER_SOURCE, &GUID_CONSOLE_DISPLAY_STATE, &crate::screen::SAVER_STATUS] {
             // Tutamak saklanmaz, süreç bitince Windows bırakır.
             if let Err(e) = unsafe { RegisterPowerSettingNotification(HANDLE(hwnd.0), setting, DEVICE_NOTIFY_WINDOW_HANDLE) } {
                 crate::log(&format!("pil ve ekran olayları izlenemiyor: {e}"));
@@ -322,7 +325,7 @@ impl AppBar {
     fn check_space(&'static self) {
         let Some(place) = self.rect.get().filter(|_| self.registered.get()) else { return };
         let Some(screen) = self.monitor() else { return };
-        let own = !self.config.get().hide_for_maximized || self.screen.is_some();
+        let own = !self.config.get().hide_for_maximized;
         // Açılışta Windows'un çubuğu henüz gizlenmemişken yer alınırsa bar onun
         // üstünde asılı kalır; altında boşluk olur.
         // Bar yerindeyken bile Windows'un çubuğu yerini tutmayı sürdürebiliyor;
@@ -379,8 +382,6 @@ impl AppBar {
         }
         // Çekilen bar yer ayırmaz: büyüyen pencere bütün ekranı kaplar. Kaydı
         // yine de durur, tam ekran haberleri onunla gelir.
-        // Öteki ekranların barı çekilmez, yerini hep ayırır.
-        let hide_for_maximized = hide_for_maximized && self.screen.is_none();
         let kept = if hide_for_maximized { 0 } else { height };
         let mut asked = APPBARDATA { rc: to_win(geometry::strip(from_win(data.rc), edge, kept)), ..data };
         unsafe { SHAppBarMessage(ABM_SETPOS, &mut asked) };
@@ -510,6 +511,11 @@ unsafe extern "system" fn subclass(
             (bar.on_event)(Event::Sleep);
             next()
         }
+        WM_POWERBROADCAST if let Some(state) = power_state(wparam, lparam, &crate::screen::SAVER_STATUS) => {
+            crate::screen::saver_changed(state);
+            (bar.on_event)(Event::TimeOrPower);
+            next()
+        }
         WM_TIMECHANGE | WM_POWERBROADCAST => {
             (bar.on_event)(Event::TimeOrPower);
             next()
@@ -585,13 +591,18 @@ unsafe extern "system" fn subclass(
 
 /// Ekranın açılıp kapandığı haberi mi, ve açık mı?
 fn screen_state(wparam: WPARAM, lparam: LPARAM) -> Option<bool> {
+    // 0 kapalı, 1 açık, 2 kısık.
+    power_state(wparam, lparam, &GUID_CONSOLE_DISPLAY_STATE).map(|state| state != 0)
+}
+
+/// Bu güç ayarının haberiyse yeni değeri; dinlenenlerin değeri tek bayta sığar.
+fn power_state(wparam: WPARAM, lparam: LPARAM, which: &GUID) -> Option<u32> {
     if wparam.0 as u32 != PBT_POWERSETTINGCHANGE || lparam.0 == 0 {
         return None;
     }
     // Windows'un verdiği yapı mesaj boyunca geçerli.
     let setting = unsafe { &*(lparam.0 as *const POWERBROADCAST_SETTING) };
-    // 0 kapalı, 1 açık, 2 kısık.
-    (setting.PowerSetting == GUID_CONSOLE_DISPLAY_STATE).then(|| setting.Data[0] != 0)
+    (setting.PowerSetting == *which).then(|| setting.Data[0].into())
 }
 
 fn to_win(r: Rect) -> RECT {

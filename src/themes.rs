@@ -106,13 +106,13 @@ choices!(
     /// Barın hazır görünüşleri. Yalnızca barı değiştirir, renkler temadan gelir.
     Style {
         Own "own" "Temanınki";
-        Liquid "liquid" "Sıvı cam";
-        Frosted "frosted" "Buzlu cam";
-        Crystal "crystal" "Kristal";
-        Flat "flat" "Buzlu şerit";
-        Mirror "mirror" "Yansıma";
-        Clear "clear" "Tam saydam";
-        Windows "windows" "Windows 11";
+        Liquid "liquid" "Damla";
+        Frosted "frosted" "Buğu";
+        Crystal "crystal" "Billur";
+        Flat "flat" "Sis";
+        Mirror "mirror" "Göl";
+        Clear "clear" "Hava";
+        Windows "windows" "Klasik";
     }
 );
 

@@ -2,6 +2,7 @@
 //! masaüstü simgeleri; bir de güç modu.
 
 use std::path::PathBuf;
+use std::sync::atomic::{AtomicU32, Ordering};
 use std::{fs, io};
 
 use windows::Win32::Devices::Display::*;
@@ -260,6 +261,39 @@ pub fn set_power_mode(which: usize) {
     let result = unsafe { PowerSetActiveOverlayScheme(POWER_MODES[which.min(2)].2) };
     if result != 0 {
         crate::log(&format!("güç modu değiştirilemedi: {result}"));
+    }
+}
+
+/// Windows'un enerji tasarrufunun hali; ilk haber gelene kadar bilinmez.
+static SAVING: AtomicU32 = AtomicU32::new(u32::MAX);
+/// GUID_ENERGY_SAVER_STATUS: 0 kapalı, 1 açık, 2 daha çok tasarruf.
+pub const SAVER_STATUS: GUID = GUID::from_u128(0x550e8400_e29b_41d4_a716_446655440000);
+/// Windows'un kendi hızlı ayarındaki düğmenin yazdığı yer. Belgelenmiş bir yolu
+/// yok; yönetici izni istemez, bilgisayar yeniden başlayınca kendiliğinden silinir.
+const SAVER_CHOICE: u64 = 0x41c6_013d_a3bc_3075;
+
+#[link(name = "ntdll")]
+unsafe extern "system" {
+    fn NtUpdateWnfStateData(name: *const u64, data: *const u32, size: u32, kind: *const GUID, scope: *const core::ffi::c_void, stamp: u32, check: u32) -> i32;
+}
+
+pub fn saver_changed(state: u32) {
+    SAVING.store(state, Ordering::Relaxed);
+}
+
+pub fn is_saving() -> bool {
+    match SAVING.load(Ordering::Relaxed) {
+        // Eski Windows yalnızca pil tasarrufunu bildirir.
+        u32::MAX => crate::system::saves_battery(),
+        state => state != 0,
+    }
+}
+
+pub fn set_saving(on: bool) {
+    let choice = if on { 1 } else { 2 };
+    let result = unsafe { NtUpdateWnfStateData(&SAVER_CHOICE, &choice, 4, std::ptr::null(), std::ptr::null(), 0, 0) };
+    if result < 0 {
+        crate::log(&format!("enerji tasarrufu değiştirilemedi: {result:#x}"));
     }
 }
 

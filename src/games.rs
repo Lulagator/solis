@@ -125,7 +125,7 @@ fn page(game: &Value) -> String {
 }
 
 /// "2026-12-27T16:00:00.000Z"
-fn minute(date: &Value) -> Option<i64> {
+pub fn minute(date: &Value) -> Option<i64> {
     let (day, time) = date.as_str()?.split_once('T')?;
     let part = |at: usize| time.get(at..at + 2)?.parse::<i64>().ok();
     Some(Date::parse(day)?.to_days() * 1440 + part(0)? * 60 + part(3)?)

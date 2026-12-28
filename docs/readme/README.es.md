@@ -44,7 +44,7 @@ Las aplicaciones ancladas, las que más usas y la lista completa, como ya las co
 
 ### 🎨 Tu estilo
 
-32 temas, siete de ellos en dos colores, y estilos de barra ya preparados: cristal líquido, cristal esmerilado, cristal puro, franja esmerilada, reflejo, transparente y aspecto Windows 11. Cada widget puede tener su propio color. Abajo, arriba, a la izquierda o a la derecha, en cada pantalla.
+32 temas, siete de ellos en dos colores, y estilos de barra ya preparados: Gota, Vaho, Cuarzo, Niebla, Lago, Aire y Clásico. Cada widget puede tener su propio color. Abajo, arriba, a la izquierda o a la derecha, en cada pantalla.
 
 <img src="../../docs/img/stiller-en.webp" alt="Tu estilo" width="100%">
 

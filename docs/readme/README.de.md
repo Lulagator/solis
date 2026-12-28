@@ -44,7 +44,7 @@ Angeheftete Apps, deine meistgenutzten und die ganze Liste, so wie du es von Win
 
 ### 🎨 Dein Aussehen
 
-32 Designs, sieben davon zweifarbig, und fertige Leistenstile: flüssiges Glas, Milchglas, Kristall, Milchglasstreifen, Spiegelung, ganz durchsichtig und ein Windows-11-Look. Jedes Widget kann seine eigene Farbe haben. Unten, oben, links oder rechts, auf jedem Bildschirm.
+32 Designs, sieben davon zweifarbig, und fertige Leistenstile: Tropfen, Dunst, Quarz, Nebel, See, Luft und Klassisch. Jedes Widget kann seine eigene Farbe haben. Unten, oben, links oder rechts, auf jedem Bildschirm.
 
 <img src="../../docs/img/stiller-en.webp" alt="Dein Aussehen" width="100%">
 

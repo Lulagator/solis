@@ -250,6 +250,7 @@ kinds! {
     #[serde(alias = "fox")] Sunny Sunny 9 40 () "\u{E706}" "Güneş arkadaş" "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar.";
 
     Profiles Tile 9 285 (Profiles) "\u{E748}" "Profiller" "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç.";
+    Limits Ring 9 25 (Limits) "\u{EC4A}" "Yapay zekâ limitleri" "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör.";
     Scenes Button 9 205 (Scenes) "\u{E90D}" "Pencere düzenleri" "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin.";
     Shelf Tile 9 35 (Shelf) "\u{E7B8}" "Dosya rafı" "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle.";
     Snippets Button 9 135 (Snippets) "\u{E7BC}" "Hazır metinler" "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır.";
@@ -298,6 +299,7 @@ cards! {
     Gifts "\u{E7FC}" 200 1 "Bedava oyunlar";
     Deals "\u{E8EC}" 100 2 "Steam indirimleri";
     Usage "\u{E916}" 275 1 "Uygulama süreleri";
+    Limits "\u{EC4A}" 25 2 "Yapay zekâ limitleri";
     Calculator "\u{E8EF}" 220 1 "Hesap makinesi";
     Inbox "\u{E91C}" 30 2 "Bildirimler";
     Mail "\u{E715}" 215 2 "Posta";

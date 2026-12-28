@@ -9,13 +9,15 @@ use std::cell::{Cell, RefCell};
 use std::time::{Duration, Instant};
 
 use slint::{Timer, TimerMode};
-use windows::Win32::Foundation::{COLORREF, HINSTANCE, HWND, LPARAM, LRESULT, WPARAM};
-use windows::Win32::Graphics::Gdi::{MONITOR_DEFAULTTONEAREST, MONITOR_DEFAULTTOPRIMARY, MonitorFromPoint, MonitorFromWindow};
+use windows::Win32::Foundation::{COLORREF, HINSTANCE, HWND, LPARAM, LRESULT, POINT, WPARAM};
+use windows::Win32::Graphics::Gdi::{HMONITOR, MONITOR_DEFAULTTONEAREST, MONITOR_DEFAULTTONULL, MonitorFromPoint, MonitorFromWindow};
 use windows::Win32::System::LibraryLoader::GetModuleHandleW;
 use windows::Win32::UI::Accessibility::{HWINEVENTHOOK, SetWinEventHook, UnhookWinEvent};
 use windows::Win32::UI::WindowsAndMessaging::*;
 use windows::core::{PCWSTR, w};
 
+use crate::appbar::AppBar;
+use crate::config::Edge;
 use crate::geometry::{self, Rect};
 use crate::{App, apps, on_ui, with_app};
 
@@ -30,8 +32,15 @@ const STEPS: i32 = 9;
 const THIN: i32 = 2;
 const CLASS: PCWSTR = w!("SolisEdge");
 
+/// Bütün barların ortak yanı: öndeki pencereyi dinleyen kanca.
 #[derive(Default)]
 pub struct Tuck {
+    hook: RefCell<Option<Hook>>,
+}
+
+/// Tek bir barın çekilme hali; her bar kendi ekranındaki pencerelere bakar.
+#[derive(Default)]
+pub struct Hiding {
     /// Çekilmesi gerekirken geçici olarak gösteriliyor.
     out: Cell<bool>,
     until: Cell<Option<Instant>>,
@@ -40,7 +49,6 @@ pub struct Tuck {
     /// Kayma: 0 yerinde, `STEPS` tamamen dışarıda.
     step: Cell<i32>,
     sensor: Cell<Option<HWND>>,
-    hook: RefCell<Option<Hook>>,
 }
 
 /// Öndeki pencerenin büyümesi ve küçülmesi ayrıca haber verilmez; yalnızca o
@@ -48,7 +56,8 @@ pub struct Tuck {
 struct Hook {
     handle: HWINEVENTHOOK,
     window: HWND,
-    large: Cell<bool>,
+    /// Kapladığı ekran; büyük pencere başka ekrana da taşınabilir.
+    fills: Cell<Option<HMONITOR>>,
 }
 
 impl Drop for Hook {
@@ -57,114 +66,33 @@ impl Drop for Hook {
     }
 }
 
+fn bars(app: &App) -> Vec<&'static AppBar> {
+    let mut all = vec![app.bar];
+    app.twins.each(|twin| all.push(twin.bar));
+    all
+}
+
 impl Tuck {
-    /// Pencereler, öndeki pencere ya da ayar değişti.
+    /// Pencereler, öndeki pencere, ekranlar ya da ayar değişti.
     pub fn sync(&self, app: &App) {
         let on = app.bar.config().hide_for_maximized;
         self.follow(on);
-        let hide = on && app.apps.windows_here().iter().any(|hwnd| fills_the_screen(*hwnd));
-        if !hide {
-            self.timer.stop();
-            self.out.set(false);
-            self.until.set(None);
-        }
-        self.settle(app, hide);
-    }
-
-    /// Fare kenara değdi ya da Win tuşuna basıldı.
-    pub fn reveal(&self, app: &App) {
-        if !app.bar.is_tucked() {
-            return;
-        }
-        self.out.set(true);
-        self.watch();
-        self.settle(app, true);
-    }
-
-    /// Bir uygulama dikkat istiyor.
-    pub fn call(&self, app: &App) {
-        self.until.set(Some(Instant::now() + CALL));
-        self.reveal(app);
-    }
-
-    fn watch(&self) {
-        self.timer.start(TimerMode::Repeated, LINGER, || {
-            with_app(|app| {
-                let tuck = &app.tuck;
-                if tuck.until.get().is_some_and(|until| Instant::now() < until) || in_use(app) {
-                    return;
-                }
-                tuck.timer.stop();
-                tuck.out.set(false);
-                tuck.until.set(None);
-                tuck.sync(app);
-            });
-        });
-    }
-
-    /// Barı olması gereken yere kaydırır.
-    fn settle(&self, app: &App, hide: bool) {
-        if hide && !self.out.get() && !app.bar.is_tucked() && in_use(app) {
-            // Kullanıcı şu an barı kullanıyor; işi bitince çekilir.
-            self.out.set(true);
-            self.watch();
-        }
-        let away = hide && !self.out.get();
-        if away == app.bar.is_tucked() {
-            return self.guard_edge(app);
-        }
-        app.bar.set_tucked(away);
-        self.guard_edge(app);
-        if !away {
-            app.bar.set_gone(false);
-            app.bar.slide(self.offset(app));
-            app.shown_changed();
-        } else {
-            app.hide_tooltip();
-        }
-        self.slide.start(TimerMode::Repeated, FRAME, || {
-            with_app(|app| app.tuck.frame(app));
-        });
-    }
-
-    fn frame(&self, app: &App) {
-        let goal = if app.bar.is_tucked() { STEPS } else { 0 };
-        let step = self.step.get() + (goal - self.step.get()).signum();
-        self.step.set(step);
-        app.bar.slide(self.offset(app));
-        if step == goal {
-            self.slide.stop();
-            if goal == STEPS {
-                // Dışarıdaki bar çizilmesin, bellek de tutmasın.
-                app.bar.set_gone(true);
-                app.shown_changed();
+        let filled: Vec<HMONITOR> = if on { app.apps.windows_here().into_iter().filter_map(filled_screen).collect() } else { Vec::new() };
+        for bar in bars(app) {
+            let hide = !filled.is_empty() && filled.contains(&screen_of(bar));
+            if !hide {
+                bar.hiding.rest();
             }
+            settle(app, bar, hide);
         }
     }
 
-    fn offset(&self, app: &App) -> i32 {
-        let rect = app.bar.rect();
-        let edge = app.bar.config().edge;
-        let thickness = if edge.is_upright() { rect.right - rect.left } else { rect.bottom - rect.top };
-        let far = eased(self.step.get(), thickness);
-        if edge.is_near() { -far } else { far }
-    }
-
-    fn guard_edge(&self, app: &App) {
-        let on = app.bar.is_tucked() && !app.bar.is_fullscreen();
-        if !on && self.sensor.get().is_none() {
-            return;
+    /// Bir uygulama dikkat istiyor; simgesi her barda durur.
+    pub fn call(&self, app: &App) {
+        for bar in bars(app) {
+            bar.hiding.until.set(Some(Instant::now() + CALL));
+            reveal(app, bar);
         }
-        let Some(sensor) = self.sensor.get().or_else(|| {
-            let made = open_sensor().map_err(|e| crate::log(&format!("ekran kenarı izlenemiyor: {e}"))).ok();
-            self.sensor.set(made);
-            made
-        }) else {
-            return;
-        };
-        let Rect { left, top, right, bottom } = geometry::strip(app.bar.rect(), app.bar.config().edge, THIN);
-        let flags = SWP_NOACTIVATE | if on { SWP_SHOWWINDOW } else { SWP_HIDEWINDOW };
-        let _ = unsafe { SetWindowPos(sensor, Some(HWND_TOPMOST), left, top, right - left, bottom - top, flags) };
     }
 
     fn follow(&self, on: bool) {
@@ -184,9 +112,125 @@ impl Tuck {
         }
         let handle = unsafe { SetWinEventHook(EVENT_OBJECT_LOCATIONCHANGE, EVENT_OBJECT_LOCATIONCHANGE, None, Some(on_resized), pid, thread, WINEVENT_OUTOFCONTEXT) };
         if !handle.is_invalid() {
-            self.hook.replace(Some(Hook { handle, window: front, large: Cell::new(fills_the_screen(front)) }));
+            self.hook.replace(Some(Hook { handle, window: front, fills: Cell::new(filled_screen(front)) }));
         }
     }
+}
+
+impl Hiding {
+    fn rest(&self) {
+        self.timer.stop();
+        self.out.set(false);
+        self.until.set(None);
+    }
+
+    /// Barı kapanan ekrandan geriye bir şey kalmasın.
+    pub fn forget(&self) {
+        self.rest();
+        self.slide.stop();
+        if let Some(sensor) = self.sensor.take() {
+            let _ = unsafe { DestroyWindow(sensor) };
+        }
+    }
+}
+
+/// Fare kenara değdi ya da Win tuşuna basıldı.
+pub fn reveal(app: &App, bar: &'static AppBar) {
+    if !bar.is_tucked() {
+        return;
+    }
+    bar.hiding.out.set(true);
+    watch(bar);
+    settle(app, bar, true);
+}
+
+fn watch(bar: &'static AppBar) {
+    bar.hiding.timer.start(TimerMode::Repeated, LINGER, move || {
+        with_app(|app| {
+            if bar.hiding.until.get().is_some_and(|until| Instant::now() < until) || in_use(app, bar) {
+                return;
+            }
+            bar.hiding.rest();
+            app.tuck.sync(app);
+        });
+    });
+}
+
+/// Barı olması gereken yere kaydırır.
+fn settle(app: &App, bar: &'static AppBar, hide: bool) {
+    let hiding = &bar.hiding;
+    if hide && !hiding.out.get() && !bar.is_tucked() && in_use(app, bar) {
+        // Kullanıcı şu an barı kullanıyor; işi bitince çekilir.
+        hiding.out.set(true);
+        watch(bar);
+    }
+    let away = hide && !hiding.out.get();
+    if away == bar.is_tucked() {
+        return guard_edge(bar);
+    }
+    bar.set_tucked(away);
+    guard_edge(bar);
+    if away {
+        app.hide_tooltip();
+    }
+    // Kenarın ötesinde başka bir ekran varsa bar oraya kaymasın.
+    let jumps = has_neighbour(bar);
+    if jumps {
+        hiding.step.set(if away { STEPS } else { 0 });
+    }
+    if !away {
+        bar.set_gone(false);
+        bar.slide(offset(bar));
+        app.shown_changed();
+    }
+    if jumps {
+        return frame(app, bar);
+    }
+    hiding.slide.start(TimerMode::Repeated, FRAME, move || {
+        with_app(|app| frame(app, bar));
+    });
+}
+
+fn frame(app: &App, bar: &AppBar) {
+    let hiding = &bar.hiding;
+    let goal = if bar.is_tucked() { STEPS } else { 0 };
+    let step = hiding.step.get() + (goal - hiding.step.get()).signum();
+    hiding.step.set(step);
+    if step == goal {
+        hiding.slide.stop();
+        if goal == STEPS {
+            // Dışarıdaki bar çizilmesin, bellek de tutmasın.
+            bar.set_gone(true);
+            app.shown_changed();
+        }
+    }
+    bar.slide(offset(bar));
+}
+
+fn offset(bar: &AppBar) -> i32 {
+    let rect = bar.rect();
+    let edge = bar.config().edge;
+    let thickness = if edge.is_upright() { rect.right - rect.left } else { rect.bottom - rect.top };
+    let far = eased(bar.hiding.step.get(), thickness);
+    if edge.is_near() { -far } else { far }
+}
+
+fn guard_edge(bar: &AppBar) {
+    let sensor = &bar.hiding.sensor;
+    let on = bar.is_tucked() && !bar.is_fullscreen();
+    if !on && sensor.get().is_none() {
+        return;
+    }
+    let Some(hwnd) = sensor.get().or_else(|| {
+        let made = open_sensor().map_err(|e| crate::log(&format!("ekran kenarı izlenemiyor: {e}"))).ok();
+        sensor.set(made);
+        made
+    }) else {
+        return;
+    };
+    let Rect { left, top, right, bottom } = geometry::strip(bar.rect(), bar.config().edge, THIN);
+    let flags = SWP_NOACTIVATE | if on { SWP_SHOWWINDOW } else { SWP_HIDEWINDOW };
+    let _ = unsafe { SetWindowPos(hwnd, Some(HWND_TOPMOST), left, top, right - left, bottom - top, flags) };
 }
 
 /// `step` adımda alınan yol; sona doğru yavaşlar.
@@ -195,19 +239,38 @@ fn eased(step: i32, height: i32) -> i32 {
     (height as f32 * (1.0 - left * left)).round() as i32
 }
 
-/// Fare barda, bir kutu açık ya da bar düzenleniyor.
-fn in_use(app: &App) -> bool {
-    let rect = app.bar.rect();
-    let inside = app.bar.cursor().is_some_and(|(x, y)| (0..rect.right - rect.left).contains(&x) && (0..rect.bottom - rect.top).contains(&y));
-    inside || app.has_open_box() || app.island.is_open() || app.preview.is_open() || app.apps.is_held() || app.bar.editing.get()
+/// Fare barda, ondan açılmış bir kutu duruyor ya da bar düzenleniyor.
+fn in_use(app: &App, bar: &AppBar) -> bool {
+    let rect = bar.rect();
+    let inside = bar.cursor().is_some_and(|(x, y)| (0..rect.right - rect.left).contains(&x) && (0..rect.bottom - rect.top).contains(&y));
+    let here = app.here().hwnd() == bar.hwnd();
+    inside || app.bar.editing.get() || here && (app.has_open_box() || app.island.is_open() || app.preview.is_open() || app.apps.is_held())
 }
 
-/// Barın durduğu ekranı kaplayan bir pencere mi?
-fn fills_the_screen(hwnd: HWND) -> bool {
-    unsafe {
-        IsZoomed(hwnd).as_bool()
-            && !IsIconic(hwnd).as_bool()
-            && MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST) == MonitorFromPoint(Default::default(), MONITOR_DEFAULTTOPRIMARY)
+/// Pencere bir ekranı kaplıyorsa o ekran.
+fn filled_screen(hwnd: HWND) -> Option<HMONITOR> {
+    unsafe { (IsZoomed(hwnd).as_bool() && !IsIconic(hwnd).as_bool()).then(|| MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST)) }
+}
+
+fn screen_of(bar: &AppBar) -> HMONITOR {
+    let Rect { left, top, right, bottom } = bar.rect();
+    unsafe { MonitorFromPoint(POINT { x: (left + right) / 2, y: (top + bottom) / 2 }, MONITOR_DEFAULTTONEAREST) }
+}
+
+/// Barın çekildiği yönde başka bir ekran var mı?
+fn has_neighbour(bar: &AppBar) -> bool {
+    let (x, y) = beyond(bar.rect(), bar.config().edge);
+    !unsafe { MonitorFromPoint(POINT { x, y }, MONITOR_DEFAULTTONULL) }.is_invalid()
+}
+
+/// Barın ortası hizasında, durduğu kenarın hemen dışındaki nokta.
+fn beyond(Rect { left, top, right, bottom }: Rect, edge: Edge) -> (i32, i32) {
+    let (x, y) = ((left + right) / 2, (top + bottom) / 2);
+    match edge {
+        Edge::Top => (x, top - 1),
+        Edge::Bottom => (x, bottom),
+        Edge::Left => (left - 1, y),
+        Edge::Right => (right, y),
     }
 }
 
@@ -217,8 +280,8 @@ unsafe extern "system" fn on_resized(_: HWINEVENTHOOK, _: u32, hwnd: HWND, objec
     }
     with_app(|app| {
         let changed = app.tuck.hook.borrow().as_ref().is_some_and(|h| {
-            let large = h.window == hwnd && fills_the_screen(hwnd);
-            h.window == hwnd && h.large.replace(large) != large
+            let now = filled_screen(hwnd);
+            h.window == hwnd && h.fills.replace(now) != now
         });
         if changed {
             app.tuck.sync(app);
@@ -243,7 +306,15 @@ unsafe extern "system" fn touched(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: 
     match msg {
         // Tuş basılıyken kenara gelen fare bir şey sürüklüyordur.
         WM_MOUSEMOVE if wparam.0 == 0 => {
-            on_ui(|| _ = with_app(|app| app.tuck.reveal(app)));
+            let sensor = hwnd.0 as isize;
+            on_ui(move || {
+                with_app(|app| {
+                    let bar = bars(app).into_iter().find(|bar| bar.hiding.sensor.get().is_some_and(|s| s.0 as isize == sensor));
+                    if let Some(bar) = bar {
+                        reveal(app, bar);
+                    }
+                });
+            });
             LRESULT(0)
         }
         WM_MOUSEACTIVATE => LRESULT(MA_NOACTIVATE as isize),
@@ -259,5 +330,15 @@ mod tests {
     fn the_slide_starts_in_place_and_ends_outside() {
         assert_eq!((eased(0, 44), eased(STEPS, 44)), (0, 44));
         assert!((0..STEPS).all(|s| eased(s, 44) < eased(s + 1, 44)));
+    }
+
+    #[test]
+    fn the_point_beyond_lies_just_outside_the_edge() {
+        let bar = Rect { left: 1920, top: 0, right: 3840, bottom: 45 };
+        assert_eq!(beyond(bar, Edge::Top), (2880, -1));
+        assert_eq!(beyond(bar, Edge::Bottom), (2880, 45));
+        let side = Rect { left: 1920, top: 0, right: 1965, bottom: 1080 };
+        assert_eq!(beyond(side, Edge::Left), (1919, 540));
+        assert_eq!(beyond(side, Edge::Right), (1965, 540));
     }
 }

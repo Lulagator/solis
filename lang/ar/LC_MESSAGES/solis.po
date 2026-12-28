@@ -3134,26 +3134,23 @@ msgstr "غزل البنات"
 msgid "Limonata"
 msgstr "ليموناضة"
 
-msgid "Sıvı cam"
-msgstr "زجاج سائل"
+msgid "Damla"
+msgstr "قطرة"
 
-msgid "Buzlu cam"
-msgstr "زجاج مثلّج"
+msgid "Buğu"
+msgstr "بخار"
 
-msgid "Kristal"
-msgstr "كريستال"
+msgid "Billur"
+msgstr "كوارتز"
 
-msgid "Buzlu şerit"
-msgstr "شريط مثلّج"
+msgid "Sis"
+msgstr "ضباب"
 
-msgid "Yansıma"
-msgstr "انعكاس"
+msgid "Göl"
+msgstr "بحيرة"
 
-msgid "Tam saydam"
-msgstr "شفاف تمامًا"
-
-msgid "Windows 11"
-msgstr "Windows 11"
+msgid "Hava"
+msgstr "هواء"
 
 msgid "Bar stili"
 msgstr "نمط الشريط"
@@ -3190,3 +3187,36 @@ msgstr "إعدادات التطبيق"
 
 msgid "Windows bu uygulamayı kaldırmadı"
 msgstr "لم يقم Windows بإلغاء تثبيت هذا التطبيق"
+
+msgid "Enerji tasarrufu"
+msgstr "توفير الطاقة"
+
+msgid "Yapay zekâ limitleri"
+msgstr "حدود الذكاء الاصطناعي"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "مقدار ما استُهلك من حدود Claude Code وCodex وAntigravity. مرّر العجلة لاختيار البرنامج، وانقر لرؤيتها كلها."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "لم يُعثر على Claude Code أو Codex أو Antigravity (agy) على هذا الحاسوب."
+
+msgid "Soruluyor…"
+msgstr "جارٍ الاستعلام…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "يُعاد ضبطه بعد {}"
+
+msgid "{} saatlik limit"
+msgstr "حد {} ساعات"
+
+msgid "{} günlük limit"
+msgstr "حد {} يومًا"
+
+msgid "Haftalık limit"
+msgstr "الحد الأسبوعي"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "لم تسجّل الدخول، انقر للتسجيل"
+
+msgid "Şu an cevap vermiyor"
+msgstr "لا يستجيب الآن"

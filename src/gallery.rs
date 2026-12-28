@@ -176,6 +176,7 @@ fn tile(kind: Kind) -> Tile {
     match kind {
         Kind::FreeGame => return shop("Kayıp Orman", "3 sa 12 dk kaldı"),
         Kind::Deals => return shop("Yıldız Yolu", "-%75 $4,99"),
+        Kind::Limits => return Tile { text: "%42".into(), sub: "Claude".into(), value: 0.42, chars: 4, ..Default::default() },
         Kind::AppTime => return shop("Tarayıcı", "2 sa 14 dk"),
         Kind::Sunny => return Tile { on: true, ..Default::default() },
         _ => {}
@@ -324,6 +325,16 @@ fn state(card: Card) -> CardState {
             state = CardState { value: -1.0, ..Default::default() };
             let deals = [("Yıldız Yolu", "%75 indirim, eskiden $19,99", "$4,99"), ("Uzak Kıyı", "%50 indirim, eskiden $39,99", "$19,99"), ("Çok uzun adı olan bir macera oyunu", "%20 indirim, eskiden $49,99", "$39,99")];
             state.lines = rows(deals.map(|(name, before, price)| line("\u{E8EC}", name, before, price, -1.0)).to_vec());
+        }
+        Card::Limits => {
+            state = CardState { value: -1.0, ..Default::default() };
+            state.lines = rows(vec![
+                line("", "Claude Code", "5 saatlik limit · 2 sa 10 dk sonra sıfırlanır", "%42", 0.42),
+                Line { warn: true, ..line("", "Claude Code", "Haftalık limit · 3 gün sonra sıfırlanır", "%93", 0.93) },
+                line("", "Codex", "Giriş yapılmamış, yapmak için tıkla", "", -1.0),
+                line("", "Antigravity", "5 saatlik limit · 1 sa 14 dk sonra sıfırlanır", "%8", 0.08),
+                line("", "Antigravity", "Haftalık limit · 6 gün sonra sıfırlanır", "%31", 0.31),
+            ]);
         }
         Card::Usage => {
             state = CardState { value: -1.0, title: "Son 7 gün".into(), sub: "21 sa 40 dk".into(), ..Default::default() };
@@ -690,7 +701,7 @@ fn gallery() {
     }
 
     // Uygulama gibi kullanılan kartlar tek başına.
-    for card in [Card::Agenda, Card::Notes, Card::Calculator, Card::Scenes, Card::Mail, Card::Inbox] {
+    for card in [Card::Limits, Card::Agenda, Card::Notes, Card::Calculator, Card::Scenes, Card::Mail, Card::Inbox] {
         let panel = Panel::new().unwrap();
         panel.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&panel));

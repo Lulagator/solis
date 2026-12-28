@@ -3134,26 +3134,23 @@ msgstr "솜사탕"
 msgid "Limonata"
 msgstr "레모네이드"
 
-msgid "Sıvı cam"
-msgstr "리퀴드 글래스"
+msgid "Damla"
+msgstr "물방울"
 
-msgid "Buzlu cam"
-msgstr "반투명 유리"
+msgid "Buğu"
+msgstr "김서림"
 
-msgid "Kristal"
-msgstr "크리스털"
+msgid "Billur"
+msgstr "수정"
 
-msgid "Buzlu şerit"
-msgstr "반투명 띠"
+msgid "Sis"
+msgstr "안개"
 
-msgid "Yansıma"
-msgstr "반사"
+msgid "Göl"
+msgstr "호수"
 
-msgid "Tam saydam"
-msgstr "완전 투명"
-
-msgid "Windows 11"
-msgstr "Windows 11"
+msgid "Hava"
+msgstr "공기"
 
 msgid "Bar stili"
 msgstr "바 스타일"
@@ -3190,3 +3187,36 @@ msgstr "앱 설정"
 
 msgid "Windows bu uygulamayı kaldırmadı"
 msgstr "Windows가 이 앱을 제거하지 못했습니다"
+
+msgid "Enerji tasarrufu"
+msgstr "에너지 절약"
+
+msgid "Yapay zekâ limitleri"
+msgstr "AI 한도"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Claude Code, Codex, Antigravity 한도를 얼마나 썼는지 보여 줍니다. 휠로 프로그램을 고르고, 클릭하면 모두 볼 수 있습니다."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "이 PC에서 Claude Code, Codex, Antigravity(agy)를 찾지 못했습니다."
+
+msgid "Soruluyor…"
+msgstr "확인하는 중…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "{} 후 초기화"
+
+msgid "{} saatlik limit"
+msgstr "{}시간 한도"
+
+msgid "{} günlük limit"
+msgstr "{}일 한도"
+
+msgid "Haftalık limit"
+msgstr "주간 한도"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "로그인하지 않음, 클릭해서 로그인"
+
+msgid "Şu an cevap vermiyor"
+msgstr "지금 응답하지 않음"

@@ -44,7 +44,7 @@ Sabitlediklerin, en çok kullandıkların ve bütün uygulamalar, Windows'tan al
 
 ### 🎨 Senin görünümün
 
-Yedisi iki renkli 32 tema ve hazır bar stilleri: sıvı cam, buzlu cam, kristal, buzlu şerit, yansıma, tam saydam ve Windows 11 görünümü. Her widget'ın kendi rengi olabilir. Altta, üstte, solda ya da sağda, her ekranda.
+Yedisi iki renkli 32 tema ve hazır bar stilleri: Damla, Buğu, Billur, Sis, Göl, Hava ve Klasik. Her widget'ın kendi rengi olabilir. Altta, üstte, solda ya da sağda, her ekranda.
 
 <img src="../../docs/img/stiller-tr.webp" alt="Senin görünümün" width="100%">
 
