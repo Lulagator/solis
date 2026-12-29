@@ -1166,8 +1166,10 @@ impl Tiles {
         catalog::worker(|| {
             let entries = tray::read();
             crate::on_app(move |app| {
+                let silent = tray::silent(&app.tiles.tray_live.borrow(), &entries);
                 app.tiles.tray_known.replace(entries);
                 app.tiles.show_tray(app);
+                catalog::worker(move || trayhost::invite(&silent));
             });
         });
     }

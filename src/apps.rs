@@ -1075,6 +1075,20 @@ pub fn by_recency() -> Vec<HWND> {
     open
 }
 
+/// Görünmeyenler dahil bütün üst düzey pencereler.
+pub fn all_windows() -> Vec<HWND> {
+    unsafe extern "system" fn every(hwnd: HWND, list: LPARAM) -> BOOL {
+        // Aşağıdaki liste, EnumWindows dönene kadar yaşar.
+        unsafe { (*(list.0 as *mut Vec<HWND>)).push(hwnd) };
+        true.into()
+    }
+    let mut found: Vec<HWND> = Vec::new();
+    unsafe {
+        let _ = EnumWindows(Some(every), LPARAM(&raw mut found as isize));
+    }
+    found
+}
+
 /// Verilen programın açık penceresi.
 pub fn window_of(path: &str) -> Option<HWND> {
     by_recency().into_iter().find(|hwnd| icon::exe_path(*hwnd).is_some_and(|p| p.eq_ignore_ascii_case(path)))
@@ -1173,14 +1187,28 @@ fn real_process(hwnd: HWND) -> Option<u32> {
 
 /// Kapanmayan uygulamayı zorla sonlandırır. Kaydedilmemiş iş kaybolur.
 pub fn kill(hwnd: HWND) {
-    use windows::Win32::Foundation::CloseHandle;
-    use windows::Win32::System::Threading::{OpenProcess, PROCESS_TERMINATE, TerminateProcess};
     // Dosya Gezgini masaüstüyle aynı süreçte: onu sonlandırmak masaüstünü de götürür.
     let desktop = process_of(unsafe { GetShellWindow() });
     let Some(pid) = real_process(hwnd).filter(|pid| *pid != desktop) else {
         close(hwnd);
         return;
     };
+    end(pid);
+}
+
+/// Penceresi olmayan programı bütün süreçleriyle sonlandırır.
+pub fn quit(path: &str) {
+    let own = [std::process::id(), process_of(unsafe { GetShellWindow() })];
+    for pid in processes().into_keys().filter(|pid| !own.contains(pid)) {
+        if icon::process_path(pid).is_some_and(|p| p.eq_ignore_ascii_case(path)) {
+            end(pid);
+        }
+    }
+}
+
+fn end(pid: u32) {
+    use windows::Win32::Foundation::CloseHandle;
+    use windows::Win32::System::Threading::{OpenProcess, PROCESS_TERMINATE, TerminateProcess};
     let result = unsafe {
         OpenProcess(PROCESS_TERMINATE, false, pid).and_then(|process| {
             let result = TerminateProcess(process, 1);

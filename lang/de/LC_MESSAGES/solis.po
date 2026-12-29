@@ -3226,3 +3226,6 @@ msgstr "Ruhemodus"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "Verzierungen bewegen sich nicht, auch im Energiesparmodus"
+
+msgid "Uygulamayı kapat"
+msgstr "App schließen"

@@ -955,6 +955,18 @@ fn gallery() {
     level.set_level(0.42);
     shoot("ses", 240, 36, || level.show().unwrap());
 
+    for (name, glyph, value) in [("ses-ust", "\u{E994}", 0.42), ("ses-ust-az", "\u{E993}", 0.02), ("ses-ust-tam", "\u{E995}", 1.0), ("ses-ust-sessiz", "\u{E74F}", 0.0)] {
+        let loud = crate::Loudness::new().unwrap();
+        loud.global::<crate::Resize>().on_at(crate::icon::sized);
+        tint(Theme::get(&loud));
+        loud.set_glyph(glyph.into());
+        loud.set_level(value);
+        loud.set_silent(value == 0.0);
+        loud.set_label(format!("%{:.0}", value * 100.0).into());
+        loud.set_open(true);
+        shoot(name, 280, 64, || loud.show().unwrap());
+    }
+
     let notice = Notice::new().unwrap();
     notice.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&notice));

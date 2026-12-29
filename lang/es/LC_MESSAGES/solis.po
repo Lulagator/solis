@@ -3226,3 +3226,6 @@ msgstr "Modo ligero"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "Los adornos no se mueven, tampoco con el ahorro de energía"
+
+msgid "Uygulamayı kapat"
+msgstr "Cerrar aplicación"

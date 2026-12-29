@@ -3226,3 +3226,6 @@ msgstr "حالت سبک"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "تزئینات حرکت نمی‌کنند، هنگام صرفه‌جویی انرژی هم همین‌طور"
+
+msgid "Uygulamayı kapat"
+msgstr "بستن برنامه"

@@ -121,9 +121,11 @@ impl MenuBox {
         });
         ui.on_alternate(|row| {
             with_app(|app| {
-                let other = app.menu.items.borrow().get(row as usize).and_then(|item| item.other.clone());
-                if let Some(other) = other {
-                    app.menu.close(true);
+                let other = app.menu.items.borrow().get(row as usize).and_then(|item| Some((item.other.clone()?, item.keeps_open)));
+                // Tepsideki uygulama kendi menüsünü açacaksa klavye eski pencereye
+                // geri verilmez; o pencere öne gelince menü hemen kapanırdı.
+                if let Some((other, hands_over)) = other {
+                    app.menu.close(!hands_over);
                     other(app);
                 }
             });
@@ -805,8 +807,24 @@ pub fn empty_tray() -> Vec<Item> {
 /// Asıl menüsü okunamayan tepsi uygulaması için.
 pub fn tray_items(app: &App, name: &str, icon: Image, path: String) -> Vec<Item> {
     let mut items = vec![header(icon, "\u{E70E}", name)];
-    items.extend(program_items(app, &path, apps::window_of(&path)));
+    let window = apps::window_of(&path);
+    items.extend(program_items(app, &path, window));
     items.push(separator());
+    // Penceresi olanda "Kapanmaya zorla" zaten var.
+    if window.is_none() && !crate::tray::is_host(&path) {
+        items.push(
+            item("\u{E8BB}", tr("Uygulamayı kapat"), move |app| {
+                let path = path.clone();
+                app.menu.show_page(None, vec![
+                    header(Image::default(), "\u{E7BA}", tr("Kaydedilmemiş iş silinir")),
+                    item("\u{E7BA}", tr("Evet, zorla kapat"), move |_| apps::quit(&path)).danger(),
+                    item("\u{E711}", tr("Vazgeç"), |_| {}),
+                ]);
+            })
+            .danger()
+            .page(),
+        );
+    }
     items.push(item("\u{E70E}", tr("Windows tepsisini göster"), |app| app.peek_taskbar()));
     items
 }

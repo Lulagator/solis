@@ -3226,3 +3226,6 @@ msgstr "الوضع الهادئ"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "تبقى الزينة ثابتة، وكذلك عند توفير الطاقة"
+
+msgid "Uygulamayı kapat"
+msgstr "إغلاق التطبيق"

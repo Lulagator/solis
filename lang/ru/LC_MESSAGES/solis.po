@@ -3226,3 +3226,6 @@ msgstr "Спокойный режим"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "Украшения не двигаются, как и при экономии энергии"
+
+msgid "Uygulamayı kapat"
+msgstr "Закрыть приложение"

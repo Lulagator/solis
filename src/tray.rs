@@ -60,6 +60,11 @@ pub fn merge(live: &[Live], known: &[Entry]) -> Vec<Row> {
     rows
 }
 
+/// Çalışıp da simgesini bize bildirmemiş programların küçük harfli yolları.
+pub fn silent(live: &[Live], known: &[Entry]) -> Vec<String> {
+    known.iter().filter(|e| !live.iter().any(|l| l.path.eq_ignore_ascii_case(&e.path))).map(|e| e.path.to_lowercase()).collect()
+}
+
 /// Yavaş olabilir, arayüz iş parçacığında çağrılmaz.
 pub fn read() -> Vec<Entry> {
     let running = running();
@@ -94,7 +99,7 @@ fn is_windows_own(path: &str) -> bool {
 /// Yeniden çalıştırmanın ikinci bir kopya açacağı genel programlar.
 pub fn is_host(path: &str) -> bool {
     let name = file_name(&path.to_lowercase());
-    ["python", "pythonw", "node", "java", "javaw", "powershell", "pwsh", "cmd", "electron"].contains(&name.as_str())
+    ["python", "pythonw", "node", "java", "javaw", "powershell", "pwsh", "cmd", "electron", "msedgewebview2"].contains(&name.as_str())
 }
 
 /// Kayıtta yolun başı `{klasör kimliği}` olabilir.

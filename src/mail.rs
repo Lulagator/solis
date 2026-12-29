@@ -8,8 +8,8 @@ use std::collections::HashMap;
 use std::io::{self, BufRead, BufReader, Read, Write};
 use std::net::{Shutdown, TcpStream, ToSocketAddrs};
 use std::path::Path;
-use std::sync::{Arc, Mutex};
-use std::time::{Duration, SystemTime, UNIX_EPOCH};
+use std::sync::{Arc, Condvar, Mutex};
+use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
 use serde::{Deserialize, Serialize};
 
@@ -25,8 +25,12 @@ use crate::{App, Flash, CardState, MailLetter, Line, catalog, mime, on_app, vaul
 const SHOWN: u32 = 30;
 /// Bir mektubun okunan en uzun hali, bayt. Büyük ekler indirilmez.
 const LONGEST: u32 = 600_000;
-/// Sunucular yarım saat sonra bağlantıyı keser; ondan önce tazelenir.
-const IDLE: Duration = Duration::from_secs(25 * 60);
+/// Sunucu haber vermeyi unutsa da kutuya en geç bu kadar sonra yeniden bakılır.
+const IDLE: Duration = Duration::from_secs(4 * 60);
+/// Haber vermeyi bilmeyen sunucuya bu aralıkla uğranır.
+const VISIT: Duration = Duration::from_secs(3 * 60);
+/// Ağ gelmedikçe uzayan aranın sonu.
+const LONGEST_PAUSE: Duration = Duration::from_secs(5 * 60);
 const WAIT: Duration = Duration::from_secs(20);
 
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
@@ -82,6 +86,7 @@ fn dial(server: &str, port: u16) -> Result<(TcpStream, String, u16), String> {
     for address in (host, port).to_socket_addrs().map_err(|_| last.clone())? {
         match TcpStream::connect_timeout(&address, WAIT / 2) {
             Ok(stream) => {
+                keep_alive(&stream);
                 let ready = stream.set_read_timeout(Some(WAIT)).and_then(|()| stream.set_write_timeout(Some(WAIT)));
                 return ready.map(|()| (stream, host.to_owned(), port)).map_err(|e| e.to_string());
             }
@@ -89,6 +94,20 @@ fn dial(server: &str, port: u16) -> Result<(TcpStream, String, u16), String> {
         }
     }
     Err(last)
+}
+
+/// Uykudan ya da ağ değişiminden sonra sessizce ölen bağlantıyı Windows
+/// bir dakika içinde fark edip kapatır.
+fn keep_alive(stream: &TcpStream) {
+    use std::os::windows::io::AsRawSocket;
+    use windows::Win32::Networking::WinSock::*;
+    let socket = SOCKET(stream.as_raw_socket() as usize);
+    let (tcp, on) = (IPPROTO_TCP.0, 1i32);
+    for (level, what, value) in [(tcp, TCP_KEEPIDLE, 30i32), (tcp, TCP_KEEPINTVL, 5), (tcp, TCP_KEEPCNT, 5), (SOL_SOCKET, SO_KEEPALIVE, on)] {
+        if unsafe { setsockopt(socket, level, what, Some(&value.to_ne_bytes())) } != 0 {
+            crate::log(&format!("posta bağlantısı yoklanamıyor: {}", io::Error::last_os_error()));
+        }
+    }
 }
 
 /// Sunucunun cevabı: düz yazı ve araya giren ham parçalar.
@@ -102,6 +121,8 @@ struct Imap {
     reader: BufReader<Reader>,
     writer: Writer,
     turn: u32,
+    /// Sunucunun son söylediği mektup sayısı.
+    count: u32,
 }
 
 /// Girişin reddedilmesi yeniden denenmez; ağ kesintisi denenir.
@@ -117,6 +138,11 @@ impl From<io::Error> for Trouble {
 }
 
 impl Trouble {
+    /// Girişten sonraki ret, hesabın bozuk olduğunu göstermez; yeniden denenir.
+    fn passing(self) -> Self {
+        Self::Broken(self.text())
+    }
+
     fn text(self) -> String {
         match self {
             Self::Refused(text) | Self::Broken(text) => text,
@@ -161,12 +187,14 @@ impl Imap {
     }
 
     fn greet(tls: Tls, account: &Account, password: &str) -> Result<Self, Trouble> {
-        let mut imap = Self { reader: BufReader::new(tls.reader), writer: tls.writer, turn: 0 };
+        let mut imap = Self { reader: BufReader::new(tls.reader), writer: tls.writer, turn: 0, count: 0 };
         read_answer(&mut imap.reader)?;
         if password.chars().any(char::is_control) || !password.is_ascii() || !account.address.is_ascii() || !mime::is_address(&account.address) {
             return Err(Trouble::Refused(tr("Adres ya da uygulama şifresi kabul edilmedi").into()));
         }
         imap.ask(&format!("LOGIN {} {}", quote(&account.address), quote(password))).map_err(|trouble| match trouble {
+            // Şifreyle ilgisi olmayan geçici ret: sunucu meşgul ya da çok bağlantı açık.
+            Trouble::Refused(why) if is_passing(&why) => Trouble::Broken(why),
             Trouble::Refused(_) => Trouble::Refused(tr("Adres ya da uygulama şifresi kabul edilmedi").into()),
             broken => broken,
         })?;
@@ -183,6 +211,10 @@ impl Imap {
             if let Some(rest) = answer.text.strip_prefix(&tag) {
                 let rest = rest.trim_start();
                 return if rest.starts_with("OK") { Ok(answers) } else { Err(Trouble::Refused(rest.split_once(' ').map_or(rest, |(_, why)| why).into())) };
+            }
+            // Başka bir cevabın arasında gelen haber de kaçmasın.
+            if let Some(count) = count(&answer.text) {
+                self.count = count;
             }
             answers.push(answer);
         }
@@ -206,26 +238,32 @@ impl Imap {
     }
 
     /// Yeni mektup gelene kadar bekler; sunucu haber verir, sorulmaz.
-    fn wait(&mut self) -> Result<(), Trouble> {
+    /// En çok `longest` bekler, sonra kutuya yine de bakılsın diye döner.
+    fn wait(&mut self, longest: Duration) -> Result<(), Trouble> {
         self.turn += 1;
         let tag = format!("s{}", self.turn);
         self.writer.write_all(format!("{tag} IDLE\r\n").as_bytes())?;
-        self.reader.get_ref().stream().set_read_timeout(Some(IDLE))?;
-        loop {
-            match read_answer(&mut self.reader) {
-                // Okundu işaretleri de haber verilir, liste onlarla da tazelenir.
-                Ok(answer) if count(&answer.text).is_some() || answer.text.contains(" FETCH ") || answer.text.contains(" EXPUNGE") => break,
-                Ok(answer) if answer.text.starts_with(&tag) => return Err(Trouble::Refused("IDLE".into())),
-                Ok(_) => {}
-                Err(e) if matches!(e.kind(), io::ErrorKind::TimedOut | io::ErrorKind::WouldBlock) => break,
-                Err(e) => return Err(e.into()),
+        let until = Instant::now() + longest;
+        while !self.reader.buffer().is_empty() || self.reader.get_ref().comes(until.saturating_duration_since(Instant::now()))? {
+            let answer = read_answer(&mut self.reader)?;
+            // Okundu işaretleri de haber verilir, liste onlarla da tazelenir.
+            if count(&answer.text).is_some() || answer.text.contains(" FETCH ") || answer.text.contains(" EXPUNGE") {
+                break;
+            }
+            if answer.text.starts_with(&tag) {
+                return Err(Trouble::Broken("IDLE".into()));
             }
         }
-        self.reader.get_ref().stream().set_read_timeout(Some(WAIT))?;
         self.writer.write_all(b"DONE\r\n")?;
         while !read_answer(&mut self.reader)?.text.starts_with(&tag) {}
         Ok(())
     }
+}
+
+/// Sunucunun "şimdi olmaz" dediği, şifrenin yanlış olmadığı cevaplar.
+fn is_passing(why: &str) -> bool {
+    let why = why.to_ascii_uppercase();
+    ["[UNAVAILABLE]", "[INUSE]", "[LIMIT]", "[SERVERBUG]", "TOO MANY SIMULTANEOUS"].iter().any(|sign| why.contains(sign))
 }
 
 /// `* 23 EXISTS`
@@ -360,13 +398,34 @@ fn deliver(tls: Tls, greets: bool, account: &Account, password: &str, out: &Outg
 struct Watch {
     stream: Mutex<Option<TcpStream>>,
     over: std::sync::atomic::AtomicBool,
+    /// Beklemeden yeniden bağlanılsın.
+    hurry: Mutex<bool>,
+    bell: Condvar,
 }
 
 impl Watch {
     fn cut(&self) {
         self.over.store(true, std::sync::atomic::Ordering::SeqCst);
+        self.renew();
+    }
+
+    /// Eldeki bağlantıyı bırakır, dinleyen hemen yenisini açar.
+    fn renew(&self) {
+        if let Ok(mut hurry) = self.hurry.lock() {
+            *hurry = true;
+        }
+        self.bell.notify_all();
         if let Some(stream) = self.stream.lock().ok().and_then(|mut s| s.take()) {
             let _ = stream.shutdown(Shutdown::Both);
+        }
+    }
+
+    /// `renew` çağrılırsa beklemeden döner ve `true` der.
+    fn rest(&self, pause: Duration) -> bool {
+        let Ok(hurry) = self.hurry.lock() else { return false };
+        match self.bell.wait_timeout_while(hurry, pause, |hurry| !*hurry) {
+            Ok((mut hurry, _)) => std::mem::take(&mut *hurry),
+            Err(_) => false,
         }
     }
 
@@ -376,28 +435,34 @@ impl Watch {
 }
 
 fn listen(account: Account, password: String, line: Arc<Watch>) {
-    let mut pause = 15;
+    const FIRST: Duration = Duration::from_secs(1);
+    let mut pause = FIRST;
     while !line.is_over() {
         let mut visit = || -> Result<(), Trouble> {
             let mut imap = Imap::open(&account, &password)?;
             if let Ok(mut slot) = line.stream.lock() {
                 *slot = imap.reader.get_ref().stream().try_clone().ok();
             }
-            let can_wait = imap.ask("CAPABILITY")?.iter().any(|a| a.text.to_ascii_uppercase().contains(" IDLE"));
+            // Bağlanırken gelen "yenile" bu bağlantıyla karşılandı.
+            line.rest(Duration::ZERO);
+            let can_wait = imap.ask("CAPABILITY").map_err(Trouble::passing)?.iter().any(|a| a.text.to_ascii_uppercase().contains(" IDLE"));
             loop {
-                let count = imap.select()?;
-                let mails = imap.list(count)?;
+                let count = imap.select().map_err(Trouble::passing)?;
+                let mails = imap.list(count).map_err(Trouble::passing)?;
                 let from = line.clone();
                 on_app(move |app| {
                     if !from.is_over() {
                         app.mail.arrived(app, mails);
                     }
                 });
-                pause = 15;
+                pause = FIRST;
                 if !can_wait {
                     return Ok(());
                 }
-                imap.wait()?;
+                // Liste okunurken gelen mektup için bir daha beklenmez.
+                if imap.count == count {
+                    imap.wait(IDLE)?;
+                }
             }
         };
         let result = visit();
@@ -413,18 +478,12 @@ fn listen(account: Account, password: String, line: Arc<Watch>) {
                     }
                 });
             }
-            // Haber vermeyen sunucuya on dakikada bir uğranır.
-            Ok(()) => pause = 600,
-            Err(Trouble::Broken(_)) => {}
-        }
-        // Ağ gelmediyse aralık açılarak denenir.
-        for _ in 0..pause {
-            std::thread::sleep(Duration::from_secs(1));
-            if line.is_over() {
-                return;
+            Ok(()) => {
+                line.rest(VISIT);
             }
+            // Ağ gelmediyse aralık açılarak denenir.
+            Err(Trouble::Broken(_)) => pause = if line.rest(pause) { FIRST } else { (pause * 2).min(LONGEST_PAUSE) },
         }
-        pause = (pause * 2).min(600);
     }
 }
 
@@ -455,6 +514,8 @@ pub struct Post {
     status: RefCell<String>,
     busy: Cell<bool>,
     line: RefCell<Option<Arc<Watch>>>,
+    /// Bağlanılmış ağın adı; `None` iken ağ henüz öğrenilmedi.
+    network: RefCell<Option<Option<String>>>,
     /// Son görülen en yeni mektup; ondan yenisi haber verilir.
     newest: Cell<Option<u32>>,
 }
@@ -471,6 +532,7 @@ impl Post {
             status: RefCell::default(),
             busy: Cell::default(),
             line: RefCell::default(),
+            network: RefCell::default(),
             newest: Cell::default(),
         }
     }
@@ -500,6 +562,18 @@ impl Post {
         let line = Arc::new(Watch::default());
         self.line.replace(Some(line.clone()));
         std::thread::spawn(move || listen(account, password, line));
+    }
+
+    /// Ağ geri geldi ya da değişti: eski bağlantı ölmüştür, beklemeden yenilenir.
+    pub fn network_changed(&self, name: Option<String>) {
+        let online = name.is_some();
+        let before = self.network.replace(Some(name.clone()));
+        if online
+            && before.is_some_and(|before| before != name)
+            && let Some(line) = self.line.borrow().as_ref()
+        {
+            line.renew();
+        }
     }
 
     fn sign_in(&self, app: &App, address: &str, password: &str, imap: &str, smtp: &str) {
@@ -866,9 +940,77 @@ mod tests {
         assert_eq!(imap.select().map_err(Trouble::text), Ok(2));
         let mails = imap.list(2).map_err(Trouble::text).unwrap();
         assert_eq!(mails.iter().map(|m| (m.uid, m.name.as_str(), m.seen)).collect::<Vec<_>>(), [(9, "B", true), (5, "A", false)]);
-        imap.wait().map_err(Trouble::text).unwrap();
+        imap.wait(WAIT).map_err(Trouble::text).unwrap();
         assert!(matches!(imap.ask("LOGOUT"), Err(Trouble::Refused(why)) if why == "olmaz"));
         talk.join().unwrap();
+    }
+
+    #[test]
+    fn a_silent_server_is_asked_again() {
+        let (tls, talk) = server(&[("", "* OK hazır\r\n"), ("LOGIN", "TAG OK\r\n"), ("IDLE", "+ bekle\r\n"), ("DONE", "s2 OK\r\n"), ("SELECT", "* 4 EXISTS\r\nTAG OK\r\n")]);
+        let mut imap = Imap::greet(tls, &account("a@b.co"), "gizli").map_err(Trouble::text).unwrap();
+        let from = Instant::now();
+        imap.wait(Duration::from_millis(300)).map_err(Trouble::text).unwrap();
+        assert!((250..5000).contains(&from.elapsed().as_millis()));
+        // Süre dolunca aynı bağlantı kullanılmaya devam eder.
+        assert_eq!(imap.select().map_err(Trouble::text), Ok(4));
+        talk.join().unwrap();
+    }
+
+    #[test]
+    fn a_letter_arriving_with_the_list_is_noticed() {
+        let (tls, talk) = server(&[("", "* OK hazır\r\n"), ("LOGIN", "TAG OK\r\n"), ("SELECT", "* 2 EXISTS\r\nTAG OK\r\n"), ("FETCH", "* 3 EXISTS\r\nTAG OK\r\n")]);
+        let mut imap = Imap::greet(tls, &account("a@b.co"), "gizli").map_err(Trouble::text).unwrap();
+        let count = imap.select().map_err(Trouble::text).unwrap();
+        imap.list(count).map_err(Trouble::text).unwrap();
+        assert_eq!((count, imap.count), (2, 3));
+        talk.join().unwrap();
+    }
+
+    #[test]
+    fn a_waiting_line_is_cut_at_once() {
+        let (tls, talk) = server(&[("", "* OK hazır\r\n"), ("LOGIN", "TAG OK\r\n"), ("IDLE", "+ bekle\r\n"), ("HİÇ", "")]);
+        let mut imap = Imap::greet(tls, &account("a@b.co"), "gizli").map_err(Trouble::text).unwrap();
+        let line = Arc::new(Watch::default());
+        *line.stream.lock().unwrap() = imap.reader.get_ref().stream().try_clone().ok();
+        let other = line.clone();
+        let from = Instant::now();
+        let cutter = std::thread::spawn(move || {
+            std::thread::sleep(Duration::from_millis(200));
+            other.renew();
+        });
+        assert!(matches!(imap.wait(Duration::from_secs(20)), Err(Trouble::Broken(_))));
+        // Bekleyen ara da aynı haberle biter, ama yalnızca bir kez.
+        assert!(line.rest(Duration::from_secs(20)));
+        assert!(!line.rest(Duration::from_millis(20)));
+        assert!(from.elapsed() < Duration::from_secs(5), "{:?}", from.elapsed());
+        cutter.join().unwrap();
+        drop(imap);
+        let _ = talk.join();
+    }
+
+    #[test]
+    fn the_line_is_kept_alive() {
+        use std::os::windows::io::AsRawSocket;
+        use windows::Win32::Networking::WinSock::*;
+        let listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+        let stream = TcpStream::connect(listener.local_addr().unwrap()).unwrap();
+        keep_alive(&stream);
+        let read = |level, what| {
+            let (mut value, mut size) = ([0u8; 4], 4);
+            let socket = SOCKET(stream.as_raw_socket() as usize);
+            assert_eq!(unsafe { getsockopt(socket, level, what, windows::core::PSTR(value.as_mut_ptr()), &mut size) }, 0);
+            i32::from_ne_bytes(value)
+        };
+        assert_ne!(read(SOL_SOCKET, SO_KEEPALIVE), 0);
+        assert_eq!([TCP_KEEPIDLE, TCP_KEEPINTVL, TCP_KEEPCNT].map(|what| read(IPPROTO_TCP.0, what)), [30, 5, 5]);
+    }
+
+    #[test]
+    fn a_busy_server_is_not_a_wrong_password() {
+        assert!(is_passing("[ALERT] Too many simultaneous connections. (Failure)"));
+        assert!(is_passing("[UNAVAILABLE] Temporary error"));
+        assert!(!is_passing("[AUTHENTICATIONFAILED] Invalid credentials (Failure)"));
     }
 
     #[test]

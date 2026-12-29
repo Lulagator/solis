@@ -5,9 +5,12 @@
 
 use std::io::{self, Read, Write};
 use std::net::{Shutdown, TcpStream};
+use std::os::windows::io::AsRawSocket;
 use std::sync::Arc;
+use std::time::Duration;
 
 use windows::Win32::Foundation::*;
+use windows::Win32::Networking::WinSock::{POLLRDNORM, SOCKET, WSAPOLL_EVENT_FLAGS, WSAPOLLFD, WSAPoll};
 use windows::Win32::Security::Authentication::Identity::*;
 use windows::Win32::Security::Credentials::SecHandle;
 use windows::Win32::Security::Cryptography::*;
@@ -299,6 +302,20 @@ impl Tls {
 impl Reader {
     pub fn stream(&self) -> &TcpStream {
         &self.stream
+    }
+
+    /// Okunacak bir şey gelene kadar bekler; süre dolarsa `false`. Okumayı
+    /// süreyle yarıda kesmek Windows'ta bağlantıyı kullanılmaz bırakabilir.
+    pub fn comes(&self, within: Duration) -> io::Result<bool> {
+        if !self.plain.is_empty() || !self.incoming.is_empty() || self.ended {
+            return Ok(true);
+        }
+        let mut one = [WSAPOLLFD { fd: SOCKET(self.stream.as_raw_socket() as usize), events: POLLRDNORM, revents: WSAPOLL_EVENT_FLAGS(0) }];
+        match unsafe { WSAPoll(one.as_mut_ptr(), 1, within.as_millis().min(i32::MAX as u128) as i32) } {
+            0 => Ok(false),
+            count if count > 0 => Ok(true),
+            _ => Err(io::Error::last_os_error()),
+        }
     }
 
     fn decrypt(&mut self) -> io::Result<()> {

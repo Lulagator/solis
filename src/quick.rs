@@ -758,6 +758,8 @@ impl QuickBox {
         if old.wifi != Some(true) && status.wifi == Some(true) && self.ui.get_open() && self.page.get() == Some(Page::Network) {
             app.wifi.scan();
         }
+        let network = Some(self.status.borrow()).filter(|now| now.online).map(|now| now.name.clone());
+        app.mail.network_changed(network);
         app.tiles.network_changed(app);
         app.cards.refresh_only(app, &[crate::widgets::Card::Network]);
         self.refresh(app);

@@ -3226,3 +3226,6 @@ msgstr "Modo leve"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "Os enfeites ficam parados, também com a economia de energia"
+
+msgid "Uygulamayı kapat"
+msgstr "Fechar aplicativo"

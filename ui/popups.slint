@@ -66,6 +66,76 @@ export component Tooltip inherits Window {
     }
 }
 
+// Ada görünmezken ses tuşlarının cevabı: ekranın üst ortasında açılan hap.
+export component Loudness inherits Window {
+    in property <bool> open;
+    in property <string> glyph;
+    in property <float> level;
+    in property <string> label;
+    in property <bool> silent;
+    // Hapın yeri; pencerenin kalanı yok sayılır.
+    out property <length> pill-x: 8px;
+    out property <length> pill-width: 264px;
+    out property <length> pill-bottom: 60px;
+
+    title: "Solis sesi";
+    no-frame: true;
+    background: transparent;
+    default-font-family: Theme.font;
+    width: 280px;
+    height: 64px;
+
+    pill := Rectangle {
+        property <color> ink: root.silent ? Theme.muted : Theme.accent;
+        x: (parent.width - self.width) / 2;
+        y: root.open ? 12px : -20px;
+        width: root.open ? root.pill-width : 120px;
+        height: 48px;
+        border-radius: 24px;
+        background: Theme.ground;
+        border-width: Theme.glass ? 0px : 1px;
+        border-color: Theme.edge;
+        clip: true;
+        opacity: root.open ? 1 : 0;
+        animate y, width { duration: 260ms; easing: Motion.ease; }
+        animate opacity { duration: 120ms; }
+        Glass { }
+        Bezel { corner: parent.border-radius; }
+        Rectangle {
+            x: 7px;
+            width: 34px;
+            height: 34px;
+            border-radius: 17px;
+            background: root.silent ? pill.ink.with-alpha(18%) : pill.ink;
+            Icon { text: root.glyph; font-size: 17px; color: root.silent ? pill.ink : Theme.on-accent; }
+        }
+        track := Rectangle {
+            x: 53px;
+            width: max(0px, parent.width - 53px - 66px);
+            height: 8px;
+            border-radius: 4px;
+            background: Theme.track;
+            Rectangle {
+                x: 0px;
+                // En kısa hali yuvarlak kalır, sıfırda hiç görünmez.
+                width: root.level <= 0 ? 0px : max(8px, parent.width * clamp(root.level, 0, 1));
+                border-radius: 4px;
+                background: pill.ink;
+                animate width { duration: 110ms; easing: ease-out; }
+            }
+        }
+        Text {
+            x: parent.width - 62px;
+            width: 46px;
+            text: root.label;
+            color: root.silent ? Theme.muted : Theme.text;
+            font-size: 14px;
+            font-weight: 600;
+            horizontal-alignment: right;
+        }
+    }
+}
+
 // Adanın yanında kısa süre beliren haber: kulaklık bağlandı, alarm, mola.
 export component Notice inherits Window {
     in property <bool> open;

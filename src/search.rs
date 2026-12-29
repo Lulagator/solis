@@ -578,6 +578,8 @@ impl SearchBox {
             self.show_programs();
         } else {
             self.base.set(0);
+            // Kalan sayı, "Sabitlenenler" başlığını sonuçların üstünde bırakırdı.
+            self.ui.set_pins(0);
             let mut entries = self.search(&text);
             if self.folder.borrow().is_some() {
                 entries.retain(|e| matches!(e.target, Target::Program(_)));

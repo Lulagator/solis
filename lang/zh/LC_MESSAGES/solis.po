@@ -3226,3 +3226,6 @@ msgstr "轻量模式"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "装饰保持静止，开启节能模式时也一样"
+
+msgid "Uygulamayı kapat"
+msgstr "关闭应用"

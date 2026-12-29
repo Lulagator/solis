@@ -11,6 +11,8 @@
 //! `TaskbandHWND` özelliğindeki pencereye söyler; o da buradadır.
 
 use std::cell::{Cell, RefCell};
+use std::collections::HashMap;
+use std::sync::Mutex;
 use std::sync::atomic::{AtomicIsize, AtomicUsize, Ordering};
 use std::thread;
 
@@ -472,6 +474,43 @@ fn update(icons: &mut Vec<Live>, note: Note) -> (bool, bool) {
         live.pixels = icon::pixels_of(HICON(note.icon as i32 as isize as *mut _)).map(icon::rim).map(Picture);
     }
     (gone || *live != before, true)
+}
+
+/// Simgesini bize söylememiş programlardan yeniden söylemesini ister. Uygulama
+/// açılırken Windows'un çubuğu bizimkinin önüne geçtiyse haber ona gitmiştir.
+/// Küçük harfli yollar; yavaş olabilir, arayüz iş parçacığında çağrılmaz.
+pub fn invite(paths: &[String]) {
+    /// Cevap vermeyen uygulama sonsuza kadar dürtülmez.
+    const TRIES: u8 = 3;
+    static ASKED: Mutex<Option<HashMap<u32, u8>>> = Mutex::new(None);
+    if paths.is_empty() || HOST.load(Ordering::Relaxed) <= 0 {
+        return;
+    }
+    raise();
+    let Ok(mut asked) = ASKED.lock() else { return };
+    let asked = asked.get_or_insert_default();
+    // Windows kapanan programın numarasını yenisine verebilir.
+    let running = crate::apps::processes();
+    asked.retain(|pid, _| running.contains_key(pid));
+    let mut wanted: HashMap<u32, bool> = HashMap::new();
+    let word = unsafe { RegisterWindowMessageW(w!("TaskbarCreated")) };
+    if word == 0 {
+        return;
+    }
+    for hwnd in crate::apps::all_windows() {
+        let pid = crate::apps::process_of(hwnd);
+        let wanted = *wanted.entry(pid).or_insert_with(|| {
+            if !icon::process_path(pid).is_some_and(|path| paths.contains(&path.to_lowercase())) {
+                return false;
+            }
+            let times = asked.entry(pid).or_default();
+            *times = times.saturating_add(1);
+            *times <= TRIES
+        });
+        if wanted {
+            let _ = unsafe { SendNotifyMessageW(hwnd, word, WPARAM(0), LPARAM(0)) };
+        }
+    }
 }
 
 /// Tıklamayı simgenin sahibine, Windows'un göndereceği biçimde iletir.

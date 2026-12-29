@@ -3226,3 +3226,6 @@ msgstr "Calm mode"
 
 msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
 msgstr "Decorations stay still, also while energy saver is on"
+
+msgid "Uygulamayı kapat"
+msgstr "Close app"

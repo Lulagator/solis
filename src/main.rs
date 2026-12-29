@@ -78,6 +78,7 @@ mod monitors;
 mod network;
 mod news;
 mod notes;
+mod loudness;
 mod notice;
 mod packaged;
 mod palette;
@@ -148,6 +149,7 @@ use layout::Kind;
 use lens::LensBox;
 use menu::MenuBox;
 use mixer::Mixer;
+use loudness::LoudnessBox;
 use notice::{News, NoticeBox};
 use palette::Tone;
 use preview::PreviewBox;
@@ -202,6 +204,7 @@ struct App {
     mixer: Mixer,
     menu: MenuBox,
     notice: NoticeBox,
+    loudness: LoudnessBox,
     live: live::Live,
     config_path: PathBuf,
     charging: Cell<Option<bool>>,
@@ -415,6 +418,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
     quick.ui.set_mixer(mixer.rows());
     let menu = MenuBox::new().await?;
     let notice = NoticeBox::new().await?;
+    let loudness = LoudnessBox::new().await?;
     let welcome = if first { Some(WelcomeBox::new().await?) } else { None };
     keys::stop_raw_input();
 
@@ -436,6 +440,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         mixer,
         menu,
         notice,
+        loudness,
         live: Default::default(),
         config_path,
         charging: Cell::default(),
@@ -927,6 +932,7 @@ impl App {
             Theme::get(&self.quick.ui),
             Theme::get(&self.menu.ui),
             Theme::get(&self.notice.ui),
+            Theme::get(&self.loudness.ui),
         ] {
             paint(theme, &config, colors);
         }
@@ -1053,11 +1059,10 @@ impl App {
         self.show_level_at(glyph, level, self.tiles.center.get());
     }
 
-    /// Bilgisayarın sesi adada görünür; ada yoksa barın yanında.
+    /// Bilgisayarın sesi adada görünür; ada görünmüyorsa ekranın üst ortasında.
     fn show_volume(&self, glyph: &str, level: f32) {
         if !self.live.level(self, glyph, level) {
-            let center = self.board.center_of(Kind::Island).unwrap_or(self.bar_length() / 2.0);
-            self.show_level_at(glyph, level, center);
+            self.loudness.show(self, glyph, level);
         }
     }
 
