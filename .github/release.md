@@ -2,6 +2,13 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.3.1
+
+- **Mail arrives sooner:** a lost connection to your mail server is now noticed within about a minute, Solis reconnects as soon as your network changes, and it looks at the inbox at least every four minutes
+- **Tray apps open their own menu:** right-click now works for more apps, also for those that started before or together with Solis. If an app still does not answer, Solis offers to close it for you
+- **Volume at the top:** in full screen, or whenever the dynamic island is not visible, the volume shows in a new pill at the top center of the screen
+- Fixed: the "Pinned" heading stayed over the results when you started typing in Start
+
 ### New in 1.3.0
 
 - **AI limits:** a new widget shows how much of your Claude Code, Codex and Antigravity limits is used and when they reset. It asks the programs already on your PC: no key, no permission windows, and Solis never reads your sign-in. Add it from *Edit the bar > Tools*
