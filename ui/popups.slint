@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, Chip, Ring, Glass } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, Chip, Ring, Glass, Photo } from "theme.slint";
 
 // Bar boyunca uzanan, tıklamaları geçiren saydam şerit. İçinde tek bir etiket.
 export component Tooltip inherits Window {
@@ -146,6 +146,8 @@ export component Notice inherits Window {
     // Eksi değilse sağda halka içinde yüzde görünür.
     in property <float> share: -1;
     in property <float> hue: 300;
+    // Uygulamanın kendi simgesi; yoksa işaret görünür.
+    in property <image> face;
     in property <string> action;
     callback clicked();
 
@@ -183,8 +185,9 @@ export component Notice inherits Window {
                     width: 48px;
                     height: 48px;
                     border-radius: 17px;
-                    background: Theme.tint(root.hue);
-                    Icon { text: root.glyph; font-size: 24px; color: Theme.on-tint(root.hue); }
+                    background: root.face.width > 0 ? Theme.pill : Theme.tint(root.hue);
+                    if root.face.width > 0: Photo { width: 30px; height: 30px; source: root.face; }
+                    if root.face.width == 0: Icon { text: root.glyph; font-size: 24px; color: Theme.on-tint(root.hue); }
                 }
             }
             VerticalLayout {

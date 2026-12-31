@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ro\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} a returnat {}"
+
+msgid "Yeni ay"
+msgstr "Lună nouă"
+
+msgid "Hilal"
+msgstr "Semilună"
+
+msgid "İlk dördün"
+msgstr "Primul pătrar"
+
+msgid "Şişkin ay"
+msgstr "Lună în creștere"
+
+msgid "Dolunay"
+msgstr "Lună plină"
+
+msgid "Son dördün"
+msgstr "Ultimul pătrar"
+
+msgid "Günaydın"
+msgstr "Bună dimineața"
+
+msgid "İyi günler"
+msgstr "Bună ziua"
+
+msgid "İyi akşamlar"
+msgstr "Bună seara"
+
+msgid "İyi geceler"
+msgstr "Noapte bună"
+
+msgid "Londra"
+msgstr "Londra"
+
+msgid "Seul"
+msgstr "Seul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} h {} min"
+
+msgid "{} g {} sa"
+msgstr "{} z {} h"
+
+msgid "Klasör"
+msgstr "Folder"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Această cască folosește un receptor USB. Pornește-o de la propriul buton."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Pornește acest dispozitiv, se conectează singur."
+
+msgid "ayrılıyor…"
+msgstr "se deconectează…"
+
+msgid "bağlanıyor…"
+msgstr "se conectează…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Pune dispozitivul în modul de asociere. Se caută…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Se asociază…"
+
+msgid "Bağlandı"
+msgstr "Conectat"
+
+msgid "Bağlantı kesildi"
+msgstr "Deconectat"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Nu s-a putut conecta. Asigură-te că dispozitivul este pornit și aproape."
+
+msgid "Eşleştirildi."
+msgstr "Asociat."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Nu s-a putut asocia. Dacă dispozitivul cere un cod, folosește setările Windows din rotița din dreapta sus."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Captură de ecran {}.png"
+
+msgid "Gün doğumu"
+msgstr "Răsărit"
+
+msgid "Gün batımı"
+msgstr "Apus"
+
+msgid "Gün uzunluğu"
+msgstr "Durata zilei"
+
+msgid "En yüksek UV"
+msgstr "UV maxim"
+
+msgid "Bugün"
+msgstr "Azi"
+
+msgid "{}, {} gün"
+msgstr "{}, {} zile"
+
+msgid "Aydınlık"
+msgstr "Iluminare"
+
+msgid "{} gün kaldı"
+msgstr "{} zile rămase"
+
+msgid "Hissedilen {}"
+msgstr "Se simte ca {}"
+
+msgid "Nem %{}"
+msgstr "Umiditate {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Praf fin (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "Praf (PM10)"
+
+msgid "Ozon"
+msgstr "Ozon"
+
+msgid "Süre"
+msgstr "Durată"
+
+msgid "Bitti"
+msgstr "Gata"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Pauză"
+
+msgid "Sürdür"
+msgstr "Continuă"
+
+msgid "Bitir"
+msgstr "Termină"
+
+msgid "Başlat"
+msgstr "Pornește"
+
+msgid "Mola"
+msgstr "Pauză"
+
+msgid "Çalışma"
+msgstr "Lucru"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Continuă automat"
+
+msgid "Sıfırla"
+msgstr "Resetează"
+
+msgid "Durdur"
+msgstr "Oprește"
+
+msgid "Kurulu"
+msgstr "Setată"
+
+msgid "Kapalı"
+msgstr "Oprită"
+
+msgid "{} sonra çalacak"
+msgstr "Sună în {}"
+
+msgid "Saat"
+msgstr "Oră"
+
+msgid "Dakika"
+msgstr "Minut"
+
+msgid "Her gün çalsın"
+msgstr "Sună în fiecare zi"
+
+msgid "Alarmı kapat"
+msgstr "Oprește alarma"
+
+msgid "Alarmı kur"
+msgstr "Setează alarma"
+
+msgid "sonra mesai bitiyor"
+msgstr "până se termină programul"
+
+msgid "Bugünkü mesai"
+msgstr "Programul de azi"
+
+msgid "Çıkış saati"
+msgstr "Ora plecării"
+
+msgid "Bugün {}"
+msgstr "Azi {}"
+
+msgid "Haber ver"
+msgstr "Anunță-mă"
+
+msgid "Ara verdim"
+msgstr "Am luat o pauză"
+
+msgid "Adım"
+msgstr "Pas"
+
+msgid "Artır"
+msgstr "Crește"
+
+msgid "Azalt"
+msgstr "Scade"
+
+msgid "Bugün başla"
+msgstr "Începe azi"
+
+msgid "{} günlük seri"
+msgstr "Serie de {} zile"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Obicei nou, apasă Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Citește, fă sport… Bifează zilnic și prelungește seria."
+
+msgid "/ {} bardak"
+msgstr "/ {} pahare"
+
+msgid "Günlük hedef"
+msgstr "Obiectiv zilnic"
+
+msgid "{} açık"
+msgstr "Pornit de {}"
+
+msgid "İşlemci"
+msgstr "Procesor"
+
+msgid "Bellek"
+msgstr "Memorie"
+
+msgid "Ekran kartı"
+msgstr "Placă video"
+
+msgid "Disk"
+msgstr "Disc"
+
+msgid "{} işlem"
+msgstr "{} procese"
+
+msgid "Yerel disk"
+msgstr "Disc local"
+
+msgid "{} toplam"
+msgstr "{} total"
+
+msgid "{} boş"
+msgstr "{} liber"
+
+msgid "Bağlantı yok"
+msgstr "Fără conexiune"
+
+msgid "Bağlı"
+msgstr "Conectat"
+
+msgid "Bağlı değil"
+msgstr "Deconectat"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Conectat, nu raportează bateria"
+
+msgid "%{} şarj"
+msgstr "{}% baterie"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Acest computer nu are Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Nu există dispozitive asociate. Poți adăuga unul din săgeata de pe dala Bluetooth din panoul rapid."
+
+msgid "Gecikmeli"
+msgstr "Întârziat"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Prețul poate fi întârziat"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nu s-a putut obține prețul. Se va reîncerca în curând."
+
+msgid "Yükleniyor…"
+msgstr "Se încarcă…"
+
+msgid "Okunuyor…"
+msgstr "Se citește…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Aur"
+
+msgid "ALTIN"
+msgstr "AUR"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Apasă pe un rând pentru a copia rezultatul."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nu s-au putut obține știrile. Se va reîncerca în curând."
+
+msgid "Son indirilenler"
+msgstr "Descărcări recente"
+
+msgid "Son dosyalar"
+msgstr "Fișiere recente"
+
+msgid "Henüz dosya yok"
+msgstr "Niciun fișier încă"
+
+msgid "Aç"
+msgstr "Deschide"
+
+msgid "Hepsi bitti"
+msgstr "Totul e gata"
+
+msgid "{} iş kaldı"
+msgstr "{} sarcini rămase"
+
+msgid "Yerel IP"
+msgstr "IP local"
+
+msgid "Ağ geçidi"
+msgstr "Gateway"
+
+msgid "Bağlantı hızı"
+msgstr "Viteză conexiune"
+
+msgid "Gecikme"
+msgstr "Latență"
+
+msgid "Cevap yok"
+msgstr "Fără răspuns"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Se așteaptă meteo…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Introdu mai întâi orașul tău în cardul \"Prognoză pe cinci zile\"."
+
+msgid "düşük"
+msgstr "scăzut"
+
+msgid "orta"
+msgstr "moderat"
+
+msgid "yüksek"
+msgstr "ridicat"
+
+msgid "çok yüksek"
+msgstr "foarte ridicat"
+
+msgid "aşırı"
+msgstr "extrem"
+
+msgid "Aynı saat"
+msgstr "Aceeași oră"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} h{} {}"
+
+msgid "ileri"
+msgstr "înainte"
+
+msgid "geri"
+msgstr "în urmă"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Setări"
+
+msgid "settings windows"
+msgstr "setări windows settings"
+
+msgid "Ekran"
+msgstr "Afișaj"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "rezoluție scalare monitor rată de reîmprospătare ecran display"
+
+msgid "Gece ışığı"
+msgstr "Lumină de noapte"
+
+msgid "mavi ışık night light"
+msgstr "lumină albastră night light"
+
+msgid "Ses"
+msgstr "Sunet"
+
+msgid "hoparlör mikrofon sound"
+msgstr "difuzor microfon audio sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Mixer de volum"
+
+msgid "uygulama sesi mixer"
+msgstr "volum aplicații mixer"
+
+msgid "Bildirimler"
+msgstr "Notificări"
+
+msgid "rahatsız etme notifications"
+msgstr "nu deranja notificări notifications"
+
+msgid "Güç ve pil"
+msgstr "Alimentare și baterie"
+
+msgid "uyku ekran kapanma power"
+msgstr "repaus oprire ecran energie baterie power"
+
+msgid "Depolama"
+msgstr "Stocare"
+
+msgid "disk alanı temizlik storage"
+msgstr "spațiu disc curățare storage"
+
+msgid "Çoklu görev"
+msgstr "Multitasking"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "fixare ferestre desktop virtual multitasking"
+
+msgid "Pano"
+msgstr "Clipboard"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "copiere istoric clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Despre"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "nume computer versiune procesor sistem about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth și dispozitive"
+
+msgid "kulaklık eşleştir"
+msgstr "căști asociere bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Imprimante și scanere"
+
+msgid "Fare"
+msgstr "Mouse"
+
+msgid "imleç hızı mouse"
+msgstr "viteză cursor indicator mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Touchpad"
+
+msgid "Klavye ve yazma"
+msgstr "Tastare"
+
+msgid "typing keyboard"
+msgstr "tastatură tastare keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Rețea și internet"
+
+msgid "network bağlantı"
+msgstr "rețea conexiune network"
+
+msgid "kablosuz wifi internet"
+msgstr "wireless wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "cablu ethernet ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "Hotspot mobil"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot partajare internet"
+
+msgid "Kişiselleştirme"
+msgstr "Personalizare"
+
+msgid "tema personalization"
+msgstr "temă personalizare theme"
+
+msgid "Arka plan"
+msgstr "Fundal"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "tapet fundal wallpaper"
+
+msgid "Renkler"
+msgstr "Culori"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "mod întunecat luminos accent culori colors"
+
+msgid "Kilit ekranı"
+msgstr "Ecran de blocare"
+
+msgid "Yazı tipleri"
+msgstr "Fonturi"
+
+msgid "Yüklü uygulamalar"
+msgstr "Aplicații instalate"
+
+msgid "kaldır sil program ekle apps"
+msgstr "dezinstalează elimină adaugă programe aplicații apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Aplicații implicite"
+
+msgid "tarayıcı default apps"
+msgstr "browser aplicații implicite"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Aplicații de pornire"
+
+msgid "açılışta startup"
+msgstr "pornire la autentificare startup"
+
+msgid "Hesap bilgileri"
+msgstr "Informațiile tale"
+
+msgid "account kullanıcı"
+msgstr "cont utilizator account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Opțiuni de conectare"
+
+msgid "parola pin parmak izi"
+msgstr "parolă pin amprentă"
+
+msgid "Tarih ve saat"
+msgstr "Dată și oră"
+
+msgid "saat dilimi time"
+msgstr "fus orar ceas oră dată time"
+
+msgid "Dil ve bölge"
+msgstr "Limbă și regiune"
+
+msgid "language klavye düzeni"
+msgstr "limbă aranjament tastatură language"
+
+msgid "Oyun modu"
+msgstr "Mod Joc"
+
+msgid "Erişilebilirlik"
+msgstr "Accesibilitate"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "lupă dimensiune text accesibilitate accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Confidențialitate și securitate"
+
+msgid "izinler privacy"
+msgstr "permisiuni confidențialitate privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Securitate Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "virus defender antivirus securitate security"
+
+msgid "güncelleme güncelle"
+msgstr "actualizări update"
+
+msgid "Kurtarma"
+msgstr "Recuperare"
+
+msgid "sıfırla format recovery"
+msgstr "resetare formatare recuperare recovery"
+
+msgid "Kopyala"
+msgstr "Copiază"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Ascuns, ar putea fi o parolă"
+
+msgid "{} satır"
+msgstr "{} linii"
+
+msgid "{} dosya"
+msgstr "{} fișiere"
+
+msgid "Dosya"
+msgstr "Fișier"
+
+msgid "Yapıştırılamadı"
+msgstr "Nu s-a putut lipi"
+
+msgid "Dolar"
+msgstr "Dolar"
+
+msgid "Sterlin"
+msgstr "Liră sterlină"
+
+msgid "Gram altın"
+msgstr "Gram de aur"
+
+msgid "Gün"
+msgstr "Zi"
+
+msgid "Hafta"
+msgstr "Săptămână"
+
+msgid "Ay"
+msgstr "Lună"
+
+msgid "Yıl"
+msgstr "An"
+
+msgid "fiyat bulunamadı"
+msgstr "preț negăsit"
+
+msgid "Klasör dolu"
+msgstr "Folderul este plin"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Încap cel mult {} aplicații"
+
+msgid "Ekle"
+msgstr "Adaugă"
+
+msgid "Klasörden bara taşı"
+msgstr "Mută din folder în bară"
+
+msgid "Klasörden sil"
+msgstr "Elimină din folder"
+
+msgid "Aç ve adını değiştir"
+msgstr "Deschide și redenumește"
+
+msgid "Uygulama ekle"
+msgstr "Adaugă aplicații"
+
+msgid "Klasörü dağıt"
+msgstr "Desgrupează folderul"
+
+msgid "Hangi klasöre?"
+msgstr "În care folder?"
+
+msgid "Yeni klasör"
+msgstr "Folder nou"
+
+msgid "Cevap çok büyük"
+msgstr "Răspunsul este prea mare"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} sarcini așteaptă"
+
+msgid "Şehir seç"
+msgstr "Alege un oraș"
+
+msgid "Ulaşılamadı"
+msgstr "Indisponibil"
+
+msgid "Aranıyor…"
+msgstr "Se caută…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Nu s-a găsit niciun loc cu acest nume."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Nu s-a putut contacta serviciul meteo."
+
+msgid "Hava durumu alınamadı."
+msgstr "Nu s-au putut obține datele meteo."
+
+msgid "Dün"
+msgstr "Ieri"
+
+msgid "Yarın"
+msgstr "Mâine"
+
+msgid "Renk kopyalanamadı"
+msgstr "Nu s-a putut copia culoarea"
+
+msgid "Renk kopyalandı"
+msgstr "Culoare copiată"
+
+msgid "Yazı bulunamadı"
+msgstr "Nu s-a găsit text"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Încearcă să selectezi o zonă puțin mai mare"
+
+msgid "Yazı kopyalandı"
+msgstr "Text copiat"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Nu s-a putut copia textul"
+
+msgid "Yazı okunamadı"
+msgstr "Nu s-a putut citi textul"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Nu există nicio limbă de recunoaștere a textului instalată în Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Zona selectată este prea mare"
+
+msgid "Şarj oluyor"
+msgstr "Se încarcă"
+
+msgid "Pille çalışıyor"
+msgstr "Pe baterie"
+
+msgid "Pil"
+msgstr "Baterie"
+
+msgid "Masaüstünü göster"
+msgstr "Arată desktopul"
+
+msgid "Hepsi"
+msgstr "Toate"
+
+msgid "En çok 3 simge"
+msgstr "Până la 3 pictograme"
+
+msgid "En çok 5 simge"
+msgstr "Până la 5 pictograme"
+
+msgid "En çok 8 simge"
+msgstr "Până la 8 pictograme"
+
+msgid "En çok 12 simge"
+msgstr "Până la 12 pictograme"
+
+msgid "Yalnızca kapak"
+msgstr "Doar coperta"
+
+msgid "Kısa"
+msgstr "Scurt"
+
+msgid "Orta"
+msgstr "Mediu"
+
+msgid "Uzun"
+msgstr "Lung"
+
+msgid "Dar"
+msgstr "Îngust"
+
+msgid "Geniş"
+msgstr "Lat"
+
+msgid "Çok geniş"
+msgstr "Foarte lat"
+
+msgid "Bir saat"
+msgstr "O oră"
+
+msgid "İki saat"
+msgstr "Două ore"
+
+msgid "Üç saat"
+msgstr "Trei ore"
+
+msgid "Yalnızca sayı"
+msgstr "Doar număr"
+
+msgid "Yalnızca grafik"
+msgstr "Doar grafic"
+
+msgid "Yazısız"
+msgstr "Fără text"
+
+msgid "Yalnızca simge"
+msgstr "Doar pictogramă"
+
+msgid "Kendiliğinden"
+msgstr "Automat"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Trage de margine pentru a redimensiona"
+
+msgid "Kartını aç"
+msgstr "Deschide cardul"
+
+msgid "Paneli aç"
+msgstr "Deschide panoul"
+
+msgid "Windows tepsisini göster"
+msgstr "Arată zona de notificare Windows"
+
+msgid "Baştan başlat"
+msgstr "Ia-o de la capăt"
+
+msgid "Bir bardak azalt"
+msgstr "Scade un pahar"
+
+msgid "Hisse listesini düzenle"
+msgstr "Editează lista de acțiuni"
+
+msgid "Genişlik"
+msgstr "Lățime"
+
+msgid "Bardan kaldır"
+msgstr "Elimină din bară"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Setări dată și oră"
+
+msgid "Ses ayarlarına git"
+msgstr "Setări sunet"
+
+msgid "Ekran ayarlarına git"
+msgstr "Setări afișaj"
+
+msgid "Renk ayarlarına git"
+msgstr "Setări culori"
+
+msgid "Ağ ayarlarına git"
+msgstr "Setări rețea"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Setări Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Setări alimentare"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Setări notificări"
+
+msgid "Pano ayarlarına git"
+msgstr "Setări clipboard"
+
+msgid "Depolama ayarlarına git"
+msgstr "Setări stocare"
+
+msgid "Ayarlara git"
+msgstr "Deschide setările"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Deschide Managerul de activități"
+
+msgid "Profiller"
+msgstr "Profiluri"
+
+msgid "Profil ekle veya sil"
+msgstr "Adaugă sau șterge profiluri"
+
+msgid "Pencere düzenleri"
+msgstr "Aranjamente ferestre"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Salvează sau șterge aranjamente"
+
+msgid "Barı düzenle"
+msgstr "Editează bara"
+
+msgid "Görev Yöneticisi"
+msgstr "Manager de activități"
+
+msgid "Solis'i kapat"
+msgstr "Închide Solis"
+
+msgid "Yeni pencere"
+msgstr "Fereastră nouă"
+
+msgid "Yönetici olarak aç"
+msgstr "Rulează ca administrator"
+
+msgid "Dosya konumunu aç"
+msgstr "Deschide locația fișierului"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Anulează fixarea"
+
+msgid "Bara sabitle"
+msgstr "Fixează în bară"
+
+msgid "Klasöre koy"
+msgstr "Pune într-un folder"
+
+msgid "Geri getir"
+msgstr "Restabilește"
+
+msgid "Küçült"
+msgstr "Minimizează"
+
+msgid "Önceki boyuta getir"
+msgstr "Restabilește jos"
+
+msgid "Ekranı kapla"
+msgstr "Maximizează"
+
+msgid "Pencereyi kapat"
+msgstr "Închide fereastra"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Închide toate cele {} ferestre"
+
+msgid "Kapanmaya zorla"
+msgstr "Închide forțat"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Munca nesalvată se va pierde"
+
+msgid "Evet, zorla kapat"
+msgstr "Da, închide forțat"
+
+msgid "Vazgeç"
+msgstr "Anulează"
+
+msgid "Arka planda çalışan yok"
+msgstr "Nu rulează nimic în fundal"
+
+msgid "Sistem sesleri"
+msgstr "Sunete de sistem"
+
+msgid "Gündem"
+msgstr "Top știri"
+
+msgid "Dünya"
+msgstr "Lume"
+
+msgid "Ekonomi"
+msgstr "Economie"
+
+msgid "Spor"
+msgstr "Sport"
+
+msgid "Bilim ve teknoloji"
+msgstr "Știință și tehnologie"
+
+msgid "Sağlık"
+msgstr "Sănătate"
+
+msgid "Kültür ve sanat"
+msgstr "Cultură și arte"
+
+msgid "Profil eklenemedi"
+msgstr "Nu s-a putut adăuga profilul"
+
+msgid "En çok {} profil olabilir"
+msgstr "Poți avea cel mult {} profiluri"
+
+msgid "Açık"
+msgstr "Pornit"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Salvează bara cu un nume nou, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Bara așa cum este acum devine primul tău profil. Apoi adaugă al doilea și modifică bara. Fiecare profil își amintește propria configurație."
+
+msgid "Ağ"
+msgstr "Rețea"
+
+msgid "Ses çıkışı"
+msgstr "Ieșire audio"
+
+msgid "Güç modu"
+msgstr "Mod alimentare"
+
+msgid "Koyu mod"
+msgstr "Mod întunecat"
+
+msgid "Uyanık tut"
+msgstr "Ține treaz"
+
+msgid "Mikrofon"
+msgstr "Microfon"
+
+msgid "Ekran alıntısı"
+msgstr "Captură ecran"
+
+msgid "Yansıt"
+msgstr "Proiectează"
+
+msgid "Odaklan"
+msgstr "Concentrare"
+
+msgid "Simgeler"
+msgstr "Pictograme"
+
+msgid "Ekranı kapat"
+msgstr "Oprește ecranul"
+
+msgid "Masaüstü"
+msgstr "Desktop"
+
+msgid "Kilitle"
+msgstr "Blochează"
+
+msgid "Dosyalar"
+msgstr "Fișiere"
+
+msgid "Kopyalandı."
+msgstr "Copiat."
+
+msgid "Kopyalandı"
+msgstr "Copiat"
+
+msgid "Yeni cihaz ekle"
+msgstr "Adaugă un dispozitiv nou"
+
+msgid "Ağları yeniden ara"
+msgstr "Caută din nou rețele"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi este oprit"
+
+msgid "Alıcı yok"
+msgstr "Fără adaptor"
+
+msgid "Cihaz yok"
+msgstr "Fără dispozitiv"
+
+msgid "Verimli"
+msgstr "Eficient"
+
+msgid "Dengeli"
+msgstr "Echilibrat"
+
+msgid "Performans"
+msgstr "Performanță"
+
+msgid "Bilinmiyor"
+msgstr "Necunoscut"
+
+msgid "Uyumayacak"
+msgstr "Nu va intra în repaus"
+
+msgid "Takılı değil"
+msgstr "Neconectat"
+
+msgid "{} dakika"
+msgstr "{} minute"
+
+msgid "Görünüyor"
+msgstr "Vizibil"
+
+msgid "Gizli"
+msgstr "Ascuns"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Conectat, apasă pentru deconectare"
+
+msgid "Parolalı"
+msgstr "Securizată"
+
+msgid "Parolasız"
+msgstr "Deschisă"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Prin cablu, cu internet"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Prin cablu, fără internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi este oprit."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Fără conexiune la rețea."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Apasă pe o adresă pentru a o copia."
+
+msgid "{}, şarj %{}"
+msgstr "{}, baterie {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Nu s-a găsit niciun adaptor Bluetooth pe acest computer."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth este oprit."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Nu există dispozitive asociate."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Apasă pentru asociere"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Nu este conectată nicio ieșire audio."
+
+msgid "Güç planı"
+msgstr "Plan de alimentare"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Nu este conectat un al doilea ecran."
+
+msgid "Yeni cihaz"
+msgstr "Dispozitiv nou"
+
+msgid "Güç"
+msgstr "Alimentare"
+
+msgid "Az önce"
+msgstr "Chiar acum"
+
+msgid "{} dk önce"
+msgstr "acum {} min"
+
+msgid "{} sa önce"
+msgstr "acum {} h"
+
+msgid "{} gün önce"
+msgstr "acum {} zile"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Nu s-a putut salva aranjamentul"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Poți avea cel mult {} aranjamente"
+
+msgid "Açılıyor"
+msgstr "Se deschide"
+
+msgid "Yerleşti"
+msgstr "Așezat"
+
+msgid "{} pencere"
+msgstr "{} ferestre"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Denumește aranjamentul, apasă Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Doar ecranul PC-ului"
+
+msgid "Yinele"
+msgstr "Duplicare"
+
+msgid "Genişlet"
+msgstr "Extindere"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Doar al doilea ecran"
+
+msgid "En iyi güç verimliliği"
+msgstr "Cea mai bună eficiență energetică"
+
+msgid "En iyi performans"
+msgstr "Cea mai bună performanță"
+
+msgid "Sesi kapat veya aç"
+msgstr "Dezactivează sau activează sunetul"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "sunet volum mut silențios mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Comută modul întunecat"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "mod întunecat luminos temă dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Comută lumina de noapte"
+
+msgid "gece ışığı mavi göz"
+msgstr "lumină de noapte albastră ochi blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Ține computerul treaz"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "treaz repaus cafeină sleep"
+
+msgid "ekran kapat monitör"
+msgstr "oprire ecran monitor display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Blochează computerul"
+
+msgid "kilitle kilit lock"
+msgstr "blochează blocare lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "desktop minimizează toate ferestrele"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Pornește sau pune pe pauză Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro concentrare lucru cronometru focus"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Rezultatul lui {}. Enter îl copiază."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Cronometru: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter îl pornește"
+
+msgid "Parlaklık"
+msgstr "Luminozitate"
+
+msgid "Enter uygular"
+msgstr "Enter aplică"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter îl copiază."
+
+msgid "Kurlar alınıyor…"
+msgstr "Se obțin cursurile valutare…"
+
+msgid "Birazdan burada görünür"
+msgstr "Va apărea aici în curând"
+
+msgid "Komut"
+msgstr "Comandă"
+
+msgid "Uygulama"
+msgstr "Aplicație"
+
+msgid "Windows ayarı"
+msgstr "Setare Windows"
+
+msgid "Web'de ara: {}"
+msgstr "Caută pe web: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Se deschide în browserul implicit"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Adaugă la sarcini: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "În lista din insula dinamică"
+
+msgid "Bugün boş"
+msgstr "Nimic azi"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Trage fișiere pe bară și vor aștepta aici. Apoi trage-le unde vrei."
+
+msgid "Boşalt"
+msgstr "Golește"
+
+msgid "Yapıştırıldı"
+msgstr "Lipit"
+
+msgid "Eklenemedi"
+msgstr "Nu s-a putut adăuga"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Nu există text utilizabil în clipboard"
+
+msgid "Eklenmedi"
+msgstr "Nu a fost adăugat"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Ar putea fi o parolă. Dacă nu, lipește-l în caseta de pe card."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Textul din clipboard este prea lung"
+
+msgid "Metin kopyalanamadı"
+msgstr "Nu s-a putut copia textul"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Fragment nou, apasă Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Adaugă ce scrii des: adresă, semnătură, răspuns rapid. Un clic îl lipește unde tastezi."
+
+msgid "Panodakini ekle"
+msgstr "Adaugă din clipboard"
+
+msgid "Alt"
+msgstr "Jos"
+
+msgid "Üst"
+msgstr "Sus"
+
+msgid "Sol"
+msgstr "Stânga"
+
+msgid "Sağ"
+msgstr "Dreapta"
+
+msgid "Barın yeri"
+msgstr "Poziția barei"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Ascunde bara de activități Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Reapare când închizi Solis"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Ascunde când o fereastră este maximizată"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Mută mouse-ul la marginea ecranului pentru a o readuce"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Tasta Win deschide Aplicații"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Când e oprită, deschide meniul Start din Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis afișează Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Cu butoane de căutare și închidere"
+
+msgid "Her widget kendi renginde"
+msgstr "Fiecare widget în propria culoare"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Când e oprită, toate folosesc culoarea de accent"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Păstrează indicatorii activi"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Când e oprită, se actualizează când mouse-ul e pe bară"
+
+msgid "Masaüstü düğmesi"
+msgstr "Butonul de desktop"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Fâșia subțire de la capătul barei"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Sunet pentru alarme și cronometre"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Un sunet scurt când timpul expiră"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Pornește odată cu computerul"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Bara e gata când te conectezi"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Bara pe fiecare ecran"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Pe fiecare ecran când sunt conectate mai multe"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis deschide Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Copierile rămân în memorie, cele fixate se păstrează"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Trage-le de acolo oriunde"
+
+msgid "Otomatik"
+msgstr "Automat"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Nu există o astfel de fereastră sau aplicație"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Nu e deschisă, eliberează pentru a o deschide"
+
+msgid "Duvar kağıdı"
+msgstr "Tapet"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Tapet, luminos"
+
+msgid "Windows'a uyan"
+msgstr "După Windows"
+
+msgid "Cam"
+msgstr "Sticlă"
+
+msgid "Cam, açık"
+msgstr "Sticlă, luminos"
+
+msgid "Grafit"
+msgstr "Grafit"
+
+msgid "Tam siyah"
+msgstr "Negru pur"
+
+msgid "Gece mavisi"
+msgstr "Miez de noapte"
+
+msgid "Orman"
+msgstr "Pădure"
+
+msgid "Mürdüm"
+msgstr "Prună"
+
+msgid "Kahve"
+msgstr "Cafea"
+
+msgid "Vişne"
+msgstr "Cireașă"
+
+msgid "Kâğıt"
+msgstr "Hârtie"
+
+msgid "Bulut"
+msgstr "Nor"
+
+msgid "Nane"
+msgstr "Mentă"
+
+msgid "Lavanta"
+msgstr "Lavandă"
+
+msgid "Şeftali"
+msgstr "Piersică"
+
+msgid "Gül"
+msgstr "Trandafir"
+
+msgid "Temanınki"
+msgstr "Din temă"
+
+msgid "Mavi"
+msgstr "Albastru"
+
+msgid "Turkuaz"
+msgstr "Turcoaz"
+
+msgid "Yeşil"
+msgstr "Verde"
+
+msgid "Sarı"
+msgstr "Galben"
+
+msgid "Turuncu"
+msgstr "Portocaliu"
+
+msgid "Kırmızı"
+msgstr "Roșu"
+
+msgid "Pembe"
+msgstr "Roz"
+
+msgid "Mor"
+msgstr "Violet"
+
+msgid "Renksiz"
+msgstr "Fără culoare"
+
+msgid "Yumuşak"
+msgstr "Moale"
+
+msgid "Yuvarlak"
+msgstr "Rotunjit"
+
+msgid "Köşeli"
+msgstr "Ascuțit"
+
+msgid "Adacıklar"
+msgstr "Insule"
+
+msgid "Tek şerit"
+msgstr "O bandă"
+
+msgid "Zeminsiz"
+msgstr "Fără fundal"
+
+msgid "Klasik"
+msgstr "Clasic"
+
+msgid "Zar at"
+msgstr "Aruncă zarul"
+
+msgid "Yazı tura"
+msgstr "Dă cu banul"
+
+msgid "Karar ver"
+msgstr "Decide"
+
+msgid "gün"
+msgstr "zi"
+
+msgid "yılbaşına"
+msgstr "până la Anul Nou"
+
+msgid "{} gün"
+msgstr "{} zile"
+
+msgid "Mola zamanı"
+msgstr "Timpul pentru pauză"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro s-a terminat"
+
+msgid "Çalışma zamanı"
+msgstr "Timpul pentru lucru"
+
+msgid "Mola bitti"
+msgstr "Pauza s-a terminat"
+
+msgid "çalış"
+msgstr "lucru"
+
+msgid "mola"
+msgstr "pauză"
+
+msgid "DİSK"
+msgstr "DISC"
+
+msgid "işlem"
+msgstr "procese"
+
+msgid "boş"
+msgstr "liber"
+
+msgid "{} disk"
+msgstr "{} discuri"
+
+msgid "Dosya yok"
+msgstr "Fără fișiere"
+
+msgid "Habere ulaşılamadı"
+msgstr "Știri indisponibile"
+
+msgid "Yazı yok"
+msgstr "Fără text"
+
+msgid "Gizli yazı"
+msgstr "Text ascuns"
+
+msgid "Biraz ara ver"
+msgstr "Ia o scurtă pauză"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Lucrezi de {} minute fără oprire"
+
+msgid "Kapat"
+msgstr "Închide"
+
+msgid "Yok"
+msgstr "Niciuna"
+
+msgid "Sessiz"
+msgstr "Mut"
+
+msgid "İş yok"
+msgstr "Fără sarcini"
+
+msgid "bugün"
+msgstr "azi"
+
+msgid "yarın"
+msgstr "mâine"
+
+msgid "gecikti"
+msgstr "întârziat"
+
+msgid "Tarihli iş yok"
+msgstr "Fără sarcini cu dată"
+
+msgid "{}, {} sonra"
+msgstr "{}, în {}"
+
+msgid "yağış"
+msgstr "ploaie"
+
+msgid "HKİ {}"
+msgstr "ICA {}"
+
+msgid "Ölçüm yok"
+msgstr "Fără măsurătoare"
+
+msgid "doğuş"
+msgstr "răsărit"
+
+msgid "batış"
+msgstr "apus"
+
+msgid "Süre doldu"
+msgstr "Timpul a expirat"
+
+msgid "Not ekle"
+msgstr "Adaugă o notă"
+
+msgid "kapalı"
+msgstr "oprit"
+
+msgid "{} çıkış"
+msgstr "{} sfârșit"
+
+msgid "Mesai bitti"
+msgstr "Programul s-a terminat"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Adaugă un obicei"
+
+msgid "Yazı"
+msgstr "Cap"
+
+msgid "Tura"
+msgstr "Pajură"
+
+msgid "Evet"
+msgstr "Da"
+
+msgid "Hayır"
+msgstr "Nu"
+
+msgid "Bir bardak ekle"
+msgstr "Adaugă un pahar"
+
+msgid "Bakılıyor…"
+msgstr "Se verifică…"
+
+msgid "İndiriliyor…"
+msgstr "Se descarcă…"
+
+msgid "{} hazır"
+msgstr "{} este gata"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Ai cea mai recentă versiune"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Nu s-a putut citi versiunea publicată"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Nu a fost publicată încă nicio versiune"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub a returnat {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Fișierul descărcat este deteriorat, nu a fost instalat"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Nu s-a putut pune noua versiune la loc"
+
+msgid "İyi"
+msgstr "Bun"
+
+msgid "Makul"
+msgstr "Acceptabil"
+
+msgid "Kötü"
+msgstr "Slab"
+
+msgid "Çok kötü"
+msgstr "Foarte slab"
+
+msgid "Tehlikeli"
+msgstr "Periculos"
+
+msgid "Güneşli"
+msgstr "Însorit"
+
+msgid "Parçalı bulutlu"
+msgstr "Parțial noros"
+
+msgid "Az bulutlu"
+msgstr "Predominant senin"
+
+msgid "Bulutlu"
+msgstr "Noros"
+
+msgid "Sisli"
+msgstr "Ceață"
+
+msgid "Çisenti"
+msgstr "Burniță"
+
+msgid "Yağmurlu"
+msgstr "Ploios"
+
+msgid "Karlı"
+msgstr "Ninsoare"
+
+msgid "Sağanak yağışlı"
+msgstr "Averse"
+
+msgid "Fırtınalı"
+msgstr "Furtună"
+
+msgid "Temel"
+msgstr "De bază"
+
+msgid "Saatler"
+msgstr "Ceasuri"
+
+msgid "Hava durumu"
+msgstr "Meteo"
+
+msgid "Üretkenlik"
+msgstr "Productivitate"
+
+msgid "Sistem"
+msgstr "Sistem"
+
+msgid "Finans"
+msgstr "Finanțe"
+
+msgid "Haber"
+msgstr "Știri"
+
+msgid "Uygulama ve dosya"
+msgstr "Aplicații și fișiere"
+
+msgid "Ses ve ekran"
+msgstr "Sunet și afișaj"
+
+msgid "Araçlar"
+msgstr "Instrumente"
+
+msgid "Açık pencereler"
+msgstr "Ferestre deschise"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Pictogramele ferestrelor deschise."
+
+msgid "Uygulamalar"
+msgstr "Aplicații"
+
+msgid "Dinamik ada"
+msgstr "Insula dinamică"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Ceas, muzică și cronometru. Apasă pentru a deschide panoul."
+
+msgid "Uygulama aramasını açar."
+msgstr "Deschide căutarea de aplicații."
+
+msgid "Arama kutusu"
+msgstr "Casetă de căutare"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Caută aplicații, fișiere și setări."
+
+msgid "Hızlı panel"
+msgstr "Panou rapid"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Rețea, Bluetooth, sunet și luminozitate. Rotește rotița pentru a schimba volumul."
+
+msgid "Tepsi"
+msgstr "Zonă notificare"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Aplicații care rulează în fundal."
+
+msgid "Düzenle"
+msgstr "Editează"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Deschide editorul barei."
+
+msgid "Ayraç"
+msgstr "Separator"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "O linie subțire între două widget-uri."
+
+msgid "Ayraç 2"
+msgstr "Separator 2"
+
+msgid "Ayraç 3"
+msgstr "Separator 3"
+
+msgid "Boşluk"
+msgstr "Spațiu"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Spațiu gol între două widget-uri."
+
+msgid "Boşluk 2"
+msgstr "Spațiu 2"
+
+msgid "Saat ve tarih"
+msgstr "Ceas și dată"
+
+msgid "Saat ve tarih."
+msgstr "Ora și data."
+
+msgid "Saniyeli saat"
+msgstr "Ceas cu secunde"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Ora cu secunde."
+
+msgid "Akrepli saat"
+msgstr "Ceas analogic"
+
+msgid "Küçük akrepli saat."
+msgstr "Un mic ceas cu limbi."
+
+msgid "Yaprak saat"
+msgstr "Ceas cu clapete"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Ceasul cu clapete din gările vechi."
+
+msgid "Yazıyla saat"
+msgstr "Ceas în cuvinte"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Scrie ora în cuvinte."
+
+msgid "İkili saat"
+msgstr "Ceas binar"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Ore și minute cu lumini în loc de cifre."
+
+msgid "Dünya saati"
+msgstr "Ceas mondial"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Ora dintr-un alt oraș. Derulează ca să schimbi orașul, clic ca să le vezi pe toate."
+
+msgid "Dünya ortak saati."
+msgstr "Ora universală coordonată."
+
+msgid "Takvim yaprağı"
+msgstr "Filă de calendar"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Ziua săptămânii și data de azi."
+
+msgid "Hafta numarası"
+msgstr "Numărul săptămânii"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "A câta săptămână din an este."
+
+msgid "Günün ilerleyişi"
+msgstr "Progresul zilei"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Cât la sută din zi a trecut."
+
+msgid "Yılın ilerleyişi"
+msgstr "Progresul anului"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Cât la sută din an a trecut."
+
+msgid "Yılbaşına kalan"
+msgstr "Până la Anul Nou"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Câte zile au mai rămas până la Anul Nou."
+
+msgid "Ay evresi"
+msgstr "Faza lunii"
+
+msgid "Ayın bu geceki hali."
+msgstr "Cum arată luna în seara asta."
+
+msgid "Kronometre"
+msgstr "Cronometru"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Clic ca să deschizi, clic cu rotița ca să pornești sau să oprești."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Clic ca să alegi ora, clic cu rotița ca să pornești sau să oprești."
+
+msgid "Mesai bitimi"
+msgstr "Sfârșitul programului"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Timpul rămas până la sfârșitul programului. Clic ca să setezi ora."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Temperatura actuală și prognoza pe ore."
+
+msgid "Yarının havası"
+msgstr "Vremea mâine"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Temperatura maximă și minimă de mâine."
+
+msgid "Saatlik hava"
+msgstr "Vremea pe ore"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Vremea pentru următoarele patru ore."
+
+msgid "Yağış ihtimali"
+msgstr "Șanse de ploaie"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Cea mai mare șansă de ploaie din orele următoare."
+
+msgid "Rüzgar"
+msgstr "Vânt"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Viteza și direcția vântului."
+
+msgid "Nem"
+msgstr "Umiditate"
+
+msgid "Havadaki nem oranı."
+msgstr "Umiditatea din aer."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Cel mai mare indice UV de azi."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Răsărit și apus"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Următorul răsărit sau apus de soare."
+
+msgid "Hava kalitesi"
+msgstr "Calitatea aerului"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Indicele european de calitate a aerului. O valoare mai mică e mai bună."
+
+msgid "Ajanda"
+msgstr "Agendă"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Calendar și sarcini la un loc: următoarea sarcină și programul zilei."
+
+msgid "Sıradaki iş"
+msgstr "Următoarea sarcină"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Primul element din lista de sarcini."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Progresul sarcinilor"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Câte sarcini ai finalizat."
+
+msgid "Bugünün işleri"
+msgstr "Sarcinile de azi"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Numărul de sarcini pentru azi."
+
+msgid "Yaklaşan gün"
+msgstr "Zi apropiată"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Cea mai apropiată sarcină cu dată și zilele rămase."
+
+msgid "Zamanlayıcı"
+msgstr "Temporizator"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Clic ca să setezi durata, clic cu rotița ca să pornești sau să pui pauză."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Temporizator de lucru și pauză. Clic ca să setezi duratele, clic cu rotița ca să pornești."
+
+msgid "Alışkanlıklar"
+msgstr "Obiceiuri"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Obiceiurile pe care le-ai bifat azi."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Timpul lucrat fără pauză; te anunță când expiră. Clic ca să setezi durata."
+
+msgid "Ekran süresi"
+msgstr "Timp în fața ecranului"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Timpul petrecut azi la calculator."
+
+msgid "Son kopyalanan"
+msgstr "Ultimul copiat"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Textul din clipboard. Păstrat doar în memorie; clic ca să vezi istoricul."
+
+msgid "Not"
+msgstr "Notă"
+
+msgid "Su"
+msgstr "Apă"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Paharele băute. Clic cu rotița ca să adaugi, clic ca să setezi ținta."
+
+msgid "Sayaç"
+msgstr "Contor"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Numără cu rotița sau cu clic pe rotiță, clic ca să setezi."
+
+msgid "Selamlama"
+msgstr "Salut"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Un scurt salut în funcție de oră."
+
+msgid "Bellek kullanımı."
+msgstr "Utilizarea memoriei."
+
+msgid "İşlemci kullanımı."
+msgstr "Utilizarea procesorului."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Utilizarea plăcii video."
+
+msgid "İşlemci grafiği"
+msgstr "Grafic procesor"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Ultimele măsurători ale utilizării procesorului."
+
+msgid "Sistem çubukları"
+msgstr "Bare de sistem"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Procesor, memorie, placă video și disc la un loc."
+
+msgid "En çok bellek"
+msgstr "Cea mai mare memorie"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Aplicația care folosește cea mai multă memorie."
+
+msgid "İşlem sayısı"
+msgstr "Număr de procese"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Numărul proceselor care rulează."
+
+msgid "Windows diskinde boş yer."
+msgstr "Spațiu liber pe discul cu Windows."
+
+msgid "Diskler"
+msgstr "Discuri"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Spațiul liber total pe toate discurile."
+
+msgid "Ağ hızı"
+msgstr "Viteza rețelei"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Viteza actuală de descărcare și încărcare."
+
+msgid "Bağlantı"
+msgstr "Conexiune"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Numele rețelei la care ești conectat."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Timpul dus-întors către internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Adresa de rețea a acestui calculator. Clic pentru detalii."
+
+msgid "Kulaklık şarjı"
+msgstr "Bateria căștilor"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Nivelul bateriei căștilor wireless sau Bluetooth."
+
+msgid "Pil yüzdesi."
+msgstr "Procentul bateriei."
+
+msgid "Açık kalma süresi"
+msgstr "Timp de funcționare"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "De cât timp e pornit calculatorul."
+
+msgid "Piyasalar"
+msgstr "Piețe"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Valute, aur, cripto și burse la un loc."
+
+msgid "Dolar kaç lira."
+msgstr "Cât costă dolarul în lire turcești."
+
+msgid "Euro kaç lira."
+msgstr "Cât costă euro în lire turcești."
+
+msgid "Sterlin kaç lira."
+msgstr "Cât costă lira sterlină în lire turcești."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Gramul de aur calculat din prețul unciei."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Cât costă Bitcoin în dolari."
+
+msgid "Ethereum kaç dolar."
+msgstr "Cât costă Ethereum în dolari."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Indicele Bursei din Istanbul."
+
+msgid "Hisse"
+msgstr "Acțiune"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "O singură acțiune. Derulează ca să o schimbi."
+
+msgid "Döviz çevirici"
+msgstr "Convertor valutar"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Scrie suma și vezi-o în alte valute."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Ultimele știri. Derulează printre ele, clic pentru listă."
+
+msgid "Dünya haberleri"
+msgstr "Știri din lume"
+
+msgid "Dünyadan son haberler."
+msgstr "Ultimele știri din întreaga lume."
+
+msgid "Ekonomi haberleri"
+msgstr "Știri economice"
+
+msgid "Ekonomiden son haberler."
+msgstr "Ultimele știri din economie."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Ultimele știri din știință și tehnologie."
+
+msgid "Spor haberleri"
+msgstr "Știri sportive"
+
+msgid "Spordan son haberler."
+msgstr "Ultimele știri din sport."
+
+msgid "Sağlık haberleri"
+msgstr "Știri despre sănătate"
+
+msgid "Sağlıktan son haberler."
+msgstr "Ultimele știri despre sănătate."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Ultimele știri din cultură și artă."
+
+msgid "Sık açtıkların"
+msgstr "Preferate"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Aplicațiile pe care le deschizi cel mai des."
+
+msgid "Son dosya"
+msgstr "Ultimul fișier"
+
+msgid "En son açtığın dosya."
+msgstr "Ultimul fișier pe care l-ai deschis."
+
+msgid "Son indirilen"
+msgstr "Ultima descărcare"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Ultimul fișier descărcat. Clic pentru listă."
+
+msgid "Pencere sayısı"
+msgstr "Număr de ferestre"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Numărul ferestrelor deschise. Clic pentru comutator."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Deschide File Explorer."
+
+msgid "İndirilenler"
+msgstr "Descărcări"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Deschide folderul Descărcări."
+
+msgid "Belgeler"
+msgstr "Documente"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Deschide folderul Documente."
+
+msgid "Resimler"
+msgstr "Imagini"
+
+msgid "Resimler klasörünü açar."
+msgstr "Deschide folderul Imagini."
+
+msgid "Ekran görüntüleri"
+msgstr "Capturi de ecran"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Deschide folderul Capturi de ecran."
+
+msgid "Çöp kutusu"
+msgstr "Coș de reciclare"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Numărul de fișiere din el. Un clic îl deschide și nu îl golește niciodată."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Minimizează toate ferestrele; încă un clic le aduce înapoi."
+
+msgid "Görev görünümü"
+msgstr "Vizualizare activități"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Deschide vizualizarea activităților din Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Deschide Manager de activități."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Derulează pentru volum, clic pentru mut."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Clic ca să oprești sau să pornești microfonul."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Derulează pentru luminozitatea ecranului."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Comută Windows între modul întunecat și cel luminos."
+
+msgid "Çalan parça"
+msgstr "Redare curentă"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Coperta și titlul piesei curente. Clic pentru pauză."
+
+msgid "Müzik düğmeleri"
+msgstr "Butoane muzică"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Anterior, pauză, următor."
+
+msgid "Windows ayarlarını açar."
+msgstr "Deschide setările Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Blochează calculatorul."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Capturează zona pe care o selectezi."
+
+msgid "Hesap makinesi"
+msgstr "Calculator"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Calculator rapid care se deschide deasupra barei."
+
+msgid "Pano geçmişi"
+msgstr "Istoric clipboard"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Deschide lista cu ce ai copiat."
+
+msgid "Şifre üret"
+msgstr "Generează parolă"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Pune o parolă aleatorie de 16 caractere în clipboard."
+
+msgid "Zar"
+msgstr "Zar"
+
+msgid "Tıklayınca zar atar."
+msgstr "Clic ca să dai cu zarul."
+
+msgid "Tıklayınca para atar."
+msgstr "Clic ca să dai cu banul."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Clic când nu te poți hotărî: da sau nu?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Muncă, jocuri, școală: câte o bară pentru fiecare. Derulează ca să schimbi, clic pentru listă."
+
+msgid "Dosya rafı"
+msgstr "Raft de fișiere"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Trage fișiere pe bară și rămân aici. Apoi trage-le unde vrei."
+
+msgid "Hazır metinler"
+msgstr "Texte rapide"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Texte pe care le scrii des. Un clic le lipește acolo unde scrii."
+
+msgid "Renk seçici"
+msgstr "Pipetă de culoare"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Copiază codul oricărei culori de pe ecran."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Copiază text de pe ecran"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Citește textul din zona selectată și îl copiază. Imaginea nu părăsește calculatorul."
+
+msgid "Dünya saatleri"
+msgstr "Ceasuri mondiale"
+
+msgid "Takvim"
+msgstr "Calendar"
+
+msgid "Güneş"
+msgstr "Soare"
+
+msgid "Beş günlük hava"
+msgstr "Prognoză pe cinci zile"
+
+msgid "Yapılacaklar"
+msgstr "Sarcini"
+
+msgid "Bellek kullananlar"
+msgstr "Consumatori de memorie"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Căști și dispozitive"
+
+msgid "Grafik"
+msgstr "Grafic"
+
+msgid "Haberler"
+msgstr "Știri"
+
+msgid "Müzik"
+msgstr "Muzică"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Rețelele nu au putut fi citite. Poate trebuie să permiți accesul la locație în Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Nu s-au putut căuta rețele."
+
+msgid "Parola yanlış."
+msgstr "Parolă greșită."
+
+msgid "Bağlanılamadı."
+msgstr "Nu s-a putut conecta."
+
+msgid "Ağlar aranıyor…"
+msgstr "Se caută rețele…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Se conectează la {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Trage widgeturile aici."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Tablă goală. Clic dreapta ca să editezi."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Scrie un oraș, apasă Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Vremea vine de la open-meteo.com. Se trimite doar orașul pe care îl scrii."
+
+msgid "Yeniden dene"
+msgstr "Încearcă din nou"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Sarcină nouă, apasă Enter"
+
+msgid "{} için görev"
+msgstr "Sarcină pentru {}"
+
+msgid "Liste boş."
+msgstr "Lista e goală."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Scrie ce ai în minte, se salvează singur."
+
+msgid "Bir bardak daha"
+msgstr "Încă un pahar"
+
+msgid "Tutar"
+msgstr "Sumă"
+
+msgid "Çalan bir şey yok"
+msgstr "Nu se redă nimic"
+
+msgid "Burası boş"
+msgstr "Aici e gol"
+
+msgid "Sonuç yok"
+msgstr "Niciun rezultat"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Textul, imaginile și fișierele copiate așteaptă aici. Rămân doar în memorie; cele fixate se păstrează și după repornire."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Caută în ce ai copiat"
+
+msgid "Tut ve sürükle"
+msgstr "Ține și trage"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Clic ca să copiezi culoarea. Esc anulează."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Trage peste text ca să-l selectezi. Esc anulează."
+
+msgid "Klasör adı"
+msgstr "Nume folder"
+
+msgid "Paneli düzenle"
+msgstr "Editează panoul"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Trage cardurile, alege altele noi de jos."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Panoul e gol. Folosește creionul ca să adaugi carduri."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Alege ce să se afișeze"
+
+msgid "Pil %{}"
+msgstr "Baterie {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Baterie {}%, se încarcă"
+
+msgid "Ağ parolası"
+msgstr "Parola rețelei"
+
+msgid "Bağlan"
+msgstr "Conectare"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Nicio aplicație nu redă sunet acum."
+
+msgid "Uygulama sesleri"
+msgstr "Volum aplicații"
+
+msgid "En çok kullandıkların"
+msgstr "Cel mai des folosite"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Clic pe ce vrei să pui în „{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Scoate din folder"
+
+msgid "Klasöre ekle"
+msgstr "Adaugă în folder"
+
+msgid "Uygula"
+msgstr "Aplică"
+
+msgid "Klasörünü göster"
+msgstr "Arată în folder"
+
+msgid "Uygulama ara"
+msgstr "Caută aplicații"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Caută aplicații, fișiere, setări sau calculează"
+
+msgid "Widget'lar"
+msgstr "Widgeturi"
+
+msgid "Görünüm"
+msgstr "Aspect"
+
+msgid "Widget ara"
+msgstr "Caută widgeturi"
+
+msgid "Bu adda bir widget yok"
+msgstr "Nu există niciun widget cu acest nume"
+
+msgid "Vurgu rengi"
+msgstr "Culoare de accent"
+
+msgid "Köşeler"
+msgstr "Colțuri"
+
+msgid "Bar düzeni"
+msgstr "Stilul barei"
+
+msgid "Doluluk"
+msgstr "Opacitate"
+
+msgid "Kalınlık"
+msgstr "Grosime"
+
+msgid "{} piksel"
+msgstr "{} pixeli"
+
+msgid "Dil"
+msgstr "Limbă"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Actualizările vin din Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Se verifică versiunile noi doar când apeși tu; nu se trimite nicio informație."
+
+msgid "Güncelle"
+msgstr "Actualizează"
+
+msgid "Denetle"
+msgstr "Verifică"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Trage pe bară sau dă clic. Ca să-l scoți, trage-l de pe bară."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Stilul clasic își păstrează propriile widgeturi; când revii, apar la fel ca înainte."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Alegerea ta se aplică imediat."
+
+msgid "Ayar dosyasını aç"
+msgstr "Deschide fișierul de setări"
+
+msgid "Ara"
+msgstr "Caută"
+
+msgid "Pil yok"
+msgstr "Fără baterie"
+
+msgid "Müzik yok"
+msgstr "Fără muzică"
+
+msgid "Açık pencere yok"
+msgstr "Nicio fereastră deschisă"
+
+msgid "Önceki"
+msgstr "Anterior"
+
+msgid "Sonraki"
+msgstr "Următor"
+
+msgid "Oynat"
+msgstr "Redă"
+
+msgid "Sil"
+msgstr "Șterge"
+
+msgid "Hepsini sil"
+msgstr "Șterge tot"
+
+msgid "Geri"
+msgstr "Înapoi"
+
+msgid "Geri al"
+msgstr "Anulează"
+
+msgid "İleri al"
+msgstr "Refă"
+
+msgid "Uyut"
+msgstr "Repaus"
+
+msgid "Yeniden başlat"
+msgstr "Repornire"
+
+msgid "Bilgisayarı kapat"
+msgstr "Închidere"
+
+msgid "Resim"
+msgstr "Imagine"
+
+msgid "UV endeksi"
+msgstr "Indice UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "săptămână"
+
+msgid "nem"
+msgstr "umiditate"
+
+msgid "bardak"
+msgstr "pahare"
+
+msgid "kurulu"
+msgstr "setat"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "temporizator"
+
+msgid "Alarm"
+msgstr "Alarmă"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Instalat, se repornește"
+
+msgid "Ekran görüntüsü"
+msgstr "Captură de ecran"
+
+msgid "Dikkat istiyor"
+msgstr "Necesită atenție"
+
+msgid "Etkin"
+msgstr "Activ"
+
+msgid "Simge durumunda"
+msgstr "Minimizat"
+
+msgid "Açık değil"
+msgstr "Nu e deschis"
+
+msgid "{} ile aç"
+msgstr "Deschide cu {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Această aplicație nu a putut deschide fișierul"
+
+msgid "Hizalama"
+msgstr "Aliniere"
+
+msgid "Solda"
+msgstr "Stânga"
+
+msgid "Ortada"
+msgstr "Centru"
+
+msgid "Sağda"
+msgstr "Dreapta"
+
+msgid "Üstte"
+msgstr "Sus"
+
+msgid "Altta"
+msgstr "Jos"
+
+msgid "Sabitle"
+msgstr "Fixează"
+
+msgid "Sabitlenemedi"
+msgstr "Nu s-a putut fixa"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Nu mai e loc pentru elemente fixate"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Șterge tot cu excepția celor fixate"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Textul care seamănă cu o parolă nu se salvează pe disc"
+
+msgid "Açılamadı"
+msgstr "Nu s-a putut deschide"
+
+msgid "Solis'e hoş geldin"
+msgstr "Bine ai venit în Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Ce vrei să preia Solis de la Windows?"
+
+msgid "Önce dene"
+msgstr "Încearcă mai întâi"
+
+msgid "Başla"
+msgstr "Începe"
+
+msgid "Dosya Gezgini"
+msgstr "File Explorer"
+
+msgid "Renk"
+msgstr "Culoare"
+
+msgid "Kendi rengi"
+msgstr "Culoarea proprie"
+
+msgid "Bedava oyun"
+msgstr "Joc gratuit"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Jocul gratuit acum pe Epic Games și timpul rămas."
+
+msgid "Steam indirimleri"
+msgstr "Reduceri Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Reducerile recomandate de pe Steam. Derulează ca să răsfoiești, clic pentru listă."
+
+msgid "Uygulama süreleri"
+msgstr "Timp în aplicații"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Cât timp ai stat în fiecare aplicație. Nu părăsește calculatorul."
+
+msgid "Bedava oyunlar"
+msgstr "Jocuri gratuite"
+
+msgid "Yılbaşı efekti"
+msgstr "Efect de Anul Nou"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Magazin indisponibil"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nu s-a putut accesa magazinul; se încearcă din nou în curând."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Niciun joc gratuit acum"
+
+msgid "Şu an indirim yok"
+msgstr "Nicio reducere acum"
+
+msgid "Saymaya başladı"
+msgstr "A început numărarea"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "A început numărarea. O aplicație apare aici după un minut de folosire."
+
+msgid "Bedava"
+msgstr "Gratuit"
+
+msgid "Sırada"
+msgstr "Urmează"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% reducere, înainte {}"
+
+msgid "Son 7 gün"
+msgstr "Ultimele 7 zile"
+
+msgid "{} kaldı"
+msgstr "{} rămas"
+
+msgid "{} sonra"
+msgstr "în {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Mai multe aplicații"
+
+msgid "Saniyeyi göster"
+msgstr "Arată secundele"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Această aplicație nu redă sunet"
+
+msgid "Yeni not"
+msgstr "Notă nouă"
+
+msgid "{} harf"
+msgstr "{} caractere"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Ziua e goală. Scrie mai jos: mâine 15:00 dentist"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Sarcină nouă: mâine 15:00 dentist"
+
+msgid "Henüz not yok"
+msgstr "Încă nu ai note"
+
+msgid "Bulunamadı"
+msgstr "Nu s-a găsit"
+
+msgid "Not rengi {}"
+msgstr "Culoare notă {}"
+
+msgid "Üstte tut"
+msgstr "Ține deasupra"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Carnetul tău. Clic ca să-ți deschizi notele în culorile lor."
+
+msgid "Notlar"
+msgstr "Note"
+
+msgid "Tuşlar"
+msgstr "Taste"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Apasă creionul și alege tastele dorite."
+
+msgid "Hızlı ayarlar"
+msgstr "Setări rapide"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Studiu, jocuri, muncă: așază-ți aplicațiile pe ecran pentru fiecare. Un clic le deschide și le aranjează."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Studiu, jocuri, muncă: aplicațiile tale se deschid și se aranjează dintr-un clic."
+
+msgid "Yeni düzen"
+msgstr "Aspect nou"
+
+msgid "Diğerlerini küçült"
+msgstr "Minimizează-le pe celelalte"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Sau salvează ferestrele curente sub un nume"
+
+msgid "Bölünüş {}"
+msgstr "Împărțire {}"
+
+msgid "Uygulama seç"
+msgstr "Alege o aplicație"
+
+msgid "Düzenin adı"
+msgstr "Numele aranjamentului"
+
+msgid "Ders"
+msgstr "Studiu"
+
+msgid "Oyun"
+msgstr "Jocuri"
+
+msgid "İş"
+msgstr "Muncă"
+
+msgid "Kaydet"
+msgstr "Salvează"
+
+msgid "Aranıyor"
+msgstr "Se caută"
+
+msgid "GIF indirilemedi"
+msgstr "Nu s-a putut descărca GIF-ul"
+
+msgid "Emoji grubu {}"
+msgstr "Grup de emoji {}"
+
+msgid "Ten rengi"
+msgstr "Ton de piele"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Simboluri"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Caută emoji, clic dreapta ca să aduni"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Permisiunea de a citi notificările Windows e oprită"
+
+msgid "{} bildirim"
+msgstr "{} notificări"
+
+msgid "Gönderildi"
+msgstr "Trimis"
+
+msgid "Gönderiliyor"
+msgstr "Se trimite"
+
+msgid "Sunucu bulunamadı"
+msgstr "Server negăsit"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Adresa sau parola de aplicație nu a fost acceptată"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Serverul a închis conexiunea"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Adresa destinatarului nu pare corectă"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Scrie din nou parola de aplicație"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Scrie adresa și parola de aplicație"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook și Hotmail au dezactivat parolele de aplicație; aceste conturi nu se pot conecta"
+
+msgid "Bağlanıyor"
+msgstr "Se conectează"
+
+msgid "Bu postada yazı yok"
+msgstr "Acest e-mail nu are text"
+
+msgid "Konu yok"
+msgstr "Fără subiect"
+
+msgid "{} yeni posta"
+msgstr "{} e-mailuri noi"
+
+msgid "Ekler: {}"
+msgstr "Atașamente: {}"
+
+msgid "Gönder"
+msgstr "Trimite"
+
+msgid "Postanı bağla"
+msgstr "Conectează-ți e-mailul"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Calculatorul se conectează direct la serverul tău de e-mail. Parola stă în seiful Windows; nimeni altcineva nu îți vede mesajele."
+
+msgid "Posta adresin"
+msgstr "Adresa ta de e-mail"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Parolă de aplicație (nu parola ta obișnuită)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "De unde o iau?"
+
+msgid "Sunucular"
+msgstr "Servere"
+
+msgid "Yeni posta"
+msgstr "E-mail nou"
+
+msgid "Tarayıcıda aç"
+msgstr "Deschide în browser"
+
+msgid "Hesaptan çık"
+msgstr "Deconectare"
+
+msgid "Gelen kutusu boş"
+msgstr "Mesajele primite sunt goale"
+
+msgid "Okumak için bir posta seç"
+msgstr "Alege un e-mail de citit"
+
+msgid "Kime: {}"
+msgstr "Către: {}"
+
+msgid "Kime"
+msgstr "Către"
+
+msgid "Konu"
+msgstr "Subiect"
+
+msgid "Cevapla"
+msgstr "Răspunde"
+
+msgid "Yazını buraya yaz"
+msgstr "Scrie mesajul aici"
+
+msgid "Her şeye baktın"
+msgstr "Ești la zi cu toate"
+
+msgid "Bildirim ayarları"
+msgstr "Setări notificări"
+
+msgid "Rahatsız etme"
+msgstr "Nu deranja"
+
+msgid "Hepsini temizle"
+msgstr "Șterge tot"
+
+msgid "Bildirim yok"
+msgstr "Nicio notificare"
+
+msgid "İzin sayfasını aç"
+msgstr "Deschide pagina de permisiuni"
+
+msgid "Bildirimi kaldır"
+msgstr "Respinge notificarea"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Notificările de pe calculator și din e-mail într-un singur loc."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Mesajele primite: citește, răspunde, scrie e-mailuri noi."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Deschide fereastra cu emoji, GIF-uri și simboluri."
+
+msgid "Posta"
+msgstr "E-mail"
+
+msgid "Bilgisayar"
+msgstr "Calculator"
+
+msgid "Bu deftere ad ver"
+msgstr "Dă un nume acestui carnet"
+
+msgid "Defter {}, {} not"
+msgstr "Carnet {}, {} note"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Adaugă un element, apasă Enter"
+
+msgid "Liste"
+msgstr "Listă"
+
+msgid "Hatırlat"
+msgstr "Reamintește"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Când? De exemplu, mâine 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIF-urile nu sunt disponibile acum"
+
+msgid "Güneş arkadaş"
+msgstr "Prietenul solar"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Soarele lui Solis trăiește pe bară: sare, face cu ochiul, dansează pe muzică, doarme noaptea. Clic ca să se bucure."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Afișaj Solis pentru tastele de volum"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Fără caseta de volum Windows; nivelul apare în insulă"
+
+msgid "Sabitlenenler"
+msgstr "Fixate"
+
+msgid "Tümü"
+msgstr "Toate"
+
+msgid "Başlat'a sabitle"
+msgstr "Fixează la Start"
+
+msgid "Başlat'tan kaldır"
+msgstr "Anulează fixarea la Start"
+
+msgid "5 dk sonra"
+msgstr "Peste 5 min"
+
+msgid "Petrol"
+msgstr "Petrol"
+
+msgid "Zeytin"
+msgstr "Măslin"
+
+msgid "Kehribar"
+msgstr "Chihlimbar"
+
+msgid "Çelik"
+msgstr "Oțel"
+
+msgid "Kum"
+msgstr "Nisip"
+
+msgid "Gökyüzü"
+msgstr "Cer"
+
+msgid "Limon"
+msgstr "Lămâie"
+
+msgid "Kutup ışığı"
+msgstr "Auroră"
+
+msgid "Lagün"
+msgstr "Lagună"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Fructe de pădure"
+
+msgid "Pamuk şeker"
+msgstr "Vată de zahăr"
+
+msgid "Limonata"
+msgstr "Limonadă"
+
+msgid "Damla"
+msgstr "Picătură"
+
+msgid "Buğu"
+msgstr "Abur"
+
+msgid "Billur"
+msgstr "Cuarț"
+
+msgid "Sis"
+msgstr "Ceață"
+
+msgid "Göl"
+msgstr "Lac"
+
+msgid "Hava"
+msgstr "Aer"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Așază luminițe colorate de-a lungul barei"
+
+msgid "Yan uygulamalar"
+msgstr "Aplicații laterale"
+
+msgid "Yan uygulamalar 2"
+msgstr "Aplicații laterale 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Aplicații laterale 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Aplicațiile pe care le-ai tras aici."
+
+msgid "Kaldır"
+msgstr "Dezinstalează"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Dezinstalezi {}?"
+
+msgid "Evet, kaldır"
+msgstr "Da, dezinstalează"
+
+msgid "Başa taşı"
+msgstr "Mută la început"
+
+msgid "Uygulama ayarları"
+msgstr "Setări aplicație"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows nu a dezinstalat această aplicație"
+
+msgid "Enerji tasarrufu"
+msgstr "Economisire energie"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Limite AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Cât s-a consumat din limitele Claude Code, Codex și Antigravity. Derulează ca să alegi programul, clic ca să le vezi pe toate."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex sau Antigravity (agy) nu a fost găsit pe acest calculator."
+
+msgid "Soruluyor…"
+msgstr "Se întreabă…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Se resetează în {}"
+
+msgid "{} saatlik limit"
+msgstr "Limită de {} ore"
+
+msgid "{} günlük limit"
+msgstr "Limită de {} zile"
+
+msgid "Haftalık limit"
+msgstr "Limită săptămânală"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Nu ești conectat, clic ca să te conectezi"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Nu răspunde acum"
+
+msgid "Hafif mod"
+msgstr "Mod liniștit"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Decorațiunile stau nemișcate, inclusiv când economisirea energiei e pornită"
+
+msgid "Uygulamayı kapat"
+msgstr "Închide aplicația"
+
+msgid "Bar"
+msgstr "Bară"
+
+msgid "Kısayollar"
+msgstr "Comenzi rapide"
+
+msgid "Genel"
+msgstr "General"
+
+msgid "Tuş ata"
+msgstr "Setează tastele"
+
+msgid "Tuşlara bas"
+msgstr "Apasă tastele"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Apasă un buton din dreapta, apoi apasă tastele dorite împreună."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Termină editarea"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Dezactivează sau activează microfonul"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Redă sau pune pe pauză muzica"
+
+msgid "Sonraki parça"
+msgstr "Piesa următoare"
+
+msgid "Önceki parça"
+msgstr "Piesa anterioară"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Ține apăsat și Ctrl, Alt sau Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Orice program are nevoie de aceste taste"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Aceste taste scriu {}, alege altă tastă"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows sau alt program folosește aceste taste"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Cât timp încerci aplicația, bara de activități și tastele Windows rămân la fel. Poți schimba totul mai târziu din Setări."
+
+msgid "Oku"
+msgstr "Citește"
+
+msgid "Barın yanında"
+msgstr "Lângă bară"
+
+msgid "Sol üst köşede"
+msgstr "Colțul din stânga sus"
+
+msgid "Üst ortada"
+msgstr "Sus, pe centru"
+
+msgid "Sağ üst köşede"
+msgstr "Colțul din dreapta sus"
+
+msgid "Sol alt köşede"
+msgstr "Colțul din stânga jos"
+
+msgid "Alt ortada"
+msgstr "Jos, pe centru"
+
+msgid "Sağ alt köşede"
+msgstr "Colțul din dreapta jos"
+
+msgid "Bildirimlerin yeri"
+msgstr "Locul notificărilor"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Capturile de ecran apar tot aici. Windows alege locul propriei ferestre."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Arată capturile de ecran făcute"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Arată notificările primite"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Câteva secunde, în locul ales mai jos"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Număr de notificări pe pictograme"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Dispare când deschizi aplicația"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc pentru a anula, Backspace pentru a șterge"
+
+msgid "Kendi kısayolların"
+msgstr "Scurtăturile tale"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Unități meteo"
+
+msgid "Bu ekranda gizle"
+msgstr "Ascunde pe acest ecran"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Ascunse pe acest ecran"
+
+msgid "Klavye dili"
+msgstr "Limba tastaturii"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Mergi la setările de limbă și tastatură"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Limba în care scrii. Fă clic sau derulează pentru a schimba tastatura."
+
+msgid "Windows'un rengi"
+msgstr "Culoarea Windows"
+
+msgid "GIF ara"
+msgstr "Caută GIF-uri"
+
+msgid "İfade ara"
+msgstr "Caută kaomoji"
+
+msgid "Sembol ara"
+msgstr "Caută simboluri"
+
+msgid "Kendi renk geçişin"
+msgstr "Gradientul tău"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Clic pe un loc gol: punct nou. Trage în jos: se șterge."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Compune singur culorile barei din puncte"
+
+msgid "Renk noktası {}"
+msgstr "Punct de culoare {}"
+
+msgid "Renk tonu"
+msgstr "Nuanță"
+
+msgid "Noktayı sil"
+msgstr "Șterge punctul"
+
+msgid "Ters çevir"
+msgstr "Inversează"
+
+msgid "Rastgele"
+msgstr "Aleatoriu"
+
+msgid "Sadece logolar"
+msgstr "Doar pictograme"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Bara arată doar aplicațiile; widgeturile tale se păstrează și revin cu alt stil."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

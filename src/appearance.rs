@@ -13,6 +13,12 @@ use crate::geometry::Rect;
 use crate::icon;
 use crate::palette::{self, Tone};
 
+/// Ayarlar'da seçilen vurgu rengi. Windows onu kayıtta kırmızıdan maviye tutar.
+pub fn windows_accent() -> [u8; 3] {
+    let [r, g, b, _] = crate::registry::number("Software\\Microsoft\\Windows\\DWM", "AccentColor").unwrap_or(0xFFD4_7800).to_le_bytes();
+    [r, g, b]
+}
+
 /// Renk için her 16 noktadan biri yeter.
 const STEP: usize = 16;
 

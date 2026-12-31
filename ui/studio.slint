@@ -1,4 +1,6 @@
-import { Bezel, Theme, Trail, Icon, IconButton, Badge, Mark, Chip, Slider, Field, Toggle, Glass, Photo } from "theme.slint";
+import { WinLogo, Motion, Bezel, Theme, Trail, Icon, IconButton, Badge, Mark, Chip, Snug, Slider, Field, Toggle, Glass, Photo } from "theme.slint";
+
+import { RampMaker, RampDot } from "ramp.slint";
 
 export struct PaletteItem {
     icon: image,
@@ -26,7 +28,11 @@ export struct ThemeCard {
     twin: color,
 }
 
-export struct SwitchCard { glyph: string, name: string, detail: string, on: bool, group: int, slot: int }
+// `at`: ayarın bütün ayarlar içindeki sırası.
+export struct SwitchCard { glyph: string, name: string, detail: string, on: bool, at: int }
+
+// Bir iş ve ona verilen tuşlar. `note`: tuş alınamadıysa sebebi.
+export struct ShortcutRow { glyph: string, name: string, keys: string, note: string }
 
 // Yan yana seçenekler.
 component Segments inherits Rectangle {
@@ -49,7 +55,7 @@ component Segments inherits Rectangle {
         height: 26px;
         border-radius: 9px;
         background: i == root.selected ? Theme.accent : touch.has-hover ? Theme.hover : transparent;
-        Text { text: name; color: i == root.selected ? Theme.on-accent : Theme.text; font-size: 12px; font-weight: 600; }
+        Snug { width: parent.width - 4px; text: name; ink: i == root.selected ? Theme.on-accent : Theme.text; }
         touch := TouchArea { clicked => { root.picked(i); } }
     }
 }
@@ -67,7 +73,7 @@ component StyleCard inherits Rectangle {
     accessible-action-default => { root.clicked(); }
     height: 61px;
     property <bool> strip: root.kind == 4;
-    property <bool> none: root.kind == 5 || root.kind == 6;
+    property <bool> none: root.kind == 5 || root.kind == 6 || root.kind == 8;
     Rectangle {
         y: 0px;
         height: 42px;
@@ -100,6 +106,8 @@ component StyleCard inherits Rectangle {
             border-radius: 3px;
             background: [#5cc8ff, #ffd36b, #7fe0a3][i];
         }
+        // Zeminsiz stilde saat gibi widget'lar durur; yalnızca logolarda onlar da yoktur.
+        for i in root.kind == 6 ? 2 : 0: Rectangle { x: i == 0 ? 12px : parent.width - 30px; y: 23.5px; width: 18px; height: 4px; border-radius: 2px; background: #ffffffd0; }
         for i in root.kind == 5 ? 3 : 0: Rectangle {
             x: parent.width / 2 - 20px + i * 15px;
             y: 24px;
@@ -128,22 +136,92 @@ component Label inherits Text {
     vertical-alignment: center;
 }
 
-// Barın yanında açılan düzenleme ekranı.
+
+// Ayar satırı: solda simge ve ad, sağda içine konan denetim.
+component Setting inherits Rectangle {
+    in property <string> glyph;
+    in property <string> name;
+    in property <string> detail;
+    in property <color> tint: Theme.accent;
+    in property <color> detail-color: Theme.muted;
+    in property <bool> hovered;
+    // Sağdaki denetimin kapladığı yer.
+    in property <length> taken: 60px;
+    height: 46px;
+    border-radius: 14px;
+    background: root.hovered ? Theme.hover : Theme.pill;
+    animate background { duration: 120ms; }
+    Badge { x: 10px; size: 28px; glyph: root.glyph; tint: root.tint; }
+    VerticalLayout {
+        x: 50px;
+        width: max(0px, parent.width - 58px - root.taken);
+        alignment: center;
+        spacing: 1px;
+        Text { text: root.name; color: Theme.text; font-size: 12.5px; font-weight: 600; overflow: elide; }
+        if root.detail != "": Text { text: root.detail; color: root.detail-color; font-size: 10.5px; overflow: elide; }
+    }
+    @children
+}
+
+component SwitchRow inherits Setting {
+    in property <SwitchCard> card;
+    callback flipped();
+    accessible-role: switch;
+    accessible-label: root.card.name;
+    accessible-description: root.card.detail;
+    accessible-checkable: true;
+    accessible-checked: root.card.on;
+    accessible-action-default => { root.flipped(); }
+    glyph: root.card.glyph;
+    name: root.card.name;
+    detail: root.card.detail;
+    tint: root.card.on ? Theme.accent : Theme.muted;
+    hovered: touch.has-hover;
+    Toggle { x: parent.width - 52px; on: root.card.on; }
+    touch := TouchArea { clicked => { root.flipped(); } }
+}
+
+// Sol kenardaki başlık.
+component Heading inherits Rectangle {
+    in property <string> glyph;
+    in property <string> name;
+    in property <bool> chosen;
+    callback clicked <=> touch.clicked;
+    accessible-role: tab;
+    accessible-label: root.name;
+    accessible-item-selected: root.chosen;
+    accessible-action-default => { touch.clicked(); }
+    border-radius: 12px;
+    background: touch.has-hover && !root.chosen ? Theme.pill : transparent;
+    animate background { duration: 120ms; }
+    Icon { x: 12px; width: 20px; text: root.glyph; font-size: 16px; color: root.chosen ? Theme.on-accent : Theme.muted; }
+    Snug { x: 42px; width: parent.width - 48px; text: root.name; ink: root.chosen ? Theme.on-accent : Theme.text; size: 12.5px; align: left; }
+    touch := TouchArea { }
+}
+
+// Barın yanında açılan ayarlar: solda başlıklar, kalan yerde seçilenin ayarları.
 export component Studio inherits Window {
     // Pencerenin boyu; küçük ekranda daha azı verilir.
-    in property <length> space-width: 960px;
-    in property <length> space-height: 610px;
+    in property <length> space-width: 820px;
+    in property <length> space-height: 470px;
+    // 0 widget'lar, 1 görünüm, 2 bar, 3 bildirimler, 4 kısayollar, 5 genel.
     in-out property <int> page;
     in property <[PaletteItem]> items;
     in property <int> found;
     in property <[Bead]> groups;
     in-out property <int> group: 0;
     property <string> hint;
-    property <length> theme-step: min(150px, (root.width - 300px) / 4);
-    // Dar pencerede boncuklar arama alanına binmesin.
-    property <length> bead-width: clamp((find.x - 178px) / max(1, root.groups.length - 1) - 4px, 24px, 40px);
+    property <length> side: 180px;
+    // Ayarların başladığı yer ve genişliği.
+    property <length> sheet-x: root.side + 18px;
+    property <length> across-width: root.width - root.sheet-x - 20px;
+    property <length> sheet-y: 66px;
+    property <int> theme-across: max(3, floor(root.across-width / 146px));
+    property <length> theme-step: (root.across-width + 8px) / root.theme-across;
+    property <length> bead-width: clamp((root.across-width - 150px) / max(1, root.groups.length - 1) - 4px, 24px, 40px);
     // Rafta yan yana duran widget sayısı.
-    property <int> across: max(1, floor((root.width - 32px) / 231px));
+    property <int> across: max(1, floor((root.across-width + 8px) / 196px));
+    property <length> shelf-step: (root.across-width + 8px) / root.across;
 
     in property <[ThemeCard]> themes;
     in property <int> theme;
@@ -161,6 +239,10 @@ export component Studio inherits Window {
     in property <[string]> speeds;
     in property <int> speed;
     callback pick-speed(int);
+    callback export-settings();
+    callback import-settings();
+    in property <bool> has-previous;
+    callback restore-previous();
     in property <[string]> aligns;
     in property <int> align;
     callback pick-align(int);
@@ -170,16 +252,31 @@ export component Studio inherits Window {
     in property <int> least-solid;
     in property <int> least-size;
     in property <int> most-size;
-    in property <[SwitchCard]> switches;
-    // Ayarlar sayfasının açık bölümü: bar, hava, başlat, sistem.
-    in-out property <int> tab;
-    callback export-settings();
-    in property <bool> has-previous;
-    callback restore-previous();
-    callback import-settings();
+    // Aç kapa ayarları, durdukları sayfaya göre.
+    in property <[SwitchCard]> look-switches;
+    in property <[SwitchCard]> bar-switches;
+    in property <[SwitchCard]> news-switches;
+    in property <[SwitchCard]> key-switches;
+    in property <[SwitchCard]> main-switches;
+    property <[string]> titles: [@tr("Widget'lar"), @tr("Görünüm"), @tr("Bar"), @tr("Bildirimler"), @tr("Kısayollar"), @tr("Genel")];
+    property <length> sheet-at;
+    property <length> sheet-full;
+    in property <[string]> news-places;
+    // Üstünde durulan yer; adı yanında yazar.
+    property <int> news-hover: -1;
+    in property <int> news-place;
+    callback pick-news-place(int);
+    in property <[string]> unit-names;
+    in property <int> units;
+    callback pick-units(int);
     in property <[string]> languages;
     in property <int> language;
     in-out property <bool> choosing-language;
+    in property <[ShortcutRow]> shortcuts;
+    // Tuş bekleyen satır, yoksa -1.
+    in property <int> recording: -1;
+    callback record(int);
+    callback forget(int);
     in property <string> version;
     // Programı Microsoft Store güncelliyor.
     in property <bool> from-store;
@@ -198,6 +295,24 @@ export component Studio inherits Window {
     callback wants-keyboard();
     callback leave-keyboard();
     callback pick-theme(int);
+
+    // Kendi renk geçişi: noktaları, seçileni ve bunlarla yapılanlar.
+    in property <bool> ramp-on;
+    in property <[RampDot]> ramp-dots;
+    in property <brush> ramp-flow;
+    in-out property <int> ramp-chosen;
+    in property <string> ramp-code;
+    in property <int> ramp-turn;
+    callback ramp-switched();
+    callback ramp-choose(int);
+    callback ramp-move(int, float);
+    callback ramp-paint(int, color);
+    callback ramp-type(int, string) -> bool;
+    callback ramp-add(float) -> int;
+    callback ramp-remove(int);
+    callback ramp-flip();
+    callback ramp-mix();
+    callback ramp-settle();
     callback pick-accent(int);
     callback pick-shape(int);
     callback pick-surface(int);
@@ -214,7 +329,13 @@ export component Studio inherits Window {
     public function reset() {
         find.text = "";
         root.hint = "";
+        root.choosing-language = false;
         shelf.content-y = 0px;
+    }
+    public function open-page(page: int) {
+        root.page = page;
+        root.hint = "";
+        root.choosing-language = false;
     }
 
     title: "Solis düzenleme";
@@ -225,41 +346,110 @@ export component Studio inherits Window {
     height: root.space-height;
 
     Rectangle {
-        border-radius: 28px;
+        border-radius: 26px;
         background: Theme.ground;
         border-width: Theme.glass ? 0px : 1px;
         border-color: Theme.edge;
         clip: true;
         Glass { }
-        Bezel { corner: parent.border-radius; }
 
-        // Üst sıra: sayfalar, geri al, bitti.
-        HorizontalLayout {
-            x: 20px;
-            y: 18px;
-            width: parent.width - 40px;
-            height: 32px;
-            spacing: 8px;
-            Segments {
-                width: 330px;
-                names: [@tr("Widget'lar"), @tr("Görünüm"), @tr("Davranış")];
-                selected: root.page;
-                picked(i) => { root.page = i; root.hint = ""; root.leave-keyboard(); }
+        // Sol kenar: başlıklar, altta geri al ve bitti.
+        Rectangle {
+            x: 0px;
+            width: root.side;
+            background: Theme.light ? #0b0d140a : #ffffff08;
+            Rectangle { x: parent.width - 1px; width: 1px; background: Theme.line; }
+            HorizontalLayout {
+                x: 22px;
+                y: 18px;
+                height: 24px;
+                spacing: 10px;
+                WinLogo { size: 22px; }
+                Snug { width: 118px; text: @tr("Ayarlar"); family: Theme.display; size: 16px; weight: 700; align: left; }
             }
-            Rectangle { horizontal-stretch: 1; }
-            IconButton { size: 32px; glyph-size: 14px; glyph: "\u{E7A7}"; enabled: root.can-undo; clicked => { root.undo(); } }
-            IconButton { size: 32px; glyph-size: 14px; glyph: "\u{E7A6}"; enabled: root.can-redo; clicked => { root.redo(); } }
+            property <length> step: min(40px, (root.height - 116px) / 6);
             Rectangle {
-                width: 84px;
+                x: 10px;
+                y: 58px + root.page * parent.step;
+                width: parent.width - 20px;
+                height: parent.step - 4px;
+                border-radius: 12px;
+                background: Theme.accent;
+                animate y { duration: 260ms; easing: Motion.soft; }
+            }
+            for name[i] in root.titles: Heading {
+                x: 10px;
+                y: 58px + i * parent.step;
+                width: parent.width - 20px;
+                height: parent.step - 4px;
+                glyph: ["\u{E71D}", "\u{E790}", "\u{E90E}", "\u{EA8F}", "\u{E765}", "\u{E713}"][i];
+                name: name;
+                chosen: i == root.page;
+                clicked => { root.open-page(i); root.record(-1); root.leave-keyboard(); }
+            }
+            HorizontalLayout {
+                x: 12px;
+                y: parent.height - 46px;
+                width: parent.width - 24px;
+                height: 32px;
+                spacing: 4px;
+                IconButton { size: 32px; glyph-size: 14px; glyph: "\u{E7A7}"; enabled: root.can-undo; clicked => { root.undo(); } }
+                IconButton { size: 32px; glyph-size: 14px; glyph: "\u{E7A6}"; enabled: root.can-redo; clicked => { root.redo(); } }
+                Rectangle { }
                 VerticalLayout { alignment: center; Chip { text: @tr("Bitti"); filled: true; clicked => { root.done(); } } }
             }
         }
 
-        // Widget'lar: renkli boncuklardan grup, sağda arama, altta raf.
+        // Sayfanın adı ve kısa açıklaması.
+        Text {
+            x: root.sheet-x;
+            y: 15px;
+            text: root.titles[root.page];
+            color: Theme.text;
+            font-family: Theme.display;
+            font-size: 18px;
+            font-weight: 700;
+        }
+        Text {
+            x: root.sheet-x;
+            y: 40px;
+            width: root.across-width - (root.page == 0 ? fresh.width + 184px : 0px);
+            horizontal-alignment: left;
+            text: root.hint != "" ? root.hint
+                : root.style == 8 && (root.page == 0 || root.page == 2) ? @tr("Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner.")
+                : root.page == 0 ? @tr("Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek.")
+                : root.page == 2 && root.surface == 3 ? @tr("Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir.")
+                : root.recording >= 0 ? @tr("Vazgeçmek için Esc, silmek için Backspace")
+                : root.page == 4 ? @tr("Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas.") : @tr("Seçtiğin hemen uygulanır.");
+            color: Theme.muted;
+            font-size: 11px;
+            overflow: elide;
+        }
+
+        // Widget'lar: renkli boncuklardan grup, altta raf.
+        fresh := Chip {
+            visible: root.page == 0;
+            x: find.x - self.width - 8px;
+            y: 20px;
+            width: self.min-width;
+            text: @tr("Yeni klasör");
+            clicked => { root.new-folder(); }
+        }
+        find := Field {
+            visible: root.page == 0;
+            x: parent.width - self.width - 20px;
+            y: 18px;
+            width: 160px;
+            placeholder: @tr("Widget ara");
+            wants-keyboard => { root.wants-keyboard(); }
+            edited(text) => { shelf.content-y = 0px; root.filtered(root.group, text); }
+            accepted => { root.leave-keyboard(); }
+            escaped => { find.text = ""; root.filtered(root.group, ""); root.leave-keyboard(); }
+        }
         if root.page == 0: Rectangle {
-            x: 20px;
-            y: 64px;
-            width: parent.width - 40px;
+            x: root.sheet-x;
+            y: root.sheet-y;
+            width: root.across-width;
             height: 38px;
             HorizontalLayout {
                 alignment: start;
@@ -290,23 +480,12 @@ export component Studio inherits Window {
                 }
             }
         }
-        find := Field {
-            visible: root.page == 0;
-            x: parent.width - self.width - 20px;
-            y: 66px;
-            width: root.width < 900px ? 150px : 210px;
-            placeholder: @tr("Widget ara");
-            wants-keyboard => { root.wants-keyboard(); }
-            edited(text) => { shelf.content-y = 0px; root.filtered(root.group, text); }
-            accepted => { root.leave-keyboard(); }
-            escaped => { find.text = ""; root.filtered(root.group, ""); root.leave-keyboard(); }
-        }
         shelf := Flickable {
             visible: root.page == 0;
-            x: 20px;
-            y: 114px;
-            width: parent.width - 40px;
-            height: root.height - 156px;
+            x: root.sheet-x;
+            y: root.sheet-y + 48px;
+            width: root.across-width;
+            height: root.height - self.y - 16px;
             interactive: false;
             content-width: self.width;
             content-height: max(self.height, ceil(root.found / root.across) * 76px - 8px);
@@ -316,9 +495,9 @@ export component Studio inherits Window {
                 accessible-label: item.name;
                 accessible-description: item.hint;
                 visible: item.place >= 0;
-                x: mod(max(item.place, 0), root.across) * 231px;
+                x: mod(max(item.place, 0), root.across) * root.shelf-step;
                 y: floor(max(item.place, 0) / root.across) * 76px;
-                width: 223px;
+                width: root.shelf-step - 8px;
                 height: 68px;
                 border-radius: 18px;
                 background: item.on-board ? Theme.tint(item.hue).with-alpha(card.has-hover ? 26% : 17%) : card.has-hover ? Theme.hover : Theme.pill;
@@ -368,88 +547,39 @@ export component Studio inherits Window {
                 }
             }
         }
+        if root.page == 0: Trail { x: parent.width - 12px; top: shelf.y; view: shelf.height; full: shelf.content-height; at: shelf.content-y; }
 
-        if root.page == 0: Trail { x: parent.width - 13px; top: shelf.y; view: shelf.height; full: shelf.content-height; at: shelf.content-y; }
-
-        // Görünüm: solda küçük birer bar olarak temalar, sağda ince ayar.
-        if root.page == 1: Flickable {
-            x: 20px;
-            y: 66px;
-            width: root.width - 40px;
-            height: root.height - 108px;
+        if root.page != 0: Trail { x: parent.width - 12px; top: root.sheet-y; view: root.height - root.sheet-y - 16px; full: root.sheet-full; at: root.sheet-at; }
+        if root.page != 0: sheet := Flickable {
+            x: root.sheet-x;
+            y: root.sheet-y;
+            width: root.across-width;
+            height: root.height - self.y - 16px;
+            content-y <=> root.sheet-at;
+            init => { root.sheet-full = self.content-height; }
+            changed content-height => { root.sheet-full = self.content-height; }
             interactive: false;
             content-width: self.width;
-            content-height: max(self.height, ceil(root.themes.length / 4) * 69px, 540px);
-            for theme[i] in root.themes: Rectangle {
-                accessible-role: button;
-                accessible-label: theme.name;
-                accessible-checkable: true;
-                accessible-checked: i == root.theme;
-                accessible-action-default => { root.pick-theme(i); }
-                x: mod(i, 4) * root.theme-step;
-                y: floor(i / 4) * 69px;
-                width: root.theme-step - 8px;
-                height: 62px;
-                border-radius: 16px;
-                background: theme.glass ? @linear-gradient(120deg, theme.accent.mix(theme.board, 70%) 0%, theme.board 55%, theme.accent.mix(theme.board, 45%) 100%) : theme.board;
-                border-width: i == root.theme ? 2px : 1px;
-                border-color: i == root.theme ? Theme.accent : theme-touch.has-hover ? Theme.muted : Theme.line;
-                Text {
-                    x: 12px;
-                    y: 8px;
-                    width: parent.width - (i == root.theme ? 36px : 24px);
-                    text: theme.name;
-                    color: theme.light ? #1a1b20 : #f2f3f7;
-                    font-size: 12px;
-                    font-weight: 600;
-                    horizontal-alignment: left;
-                    overflow: elide;
-                }
-                if i == root.theme: Icon { x: parent.width - 26px; y: 9px; width: 16px; text: "\u{E73E}"; font-size: 12px; color: theme.accent; }
-                Rectangle {
-                    x: 10px;
-                    y: parent.height - 31px;
-                    width: parent.width - 20px;
-                    height: 22px;
-                    border-radius: 9px;
-                    background: theme.glass ? theme.panel.with-alpha(50%) : theme.duo ? @linear-gradient(90deg, theme.panel 0%, theme.second 100%) : theme.panel;
-                    border-width: 1px;
-                    border-color: theme.light ? #0b0d1418 : #ffffff1c;
-                    Rectangle { x: 7px; width: 26px; height: 10px; border-radius: 5px; background: theme.accent; }
-                    if theme.duo: Rectangle { x: 37px; width: 26px; height: 10px; border-radius: 5px; background: theme.twin; }
-                    for dot in theme.duo ? (parent.width >= 140px ? 2 : 0) : parent.width >= 114px ? 3 : 0: Rectangle { x: (theme.duo ? 72px : 48px) + dot * 14px; width: 9px; height: 9px; border-radius: 3px; background: theme.light ? #1a1b2059 : #ffffff59; }
-                    Rectangle { x: parent.width - 29px; width: 22px; height: 6px; border-radius: 3px; background: theme.light ? #1a1b20a6 : #ffffffa6; }
-                }
-                theme-touch := TouchArea { clicked => { root.pick-theme(i); } }
-            }
-            VerticalLayout {
-                x: 4 * root.theme-step + 18px;
-                width: parent.width - self.x;
-                height: 532px;
-                alignment: space-between;
-                VerticalLayout {
-                    spacing: 7px;
-                    Label { text: @tr("Bar stili"); }
+            content-height: max(self.height, sheet-rows.preferred-height);
+            property <int> shown: root.page;
+            changed shown => { self.content-y = 0px; }
+            sheet-rows := VerticalLayout {
+                y: 0px;
+                width: 100%;
+                height: self.preferred-height;
+                spacing: 6px;
+
+                // Görünüm: vurgu rengi ve temalar.
+                if root.page == 1: Rectangle {
+                    height: 66px;
+                    border-radius: 14px;
+                    background: Theme.pill;
+                    Label { x: 14px; y: 8px; text: @tr("Vurgu rengi"); }
+                    Label { x: parent.width - self.width - 14px; y: 8px; text: root.accent-names[root.accent]; color: Theme.accent; }
                     Rectangle {
-                        height: 126px;
-                        for name[i] in root.styles: StyleCard {
-                            x: mod(i, 4) * (parent.width + 6px) / 4;
-                            y: floor(i / 4) * 65px;
-                            width: (parent.width + 6px) / 4 - 6px;
-                            name: name;
-                            kind: i;
-                            chosen: i == root.style;
-                            clicked => { root.pick-style(i); }
-                        }
-                    }
-                }
-                VerticalLayout {
-                    spacing: 7px;
-                    HorizontalLayout {
-                        Label { text: @tr("Vurgu rengi"); }
-                        Label { horizontal-alignment: right; text: root.accent-names[root.accent]; color: Theme.accent; }
-                    }
-                    Rectangle {
+                        x: 14px;
+                        y: 30px;
+                        width: parent.width - 28px;
                         height: 26px;
                         for shade[i] in root.accents: Rectangle {
                             accessible-role: button;
@@ -457,7 +587,7 @@ export component Studio inherits Window {
                             accessible-checkable: true;
                             accessible-checked: i == root.accent;
                             accessible-action-default => { root.pick-accent(i); }
-                            x: i * min(30.6px, (parent.width - 26px) / max(1, root.accents.length - 1));
+                            x: i * min(40px, (parent.width - 26px) / max(1, root.accents.length - 1));
                             width: 26px;
                             height: 26px;
                             border-radius: 13px;
@@ -473,204 +603,226 @@ export component Studio inherits Window {
                         }
                     }
                 }
-                VerticalLayout {
-                    spacing: 7px;
-                    Label { text: @tr("Köşeler"); }
-                    Segments { names: root.shapes; selected: root.shape; picked(i) => { root.pick-shape(i); } }
+                if root.page == 1: RampMaker {
+                    on: root.ramp-on;
+                    dots: root.ramp-dots;
+                    flow: root.ramp-flow;
+                    chosen <=> root.ramp-chosen;
+                    code: root.ramp-code;
+                    turn: root.ramp-turn;
+                    switched => { root.ramp-switched(); }
+                    choose(i) => { root.ramp-choose(i); }
+                    move(i, at) => { root.ramp-move(i, at); }
+                    paint(i, shade) => { root.ramp-paint(i, shade); }
+                    type(i, text) => { return root.ramp-type(i, text); }
+                    add(at) => { return root.ramp-add(at); }
+                    remove(i) => { root.ramp-remove(i); }
+                    flip => { root.ramp-flip(); }
+                    mix => { root.ramp-mix(); }
+                    settle => { root.ramp-settle(); }
+                    wants-keyboard => { root.wants-keyboard(); }
+                    leave-keyboard => { root.leave-keyboard(); }
                 }
-                VerticalLayout {
-                    spacing: 7px;
-                    Label { text: @tr("Bar düzeni"); }
-                    Segments { names: root.surfaces; selected: root.style == 0 ? root.surface : -1; picked(i) => { root.pick-surface(i); } }
-                }
-                VerticalLayout {
-                    spacing: 7px;
-                    Label { text: @tr("Hizalama"); }
-                    Segments { names: root.aligns; selected: root.align; picked(i) => { root.pick-align(i); } }
-                }
-                VerticalLayout {
-                    spacing: 3px;
-                    HorizontalLayout {
-                        Label { text: @tr("Doluluk"); }
-                        Label { horizontal-alignment: right; text: @tr("%{}", round(root.least-solid + root.solid * (100 - root.least-solid))); }
+                if root.page == 1: Rectangle {
+                    height: ceil(root.themes.length / root.theme-across) * 69px;
+                    for theme[i] in root.themes: Rectangle {
+                        accessible-role: button;
+                        accessible-label: theme.name;
+                        accessible-checkable: true;
+                        accessible-checked: i == root.theme;
+                        accessible-action-default => { root.pick-theme(i); }
+                        x: mod(i, root.theme-across) * root.theme-step;
+                        y: floor(i / root.theme-across) * 69px;
+                        width: root.theme-step - 8px;
+                        height: 62px;
+                        border-radius: 16px;
+                        background: theme.glass ? @linear-gradient(120deg, theme.accent.mix(theme.board, 70%) 0%, theme.board 55%, theme.accent.mix(theme.board, 45%) 100%) : theme.board;
+                        border-width: i == root.theme ? 2px : 1px;
+                        border-color: i == root.theme ? Theme.accent : theme-touch.has-hover ? Theme.muted : Theme.line;
+                        Text {
+                            x: 12px;
+                            y: 8px;
+                            width: parent.width - (i == root.theme ? 36px : 24px);
+                            text: theme.name;
+                            color: theme.light ? #1a1b20 : #f2f3f7;
+                            font-size: 12px;
+                            font-weight: 600;
+                            horizontal-alignment: left;
+                            overflow: elide;
+                        }
+                        if i == root.theme: Icon { x: parent.width - 26px; y: 9px; width: 16px; text: "\u{E73E}"; font-size: 12px; color: theme.accent; }
+                        Rectangle {
+                            x: 10px;
+                            y: parent.height - 31px;
+                            width: parent.width - 20px;
+                            height: 22px;
+                            border-radius: 9px;
+                            background: theme.glass ? theme.panel.with-alpha(50%) : theme.duo ? @linear-gradient(90deg, theme.panel 0%, theme.second 100%) : theme.panel;
+                            border-width: 1px;
+                            border-color: theme.light ? #0b0d1418 : #ffffff1c;
+                            Rectangle { x: 7px; width: 26px; height: 10px; border-radius: 5px; background: theme.accent; }
+                            if theme.duo: Rectangle { x: 37px; width: 26px; height: 10px; border-radius: 5px; background: theme.twin; }
+                            for dot in theme.duo ? (parent.width >= 140px ? 2 : 0) : parent.width >= 114px ? 3 : 0: Rectangle { x: (theme.duo ? 72px : 48px) + dot * 14px; width: 9px; height: 9px; border-radius: 3px; background: theme.light ? #1a1b2059 : #ffffff59; }
+                            Rectangle { x: parent.width - 29px; width: 22px; height: 6px; border-radius: 3px; background: theme.light ? #1a1b20a6 : #ffffffa6; }
+                        }
+                        theme-touch := TouchArea { clicked => { root.pick-theme(i); } }
                     }
-                    Slider { label: @tr("Doluluk"); value: root.solid; moved(to) => { root.solid = to; } released => { root.set-solid(root.solid); } }
                 }
-                VerticalLayout {
-                    spacing: 3px;
-                    HorizontalLayout {
-                        Label { text: @tr("Kalınlık"); }
-                        Label { horizontal-alignment: right; text: @tr("{} piksel", round(root.least-size + root.size * (root.most-size - root.least-size))); }
-                    }
-                    Slider { label: @tr("Kalınlık"); value: root.size; moved(to) => { root.size = to; } released => { root.set-size(root.size); } }
-                }
-            }
-        }
 
-        // Davranış.
-        if root.page == 2: Flickable {
-            x: 20px;
-            y: 66px;
-            width: root.width - 40px;
-            height: root.height - 108px;
-            interactive: false;
-            content-width: self.width;
-            content-height: max(self.height, 500px);
-            for card[i] in root.switches: Rectangle {
-                accessible-role: switch;
-                accessible-label: card.name;
-                accessible-description: card.detail;
-                accessible-checkable: true;
-                accessible-checked: card.on;
-                accessible-action-default => { root.flip(i); }
-                visible: card.group == root.tab;
-                x: mod(card.slot, 2) * (parent.width + 8px) / 2;
-                // Barda ilk sıra barın yeri.
-                y: 44px + (floor(card.slot / 2) + (card.group == 0 ? 1 : 0)) * 38px;
-                width: (parent.width - 8px) / 2;
-                height: 35px;
-                border-radius: 13px;
-                background: switch-touch.has-hover ? Theme.hover : Theme.pill;
-                Badge { x: 8px; size: 26px; glyph: card.glyph; tint: card.on ? Theme.accent : Theme.muted; }
-                VerticalLayout {
-                    x: 44px;
-                    width: parent.width - 104px;
-                    alignment: center;
-                    Text { text: card.name; color: Theme.text; font-size: 12px; font-weight: 600; overflow: elide; }
-                    Text { text: card.detail; color: Theme.muted; font-size: 10px; overflow: elide; }
-                }
-                Toggle { x: parent.width - 50px; on: card.on; }
-                switch-touch := TouchArea { clicked => { root.flip(i); } }
-            }
-            // Bölümler en üstte, her bölümün ayarları altında ikişer ikişer durur.
-            Segments {
-                x: 0;
-                y: 0;
-                width: parent.width;
-                names: [@tr("Bar"), @tr("Hava durumu"), @tr("Başlat"), @tr("Sistem")];
-                selected: root.tab;
-                picked(i) => { root.tab = i; root.choosing-language = false; }
-            }
-            if root.tab == 0: Rectangle {
-                x: 0;
-                y: 44px;
-                width: parent.width;
-                height: 35px;
-                border-radius: 13px;
-                background: Theme.pill;
-                Badge { x: 8px; size: 26px; glyph: "\u{E7C2}"; }
-                Text { x: 44px; width: 82px; horizontal-alignment: left; overflow: elide; text: @tr("Barın yeri"); color: Theme.text; font-size: 12px; font-weight: 600; }
-                Segments {
-                    x: parent.width - self.width - 4px;
-                    width: min(270px, parent.width - 130px);
-                    names: root.edges;
-                    selected: root.edge;
-                    picked(i) => { root.pick-edge(i); }
-                }
-            }
-            // Çekilme hızı, düğmelerin altında.
-            if root.tab == 0: Rectangle {
-                y: 44px + 6 * 38px;
-                width: parent.width;
-                height: 35px;
-                border-radius: 13px;
-                background: Theme.pill;
-                Badge { x: 8px; size: 26px; glyph: "\u{E916}"; }
-                Text { x: 44px; width: 200px; horizontal-alignment: left; overflow: elide; text: @tr("Gizlenme hızı"); color: Theme.text; font-size: 12px; font-weight: 600; }
-                Segments {
-                    x: parent.width - self.width - 4px;
-                    width: min(420px, parent.width - 260px);
-                    names: root.speeds;
-                    selected: root.speed;
-                    picked(i) => { root.pick-speed(i); }
-                }
-            }
-            // Dil, yedek ve güncelleme sistem ayarlarının altında.
-            if root.tab == 3: Rectangle {
-                x: 0;
-                y: 44px + 5 * 38px;
-                width: parent.width;
-                height: 35px;
-                border-radius: 13px;
-                background: Theme.pill;
-                Badge { x: 8px; size: 26px; glyph: "\u{E774}"; }
-                Text { x: 44px; width: 82px; horizontal-alignment: left; overflow: elide; text: @tr("Dil"); color: Theme.text; font-size: 12px; font-weight: 600; }
-                Chip {
-                    x: parent.width - self.width - 5px;
-                    width: 150px;
-                    text: root.languages[root.language];
-                    clicked => { root.choosing-language = !root.choosing-language; }
-                }
-            }
-            if root.tab == 3: Rectangle {
-                y: 44px + 6 * 38px;
-                width: parent.width;
-                height: 35px;
-                border-radius: 13px;
-                background: Theme.pill;
-                Badge { x: 8px; size: 26px; glyph: "\u{E8B7}"; }
-                VerticalLayout {
-                    x: 44px;
-                    width: parent.width - 320px;
-                    alignment: center;
-                    Text { text: @tr("Ayarların yedeği"); color: Theme.text; font-size: 12px; font-weight: 600; overflow: elide; }
-                    Text { text: @tr("Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"); color: Theme.muted; font-size: 10px; overflow: elide; }
-                }
-                Chip { x: parent.width - 263px; width: 124px; text: @tr("Dışa aktar"); clicked => { root.export-settings(); } }
-                Chip { x: parent.width - 135px; width: 128px; text: @tr("İçe aktar"); clicked => { root.import-settings(); } }
-            }
-            if root.tab == 3: Rectangle {
-                y: 44px + 7 * 38px;
-                width: parent.width;
-                height: 40px;
-                border-radius: 13px;
-                background: Theme.pill;
-                Badge { x: 8px; size: 26px; glyph: "\u{E895}"; tint: root.update-ready ? Theme.accent : Theme.muted; }
-                VerticalLayout {
-                    x: 44px;
-                    width: parent.width - (root.has-previous ? 390px : 190px);
-                    alignment: center;
-                    Text { text: "Solis " + root.version; color: Theme.text; font-size: 12px; font-weight: 600; }
-                    Text {
-                        text: root.from-store ? @tr("Güncellemeler Microsoft Store'dan gelir.") : root.update-note != "" ? root.update-note : @tr("Sen basmadan kurulmaz, hiçbir bilgi gönderilmez.");
-                        color: root.update-ready ? Theme.accent : Theme.muted;
-                        font-size: 10px;
-                        overflow: elide;
+                // Bar: hazır görünüşü, yeri, biçimi.
+                if root.page == 2: Rectangle {
+                    height: 126px;
+                    for name[i] in root.styles: StyleCard {
+                        x: mod(i, 5) * (parent.width + 8px) / 5;
+                        y: floor(i / 5) * 65px;
+                        width: (parent.width + 8px) / 5 - 8px;
+                        name: name;
+                        kind: i;
+                        chosen: i == root.style;
+                        clicked => { root.pick-style(i); }
                     }
                 }
-                if root.has-previous: Chip {
-                    x: parent.width - 325px;
-                    width: 180px;
-                    enabled: !root.update-busy;
-                    text: @tr("Önceki sürüme dön");
-                    clicked => { root.restore-previous(); }
+                if root.page == 2: Setting {
+                    glyph: "\u{E7C2}";
+                    name: @tr("Barın yeri");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.edges; selected: root.edge; picked(i) => { root.pick-edge(i); } }
                 }
-                if !root.from-store: Chip {
-                    x: parent.width - self.width - 7px;
-                    width: 128px;
-                    filled: root.update-ready;
-                    enabled: !root.update-busy;
-                    text: root.update-ready ? @tr("Güncelle") : @tr("Denetle");
-                    clicked => { root.update(); }
+                if root.page == 2: Setting {
+                    glyph: "\u{E916}";
+                    name: @tr("Gizlenme hızı");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.speeds; selected: root.speed; picked(i) => { root.pick-speed(i); } }
                 }
-            }
-            // Dil listesi, kutusunun hemen altında açılır; başka yere tıklamak kapatır.
-            if root.choosing-language: TouchArea {
-                clicked => { root.choosing-language = false; }
-                Rectangle {
-                    x: parent.width - self.width;
-                    y: 44px + 6 * 38px + 1px;
-                    width: (parent.width - 8px) / 2;
-                    height: 4 * 36px + 10px;
-                    border-radius: 15px;
-                    background: Theme.panel;
-                    border-width: 1px;
-                    border-color: Theme.hover;
-                    TouchArea {}
+                if root.page == 2: Setting {
+                    glyph: "\u{E8E3}";
+                    name: @tr("Hizalama");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.aligns; selected: root.align; picked(i) => { root.pick-align(i); } }
+                }
+                if root.page == 2: Setting {
+                    glyph: "\u{E8A9}";
+                    name: @tr("Bar düzeni");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.surfaces; selected: root.style == 0 ? root.surface : -1; picked(i) => { root.pick-surface(i); } }
+                }
+                if root.page == 2: Setting {
+                    glyph: "\u{E744}";
+                    name: @tr("Köşeler");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.shapes; selected: root.shape; picked(i) => { root.pick-shape(i); } }
+                }
+                if root.page == 2: Setting {
+                    glyph: "\u{E706}";
+                    name: @tr("Doluluk");
+                    detail: @tr("%{}", round(root.least-solid + root.solid * (100 - root.least-solid)));
+                    taken: 300px;
+                    Slider { x: parent.width - self.width - 16px; width: 274px; wheel: false; label: @tr("Doluluk"); value: root.solid; moved(to) => { root.solid = to; } released => { root.set-solid(root.solid); } }
+                }
+                if root.page == 2: Setting {
+                    glyph: "\u{E9A6}";
+                    name: @tr("Kalınlık");
+                    detail: @tr("{} piksel", round(root.least-size + root.size * (root.most-size - root.least-size)));
+                    taken: 300px;
+                    Slider { x: parent.width - self.width - 16px; width: 274px; wheel: false; label: @tr("Kalınlık"); value: root.size; moved(to) => { root.size = to; } released => { root.set-size(root.size); } }
+                }
+
+                for card in root.page == 1 ? root.look-switches : root.page == 2 ? root.bar-switches : root.page == 3 ? root.news-switches : root.page == 4 ? root.key-switches : root.main-switches: SwitchRow {
+                    card: card;
+                    flipped => { root.flip(card.at); }
+                }
+
+                // Bildirimlerin yeri: küçük ekranda tıklanan köşe.
+                if root.page == 3: Rectangle {
+                    height: 122px;
+                    border-radius: 14px;
+                    background: Theme.pill;
+                    Badge { x: 10px; y: 14px; size: 28px; glyph: "\u{E7C2}"; tint: Theme.accent; }
+                    VerticalLayout {
+                        x: 50px;
+                        y: 12px;
+                        width: parent.width - 280px;
+                        height: self.preferred-height;
+                        spacing: 3px;
+                        Text { text: @tr("Bildirimlerin yeri"); color: Theme.text; font-size: 12px; font-weight: 600; horizontal-alignment: TextHorizontalAlignment.left; }
+                        Text { text: root.news-places[root.news-hover >= 0 ? root.news-hover : root.news-place]; color: root.news-hover >= 0 ? Theme.muted : Theme.accent; font-size: 12px; font-weight: 600; horizontal-alignment: TextHorizontalAlignment.left; }
+                        Text { text: @tr("Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."); color: Theme.muted; font-size: 10px; wrap: word-wrap; horizontal-alignment: TextHorizontalAlignment.left; }
+                    }
+                    Rectangle {
+                        x: parent.width - self.width - 14px;
+                        y: 11px;
+                        width: 200px;
+                        height: 100px;
+                        border-radius: 12px;
+                        background: Theme.custom ? Theme.ground : Theme.base;
+                        border-width: 1px;
+                        border-color: Theme.line;
+                        clip: true;
+                        for name[i] in root.news-places: spot := Rectangle {
+                            property <int> across: i == 0 ? 1 : mod(i - 1, 3);
+                            accessible-role: radio-button;
+                            accessible-label: name;
+                            accessible-checkable: true;
+                            accessible-checked: i == root.news-place;
+                            accessible-action-default => { root.pick-news-place(i); }
+                            x: i == 0 ? 0px : self.across * parent.width / 3;
+                            y: i == 0 ? parent.height - 20px : i <= 3 ? 0px : 42px;
+                            width: i == 0 ? parent.width : parent.width / 3;
+                            height: i == 0 ? 20px : i <= 3 ? 42px : 38px;
+                            if i == 0: Rectangle { x: 6px; y: 6px; width: parent.width - 12px; height: 10px; border-radius: 5px; background: Theme.hover; }
+                            Rectangle {
+                                x: i == 0 ? (parent.width - self.width) / 2 : spot.across == 0 ? 8px : spot.across == 1 ? (parent.width - self.width) / 2 : parent.width - self.width - 8px;
+                                y: i == 0 ? 7px : i <= 3 ? 8px : parent.height - self.height - 2px;
+                                width: 46px;
+                                height: i == 0 ? 8px : 18px;
+                                border-radius: i == 0 ? 4px : 6px;
+                                background: i == root.news-place ? Theme.accent : at.has-hover ? Theme.muted : Theme.hover;
+                                animate background { duration: 120ms; }
+                            }
+                            at := TouchArea {
+                                clicked => { root.pick-news-place(i); }
+                                changed has-hover => { if (self.has-hover) { root.news-hover = i; } else if (root.news-hover == i) { root.news-hover = -1; } }
+                            }
+                        }
+                    }
+                }
+
+                // Kısayollar: iş ve tuşları.
+                if root.page == 4: Rectangle { height: 24px; Label { x: 4px; y: 6px; text: @tr("Kendi kısayolların"); } }
+                for row[i] in root.page == 4 ? root.shortcuts : []: line := Setting {
+                    property <bool> waits: i == root.recording;
+                    glyph: row.glyph;
+                    name: row.name;
+                    detail: row.note;
+                    detail-color: Theme.warning;
+                    tint: row.keys != "" ? Theme.accent : Theme.muted;
+                    taken: 200px;
+                    if row.keys != "" && !line.waits: IconButton { x: parent.width - 190px; size: 26px; glyph-size: 12px; glyph: "\u{E711}"; label: @tr("Kaldır"); tint: Theme.muted; clicked => { root.forget(i); } }
+                    Chip {
+                        x: parent.width - self.width - 8px;
+                        width: 150px;
+                        filled: line.waits;
+                        text: line.waits ? @tr("Tuşlara bas") : row.keys != "" ? row.keys : @tr("Tuş ata");
+                        clicked => { root.record(line.waits ? -1 : i); }
+                    }
+                }
+
+                // Genel: dil ve güncelleme.
+                if root.page == 5: Setting {
+                    glyph: "\u{E774}";
+                    name: @tr("Dil");
+                    taken: 170px;
+                    Chip { x: parent.width - self.width - 8px; width: 160px; filled: root.choosing-language; text: root.languages[root.language]; clicked => { root.choosing-language = !root.choosing-language; } }
+                }
+                if root.page == 5 && root.choosing-language: Rectangle {
+                    property <int> columns: 4;
+                    height: ceil(root.languages.length / self.columns) * 34px + 10px;
+                    border-radius: 14px;
+                    background: Theme.pill;
                     for name[i] in root.languages: Chip {
-                        x: 6px + mod(i, 3) * (parent.width - 8px) / 3;
-                        y: 8px + floor(i / 3) * 36px;
-                        width: (parent.width - 8px) / 3 - 4px;
+                        x: 7px + mod(i, parent.columns) * (parent.width - 10px) / parent.columns;
+                        y: 7px + floor(i / parent.columns) * 34px;
+                        width: (parent.width - 10px) / parent.columns - 4px;
                         text: name;
                         filled: i == root.language;
                         clicked => {
@@ -679,33 +831,54 @@ export component Studio inherits Window {
                         }
                     }
                 }
+                if root.page == 5: Setting {
+                    glyph: "\u{E9CA}";
+                    name: @tr("Hava durumu birimi");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.unit-names; selected: root.units; picked(i) => { root.pick-units(i); } }
+                }
+                if root.page == 5: Setting {
+                    glyph: "\u{E895}";
+                    tint: root.update-ready ? Theme.accent : Theme.muted;
+                    name: "Solis " + root.version;
+                    detail: root.from-store ? @tr("Güncellemeler Microsoft Store'dan gelir.") : root.update-note != "" ? root.update-note : @tr("Sen basmadan kurulmaz, hiçbir bilgi gönderilmez.");
+                    detail-color: root.update-ready ? Theme.accent : Theme.muted;
+                    taken: root.from-store ? 0px : 136px;
+                    if !root.from-store: Chip {
+                        x: parent.width - self.width - 8px;
+                        width: 128px;
+                        filled: root.update-ready;
+                        enabled: !root.update-busy;
+                        text: root.update-ready ? @tr("Güncelle") : @tr("Denetle");
+                        clicked => { root.update(); }
+                    }
+                }
+                if root.page == 5 && root.has-previous && !root.from-store: Setting {
+                    glyph: "\u{E7A7}";
+                    tint: Theme.muted;
+                    name: @tr("Önceki sürüme dön");
+                    hovered: back-touch.has-hover && !root.update-busy;
+                    back-touch := TouchArea { enabled: !root.update-busy; clicked => { root.restore-previous(); } }
+                }
+                if root.page == 5: Setting {
+                    glyph: "\u{E8B7}";
+                    name: @tr("Ayarların yedeği");
+                    detail: @tr("Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri");
+                    taken: 268px;
+                    Chip { x: parent.width - 264px; width: 124px; text: @tr("Dışa aktar"); clicked => { root.export-settings(); } }
+                    Chip { x: parent.width - 136px; width: 128px; text: @tr("İçe aktar"); clicked => { root.import-settings(); } }
+                }
+                if root.page == 5: Setting {
+                    glyph: "\u{E8A5}";
+                    tint: Theme.muted;
+                    name: @tr("Ayar dosyasını aç");
+                    hovered: file-touch.has-hover;
+                    Icon { x: parent.width - 34px; width: 16px; text: "\u{E8A7}"; font-size: 14px; color: Theme.muted; }
+                    file-touch := TouchArea { clicked => { root.open-file(); } }
+                }
             }
         }
-
-        Text {
-            x: 22px;
-            y: parent.height - 32px;
-            width: parent.width - 260px;
-            height: 20px;
-            vertical-alignment: center;
-            horizontal-alignment: left;
-            text: root.hint != "" ? root.hint
-                : root.page == 0 ? @tr("Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek.")
-                : root.page == 1 ? (root.surface == 3 ? @tr("Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir.") : @tr("Seçtiğin hemen uygulanır.")) : "";
-            color: Theme.muted;
-            font-size: 12px;
-            overflow: elide;
-        }
-        if root.page != 1: Rectangle {
-            x: parent.width - self.width - 20px;
-            y: parent.height - 34px;
-            width: link.preferred-width + 20px;
-            height: 24px;
-            border-radius: 12px;
-            background: link-touch.has-hover ? Theme.hover : transparent;
-            link := Text { text: root.page == 0 ? @tr("Yeni klasör") : @tr("Ayar dosyasını aç"); color: Theme.accent; font-size: 12px; font-weight: 600; }
-            link-touch := TouchArea { clicked => { if (root.page == 0) { root.new-folder(); } else { root.open-file(); } } }
-        }
+        Bezel { corner: parent.border-radius; }
     }
     property <string> search-text: find.text;
 }

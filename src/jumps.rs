@@ -202,7 +202,7 @@ fn text(buffer: &[u16]) -> String {
 }
 
 /// `@dosya,-numara` biçimindeki ad, o dosyadaki yazıya çevrilir.
-fn resolve(name: String) -> String {
+pub fn resolve(name: String) -> String {
     if !name.starts_with('@') {
         return name;
     }

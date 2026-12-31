@@ -1,5 +1,7 @@
 //! Saatin okunuşu, Türkçe dışındaki dillerde.
 
+use std::cell::RefCell;
+
 use crate::config::Language;
 
 pub fn time(language: Language, hour: u32, minute: u32) -> String {
@@ -13,8 +15,49 @@ pub fn time(language: Language, hour: u32, minute: u32) -> String {
         Language::Persian => persian(hour, minute),
         Language::Chinese => chinese(hour, minute),
         Language::Korean => korean(hour, minute),
-        _ => english(hour, minute),
+        Language::English => english(hour, minute),
+        _ => match listed(language) {
+            Some(own) if minute == 0 => own.sharp[hour as usize].into(),
+            Some(own) => format!("{}{}{}", own.hours[hour as usize], own.between, own.minutes[minute as usize - 1]),
+            None => format!("{hour:02}:{minute:02}"),
+        },
     }
+}
+
+/// Okunuşu kurala değil listeye dayanan dillerin sözcükleri.
+#[derive(Clone, Copy)]
+struct Listed {
+    /// Tam saatler, gece yarısından başlayarak.
+    sharp: &'static [&'static str],
+    /// Dakikadan önceki hali.
+    hours: &'static [&'static str],
+    between: &'static str,
+    /// Birden elli dokuza.
+    minutes: &'static [&'static str],
+    /// Kuzeyden başlayıp saat yönünde sekiz yön.
+    compass: &'static [&'static str],
+}
+
+
+fn listed(language: Language) -> Option<Listed> {
+    // Bir dili bir kez açmak yeter.
+    thread_local!(static READ: RefCell<Vec<(Language, Option<Listed>)>> = const { RefCell::new(Vec::new()) });
+    if let Some(own) = READ.with_borrow(|read| read.iter().find(|(read, _)| *read == language).map(|(_, own)| *own)) {
+        return own;
+    }
+    let all = crate::packed::text(packed!("spoken"));
+    let own = all.lines().find_map(|line| line.strip_prefix(language.id())?.strip_prefix('|')).and_then(|line| {
+        let line: &'static str = line.to_owned().leak();
+        let mut parts = line.split('|');
+        let mut list = || parts.next().map(|part| &*part.split(';').collect::<Vec<_>>().leak());
+        Some(Listed { sharp: list()?, hours: list()?, between: list()?[0], minutes: list()?, compass: list()? })
+    });
+    READ.with_borrow_mut(|read| read.push((language, own)));
+    own
+}
+
+pub fn compass(language: Language, at: usize) -> &'static str {
+    listed(language).map_or(["N", "NE", "E", "SE", "S", "SW", "W", "NW"][at], |own| own.compass[at])
 }
 
 /// 12 saatlik okunuş: gece yarısı ve öğlen 12'dir.
@@ -223,8 +266,23 @@ mod tests {
     use super::*;
 
     #[test]
+    fn lists_are_whole() {
+        for line in include_str!("spoken.txt").lines() {
+            let language = Language::ALL.iter().copied().find(|l| Some(l.id()) == line.split('|').next()).unwrap();
+            let own = listed(language).unwrap();
+            assert_eq!([own.sharp.len(), own.hours.len(), own.minutes.len(), own.compass.len()], [24, 24, 59, 8], "{language:?}");
+            // Aynı saat ya da dakika iki kez yazılmış olmasın.
+            let distinct = |list: &[&str]| list.iter().collect::<std::collections::HashSet<_>>().len();
+            assert_eq!(distinct(own.minutes), 59, "{language:?}");
+            assert_eq!(distinct(own.compass), 8, "{language:?}");
+            assert!(distinct(own.hours) >= 12 && distinct(own.sharp) >= 12, "{language:?}");
+        }
+    }
+
+    #[test]
     fn every_language_reads_the_clock_its_own_way() {
-        let read = |hour, minute| Language::ALL[2..].iter().map(|l| time(*l, hour, minute)).collect::<Vec<_>>();
+        use Language::*;
+        let read = |hour, minute| [English, German, Spanish, French, Portuguese, Russian, Arabic, Persian, Chinese, Korean].iter().map(|l| time(*l, hour, minute)).collect::<Vec<_>>();
         assert_eq!(
             read(14, 25),
             [
@@ -245,7 +303,10 @@ mod tests {
         assert_eq!((read(2, 5)[8].as_str(), read(9, 5)[0].as_str(), read(0, 0)[0].as_str()), ("两点零五分", "nine oh five", "midnight"));
         for hour in 0..24 {
             for minute in 0..60 {
-                assert!(read(hour, minute).iter().all(|t| !t.is_empty() && !t.contains("  ") && t.trim() == t), "{hour}:{minute}");
+                for language in &Language::ALL[2..] {
+                    let text = time(*language, hour, minute);
+                    assert!(!text.is_empty() && !text.contains("  ") && text.trim() == text && !text.contains(':'), "{language:?} {hour}:{minute}: {text}");
+                }
             }
         }
     }

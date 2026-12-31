@@ -19,6 +19,10 @@ export struct AppItem {
     folder: bool,
     // Dikkat istiyor: mesaj geldi, bir soru sordu.
     calling: bool,
+    // Grubunda solunda duran açık uygulamaların sayısı; onlar daha geniştir.
+    before: int,
+    // Bakılmamış bildirimlerinin sayısı.
+    badge: int,
     // İndirme gibi süren bir iş, 0 ile 1 arası.
     progress: float,
     // 0 yok, 1 ne kadar kaldığı belirsiz, 2 sürüyor, 4 hata, 8 duraklatıldı.
@@ -198,6 +202,8 @@ export global Data {
     in property <bool> asleep;
     // Bar solda ya da sağda: widget'lar alt alta durur.
     in property <bool> upright;
+    // Bar ekranın sol ya da üst kenarında.
+    in property <bool> near;
     in property <length> apps-max-width: 600px;
     callback app-clicked(int);
     // Sıra -1 ise fare hiçbir pencerenin üstünde değil.
@@ -215,6 +221,9 @@ export global Data {
     callback app-over(int, length);
     // Grubunun dışına, bar boyunca verilen yere bırakıldı.
     callback app-left(int, length);
+    // Verilen yer hangi simgenin üstü? Bar boyunca yer, bir simgenin eni ve
+    // açık uygulamanın fazlası; ortasındaysa sırası, aradaysa kesirli.
+    pure callback app-place([AppItem], length, length, length) -> float;
     // Simge bir başkasının ya da klasörün üstüne bırakıldı.
     callback app-joined(int, int);
     callback show-desktop();

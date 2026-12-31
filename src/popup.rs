@@ -110,7 +110,7 @@ pub fn take_keyboard(hwnd: HWND) -> HWND {
 pub fn focus(hwnd: HWND) {
     unsafe {
         if IsIconic(hwnd).as_bool() {
-            let _ = ShowWindowAsync(hwnd, SW_RESTORE);
+            crate::apps::show(hwnd, SW_RESTORE);
         }
         if !SetForegroundWindow(hwnd).as_bool() || GetForegroundWindow() != hwnd {
             crate::keys::nudge();

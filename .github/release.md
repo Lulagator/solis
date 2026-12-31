@@ -1,6 +1,15 @@
-**English:** Download `Solis.msi` to install, or `solis.exe` to run without installing. Windows may show a SmartScreen warning because the files are not code-signed yet: choose *More info > Run anyway*.
+**English:** Download `Solis.msi` to install, or `solis.exe` to run without installing (`solis-arm64.exe` on ARM PCs). Windows may show a SmartScreen warning because the files are not code-signed yet: choose *More info > Run anyway*.
 
-**Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
+**Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir (ARM bilgisayarda `solis-arm64.exe`). Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
+
+### New in 1.5.0
+
+Includes [Solis 1.4.0](https://github.com/canraenn9/solis/releases) by canraenn9, on top of everything this fork already had.
+
+- **From upstream:** icons-only bar style, your own gradient theme, GIFs without a key, notification badges and placement, a new settings window and right-click menu, custom shortcuts, keyboard layout widget, weather units, many more languages, an ARM64 build and a smaller exe
+- **Settings:** this fork's switches now sit on the *Bar* and *General* pages, with backup, export, import and *Go back a version* under *General*
+- The fork's own texts show in English in the newly added languages
+- `SHA256SUMS.txt` lets you verify your download
 
 ### New in 1.4.4
 
@@ -45,6 +54,31 @@ A personal fork of [Solis](https://github.com/canraenn9/solis). Updates now come
 - The island shows the weather or your next reminder instead of a second clock
 - Start's full list shows apps only; documents and command shortcuts appear when you search
 - Fixed: *Open file location* did nothing for some apps
+
+### New in 1.4.0
+
+Happy New Year from Solis!
+
+- **Icons only:** a new bar style that leaves just the icons of your apps. No widgets, no islands, no dark strip. Pick it in *Look*; switch back and everything is where it was
+- **Mix your own gradient:** besides the 32 themes you can now paint the bar yourself. Click to add a color, drag to move it, pull it down to remove it
+- **GIFs without a key:** Win+V finds GIFs with no sign-up and no key. It also has 1,923 emoji, 5,194 symbols and 539 kaomoji now
+- **Win+V keeps the formatting** of what you copied. **Shift+Enter** pastes plain text
+- **Start:** the dynamic island sits at the top with your music and the date, apps can be put in folders, and dragging is smooth
+- **Badges** on your apps show how much is unread
+- **A new settings window and right-click menu:** *Widgets*, *Look*, *Bar*, *Notifications*, *Shortcuts* and *General* are one click away
+- **Your own shortcuts** for Start, search, clipboard, Alt+Tab and more
+- Choose where notifications appear
+- **54 languages,** up from 11
+- Solis can follow the accent color of Windows
+- New widget: your keyboard layout. Click it to change the layout
+- Weather in °F and mph if you like
+- Hide a widget on one screen only. The night light now works for each screen by itself
+- **For PCs with ARM processors:** `solis-arm64.exe`. It has not been tried on a real ARM PC yet, so please report what you see
+- The file is 24 MB instead of 38 MB. `SHA256SUMS.txt` lets you check your download
+- Fixed: the bar disappeared after pressing *Show desktop*
+- Fixed: windows of apps that run as administrator could not be minimized or brought back from the bar
+- Fixed: missing tray icons, brightness that sometimes did not change, and Start opening on the wrong side of the bar
+- Fixed: widgets that did not fit are no longer cut off, and a vertical bar looks tidy
 
 ### New in 1.3.1
 

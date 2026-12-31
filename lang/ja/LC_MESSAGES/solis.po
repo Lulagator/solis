@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} が {} を返しました"
+
+msgid "Yeni ay"
+msgstr "新月"
+
+msgid "Hilal"
+msgstr "三日月"
+
+msgid "İlk dördün"
+msgstr "上弦の月"
+
+msgid "Şişkin ay"
+msgstr "十三夜月"
+
+msgid "Dolunay"
+msgstr "満月"
+
+msgid "Son dördün"
+msgstr "下弦の月"
+
+msgid "Günaydın"
+msgstr "おはようございます"
+
+msgid "İyi günler"
+msgstr "こんにちは"
+
+msgid "İyi akşamlar"
+msgstr "こんばんは"
+
+msgid "İyi geceler"
+msgstr "おやすみなさい"
+
+msgid "Londra"
+msgstr "ロンドン"
+
+msgid "Seul"
+msgstr "ソウル"
+
+msgid "Sidney"
+msgstr "シドニー"
+
+msgid "Bakü"
+msgstr "バクー"
+
+msgid "{} dk"
+msgstr "{} 分"
+
+msgid "{} sa {} dk"
+msgstr "{} 時間 {} 分"
+
+msgid "{} g {} sa"
+msgstr "{} 日 {} 時間"
+
+msgid "Klasör"
+msgstr "フォルダー"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "このヘッドセットは USB レシーバーを使用します。本体のボタンで電源を入れてください。"
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "このデバイスは電源を入れるだけで自動的に接続されます。"
+
+msgid "ayrılıyor…"
+msgstr "切断しています…"
+
+msgid "bağlanıyor…"
+msgstr "接続しています…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "デバイスをペアリング モードにしてください。検索中…"
+
+msgid "Eşleştiriliyor…"
+msgstr "ペアリングしています…"
+
+msgid "Bağlandı"
+msgstr "接続済み"
+
+msgid "Bağlantı kesildi"
+msgstr "切断されました"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "接続できませんでした。デバイスの電源が入っていて、近くにあることを確認してください。"
+
+msgid "Eşleştirildi."
+msgstr "ペアリングしました。"
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "ペアリングできませんでした。コードを求められた場合は、右上の歯車から Windows 設定を開いてください。"
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "スクリーンショット {}.png"
+
+msgid "Gün doğumu"
+msgstr "日の出"
+
+msgid "Gün batımı"
+msgstr "日の入り"
+
+msgid "Gün uzunluğu"
+msgstr "日照時間"
+
+msgid "En yüksek UV"
+msgstr "最大 UV"
+
+msgid "Bugün"
+msgstr "今日"
+
+msgid "{}, {} gün"
+msgstr "{}、{} 日"
+
+msgid "Aydınlık"
+msgstr "輝面率"
+
+msgid "{} gün kaldı"
+msgstr "あと {} 日"
+
+msgid "Hissedilen {}"
+msgstr "体感温度 {}"
+
+msgid "Nem %{}"
+msgstr "湿度 {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "微小粒子状物質 (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "粒子状物質 (PM10)"
+
+msgid "Ozon"
+msgstr "オゾン"
+
+msgid "Süre"
+msgstr "時間"
+
+msgid "Bitti"
+msgstr "完了"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "一時停止"
+
+msgid "Sürdür"
+msgstr "再開"
+
+msgid "Bitir"
+msgstr "終了"
+
+msgid "Başlat"
+msgstr "開始"
+
+msgid "Mola"
+msgstr "休憩"
+
+msgid "Çalışma"
+msgstr "作業"
+
+msgid "Kendiliğinden sürsün"
+msgstr "自動で続行"
+
+msgid "Sıfırla"
+msgstr "リセット"
+
+msgid "Durdur"
+msgstr "停止"
+
+msgid "Kurulu"
+msgstr "設定済み"
+
+msgid "Kapalı"
+msgstr "オフ"
+
+msgid "{} sonra çalacak"
+msgstr "{} 後に鳴ります"
+
+msgid "Saat"
+msgstr "時"
+
+msgid "Dakika"
+msgstr "分"
+
+msgid "Her gün çalsın"
+msgstr "毎日鳴らす"
+
+msgid "Alarmı kapat"
+msgstr "アラームをオフ"
+
+msgid "Alarmı kur"
+msgstr "アラームを設定"
+
+msgid "sonra mesai bitiyor"
+msgstr "後に定時"
+
+msgid "Bugünkü mesai"
+msgstr "今日の勤務"
+
+msgid "Çıkış saati"
+msgstr "退勤時刻"
+
+msgid "Bugün {}"
+msgstr "今日 {}"
+
+msgid "Haber ver"
+msgstr "通知する"
+
+msgid "Ara verdim"
+msgstr "休憩した"
+
+msgid "Adım"
+msgstr "ステップ"
+
+msgid "Artır"
+msgstr "増やす"
+
+msgid "Azalt"
+msgstr "減らす"
+
+msgid "Bugün başla"
+msgstr "今日から開始"
+
+msgid "{} günlük seri"
+msgstr "{} 日連続"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "新しい習慣 (Enter で追加)"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "読書、運動… 毎日チェックして連続記録を伸ばしましょう。"
+
+msgid "/ {} bardak"
+msgstr "/ {} 杯"
+
+msgid "Günlük hedef"
+msgstr "1 日の目標"
+
+msgid "{} açık"
+msgstr "稼働時間 {}"
+
+msgid "İşlemci"
+msgstr "プロセッサ"
+
+msgid "Bellek"
+msgstr "メモリ"
+
+msgid "Ekran kartı"
+msgstr "グラフィック カード"
+
+msgid "Disk"
+msgstr "ディスク"
+
+msgid "{} işlem"
+msgstr "{} プロセス"
+
+msgid "Yerel disk"
+msgstr "ローカル ディスク"
+
+msgid "{} toplam"
+msgstr "合計 {}"
+
+msgid "{} boş"
+msgstr "空き {}"
+
+msgid "Bağlantı yok"
+msgstr "接続なし"
+
+msgid "Bağlı"
+msgstr "接続済み"
+
+msgid "Bağlı değil"
+msgstr "未接続"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "接続済み (バッテリー残量は不明)"
+
+msgid "%{} şarj"
+msgstr "バッテリー {}%"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "この PC には Bluetooth がありません。"
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "ペアリング済みのデバイスはありません。クイック パネルの Bluetooth タイルの矢印から追加できます。"
+
+msgid "Gecikmeli"
+msgstr "遅延あり"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "価格は遅延している可能性があります"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "価格を取得できませんでした。しばらくしてから再試行します。"
+
+msgid "Yükleniyor…"
+msgstr "読み込み中…"
+
+msgid "Okunuyor…"
+msgstr "読み取り中…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "金"
+
+msgid "ALTIN"
+msgstr "金"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "行をクリックすると結果をコピーします。"
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "ニュースを取得できませんでした。しばらくしてから再試行します。"
+
+msgid "Son indirilenler"
+msgstr "最近のダウンロード"
+
+msgid "Son dosyalar"
+msgstr "最近のファイル"
+
+msgid "Henüz dosya yok"
+msgstr "ファイルはまだありません"
+
+msgid "Aç"
+msgstr "開く"
+
+msgid "Hepsi bitti"
+msgstr "すべて完了"
+
+msgid "{} iş kaldı"
+msgstr "残り {} 件"
+
+msgid "Yerel IP"
+msgstr "ローカル IP"
+
+msgid "Ağ geçidi"
+msgstr "ゲートウェイ"
+
+msgid "Bağlantı hızı"
+msgstr "リンク速度"
+
+msgid "Gecikme"
+msgstr "遅延"
+
+msgid "Cevap yok"
+msgstr "応答なし"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "天気情報を待機中…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "最初に \"5 日間の天気\" カードで都市を入力してください。"
+
+msgid "düşük"
+msgstr "低"
+
+msgid "orta"
+msgstr "中"
+
+msgid "yüksek"
+msgstr "高"
+
+msgid "çok yüksek"
+msgstr "非常に高"
+
+msgid "aşırı"
+msgstr "極端"
+
+msgid "Aynı saat"
+msgstr "同じ時刻"
+
+msgid " {} dk"
+msgstr " {} 分"
+
+msgid "{} sa{} {}"
+msgstr "{} 時間{} {}"
+
+msgid "ileri"
+msgstr "進み"
+
+msgid "geri"
+msgstr "遅れ"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 分"
+
+msgid "Ayarlar"
+msgstr "設定"
+
+msgid "settings windows"
+msgstr "設定 windows settings"
+
+msgid "Ekran"
+msgstr "ディスプレイ"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "解像度 スケール モニター リフレッシュ レート 画面 display"
+
+msgid "Gece ışığı"
+msgstr "夜間モード"
+
+msgid "mavi ışık night light"
+msgstr "ブルーライト 夜間 画面 night light"
+
+msgid "Ses"
+msgstr "サウンド"
+
+msgid "hoparlör mikrofon sound"
+msgstr "スピーカー マイク 音量 オーディオ sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "音量ミキサー"
+
+msgid "uygulama sesi mixer"
+msgstr "アプリ音量 ミキサー mixer"
+
+msgid "Bildirimler"
+msgstr "通知"
+
+msgid "rahatsız etme notifications"
+msgstr "応答不可 通知 notifications"
+
+msgid "Güç ve pil"
+msgstr "電源とバッテリー"
+
+msgid "uyku ekran kapanma power"
+msgstr "スリープ 画面オフ 電源 バッテリー power"
+
+msgid "Depolama"
+msgstr "ストレージ"
+
+msgid "disk alanı temizlik storage"
+msgstr "ディスク容量 クリーンアップ ストレージ storage"
+
+msgid "Çoklu görev"
+msgstr "マルチタスク"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "スナップ ウィンドウ 仮想デスクトップ multitasking"
+
+msgid "Pano"
+msgstr "クリップボード"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "コピー 履歴 クリップボード clipboard"
+
+msgid "Sistem hakkında"
+msgstr "バージョン情報"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "PC 名 バージョン プロセッサ システム about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth とデバイス"
+
+msgid "kulaklık eşleştir"
+msgstr "ヘッドホン ペアリング bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "プリンターとスキャナー"
+
+msgid "Fare"
+msgstr "マウス"
+
+msgid "imleç hızı mouse"
+msgstr "カーソル速度 ポインター マウス mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "タッチパッド"
+
+msgid "Klavye ve yazma"
+msgstr "入力"
+
+msgid "typing keyboard"
+msgstr "キーボード 入力 typing keyboard"
+
+msgid "Ağ ve internet"
+msgstr "ネットワークとインターネット"
+
+msgid "network bağlantı"
+msgstr "ネットワーク 接続 network"
+
+msgid "kablosuz wifi internet"
+msgstr "無線 wifi インターネット wireless"
+
+msgid "kablolu ip dns"
+msgstr "有線 ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "モバイル ホットスポット"
+
+msgid "hotspot internet paylaş"
+msgstr "ホットスポット インターネット共有 hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "個人用設定"
+
+msgid "tema personalization"
+msgstr "テーマ 個人用設定 personalization"
+
+msgid "Arka plan"
+msgstr "背景"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "壁紙 背景 wallpaper"
+
+msgid "Renkler"
+msgstr "色"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "ダーク ライト モード アクセント 色 colors"
+
+msgid "Kilit ekranı"
+msgstr "ロック画面"
+
+msgid "Yazı tipleri"
+msgstr "フォント"
+
+msgid "Yüklü uygulamalar"
+msgstr "インストールされているアプリ"
+
+msgid "kaldır sil program ekle apps"
+msgstr "アンインストール 削除 プログラム追加 アプリ apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "既定のアプリ"
+
+msgid "tarayıcı default apps"
+msgstr "ブラウザー 既定のアプリ default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "スタートアップ"
+
+msgid "açılışta startup"
+msgstr "起動時 スタートアップ startup"
+
+msgid "Hesap bilgileri"
+msgstr "ユーザーの情報"
+
+msgid "account kullanıcı"
+msgstr "アカウント ユーザー account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "サインイン オプション"
+
+msgid "parola pin parmak izi"
+msgstr "パスワード pin 指紋 顔認証"
+
+msgid "Tarih ve saat"
+msgstr "時刻と言語"
+
+msgid "saat dilimi time"
+msgstr "タイムゾーン 時計 時刻 time"
+
+msgid "Dil ve bölge"
+msgstr "言語と地域"
+
+msgid "language klavye düzeni"
+msgstr "言語 キーボード レイアウト language"
+
+msgid "Oyun modu"
+msgstr "ゲーム モード"
+
+msgid "Erişilebilirlik"
+msgstr "アクセシビリティ"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "拡大鏡 テキスト サイズ アクセシビリティ accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "プライバシーとセキュリティ"
+
+msgid "izinler privacy"
+msgstr "アクセス許可 プライバシー privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows セキュリティ"
+
+msgid "virüs defender antivirüs security"
+msgstr "ウイルス defender アンチウイルス セキュリティ security"
+
+msgid "güncelleme güncelle"
+msgstr "更新プログラム 更新 updates"
+
+msgid "Kurtarma"
+msgstr "回復"
+
+msgid "sıfırla format recovery"
+msgstr "リセット 初期化 回復 recovery"
+
+msgid "Kopyala"
+msgstr "コピー"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "パスワードの可能性があるため非表示"
+
+msgid "{} satır"
+msgstr "{} 行"
+
+msgid "{} dosya"
+msgstr "{} ファイル"
+
+msgid "Dosya"
+msgstr "ファイル"
+
+msgid "Yapıştırılamadı"
+msgstr "貼り付けできませんでした"
+
+msgid "Dolar"
+msgstr "ドル"
+
+msgid "Sterlin"
+msgstr "ポンド"
+
+msgid "Gram altın"
+msgstr "金 (g)"
+
+msgid "Gün"
+msgstr "日"
+
+msgid "Hafta"
+msgstr "週"
+
+msgid "Ay"
+msgstr "月"
+
+msgid "Yıl"
+msgstr "年"
+
+msgid "fiyat bulunamadı"
+msgstr "価格が見つかりません"
+
+msgid "Klasör dolu"
+msgstr "フォルダーがいっぱいです"
+
+msgid "En çok {} uygulama sığar"
+msgstr "最大 {} 個のアプリが入ります"
+
+msgid "Ekle"
+msgstr "追加"
+
+msgid "Klasörden bara taşı"
+msgstr "フォルダーからバーへ移動"
+
+msgid "Klasörden sil"
+msgstr "フォルダーから削除"
+
+msgid "Aç ve adını değiştir"
+msgstr "開いて名前を変更"
+
+msgid "Uygulama ekle"
+msgstr "アプリを追加"
+
+msgid "Klasörü dağıt"
+msgstr "フォルダーを解除"
+
+msgid "Hangi klasöre?"
+msgstr "どのフォルダー？"
+
+msgid "Yeni klasör"
+msgstr "新しいフォルダー"
+
+msgid "Cevap çok büyük"
+msgstr "応答が大きすぎます"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} 件のタスクがあります"
+
+msgid "Şehir seç"
+msgstr "都市を選択"
+
+msgid "Ulaşılamadı"
+msgstr "利用不可"
+
+msgid "Aranıyor…"
+msgstr "検索中…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "この名前の場所は見つかりませんでした。"
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "天気サービスに接続できませんでした。"
+
+msgid "Hava durumu alınamadı."
+msgstr "天気情報を取得できませんでした。"
+
+msgid "Dün"
+msgstr "昨日"
+
+msgid "Yarın"
+msgstr "明日"
+
+msgid "Renk kopyalanamadı"
+msgstr "色をコピーできませんでした"
+
+msgid "Renk kopyalandı"
+msgstr "色をコピーしました"
+
+msgid "Yazı bulunamadı"
+msgstr "文字が見つかりませんでした"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "もう少し広い範囲を選択してみてください"
+
+msgid "Yazı kopyalandı"
+msgstr "文字をコピーしました"
+
+msgid "Yazı kopyalanamadı"
+msgstr "文字をコピーできませんでした"
+
+msgid "Yazı okunamadı"
+msgstr "文字を読み取れませんでした"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Windows に文字認識の言語がインストールされていません"
+
+msgid "Seçilen alan çok büyük"
+msgstr "選択した範囲が大きすぎます"
+
+msgid "Şarj oluyor"
+msgstr "充電中"
+
+msgid "Pille çalışıyor"
+msgstr "バッテリー駆動"
+
+msgid "Pil"
+msgstr "バッテリー"
+
+msgid "Masaüstünü göster"
+msgstr "デスクトップを表示"
+
+msgid "Hepsi"
+msgstr "すべて"
+
+msgid "En çok 3 simge"
+msgstr "最大 3 アイコン"
+
+msgid "En çok 5 simge"
+msgstr "最大 5 アイコン"
+
+msgid "En çok 8 simge"
+msgstr "最大 8 アイコン"
+
+msgid "En çok 12 simge"
+msgstr "最大 12 アイコン"
+
+msgid "Yalnızca kapak"
+msgstr "カバーのみ"
+
+msgid "Kısa"
+msgstr "短"
+
+msgid "Orta"
+msgstr "中"
+
+msgid "Uzun"
+msgstr "長"
+
+msgid "Dar"
+msgstr "狭い"
+
+msgid "Geniş"
+msgstr "広い"
+
+msgid "Çok geniş"
+msgstr "とても広い"
+
+msgid "Bir saat"
+msgstr "1 時間"
+
+msgid "İki saat"
+msgstr "2 時間"
+
+msgid "Üç saat"
+msgstr "3 時間"
+
+msgid "Yalnızca sayı"
+msgstr "数値のみ"
+
+msgid "Yalnızca grafik"
+msgstr "グラフのみ"
+
+msgid "Yazısız"
+msgstr "テキストなし"
+
+msgid "Yalnızca simge"
+msgstr "アイコンのみ"
+
+msgid "Kendiliğinden"
+msgstr "自動"
+
+msgid "Kenarından tutup ayarla"
+msgstr "端をドラッグしてサイズ変更"
+
+msgid "Kartını aç"
+msgstr "カードを開く"
+
+msgid "Paneli aç"
+msgstr "パネルを開く"
+
+msgid "Windows tepsisini göster"
+msgstr "Windows トレイを表示"
+
+msgid "Baştan başlat"
+msgstr "最初からやり直す"
+
+msgid "Bir bardak azalt"
+msgstr "1 杯減らす"
+
+msgid "Hisse listesini düzenle"
+msgstr "銘柄リストを編集"
+
+msgid "Genişlik"
+msgstr "幅"
+
+msgid "Bardan kaldır"
+msgstr "バーから削除"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "日付と時刻の設定"
+
+msgid "Ses ayarlarına git"
+msgstr "サウンドの設定"
+
+msgid "Ekran ayarlarına git"
+msgstr "ディスプレイの設定"
+
+msgid "Renk ayarlarına git"
+msgstr "色の設定"
+
+msgid "Ağ ayarlarına git"
+msgstr "ネットワークの設定"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth の設定"
+
+msgid "Güç ayarlarına git"
+msgstr "電源の設定"
+
+msgid "Bildirim ayarlarına git"
+msgstr "通知の設定"
+
+msgid "Pano ayarlarına git"
+msgstr "クリップボードの設定"
+
+msgid "Depolama ayarlarına git"
+msgstr "ストレージの設定"
+
+msgid "Ayarlara git"
+msgstr "設定を開く"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "タスク マネージャーを開く"
+
+msgid "Profiller"
+msgstr "プロファイル"
+
+msgid "Profil ekle veya sil"
+msgstr "プロファイルを追加・削除"
+
+msgid "Pencere düzenleri"
+msgstr "ウィンドウ レイアウト"
+
+msgid "Düzen kaydet veya sil"
+msgstr "レイアウトを保存・削除"
+
+msgid "Barı düzenle"
+msgstr "バーを編集"
+
+msgid "Görev Yöneticisi"
+msgstr "タスク マネージャー"
+
+msgid "Solis'i kapat"
+msgstr "Solis を終了"
+
+msgid "Yeni pencere"
+msgstr "新しいウィンドウ"
+
+msgid "Yönetici olarak aç"
+msgstr "管理者として実行"
+
+msgid "Dosya konumunu aç"
+msgstr "ファイルの場所を開く"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "ピン留めを外す"
+
+msgid "Bara sabitle"
+msgstr "バーにピン留め"
+
+msgid "Klasöre koy"
+msgstr "フォルダーに入れる"
+
+msgid "Geri getir"
+msgstr "元に戻す"
+
+msgid "Küçült"
+msgstr "最小化"
+
+msgid "Önceki boyuta getir"
+msgstr "元のサイズに戻す"
+
+msgid "Ekranı kapla"
+msgstr "最大化"
+
+msgid "Pencereyi kapat"
+msgstr "ウィンドウを閉じる"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "{} 個のウィンドウをすべて閉じる"
+
+msgid "Kapanmaya zorla"
+msgstr "強制終了"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "保存されていない作業は失われます"
+
+msgid "Evet, zorla kapat"
+msgstr "はい、強制終了"
+
+msgid "Vazgeç"
+msgstr "キャンセル"
+
+msgid "Arka planda çalışan yok"
+msgstr "バックグラウンドで実行中のアプリはありません"
+
+msgid "Sistem sesleri"
+msgstr "システム音"
+
+msgid "Gündem"
+msgstr "トップニュース"
+
+msgid "Dünya"
+msgstr "国際"
+
+msgid "Ekonomi"
+msgstr "経済"
+
+msgid "Spor"
+msgstr "スポーツ"
+
+msgid "Bilim ve teknoloji"
+msgstr "科学・テクノロジー"
+
+msgid "Sağlık"
+msgstr "健康"
+
+msgid "Kültür ve sanat"
+msgstr "文化・芸術"
+
+msgid "Profil eklenemedi"
+msgstr "プロファイルを追加できませんでした"
+
+msgid "En çok {} profil olabilir"
+msgstr "プロファイルは最大 {} 個まで作成できます"
+
+msgid "Açık"
+msgstr "オン"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "新しい名前でバーを保存 (Enter)"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "現在のバーの状態が最初のプロファイルになります。2 つ目を追加してバーを変更すると、各プロファイルが設定を記憶します。"
+
+msgid "Ağ"
+msgstr "ネットワーク"
+
+msgid "Ses çıkışı"
+msgstr "サウンド出力"
+
+msgid "Güç modu"
+msgstr "電源モード"
+
+msgid "Koyu mod"
+msgstr "ダーク モード"
+
+msgid "Uyanık tut"
+msgstr "スリープ防止"
+
+msgid "Mikrofon"
+msgstr "マイク"
+
+msgid "Ekran alıntısı"
+msgstr "画面の切り取り"
+
+msgid "Yansıt"
+msgstr "表示"
+
+msgid "Odaklan"
+msgstr "フォーカス"
+
+msgid "Simgeler"
+msgstr "アイコン"
+
+msgid "Ekranı kapat"
+msgstr "画面をオフ"
+
+msgid "Masaüstü"
+msgstr "デスクトップ"
+
+msgid "Kilitle"
+msgstr "ロック"
+
+msgid "Dosyalar"
+msgstr "ファイル"
+
+msgid "Kopyalandı."
+msgstr "コピーしました。"
+
+msgid "Kopyalandı"
+msgstr "コピーしました"
+
+msgid "Yeni cihaz ekle"
+msgstr "新しいデバイスを追加"
+
+msgid "Ağları yeniden ara"
+msgstr "ネットワークを再検索"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi オフ"
+
+msgid "Alıcı yok"
+msgstr "アダプターなし"
+
+msgid "Cihaz yok"
+msgstr "デバイスなし"
+
+msgid "Verimli"
+msgstr "高効率"
+
+msgid "Dengeli"
+msgstr "バランス"
+
+msgid "Performans"
+msgstr "パフォーマンス"
+
+msgid "Bilinmiyor"
+msgstr "不明"
+
+msgid "Uyumayacak"
+msgstr "スリープしない"
+
+msgid "Takılı değil"
+msgstr "未接続"
+
+msgid "{} dakika"
+msgstr "{} 分"
+
+msgid "Görünüyor"
+msgstr "表示"
+
+msgid "Gizli"
+msgstr "非表示"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "接続済み (クリックで切断)"
+
+msgid "Parolalı"
+msgstr "セキュリティ保護あり"
+
+msgid "Parolasız"
+msgstr "オープン"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "有線接続 (インターネットあり)"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "有線接続 (インターネットなし)"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi はオフです。"
+
+msgid "Ağ bağlantısı yok."
+msgstr "ネットワークに接続されていません。"
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "アドレスをクリックするとコピーします。"
+
+msgid "{}, şarj %{}"
+msgstr "{}、バッテリー {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "この PC に Bluetooth アダプターが見つかりませんでした。"
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth はオフです。"
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "ペアリング済みのデバイスはありません。"
+
+msgid "Eşleştirmek için tıkla"
+msgstr "クリックしてペアリング"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "接続されたオーディオ出力がありません。"
+
+msgid "Güç planı"
+msgstr "電源プラン"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "2 台目のディスプレイが接続されていません。"
+
+msgid "Yeni cihaz"
+msgstr "新しいデバイス"
+
+msgid "Güç"
+msgstr "電源"
+
+msgid "Az önce"
+msgstr "たった今"
+
+msgid "{} dk önce"
+msgstr "{} 分前"
+
+msgid "{} sa önce"
+msgstr "{} 時間前"
+
+msgid "{} gün önce"
+msgstr "{} 日前"
+
+msgid "Düzen kaydedilemedi"
+msgstr "レイアウトを保存できませんでした"
+
+msgid "En çok {} düzen olabilir"
+msgstr "レイアウトは最大 {} 個まで作成できます"
+
+msgid "Açılıyor"
+msgstr "開いています"
+
+msgid "Yerleşti"
+msgstr "配置済み"
+
+msgid "{} pencere"
+msgstr "{} ウィンドウ"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "レイアウト名を入力 (Enter)"
+
+msgid "Yalnızca bu ekran"
+msgstr "PC 画面のみ"
+
+msgid "Yinele"
+msgstr "複製"
+
+msgid "Genişlet"
+msgstr "拡張"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "セカンド スクリーンのみ"
+
+msgid "En iyi güç verimliliği"
+msgstr "最適な電力効率"
+
+msgid "En iyi performans"
+msgstr "最適なパフォーマンス"
+
+msgid "Sesi kapat veya aç"
+msgstr "ミュートまたは解除"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "ミュート 消音 音量 mute sound"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "ダーク モードを切り替え"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "ダーク 暗い モード テーマ dark"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "夜間モードを切り替え"
+
+msgid "gece ışığı mavi göz"
+msgstr "夜間モード ブルーライト 目 night light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "PC のスリープを防止"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "スリープ 防止 起きている sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "画面 オフ モニター display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "PC をロック"
+
+msgid "kilitle kilit lock"
+msgstr "ロック 鍵 lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "デスクトップ 最小化 すべて minimize"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "ポモドーロを開始・一時停止"
+
+msgid "pomodoro odaklan çalış"
+msgstr "ポモドーロ 集中 作業 タイマー focus"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} の結果。Enter でコピー。"
+
+msgid "Zamanlayıcı: {}"
+msgstr "タイマー: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter で開始"
+
+msgid "Parlaklık"
+msgstr "明るさ"
+
+msgid "Enter uygular"
+msgstr "Enter で適用"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}。Enter でコピー。"
+
+msgid "Kurlar alınıyor…"
+msgstr "為替レートを取得中…"
+
+msgid "Birazdan burada görünür"
+msgstr "まもなくここに表示されます"
+
+msgid "Komut"
+msgstr "コマンド"
+
+msgid "Uygulama"
+msgstr "アプリ"
+
+msgid "Windows ayarı"
+msgstr "Windows 設定"
+
+msgid "Web'de ara: {}"
+msgstr "Web で検索: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "既定のブラウザーで開きます"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "タスクに追加: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "ダイナミック アイランドのリストへ"
+
+msgid "Bugün boş"
+msgstr "今日の予定はありません"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "ファイルをバーにドロップするとここに置かれます。あとで好きな場所へドラッグできます。"
+
+msgid "Boşalt"
+msgstr "空にする"
+
+msgid "Yapıştırıldı"
+msgstr "貼り付けました"
+
+msgid "Eklenemedi"
+msgstr "追加できませんでした"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "クリップボードに利用できるテキストがありません"
+
+msgid "Eklenmedi"
+msgstr "追加されませんでした"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "パスワードの可能性があります。違う場合はカードのボックスに貼り付けてください。"
+
+msgid "Panodaki yazı çok uzun"
+msgstr "クリップボードのテキストが長すぎます"
+
+msgid "Metin kopyalanamadı"
+msgstr "テキストをコピーできませんでした"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "新しいスニペット (Enter で追加)"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "よく入力する住所、署名、定型文を追加できます。クリックすると入力先に貼り付けます。"
+
+msgid "Panodakini ekle"
+msgstr "クリップボードから追加"
+
+msgid "Alt"
+msgstr "下"
+
+msgid "Üst"
+msgstr "上"
+
+msgid "Sol"
+msgstr "左"
+
+msgid "Sağ"
+msgstr "右"
+
+msgid "Barın yeri"
+msgstr "バーの位置"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Windows タスク バーを隠す"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Solis を閉じると自動で戻ります"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "ウィンドウの最大化時に隠す"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "マウスを画面の端に移動すると戻ります"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win キーでアプリを開く"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "オフ時は Windows のスタート メニューが開きます"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis で Alt+Tab を表示"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "検索ボタンと閉じるボタン付き"
+
+msgid "Her widget kendi renginde"
+msgstr "ウィジェットごとに個別の色を使用"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "オフ時はすべてアクセント カラーになります"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "メーターを常にライブ表示"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "オフ時はバーにマウスを置いたときだけ更新します"
+
+msgid "Masaüstü düğmesi"
+msgstr "デスクトップ ボタン"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "バーの端の細いストリップ"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "アラームとタイマーの音を鳴らす"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "時間になったら短い音を鳴らします"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Windows 起動時に実行"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "サインインするとバーが準備されます"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "すべてのディスプレイにバーを表示"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "複数ディスプレイ接続時に各画面へ表示"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis で Win+V を開く"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "コピー内容はメモリに保持し、ピン留めした項目は残ります"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "そこから好きな場所へドラッグできます"
+
+msgid "Otomatik"
+msgstr "自動"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "該当するウィンドウやアプリがありません"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "未起動です。ドロップすると開きます"
+
+msgid "Duvar kağıdı"
+msgstr "壁紙"
+
+msgid "Duvar kağıdı, açık"
+msgstr "壁紙 (ライト)"
+
+msgid "Windows'a uyan"
+msgstr "Windows に合わせる"
+
+msgid "Cam"
+msgstr "ガラス"
+
+msgid "Cam, açık"
+msgstr "ガラス (ライト)"
+
+msgid "Grafit"
+msgstr "グラファイト"
+
+msgid "Tam siyah"
+msgstr "ピュア ブラック"
+
+msgid "Gece mavisi"
+msgstr "ミッドナイト"
+
+msgid "Orman"
+msgstr "フォレスト"
+
+msgid "Mürdüm"
+msgstr "プラム"
+
+msgid "Kahve"
+msgstr "コーヒー"
+
+msgid "Vişne"
+msgstr "チェリー"
+
+msgid "Kâğıt"
+msgstr "ペーパー"
+
+msgid "Bulut"
+msgstr "クラウド"
+
+msgid "Nane"
+msgstr "ミント"
+
+msgid "Lavanta"
+msgstr "ラベンダー"
+
+msgid "Şeftali"
+msgstr "ピーチ"
+
+msgid "Gül"
+msgstr "ローズ"
+
+msgid "Temanınki"
+msgstr "テーマの色"
+
+msgid "Mavi"
+msgstr "ブルー"
+
+msgid "Turkuaz"
+msgstr "ティール"
+
+msgid "Yeşil"
+msgstr "グリーン"
+
+msgid "Sarı"
+msgstr "イエロー"
+
+msgid "Turuncu"
+msgstr "オレンジ"
+
+msgid "Kırmızı"
+msgstr "レッド"
+
+msgid "Pembe"
+msgstr "ピンク"
+
+msgid "Mor"
+msgstr "バイオレット"
+
+msgid "Renksiz"
+msgstr "無彩色"
+
+msgid "Yumuşak"
+msgstr "ソフト"
+
+msgid "Yuvarlak"
+msgstr "ラウンド"
+
+msgid "Köşeli"
+msgstr "シャープ"
+
+msgid "Adacıklar"
+msgstr "アイランド"
+
+msgid "Tek şerit"
+msgstr "ストリップ"
+
+msgid "Zeminsiz"
+msgstr "背景なし"
+
+msgid "Klasik"
+msgstr "クラシック"
+
+msgid "Zar at"
+msgstr "サイコロを振る"
+
+msgid "Yazı tura"
+msgstr "コイントス"
+
+msgid "Karar ver"
+msgstr "決定する"
+
+msgid "gün"
+msgstr "日"
+
+msgid "yılbaşına"
+msgstr "お正月まで"
+
+msgid "{} gün"
+msgstr "{} 日"
+
+msgid "Mola zamanı"
+msgstr "休憩の時間です"
+
+msgid "Pomodoro bitti"
+msgstr "ポモドーロ終了"
+
+msgid "Çalışma zamanı"
+msgstr "作業の時間です"
+
+msgid "Mola bitti"
+msgstr "休憩終了"
+
+msgid "çalış"
+msgstr "作業"
+
+msgid "mola"
+msgstr "休憩"
+
+msgid "DİSK"
+msgstr "ディスク"
+
+msgid "işlem"
+msgstr "プロセス"
+
+msgid "boş"
+msgstr "空き"
+
+msgid "{} disk"
+msgstr "{} ディスク"
+
+msgid "Dosya yok"
+msgstr "ファイルなし"
+
+msgid "Habere ulaşılamadı"
+msgstr "ニュースを取得できません"
+
+msgid "Yazı yok"
+msgstr "テキストなし"
+
+msgid "Gizli yazı"
+msgstr "非表示のテキスト"
+
+msgid "Biraz ara ver"
+msgstr "少し休憩しましょう"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "{} 分間続けて作業しています"
+
+msgid "Kapat"
+msgstr "閉じる"
+
+msgid "Yok"
+msgstr "なし"
+
+msgid "Sessiz"
+msgstr "ミュート"
+
+msgid "İş yok"
+msgstr "タスクなし"
+
+msgid "bugün"
+msgstr "今日"
+
+msgid "yarın"
+msgstr "明日"
+
+msgid "gecikti"
+msgstr "期限切れ"
+
+msgid "Tarihli iş yok"
+msgstr "期限付きタスクなし"
+
+msgid "{}, {} sonra"
+msgstr "{}、あと {}"
+
+msgid "yağış"
+msgstr "降水"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "測定なし"
+
+msgid "doğuş"
+msgstr "日の出"
+
+msgid "batış"
+msgstr "日の入り"
+
+msgid "Süre doldu"
+msgstr "時間です"
+
+msgid "Not ekle"
+msgstr "メモを追加"
+
+msgid "kapalı"
+msgstr "オフ"
+
+msgid "{} çıkış"
+msgstr "{} 終了"
+
+msgid "Mesai bitti"
+msgstr "定時です"
+
+msgid "{}/{} dk"
+msgstr "{}/{} 分"
+
+msgid "Alışkanlık ekle"
+msgstr "習慣を追加"
+
+msgid "Yazı"
+msgstr "表"
+
+msgid "Tura"
+msgstr "裏"
+
+msgid "Evet"
+msgstr "はい"
+
+msgid "Hayır"
+msgstr "いいえ"
+
+msgid "Bir bardak ekle"
+msgstr "1 杯追加"
+
+msgid "Bakılıyor…"
+msgstr "確認中…"
+
+msgid "İndiriliyor…"
+msgstr "ダウンロード中…"
+
+msgid "{} hazır"
+msgstr "{} の準備ができました"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "最新バージョンを使用しています"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "公開バージョンを読み取れませんでした"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "まだバージョンは公開されていません"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub が {} を返しました"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "ダウンロードしたファイルが破損しているため、インストールされませんでした"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "新しいバージョンを配置できませんでした"
+
+msgid "İyi"
+msgstr "良好"
+
+msgid "Makul"
+msgstr "普通"
+
+msgid "Kötü"
+msgstr "不良"
+
+msgid "Çok kötü"
+msgstr "非常に不良"
+
+msgid "Tehlikeli"
+msgstr "危険"
+
+msgid "Güneşli"
+msgstr "晴れ"
+
+msgid "Parçalı bulutlu"
+msgstr "所により曇り"
+
+msgid "Az bulutlu"
+msgstr "おおむね晴れ"
+
+msgid "Bulutlu"
+msgstr "曇り"
+
+msgid "Sisli"
+msgstr "霧"
+
+msgid "Çisenti"
+msgstr "霧雨"
+
+msgid "Yağmurlu"
+msgstr "雨"
+
+msgid "Karlı"
+msgstr "雪"
+
+msgid "Sağanak yağışlı"
+msgstr "にわか雨"
+
+msgid "Fırtınalı"
+msgstr "嵐"
+
+msgid "Temel"
+msgstr "基本"
+
+msgid "Saatler"
+msgstr "時計"
+
+msgid "Hava durumu"
+msgstr "天気"
+
+msgid "Üretkenlik"
+msgstr "生産性"
+
+msgid "Sistem"
+msgstr "システム"
+
+msgid "Finans"
+msgstr "金融"
+
+msgid "Haber"
+msgstr "ニュース"
+
+msgid "Uygulama ve dosya"
+msgstr "アプリとファイル"
+
+msgid "Ses ve ekran"
+msgstr "サウンドと画面"
+
+msgid "Araçlar"
+msgstr "ツール"
+
+msgid "Açık pencereler"
+msgstr "開いているウィンドウ"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "開いているウィンドウのアイコン。"
+
+msgid "Uygulamalar"
+msgstr "アプリ"
+
+msgid "Dinamik ada"
+msgstr "ダイナミック アイランド"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "時計、音楽、タイマー。クリックしてパネルを開きます。"
+
+msgid "Uygulama aramasını açar."
+msgstr "アプリ検索を開きます。"
+
+msgid "Arama kutusu"
+msgstr "検索ボックス"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "アプリ、ファイル、設定を検索します。"
+
+msgid "Hızlı panel"
+msgstr "クイック パネル"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "ネットワーク、Bluetooth、音量、明るさ。ホイールで音量を変更します。"
+
+msgid "Tepsi"
+msgstr "トレイ"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "バックグラウンドで実行中のアプリ。"
+
+msgid "Düzenle"
+msgstr "編集"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "バー エディターを開きます。"
+
+msgid "Ayraç"
+msgstr "区切り線"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "2 つのウィジェットの間の細い線。"
+
+msgid "Ayraç 2"
+msgstr "区切り線 2"
+
+msgid "Ayraç 3"
+msgstr "区切り線 3"
+
+msgid "Boşluk"
+msgstr "スペース"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "2 つのウィジェットの間の空白。"
+
+msgid "Boşluk 2"
+msgstr "スペース 2"
+
+msgid "Saat ve tarih"
+msgstr "時計と日付"
+
+msgid "Saat ve tarih."
+msgstr "時刻と日付。"
+
+msgid "Saniyeli saat"
+msgstr "秒付き時計"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "秒も表示する時計。"
+
+msgid "Akrepli saat"
+msgstr "アナログ時計"
+
+msgid "Küçük akrepli saat."
+msgstr "小さなアナログ時計。"
+
+msgid "Yaprak saat"
+msgstr "パタパタ時計"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "昔の駅にあるような反転式の時計。"
+
+msgid "Yazıyla saat"
+msgstr "文字時計"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "時刻を文字で表示します。"
+
+msgid "İkili saat"
+msgstr "バイナリ時計"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "時と分を数字の代わりに光で表示します。"
+
+msgid "Dünya saati"
+msgstr "世界時計"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "別の都市の時刻です。スクロールで都市を切り替え、クリックで一覧を表示します。"
+
+msgid "Dünya ortak saati."
+msgstr "協定世界時です。"
+
+msgid "Takvim yaprağı"
+msgstr "日めくりカレンダー"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "今日の曜日と日付です。"
+
+msgid "Hafta numarası"
+msgstr "週番号"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "今年の何週目かを表示します。"
+
+msgid "Günün ilerleyişi"
+msgstr "1日の進捗"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "今日の経過割合です。"
+
+msgid "Yılın ilerleyişi"
+msgstr "1年の進捗"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "今年の経過割合です。"
+
+msgid "Yılbaşına kalan"
+msgstr "新年までのカウントダウン"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "新年までの残り日数です。"
+
+msgid "Ay evresi"
+msgstr "月の満ち欠け"
+
+msgid "Ayın bu geceki hali."
+msgstr "今夜の月の形です。"
+
+msgid "Kronometre"
+msgstr "ストップウォッチ"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "クリックで開き、中クリックで開始・停止します。"
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "クリックで時刻を設定し、中クリックでオン・オフを切り替えます。"
+
+msgid "Mesai bitimi"
+msgstr "退勤まで"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "終業までの残り時間です。クリックで時刻を設定します。"
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "現在の気温と1時間ごとの予報です。"
+
+msgid "Yarının havası"
+msgstr "明日の天気"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "明日の最高気温と最低気温です。"
+
+msgid "Saatlik hava"
+msgstr "1時間ごとの天気"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "次の4時間の天気です。"
+
+msgid "Yağış ihtimali"
+msgstr "降水確率"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "今後数時間の最大降水確率です。"
+
+msgid "Rüzgar"
+msgstr "風"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "風速と風向です。"
+
+msgid "Nem"
+msgstr "湿度"
+
+msgid "Havadaki nem oranı."
+msgstr "空気の湿度です。"
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "今日の最大UV指数です。"
+
+msgid "Gün doğumu ve batımı"
+msgstr "日の出と日の入り"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "次の日の出または日の入りです。"
+
+msgid "Hava kalitesi"
+msgstr "空気質"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "欧州大気質指数です。値が小さいほど良好です。"
+
+msgid "Ajanda"
+msgstr "アジェンダ"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "カレンダーとTo-Doをまとめて表示：次のタスクと今日の予定表。"
+
+msgid "Sıradaki iş"
+msgstr "次のタスク"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "To-Doリストの最初の項目です。"
+
+msgid "İşlerin ilerleyişi"
+msgstr "タスクの進捗"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "完了したTo-Doの割合です。"
+
+msgid "Bugünün işleri"
+msgstr "今日のタスク"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "今日のタスク件数です。"
+
+msgid "Yaklaşan gün"
+msgstr "もうすぐの予定"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "日付付きタスクで最も近いものと残り日数です。"
+
+msgid "Zamanlayıcı"
+msgstr "タイマー"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "クリックで時間を設定し、中クリックで開始・一時停止します。"
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "作業と休憩のタイマーです。クリックで設定し、中クリックで開始します。"
+
+msgid "Alışkanlıklar"
+msgstr "習慣"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "今日達成した習慣です。"
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "休憩なしの連続作業時間です。時間になると通知します。クリックで設定します。"
+
+msgid "Ekran süresi"
+msgstr "スクリーンタイム"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "今日PCの前で過ごした時間です。"
+
+msgid "Son kopyalanan"
+msgstr "最近のコピー"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "クリップボードのテキストです。メモリ上のみに保持し、クリックで履歴を開きます。"
+
+msgid "Not"
+msgstr "メモ"
+
+msgid "Su"
+msgstr "水分補給"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "飲んだコップの杯数です。中クリックで追加し、クリックで目標を設定します。"
+
+msgid "Sayaç"
+msgstr "カウンター"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "スクロールまたは中クリックで数え、クリックで設定します。"
+
+msgid "Selamlama"
+msgstr "あいさつ"
+
+msgid "Saate göre kısa bir selam."
+msgstr "時間帯に合わせた短いあいさつです。"
+
+msgid "Bellek kullanımı."
+msgstr "メモリ使用率です。"
+
+msgid "İşlemci kullanımı."
+msgstr "CPU使用率です。"
+
+msgid "Ekran kartı kullanımı."
+msgstr "GPU使用率です。"
+
+msgid "İşlemci grafiği"
+msgstr "CPUグラフ"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "最近のCPU使用率の推移です。"
+
+msgid "Sistem çubukları"
+msgstr "システムバー"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "CPU、メモリ、GPU、ディスクをまとめて表示します。"
+
+msgid "En çok bellek"
+msgstr "メモリ使用量トップ"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "最もメモリを使用しているアプリです。"
+
+msgid "İşlem sayısı"
+msgstr "プロセス数"
+
+msgid "Çalışan işlem sayısı."
+msgstr "実行中のプロセス数です。"
+
+msgid "Windows diskinde boş yer."
+msgstr "Windowsドライブの空き容量です。"
+
+msgid "Diskler"
+msgstr "ディスク"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "全ディスクの合計空き容量です。"
+
+msgid "Ağ hızı"
+msgstr "ネットワーク速度"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "現在のダウンロード・アップロード速度です。"
+
+msgid "Bağlantı"
+msgstr "接続"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "接続中のネットワーク名です。"
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "インターネットへの往復時間です。"
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "このPCのネットワークアドレスです。クリックで詳細を開きます。"
+
+msgid "Kulaklık şarjı"
+msgstr "ヘッドホンのバッテリー"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "ワイヤレスまたはBluetoothヘッドホンのバッテリー残量です。"
+
+msgid "Pil yüzdesi."
+msgstr "バッテリー残量です。"
+
+msgid "Açık kalma süresi"
+msgstr "稼働時間"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "PCを起動してからの経過時間です。"
+
+msgid "Piyasalar"
+msgstr "マーケット"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "為替、金、暗号資産、株式をまとめて表示します。"
+
+msgid "Dolar kaç lira."
+msgstr "米ドル対トルコリラです。"
+
+msgid "Euro kaç lira."
+msgstr "ユーロ対トルコリラです。"
+
+msgid "Sterlin kaç lira."
+msgstr "英ポンド対トルコリラです。"
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "オンス価格から換算したグラムあたりの金価格です。"
+
+msgid "Bitcoin kaç dolar."
+msgstr "ビットコイン対米ドルです。"
+
+msgid "Ethereum kaç dolar."
+msgstr "イーサリアム対米ドルです。"
+
+msgid "Borsa İstanbul endeksi."
+msgstr "イスタンブール証券取引所指数です。"
+
+msgid "Hisse"
+msgstr "株式"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "単一の銘柄です。スクロールで切り替えます。"
+
+msgid "Döviz çevirici"
+msgstr "通貨換算"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "金額を入力すると他の通貨に換算して表示します。"
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "最新ニュースです。スクロールで切り替え、クリックで一覧を開きます。"
+
+msgid "Dünya haberleri"
+msgstr "国際ニュース"
+
+msgid "Dünyadan son haberler."
+msgstr "世界の最新ニュースです。"
+
+msgid "Ekonomi haberleri"
+msgstr "経済ニュース"
+
+msgid "Ekonomiden son haberler."
+msgstr "経済の最新ニュースです。"
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "科学・テクノロジーの最新ニュースです。"
+
+msgid "Spor haberleri"
+msgstr "スポーツニュース"
+
+msgid "Spordan son haberler."
+msgstr "スポーツの最新ニュースです。"
+
+msgid "Sağlık haberleri"
+msgstr "健康ニュース"
+
+msgid "Sağlıktan son haberler."
+msgstr "健康に関する最新ニュースです。"
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "文化・芸術の最新ニュースです。"
+
+msgid "Sık açtıkların"
+msgstr "よく使うアプリ"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "よく開くアプリです。"
+
+msgid "Son dosya"
+msgstr "最近のファイル"
+
+msgid "En son açtığın dosya."
+msgstr "最後に開いたファイルです。"
+
+msgid "Son indirilen"
+msgstr "最近のダウンロード"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "最後にダウンロードしたファイルです。クリックで一覧を開きます。"
+
+msgid "Pencere sayısı"
+msgstr "ウィンドウ数"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "開いているウィンドウの数です。クリックでウィンドウ切り替えを開きます。"
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "エクスプローラーを開きます。"
+
+msgid "İndirilenler"
+msgstr "ダウンロード"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "ダウンロードフォルダーを開きます。"
+
+msgid "Belgeler"
+msgstr "ドキュメント"
+
+msgid "Belgeler klasörünü açar."
+msgstr "ドキュメントフォルダーを開きます。"
+
+msgid "Resimler"
+msgstr "ピクチャ"
+
+msgid "Resimler klasörünü açar."
+msgstr "ピクチャフォルダーを開きます。"
+
+msgid "Ekran görüntüleri"
+msgstr "スクリーンショット"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "スクリーンショットフォルダーを開きます。"
+
+msgid "Çöp kutusu"
+msgstr "ごみ箱"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "中のファイル数です。クリックで開きます（空にはしません）。"
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "すべてのウィンドウを最小化します。もう一度クリックすると元に戻ります。"
+
+msgid "Görev görünümü"
+msgstr "タスクビュー"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Windowsのタスクビューを開きます。"
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "タスクマネージャーを開きます。"
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "スクロールで音量調整、クリックでミュートします。"
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "クリックでマイクのミュートを切り替えます。"
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "スクロールで画面の明るさを調整します。"
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Windowsのダークモードとライトモードを切り替えます。"
+
+msgid "Çalan parça"
+msgstr "再生中"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "再生中の曲のジャケットとタイトルです。クリックで一時停止します。"
+
+msgid "Müzik düğmeleri"
+msgstr "音楽コントロール"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "前へ、一時停止、次へ。"
+
+msgid "Windows ayarlarını açar."
+msgstr "Windowsの設定を開きます。"
+
+msgid "Bilgisayarı kilitler."
+msgstr "PCをロックします。"
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "選択した範囲をキャプチャします。"
+
+msgid "Hesap makinesi"
+msgstr "電卓"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "バーの上に開くクイック電卓です。"
+
+msgid "Pano geçmişi"
+msgstr "クリップボード履歴"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "コピーした項目の一覧を開きます。"
+
+msgid "Şifre üret"
+msgstr "パスワード生成"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "16文字のランダムなパスワードをクリップボードにコピーします。"
+
+msgid "Zar"
+msgstr "サイコロ"
+
+msgid "Tıklayınca zar atar."
+msgstr "クリックでサイコロを振ります。"
+
+msgid "Tıklayınca para atar."
+msgstr "クリックでコイントスします。"
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "迷ったときにクリック：はい？いいえ？"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "仕事、ゲーム、学校ごとに別のバーを使えます。スクロールで切り替え、クリックで一覧を開きます。"
+
+msgid "Dosya rafı"
+msgstr "ファイルシェルフ"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "ファイルをバーにドロップして一時保管できます。必要な場所にドラッグして使います。"
+
+msgid "Hazır metinler"
+msgstr "スニペット"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "よく入力する定型文です。クリックで入力中の場所に貼り付けます。"
+
+msgid "Renk seçici"
+msgstr "カラーピッカー"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "画面上の任意の色コードをコピーします。"
+
+msgid "Ekrandan yazı kopyala"
+msgstr "画面からテキストをコピー"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "選択範囲の文字を読み取ってコピーします。画像はPCの外に送信されません。"
+
+msgid "Dünya saatleri"
+msgstr "世界時計"
+
+msgid "Takvim"
+msgstr "カレンダー"
+
+msgid "Güneş"
+msgstr "太陽"
+
+msgid "Beş günlük hava"
+msgstr "5日間の天気予報"
+
+msgid "Yapılacaklar"
+msgstr "To-Do"
+
+msgid "Bellek kullananlar"
+msgstr "メモリ使用アプリ"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "ヘッドホンとデバイス"
+
+msgid "Grafik"
+msgstr "グラフ"
+
+msgid "Haberler"
+msgstr "ニュース"
+
+msgid "Müzik"
+msgstr "音楽"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "ネットワークを読み取れませんでした。Windowsで位置情報の許可が必要かもしれません。"
+
+msgid "Ağlar aranamadı."
+msgstr "ネットワークを検索できませんでした。"
+
+msgid "Parola yanlış."
+msgstr "パスワードが正しくありません。"
+
+msgid "Bağlanılamadı."
+msgstr "接続できませんでした。"
+
+msgid "Ağlar aranıyor…"
+msgstr "ネットワークを検索しています…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "{} に接続しています…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "ここにウィジェットをドラッグしてください。"
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "空のボードです。右クリックして編集します。"
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "都市名を入力してEnterキーを押す"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "天気情報は open-meteo.com から取得されます。入力した都市名のみが送信されます。"
+
+msgid "Yeniden dene"
+msgstr "再試行"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "新しいタスクを入力してEnterキーを押す"
+
+msgid "{} için görev"
+msgstr "{} のタスク"
+
+msgid "Liste boş."
+msgstr "リストは空です。"
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "思いついたことを書くと自動保存されます。"
+
+msgid "Bir bardak daha"
+msgstr "もう1杯"
+
+msgid "Tutar"
+msgstr "金額"
+
+msgid "Çalan bir şey yok"
+msgstr "何も再生されていません"
+
+msgid "Burası boş"
+msgstr "ここには何もありません"
+
+msgid "Sonuç yok"
+msgstr "結果なし"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "コピーしたテキスト、画像、ファイルがここに保管されます。メモリ上のみに保持され、ピン留めした項目は再起動後も残ります。"
+
+msgid "Kopyaladıklarında ara"
+msgstr "コピーした項目を検索"
+
+msgid "Tut ve sürükle"
+msgstr "つかんでドラッグ"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "クリックして色をコピーします。Escでキャンセルします。"
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "テキスト上をドラッグして選択します。Escでキャンセルします。"
+
+msgid "Klasör adı"
+msgstr "フォルダー名"
+
+msgid "Paneli düzenle"
+msgstr "パネルを編集"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "カードをドラッグして並べ替え、下から新しいカードを選びます。"
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "パネルは空です。鉛筆アイコンでカードを追加できます。"
+
+msgid "Göstermek istediklerini seç"
+msgstr "表示する項目を選択"
+
+msgid "Pil %{}"
+msgstr "バッテリー {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "バッテリー {}%、充電中"
+
+msgid "Ağ parolası"
+msgstr "ネットワークパスワード"
+
+msgid "Bağlan"
+msgstr "接続"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "現在音声を再生しているアプリはありません。"
+
+msgid "Uygulama sesleri"
+msgstr "アプリの音量"
+
+msgid "En çok kullandıkların"
+msgstr "よく使うもの"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "「{}」に入れる項目をクリックしてください"
+
+msgid "Klasörden çıkar"
+msgstr "フォルダーから削除"
+
+msgid "Klasöre ekle"
+msgstr "フォルダーに追加"
+
+msgid "Uygula"
+msgstr "適用"
+
+msgid "Klasörünü göster"
+msgstr "フォルダーを開く"
+
+msgid "Uygulama ara"
+msgstr "アプリを検索"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "アプリ、ファイル、設定を検索、または計算"
+
+msgid "Widget'lar"
+msgstr "ウィジェット"
+
+msgid "Görünüm"
+msgstr "外観"
+
+msgid "Widget ara"
+msgstr "ウィジェットを検索"
+
+msgid "Bu adda bir widget yok"
+msgstr "この名前のウィジェットはありません"
+
+msgid "Vurgu rengi"
+msgstr "アクセントカラー"
+
+msgid "Köşeler"
+msgstr "角の丸み"
+
+msgid "Bar düzeni"
+msgstr "バースタイル"
+
+msgid "Doluluk"
+msgstr "不透明度"
+
+msgid "Kalınlık"
+msgstr "太さ"
+
+msgid "{} piksel"
+msgstr "{} ピクセル"
+
+msgid "Dil"
+msgstr "言語"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "更新プログラムはMicrosoft Storeから配信されます。"
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "新しいバージョンはクリックしたときだけ確認されます。情報は送信されません。"
+
+msgid "Güncelle"
+msgstr "更新"
+
+msgid "Denetle"
+msgstr "確認"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "バーへドラッグまたはクリックで追加します。バーから外へドラッグすると削除できます。"
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "クラシックスタイルのウィジェットは別に保存されます。戻すと元の配置がそのまま復元されます。"
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "選択はすぐに適用されます。"
+
+msgid "Ayar dosyasını aç"
+msgstr "設定ファイルを開く"
+
+msgid "Ara"
+msgstr "検索"
+
+msgid "Pil yok"
+msgstr "バッテリーなし"
+
+msgid "Müzik yok"
+msgstr "音楽なし"
+
+msgid "Açık pencere yok"
+msgstr "開いているウィンドウはありません"
+
+msgid "Önceki"
+msgstr "前へ"
+
+msgid "Sonraki"
+msgstr "次へ"
+
+msgid "Oynat"
+msgstr "再生"
+
+msgid "Sil"
+msgstr "削除"
+
+msgid "Hepsini sil"
+msgstr "すべて削除"
+
+msgid "Geri"
+msgstr "戻る"
+
+msgid "Geri al"
+msgstr "元に戻す"
+
+msgid "İleri al"
+msgstr "やり直し"
+
+msgid "Uyut"
+msgstr "スリープ"
+
+msgid "Yeniden başlat"
+msgstr "再起動"
+
+msgid "Bilgisayarı kapat"
+msgstr "シャットダウン"
+
+msgid "Resim"
+msgstr "画像"
+
+msgid "UV endeksi"
+msgstr "UV指数"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "週"
+
+msgid "nem"
+msgstr "湿度"
+
+msgid "bardak"
+msgstr "杯"
+
+msgid "kurulu"
+msgstr "設定済み"
+
+msgid "km/sa {}"
+msgstr "{} km/h"
+
+msgid "zamanlayıcı"
+msgstr "タイマー"
+
+msgid "Alarm"
+msgstr "アラーム"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "インストール完了、再起動しています"
+
+msgid "Ekran görüntüsü"
+msgstr "スクリーンショット"
+
+msgid "Dikkat istiyor"
+msgstr "確認が必要"
+
+msgid "Etkin"
+msgstr "アクティブ"
+
+msgid "Simge durumunda"
+msgstr "最小化"
+
+msgid "Açık değil"
+msgstr "未起動"
+
+msgid "{} ile aç"
+msgstr "{} で開く"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "このアプリではファイルを開けませんでした"
+
+msgid "Hizalama"
+msgstr "配置"
+
+msgid "Solda"
+msgstr "左"
+
+msgid "Ortada"
+msgstr "中央"
+
+msgid "Sağda"
+msgstr "右"
+
+msgid "Üstte"
+msgstr "上"
+
+msgid "Altta"
+msgstr "下"
+
+msgid "Sabitle"
+msgstr "ピン留め"
+
+msgid "Sabitlenemedi"
+msgstr "ピン留めできませんでした"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "ピン留め用の空き容量がありません"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "ピン留め以外をすべて削除"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "パスワードのように見えるテキストはディスクに保存されません"
+
+msgid "Açılamadı"
+msgstr "開けませんでした"
+
+msgid "Solis'e hoş geldin"
+msgstr "Solisへようこそ"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Windowsのどの機能をSolisに任せますか？"
+
+msgid "Önce dene"
+msgstr "まず試してみる"
+
+msgid "Başla"
+msgstr "開始"
+
+msgid "Dosya Gezgini"
+msgstr "エクスプローラー"
+
+msgid "Renk"
+msgstr "色"
+
+msgid "Kendi rengi"
+msgstr "固有の色"
+
+msgid "Bedava oyun"
+msgstr "無料ゲーム"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Epic Gamesで現在無料配布中のゲームと残り時間です。"
+
+msgid "Steam indirimleri"
+msgstr "Steamセール"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Steamの注目セールです。スクロールで切り替え、クリックで一覧を開きます。"
+
+msgid "Uygulama süreleri"
+msgstr "アプリ利用時間"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "各アプリの利用時間です。PCの外に送信されません。"
+
+msgid "Bedava oyunlar"
+msgstr "無料ゲーム一覧"
+
+msgid "Yılbaşı efekti"
+msgstr "ニューイヤーエフェクト"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "ストアに接続できません"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "ストアに接続できませんでした。まもなく再試行します。"
+
+msgid "Şu an bedava oyun yok"
+msgstr "現在無料ゲームはありません"
+
+msgid "Şu an indirim yok"
+msgstr "現在セールはありません"
+
+msgid "Saymaya başladı"
+msgstr "計測を開始しました"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "計測を開始しました。アプリを1分間使用するとここに表示されます。"
+
+msgid "Bedava"
+msgstr "無料"
+
+msgid "Sırada"
+msgstr "次回の予定"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% オフ（元値 {}）"
+
+msgid "Son 7 gün"
+msgstr "過去7日間"
+
+msgid "{} kaldı"
+msgstr "残り {}"
+
+msgid "{} sonra"
+msgstr "{} 後"
+
+msgid "Diğer uygulamalar"
+msgstr "その他のアプリ"
+
+msgid "Saniyeyi göster"
+msgstr "秒を表示"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "このアプリは音声を再生していません"
+
+msgid "Yeni not"
+msgstr "新しいメモ"
+
+msgid "{} harf"
+msgstr "{} 文字"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "この日に予定はありません。下に入力：明日 15:00 歯医者"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "新しいタスク：明日 15:00 歯医者"
+
+msgid "Henüz not yok"
+msgstr "メモはまだありません"
+
+msgid "Bulunamadı"
+msgstr "見つかりません"
+
+msgid "Not rengi {}"
+msgstr "メモの色 {}"
+
+msgid "Üstte tut"
+msgstr "常に手前に表示"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "ノートブックです。クリックして色付きのメモを開きます。"
+
+msgid "Notlar"
+msgstr "メモ一覧"
+
+msgid "Tuşlar"
+msgstr "キー"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "鉛筆アイコンを押してキーを選択します。"
+
+msgid "Hızlı ayarlar"
+msgstr "クイック設定"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "勉強、ゲーム、仕事ごとにアプリの配置を設定できます。ワンクリックで開いて並べます。"
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "勉強、ゲーム、仕事：ワンクリックでアプリを開いて定位置に配置します。"
+
+msgid "Yeni düzen"
+msgstr "新しいレイアウト"
+
+msgid "Diğerlerini küçült"
+msgstr "他のウィンドウを最小化"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "または現在のウィンドウを名前を付けて保存"
+
+msgid "Bölünüş {}"
+msgstr "分割 {}"
+
+msgid "Uygulama seç"
+msgstr "アプリを選択"
+
+msgid "Düzenin adı"
+msgstr "レイアウト名"
+
+msgid "Ders"
+msgstr "勉強"
+
+msgid "Oyun"
+msgstr "ゲーム"
+
+msgid "İş"
+msgstr "仕事"
+
+msgid "Kaydet"
+msgstr "保存"
+
+msgid "Aranıyor"
+msgstr "検索中"
+
+msgid "GIF indirilemedi"
+msgstr "GIFをダウンロードできませんでした"
+
+msgid "Emoji grubu {}"
+msgstr "絵文字グループ {}"
+
+msgid "Ten rengi"
+msgstr "肌の色"
+
+msgid "Emoji"
+msgstr "絵文字"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "顔文字"
+
+msgid "Semboller"
+msgstr "記号"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "絵文字を検索、右クリックで保存"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Windowsの通知を読み取る権限がオフです"
+
+msgid "{} bildirim"
+msgstr "{} 件の通知"
+
+msgid "Gönderildi"
+msgstr "送信済み"
+
+msgid "Gönderiliyor"
+msgstr "送信中"
+
+msgid "Sunucu bulunamadı"
+msgstr "サーバーが見つかりません"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "メールアドレスまたはアプリパスワードが認証されませんでした"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "サーバーが接続を切断しました"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "宛先のメールアドレスが正しくないようです"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "アプリパスワードを再入力してください"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "メールアドレスとアプリパスワードを入力してください"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "OutlookとHotmailはアプリパスワードを廃止したため、これらのアカウントは接続できません"
+
+msgid "Bağlanıyor"
+msgstr "接続中"
+
+msgid "Bu postada yazı yok"
+msgstr "このメールには本文がありません"
+
+msgid "Konu yok"
+msgstr "件名なし"
+
+msgid "{} yeni posta"
+msgstr "{} 件の新着メール"
+
+msgid "Ekler: {}"
+msgstr "添付ファイル: {}"
+
+msgid "Gönder"
+msgstr "送信"
+
+msgid "Postanı bağla"
+msgstr "メールを接続"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "PCからメールサーバーへ直接接続します。パスワードはWindowsの資格情報マネージャーに保存され、他の誰にも見られません。"
+
+msgid "Posta adresin"
+msgstr "メールアドレス"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "アプリパスワード（通常のパスワードではありません）"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "取得方法を確認する"
+
+msgid "Sunucular"
+msgstr "サーバー"
+
+msgid "Yeni posta"
+msgstr "新規メール"
+
+msgid "Tarayıcıda aç"
+msgstr "ブラウザーで開く"
+
+msgid "Hesaptan çık"
+msgstr "サインアウト"
+
+msgid "Gelen kutusu boş"
+msgstr "受信トレイは空です"
+
+msgid "Okumak için bir posta seç"
+msgstr "読むメールを選択してください"
+
+msgid "Kime: {}"
+msgstr "宛先: {}"
+
+msgid "Kime"
+msgstr "宛先"
+
+msgid "Konu"
+msgstr "件名"
+
+msgid "Cevapla"
+msgstr "返信"
+
+msgid "Yazını buraya yaz"
+msgstr "ここにメッセージを入力"
+
+msgid "Her şeye baktın"
+msgstr "すべて確認済みです"
+
+msgid "Bildirim ayarları"
+msgstr "通知設定"
+
+msgid "Rahatsız etme"
+msgstr "おやすみモード"
+
+msgid "Hepsini temizle"
+msgstr "すべてクリア"
+
+msgid "Bildirim yok"
+msgstr "通知はありません"
+
+msgid "İzin sayfasını aç"
+msgstr "権限ページを開く"
+
+msgid "Bildirimi kaldır"
+msgstr "通知を閉じる"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "PCとメールの通知を1か所にまとめます。"
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "受信トレイ：閲覧、返信、新規メール作成。"
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "絵文字、GIF、記号のウィンドウを開きます。"
+
+msgid "Posta"
+msgstr "メール"
+
+msgid "Bilgisayar"
+msgstr "PC"
+
+msgid "Bu deftere ad ver"
+msgstr "このノートの名前を入力"
+
+msgid "Defter {}, {} not"
+msgstr "ノート {}、{} 件のメモ"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "項目を追加してEnterキーを押す"
+
+msgid "Liste"
+msgstr "チェックリスト"
+
+msgid "Hatırlat"
+msgstr "リマインダー"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "いつ？ 例：明日 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "現在GIFにアクセスできません"
+
+msgid "Güneş arkadaş"
+msgstr "サニーフレンド"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solisの太陽がバーに住みつきます。跳ねたり、ウインクしたり、音楽で踊ったり、夜は眠ったりします。クリックすると大喜びします。"
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "音量キーでSolis表示を使用"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Windowsの音量ボックスを出さず、アイランドにレベルを表示します"
+
+msgid "Sabitlenenler"
+msgstr "ピン留め済み"
+
+msgid "Tümü"
+msgstr "すべて"
+
+msgid "Başlat'a sabitle"
+msgstr "スタートにピン留め"
+
+msgid "Başlat'tan kaldır"
+msgstr "スタートからピン留めを外す"
+
+msgid "5 dk sonra"
+msgstr "5分後"
+
+msgid "Petrol"
+msgstr "ペトロール"
+
+msgid "Zeytin"
+msgstr "オリーブ"
+
+msgid "Kehribar"
+msgstr "アンバー"
+
+msgid "Çelik"
+msgstr "スチール"
+
+msgid "Kum"
+msgstr "サンド"
+
+msgid "Gökyüzü"
+msgstr "スカイ"
+
+msgid "Limon"
+msgstr "レモン"
+
+msgid "Kutup ışığı"
+msgstr "オーロラ"
+
+msgid "Lagün"
+msgstr "ラグーン"
+
+msgid "Neon"
+msgstr "ネオン"
+
+msgid "Böğürtlen"
+msgstr "ベリー"
+
+msgid "Pamuk şeker"
+msgstr "コットンキャンディ"
+
+msgid "Limonata"
+msgstr "レモネード"
+
+msgid "Damla"
+msgstr "しずく"
+
+msgid "Buğu"
+msgstr "ミスト"
+
+msgid "Billur"
+msgstr "クォーツ"
+
+msgid "Sis"
+msgstr "フォグ"
+
+msgid "Göl"
+msgstr "レイク"
+
+msgid "Hava"
+msgstr "エアー"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "バーに沿ってカラフルなライトを飾ります"
+
+msgid "Yan uygulamalar"
+msgstr "サイドアプリ"
+
+msgid "Yan uygulamalar 2"
+msgstr "サイドアプリ 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "サイドアプリ 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "ここにドラッグしたアプリです。"
+
+msgid "Kaldır"
+msgstr "アンインストール"
+
+msgid "{} kaldırılsın mı?"
+msgstr "{} をアンインストールしますか？"
+
+msgid "Evet, kaldır"
+msgstr "はい、アンインストール"
+
+msgid "Başa taşı"
+msgstr "先頭に移動"
+
+msgid "Uygulama ayarları"
+msgstr "アプリ設定"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windowsはこのアプリをアンインストールしませんでした"
+
+msgid "Enerji tasarrufu"
+msgstr "省エネモード"
+
+msgid "Yapay zekâ limitleri"
+msgstr "AI利用制限"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Claude Code、Codex、Antigravityの利用制限の使用状況です。スクロールでプログラムを切り替え、クリックで一覧を表示します。"
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "このPCに Claude Code、Codex、または Antigravity (agy) が見つかりませんでした。"
+
+msgid "Soruluyor…"
+msgstr "確認中…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "{} 後にリセット"
+
+msgid "{} saatlik limit"
+msgstr "{}時間制限"
+
+msgid "{} günlük limit"
+msgstr "{}日間制限"
+
+msgid "Haftalık limit"
+msgstr "週間制限"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "未サインインです。クリックしてサインインしてください"
+
+msgid "Şu an cevap vermiyor"
+msgstr "現在応答がありません"
+
+msgid "Hafif mod"
+msgstr "控えめモード"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "装飾が動かなくなります。省エネモード中も同様です"
+
+msgid "Uygulamayı kapat"
+msgstr "アプリを終了"
+
+msgid "Bar"
+msgstr "バー"
+
+msgid "Kısayollar"
+msgstr "ショートカット"
+
+msgid "Genel"
+msgstr "全般"
+
+msgid "Tuş ata"
+msgstr "キーを設定"
+
+msgid "Tuşlara bas"
+msgstr "キーを押してください"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "右のボタンをクリックしてから、使いたいキーを同時に押してください。"
+
+msgid "Düzenlemeyi bitir"
+msgstr "編集を完了"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "マイクをミュートまたはミュート解除"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "音楽を再生または一時停止"
+
+msgid "Sonraki parça"
+msgstr "次のトラック"
+
+msgid "Önceki parça"
+msgstr "前のトラック"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Ctrl、Alt、または Win キーも同時に押してください"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "このキーはすべてのアプリで必要です"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "このキーは {} を入力します。別のキーを選んでください"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "このキーは Windows または他のアプリが使用しています"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "お試し中は、Windows のタスクバーとキーはそのまま残ります。すべて後で設定から変更できます。"
+
+msgid "Oku"
+msgstr "読む"
+
+msgid "Barın yanında"
+msgstr "バーの横"
+
+msgid "Sol üst köşede"
+msgstr "左上隅"
+
+msgid "Üst ortada"
+msgstr "上部中央"
+
+msgid "Sağ üst köşede"
+msgstr "右上隅"
+
+msgid "Sol alt köşede"
+msgstr "左下隅"
+
+msgid "Alt ortada"
+msgstr "下部中央"
+
+msgid "Sağ alt köşede"
+msgstr "右下隅"
+
+msgid "Bildirimlerin yeri"
+msgstr "通知の表示位置"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "スクリーンショットもここに表示されます。Windows 独自のボックスの位置は Windows が決めます。"
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "撮影したスクリーンショットを表示"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "受信した通知を表示"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "下で選んだ場所に数秒間表示されます"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "アイコンに通知件数を表示"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "アプリを開くと消えます"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc でキャンセル、Backspace でクリア"
+
+msgid "Kendi kısayolların"
+msgstr "カスタムショートカット"
+
+msgid "°C, km/sa"
+msgstr "°C、km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F、mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "天気の単位"
+
+msgid "Bu ekranda gizle"
+msgstr "このディスプレイで非表示"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "このディスプレイで非表示の項目"
+
+msgid "Klavye dili"
+msgstr "キーボード言語"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "言語とキーボードの設定を開く"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "入力に使用する言語です。クリックまたはスクロールで別のキーボードに切り替えます。"
+
+msgid "Windows'un rengi"
+msgstr "Windows の色"
+
+msgid "GIF ara"
+msgstr "GIFを検索"
+
+msgid "İfade ara"
+msgstr "顔文字を検索"
+
+msgid "Sembol ara"
+msgstr "記号を検索"
+
+msgid "Kendi renk geçişin"
+msgstr "自分のグラデーション"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "空いた場所をクリックで点を追加、下へドラッグで削除します。"
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "点を置いてバーの色を自分で作る"
+
+msgid "Renk noktası {}"
+msgstr "色の点 {}"
+
+msgid "Renk tonu"
+msgstr "色相"
+
+msgid "Noktayı sil"
+msgstr "点を削除"
+
+msgid "Ters çevir"
+msgstr "反転"
+
+msgid "Rastgele"
+msgstr "ランダム"
+
+msgid "Sadece logolar"
+msgstr "アイコンのみ"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "バーにはアプリだけが表示されます。ウィジェットは保存され、別のスタイルで戻ります。"
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

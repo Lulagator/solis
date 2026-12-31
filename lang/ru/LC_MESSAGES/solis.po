@@ -122,8 +122,8 @@ msgstr "Освещено"
 msgid "{} gün kaldı"
 msgstr "Осталось {} дн."
 
-msgid "Hissedilen {}°"
-msgstr "Ощущается {}°"
+msgid "Hissedilen {}"
+msgstr "Ощущается {}"
 
 msgid "Nem %{}"
 msgstr "Влажность {}%"
@@ -881,9 +881,6 @@ msgstr "Сохранить или удалить раскладки"
 msgid "Barı düzenle"
 msgstr "Изменить панель"
 
-msgid "Görünüm ve davranış"
-msgstr "Вид и поведение"
-
 msgid "Görev Yöneticisi"
 msgstr "Диспетчер задач"
 
@@ -1378,9 +1375,6 @@ msgstr "Solis открывает Win+V"
 
 msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
 msgstr "Копии хранятся в памяти, закреплённые остаются"
-
-msgid "Ekran görüntüsü dinamik adada belirsin"
-msgstr "Показывать снимки экрана в динамическом острове"
 
 msgid "Oradan istediğin yere sürüklenir"
 msgstr "Оттуда их можно перетащить куда угодно"
@@ -2489,9 +2483,6 @@ msgstr "Самые частые"
 msgid "“{}” içine koymak istediklerine tıkla"
 msgstr "Нажмите на то, что положить в «{}»"
 
-msgid "Bütün uygulamalar"
-msgstr "Все приложения"
-
 msgid "Klasörden çıkar"
 msgstr "Убрать из папки"
 
@@ -2515,9 +2506,6 @@ msgstr "Виджеты"
 
 msgid "Görünüm"
 msgstr "Вид"
-
-msgid "Davranış"
-msgstr "Поведение"
 
 msgid "Widget ara"
 msgstr "Поиск виджетов"
@@ -2711,9 +2699,6 @@ msgstr "Добро пожаловать в Solis"
 msgid "Windows'un hangi işlerini Solis yapsın?"
 msgstr "Что Solis должен взять на себя вместо Windows?"
 
-msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
-msgstr "На время пробы панель задач и клавиши Windows остаются прежними. Всё можно изменить позже: Изменить > Поведение."
-
 msgid "Önce dene"
 msgstr "Сначала попробовать"
 
@@ -2900,9 +2885,6 @@ msgstr "Символы"
 msgid "Emoji ara, sağ tıkla biriktir"
 msgstr "Поиск эмодзи, правый щелчок копит"
 
-msgid "KLIPY'de ara"
-msgstr "Поиск в KLIPY"
-
 msgid "Windows bildirimlerini okuma izni kapalı"
 msgstr "Доступ к уведомлениям Windows выключен"
 
@@ -3059,9 +3041,6 @@ msgstr "Когда? Например, завтра 9:00"
 msgid "GIF'lere şu an ulaşılamıyor"
 msgstr "GIF сейчас недоступны"
 
-msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
-msgstr "Сейчас слишком много запросов, попробуй чуть позже"
-
 msgid "Güneş arkadaş"
 msgstr "Друг-солнышко"
 
@@ -3073,12 +3052,6 @@ msgstr "Индикатор Solis для клавиш громкости"
 
 msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
 msgstr "Без окна громкости Windows, уровень виден в островке"
-
-msgid "Bildirimler adada belirsin"
-msgstr "Показывать уведомления в островке"
-
-msgid "Gelen bildirim adada birkaç saniye görünür"
-msgstr "Новое уведомление на несколько секунд появляется в островке"
 
 msgid "Sabitlenenler"
 msgstr "Закреплённые"
@@ -3151,9 +3124,6 @@ msgstr "Озеро"
 
 msgid "Hava"
 msgstr "Воздух"
-
-msgid "Bar stili"
-msgstr "Стиль панели"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "Развешивает на панели цветные огоньки"
@@ -3230,6 +3200,177 @@ msgstr "Украшения не двигаются, как и при эконо�
 msgid "Uygulamayı kapat"
 msgstr "Закрыть приложение"
 
+msgid "Bar"
+msgstr "Панель"
+
+msgid "Kısayollar"
+msgstr "Сочетания клавиш"
+
+msgid "Genel"
+msgstr "Общие"
+
+msgid "Tuş ata"
+msgstr "Задать клавиши"
+
+msgid "Tuşlara bas"
+msgstr "Нажмите клавиши"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Нажмите кнопку справа, затем вместе нажмите нужные клавиши."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Закончить настройку"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Выключить или включить микрофон"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Включить музыку или поставить на паузу"
+
+msgid "Sonraki parça"
+msgstr "Следующий трек"
+
+msgid "Önceki parça"
+msgstr "Предыдущий трек"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Удерживайте вместе с ней Ctrl, Alt или Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Эти клавиши нужны в каждой программе"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Эти клавиши вводят {}, выберите другую"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Эти клавиши использует Windows или другая программа"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Пока вы пробуете, панель задач и клавиши Windows остаются как есть. Всё это можно изменить позже в параметрах."
+
+msgid "Oku"
+msgstr "Открыть"
+
+msgid "Barın yanında"
+msgstr "Рядом с панелью"
+
+msgid "Sol üst köşede"
+msgstr "Левый верхний угол"
+
+msgid "Üst ortada"
+msgstr "Сверху по центру"
+
+msgid "Sağ üst köşede"
+msgstr "Правый верхний угол"
+
+msgid "Sol alt köşede"
+msgstr "Левый нижний угол"
+
+msgid "Alt ortada"
+msgstr "Снизу по центру"
+
+msgid "Sağ alt köşede"
+msgstr "Правый нижний угол"
+
+msgid "Bildirimlerin yeri"
+msgstr "Где появляются уведомления"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Снимки экрана тоже появляются здесь. Место своего окна выбирает сама Windows."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Показывать сделанные снимки экрана"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Показывать входящие уведомления"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Несколько секунд в месте, выбранном ниже"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Число уведомлений на значках"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Исчезает, когда вы открываете приложение"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc — отмена, Backspace — удалить"
+
+msgid "Kendi kısayolların"
+msgstr "Ваши сочетания клавиш"
+
+msgid "°C, km/sa"
+msgstr "°C, км/ч"
+
+msgid "°F, mil/sa"
+msgstr "°F, миль/ч"
+
+msgid "{} mil/sa {}"
+msgstr "{} миль/ч {}"
+
+msgid "mil/sa {}"
+msgstr "миль/ч {}"
+
+msgid "Hava durumu birimi"
+msgstr "Единицы погоды"
+
+msgid "Bu ekranda gizle"
+msgstr "Скрыть на этом экране"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Скрытые на этом экране"
+
+msgid "Klavye dili"
+msgstr "Язык клавиатуры"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Открыть параметры языка и клавиатуры"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Язык, на котором ты печатаешь. Щёлкни или прокрути колесо, чтобы сменить клавиатуру."
+
+msgid "Windows'un rengi"
+msgstr "Цвет Windows"
+
+msgid "GIF ara"
+msgstr "Поиск GIF"
+
+msgid "İfade ara"
+msgstr "Поиск каомодзи"
+
+msgid "Sembol ara"
+msgstr "Поиск символов"
+
+msgid "Kendi renk geçişin"
+msgstr "Свой градиент"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Щелчок по пустому месту: новая точка. Потяни вниз: удалится."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Составь цвета панели сам из точек"
+
+msgid "Renk noktası {}"
+msgstr "Цветовая точка {}"
+
+msgid "Renk tonu"
+msgstr "Оттенок"
+
+msgid "Noktayı sil"
+msgstr "Удалить точку"
+
+msgid "Ters çevir"
+msgstr "Развернуть"
+
+msgid "Rastgele"
+msgstr "Случайно"
+
+msgid "Sadece logolar"
+msgstr "Только значки"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "На панели только приложения; виджеты сохранены и вернутся с другим стилем."
+
 msgid "Barda hiç gösterme"
 msgstr "Никогда не показывать на панели"
 
@@ -3301,9 +3442,6 @@ msgstr "Каждый экран показывает свои приложени
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "Если выключено, на всех панелях видны все"
-
-msgid "Bar"
-msgstr "Панель"
 
 msgid "Ayarların yedeği"
 msgstr "Резервная копия настроек"

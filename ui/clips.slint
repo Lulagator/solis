@@ -34,6 +34,8 @@ export component Clips inherits Window {
     in-out property <string> query <=> input.text;
     callback edited(string);
     callback chosen(int);
+    // Yazıyı biçimi olmadan yapıştırır.
+    callback chosen-plain(int);
     callback removed(int);
     // Sabitler ya da bırakır; satırın yeni sırasını döndürür.
     callback pin(int) -> int;
@@ -52,8 +54,6 @@ export component Clips inherits Window {
     // Sağ tıkla biriktirilen emojiler.
     in property <string> pending;
     in property <string> status;
-    // GIF bölümü var mı?
-    in property <bool> gifs: true;
     // Oynayan GIF, ve oynatılması istenen.
     in property <int> playing: -1;
     in-out property <int> playing-next: -1;
@@ -65,11 +65,9 @@ export component Clips inherits Window {
     callback tone-changed();
     callback picked(int, bool);
     callback pointed(int);
+    // Izgaranın görünen kısmının sonu.
+    callback scrolled(length);
     callback dismissed();
-
-    pure function beside-tab(by: int) -> int {
-        !root.gifs && mod(root.tab + by, 5) == 2 ? mod(root.tab + 2 * by, 5) : mod(root.tab + by, 5)
-    }
 
     public function reset() {
         input.text = "";
@@ -112,8 +110,8 @@ export component Clips inherits Window {
 
     // Az kopya varken kutu da kısa durur.
     property <length> tall: (root.tab == 0 ? clamp(root.full, 120px, min(436px, root.space-height - 144px)) : min(400px, root.space-height - 144px)) + 130px;
-    // Emoji gruplarının şeridi.
-    property <length> strip: root.tab == 1 ? 40px : 0px;
+    // Grupların şeridi.
+    property <length> strip: root.tab == 0 || root.tab == 2 ? 0px : 40px;
 
     board := Rectangle {
         y: (root.at-top ? 0px : root.height - root.tall) + (root.open ? 0px : root.at-top ? -24px : 24px);
@@ -209,7 +207,7 @@ export component Clips inherits Window {
         }
         if root.tab == 0: Trail { x: parent.width - 11px; top: list.y; view: list.height; full: list.content-height; at: list.content-y; }
 
-        if root.tab == 1: HorizontalLayout {
+        if root.strip > 0px: HorizontalLayout {
             x: 12px;
             y: list.y;
             width: parent.width - 24px;
@@ -219,17 +217,20 @@ export component Clips inherits Window {
                 accessible-role: AccessibleRole.tab;
                 accessible-label: @tr("Emoji grubu {}", i + 1);
                 accessible-item-selected: i == root.group;
-                width: 34px;
+                property <length> side: min(32px, (parent.width - (root.tab == 1 ? 26px : 0px)) / root.groups.length - 2px);
+                width: self.side;
                 clicked => { input.text = ""; root.group-chosen(i); }
                 Rectangle {
-                    width: 32px;
+                    width: gate.side;
                     height: 32px;
                     border-radius: 11px;
                     background: i == root.group && root.query == "" ? Theme.accent.with-alpha(22%) : gate.has-hover ? Theme.hover : transparent;
-                    Icon { text: glyph; font-size: 15px; color: i == root.group && root.query == "" ? Theme.accent : Theme.muted; }
+                    if root.tab == 1 || i == 0: Icon { text: glyph; font-size: 15px; color: i == root.group && root.query == "" ? Theme.accent : Theme.muted; }
+                    // İfade ve sembol gruplarını kendi içlerinden biri anlatır.
+                    if root.tab != 1 && i > 0: Text { text: glyph; font-size: root.tab == 3 ? 11px : 15px; font-weight: 600; color: i == root.group && root.query == "" ? Theme.accent : Theme.muted; }
                 }
             }
-            shade := TouchArea {
+            if root.tab == 1: shade := TouchArea {
                 accessible-role: button;
                 accessible-label: @tr("Ten rengi");
                 clicked => { root.tone-changed(); }
@@ -252,6 +253,7 @@ export component Clips inherits Window {
             interactive: false;
             content-width: self.width;
             content-height: max(self.height, root.cells-full);
+            changed content-y => { root.scrolled(self.height - self.content-y); }
             for cell[i] in root.tab == 0 ? [] : root.cells: Rectangle {
                 accessible-role: button;
                 accessible-label: cell.name;
@@ -308,8 +310,7 @@ export component Clips inherits Window {
                 accessible-label: name;
                 accessible-item-selected: self.here;
                 horizontal-stretch: self.here ? 1 : 0;
-                visible: root.gifs || i != 2;
-                width: !self.visible ? 0px : self.here ? (parent.width - 16px) - (root.gifs ? 4 : 3) * 56px : 56px;
+                width: self.here ? parent.width - 16px - 4 * 56px : 56px;
                 animate width { duration: 180ms; easing: Motion.soft; }
                 clicked => { root.tab-chosen(i); input.focus(); }
                 Rectangle {
@@ -352,9 +353,9 @@ export component Clips inherits Window {
                     : root.tab != 0 && root.hovered >= 0 && root.hovered < root.cells.length ? root.cells[root.hovered].name
                     : root.tab == 0 ? @tr("Kopyaladıklarında ara")
                     : root.tab == 1 ? @tr("Emoji ara, sağ tıkla biriktir")
-                    : root.tab == 2 ? @tr("KLIPY'de ara")
-                    : root.tab == 3 ? @tr("İfadeler")
-                    : @tr("Semboller");
+                    : root.tab == 2 ? @tr("GIF ara")
+                    : root.tab == 3 ? @tr("İfade ara")
+                    : @tr("Sembol ara");
                 color: root.pending != "" ? Theme.text : Theme.muted;
                 font-size: 14px;
                 horizontal-alignment: left;
@@ -376,7 +377,7 @@ export component Clips inherits Window {
                 key-pressed(event) => {
                     if (event.text == Key.Escape) { root.dismissed(); return accept; }
                     if (event.modifiers.control && (event.text == Key.Tab || event.text == Key.Backtab)) {
-                        root.tab-chosen(root.beside-tab(event.text == Key.Tab ? 1 : 4));
+                        root.tab-chosen(mod(root.tab + (event.text == Key.Tab ? 1 : 4), 5));
                         return accept;
                     }
                     if (root.tab != 0) {
@@ -388,6 +389,10 @@ export component Clips inherits Window {
                     }
                     if (event.text == Key.DownArrow || event.text == Key.Tab) { root.step(1); return accept; }
                     if (event.text == Key.UpArrow || event.text == Key.Backtab) { root.step(-1); return accept; }
+                    if (event.modifiers.shift && event.text == Key.Return) {
+                        if (root.rows.length > 0) { root.chosen-plain(root.selected); }
+                        return accept;
+                    }
                     if (event.modifiers.control && (event.text == "p" || event.text == "P")) {
                         if (root.rows.length > 0) {
                             root.selected = root.pin(root.selected);

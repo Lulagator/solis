@@ -7,7 +7,6 @@ use std::time::Duration;
 
 use slint::{ComponentHandle, Global, ModelRc, Timer, TimerMode, VecModel};
 use windows::Win32::Foundation::{HWND, LPARAM, WPARAM};
-use windows::Win32::UI::Input::KeyboardAndMouse::{VK_D, VK_LWIN};
 use windows::Win32::UI::WindowsAndMessaging::{GetForegroundWindow, HWND_BROADCAST, SendNotifyMessageW, WM_SETTINGCHANGE};
 use windows::core::w;
 
@@ -354,7 +353,7 @@ impl QuickBox {
             }
             Switch::Desktop => {
                 self.close(false);
-                keys::shortcut(&[VK_LWIN, VK_D]);
+                keys::show_desktop();
             }
             Switch::Lock => {
                 self.close(true);

@@ -23,10 +23,10 @@ pub struct WelcomeBox {
 /// Seçilenler ayara geçer; sorulmayanlar varsayılan hallerinde kalır.
 fn settle(config: &mut Config, chosen: &[bool]) {
     config.trial = false;
-    let Config { show_captures, replace_volume, show_news, .. } = Config::default();
-    *config = Config { show_captures, replace_volume, show_news, ..*config };
+    let Config { show_captures, replace_volume, show_news, show_badges, .. } = Config::default();
+    *config = Config { show_captures, replace_volume, show_news, show_badges, ..*config };
     for (at, want) in ASKED.into_iter().zip(chosen) {
-        let (.., on, flip) = SWITCHES[at];
+        let (.., on, flip, _) = SWITCHES[at];
         if on(config) != *want {
             flip(config);
         }
@@ -77,8 +77,8 @@ fn finish(app: &App) {
 /// Windows'un hiçbir işi devralınmaz; bir sonraki açılışta yine sorulur.
 fn hand_back(config: &mut Config) {
     // Önceki denemede açılmış olanlar da bırakılır; tema gibi seçimler kalır.
-    let Config { hide_windows_taskbar, replace_start, replace_alt_tab, replace_clipboard, show_captures, replace_volume, show_news, start_with_windows, .. } = Config::untouched();
-    *config = Config { trial: true, hide_windows_taskbar, replace_start, replace_alt_tab, replace_clipboard, show_captures, replace_volume, show_news, start_with_windows, ..*config };
+    let Config { hide_windows_taskbar, replace_start, replace_alt_tab, replace_clipboard, show_captures, replace_volume, show_news, show_badges, start_with_windows, .. } = Config::untouched();
+    *config = Config { trial: true, hide_windows_taskbar, replace_start, replace_alt_tab, replace_clipboard, show_captures, replace_volume, show_news, show_badges, start_with_windows, ..*config };
 }
 
 fn try_out(app: &App) {

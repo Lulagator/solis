@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: th\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} ส่งคืน {}"
+
+msgid "Yeni ay"
+msgstr "เดือนดับ"
+
+msgid "Hilal"
+msgstr "ข้างขึ้นอ่อน"
+
+msgid "İlk dördün"
+msgstr "ขึ้น 8 ค่ำ"
+
+msgid "Şişkin ay"
+msgstr "ข้างขึ้นแก่"
+
+msgid "Dolunay"
+msgstr "เดือนเพ็ญ"
+
+msgid "Son dördün"
+msgstr "แรม 8 ค่ำ"
+
+msgid "Günaydın"
+msgstr "สวัสดีตอนเช้า"
+
+msgid "İyi günler"
+msgstr "สวัสดีตอนกลางวัน"
+
+msgid "İyi akşamlar"
+msgstr "สวัสดีตอนเย็น"
+
+msgid "İyi geceler"
+msgstr "ราตรีสวัสดิ์"
+
+msgid "Londra"
+msgstr "ลอนดอน"
+
+msgid "Seul"
+msgstr "โซล"
+
+msgid "Sidney"
+msgstr "ซิดนีย์"
+
+msgid "Bakü"
+msgstr "บากู"
+
+msgid "{} dk"
+msgstr "{} นาที"
+
+msgid "{} sa {} dk"
+msgstr "{} ชม. {} นาที"
+
+msgid "{} g {} sa"
+msgstr "{} วัน {} ชม."
+
+msgid "Klasör"
+msgstr "โฟลเดอร์"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "ชุดหูฟังนี้ใช้ตัวรับสัญญาณ USB โปรดเปิดจากปุ่มบนตัวอุปกรณ์"
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "เพียงเปิดอุปกรณ์นี้ มันจะเชื่อมต่อเองโดยอัตโนมัติ"
+
+msgid "ayrılıyor…"
+msgstr "กำลังยกเลิกการเชื่อมต่อ…"
+
+msgid "bağlanıyor…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "ตั้งค่าอุปกรณ์ให้อยู่ในโหมดจับคู่ กำลังค้นหา…"
+
+msgid "Eşleştiriliyor…"
+msgstr "กำลังจับคู่…"
+
+msgid "Bağlandı"
+msgstr "เชื่อมต่อแล้ว"
+
+msgid "Bağlantı kesildi"
+msgstr "ยกเลิกการเชื่อมต่อแล้ว"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "ไม่สามารถเชื่อมต่อได้ โปรดตรวจสอบว่าอุปกรณ์เปิดอยู่และอยู่ใกล้เคียง"
+
+msgid "Eşleştirildi."
+msgstr "จับคู่แล้ว"
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "ไม่สามารถจับคู่ได้ หากอุปกรณ์ถามหารหัส ให้ใช้การตั้งค่า Windows จากไอคอนฟันเฟืองมุมขวาบน"
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "ภาพหน้าจอ {}.png"
+
+msgid "Gün doğumu"
+msgstr "พระอาทิตย์ขึ้น"
+
+msgid "Gün batımı"
+msgstr "พระอาทิตย์ตก"
+
+msgid "Gün uzunluğu"
+msgstr "ความยาวกลางวัน"
+
+msgid "En yüksek UV"
+msgstr "UV สูงสุด"
+
+msgid "Bugün"
+msgstr "วันนี้"
+
+msgid "{}, {} gün"
+msgstr "{}, {} วัน"
+
+msgid "Aydınlık"
+msgstr "ความสว่าง"
+
+msgid "{} gün kaldı"
+msgstr "เหลืออีก {} วัน"
+
+msgid "Hissedilen {}"
+msgstr "รู้สึกราว {}"
+
+msgid "Nem %{}"
+msgstr "ความชื้น {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} กม./ชม. {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "ฝุ่นละเอียด (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "ฝุ่น (PM10)"
+
+msgid "Ozon"
+msgstr "โอโซน"
+
+msgid "Süre"
+msgstr "ระยะเวลา"
+
+msgid "Bitti"
+msgstr "เสร็จสิ้น"
+
+msgid "Tamam"
+msgstr "ตกลง"
+
+msgid "Duraklat"
+msgstr "หยุดชั่วคราว"
+
+msgid "Sürdür"
+msgstr "ทำต่อ"
+
+msgid "Bitir"
+msgstr "สิ้นสุด"
+
+msgid "Başlat"
+msgstr "เริ่ม"
+
+msgid "Mola"
+msgstr "พัก"
+
+msgid "Çalışma"
+msgstr "ทำงาน"
+
+msgid "Kendiliğinden sürsün"
+msgstr "ทำต่ออัตโนมัติ"
+
+msgid "Sıfırla"
+msgstr "รีเซ็ต"
+
+msgid "Durdur"
+msgstr "หยุด"
+
+msgid "Kurulu"
+msgstr "ตั้งไว้"
+
+msgid "Kapalı"
+msgstr "ปิด"
+
+msgid "{} sonra çalacak"
+msgstr "จะดังใน {}"
+
+msgid "Saat"
+msgstr "ชั่วโมง"
+
+msgid "Dakika"
+msgstr "นาที"
+
+msgid "Her gün çalsın"
+msgstr "ดังทุกวัน"
+
+msgid "Alarmı kapat"
+msgstr "ปิดนาฬิกาปลุก"
+
+msgid "Alarmı kur"
+msgstr "ตั้งนาฬิกาปลุก"
+
+msgid "sonra mesai bitiyor"
+msgstr "จนหมดเวลางาน"
+
+msgid "Bugünkü mesai"
+msgstr "เวลางานวันนี้"
+
+msgid "Çıkış saati"
+msgstr "เวลาเลิกงาน"
+
+msgid "Bugün {}"
+msgstr "วันนี้ {}"
+
+msgid "Haber ver"
+msgstr "แจ้งเตือนฉัน"
+
+msgid "Ara verdim"
+msgstr "พักเบรกแล้ว"
+
+msgid "Adım"
+msgstr "ขั้น"
+
+msgid "Artır"
+msgstr "เพิ่ม"
+
+msgid "Azalt"
+msgstr "ลด"
+
+msgid "Bugün başla"
+msgstr "เริ่มวันนี้"
+
+msgid "{} günlük seri"
+msgstr "ต่อเนื่อง {} วัน"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "นิสัยใหม่ กด Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "อ่านหนังสือ ออกกำลังกาย… ติ๊กทุกวันเพื่อให้สถิติต่อเนื่องยาวขึ้น"
+
+msgid "/ {} bardak"
+msgstr "/ {} แก้ว"
+
+msgid "Günlük hedef"
+msgstr "เป้าหมายรายวัน"
+
+msgid "{} açık"
+msgstr "เปิดใช้งาน {}"
+
+msgid "İşlemci"
+msgstr "โปรเซสเซอร์"
+
+msgid "Bellek"
+msgstr "หน่วยความจำ"
+
+msgid "Ekran kartı"
+msgstr "การ์ดจอ"
+
+msgid "Disk"
+msgstr "ดิสก์"
+
+msgid "{} işlem"
+msgstr "{} กระบวนการ"
+
+msgid "Yerel disk"
+msgstr "ดิสก์ภายในเครื่อง"
+
+msgid "{} toplam"
+msgstr "ทั้งหมด {}"
+
+msgid "{} boş"
+msgstr "ว่าง {}"
+
+msgid "Bağlantı yok"
+msgstr "ไม่มีการเชื่อมต่อ"
+
+msgid "Bağlı"
+msgstr "เชื่อมต่อแล้ว"
+
+msgid "Bağlı değil"
+msgstr "ไม่ได้เชื่อมต่อ"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "เชื่อมต่อแล้ว ไม่รายงานระดับแบตเตอรี่"
+
+msgid "%{} şarj"
+msgstr "แบตเตอรี่ {}%"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "คอมพิวเตอร์นี้ไม่มี Bluetooth"
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "ไม่มีอุปกรณ์ที่จับคู่ไว้ คุณสามารถเพิ่มได้จากลูกศรบนไทล์ Bluetooth ในแผงด่วน"
+
+msgid "Gecikmeli"
+msgstr "ล่าช้า"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "ราคาอาจล่าช้า"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "ไม่สามารถดึงราคาได้ จะลองใหม่อีกครั้งในไม่ช้า"
+
+msgid "Yükleniyor…"
+msgstr "กำลังโหลด…"
+
+msgid "Okunuyor…"
+msgstr "กำลังอ่าน…"
+
+msgid "{} gr"
+msgstr "{} ก."
+
+msgid "Altın"
+msgstr "ทองคำ"
+
+msgid "ALTIN"
+msgstr "ทองคำ"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "คลิกที่แถวเพื่อคัดลอกผลลัพธ์"
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "ไม่สามารถดึงข่าวได้ จะลองใหม่อีกครั้งในไม่ช้า"
+
+msgid "Son indirilenler"
+msgstr "ดาวน์โหลดล่าสุด"
+
+msgid "Son dosyalar"
+msgstr "ไฟล์ล่าสุด"
+
+msgid "Henüz dosya yok"
+msgstr "ยังไม่มีไฟล์"
+
+msgid "Aç"
+msgstr "เปิด"
+
+msgid "Hepsi bitti"
+msgstr "เสร็จทั้งหมดแล้ว"
+
+msgid "{} iş kaldı"
+msgstr "เหลือ {} งาน"
+
+msgid "Yerel IP"
+msgstr "IP ภายใน"
+
+msgid "Ağ geçidi"
+msgstr "เกตเวย์"
+
+msgid "Bağlantı hızı"
+msgstr "ความเร็วลิงก์"
+
+msgid "Gecikme"
+msgstr "ความหน่วง"
+
+msgid "Cevap yok"
+msgstr "ไม่มีการตอบกลับ"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "กำลังรอข้อมูลสภาพอากาศ…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "โปรดระบุเมืองของคุณในการ์ด \"พยากรณ์อากาศ 5 วัน\" ก่อน"
+
+msgid "düşük"
+msgstr "ต่ำ"
+
+msgid "orta"
+msgstr "ปานกลาง"
+
+msgid "yüksek"
+msgstr "สูง"
+
+msgid "çok yüksek"
+msgstr "สูงมาก"
+
+msgid "aşırı"
+msgstr "รุนแรง"
+
+msgid "Aynı saat"
+msgstr "เวลาเดียวกัน"
+
+msgid " {} dk"
+msgstr " {} นาที"
+
+msgid "{} sa{} {}"
+msgstr "{} ชม.{} {}"
+
+msgid "ileri"
+msgstr "เร็วกว่า"
+
+msgid "geri"
+msgstr "ช้ากว่า"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 นาที"
+
+msgid "Ayarlar"
+msgstr "การตั้งค่า"
+
+msgid "settings windows"
+msgstr "การตั้งค่า settings windows"
+
+msgid "Ekran"
+msgstr "จอแสดงผล"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "ความละเอียด มาตราส่วน จอภาพ อัตรารีเฟรช display screen"
+
+msgid "Gece ışığı"
+msgstr "ไฟกลางคืน"
+
+msgid "mavi ışık night light"
+msgstr "แสงสีฟ้า ไฟกลางคืน night light"
+
+msgid "Ses"
+msgstr "เสียง"
+
+msgid "hoparlör mikrofon sound"
+msgstr "ลำโพง ไมโครโฟน เสียง sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "ตัวผสมระดับเสียง"
+
+msgid "uygulama sesi mixer"
+msgstr "เสียงแอป ตัวผสมเสียง mixer"
+
+msgid "Bildirimler"
+msgstr "การแจ้งเตือน"
+
+msgid "rahatsız etme notifications"
+msgstr "ห้ามรบกวน การแจ้งเตือน notifications"
+
+msgid "Güç ve pil"
+msgstr "พลังงานและแบตเตอรี่"
+
+msgid "uyku ekran kapanma power"
+msgstr "สลีป ปิดหน้าจอ พลังงาน power"
+
+msgid "Depolama"
+msgstr "ที่เก็บข้อมูล"
+
+msgid "disk alanı temizlik storage"
+msgstr "พื้นที่ดิสก์ ล้างไฟล์ ที่เก็บข้อมูล storage"
+
+msgid "Çoklu görev"
+msgstr "มัลติทาสก์"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "จัดวางหน้าต่าง เดสก์ท็อปเสมือน multitasking"
+
+msgid "Pano"
+msgstr "คลิปบอร์ด"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "คัดลอก ประวัติ คลิปบอร์ด clipboard"
+
+msgid "Sistem hakkında"
+msgstr "เกี่ยวกับ"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "ชื่อคอมพิวเตอร์ เวอร์ชัน โปรเซสเซอร์ ระบบ about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth และอุปกรณ์"
+
+msgid "kulaklık eşleştir"
+msgstr "หูฟัง จับคู่ bluetooth pair"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "เครื่องพิมพ์และสแกนเนอร์"
+
+msgid "Fare"
+msgstr "เมาส์"
+
+msgid "imleç hızı mouse"
+msgstr "ความเร็วเคอร์เซอร์ ตัวชี้ เมาส์ mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "ทัชแพด"
+
+msgid "Klavye ve yazma"
+msgstr "การพิมพ์"
+
+msgid "typing keyboard"
+msgstr "การพิมพ์ แป้นพิมพ์ keyboard"
+
+msgid "Ağ ve internet"
+msgstr "เครือข่ายและอินเทอร์เน็ต"
+
+msgid "network bağlantı"
+msgstr "เครือข่าย การเชื่อมต่อ network"
+
+msgid "kablosuz wifi internet"
+msgstr "ไร้สาย wifi อินเทอร์เน็ต wireless"
+
+msgid "kablolu ip dns"
+msgstr "แบบมีสาย ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "ฮอตสปอตมือถือ"
+
+msgid "hotspot internet paylaş"
+msgstr "ฮอตสปอต แชร์อินเทอร์เน็ต hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "การตั้งค่าส่วนบุคคล"
+
+msgid "tema personalization"
+msgstr "ธีม การปรับแต่ง personalization theme"
+
+msgid "Arka plan"
+msgstr "พื้นหลัง"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "วอลเปเปอร์ พื้นหลัง wallpaper"
+
+msgid "Renkler"
+msgstr "สี"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "โหมดมืด โหมดสว่าง สีเน้น colors"
+
+msgid "Kilit ekranı"
+msgstr "หน้าจอล็อก"
+
+msgid "Yazı tipleri"
+msgstr "แบบอักษร"
+
+msgid "Yüklü uygulamalar"
+msgstr "แอปที่ติดตั้ง"
+
+msgid "kaldır sil program ekle apps"
+msgstr "ถอนการติดตั้ง ลบ เพิ่มโปรแกรม apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "แอปเริ่มต้น"
+
+msgid "tarayıcı default apps"
+msgstr "เบราว์เซอร์ แอปเริ่มต้น default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "แอปเริ่มต้นระบบ"
+
+msgid "açılışta startup"
+msgstr "เปิดเมื่อเข้าสู่ระบบ startup"
+
+msgid "Hesap bilgileri"
+msgstr "ข้อมูลของคุณ"
+
+msgid "account kullanıcı"
+msgstr "บัญชี ผู้ใช้ account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "ตัวเลือกการลงชื่อเข้าใช้"
+
+msgid "parola pin parmak izi"
+msgstr "รหัสผ่าน pin ลายนิ้วมือ password"
+
+msgid "Tarih ve saat"
+msgstr "วันที่และเวลา"
+
+msgid "saat dilimi time"
+msgstr "เขตเวลา นาฬิกา time zone clock"
+
+msgid "Dil ve bölge"
+msgstr "ภาษาและภูมิภาค"
+
+msgid "language klavye düzeni"
+msgstr "ภาษา เค้าโครงแป้นพิมพ์ language keyboard"
+
+msgid "Oyun modu"
+msgstr "โหมดเกม"
+
+msgid "Erişilebilirlik"
+msgstr "การช่วยการเข้าถึง"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "แว่นขยาย ขนาดข้อความ accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "ความเป็นส่วนตัวและความปลอดภัย"
+
+msgid "izinler privacy"
+msgstr "สิทธิ์ ความเป็นส่วนตัว privacy"
+
+msgid "Windows Güvenliği"
+msgstr "ความปลอดภัยของ Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "ไวรัส defender แอนติไวรัส security"
+
+msgid "güncelleme güncelle"
+msgstr "การอัปเดต อัปเดต updates"
+
+msgid "Kurtarma"
+msgstr "การกู้คืน"
+
+msgid "sıfırla format recovery"
+msgstr "รีเซ็ต ฟอร์แมต กู้คืน recovery"
+
+msgid "Kopyala"
+msgstr "คัดลอก"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "ซ่อนไว้ อาจเป็นรหัสผ่าน"
+
+msgid "{} satır"
+msgstr "{} บรรทัด"
+
+msgid "{} dosya"
+msgstr "{} ไฟล์"
+
+msgid "Dosya"
+msgstr "ไฟล์"
+
+msgid "Yapıştırılamadı"
+msgstr "ไม่สามารถวางได้"
+
+msgid "Dolar"
+msgstr "ดอลลาร์"
+
+msgid "Sterlin"
+msgstr "ปอนด์"
+
+msgid "Gram altın"
+msgstr "ทองคำ 1 กรัม"
+
+msgid "Gün"
+msgstr "วัน"
+
+msgid "Hafta"
+msgstr "สัปดาห์"
+
+msgid "Ay"
+msgstr "เดือน"
+
+msgid "Yıl"
+msgstr "ปี"
+
+msgid "fiyat bulunamadı"
+msgstr "ไม่พบราคา"
+
+msgid "Klasör dolu"
+msgstr "โฟลเดอร์เต็ม"
+
+msgid "En çok {} uygulama sığar"
+msgstr "ใส่แอปได้สูงสุด {} แอป"
+
+msgid "Ekle"
+msgstr "เพิ่ม"
+
+msgid "Klasörden bara taşı"
+msgstr "ย้ายจากโฟลเดอร์ไปยังแถบ"
+
+msgid "Klasörden sil"
+msgstr "นำออกจากโฟลเดอร์"
+
+msgid "Aç ve adını değiştir"
+msgstr "เปิดและเปลี่ยนชื่อ"
+
+msgid "Uygulama ekle"
+msgstr "เพิ่มแอป"
+
+msgid "Klasörü dağıt"
+msgstr "ยกเลิกการจัดกลุ่มโฟลเดอร์"
+
+msgid "Hangi klasöre?"
+msgstr "ไปยังโฟลเดอร์ใด"
+
+msgid "Yeni klasör"
+msgstr "โฟลเดอร์ใหม่"
+
+msgid "Cevap çok büyük"
+msgstr "คำตอบใหญ่เกินไป"
+
+msgid "{} iş seni bekliyor"
+msgstr "มี {} งานรออยู่"
+
+msgid "Şehir seç"
+msgstr "เลือกเมือง"
+
+msgid "Ulaşılamadı"
+msgstr "ไม่พร้อมใช้งาน"
+
+msgid "Aranıyor…"
+msgstr "กำลังค้นหา…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "ไม่พบสถานที่ที่ตรงกับชื่อนี้"
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "ไม่สามารถเชื่อมต่อบริการสภาพอากาศได้"
+
+msgid "Hava durumu alınamadı."
+msgstr "ไม่สามารถดึงข้อมูลสภาพอากาศได้"
+
+msgid "Dün"
+msgstr "เมื่อวาน"
+
+msgid "Yarın"
+msgstr "พรุ่งนี้"
+
+msgid "Renk kopyalanamadı"
+msgstr "ไม่สามารถคัดลอกสีได้"
+
+msgid "Renk kopyalandı"
+msgstr "คัดลอกสีแล้ว"
+
+msgid "Yazı bulunamadı"
+msgstr "ไม่พบข้อความ"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "ลองเลือกพื้นที่ที่กว้างขึ้นเล็กน้อย"
+
+msgid "Yazı kopyalandı"
+msgstr "คัดลอกข้อความแล้ว"
+
+msgid "Yazı kopyalanamadı"
+msgstr "ไม่สามารถคัดลอกข้อความได้"
+
+msgid "Yazı okunamadı"
+msgstr "ไม่สามารถอ่านข้อความได้"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "ไม่ได้ติดตั้งภาษาสำหรับการรู้จำข้อความใน Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "พื้นที่ที่เลือกใหญ่เกินไป"
+
+msgid "Şarj oluyor"
+msgstr "กำลังชาร์จ"
+
+msgid "Pille çalışıyor"
+msgstr "ใช้แบตเตอรี่"
+
+msgid "Pil"
+msgstr "แบตเตอรี่"
+
+msgid "Masaüstünü göster"
+msgstr "แสดงเดสก์ท็อป"
+
+msgid "Hepsi"
+msgstr "ทั้งหมด"
+
+msgid "En çok 3 simge"
+msgstr "สูงสุด 3 ไอคอน"
+
+msgid "En çok 5 simge"
+msgstr "สูงสุด 5 ไอคอน"
+
+msgid "En çok 8 simge"
+msgstr "สูงสุด 8 ไอคอน"
+
+msgid "En çok 12 simge"
+msgstr "สูงสุด 12 ไอคอน"
+
+msgid "Yalnızca kapak"
+msgstr "เฉพาะปก"
+
+msgid "Kısa"
+msgstr "สั้น"
+
+msgid "Orta"
+msgstr "ปานกลาง"
+
+msgid "Uzun"
+msgstr "ยาว"
+
+msgid "Dar"
+msgstr "แคบ"
+
+msgid "Geniş"
+msgstr "กว้าง"
+
+msgid "Çok geniş"
+msgstr "กว้างมาก"
+
+msgid "Bir saat"
+msgstr "หนึ่งชั่วโมง"
+
+msgid "İki saat"
+msgstr "สองชั่วโมง"
+
+msgid "Üç saat"
+msgstr "สามชั่วโมง"
+
+msgid "Yalnızca sayı"
+msgstr "เฉพาะตัวเลข"
+
+msgid "Yalnızca grafik"
+msgstr "เฉพาะกราฟ"
+
+msgid "Yazısız"
+msgstr "ไม่มีข้อความ"
+
+msgid "Yalnızca simge"
+msgstr "เฉพาะไอคอน"
+
+msgid "Kendiliğinden"
+msgstr "อัตโนมัติ"
+
+msgid "Kenarından tutup ayarla"
+msgstr "ลากขอบเพื่อปรับขนาด"
+
+msgid "Kartını aç"
+msgstr "เปิดการ์ด"
+
+msgid "Paneli aç"
+msgstr "เปิดแผง"
+
+msgid "Windows tepsisini göster"
+msgstr "แสดงถาดระบบของ Windows"
+
+msgid "Baştan başlat"
+msgstr "เริ่มใหม่"
+
+msgid "Bir bardak azalt"
+msgstr "ลดหนึ่งแก้ว"
+
+msgid "Hisse listesini düzenle"
+msgstr "แก้ไขรายการหุ้น"
+
+msgid "Genişlik"
+msgstr "ความกว้าง"
+
+msgid "Bardan kaldır"
+msgstr "นำออกจากแถบ"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "การตั้งค่าวันที่และเวลา"
+
+msgid "Ses ayarlarına git"
+msgstr "การตั้งค่าเสียง"
+
+msgid "Ekran ayarlarına git"
+msgstr "การตั้งค่าจอแสดงผล"
+
+msgid "Renk ayarlarına git"
+msgstr "การตั้งค่าสี"
+
+msgid "Ağ ayarlarına git"
+msgstr "การตั้งค่าเครือข่าย"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "การตั้งค่า Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "การตั้งค่าพลังงาน"
+
+msgid "Bildirim ayarlarına git"
+msgstr "การตั้งค่าการแจ้งเตือน"
+
+msgid "Pano ayarlarına git"
+msgstr "การตั้งค่าคลิปบอร์ด"
+
+msgid "Depolama ayarlarına git"
+msgstr "การตั้งค่าที่เก็บข้อมูล"
+
+msgid "Ayarlara git"
+msgstr "เปิดการตั้งค่า"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "เปิดตัวจัดการงาน"
+
+msgid "Profiller"
+msgstr "โปรไฟล์"
+
+msgid "Profil ekle veya sil"
+msgstr "เพิ่มหรือลบโปรไฟล์"
+
+msgid "Pencere düzenleri"
+msgstr "เค้าโครงหน้าต่าง"
+
+msgid "Düzen kaydet veya sil"
+msgstr "บันทึกหรือลบเค้าโครง"
+
+msgid "Barı düzenle"
+msgstr "แก้ไขแถบ"
+
+msgid "Görev Yöneticisi"
+msgstr "ตัวจัดการงาน"
+
+msgid "Solis'i kapat"
+msgstr "ออกจาก Solis"
+
+msgid "Yeni pencere"
+msgstr "หน้าต่างใหม่"
+
+msgid "Yönetici olarak aç"
+msgstr "เรียกใช้ในฐานะผู้ดูแลระบบ"
+
+msgid "Dosya konumunu aç"
+msgstr "เปิดตำแหน่งไฟล์"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "เลิกปักหมุด"
+
+msgid "Bara sabitle"
+msgstr "ปักหมุดบนแถบ"
+
+msgid "Klasöre koy"
+msgstr "ใส่ในโฟลเดอร์"
+
+msgid "Geri getir"
+msgstr "กู้คืน"
+
+msgid "Küçült"
+msgstr "ย่อ"
+
+msgid "Önceki boyuta getir"
+msgstr "คืนขนาดเดิม"
+
+msgid "Ekranı kapla"
+msgstr "ขยายใหญ่สุด"
+
+msgid "Pencereyi kapat"
+msgstr "ปิดหน้าต่าง"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "ปิดทั้งหมด {} หน้าต่าง"
+
+msgid "Kapanmaya zorla"
+msgstr "บังคับออก"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "งานที่ยังไม่ได้บันทึกจะสูญหาย"
+
+msgid "Evet, zorla kapat"
+msgstr "ใช่ บังคับออก"
+
+msgid "Vazgeç"
+msgstr "ยกเลิก"
+
+msgid "Arka planda çalışan yok"
+msgstr "ไม่มีอะไรทำงานในพื้นหลัง"
+
+msgid "Sistem sesleri"
+msgstr "เสียงระบบ"
+
+msgid "Gündem"
+msgstr "ข่าวเด่น"
+
+msgid "Dünya"
+msgstr "ต่างประเทศ"
+
+msgid "Ekonomi"
+msgstr "ธุรกิจ"
+
+msgid "Spor"
+msgstr "กีฬา"
+
+msgid "Bilim ve teknoloji"
+msgstr "วิทยาศาสตร์และเทคโนโลยี"
+
+msgid "Sağlık"
+msgstr "สุขภาพ"
+
+msgid "Kültür ve sanat"
+msgstr "วัฒนธรรมและศิลปะ"
+
+msgid "Profil eklenemedi"
+msgstr "ไม่สามารถเพิ่มโปรไฟล์ได้"
+
+msgid "En çok {} profil olabilir"
+msgstr "มีโปรไฟล์ได้สูงสุด {} โปรไฟล์"
+
+msgid "Açık"
+msgstr "เปิด"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "บันทึกแถบด้วยชื่อใหม่ กด Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "แถบปัจจุบันจะกลายเป็นโปรไฟล์แรกของคุณ จากนั้นเพิ่มโปรไฟล์ที่สองแล้วปรับแถบ แต่ละโปรไฟล์จะจดจำการตั้งค่าของตัวเอง"
+
+msgid "Ağ"
+msgstr "เครือข่าย"
+
+msgid "Ses çıkışı"
+msgstr "อุปกรณ์เอาต์พุตเสียง"
+
+msgid "Güç modu"
+msgstr "โหมดพลังงาน"
+
+msgid "Koyu mod"
+msgstr "โหมดมืด"
+
+msgid "Uyanık tut"
+msgstr "เปิดเครื่องค้างไว้"
+
+msgid "Mikrofon"
+msgstr "ไมโครโฟน"
+
+msgid "Ekran alıntısı"
+msgstr "สนิปหน้าจอ"
+
+msgid "Yansıt"
+msgstr "ฉายภาพ"
+
+msgid "Odaklan"
+msgstr "โฟกัส"
+
+msgid "Simgeler"
+msgstr "ไอคอน"
+
+msgid "Ekranı kapat"
+msgstr "ปิดหน้าจอ"
+
+msgid "Masaüstü"
+msgstr "เดสก์ท็อป"
+
+msgid "Kilitle"
+msgstr "ล็อก"
+
+msgid "Dosyalar"
+msgstr "ไฟล์"
+
+msgid "Kopyalandı."
+msgstr "คัดลอกแล้ว"
+
+msgid "Kopyalandı"
+msgstr "คัดลอกแล้ว"
+
+msgid "Yeni cihaz ekle"
+msgstr "เพิ่มอุปกรณ์ใหม่"
+
+msgid "Ağları yeniden ara"
+msgstr "ค้นหาเครือข่ายอีกครั้ง"
+
+msgid "Wi-Fi kapalı"
+msgstr "ปิด Wi-Fi อยู่"
+
+msgid "Alıcı yok"
+msgstr "ไม่มีอะแดปเตอร์"
+
+msgid "Cihaz yok"
+msgstr "ไม่มีอุปกรณ์"
+
+msgid "Verimli"
+msgstr "ประหยัด"
+
+msgid "Dengeli"
+msgstr "สมดุล"
+
+msgid "Performans"
+msgstr "ประสิทธิภาพ"
+
+msgid "Bilinmiyor"
+msgstr "ไม่ทราบ"
+
+msgid "Uyumayacak"
+msgstr "จะไม่สลีป"
+
+msgid "Takılı değil"
+msgstr "ไม่ได้เสียบปลั๊ก"
+
+msgid "{} dakika"
+msgstr "{} นาที"
+
+msgid "Görünüyor"
+msgstr "แสดง"
+
+msgid "Gizli"
+msgstr "ซ่อน"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "เชื่อมต่อแล้ว คลิกเพื่อยกเลิก"
+
+msgid "Parolalı"
+msgstr "มีรหัสผ่าน"
+
+msgid "Parolasız"
+msgstr "เปิด"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "เชื่อมต่อแบบมีสาย ใช้อินเทอร์เน็ตได้"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "เชื่อมต่อแบบมีสาย ไม่มีอินเทอร์เน็ต"
+
+msgid "Wi-Fi kapalı."
+msgstr "ปิด Wi-Fi อยู่"
+
+msgid "Ağ bağlantısı yok."
+msgstr "ไม่มีการเชื่อมต่อเครือข่าย"
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "คลิกที่อยู่เพื่อคัดลอก"
+
+msgid "{}, şarj %{}"
+msgstr "{}, แบตเตอรี่ {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "ไม่พบอะแดปเตอร์ Bluetooth ในคอมพิวเตอร์นี้"
+
+msgid "Bluetooth kapalı."
+msgstr "ปิด Bluetooth อยู่"
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "ไม่มีอุปกรณ์ที่จับคู่ไว้"
+
+msgid "Eşleştirmek için tıkla"
+msgstr "คลิกเพื่อจับคู่"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "ไม่มีอุปกรณ์เอาต์พุตเสียงเชื่อมต่ออยู่"
+
+msgid "Güç planı"
+msgstr "แผนพลังงาน"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "ไม่มีจอภาพที่สองเชื่อมต่ออยู่"
+
+msgid "Yeni cihaz"
+msgstr "อุปกรณ์ใหม่"
+
+msgid "Güç"
+msgstr "พลังงาน"
+
+msgid "Az önce"
+msgstr "เมื่อสักครู่"
+
+msgid "{} dk önce"
+msgstr "{} นาทีที่แล้ว"
+
+msgid "{} sa önce"
+msgstr "{} ชม.ที่แล้ว"
+
+msgid "{} gün önce"
+msgstr "{} วันที่แล้ว"
+
+msgid "Düzen kaydedilemedi"
+msgstr "ไม่สามารถบันทึกเค้าโครงได้"
+
+msgid "En çok {} düzen olabilir"
+msgstr "มีเค้าโครงได้สูงสุด {} เค้าโครง"
+
+msgid "Açılıyor"
+msgstr "กำลังเปิด"
+
+msgid "Yerleşti"
+msgstr "จัดวางแล้ว"
+
+msgid "{} pencere"
+msgstr "{} หน้าต่าง"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "ตั้งชื่อเค้าโครง กด Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "หน้าจอพีซีเท่านั้น"
+
+msgid "Yinele"
+msgstr "ทำซ้ำ"
+
+msgid "Genişlet"
+msgstr "ขยาย"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "หน้าจอที่สองเท่านั้น"
+
+msgid "En iyi güç verimliliği"
+msgstr "ประสิทธิภาพพลังงานดีที่สุด"
+
+msgid "En iyi performans"
+msgstr "ประสิทธิภาพสูงสุด"
+
+msgid "Sesi kapat veya aç"
+msgstr "ปิดหรือเปิดเสียง"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "เงียบ เสียง ปิดเปิดเสียง sound volume silent"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "เปิดหรือปิดโหมดมืด"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "โหมดมืด สว่าง ธีม dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "เปิดหรือปิดไฟกลางคืน"
+
+msgid "gece ışığı mavi göz"
+msgstr "ไฟกลางคืน แสงสีฟ้า ถนอมสายตา blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "เปิดคอมพิวเตอร์ค้างไว้"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "เปิดค้าง ไม่สลีป กาแฟ sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "ปิดหน้าจอ จอภาพ display monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "ล็อกคอมพิวเตอร์"
+
+msgid "kilitle kilit lock"
+msgstr "ล็อก กุญแจ lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "เดสก์ท็อป ย่อทั้งหมด minimize all windows"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "เริ่มหรือหยุดชั่วคราว Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro โฟกัส ทำงาน ตัวจับเวลา focus timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "ผลลัพธ์ของ {} กด Enter เพื่อคัดลอก"
+
+msgid "Zamanlayıcı: {}"
+msgstr "ตัวจับเวลา: {}"
+
+msgid "Enter başlatır"
+msgstr "กด Enter เพื่อเริ่ม"
+
+msgid "Parlaklık"
+msgstr "ความสว่าง"
+
+msgid "Enter uygular"
+msgstr "กด Enter เพื่อใช้"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {} กด Enter เพื่อคัดลอก"
+
+msgid "Kurlar alınıyor…"
+msgstr "กำลังดึงอัตราแลกเปลี่ยน…"
+
+msgid "Birazdan burada görünür"
+msgstr "จะปรากฏที่นี่ในไม่ช้า"
+
+msgid "Komut"
+msgstr "คำสั่ง"
+
+msgid "Uygulama"
+msgstr "แอป"
+
+msgid "Windows ayarı"
+msgstr "การตั้งค่า Windows"
+
+msgid "Web'de ara: {}"
+msgstr "ค้นหาในเว็บ: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "เปิดในเบราว์เซอร์เริ่มต้นของคุณ"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "เพิ่มลงในรายการสิ่งที่ต้องทำ: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "ไปยังรายการในเกาะไดนามิก"
+
+msgid "Bugün boş"
+msgstr "วันนี้ว่าง"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "วางไฟล์ลงบนแถบเพื่อให้รออยู่ที่นี่ จากนั้นลากไปยังที่ที่คุณต้องการ"
+
+msgid "Boşalt"
+msgstr "ล้างออก"
+
+msgid "Yapıştırıldı"
+msgstr "วางแล้ว"
+
+msgid "Eklenemedi"
+msgstr "ไม่สามารถเพิ่มได้"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "ไม่มีข้อความที่ใช้ได้ในคลิปบอร์ด"
+
+msgid "Eklenmedi"
+msgstr "ไม่ได้เพิ่ม"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "อาจเป็นรหัสผ่าน หากไม่ใช่ ให้วางลงในกล่องบนการ์ด"
+
+msgid "Panodaki yazı çok uzun"
+msgstr "ข้อความในคลิปบอร์ดยาวเกินไป"
+
+msgid "Metin kopyalanamadı"
+msgstr "ไม่สามารถคัดลอกข้อความได้"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "ข้อความใหม่ กด Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "เพิ่มสิ่งที่พิมพ์บ่อย: ที่อยู่ ลายเซ็น คำตอบสำเร็จรูป คลิกเพื่อวางตรงที่คุณกำลังพิมพ์"
+
+msgid "Panodakini ekle"
+msgstr "เพิ่มจากคลิปบอร์ด"
+
+msgid "Alt"
+msgstr "ล่าง"
+
+msgid "Üst"
+msgstr "บน"
+
+msgid "Sol"
+msgstr "ซ้าย"
+
+msgid "Sağ"
+msgstr "ขวา"
+
+msgid "Barın yeri"
+msgstr "ตำแหน่งแถบ"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "ซ่อนแถบงานของ Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "จะกลับมาเมื่อปิด Solis"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "ซ่อนเมื่อขยายหน้าต่างใหญ่สุด"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "เลื่อนเมาส์ไปที่ขอบหน้าจอเพื่อแสดงกลับมา"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "ปุ่ม Win เปิดเมนูแอป"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "เมื่อปิด จะเปิดเมนูเริ่มของ Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "ให้ Solis แสดง Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "พร้อมช่องค้นหาและปุ่มปิดหน้าต่าง"
+
+msgid "Her widget kendi renginde"
+msgstr "วิดเจ็ตแต่ละตัวใช้สีของตัวเอง"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "เมื่อปิด ทั้งหมดจะใช้สีเน้น"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "ให้มาตรวัดอัปเดตตลอดเวลา"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "เมื่อปิด จะอัปเดตเมื่อเมาส์อยู่บนแถบ"
+
+msgid "Masaüstü düğmesi"
+msgstr "ปุ่มเดสก์ท็อป"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "แถบบางที่ปลายแถบ"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "เล่นเสียงสำหรับนาฬิกาปลุกและตัวจับเวลา"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "เสียงสั้นๆ เมื่อหมดเวลา"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "เริ่มพร้อมคอมพิวเตอร์"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "แถบจะพร้อมเมื่อคุณลงชื่อเข้าใช้"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "แสดงแถบบนทุกจอภาพ"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "บนทุกจอเมื่อเชื่อมต่อหลายจอ"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "ให้ Solis เปิด Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "สิ่งที่คัดลอกจะอยู่ในหน่วยความจำ ส่วนที่ปักหมุดจะถูกเก็บไว้"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "ลากจากตรงนั้นไปยังที่ใดก็ได้"
+
+msgid "Otomatik"
+msgstr "อัตโนมัติ"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "ไม่มีหน้าต่างหรือแอปดังกล่าว"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "ไม่ได้เปิด ปล่อยเพื่อเปิด"
+
+msgid "Duvar kağıdı"
+msgstr "วอลเปเปอร์"
+
+msgid "Duvar kağıdı, açık"
+msgstr "วอลเปเปอร์ สว่าง"
+
+msgid "Windows'a uyan"
+msgstr "ตาม Windows"
+
+msgid "Cam"
+msgstr "กระจก"
+
+msgid "Cam, açık"
+msgstr "กระจก สว่าง"
+
+msgid "Grafit"
+msgstr "แกรไฟต์"
+
+msgid "Tam siyah"
+msgstr "ดำสนิท"
+
+msgid "Gece mavisi"
+msgstr "มิดไนท์"
+
+msgid "Orman"
+msgstr "ป่า"
+
+msgid "Mürdüm"
+msgstr "พลัม"
+
+msgid "Kahve"
+msgstr "กาแฟ"
+
+msgid "Vişne"
+msgstr "เชอร์รี"
+
+msgid "Kâğıt"
+msgstr "กระดาษ"
+
+msgid "Bulut"
+msgstr "เมฆ"
+
+msgid "Nane"
+msgstr "มินต์"
+
+msgid "Lavanta"
+msgstr "ลาเวนเดอร์"
+
+msgid "Şeftali"
+msgstr "พีช"
+
+msgid "Gül"
+msgstr "กุหลาบ"
+
+msgid "Temanınki"
+msgstr "ตามธีม"
+
+msgid "Mavi"
+msgstr "น้ำเงิน"
+
+msgid "Turkuaz"
+msgstr "เขียวอมฟ้า"
+
+msgid "Yeşil"
+msgstr "เขียว"
+
+msgid "Sarı"
+msgstr "เหลือง"
+
+msgid "Turuncu"
+msgstr "ส้ม"
+
+msgid "Kırmızı"
+msgstr "แดง"
+
+msgid "Pembe"
+msgstr "ชมพู"
+
+msgid "Mor"
+msgstr "ม่วง"
+
+msgid "Renksiz"
+msgstr "เรียบ"
+
+msgid "Yumuşak"
+msgstr "นุ่ม"
+
+msgid "Yuvarlak"
+msgstr "มน"
+
+msgid "Köşeli"
+msgstr "คม"
+
+msgid "Adacıklar"
+msgstr "เกาะ"
+
+msgid "Tek şerit"
+msgstr "แถบเดียว"
+
+msgid "Zeminsiz"
+msgstr "ไร้พื้นหลัง"
+
+msgid "Klasik"
+msgstr "คลาสสิก"
+
+msgid "Zar at"
+msgstr "ทอยลูกเต๋า"
+
+msgid "Yazı tura"
+msgstr "โยนเหรียญ"
+
+msgid "Karar ver"
+msgstr "ตัดสินใจ"
+
+msgid "gün"
+msgstr "วัน"
+
+msgid "yılbaşına"
+msgstr "ถึงปีใหม่"
+
+msgid "{} gün"
+msgstr "{} วัน"
+
+msgid "Mola zamanı"
+msgstr "ได้เวลาพักแล้ว"
+
+msgid "Pomodoro bitti"
+msgstr "หมดเวลา Pomodoro"
+
+msgid "Çalışma zamanı"
+msgstr "ได้เวลาทำงานแล้ว"
+
+msgid "Mola bitti"
+msgstr "หมดเวลาพักแล้ว"
+
+msgid "çalış"
+msgstr "ทำงาน"
+
+msgid "mola"
+msgstr "พัก"
+
+msgid "DİSK"
+msgstr "ดิสก์"
+
+msgid "işlem"
+msgstr "กระบวนการ"
+
+msgid "boş"
+msgstr "ว่าง"
+
+msgid "{} disk"
+msgstr "{} ดิสก์"
+
+msgid "Dosya yok"
+msgstr "ไม่มีไฟล์"
+
+msgid "Habere ulaşılamadı"
+msgstr "ไม่สามารถดึงข่าวได้"
+
+msgid "Yazı yok"
+msgstr "ไม่มีข้อความ"
+
+msgid "Gizli yazı"
+msgstr "ข้อความที่ซ่อน"
+
+msgid "Biraz ara ver"
+msgstr "พักสักหน่อย"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "คุณทำงานติดต่อกันมา {} นาทีแล้ว"
+
+msgid "Kapat"
+msgstr "ปิด"
+
+msgid "Yok"
+msgstr "ไม่มี"
+
+msgid "Sessiz"
+msgstr "ปิดเสียง"
+
+msgid "İş yok"
+msgstr "ไม่มีงาน"
+
+msgid "bugün"
+msgstr "วันนี้"
+
+msgid "yarın"
+msgstr "พรุ่งนี้"
+
+msgid "gecikti"
+msgstr "เลยกำหนด"
+
+msgid "Tarihli iş yok"
+msgstr "ไม่มีงานที่มีกำหนด"
+
+msgid "{}, {} sonra"
+msgstr "{} ในอีก {}"
+
+msgid "yağış"
+msgstr "ฝน"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "ไม่มีค่าที่อ่านได้"
+
+msgid "doğuş"
+msgstr "พระอาทิตย์ขึ้น"
+
+msgid "batış"
+msgstr "พระอาทิตย์ตก"
+
+msgid "Süre doldu"
+msgstr "หมดเวลาแล้ว"
+
+msgid "Not ekle"
+msgstr "เพิ่มบันทึก"
+
+msgid "kapalı"
+msgstr "ปิด"
+
+msgid "{} çıkış"
+msgstr "เลิกงาน {}"
+
+msgid "Mesai bitti"
+msgstr "หมดเวลางานแล้ว"
+
+msgid "{}/{} dk"
+msgstr "{}/{} นาที"
+
+msgid "Alışkanlık ekle"
+msgstr "เพิ่มนิสัย"
+
+msgid "Yazı"
+msgstr "หัว"
+
+msgid "Tura"
+msgstr "ก้อย"
+
+msgid "Evet"
+msgstr "ใช่"
+
+msgid "Hayır"
+msgstr "ไม่"
+
+msgid "Bir bardak ekle"
+msgstr "เพิ่มหนึ่งแก้ว"
+
+msgid "Bakılıyor…"
+msgstr "กำลังตรวจสอบ…"
+
+msgid "İndiriliyor…"
+msgstr "กำลังดาวน์โหลด…"
+
+msgid "{} hazır"
+msgstr "{} พร้อมแล้ว"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "คุณใช้เวอร์ชันล่าสุดอยู่แล้ว"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "ไม่สามารถอ่านเวอร์ชันที่เผยแพร่ได้"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "ยังไม่มีเวอร์ชันที่เผยแพร่"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub ส่งคืน {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "ไฟล์ที่ดาวน์โหลดเสียหาย จึงไม่ได้ติดตั้ง"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "ไม่สามารถแทนที่ด้วยเวอร์ชันใหม่ได้"
+
+msgid "İyi"
+msgstr "ดี"
+
+msgid "Makul"
+msgstr "พอใช้"
+
+msgid "Kötü"
+msgstr "แย่"
+
+msgid "Çok kötü"
+msgstr "แย่มาก"
+
+msgid "Tehlikeli"
+msgstr "อันตราย"
+
+msgid "Güneşli"
+msgstr "แดดจัด"
+
+msgid "Parçalı bulutlu"
+msgstr "มีเมฆบางส่วน"
+
+msgid "Az bulutlu"
+msgstr "โปร่งใสเป็นส่วนใหญ่"
+
+msgid "Bulutlu"
+msgstr "มีเมฆมาก"
+
+msgid "Sisli"
+msgstr "มีหมอก"
+
+msgid "Çisenti"
+msgstr "ฝนปรอย"
+
+msgid "Yağmurlu"
+msgstr "ฝนตก"
+
+msgid "Karlı"
+msgstr "หิมะตก"
+
+msgid "Sağanak yağışlı"
+msgstr "ฝนตกหนัก"
+
+msgid "Fırtınalı"
+msgstr "พายุฝนฟ้าคะนอง"
+
+msgid "Temel"
+msgstr "พื้นฐาน"
+
+msgid "Saatler"
+msgstr "นาฬิกา"
+
+msgid "Hava durumu"
+msgstr "สภาพอากาศ"
+
+msgid "Üretkenlik"
+msgstr "ประสิทธิภาพการทำงาน"
+
+msgid "Sistem"
+msgstr "ระบบ"
+
+msgid "Finans"
+msgstr "การเงิน"
+
+msgid "Haber"
+msgstr "ข่าว"
+
+msgid "Uygulama ve dosya"
+msgstr "แอปและไฟล์"
+
+msgid "Ses ve ekran"
+msgstr "เสียงและจอแสดงผล"
+
+msgid "Araçlar"
+msgstr "เครื่องมือ"
+
+msgid "Açık pencereler"
+msgstr "หน้าต่างที่เปิดอยู่"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "ไอคอนของหน้าต่างที่เปิดอยู่"
+
+msgid "Uygulamalar"
+msgstr "แอป"
+
+msgid "Dinamik ada"
+msgstr "เกาะไดนามิก"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "นาฬิกา เพลง และตัวจับเวลา คลิกเพื่อเปิดแผง"
+
+msgid "Uygulama aramasını açar."
+msgstr "เปิดการค้นหาแอป"
+
+msgid "Arama kutusu"
+msgstr "กล่องค้นหา"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "ค้นหาแอป ไฟล์ และการตั้งค่า"
+
+msgid "Hızlı panel"
+msgstr "แผงด่วน"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "เครือข่าย Bluetooth เสียง และความสว่าง เลื่อนล้อเมาส์เพื่อปรับระดับเสียง"
+
+msgid "Tepsi"
+msgstr "ถาดระบบ"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "แอปที่ทำงานในพื้นหลัง"
+
+msgid "Düzenle"
+msgstr "แก้ไข"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "เปิดตัวแก้ไขแถบ"
+
+msgid "Ayraç"
+msgstr "ตัวคั่น"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "เส้นบางๆ ระหว่างวิดเจ็ตสองตัว"
+
+msgid "Ayraç 2"
+msgstr "ตัวคั่น 2"
+
+msgid "Ayraç 3"
+msgstr "ตัวคั่น 3"
+
+msgid "Boşluk"
+msgstr "ช่องว่าง"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "พื้นที่ว่างระหว่างวิดเจ็ตสองตัว"
+
+msgid "Boşluk 2"
+msgstr "ช่องว่าง 2"
+
+msgid "Saat ve tarih"
+msgstr "นาฬิกาและวันที่"
+
+msgid "Saat ve tarih."
+msgstr "เวลาและวันที่"
+
+msgid "Saniyeli saat"
+msgstr "นาฬิกาพร้อมวินาที"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "เวลาพร้อมวินาที"
+
+msgid "Akrepli saat"
+msgstr "นาฬิกาเข็ม"
+
+msgid "Küçük akrepli saat."
+msgstr "นาฬิกาเข็มขนาดเล็ก"
+
+msgid "Yaprak saat"
+msgstr "นาฬิกาพลิก"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "นาฬิกาแบบแผ่นพลิกของสถานีรถไฟเก่า"
+
+msgid "Yazıyla saat"
+msgstr "นาฬิกาตัวอักษร"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "เขียนเวลาเป็นตัวอักษร"
+
+msgid "İkili saat"
+msgstr "นาฬิกาไบนารี"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "ชั่วโมงและนาทีแสดงด้วยไฟแทนตัวเลข"
+
+msgid "Dünya saati"
+msgstr "นาฬิกาโลก"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "เวลาในเมืองอื่น เลื่อนเพื่อเปลี่ยน คลิกเพื่อดูทั้งหมด"
+
+msgid "Dünya ortak saati."
+msgstr "เวลาสากลเชิงพิกัด"
+
+msgid "Takvim yaprağı"
+msgstr "หน้าปฏิทิน"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "วันในสัปดาห์และวันที่ของวันนี้"
+
+msgid "Hafta numarası"
+msgstr "หมายเลขสัปดาห์"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "สัปดาห์ที่เท่าไรของปี"
+
+msgid "Günün ilerleyişi"
+msgstr "ความคืบหน้าของวัน"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "ผ่านไปกี่เปอร์เซ็นต์ของวันแล้ว"
+
+msgid "Yılın ilerleyişi"
+msgstr "ความคืบหน้าของปี"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "ผ่านไปกี่เปอร์เซ็นต์ของปีแล้ว"
+
+msgid "Yılbaşına kalan"
+msgstr "นับถอยหลังปีใหม่"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "เหลืออีกกี่วันจะถึงปีใหม่"
+
+msgid "Ay evresi"
+msgstr "ข้างขึ้นข้างแรม"
+
+msgid "Ayın bu geceki hali."
+msgstr "ดวงจันทร์ในคืนนี้"
+
+msgid "Kronometre"
+msgstr "นาฬิกาจับเวลา"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "คลิกเพื่อเปิด คลิกกลางเพื่อเริ่มหรือหยุด"
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "คลิกเพื่อตั้งเวลา คลิกกลางเพื่อเปิดหรือปิด"
+
+msgid "Mesai bitimi"
+msgstr "เวลาเลิกงาน"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "เวลาที่เหลือก่อนเลิกงาน คลิกเพื่อตั้งชั่วโมง"
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "อุณหภูมิปัจจุบันและพยากรณ์รายชั่วโมง"
+
+msgid "Yarının havası"
+msgstr "อากาศพรุ่งนี้"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "อุณหภูมิสูงสุดและต่ำสุดของพรุ่งนี้"
+
+msgid "Saatlik hava"
+msgstr "อากาศรายชั่วโมง"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "สภาพอากาศในอีกสี่ชั่วโมงข้างหน้า"
+
+msgid "Yağış ihtimali"
+msgstr "โอกาสฝนตก"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "โอกาสฝนตกสูงสุดในอีกไม่กี่ชั่วโมงข้างหน้า"
+
+msgid "Rüzgar"
+msgstr "ลม"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "ความเร็วและทิศทางลม"
+
+msgid "Nem"
+msgstr "ความชื้น"
+
+msgid "Havadaki nem oranı."
+msgstr "ความชื้นในอากาศ"
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "ดัชนี UV สูงสุดของวันนี้"
+
+msgid "Gün doğumu ve batımı"
+msgstr "พระอาทิตย์ขึ้นและตก"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "เวลาพระอาทิตย์ขึ้นหรือตกครั้งถัดไป"
+
+msgid "Hava kalitesi"
+msgstr "คุณภาพอากาศ"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "ดัชนีคุณภาพอากาศยุโรป ค่าต่ำคือดี"
+
+msgid "Ajanda"
+msgstr "กำหนดการ"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "ปฏิทินและรายการสิ่งที่ต้องทำรวมกัน: งานถัดไปและไทม์ไลน์วันนี้"
+
+msgid "Sıradaki iş"
+msgstr "งานถัดไป"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "รายการแรกในสิ่งที่ต้องทำของคุณ"
+
+msgid "İşlerin ilerleyişi"
+msgstr "ความคืบหน้าของงาน"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "ทำสิ่งที่ต้องทำเสร็จไปกี่รายการแล้ว"
+
+msgid "Bugünün işleri"
+msgstr "งานวันนี้"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "จำนวนงานสำหรับวันนี้"
+
+msgid "Yaklaşan gün"
+msgstr "วันสำคัญที่กำลังจะมาถึง"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "งานที่ระบุวันที่ซึ่งใกล้ที่สุดและจำนวนวันที่เหลือ"
+
+msgid "Zamanlayıcı"
+msgstr "ตัวจับเวลา"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "คลิกเพื่อตั้งเวลา คลิกกลางเพื่อเริ่มหรือหยุดชั่วคราว"
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "ตัวจับเวลาทำงานและพัก คลิกเพื่อตั้งค่า คลิกกลางเพื่อเริ่ม"
+
+msgid "Alışkanlıklar"
+msgstr "นิสัย"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "นิสัยที่คุณทำสำเร็จแล้ววันนี้"
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "เวลาที่คุณทำงานต่อเนื่องโดยไม่พัก จะแจ้งเตือนเมื่อครบเวลา คลิกเพื่อตั้งค่า"
+
+msgid "Ekran süresi"
+msgstr "เวลาหน้าจอ"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "เวลาที่ใช้หน้าคอมพิวเตอร์วันนี้"
+
+msgid "Son kopyalanan"
+msgstr "คัดลอกล่าสุด"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "ข้อความในคลิปบอร์ด เก็บไว้ในหน่วยความจำเท่านั้น คลิกเพื่อดูประวัติ"
+
+msgid "Not"
+msgstr "บันทึก"
+
+msgid "Su"
+msgstr "น้ำดื่ม"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "จำนวนแก้วที่ดื่ม คลิกกลางเพื่อเพิ่ม คลิกเพื่อตั้งเป้าหมาย"
+
+msgid "Sayaç"
+msgstr "ตัวนับ"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "นับด้วยล้อเมาส์หรือคลิกกลาง คลิกเพื่อตั้งค่า"
+
+msgid "Selamlama"
+msgstr "คำทักทาย"
+
+msgid "Saate göre kısa bir selam."
+msgstr "คำทักทายสั้นๆ ตามช่วงเวลาของวัน"
+
+msgid "Bellek kullanımı."
+msgstr "การใช้หน่วยความจำ"
+
+msgid "İşlemci kullanımı."
+msgstr "การใช้โปรเซสเซอร์"
+
+msgid "Ekran kartı kullanımı."
+msgstr "การใช้การ์ดจอ"
+
+msgid "İşlemci grafiği"
+msgstr "กราฟโปรเซสเซอร์"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "การใช้โปรเซสเซอร์ล่าสุด"
+
+msgid "Sistem çubukları"
+msgstr "แถบระบบ"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "โปรเซสเซอร์ หน่วยความจำ การ์ดจอ และดิสก์รวมกัน"
+
+msgid "En çok bellek"
+msgstr "ใช้หน่วยความจำสูงสุด"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "แอปที่ใช้หน่วยความจำมากที่สุด"
+
+msgid "İşlem sayısı"
+msgstr "จำนวนโปรเซส"
+
+msgid "Çalışan işlem sayısı."
+msgstr "จำนวนโปรเซสที่กำลังทำงานอยู่"
+
+msgid "Windows diskinde boş yer."
+msgstr "พื้นที่ว่างบนดิสก์ Windows"
+
+msgid "Diskler"
+msgstr "ดิสก์"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "พื้นที่ว่างรวมในทุกดิสก์"
+
+msgid "Ağ hızı"
+msgstr "ความเร็วเครือข่าย"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "ความเร็วดาวน์โหลดและอัปโหลดปัจจุบัน"
+
+msgid "Bağlantı"
+msgstr "การเชื่อมต่อ"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "ชื่อเครือข่ายของคุณ"
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "เวลาไปกลับไปยังอินเทอร์เน็ต"
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "ที่อยู่เครือข่ายของคอมพิวเตอร์นี้ คลิกเพื่อดูรายละเอียด"
+
+msgid "Kulaklık şarjı"
+msgstr "แบตเตอรี่หูฟัง"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "แบตเตอรี่ของหูฟังไร้สายหรือ Bluetooth"
+
+msgid "Pil yüzdesi."
+msgstr "เปอร์เซ็นต์แบตเตอรี่"
+
+msgid "Açık kalma süresi"
+msgstr "ระยะเวลาทำงาน"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "คอมพิวเตอร์เปิดมานานแค่ไหนแล้ว"
+
+msgid "Piyasalar"
+msgstr "ตลาด"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "สกุลเงิน ทองคำ คริปโต และหุ้นรวมกัน"
+
+msgid "Dolar kaç lira."
+msgstr "ดอลลาร์เป็นลีรา"
+
+msgid "Euro kaç lira."
+msgstr "ยูโรเป็นลีรา"
+
+msgid "Sterlin kaç lira."
+msgstr "ปอนด์เป็นลีรา"
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "ราคาทองคำต่อกรัมที่คำนวณจากราคาออนซ์"
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin เป็นดอลลาร์"
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum เป็นดอลลาร์"
+
+msgid "Borsa İstanbul endeksi."
+msgstr "ดัชนีตลาดหลักทรัพย์อิสตันบูล"
+
+msgid "Hisse"
+msgstr "หุ้น"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "หุ้นรายตัว เลื่อนเพื่อเปลี่ยน"
+
+msgid "Döviz çevirici"
+msgstr "แปลงสกุลเงิน"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "ป้อนจำนวนเงินแล้วดูในสกุลเงินอื่น"
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "ข่าวล่าสุด เลื่อนเพื่อดู คลิกเพื่อเปิดรายการ"
+
+msgid "Dünya haberleri"
+msgstr "ข่าวต่างประเทศ"
+
+msgid "Dünyadan son haberler."
+msgstr "ข่าวล่าสุดจากทั่วโลก"
+
+msgid "Ekonomi haberleri"
+msgstr "ข่าวเศรษฐกิจ"
+
+msgid "Ekonomiden son haberler."
+msgstr "ข่าวเศรษฐกิจล่าสุด"
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "ข่าววิทยาศาสตร์และเทคโนโลยีล่าสุด"
+
+msgid "Spor haberleri"
+msgstr "ข่าวกีฬา"
+
+msgid "Spordan son haberler."
+msgstr "ข่าวกีฬาล่าสุด"
+
+msgid "Sağlık haberleri"
+msgstr "ข่าวสุขภาพ"
+
+msgid "Sağlıktan son haberler."
+msgstr "ข่าวสุขภาพล่าสุด"
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "ข่าววัฒนธรรมและศิลปะล่าสุด"
+
+msgid "Sık açtıkların"
+msgstr "รายการโปรดของคุณ"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "แอปที่คุณเปิดบ่อยที่สุด"
+
+msgid "Son dosya"
+msgstr "ไฟล์ล่าสุด"
+
+msgid "En son açtığın dosya."
+msgstr "ไฟล์ที่คุณเปิดล่าสุด"
+
+msgid "Son indirilen"
+msgstr "ดาวน์โหลดล่าสุด"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "ไฟล์ที่ดาวน์โหลดล่าสุด คลิกเพื่อดูรายการ"
+
+msgid "Pencere sayısı"
+msgstr "จำนวนหน้าต่าง"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "จำนวนหน้าต่างที่เปิดอยู่ คลิกเพื่อเปิดตัวสลับหน้าต่าง"
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "เปิด File Explorer"
+
+msgid "İndirilenler"
+msgstr "ดาวน์โหลด"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "เปิดโฟลเดอร์ดาวน์โหลด"
+
+msgid "Belgeler"
+msgstr "เอกสาร"
+
+msgid "Belgeler klasörünü açar."
+msgstr "เปิดโฟลเดอร์เอกสาร"
+
+msgid "Resimler"
+msgstr "รูปภาพ"
+
+msgid "Resimler klasörünü açar."
+msgstr "เปิดโฟลเดอร์รูปภาพ"
+
+msgid "Ekran görüntüleri"
+msgstr "ภาพหน้าจอ"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "เปิดโฟลเดอร์ภาพหน้าจอ"
+
+msgid "Çöp kutusu"
+msgstr "ถังรีไซเคิล"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "จำนวนไฟล์ภายใน คลิกเพื่อเปิดและจะไม่ล้างข้อมูล"
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "ย่อหน้าต่างทั้งหมด คลิกอีกครั้งเพื่อนำกลับมา"
+
+msgid "Görev görünümü"
+msgstr "มุมมองงาน"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "เปิดมุมมองงานของ Windows"
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "เปิดตัวจัดการงาน"
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "เลื่อนเพื่อปรับระดับเสียง คลิกเพื่อปิดเสียง"
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "คลิกเพื่อปิดหรือเปิดเสียงไมโครโฟน"
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "เลื่อนเพื่อปรับความสว่างหน้าจอ"
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "สลับ Windows ระหว่างโหมดมืดและสว่าง"
+
+msgid "Çalan parça"
+msgstr "กำลังเล่น"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "ปกและชื่อเพลงปัจจุบัน คลิกเพื่อหยุดชั่วคราว"
+
+msgid "Müzik düğmeleri"
+msgstr "ปุ่มควบคุมเพลง"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "ก่อนหน้า หยุดชั่วคราว ถัดไป"
+
+msgid "Windows ayarlarını açar."
+msgstr "เปิดการตั้งค่า Windows"
+
+msgid "Bilgisayarı kilitler."
+msgstr "ล็อกคอมพิวเตอร์"
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "จับภาพพื้นที่ที่คุณเลือก"
+
+msgid "Hesap makinesi"
+msgstr "เครื่องคิดเลข"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "เครื่องคิดเลขด่วนที่เปิดบนแถบ"
+
+msgid "Pano geçmişi"
+msgstr "ประวัติคลิปบอร์ด"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "เปิดรายการสิ่งที่คุณคัดลอก"
+
+msgid "Şifre üret"
+msgstr "สร้างรหัสผ่าน"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "สุ่มรหัสผ่าน 16 ตัวอักษรใส่คลิปบอร์ด"
+
+msgid "Zar"
+msgstr "ลูกเต๋า"
+
+msgid "Tıklayınca zar atar."
+msgstr "คลิกเพื่อทอยลูกเต๋า"
+
+msgid "Tıklayınca para atar."
+msgstr "คลิกเพื่อโยนเหรียญ"
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "ตัดสินใจไม่ได้ก็คลิก: ใช่หรือไม่ใช่?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "งาน เกม โรงเรียน: แยกแถบให้แต่ละอย่าง เลื่อนเพื่อสลับ คลิกเพื่อดูรายการ"
+
+msgid "Dosya rafı"
+msgstr "ชั้นวางไฟล์"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "วางไฟล์บนแถบแล้วไฟล์จะรออยู่ที่นี่ จากนั้นลากไปที่ไหนก็ได้"
+
+msgid "Hazır metinler"
+msgstr "ข้อความสำเร็จรูป"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "ข้อความที่คุณพิมพ์บ่อย คลิกเพื่อวางตรงตำแหน่งที่กำลังพิมพ์"
+
+msgid "Renk seçici"
+msgstr "ตัวเลือกสี"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "คัดลอกรหัสสีของสีใดก็ได้บนหน้าจอ"
+
+msgid "Ekrandan yazı kopyala"
+msgstr "คัดลอกข้อความจากหน้าจอ"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "อ่านข้อความในพื้นที่ที่เลือกแล้วคัดลอก ภาพจะไม่ออกจากคอมพิวเตอร์ของคุณ"
+
+msgid "Dünya saatleri"
+msgstr "นาฬิกาโลก"
+
+msgid "Takvim"
+msgstr "ปฏิทิน"
+
+msgid "Güneş"
+msgstr "ดวงอาทิตย์"
+
+msgid "Beş günlük hava"
+msgstr "พยากรณ์อากาศ 5 วัน"
+
+msgid "Yapılacaklar"
+msgstr "สิ่งที่ต้องทำ"
+
+msgid "Bellek kullananlar"
+msgstr "แอปที่ใช้หน่วยความจำ"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "หูฟังและอุปกรณ์"
+
+msgid "Grafik"
+msgstr "แผนภูมิ"
+
+msgid "Haberler"
+msgstr "ข่าวสาร"
+
+msgid "Müzik"
+msgstr "เพลง"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "ไม่สามารถอ่านเครือข่ายได้ คุณอาจต้องอนุญาตการเข้าถึงตำแหน่งใน Windows"
+
+msgid "Ağlar aranamadı."
+msgstr "ไม่สามารถค้นหาเครือข่ายได้"
+
+msgid "Parola yanlış."
+msgstr "รหัสผ่านไม่ถูกต้อง"
+
+msgid "Bağlanılamadı."
+msgstr "ไม่สามารถเชื่อมต่อได้"
+
+msgid "Ağlar aranıyor…"
+msgstr "กำลังค้นหาเครือข่าย…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "กำลังเชื่อมต่อกับ {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "ลากวิดเจ็ตมาวางที่นี่"
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "กระดานว่าง คลิกขวาเพื่อแก้ไข"
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "พิมพ์ชื่อเมือง แล้วกด Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "สภาพอากาศมาจาก open-meteo.com จะส่งเฉพาะชื่อเมืองที่คุณพิมพ์เท่านั้น"
+
+msgid "Yeniden dene"
+msgstr "ลองอีกครั้ง"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "งานใหม่ กด Enter"
+
+msgid "{} için görev"
+msgstr "งานสำหรับ {}"
+
+msgid "Liste boş."
+msgstr "รายการว่าง"
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "เขียนสิ่งที่คิดอยู่ ระบบจะบันทึกให้อัตโนมัติ"
+
+msgid "Bir bardak daha"
+msgstr "อีกหนึ่งแก้ว"
+
+msgid "Tutar"
+msgstr "จำนวนเงิน"
+
+msgid "Çalan bir şey yok"
+msgstr "ไม่มีอะไรกำลังเล่น"
+
+msgid "Burası boş"
+msgstr "ไม่มีอะไรที่นี่"
+
+msgid "Sonuç yok"
+msgstr "ไม่พบผลลัพธ์"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "ข้อความ รูปภาพ และไฟล์ที่คุณคัดลอกจะรออยู่ที่นี่ โดยเก็บไว้ในหน่วยความจำเท่านั้น รายการที่ปักหมุดจะยังคงอยู่แม้รีสตาร์ท"
+
+msgid "Kopyaladıklarında ara"
+msgstr "ค้นหาสิ่งที่คุณคัดลอก"
+
+msgid "Tut ve sürükle"
+msgstr "กดค้างแล้วลาก"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "คลิกเพื่อคัดลอกสี กด Esc เพื่อยกเลิก"
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "ลากคลุมข้อความเพื่อเลือก กด Esc เพื่อยกเลิก"
+
+msgid "Klasör adı"
+msgstr "ชื่อโฟลเดอร์"
+
+msgid "Paneli düzenle"
+msgstr "แก้ไขแผง"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "ลากการ์ด และเลือกการ์ดใหม่ด้านล่าง"
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "แผงว่าง ใช้ไอคอนดินสอเพื่อเพิ่มการ์ด"
+
+msgid "Göstermek istediklerini seç"
+msgstr "เลือกสิ่งที่จะแสดง"
+
+msgid "Pil %{}"
+msgstr "แบตเตอรี่ {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "แบตเตอรี่ {}% กำลังชาร์จ"
+
+msgid "Ağ parolası"
+msgstr "รหัสผ่านเครือข่าย"
+
+msgid "Bağlan"
+msgstr "เชื่อมต่อ"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "ไม่มีแอปที่กำลังเล่นเสียงอยู่ในขณะนี้"
+
+msgid "Uygulama sesleri"
+msgstr "ระดับเสียงของแอป"
+
+msgid "En çok kullandıkların"
+msgstr "ใช้บ่อยที่สุด"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "คลิกสิ่งที่ต้องการใส่ใน “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "นำออกจากโฟลเดอร์"
+
+msgid "Klasöre ekle"
+msgstr "เพิ่มลงในโฟลเดอร์"
+
+msgid "Uygula"
+msgstr "นำไปใช้"
+
+msgid "Klasörünü göster"
+msgstr "แสดงในโฟลเดอร์"
+
+msgid "Uygulama ara"
+msgstr "ค้นหาแอป"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "ค้นหาแอป ไฟล์ การตั้งค่า หรือคำนวณ"
+
+msgid "Widget'lar"
+msgstr "วิดเจ็ต"
+
+msgid "Görünüm"
+msgstr "รูปลักษณ์"
+
+msgid "Widget ara"
+msgstr "ค้นหาวิดเจ็ต"
+
+msgid "Bu adda bir widget yok"
+msgstr "ไม่มีวิดเจ็ตชื่อนี้"
+
+msgid "Vurgu rengi"
+msgstr "สีเน้น"
+
+msgid "Köşeler"
+msgstr "มุม"
+
+msgid "Bar düzeni"
+msgstr "รูปแบบแถบ"
+
+msgid "Doluluk"
+msgstr "ความทึบ"
+
+msgid "Kalınlık"
+msgstr "ความหนา"
+
+msgid "{} piksel"
+msgstr "{} พิกเซล"
+
+msgid "Dil"
+msgstr "ภาษา"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "การอัปเดตมาจาก Microsoft Store"
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "จะตรวจสอบเวอร์ชันใหม่เมื่อคุณคลิกเท่านั้น โดยไม่มีการส่งข้อมูลใดๆ"
+
+msgid "Güncelle"
+msgstr "อัปเดต"
+
+msgid "Denetle"
+msgstr "ตรวจสอบ"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "ลากไปที่แถบหรือคลิก ดึงออกจากแถบเพื่อนำออก"
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "รูปแบบคลาสสิกเก็บวิดเจ็ตแยกต่างหาก เมื่อสลับกลับของเดิมจะกลับมาเหมือนเดิม"
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "ตัวเลือกของคุณจะมีผลทันที"
+
+msgid "Ayar dosyasını aç"
+msgstr "เปิดไฟล์การตั้งค่า"
+
+msgid "Ara"
+msgstr "ค้นหา"
+
+msgid "Pil yok"
+msgstr "ไม่มีแบตเตอรี่"
+
+msgid "Müzik yok"
+msgstr "ไม่มีเพลง"
+
+msgid "Açık pencere yok"
+msgstr "ไม่มีหน้าต่างที่เปิดอยู่"
+
+msgid "Önceki"
+msgstr "ก่อนหน้า"
+
+msgid "Sonraki"
+msgstr "ถัดไป"
+
+msgid "Oynat"
+msgstr "เล่น"
+
+msgid "Sil"
+msgstr "ลบ"
+
+msgid "Hepsini sil"
+msgstr "ลบทั้งหมด"
+
+msgid "Geri"
+msgstr "ย้อนกลับ"
+
+msgid "Geri al"
+msgstr "เลิกทำ"
+
+msgid "İleri al"
+msgstr "ทำซ้ำ"
+
+msgid "Uyut"
+msgstr "สลีป"
+
+msgid "Yeniden başlat"
+msgstr "รีสตาร์ท"
+
+msgid "Bilgisayarı kapat"
+msgstr "ปิดเครื่อง"
+
+msgid "Resim"
+msgstr "รูปภาพ"
+
+msgid "UV endeksi"
+msgstr "ดัชนี UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "สัปดาห์"
+
+msgid "nem"
+msgstr "ความชื้น"
+
+msgid "bardak"
+msgstr "แก้ว"
+
+msgid "kurulu"
+msgstr "ตั้งแล้ว"
+
+msgid "km/sa {}"
+msgstr "กม./ชม. {}"
+
+msgid "zamanlayıcı"
+msgstr "ตัวจับเวลา"
+
+msgid "Alarm"
+msgstr "นาฬิกาปลุก"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "ติดตั้งแล้ว กำลังรีสตาร์ท"
+
+msgid "Ekran görüntüsü"
+msgstr "ภาพหน้าจอ"
+
+msgid "Dikkat istiyor"
+msgstr "ต้องการความสนใจ"
+
+msgid "Etkin"
+msgstr "ใช้งานอยู่"
+
+msgid "Simge durumunda"
+msgstr "ย่อขนาดอยู่"
+
+msgid "Açık değil"
+msgstr "ไม่ได้เปิด"
+
+msgid "{} ile aç"
+msgstr "เปิดด้วย {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "แอปนี้ไม่สามารถเปิดไฟล์ได้"
+
+msgid "Hizalama"
+msgstr "การจัดแนว"
+
+msgid "Solda"
+msgstr "ซ้าย"
+
+msgid "Ortada"
+msgstr "กึ่งกลาง"
+
+msgid "Sağda"
+msgstr "ขวา"
+
+msgid "Üstte"
+msgstr "ด้านบน"
+
+msgid "Altta"
+msgstr "ด้านล่าง"
+
+msgid "Sabitle"
+msgstr "ปักหมุด"
+
+msgid "Sabitlenemedi"
+msgstr "ไม่สามารถปักหมุดได้"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "ไม่มีพื้นที่เหลือสำหรับรายการที่ปักหมุด"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "ล้างทั้งหมดยกเว้นที่ปักหมุด"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "ข้อความที่ดูเหมือนรหัสผ่านจะไม่ถูกบันทึกลงดิสก์"
+
+msgid "Açılamadı"
+msgstr "ไม่สามารถเปิดได้"
+
+msgid "Solis'e hoş geldin"
+msgstr "ยินดีต้อนรับสู่ Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "คุณต้องการให้ Solis ทำงานใดแทน Windows?"
+
+msgid "Önce dene"
+msgstr "ลองใช้ก่อน"
+
+msgid "Başla"
+msgstr "เริ่ม"
+
+msgid "Dosya Gezgini"
+msgstr "File Explorer"
+
+msgid "Renk"
+msgstr "สี"
+
+msgid "Kendi rengi"
+msgstr "สีของตัวเอง"
+
+msgid "Bedava oyun"
+msgstr "เกมฟรี"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "เกมที่แจกฟรีบน Epic Games ตอนนี้และเวลาที่เหลือ"
+
+msgid "Steam indirimleri"
+msgstr "ดีล Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "ดีลแนะนำจาก Steam เลื่อนเพื่อดู คลิกเพื่อเปิดรายการ"
+
+msgid "Uygulama süreleri"
+msgstr "เวลาใช้งานแอป"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "คุณใช้เวลาในแต่ละแอปนานแค่ไหน ข้อมูลจะไม่ออกจากพีซีของคุณ"
+
+msgid "Bedava oyunlar"
+msgstr "เกมฟรี"
+
+msgid "Yılbaşı efekti"
+msgstr "เอฟเฟกต์ปีใหม่"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "ติดต่อร้านค้าไม่ได้"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "ไม่สามารถติดต่อร้านค้าได้ จะลองใหม่อีกครั้งเร็วๆ นี้"
+
+msgid "Şu an bedava oyun yok"
+msgstr "ยังไม่มีเกมฟรีในขณะนี้"
+
+msgid "Şu an indirim yok"
+msgstr "ยังไม่มีดีลในขณะนี้"
+
+msgid "Saymaya başladı"
+msgstr "เริ่มนับแล้ว"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "เริ่มนับแล้ว แอปจะปรากฏที่นี่หลังจากใช้งานครบหนึ่งนาที"
+
+msgid "Bedava"
+msgstr "ฟรี"
+
+msgid "Sırada"
+msgstr "ถัดไป"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "ลด {}% จาก {}"
+
+msgid "Son 7 gün"
+msgstr "7 วันที่ผ่านมา"
+
+msgid "{} kaldı"
+msgstr "เหลือ {}"
+
+msgid "{} sonra"
+msgstr "ใน {}"
+
+msgid "Diğer uygulamalar"
+msgstr "แอปเพิ่มเติม"
+
+msgid "Saniyeyi göster"
+msgstr "แสดงวินาที"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "แอปนี้ไม่ได้เล่นเสียงอยู่"
+
+msgid "Yeni not"
+msgstr "บันทึกใหม่"
+
+msgid "{} harf"
+msgstr "{} ตัวอักษร"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "วันนี้ว่าง พิมพ์ด้านล่าง: พรุ่งนี้ 15:00 หมอฟัน"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "งานใหม่: พรุ่งนี้ 15:00 หมอฟัน"
+
+msgid "Henüz not yok"
+msgstr "ยังไม่มีบันทึก"
+
+msgid "Bulunamadı"
+msgstr "ไม่พบ"
+
+msgid "Not rengi {}"
+msgstr "สีบันทึก {}"
+
+msgid "Üstte tut"
+msgstr "แสดงไว้ด้านบนเสมอ"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "สมุดบันทึกของคุณ คลิกเพื่อเปิดบันทึกตามสี"
+
+msgid "Notlar"
+msgstr "บันทึก"
+
+msgid "Tuşlar"
+msgstr "ปุ่ม"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "กดดินสอแล้วเลือกปุ่มที่คุณต้องการ"
+
+msgid "Hızlı ayarlar"
+msgstr "การตั้งค่าด่วน"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "เรียน เกม งาน: จัดวางแอปบนหน้าจอสำหรับแต่ละอย่าง คลิกเดียวก็เปิดและจัดเรียงให้ทันที"
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "เรียน เกม งาน: คลิกเดียวเปิดแอปและจัดวางให้เข้าที่"
+
+msgid "Yeni düzen"
+msgstr "เลย์เอาต์ใหม่"
+
+msgid "Diğerlerini küçült"
+msgstr "ย่อหน้าต่างอื่น"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "หรือบันทึกหน้าต่างปัจจุบันโดยตั้งชื่อ"
+
+msgid "Bölünüş {}"
+msgstr "การแบ่ง {}"
+
+msgid "Uygulama seç"
+msgstr "เลือกแอป"
+
+msgid "Düzenin adı"
+msgstr "ชื่อเลย์เอาต์"
+
+msgid "Ders"
+msgstr "เรียน"
+
+msgid "Oyun"
+msgstr "เกม"
+
+msgid "İş"
+msgstr "งาน"
+
+msgid "Kaydet"
+msgstr "บันทึก"
+
+msgid "Aranıyor"
+msgstr "กำลังค้นหา"
+
+msgid "GIF indirilemedi"
+msgstr "ไม่สามารถดาวน์โหลด GIF ได้"
+
+msgid "Emoji grubu {}"
+msgstr "กลุ่มอิโมจิ {}"
+
+msgid "Ten rengi"
+msgstr "สีผิว"
+
+msgid "Emoji"
+msgstr "อิโมจิ"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "คาโอโมจิ"
+
+msgid "Semboller"
+msgstr "สัญลักษณ์"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "ค้นหาอิโมจิ คลิกขวาเพื่อเก็บ"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "สิทธิ์ในการอ่านการแจ้งเตือน Windows ปิดอยู่"
+
+msgid "{} bildirim"
+msgstr "{} การแจ้งเตือน"
+
+msgid "Gönderildi"
+msgstr "ส่งแล้ว"
+
+msgid "Gönderiliyor"
+msgstr "กำลังส่ง"
+
+msgid "Sunucu bulunamadı"
+msgstr "ไม่พบเซิร์ฟเวอร์"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "ไม่ยอมรับที่อยู่หรือรหัสผ่านแอป"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "เซิร์ฟเวอร์ปิดการเชื่อมต่อ"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "ที่อยู่ผู้รับดูไม่ถูกต้อง"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "ป้อนรหัสผ่านแอปอีกครั้ง"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "ป้อนที่อยู่และรหัสผ่านแอปของคุณ"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook และ Hotmail ปิดการใช้งานรหัสผ่านแอปแล้ว บัญชีเหล่านี้จึงไม่สามารถเชื่อมต่อได้"
+
+msgid "Bağlanıyor"
+msgstr "กำลังเชื่อมต่อ"
+
+msgid "Bu postada yazı yok"
+msgstr "อีเมลนี้ไม่มีข้อความ"
+
+msgid "Konu yok"
+msgstr "ไม่มีหัวข้อ"
+
+msgid "{} yeni posta"
+msgstr "{} อีเมลใหม่"
+
+msgid "Ekler: {}"
+msgstr "ไฟล์แนบ: {}"
+
+msgid "Gönder"
+msgstr "ส่ง"
+
+msgid "Postanı bağla"
+msgstr "เชื่อมต่ออีเมลของคุณ"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "พีซีของคุณจะเชื่อมต่อกับเซิร์ฟเวอร์อีเมลโดยตรง รหัสผ่านจะเก็บไว้ในห้องนิรภัยของ Windows ไม่มีใครอื่นเห็นอีเมลของคุณ"
+
+msgid "Posta adresin"
+msgstr "ที่อยู่อีเมลของคุณ"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "รหัสผ่านแอป (ไม่ใช่รหัสผ่านปกติ)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "รับรหัสผ่านได้ที่ไหน?"
+
+msgid "Sunucular"
+msgstr "เซิร์ฟเวอร์"
+
+msgid "Yeni posta"
+msgstr "อีเมลใหม่"
+
+msgid "Tarayıcıda aç"
+msgstr "เปิดในเบราว์เซอร์"
+
+msgid "Hesaptan çık"
+msgstr "ออกจากระบบ"
+
+msgid "Gelen kutusu boş"
+msgstr "กล่องจดหมายว่าง"
+
+msgid "Okumak için bir posta seç"
+msgstr "เลือกอีเมลเพื่ออ่าน"
+
+msgid "Kime: {}"
+msgstr "ถึง: {}"
+
+msgid "Kime"
+msgstr "ถึง"
+
+msgid "Konu"
+msgstr "หัวข้อ"
+
+msgid "Cevapla"
+msgstr "ตอบกลับ"
+
+msgid "Yazını buraya yaz"
+msgstr "เขียนข้อความของคุณที่นี่"
+
+msgid "Her şeye baktın"
+msgstr "คุณดูครบทั้งหมดแล้ว"
+
+msgid "Bildirim ayarları"
+msgstr "การตั้งค่าการแจ้งเตือน"
+
+msgid "Rahatsız etme"
+msgstr "ห้ามรบกวน"
+
+msgid "Hepsini temizle"
+msgstr "ล้างทั้งหมด"
+
+msgid "Bildirim yok"
+msgstr "ไม่มีการแจ้งเตือน"
+
+msgid "İzin sayfasını aç"
+msgstr "เปิดหน้าสิทธิ์"
+
+msgid "Bildirimi kaldır"
+msgstr "ปิดการแจ้งเตือน"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "การแจ้งเตือนจากพีซีและอีเมลรวมอยู่ที่เดียว"
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "กล่องจดหมายของคุณ: อ่าน ตอบกลับ เขียนอีเมลใหม่"
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "เปิดหน้าต่างอิโมจิ GIF และสัญลักษณ์"
+
+msgid "Posta"
+msgstr "อีเมล"
+
+msgid "Bilgisayar"
+msgstr "พีซี"
+
+msgid "Bu deftere ad ver"
+msgstr "ตั้งชื่อสมุดบันทึกนี้"
+
+msgid "Defter {}, {} not"
+msgstr "สมุดบันทึก {}, {} บันทึก"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "เพิ่มรายการ กด Enter"
+
+msgid "Liste"
+msgstr "รายการตรวจสอบ"
+
+msgid "Hatırlat"
+msgstr "เตือนความจำ"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "เมื่อไหร่? เช่น พรุ่งนี้ 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "ไม่สามารถเข้าถึง GIF ได้ในขณะนี้"
+
+msgid "Güneş arkadaş"
+msgstr "เพื่อนพระอาทิตย์"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "พระอาทิตย์ของ Solis อยู่บนแถบ: กระโดด กะพริบตา เต้นตามเพลง และหลับตอนกลางคืน คลิกเพื่อให้ดีใจ"
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "แสดงระดับเสียง Solis เมื่อกดปุ่มเสียง"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "ไม่แสดงกล่องเสียงของ Windows ระดับเสียงจะแสดงบนเกาะแทน"
+
+msgid "Sabitlenenler"
+msgstr "ปักหมุดไว้"
+
+msgid "Tümü"
+msgstr "ทั้งหมด"
+
+msgid "Başlat'a sabitle"
+msgstr "ปักหมุดที่เมนูเริ่ม"
+
+msgid "Başlat'tan kaldır"
+msgstr "เลิกปักหมุดจากเมนูเริ่ม"
+
+msgid "5 dk sonra"
+msgstr "ในอีก 5 นาที"
+
+msgid "Petrol"
+msgstr "น้ำมันปิโตรเลียม"
+
+msgid "Zeytin"
+msgstr "มะกอก"
+
+msgid "Kehribar"
+msgstr "อำพัน"
+
+msgid "Çelik"
+msgstr "เหล็ก"
+
+msgid "Kum"
+msgstr "ทราย"
+
+msgid "Gökyüzü"
+msgstr "ท้องฟ้า"
+
+msgid "Limon"
+msgstr "มะนาว"
+
+msgid "Kutup ışığı"
+msgstr "แสงออโรรา"
+
+msgid "Lagün"
+msgstr "ลากูน"
+
+msgid "Neon"
+msgstr "นีออน"
+
+msgid "Böğürtlen"
+msgstr "เบอร์รี"
+
+msgid "Pamuk şeker"
+msgstr "สายไหม"
+
+msgid "Limonata"
+msgstr "น้ำมะนาว"
+
+msgid "Damla"
+msgstr "หยดน้ำ"
+
+msgid "Buğu"
+msgstr "หมอกบาง"
+
+msgid "Billur"
+msgstr "ควอตซ์"
+
+msgid "Sis"
+msgstr "หมอก"
+
+msgid "Göl"
+msgstr "ทะเลสาบ"
+
+msgid "Hava"
+msgstr "อากาศ"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "แขวนไฟสีสันสวยงามไว้ตามแนวแถบ"
+
+msgid "Yan uygulamalar"
+msgstr "แอปด้านข้าง"
+
+msgid "Yan uygulamalar 2"
+msgstr "แอปด้านข้าง 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "แอปด้านข้าง 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "แอปที่คุณลากมาวางที่นี่"
+
+msgid "Kaldır"
+msgstr "ถอนการติดตั้ง"
+
+msgid "{} kaldırılsın mı?"
+msgstr "ถอนการติดตั้ง {} หรือไม่?"
+
+msgid "Evet, kaldır"
+msgstr "ใช่ ถอนการติดตั้ง"
+
+msgid "Başa taşı"
+msgstr "ย้ายไปด้านหน้า"
+
+msgid "Uygulama ayarları"
+msgstr "การตั้งค่าแอป"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows ไม่ได้ถอนการติดตั้งแอปนี้"
+
+msgid "Enerji tasarrufu"
+msgstr "ประหยัดพลังงาน"
+
+msgid "Yapay zekâ limitleri"
+msgstr "ขีดจำกัด AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "ดูว่าใช้ขีดจำกัดของ Claude Code, Codex และ Antigravity ไปเท่าไรแล้ว เลื่อนเพื่อเลือกโปรแกรม คลิกเพื่อดูทั้งหมด"
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "ไม่พบ Claude Code, Codex หรือ Antigravity (agy) ในพีซีเครื่องนี้"
+
+msgid "Soruluyor…"
+msgstr "กำลังสอบถาม…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "รีเซ็ตใน {}"
+
+msgid "{} saatlik limit"
+msgstr "ขีดจำกัด {} ชั่วโมง"
+
+msgid "{} günlük limit"
+msgstr "ขีดจำกัด {} วัน"
+
+msgid "Haftalık limit"
+msgstr "ขีดจำกัดรายสัปดาห์"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "ยังไม่ได้ลงชื่อเข้าใช้ คลิกเพื่อลงชื่อเข้าใช้"
+
+msgid "Şu an cevap vermiyor"
+msgstr "ไม่ตอบสนองในขณะนี้"
+
+msgid "Hafif mod"
+msgstr "โหมดสงบ"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "ของตกแต่งจะอยู่นิ่ง รวมทั้งขณะเปิดประหยัดพลังงาน"
+
+msgid "Uygulamayı kapat"
+msgstr "ปิดแอป"
+
+msgid "Bar"
+msgstr "แถบ"
+
+msgid "Kısayollar"
+msgstr "แป้นพิมพ์ลัด"
+
+msgid "Genel"
+msgstr "ทั่วไป"
+
+msgid "Tuş ata"
+msgstr "ตั้งค่าปุ่ม"
+
+msgid "Tuşlara bas"
+msgstr "กดปุ่มที่ต้องการ"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "คลิกปุ่มทางขวา แล้วกดปุ่มที่ต้องการพร้อมกัน"
+
+msgid "Düzenlemeyi bitir"
+msgstr "แก้ไขเสร็จสิ้น"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "ปิดหรือเปิดเสียงไมโครโฟน"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "เล่นหรือหยุดเพลงชั่วคราว"
+
+msgid "Sonraki parça"
+msgstr "เพลงถัดไป"
+
+msgid "Önceki parça"
+msgstr "เพลงก่อนหน้า"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "กด Ctrl, Alt หรือ Win ค้างไว้ด้วย"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "ทุกโปรแกรมจำเป็นต้องใช้ปุ่มนี้"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "ปุ่มนี้พิมพ์ {} เลือกปุ่มอื่น"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows หรือโปรแกรมอื่นใช้ปุ่มนี้อยู่"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "ขณะทดลองใช้ แถบงานและปุ่มของ Windows จะยังคงเหมือนเดิม คุณสามารถเปลี่ยนทั้งหมดนี้ได้ภายหลังในการตั้งค่า"
+
+msgid "Oku"
+msgstr "อ่าน"
+
+msgid "Barın yanında"
+msgstr "ข้างแถบงาน"
+
+msgid "Sol üst köşede"
+msgstr "มุมซ้ายบน"
+
+msgid "Üst ortada"
+msgstr "กึ่งกลางด้านบน"
+
+msgid "Sağ üst köşede"
+msgstr "มุมขวาบน"
+
+msgid "Sol alt köşede"
+msgstr "มุมซ้ายล่าง"
+
+msgid "Alt ortada"
+msgstr "กึ่งกลางด้านล่าง"
+
+msgid "Sağ alt köşede"
+msgstr "มุมขวาล่าง"
+
+msgid "Bildirimlerin yeri"
+msgstr "ตำแหน่งการแจ้งเตือน"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "ภาพหน้าจอก็จะแสดงที่นี่ด้วย Windows จะกำหนดตำแหน่งกล่องของตัวเอง"
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "แสดงภาพหน้าจอที่ถ่าย"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "แสดงการแจ้งเตือนที่เข้ามา"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "แสดงไม่กี่วินาทีในตำแหน่งที่เลือกด้านล่าง"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "จำนวนการแจ้งเตือนบนไอคอน"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "จะหายไปเมื่อดูที่แอป"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "กด Esc เพื่อยกเลิก กด Backspace เพื่อล้าง"
+
+msgid "Kendi kısayolların"
+msgstr "ทางลัดของคุณเอง"
+
+msgid "°C, km/sa"
+msgstr "°C, กม./ชม."
+
+msgid "°F, mil/sa"
+msgstr "°F, ไมล์/ชม."
+
+msgid "{} mil/sa {}"
+msgstr "{} ไมล์/ชม. {}"
+
+msgid "mil/sa {}"
+msgstr "ไมล์/ชม. {}"
+
+msgid "Hava durumu birimi"
+msgstr "หน่วยสภาพอากาศ"
+
+msgid "Bu ekranda gizle"
+msgstr "ซ่อนบนจอแสดงผลนี้"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "สิ่งที่ซ่อนบนจอแสดงผลนี้"
+
+msgid "Klavye dili"
+msgstr "ภาษาแป้นพิมพ์"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "ไปที่การตั้งค่าภาษาและแป้นพิมพ์"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "ภาษาที่คุณใช้พิมพ์ คลิกหรือเลื่อนล้อเมาส์เพื่อสลับแป้นพิมพ์อื่น"
+
+msgid "Windows'un rengi"
+msgstr "สีของ Windows"
+
+msgid "GIF ara"
+msgstr "ค้นหา GIF"
+
+msgid "İfade ara"
+msgstr "ค้นหาคาโอโมจิ"
+
+msgid "Sembol ara"
+msgstr "ค้นหาสัญลักษณ์"
+
+msgid "Kendi renk geçişin"
+msgstr "ไล่สีของคุณเอง"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "คลิกที่ว่างเพื่อเพิ่มจุด ลากลงเพื่อลบ"
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "ผสมสีของแถบเองด้วยจุดสี"
+
+msgid "Renk noktası {}"
+msgstr "จุดสี {}"
+
+msgid "Renk tonu"
+msgstr "เฉดสี"
+
+msgid "Noktayı sil"
+msgstr "ลบจุด"
+
+msgid "Ters çevir"
+msgstr "กลับด้าน"
+
+msgid "Rastgele"
+msgstr "สุ่ม"
+
+msgid "Sadece logolar"
+msgstr "เฉพาะไอคอน"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "แถบแสดงเฉพาะแอป วิดเจ็ตของคุณยังเก็บไว้และจะกลับมาเมื่อเปลี่ยนสไตล์"
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

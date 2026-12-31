@@ -3,56 +3,82 @@
 
 use std::cell::{Cell, RefCell};
 use std::error::Error;
+use std::rc::Rc;
 
-use slint::{ComponentHandle, ModelRc, SharedString};
+use slint::{ComponentHandle, Model, ModelRc, SharedString, VecModel};
 use windows::Win32::Foundation::HWND;
 
 use crate::lang::tr;
 use crate::cards::list;
-use crate::config::{Align, Config, Edge, HideSpeed, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID};
+use crate::config::{Align, Config, Edge, HideSpeed, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID, NewsPlace, Units};
 use crate::layout::Layout;
+use crate::ramp::{self, Dot, Ramp};
 use crate::themes::{Accent, Shape, Style, Surface, Theme};
 use crate::widgets::{GROUPS, Kind};
-use crate::{App, Bead, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
+use crate::{App, Bead, RampDot, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
 
-const SIZE: (f32, f32) = (960.0, 610.0);
+const SIZE: (f32, f32) = (820.0, 470.0);
 /// Geri alınabilen adım sayısı.
 const STEPS: usize = 60;
 
-/// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren.
-pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config));
+/// Ayarların başlıkları; sıra numarası arayüzdeki sayfadır.
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Page {
+    Widgets,
+    Look,
+    Bar,
+    News,
+    Keys,
+    Main,
+}
 
-pub const SWITCHES: [Switch; 22] = [
+impl Page {
+    pub const ALL: [Self; 6] = [Self::Widgets, Self::Look, Self::Bar, Self::News, Self::Keys, Self::Main];
+
+    pub fn face(self) -> (&'static str, &'static str) {
+        match self {
+            Self::Widgets => ("\u{E71D}", tr("Widget'lar")),
+            Self::Look => ("\u{E790}", tr("Görünüm")),
+            Self::Bar => ("\u{E90E}", tr("Bar")),
+            Self::News => ("\u{EA8F}", tr("Bildirimler")),
+            Self::Keys => ("\u{E765}", tr("Kısayollar")),
+            Self::Main => ("\u{E713}", tr("Genel")),
+        }
+    }
+}
+
+/// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren, sayfası.
+pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config), Page);
+
+pub const SWITCHES: [Switch; 23] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
-    }),
+    }, Page::Bar),
     ("\u{E740}", "Pencere ekranı kaplayınca gizlensin", "Fareyi ekranın kenarına götürünce geri gelir", |c| c.hide_for_maximized, |c| {
         c.hide_for_maximized = !c.hide_for_maximized
-    }),
-    ("\u{E721}", "Win tuşu Uygulamalar'ı açsın", "Kapalıyken Windows'un Başlat menüsü açılır", |c| c.replace_start, |c| c.replace_start = !c.replace_start),
-    ("\u{E7C4}", "Alt+Tab'ı Solis göstersin", "Arama ve pencere kapatma düğmesiyle", |c| c.replace_alt_tab, |c| c.replace_alt_tab = !c.replace_alt_tab),
-    ("\u{E790}", "Her widget kendi renginde", "Kapalıyken hepsi vurgu renginde olur", |c| c.widget_colors, |c| c.widget_colors = !c.widget_colors),
-    ("\u{E9D9}", "Göstergeler hep canlı kalsın", "Kapalıyken fare barın üstündeyken canlanır", |c| c.live_gauges, |c| c.live_gauges = !c.live_gauges),
-    ("\u{E90D}", "Masaüstü düğmesi", "Barın sonundaki ince şerit", |c| c.show_desktop, |c| c.show_desktop = !c.show_desktop),
-    ("\u{E767}", "Alarm ve sayaç ses çıkarsın", "Süre bitince kısa bir ses", |c| c.timer_sound, |c| c.timer_sound = !c.timer_sound),
-    ("\u{E7E8}", "Bilgisayarla birlikte açılsın", "Oturum açılınca bar hazır olur", |c| c.start_with_windows, |c| c.start_with_windows = !c.start_with_windows),
-    ("\u{E7F4}", "Bar bütün ekranlarda dursun", "Birden çok ekran bağlıyken her birinde", |c| c.every_screen, |c| c.every_screen = !c.every_screen),
-    ("\u{E77F}", "Win+V'yi Solis açsın", "Kopyaladıkların bellekte durur, sabitlediklerin kalır", |c| c.replace_clipboard, |c| c.replace_clipboard = !c.replace_clipboard),
-    ("\u{E722}", "Ekran görüntüsü dinamik adada belirsin", "Oradan istediğin yere sürüklenir", |c| c.show_captures, |c| c.show_captures = !c.show_captures),
-    ("\u{F133}", "Yılbaşı efekti", "Barın üstüne renkli ışıklar asılır", |c| c.snow, |c| c.snow = !c.snow),
-    ("\u{E995}", "Ses tuşlarında Solis göstergesi", "Windows'un ses kutusu çıkmaz, ses adada görünür", |c| c.replace_volume, |c| c.replace_volume = !c.replace_volume),
-    ("\u{EA8F}", "Bildirimler adada belirsin", "Gelen bildirim adada birkaç saniye görünür", |c| c.show_news, |c| c.show_news = !c.show_news),
-    ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm),
-    ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always),
-    ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent),
-    ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h),
-    ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather),
-    ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps),
-    ("\u{E895}", "Haftada bir yeni sürüme baksın", "Yeni sürüm varsa hızlı ayarlarda nokta belirir", |c| c.check_updates, |c| c.check_updates = !c.check_updates),
+    }, Page::Bar),
+    ("\u{E721}", "Win tuşu Uygulamalar'ı açsın", "Kapalıyken Windows'un Başlat menüsü açılır", |c| c.replace_start, |c| c.replace_start = !c.replace_start, Page::Keys),
+    ("\u{E7C4}", "Alt+Tab'ı Solis göstersin", "Arama ve pencere kapatma düğmesiyle", |c| c.replace_alt_tab, |c| c.replace_alt_tab = !c.replace_alt_tab, Page::Keys),
+    ("\u{E790}", "Her widget kendi renginde", "Kapalıyken hepsi vurgu renginde olur", |c| c.widget_colors, |c| c.widget_colors = !c.widget_colors, Page::Look),
+    ("\u{E9D9}", "Göstergeler hep canlı kalsın", "Kapalıyken fare barın üstündeyken canlanır", |c| c.live_gauges, |c| c.live_gauges = !c.live_gauges, Page::Main),
+    ("\u{E90D}", "Masaüstü düğmesi", "Barın sonundaki ince şerit", |c| c.show_desktop, |c| c.show_desktop = !c.show_desktop, Page::Bar),
+    ("\u{E767}", "Alarm ve sayaç ses çıkarsın", "Süre bitince kısa bir ses", |c| c.timer_sound, |c| c.timer_sound = !c.timer_sound, Page::News),
+    ("\u{E7E8}", "Bilgisayarla birlikte açılsın", "Oturum açılınca bar hazır olur", |c| c.start_with_windows, |c| c.start_with_windows = !c.start_with_windows, Page::Main),
+    ("\u{E7F4}", "Bar bütün ekranlarda dursun", "Birden çok ekran bağlıyken her birinde", |c| c.every_screen, |c| c.every_screen = !c.every_screen, Page::Bar),
+    ("\u{E77F}", "Win+V'yi Solis açsın", "Kopyaladıkların bellekte durur, sabitlediklerin kalır", |c| c.replace_clipboard, |c| c.replace_clipboard = !c.replace_clipboard, Page::Keys),
+    ("\u{E722}", "Alınan ekran görüntüsü belirsin", "Oradan istediğin yere sürüklenir", |c| c.show_captures, |c| c.show_captures = !c.show_captures, Page::News),
+    ("\u{F133}", "Yılbaşı efekti", "Barın üstüne renkli ışıklar asılır", |c| c.snow, |c| c.snow = !c.snow, Page::Look),
+    ("\u{E995}", "Ses tuşlarında Solis göstergesi", "Windows'un ses kutusu çıkmaz, ses adada görünür", |c| c.replace_volume, |c| c.replace_volume = !c.replace_volume, Page::News),
+    ("\u{EA8F}", "Gelen bildirimler belirsin", "Aşağıda seçtiğin yerde birkaç saniye görünür", |c| c.show_news, |c| c.show_news = !c.show_news, Page::News),
+    ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm, Page::Main),
+    ("\u{E8BD}", "Simgelerde bildirim sayısı", "Uygulamaya bakınca kaybolur", |c| c.show_badges, |c| c.show_badges = !c.show_badges, Page::News),
+    ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always, Page::Bar),
+    ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent, Page::Bar),
+    ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather, Page::Bar),
+    ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps, Page::Bar),
+    ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h, Page::Main),
+    ("\u{E895}", "Haftada bir yeni sürüme baksın", "Yeni sürüm varsa hızlı ayarlarda nokta belirir", |c| c.check_updates, |c| c.check_updates = !c.check_updates, Page::Main),
 ];
-
-/// Her ayarın sayfası, `SWITCHES` sırasıyla: bar, hava, başlat, sistem.
-const SECTIONS: [i32; SWITCHES.len()] = [0, 0, 2, 3, 0, 0, 0, 3, 3, 0, 3, 3, 0, 3, 3, 3, 0, 2, 1, 1, 0, 3];
 
 #[derive(Clone, PartialEq)]
 struct State {
@@ -94,6 +120,12 @@ pub struct StudioBox {
     hwnd: HWND,
     history: RefCell<History>,
     before: Cell<HWND>,
+    /// Düzenlenen renk geçişi. `loose`: fare bırakılmadı, daha kaydedilmedi.
+    ramp: Cell<Ramp>,
+    loose: Cell<bool>,
+    dots: Rc<VecModel<RampDot>>,
+    /// Kendi geçişi kapatılınca dönülecek tema.
+    theme: Cell<Theme>,
 }
 
 fn color([r, g, b]: [u8; 3]) -> slint::Color {
@@ -114,19 +146,20 @@ pub fn beads() -> Vec<Bead> {
     GROUPS.iter().enumerate().map(|(i, name)| Bead { name: tr(name).into(), glyph: first(i).map_or("", |f| f.glyph).into(), hue: first(i).map_or(0.0, |f| f.hue) }).collect()
 }
 
-pub fn switch_card((glyph, name, detail, on, _): &Switch, config: &Config) -> SwitchCard {
-    SwitchCard { glyph: (*glyph).into(), name: tr(name).into(), detail: tr(detail).into(), on: on(config), ..Default::default() }
+pub fn switch_card((glyph, name, detail, on, ..): &Switch, config: &Config) -> SwitchCard {
+    SwitchCard { glyph: (*glyph).into(), name: tr(name).into(), detail: tr(detail).into(), on: on(config), at: 0 }
 }
 
 /// Ayarların ekrandaki karşılığı.
 pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: bool) {
     let cards = Theme::ALL.iter().map(|theme| {
-        let c = theme.colors(tone, light);
+        let c = config.own_colors(*theme, tone, light);
         ThemeCard { name: theme.title().into(), board: color(c.board), panel: color(c.panel), accent: color(config.accent.apply(c).accent), light: c.light, glass: theme.is_glass(), duo: c.other.is_some(), second: color(c.other.map_or(c.panel, |o| o[0])), twin: color(c.other.map_or(c.accent, |o| o[1])) }
     });
     ui.set_themes(list(cards.collect()));
     ui.set_theme(place(Theme::ALL, config.theme));
-    let colors = config.theme.colors(tone, light);
+    ui.set_ramp_on(config.theme == Theme::Custom);
+    let colors = config.own_colors(config.theme, tone, light);
     ui.set_accents(list(Accent::ALL.iter().map(|a| color(a.apply(colors).accent)).collect()));
     ui.set_accent_names(names(Accent::ALL, Accent::title));
     ui.set_accent(place(Accent::ALL, config.accent));
@@ -147,17 +180,21 @@ pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: boo
     ui.set_speed(place(HideSpeed::ALL, config.hide_speed));
     ui.set_aligns(names(Align::ALL, |align| align.title(config.edge.is_upright())));
     ui.set_align(place(Align::ALL, config.align));
+    ui.set_news_places(names(NewsPlace::ALL, NewsPlace::title));
+    ui.set_news_place(place(NewsPlace::ALL, config.news_place));
+    ui.set_unit_names(names(Units::ALL, Units::title));
+    ui.set_units(place(Units::ALL, config.units));
     ui.set_languages(names(Language::ALL, Language::title));
     ui.set_language(place(Language::ALL, config.language));
     ui.set_version(crate::update::VERSION.into());
     ui.set_from_store(crate::packaged::on());
     ui.set_has_previous(crate::update::previous().is_some());
-    ui.set_switches(list(
-        SWITCHES.iter().zip(SECTIONS).enumerate().map(|(i, (switch, group))| {
-            let slot = SECTIONS[..i].iter().filter(|g| **g == group).count() as i32;
-            SwitchCard { group, slot, ..switch_card(switch, config) }
-        }).collect(),
-    ));
+    let of = |page| list(SWITCHES.iter().enumerate().filter(|(_, switch)| switch.5 == page).map(|(at, switch)| SwitchCard { at: at as i32, ..switch_card(switch, config) }).collect());
+    ui.set_look_switches(of(Page::Look));
+    ui.set_bar_switches(of(Page::Bar));
+    ui.set_news_switches(of(Page::News));
+    ui.set_key_switches(of(Page::Keys));
+    ui.set_main_switches(of(Page::Main));
 }
 
 fn between(share: f32, least: u32, most: u32) -> u32 {
@@ -178,7 +215,44 @@ impl StudioBox {
         ui.on_filtered(|group, text| _ = with_app(|app| app.studio.ui.set_found(app.board.filter(group as usize, &text))));
         ui.on_wants_keyboard(|| _ = with_app(|app| app.studio.before.set(popup::take_keyboard(app.studio.hwnd))));
         ui.on_leave_keyboard(|| _ = with_app(|app| app.studio.leave_keyboard()));
-        ui.on_pick_theme(|i| pick(move |c| c.theme = Theme::ALL[i as usize]));
+        ui.on_pick_theme(|i| pick(move |c| wear(c, Theme::ALL[i as usize])));
+        ui.on_ramp_switched(|| {
+            with_app(|app| {
+                let now = app.bar.config().theme;
+                let next = if now == Theme::Custom { app.studio.theme.get() } else { Theme::Custom };
+                if now != Theme::Custom {
+                    app.studio.theme.set(now);
+                }
+                change_config(app, |c| wear(c, next));
+            });
+        });
+        ui.on_ramp_choose(|_| _ = with_app(|app| app.studio.show_ramp()));
+        ui.on_ramp_move(|i, to| {
+            edit_ramp(|ramp| {
+                if let Some(dot) = ramp.dots().get(i as usize).copied() {
+                    ramp.set(i as usize, Dot { at: (to * 1000.0).round() as u16, ..dot });
+                }
+            });
+        });
+        ui.on_ramp_paint(|i, color| dye(i, [color.red(), color.green(), color.blue()]));
+        ui.on_ramp_type(|i, text| ramp::hex(&text).map(|color| dye(i, color)).is_some());
+        ui.on_ramp_add(|at| {
+            let mut place = -1;
+            edit_ramp(|ramp| place = ramp.add((at * 1000.0).round() as u16).map_or(-1, |i| i as i32));
+            place
+        });
+        ui.on_ramp_remove(|i| {
+            edit_ramp(|ramp| ramp.remove(i as usize));
+            settle_ramp();
+        });
+        ui.on_ramp_flip(|| edit_ramp(Ramp::flip));
+        ui.on_ramp_mix(|| {
+            let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(1, |t| t.as_nanos() as u64);
+            edit_ramp(|ramp| *ramp = Ramp::random(now));
+        });
+        ui.on_ramp_settle(settle_ramp);
+        let dots = Rc::new(VecModel::default());
+        ui.set_ramp_dots(ModelRc::from(dots.clone()));
         ui.on_pick_accent(|i| pick(move |c| c.accent = Accent::ALL[i as usize]));
         ui.on_pick_shape(|i| pick(move |c| c.shape = Shape::ALL[i as usize]));
         // Düzen seçilince hazır görünüş bırakılır, yoksa seçilen görünmezdi.
@@ -190,6 +264,8 @@ impl StudioBox {
         ui.on_pick_edge(|i| pick(move |c| c.edge = Edge::ALL[i as usize]));
         ui.on_pick_speed(|i| pick(move |c| c.hide_speed = HideSpeed::ALL[i as usize]));
         ui.on_pick_align(|i| pick(move |c| c.align = Align::ALL[i as usize]));
+        ui.on_pick_news_place(|i| pick(move |c| c.news_place = NewsPlace::ALL[i as usize]));
+        ui.on_pick_units(|i| pick(move |c| c.units = Units::ALL[i as usize]));
         ui.on_pick_language(|i| pick(move |c| c.language = Language::ALL[i as usize]));
         ui.on_update(|| _ = with_app(|app| app.updater.press(app)));
         ui.on_undo(|| _ = with_app(|app| app.studio.step(app, -1)));
@@ -199,8 +275,19 @@ impl StudioBox {
         ui.on_restore_previous(|| _ = with_app(|app| app.updater.restore(app)));
         ui.on_new_folder(|| _ = with_app(crate::folders::create));
         ui.on_open_file(|| _ = with_app(|app| app.edit_file("config.toml")));
+        ui.on_record(|row| _ = with_app(|app| app.shortcuts.record(app, usize::try_from(row).ok())));
+        ui.on_forget(|row| _ = with_app(|app| app.shortcuts.forget(app, row as usize)));
         ui.on_done(|| _ = with_app(|app| app.set_editing(false)));
-        Ok(Self { ui, hwnd, history: RefCell::default(), before: Cell::default() })
+        Ok(Self {
+            ui,
+            hwnd,
+            history: RefCell::default(),
+            before: Cell::default(),
+            ramp: Cell::default(),
+            loose: Cell::default(),
+            dots,
+            theme: Cell::default(),
+        })
     }
 
     fn leave_keyboard(&self) {
@@ -218,7 +305,14 @@ impl StudioBox {
         self.ui.set_found(app.board.filter(self.ui.get_group() as usize, ""));
         self.show_steps();
         self.sync(app);
+        app.shortcuts.show(app);
         self.place(app);
+    }
+
+    /// Ayarları istenen sayfada açar.
+    pub fn open(&self, app: &App, page: Page) {
+        self.ui.invoke_open_page(page as i32);
+        app.set_editing(true);
     }
 
     /// Buraya kadarki adımlar unutulur, şu anki hal ilk adım olur.
@@ -233,7 +327,9 @@ impl StudioBox {
 
     pub fn closed(&self) {
         self.leave_keyboard();
+        with_app(|app| app.shortcuts.record(app, None));
         self.history.take();
+        self.loose.set(false);
         let _ = self.ui.hide();
     }
 
@@ -245,8 +341,23 @@ impl StudioBox {
     /// Ayar, tema ya da duvar kağıdı değişti.
     pub fn sync(&self, app: &App) {
         if app.bar.editing.get() {
-            show(&self.ui, &app.bar.config(), app.tone.get(), !quick::is_dark());
+            let config = app.bar.config();
+            show(&self.ui, &config, app.tone.get(), !quick::is_dark());
+            if !self.loose.get() {
+                let changed = self.ramp.replace(config.gradient) != config.gradient;
+                self.show_ramp();
+                if changed || self.ui.get_ramp_turn() == 0 {
+                    self.ui.set_ramp_turn(self.ui.get_ramp_turn() + 1);
+                }
+            }
         }
+    }
+
+    /// Geçişin noktaları ve rengi. Sürüklenen nokta elden kaçmasın diye satırlar
+    /// yeniden kurulmaz, yalnızca değişir.
+    fn show_ramp(&self) {
+        let ramp = self.ramp.get();
+        show_ramp(&self.ui, &self.dots, &ramp);
     }
 
     pub fn layout_changed(&self, layout: &Layout) {
@@ -277,6 +388,63 @@ impl StudioBox {
         self.ui.set_can_undo(history.at > 0);
         self.ui.set_can_redo(history.at + 1 < history.states.len());
     }
+}
+
+pub fn show_ramp(ui: &Studio, rows: &VecModel<RampDot>, ramp: &Ramp) {
+    let dots = ramp.dots();
+    while rows.row_count() > dots.len() {
+        rows.remove(rows.row_count() - 1);
+    }
+    for (i, dot) in dots.iter().enumerate() {
+        let row = RampDot { at: dot.at as f32 / 1000.0, shade: color(dot.color) };
+        match rows.row_data(i) {
+            None => rows.push(row),
+            Some(old) if old != row => rows.set_row_data(i, row),
+            Some(_) => {}
+        }
+    }
+    ui.set_ramp_flow(ramp.plain());
+    ui.set_ramp_chosen(ui.get_ramp_chosen().clamp(0, dots.len() as i32 - 1));
+    let [r, g, b] = dots[ui.get_ramp_chosen() as usize].color;
+    ui.set_ramp_code(slint::format!("#{r:02x}{g:02x}{b:02x}"));
+}
+
+/// Kendi geçişi hazır görünüşlerin camı altında görünmez; seçilince o bırakılır.
+fn wear(config: &mut Config, theme: Theme) {
+    config.theme = theme;
+    if theme == Theme::Custom {
+        config.style = Style::Own;
+    }
+}
+
+fn edit_ramp(change: impl FnOnce(&mut Ramp)) {
+    with_app(|app| {
+        let studio = &app.studio;
+        let mut ramp = studio.ramp.get();
+        change(&mut ramp);
+        if studio.ramp.replace(ramp) != ramp {
+            studio.loose.set(true);
+            studio.show_ramp();
+            app.try_ramp(ramp);
+        }
+    });
+}
+
+fn dye(at: i32, color: [u8; 3]) {
+    edit_ramp(|ramp| {
+        if let Some(dot) = ramp.dots().get(at as usize).copied() {
+            ramp.set(at as usize, Dot { color, ..dot });
+        }
+    });
+}
+
+fn settle_ramp() {
+    with_app(|app| {
+        if app.studio.loose.replace(false) {
+            let gradient = app.studio.ramp.get();
+            change_config(app, |config| config.gradient = gradient);
+        }
+    });
 }
 
 fn pick(change: impl FnOnce(&mut Config)) {
@@ -316,7 +484,7 @@ mod tests {
 
     #[test]
     fn every_switch_flips_what_it_shows() {
-        for (_, name, _, on, flip) in SWITCHES {
+        for (_, name, _, on, flip, _) in SWITCHES {
             let mut config = Config::default();
             let before = on(&config);
             flip(&mut config);

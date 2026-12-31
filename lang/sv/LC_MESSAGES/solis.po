@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: sv\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} returnerade {}"
+
+msgid "Yeni ay"
+msgstr "Nymåne"
+
+msgid "Hilal"
+msgstr "Månskära"
+
+msgid "İlk dördün"
+msgstr "Första kvarteret"
+
+msgid "Şişkin ay"
+msgstr "Växande/avtagande måne"
+
+msgid "Dolunay"
+msgstr "Fullmåne"
+
+msgid "Son dördün"
+msgstr "Sista kvarteret"
+
+msgid "Günaydın"
+msgstr "God morgon"
+
+msgid "İyi günler"
+msgstr "God dag"
+
+msgid "İyi akşamlar"
+msgstr "God kväll"
+
+msgid "İyi geceler"
+msgstr "God natt"
+
+msgid "Londra"
+msgstr "London"
+
+msgid "Seul"
+msgstr "Seoul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} tim {} min"
+
+msgid "{} g {} sa"
+msgstr "{} d {} tim"
+
+msgid "Klasör"
+msgstr "Mapp"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Det här headsetet använder en USB-mottagare. Slå på det med sin egen knapp."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Slå bara på den här enheten så ansluter den själv."
+
+msgid "ayrılıyor…"
+msgstr "kopplar från…"
+
+msgid "bağlanıyor…"
+msgstr "ansluter…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Sätt enheten i parkopplingsläge. Söker…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Parkopplar…"
+
+msgid "Bağlandı"
+msgstr "Ansluten"
+
+msgid "Bağlantı kesildi"
+msgstr "Frånkopplad"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Kunde inte ansluta. Kontrollera att enheten är på och i närheten."
+
+msgid "Eşleştirildi."
+msgstr "Parkopplad."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Kunde inte parkoppla. Om enheten frågar efter en kod använder du Windows-inställningarna via kugghjulet uppe till höger."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Skärmbild {}.png"
+
+msgid "Gün doğumu"
+msgstr "Soluppgång"
+
+msgid "Gün batımı"
+msgstr "Solnedgång"
+
+msgid "Gün uzunluğu"
+msgstr "Dagslängd"
+
+msgid "En yüksek UV"
+msgstr "Högsta UV"
+
+msgid "Bugün"
+msgstr "I dag"
+
+msgid "{}, {} gün"
+msgstr "{}, {} dag"
+
+msgid "Aydınlık"
+msgstr "Belyst"
+
+msgid "{} gün kaldı"
+msgstr "{} dag kvar"
+
+msgid "Hissedilen {}"
+msgstr "Känns som {}"
+
+msgid "Nem %{}"
+msgstr "Luftfuktighet {} %"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Fint damm (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Damm (PM10)"
+
+msgid "Ozon"
+msgstr "Ozon"
+
+msgid "Süre"
+msgstr "Längd"
+
+msgid "Bitti"
+msgstr "Klar"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Pausa"
+
+msgid "Sürdür"
+msgstr "Fortsätt"
+
+msgid "Bitir"
+msgstr "Avsluta"
+
+msgid "Başlat"
+msgstr "Starta"
+
+msgid "Mola"
+msgstr "Paus"
+
+msgid "Çalışma"
+msgstr "Arbete"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Fortsätt automatiskt"
+
+msgid "Sıfırla"
+msgstr "Återställ"
+
+msgid "Durdur"
+msgstr "Stoppa"
+
+msgid "Kurulu"
+msgstr "Inställt"
+
+msgid "Kapalı"
+msgstr "Av"
+
+msgid "{} sonra çalacak"
+msgstr "Ringer om {}"
+
+msgid "Saat"
+msgstr "Timme"
+
+msgid "Dakika"
+msgstr "Minut"
+
+msgid "Her gün çalsın"
+msgstr "Ring varje dag"
+
+msgid "Alarmı kapat"
+msgstr "Stäng av alarm"
+
+msgid "Alarmı kur"
+msgstr "Ställ alarm"
+
+msgid "sonra mesai bitiyor"
+msgstr "tills arbetsdagen slutar"
+
+msgid "Bugünkü mesai"
+msgstr "Dagens arbete"
+
+msgid "Çıkış saati"
+msgstr "Sluttid"
+
+msgid "Bugün {}"
+msgstr "I dag {}"
+
+msgid "Haber ver"
+msgstr "Meddela mig"
+
+msgid "Ara verdim"
+msgstr "Jag tog en paus"
+
+msgid "Adım"
+msgstr "Steg"
+
+msgid "Artır"
+msgstr "Öka"
+
+msgid "Azalt"
+msgstr "Minska"
+
+msgid "Bugün başla"
+msgstr "Börja i dag"
+
+msgid "{} günlük seri"
+msgstr "{} dagars svit"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Ny vana, tryck på Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Läs, träna… Bocka av varje dag så växer sviten."
+
+msgid "/ {} bardak"
+msgstr "/ {} glas"
+
+msgid "Günlük hedef"
+msgstr "Dagligt mål"
+
+msgid "{} açık"
+msgstr "Igång {}"
+
+msgid "İşlemci"
+msgstr "Processor"
+
+msgid "Bellek"
+msgstr "Minne"
+
+msgid "Ekran kartı"
+msgstr "Grafikkort"
+
+msgid "Disk"
+msgstr "Disk"
+
+msgid "{} işlem"
+msgstr "{} processer"
+
+msgid "Yerel disk"
+msgstr "Lokal disk"
+
+msgid "{} toplam"
+msgstr "{} totalt"
+
+msgid "{} boş"
+msgstr "{} ledigt"
+
+msgid "Bağlantı yok"
+msgstr "Ingen anslutning"
+
+msgid "Bağlı"
+msgstr "Ansluten"
+
+msgid "Bağlı değil"
+msgstr "Inte ansluten"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Ansluten, rapporterar inte batterinivå"
+
+msgid "%{} şarj"
+msgstr "{} % batteri"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Den här datorn har ingen Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Inga parkopplade enheter. Du kan lägga till en via pilen på Bluetooth-rutan i snabbpanelen."
+
+msgid "Gecikmeli"
+msgstr "Fördröjd"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Priset kan vara fördröjt"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Kunde inte hämta priset. Försöker igen snart."
+
+msgid "Yükleniyor…"
+msgstr "Läser in…"
+
+msgid "Okunuyor…"
+msgstr "Läser…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Guld"
+
+msgid "ALTIN"
+msgstr "GULD"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Klicka på en rad för att kopiera resultatet."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Kunde inte hämta nyheterna. Försöker igen snart."
+
+msgid "Son indirilenler"
+msgstr "Senaste hämtade"
+
+msgid "Son dosyalar"
+msgstr "Senaste filer"
+
+msgid "Henüz dosya yok"
+msgstr "Inga filer än"
+
+msgid "Aç"
+msgstr "Öppna"
+
+msgid "Hepsi bitti"
+msgstr "Allt klart"
+
+msgid "{} iş kaldı"
+msgstr "{} uppgift kvar"
+
+msgid "Yerel IP"
+msgstr "Lokal IP"
+
+msgid "Ağ geçidi"
+msgstr "Gateway"
+
+msgid "Bağlantı hızı"
+msgstr "Länkhastighet"
+
+msgid "Gecikme"
+msgstr "Fördröjning"
+
+msgid "Cevap yok"
+msgstr "Inget svar"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Väntar på vädret…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Ange först din stad på kortet \"Femdagarsprognos\"."
+
+msgid "düşük"
+msgstr "låg"
+
+msgid "orta"
+msgstr "måttlig"
+
+msgid "yüksek"
+msgstr "hög"
+
+msgid "çok yüksek"
+msgstr "mycket hög"
+
+msgid "aşırı"
+msgstr "extrem"
+
+msgid "Aynı saat"
+msgstr "Samma tid"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} tim{} {}"
+
+msgid "ileri"
+msgstr "före"
+
+msgid "geri"
+msgstr "efter"
+
+msgid "%{}"
+msgstr "{} %"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Inställningar"
+
+msgid "settings windows"
+msgstr "inställningar settings windows"
+
+msgid "Ekran"
+msgstr "Bildskärm"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "upplösning skala skärm uppdateringsfrekvens display screen"
+
+msgid "Gece ışığı"
+msgstr "Nattläge"
+
+msgid "mavi ışık night light"
+msgstr "blått ljus night light"
+
+msgid "Ses"
+msgstr "Ljud"
+
+msgid "hoparlör mikrofon sound"
+msgstr "högtalare mikrofon ljud sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Volymmixer"
+
+msgid "uygulama sesi mixer"
+msgstr "appvolym mixer"
+
+msgid "Bildirimler"
+msgstr "Aviseringar"
+
+msgid "rahatsız etme notifications"
+msgstr "stör ej aviseringar notifications"
+
+msgid "Güç ve pil"
+msgstr "Ström och batteri"
+
+msgid "uyku ekran kapanma power"
+msgstr "strömsparläge skärm av ström power"
+
+msgid "Depolama"
+msgstr "Lagring"
+
+msgid "disk alanı temizlik storage"
+msgstr "diskutrymme rensning storage"
+
+msgid "Çoklu görev"
+msgstr "Flera aktiviteter"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "fäst fönster virtuellt skrivbord multitasking"
+
+msgid "Pano"
+msgstr "Urklipp"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "kopiera historik urklipp clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Om"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "datornamn version processor system about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth och enheter"
+
+msgid "kulaklık eşleştir"
+msgstr "hörlurar parkoppla"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Skrivare och skannrar"
+
+msgid "Fare"
+msgstr "Mus"
+
+msgid "imleç hızı mouse"
+msgstr "pekarhastighet pekare mus mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Styrplatta"
+
+msgid "Klavye ve yazma"
+msgstr "Skrivning"
+
+msgid "typing keyboard"
+msgstr "tangentbord skrivning keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Nätverk och internet"
+
+msgid "network bağlantı"
+msgstr "nätverk anslutning network"
+
+msgid "kablosuz wifi internet"
+msgstr "trådlöst wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "trådbundet ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "Mobil hotspot"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot dela internet"
+
+msgid "Kişiselleştirme"
+msgstr "Anpassning"
+
+msgid "tema personalization"
+msgstr "tema anpassning personalization"
+
+msgid "Arka plan"
+msgstr "Bakgrund"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "skrivbordsunderlägg bakgrund wallpaper"
+
+msgid "Renkler"
+msgstr "Färger"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "mörkt ljust läge accent färger colors"
+
+msgid "Kilit ekranı"
+msgstr "Låsskärm"
+
+msgid "Yazı tipleri"
+msgstr "Teckensnitt"
+
+msgid "Yüklü uygulamalar"
+msgstr "Installerade appar"
+
+msgid "kaldır sil program ekle apps"
+msgstr "avinstallera ta bort lägg till program appar apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Standardappar"
+
+msgid "tarayıcı default apps"
+msgstr "webbläsare default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Autostart-appar"
+
+msgid "açılışta startup"
+msgstr "starta vid inloggning startup"
+
+msgid "Hesap bilgileri"
+msgstr "Din information"
+
+msgid "account kullanıcı"
+msgstr "konto användare account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Inloggningsalternativ"
+
+msgid "parola pin parmak izi"
+msgstr "lösenord pin fingeravtryck"
+
+msgid "Tarih ve saat"
+msgstr "Datum och tid"
+
+msgid "saat dilimi time"
+msgstr "tidszon klocka tid time"
+
+msgid "Dil ve bölge"
+msgstr "Språk och region"
+
+msgid "language klavye düzeni"
+msgstr "språk tangentbordslayout language"
+
+msgid "Oyun modu"
+msgstr "Spelläge"
+
+msgid "Erişilebilirlik"
+msgstr "Hjälpmedel"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "förstoringsglas textstorlek hjälpmedel accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Sekretess och säkerhet"
+
+msgid "izinler privacy"
+msgstr "behörigheter sekretess privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows-säkerhet"
+
+msgid "virüs defender antivirüs security"
+msgstr "virus defender antivirus säkerhet security"
+
+msgid "güncelleme güncelle"
+msgstr "uppdateringar uppdatera"
+
+msgid "Kurtarma"
+msgstr "Återställning"
+
+msgid "sıfırla format recovery"
+msgstr "återställ formatera recovery"
+
+msgid "Kopyala"
+msgstr "Kopiera"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Dold, kan vara ett lösenord"
+
+msgid "{} satır"
+msgstr "{} rad"
+
+msgid "{} dosya"
+msgstr "{} fil"
+
+msgid "Dosya"
+msgstr "Fil"
+
+msgid "Yapıştırılamadı"
+msgstr "Kunde inte klistra in"
+
+msgid "Dolar"
+msgstr "Dollar"
+
+msgid "Sterlin"
+msgstr "Pund"
+
+msgid "Gram altın"
+msgstr "Gram guld"
+
+msgid "Gün"
+msgstr "Dag"
+
+msgid "Hafta"
+msgstr "Vecka"
+
+msgid "Ay"
+msgstr "Månad"
+
+msgid "Yıl"
+msgstr "År"
+
+msgid "fiyat bulunamadı"
+msgstr "priset hittades inte"
+
+msgid "Klasör dolu"
+msgstr "Mappen är full"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Den rymmer högst {} appar"
+
+msgid "Ekle"
+msgstr "Lägg till"
+
+msgid "Klasörden bara taşı"
+msgstr "Flytta från mapp till fältet"
+
+msgid "Klasörden sil"
+msgstr "Ta bort från mapp"
+
+msgid "Aç ve adını değiştir"
+msgstr "Öppna och byt namn"
+
+msgid "Uygulama ekle"
+msgstr "Lägg till appar"
+
+msgid "Klasörü dağıt"
+msgstr "Lös upp mapp"
+
+msgid "Hangi klasöre?"
+msgstr "Vilken mapp?"
+
+msgid "Yeni klasör"
+msgstr "Ny mapp"
+
+msgid "Cevap çok büyük"
+msgstr "Svaret är för stort"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} uppgift väntar"
+
+msgid "Şehir seç"
+msgstr "Välj en stad"
+
+msgid "Ulaşılamadı"
+msgstr "Inte tillgänglig"
+
+msgid "Aranıyor…"
+msgstr "Söker…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Ingen plats hittades med det namnet."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Kunde inte nå vädertjänsten."
+
+msgid "Hava durumu alınamadı."
+msgstr "Kunde inte hämta vädret."
+
+msgid "Dün"
+msgstr "I går"
+
+msgid "Yarın"
+msgstr "I morgon"
+
+msgid "Renk kopyalanamadı"
+msgstr "Kunde inte kopiera färgen"
+
+msgid "Renk kopyalandı"
+msgstr "Färg kopierad"
+
+msgid "Yazı bulunamadı"
+msgstr "Ingen text hittades"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Försök markera ett lite större område"
+
+msgid "Yazı kopyalandı"
+msgstr "Text kopierad"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Kunde inte kopiera texten"
+
+msgid "Yazı okunamadı"
+msgstr "Kunde inte läsa texten"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Inget textigenkänningsspråk är installerat i Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Det markerade området är för stort"
+
+msgid "Şarj oluyor"
+msgstr "Laddar"
+
+msgid "Pille çalışıyor"
+msgstr "På batteri"
+
+msgid "Pil"
+msgstr "Batteri"
+
+msgid "Masaüstünü göster"
+msgstr "Visa skrivbordet"
+
+msgid "Hepsi"
+msgstr "Alla"
+
+msgid "En çok 3 simge"
+msgstr "Upp till 3 ikoner"
+
+msgid "En çok 5 simge"
+msgstr "Upp till 5 ikoner"
+
+msgid "En çok 8 simge"
+msgstr "Upp till 8 ikoner"
+
+msgid "En çok 12 simge"
+msgstr "Upp till 12 ikoner"
+
+msgid "Yalnızca kapak"
+msgstr "Endast omslag"
+
+msgid "Kısa"
+msgstr "Kort"
+
+msgid "Orta"
+msgstr "Mellan"
+
+msgid "Uzun"
+msgstr "Lång"
+
+msgid "Dar"
+msgstr "Smal"
+
+msgid "Geniş"
+msgstr "Bred"
+
+msgid "Çok geniş"
+msgstr "Mycket bred"
+
+msgid "Bir saat"
+msgstr "En timme"
+
+msgid "İki saat"
+msgstr "Två timmar"
+
+msgid "Üç saat"
+msgstr "Tre timmar"
+
+msgid "Yalnızca sayı"
+msgstr "Endast siffra"
+
+msgid "Yalnızca grafik"
+msgstr "Endast diagram"
+
+msgid "Yazısız"
+msgstr "Ingen text"
+
+msgid "Yalnızca simge"
+msgstr "Endast ikon"
+
+msgid "Kendiliğinden"
+msgstr "Automatisk"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Dra i kanten för att ändra storlek"
+
+msgid "Kartını aç"
+msgstr "Öppna dess kort"
+
+msgid "Paneli aç"
+msgstr "Öppna panelen"
+
+msgid "Windows tepsisini göster"
+msgstr "Visa Windows-fältet"
+
+msgid "Baştan başlat"
+msgstr "Börja om"
+
+msgid "Bir bardak azalt"
+msgstr "Ett glas mindre"
+
+msgid "Hisse listesini düzenle"
+msgstr "Redigera aktielistan"
+
+msgid "Genişlik"
+msgstr "Bredd"
+
+msgid "Bardan kaldır"
+msgstr "Ta bort från fältet"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Datum- och tidsinställningar"
+
+msgid "Ses ayarlarına git"
+msgstr "Ljudinställningar"
+
+msgid "Ekran ayarlarına git"
+msgstr "Bildskärmsinställningar"
+
+msgid "Renk ayarlarına git"
+msgstr "Färginställningar"
+
+msgid "Ağ ayarlarına git"
+msgstr "Nätverksinställningar"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth-inställningar"
+
+msgid "Güç ayarlarına git"
+msgstr "Ströminställningar"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Aviseringsinställningar"
+
+msgid "Pano ayarlarına git"
+msgstr "Urklippsinställningar"
+
+msgid "Depolama ayarlarına git"
+msgstr "Lagringsinställningar"
+
+msgid "Ayarlara git"
+msgstr "Öppna inställningar"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Öppna Aktivitetshanteraren"
+
+msgid "Profiller"
+msgstr "Profiler"
+
+msgid "Profil ekle veya sil"
+msgstr "Lägg till eller ta bort profiler"
+
+msgid "Pencere düzenleri"
+msgstr "Fönsterlayouter"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Spara eller ta bort layouter"
+
+msgid "Barı düzenle"
+msgstr "Redigera fältet"
+
+msgid "Görev Yöneticisi"
+msgstr "Aktivitetshanteraren"
+
+msgid "Solis'i kapat"
+msgstr "Avsluta Solis"
+
+msgid "Yeni pencere"
+msgstr "Nytt fönster"
+
+msgid "Yönetici olarak aç"
+msgstr "Kör som administratör"
+
+msgid "Dosya konumunu aç"
+msgstr "Öppna filplats"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Ta bort från fältet"
+
+msgid "Bara sabitle"
+msgstr "Fäst i fältet"
+
+msgid "Klasöre koy"
+msgstr "Lägg i en mapp"
+
+msgid "Geri getir"
+msgstr "Återställ"
+
+msgid "Küçült"
+msgstr "Minimera"
+
+msgid "Önceki boyuta getir"
+msgstr "Återställ nedåt"
+
+msgid "Ekranı kapla"
+msgstr "Maximera"
+
+msgid "Pencereyi kapat"
+msgstr "Stäng fönster"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Stäng alla {} fönster"
+
+msgid "Kapanmaya zorla"
+msgstr "Tvångsavsluta"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Osparat arbete går förlorat"
+
+msgid "Evet, zorla kapat"
+msgstr "Ja, tvångsavsluta"
+
+msgid "Vazgeç"
+msgstr "Avbryt"
+
+msgid "Arka planda çalışan yok"
+msgstr "Ingenting körs i bakgrunden"
+
+msgid "Sistem sesleri"
+msgstr "Systemljud"
+
+msgid "Gündem"
+msgstr "Toppnyheter"
+
+msgid "Dünya"
+msgstr "Världen"
+
+msgid "Ekonomi"
+msgstr "Ekonomi"
+
+msgid "Spor"
+msgstr "Sport"
+
+msgid "Bilim ve teknoloji"
+msgstr "Vetenskap och teknik"
+
+msgid "Sağlık"
+msgstr "Hälsa"
+
+msgid "Kültür ve sanat"
+msgstr "Kultur och konst"
+
+msgid "Profil eklenemedi"
+msgstr "Kunde inte lägga till profilen"
+
+msgid "En çok {} profil olabilir"
+msgstr "Du kan ha upp till {} profiler"
+
+msgid "Açık"
+msgstr "På"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Spara fältet under ett nytt namn, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Fältet som det ser ut nu blir din första profil. Lägg sedan till en andra och ändra fältet; varje profil kommer ihåg sin egen konfiguration."
+
+msgid "Ağ"
+msgstr "Nätverk"
+
+msgid "Ses çıkışı"
+msgstr "Ljudutgång"
+
+msgid "Güç modu"
+msgstr "Strömläge"
+
+msgid "Koyu mod"
+msgstr "Mörkt läge"
+
+msgid "Uyanık tut"
+msgstr "Håll vaken"
+
+msgid "Mikrofon"
+msgstr "Mikrofon"
+
+msgid "Ekran alıntısı"
+msgstr "Skärmklipp"
+
+msgid "Yansıt"
+msgstr "Projicera"
+
+msgid "Odaklan"
+msgstr "Fokus"
+
+msgid "Simgeler"
+msgstr "Ikoner"
+
+msgid "Ekranı kapat"
+msgstr "Stäng av skärmen"
+
+msgid "Masaüstü"
+msgstr "Skrivbord"
+
+msgid "Kilitle"
+msgstr "Lås"
+
+msgid "Dosyalar"
+msgstr "Filer"
+
+msgid "Kopyalandı."
+msgstr "Kopierat."
+
+msgid "Kopyalandı"
+msgstr "Kopierat"
+
+msgid "Yeni cihaz ekle"
+msgstr "Lägg till en ny enhet"
+
+msgid "Ağları yeniden ara"
+msgstr "Sök efter nätverk igen"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi är av"
+
+msgid "Alıcı yok"
+msgstr "Inget kort"
+
+msgid "Cihaz yok"
+msgstr "Ingen enhet"
+
+msgid "Verimli"
+msgstr "Effektiv"
+
+msgid "Dengeli"
+msgstr "Balanserad"
+
+msgid "Performans"
+msgstr "Prestanda"
+
+msgid "Bilinmiyor"
+msgstr "Okänd"
+
+msgid "Uyumayacak"
+msgstr "Sover inte"
+
+msgid "Takılı değil"
+msgstr "Inte inkopplad"
+
+msgid "{} dakika"
+msgstr "{} minut"
+
+msgid "Görünüyor"
+msgstr "Synlig"
+
+msgid "Gizli"
+msgstr "Dold"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Ansluten, klicka för att koppla från"
+
+msgid "Parolalı"
+msgstr "Skyddat"
+
+msgid "Parolasız"
+msgstr "Öppet"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Trådbundet, internet tillgängligt"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Trådbundet, inget internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi är av."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Ingen nätverksanslutning."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Klicka på en adress för att kopiera den."
+
+msgid "{}, şarj %{}"
+msgstr "{}, batteri {} %"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Inget Bluetooth-kort hittades på den här datorn."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth är av."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Inga parkopplade enheter."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Klicka för att parkoppla"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Ingen ljudutgång är inkopplad."
+
+msgid "Güç planı"
+msgstr "Energischema"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Ingen andra bildskärm är ansluten."
+
+msgid "Yeni cihaz"
+msgstr "Ny enhet"
+
+msgid "Güç"
+msgstr "Ström"
+
+msgid "Az önce"
+msgstr "Nyss"
+
+msgid "{} dk önce"
+msgstr "{} min sedan"
+
+msgid "{} sa önce"
+msgstr "{} tim sedan"
+
+msgid "{} gün önce"
+msgstr "{} dag sedan"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Kunde inte spara layouten"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Du kan ha upp till {} layouter"
+
+msgid "Açılıyor"
+msgstr "Öppnar"
+
+msgid "Yerleşti"
+msgstr "På plats"
+
+msgid "{} pencere"
+msgstr "{} fönster"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Namnge layouten, tryck på Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Endast datorskärm"
+
+msgid "Yinele"
+msgstr "Duplicera"
+
+msgid "Genişlet"
+msgstr "Utvidga"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Endast andra skärmen"
+
+msgid "En iyi güç verimliliği"
+msgstr "Bästa energieffektivitet"
+
+msgid "En iyi performans"
+msgstr "Bästa prestanda"
+
+msgid "Sesi kapat veya aç"
+msgstr "Stäng av eller slå på ljud"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "tyst ljud av på volym mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Slå på eller av mörkt läge"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "mörkt mörker läge ljust tema dark"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Slå på eller av nattläge"
+
+msgid "gece ışığı mavi göz"
+msgstr "nattläge blått ljus ögon blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Håll datorn vaken"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "vaken sov inte strömsparläge sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "stäng av skärm bildskärm monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Lås datorn"
+
+msgid "kilitle kilit lock"
+msgstr "lås låsa lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "skrivbord minimera alla fönster"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Starta eller pausa Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro fokus arbeta timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Resultat av {}. Enter kopierar."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Timer: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter startar den"
+
+msgid "Parlaklık"
+msgstr "Ljusstyrka"
+
+msgid "Enter uygular"
+msgstr "Enter tillämpar"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter kopierar."
+
+msgid "Kurlar alınıyor…"
+msgstr "Hämtar växelkurser…"
+
+msgid "Birazdan burada görünür"
+msgstr "Det visas här snart"
+
+msgid "Komut"
+msgstr "Kommando"
+
+msgid "Uygulama"
+msgstr "App"
+
+msgid "Windows ayarı"
+msgstr "Windows-inställning"
+
+msgid "Web'de ara: {}"
+msgstr "Sök på webben: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Öppnas i din standardwebbläsare"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Lägg till i att göra: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Till listan i den dynamiska ön"
+
+msgid "Bugün boş"
+msgstr "Inget i dag"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Släpp filer på fältet så väntar de här. Dra dem sedan vart du vill."
+
+msgid "Boşalt"
+msgstr "Töm"
+
+msgid "Yapıştırıldı"
+msgstr "Inklistrat"
+
+msgid "Eklenemedi"
+msgstr "Kunde inte lägga till"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Det finns ingen användbar text i urklipp"
+
+msgid "Eklenmedi"
+msgstr "Inte tillagt"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Det kan vara ett lösenord. Om inte, klistra in det i rutan på kortet."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Texten i urklipp är för lång"
+
+msgid "Metin kopyalanamadı"
+msgstr "Kunde inte kopiera texten"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Nytt textfragment, tryck på Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Lägg till sådant du skriver ofta: adress, signatur, standardsvar. Ett klick klistrar in det där du skriver."
+
+msgid "Panodakini ekle"
+msgstr "Lägg till från urklipp"
+
+msgid "Alt"
+msgstr "Botten"
+
+msgid "Üst"
+msgstr "Toppen"
+
+msgid "Sol"
+msgstr "Vänster"
+
+msgid "Sağ"
+msgstr "Höger"
+
+msgid "Barın yeri"
+msgstr "Fältets placering"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Dölj Windows Aktivitetsfält"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Det kommer tillbaka när Solis stängs"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Dölj när ett fönster maximeras"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Flytta musen till skärmkanten för att visa det igen"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win-tangenten öppnar Appar"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "När den är av öppnas Windows Start-meny"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis visar Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Med sök- och stängningsknappar"
+
+msgid "Her widget kendi renginde"
+msgstr "Varje widget i sin egen färg"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "När den är av använder alla accentfärgen"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Håll mätare igång"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "När den är av uppdateras de när musen är över fältet"
+
+msgid "Masaüstü düğmesi"
+msgstr "Skrivbordsknapp"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Den tunna remsan i slutet av fältet"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Ljud för alarm och timers"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Ett kort ljud när tiden är ute"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Starta med datorn"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Fältet är redo när du loggar in"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Fält på varje bildskärm"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "På varje när flera är anslutna"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis öppnar Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Kopior stannar i minnet, fästa behålls"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Dra dem därifrån vart du vill"
+
+msgid "Otomatik"
+msgstr "Automatisk"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Inget sådant fönster eller app"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Inte öppen, släpp för att öppna"
+
+msgid "Duvar kağıdı"
+msgstr "Bakgrundsbild"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Bakgrundsbild, ljust"
+
+msgid "Windows'a uyan"
+msgstr "Följ Windows"
+
+msgid "Cam"
+msgstr "Glas"
+
+msgid "Cam, açık"
+msgstr "Glas, ljust"
+
+msgid "Grafit"
+msgstr "Grafit"
+
+msgid "Tam siyah"
+msgstr "Helsvart"
+
+msgid "Gece mavisi"
+msgstr "Midnatt"
+
+msgid "Orman"
+msgstr "Skog"
+
+msgid "Mürdüm"
+msgstr "Plommon"
+
+msgid "Kahve"
+msgstr "Kaffe"
+
+msgid "Vişne"
+msgstr "Körsbär"
+
+msgid "Kâğıt"
+msgstr "Papper"
+
+msgid "Bulut"
+msgstr "Moln"
+
+msgid "Nane"
+msgstr "Mynta"
+
+msgid "Lavanta"
+msgstr "Lavendel"
+
+msgid "Şeftali"
+msgstr "Persika"
+
+msgid "Gül"
+msgstr "Ros"
+
+msgid "Temanınki"
+msgstr "Från temat"
+
+msgid "Mavi"
+msgstr "Blå"
+
+msgid "Turkuaz"
+msgstr "Turkos"
+
+msgid "Yeşil"
+msgstr "Grön"
+
+msgid "Sarı"
+msgstr "Gul"
+
+msgid "Turuncu"
+msgstr "Orange"
+
+msgid "Kırmızı"
+msgstr "Röd"
+
+msgid "Pembe"
+msgstr "Rosa"
+
+msgid "Mor"
+msgstr "Lila"
+
+msgid "Renksiz"
+msgstr "Utan färg"
+
+msgid "Yumuşak"
+msgstr "Mjuk"
+
+msgid "Yuvarlak"
+msgstr "Rund"
+
+msgid "Köşeli"
+msgstr "Skarp"
+
+msgid "Adacıklar"
+msgstr "Öar"
+
+msgid "Tek şerit"
+msgstr "Remsa"
+
+msgid "Zeminsiz"
+msgstr "Utan bakgrund"
+
+msgid "Klasik"
+msgstr "Klassisk"
+
+msgid "Zar at"
+msgstr "Kasta tärning"
+
+msgid "Yazı tura"
+msgstr "Slanta"
+
+msgid "Karar ver"
+msgstr "Bestäm"
+
+msgid "gün"
+msgstr "dag"
+
+msgid "yılbaşına"
+msgstr "till nyår"
+
+msgid "{} gün"
+msgstr "{} dag"
+
+msgid "Mola zamanı"
+msgstr "Dags för en paus"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoron är slut"
+
+msgid "Çalışma zamanı"
+msgstr "Dags att arbeta"
+
+msgid "Mola bitti"
+msgstr "Pausen är slut"
+
+msgid "çalış"
+msgstr "arbete"
+
+msgid "mola"
+msgstr "paus"
+
+msgid "DİSK"
+msgstr "DISK"
+
+msgid "işlem"
+msgstr "processer"
+
+msgid "boş"
+msgstr "ledigt"
+
+msgid "{} disk"
+msgstr "{} disk"
+
+msgid "Dosya yok"
+msgstr "Inga filer"
+
+msgid "Habere ulaşılamadı"
+msgstr "Nyheter ej tillgängliga"
+
+msgid "Yazı yok"
+msgstr "Ingen text"
+
+msgid "Gizli yazı"
+msgstr "Dold text"
+
+msgid "Biraz ara ver"
+msgstr "Ta en kort paus"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Du har arbetat {} minut i sträck"
+
+msgid "Kapat"
+msgstr "Stäng"
+
+msgid "Yok"
+msgstr "Ingen"
+
+msgid "Sessiz"
+msgstr "Ljud av"
+
+msgid "İş yok"
+msgstr "Inga uppgifter"
+
+msgid "bugün"
+msgstr "i dag"
+
+msgid "yarın"
+msgstr "i morgon"
+
+msgid "gecikti"
+msgstr "försenad"
+
+msgid "Tarihli iş yok"
+msgstr "Inga daterade uppgifter"
+
+msgid "{}, {} sonra"
+msgstr "{}, om {}"
+
+msgid "yağış"
+msgstr "regn"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Inget mätvärde"
+
+msgid "doğuş"
+msgstr "soluppgång"
+
+msgid "batış"
+msgstr "solnedgång"
+
+msgid "Süre doldu"
+msgstr "Tiden är ute"
+
+msgid "Not ekle"
+msgstr "Lägg till en anteckning"
+
+msgid "kapalı"
+msgstr "av"
+
+msgid "{} çıkış"
+msgstr "{} slut"
+
+msgid "Mesai bitti"
+msgstr "Arbetsdagen är slut"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Lägg till en vana"
+
+msgid "Yazı"
+msgstr "Krona"
+
+msgid "Tura"
+msgstr "Klave"
+
+msgid "Evet"
+msgstr "Ja"
+
+msgid "Hayır"
+msgstr "Nej"
+
+msgid "Bir bardak ekle"
+msgstr "Lägg till ett glas"
+
+msgid "Bakılıyor…"
+msgstr "Kontrollerar…"
+
+msgid "İndiriliyor…"
+msgstr "Hämtar…"
+
+msgid "{} hazır"
+msgstr "{} är redo"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Du har den senaste versionen"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Kunde inte läsa den publicerade versionen"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Ingen version har publicerats än"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub returnerade {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Den hämtade filen är skadad och installerades inte"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Kunde inte lägga den nya versionen på plats"
+
+msgid "İyi"
+msgstr "Bra"
+
+msgid "Makul"
+msgstr "Hyfsad"
+
+msgid "Kötü"
+msgstr "Dålig"
+
+msgid "Çok kötü"
+msgstr "Mycket dålig"
+
+msgid "Tehlikeli"
+msgstr "Farlig"
+
+msgid "Güneşli"
+msgstr "Soligt"
+
+msgid "Parçalı bulutlu"
+msgstr "Halvklart"
+
+msgid "Az bulutlu"
+msgstr "Mest klart"
+
+msgid "Bulutlu"
+msgstr "Molnigt"
+
+msgid "Sisli"
+msgstr "Dimmigt"
+
+msgid "Çisenti"
+msgstr "Duggregn"
+
+msgid "Yağmurlu"
+msgstr "Regnigt"
+
+msgid "Karlı"
+msgstr "Snöigt"
+
+msgid "Sağanak yağışlı"
+msgstr "Regnskurar"
+
+msgid "Fırtınalı"
+msgstr "Stormigt"
+
+msgid "Temel"
+msgstr "Grundläggande"
+
+msgid "Saatler"
+msgstr "Klockor"
+
+msgid "Hava durumu"
+msgstr "Väder"
+
+msgid "Üretkenlik"
+msgstr "Produktivitet"
+
+msgid "Sistem"
+msgstr "System"
+
+msgid "Finans"
+msgstr "Ekonomi"
+
+msgid "Haber"
+msgstr "Nyheter"
+
+msgid "Uygulama ve dosya"
+msgstr "Appar och filer"
+
+msgid "Ses ve ekran"
+msgstr "Ljud och skärm"
+
+msgid "Araçlar"
+msgstr "Verktyg"
+
+msgid "Açık pencereler"
+msgstr "Öppna fönster"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Ikoner för dina öppna fönster."
+
+msgid "Uygulamalar"
+msgstr "Appar"
+
+msgid "Dinamik ada"
+msgstr "Dynamisk ö"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Klocka, musik och timer. Klicka för att öppna panelen."
+
+msgid "Uygulama aramasını açar."
+msgstr "Öppnar appsökning."
+
+msgid "Arama kutusu"
+msgstr "Sökruta"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Hittar appar, filer och inställningar."
+
+msgid "Hızlı panel"
+msgstr "Snabbpanel"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Nätverk, Bluetooth, ljud och ljusstyrka. Skrolla för att ändra volymen."
+
+msgid "Tepsi"
+msgstr "Systemfält"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Appar som körs i bakgrunden."
+
+msgid "Düzenle"
+msgstr "Redigera"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Öppnar fältredigeraren."
+
+msgid "Ayraç"
+msgstr "Avgränsare"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "En tunn linje mellan två widgets."
+
+msgid "Ayraç 2"
+msgstr "Avgränsare 2"
+
+msgid "Ayraç 3"
+msgstr "Avgränsare 3"
+
+msgid "Boşluk"
+msgstr "Mellanrum"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Tomt utrymme mellan två widgets."
+
+msgid "Boşluk 2"
+msgstr "Mellanrum 2"
+
+msgid "Saat ve tarih"
+msgstr "Klocka och datum"
+
+msgid "Saat ve tarih."
+msgstr "Tid och datum."
+
+msgid "Saniyeli saat"
+msgstr "Klocka med sekunder"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Tiden med sekunder."
+
+msgid "Akrepli saat"
+msgstr "Analog klocka"
+
+msgid "Küçük akrepli saat."
+msgstr "En liten klocka med visare."
+
+msgid "Yaprak saat"
+msgstr "Bläddringsklocka"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Den bläddrande klockan från gamla tågstationer."
+
+msgid "Yazıyla saat"
+msgstr "Klocka med ord"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Skriver tiden med ord."
+
+msgid "İkili saat"
+msgstr "Binär klocka"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Timmar och minuter som lampor i stället för siffror."
+
+msgid "Dünya saati"
+msgstr "Världsklocka"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Tiden i en annan stad. Skrolla för att byta, klicka för att se alla."
+
+msgid "Dünya ortak saati."
+msgstr "Koordinerad universell tid."
+
+msgid "Takvim yaprağı"
+msgstr "Kalenderblad"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Dagens veckodag och datum."
+
+msgid "Hafta numarası"
+msgstr "Veckonummer"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Årets vecka."
+
+msgid "Günün ilerleyişi"
+msgstr "Dagens förlopp"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Hur mycket av dagen som har gått."
+
+msgid "Yılın ilerleyişi"
+msgstr "Årets förlopp"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Hur mycket av året som har gått."
+
+msgid "Yılbaşına kalan"
+msgstr "Nyårsnedräkning"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Dagar kvar till nyår."
+
+msgid "Ay evresi"
+msgstr "Månfas"
+
+msgid "Ayın bu geceki hali."
+msgstr "Månen i natt."
+
+msgid "Kronometre"
+msgstr "Tidtagarur"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Klicka för att öppna, mellanklicka för att starta eller stoppa."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Klicka för att välja tid, mellanklicka för att slå på eller av."
+
+msgid "Mesai bitimi"
+msgstr "Arbetsdagens slut"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Tid kvar till arbetsdagens slut. Klicka för att ställa in timme."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Aktuell temperatur och timprognos."
+
+msgid "Yarının havası"
+msgstr "Morgondagens väder"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Morgondagens högsta och lägsta temperatur."
+
+msgid "Saatlik hava"
+msgstr "Timväder"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Vädret för de kommande fyra timmarna."
+
+msgid "Yağış ihtimali"
+msgstr "Risk för regn"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Högsta risken för regn de kommande timmarna."
+
+msgid "Rüzgar"
+msgstr "Vind"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Vindhastighet och riktning."
+
+msgid "Nem"
+msgstr "Luftfuktighet"
+
+msgid "Havadaki nem oranı."
+msgstr "Luftens fuktighet."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Dagens högsta UV-index."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Soluppgång & solnedgång"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Nästa soluppgång eller solnedgång."
+
+msgid "Hava kalitesi"
+msgstr "Luftkvalitet"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Europeiskt luftkvalitetsindex. Lägre är bättre."
+
+msgid "Ajanda"
+msgstr "Agenda"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Kalender och att göra tillsammans: nästa uppgift och dagens tidslinje."
+
+msgid "Sıradaki iş"
+msgstr "Nästa uppgift"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Första punkten på din att göra-lista."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Uppgiftsförlopp"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Hur många uppgifter som är klara."
+
+msgid "Bugünün işleri"
+msgstr "Dagens uppgifter"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Antal uppgifter för idag."
+
+msgid "Yaklaşan gün"
+msgstr "Kommande datum"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Närmaste datumsatta uppgift och dagar kvar."
+
+msgid "Zamanlayıcı"
+msgstr "Timer"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Klicka för att ställa in tid, mellanklicka för att starta eller pausa."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Arbets- och paustimer. Klicka för att ställa in, mellanklicka för att starta."
+
+msgid "Alışkanlıklar"
+msgstr "Vanor"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Vanorna du har slutfört idag."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Hur länge du har arbetat utan paus. Säger till när tiden är slut. Klicka för att ställa in."
+
+msgid "Ekran süresi"
+msgstr "Skärmtid"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Tid vid datorn idag."
+
+msgid "Son kopyalanan"
+msgstr "Senast kopierat"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Texten i Urklipp. Sparas bara i minnet, klicka för historiken."
+
+msgid "Not"
+msgstr "Anteckning"
+
+msgid "Su"
+msgstr "Vatten"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Glas du har druckit. Mellanklicka för att lägga till, klicka för att sätta ditt mål."
+
+msgid "Sayaç"
+msgstr "Räknare"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Räkna med skrollhjulet eller mellanklick, klicka för att ställa in."
+
+msgid "Selamlama"
+msgstr "Hälsning"
+
+msgid "Saate göre kısa bir selam."
+msgstr "En kort hälsning för tiden på dygnet."
+
+msgid "Bellek kullanımı."
+msgstr "Minnesanvändning."
+
+msgid "İşlemci kullanımı."
+msgstr "Processoranvändning."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Grafikkortsanvändning."
+
+msgid "İşlemci grafiği"
+msgstr "Processorgraf"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Senaste processoranvändningen."
+
+msgid "Sistem çubukları"
+msgstr "Systemstaplar"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Processor, minne, grafikkort och disk tillsammans."
+
+msgid "En çok bellek"
+msgstr "Mest minne"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Appen som använder mest minne."
+
+msgid "İşlem sayısı"
+msgstr "Antal processer"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Antal processer som körs."
+
+msgid "Windows diskinde boş yer."
+msgstr "Ledigt utrymme på Windows-disken."
+
+msgid "Diskler"
+msgstr "Diskar"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Totalt ledigt utrymme på alla diskar."
+
+msgid "Ağ hızı"
+msgstr "Nätverkshastighet"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Aktuell nedladdnings- och uppladdningshastighet."
+
+msgid "Bağlantı"
+msgstr "Anslutning"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Namnet på ditt nätverk."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Svarstid till internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Datorns nätverksadress. Klicka för detaljer."
+
+msgid "Kulaklık şarjı"
+msgstr "Hörlursbatteri"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Batteri för dina trådlösa eller Bluetooth-hörlurar."
+
+msgid "Pil yüzdesi."
+msgstr "Batteriprocent."
+
+msgid "Açık kalma süresi"
+msgstr "Drifttid"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Hur länge datorn har varit igång."
+
+msgid "Piyasalar"
+msgstr "Marknader"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Valutor, guld, krypto och aktier tillsammans."
+
+msgid "Dolar kaç lira."
+msgstr "Dollarn i lira."
+
+msgid "Euro kaç lira."
+msgstr "Euron i lira."
+
+msgid "Sterlin kaç lira."
+msgstr "Pundet i lira."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Ett gram guld, beräknat från unspriset."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin i dollar."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum i dollar."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Borsa Istanbul-indexet."
+
+msgid "Hisse"
+msgstr "Aktie"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "En enskild aktie. Skrolla för att byta."
+
+msgid "Döviz çevirici"
+msgstr "Valutaomvandlare"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Skriv ett belopp och se det i andra valutor."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Senaste nyheterna. Skrolla igenom, klicka för listan."
+
+msgid "Dünya haberleri"
+msgstr "Världsnyheter"
+
+msgid "Dünyadan son haberler."
+msgstr "Det senaste från världen."
+
+msgid "Ekonomi haberleri"
+msgstr "Ekonominyheter"
+
+msgid "Ekonomiden son haberler."
+msgstr "Senaste ekonominyheterna."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Det senaste inom vetenskap och teknik."
+
+msgid "Spor haberleri"
+msgstr "Sportnyheter"
+
+msgid "Spordan son haberler."
+msgstr "Senaste sportnyheterna."
+
+msgid "Sağlık haberleri"
+msgstr "Hälsonyheter"
+
+msgid "Sağlıktan son haberler."
+msgstr "Senaste hälsonyheterna."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Det senaste inom kultur och konst."
+
+msgid "Sık açtıkların"
+msgstr "Dina favoriter"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Apparna du öppnar oftast."
+
+msgid "Son dosya"
+msgstr "Senaste fil"
+
+msgid "En son açtığın dosya."
+msgstr "Filen du öppnade senast."
+
+msgid "Son indirilen"
+msgstr "Senast nedladdat"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Senast nedladdade fil. Klicka för listan."
+
+msgid "Pencere sayısı"
+msgstr "Antal fönster"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Antal öppna fönster. Klicka för fönsterväxlaren."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Öppnar Utforskaren."
+
+msgid "İndirilenler"
+msgstr "Hämtade filer"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Öppnar mappen Hämtade filer."
+
+msgid "Belgeler"
+msgstr "Dokument"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Öppnar mappen Dokument."
+
+msgid "Resimler"
+msgstr "Bilder"
+
+msgid "Resimler klasörünü açar."
+msgstr "Öppnar mappen Bilder."
+
+msgid "Ekran görüntüleri"
+msgstr "Skärmbilder"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Öppnar mappen Skärmbilder."
+
+msgid "Çöp kutusu"
+msgstr "Papperskorgen"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Antal filer i den. Ett klick öppnar den och tömmer den aldrig."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Minimerar alla fönster, klicka igen för att ta tillbaka dem."
+
+msgid "Görev görünümü"
+msgstr "Aktivitetsvy"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Öppnar Windows aktivitetsvy."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Öppnar Aktivitetshanteraren."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Skrolla för volym, klicka för att stänga av ljudet."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Klicka för att stänga av eller slå på mikrofonen."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Skrolla för skärmljusstyrka."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Växlar Windows mellan mörkt och ljust läge."
+
+msgid "Çalan parça"
+msgstr "Spelas nu"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Omslag och titel för nuvarande spår. Klicka för att pausa."
+
+msgid "Müzik düğmeleri"
+msgstr "Musikknappar"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Föregående, pausa, nästa."
+
+msgid "Windows ayarlarını açar."
+msgstr "Öppnar Windows-inställningar."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Låser datorn."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Tar en skärmbild av området du väljer."
+
+msgid "Hesap makinesi"
+msgstr "Kalkylator"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Snabb kalkylator som öppnas ovanför listen."
+
+msgid "Pano geçmişi"
+msgstr "Urklippshistorik"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Öppnar listan över det du har kopierat."
+
+msgid "Şifre üret"
+msgstr "Skapa lösenord"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Lägger ett slumpmässigt 16-teckens lösenord i Urklipp."
+
+msgid "Zar"
+msgstr "Tärning"
+
+msgid "Tıklayınca zar atar."
+msgstr "Klicka för att slå tärningen."
+
+msgid "Tıklayınca para atar."
+msgstr "Klicka för att singla slant."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Klicka när du inte kan bestämma dig: ja eller nej?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Jobb, spel, skola: en list för varje. Skrolla för att byta, klicka för listan."
+
+msgid "Dosya rafı"
+msgstr "Filhylla"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Släpp filer på listen så väntar de här. Dra dem sedan dit du vill."
+
+msgid "Hazır metinler"
+msgstr "Textmallar"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Text du skriver ofta. Ett klick klistrar in den där du skriver."
+
+msgid "Renk seçici"
+msgstr "Färgväljare"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Kopierar koden för valfri färg på skärmen."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Kopiera text från skärm"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Läser texten i området du väljer och kopierar den. Bilden lämnar aldrig din dator."
+
+msgid "Dünya saatleri"
+msgstr "Världsklockor"
+
+msgid "Takvim"
+msgstr "Kalender"
+
+msgid "Güneş"
+msgstr "Sol"
+
+msgid "Beş günlük hava"
+msgstr "Femdagarsprognos"
+
+msgid "Yapılacaklar"
+msgstr "Att göra"
+
+msgid "Bellek kullananlar"
+msgstr "Minnesanvändare"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Hörlurar & enheter"
+
+msgid "Grafik"
+msgstr "Diagram"
+
+msgid "Haberler"
+msgstr "Nyheter"
+
+msgid "Müzik"
+msgstr "Musik"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Kunde inte läsa nätverken. Du kan behöva tillåta platsåtkomst i Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Kunde inte söka efter nätverk."
+
+msgid "Parola yanlış."
+msgstr "Fel lösenord."
+
+msgid "Bağlanılamadı."
+msgstr "Kunde inte ansluta."
+
+msgid "Ağlar aranıyor…"
+msgstr "Söker efter nätverk…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Ansluter till {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Dra widgetar hit."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "En tom yta. Högerklicka för att redigera."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Skriv en stad, tryck på Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Vädret kommer från open-meteo.com. Endast staden du skriver skickas."
+
+msgid "Yeniden dene"
+msgstr "Försök igen"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Ny uppgift, tryck på Enter"
+
+msgid "{} için görev"
+msgstr "Uppgift för {}"
+
+msgid "Liste boş."
+msgstr "Listan är tom."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Skriv vad du tänker på, det sparas automatiskt."
+
+msgid "Bir bardak daha"
+msgstr "Ett glas till"
+
+msgid "Tutar"
+msgstr "Belopp"
+
+msgid "Çalan bir şey yok"
+msgstr "Inget spelas"
+
+msgid "Burası boş"
+msgstr "Inget här"
+
+msgid "Sonuç yok"
+msgstr "Inga resultat"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Text, bilder och filer du kopierar väntar här. De sparas bara i minnet; de du fäster finns kvar även efter omstart."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Sök i det du kopierat"
+
+msgid "Tut ve sürükle"
+msgstr "Håll och dra"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Klicka för att kopiera färgen. Esc avbryter."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Dra över texten för att markera den. Esc avbryter."
+
+msgid "Klasör adı"
+msgstr "Mappnamn"
+
+msgid "Paneli düzenle"
+msgstr "Redigera panelen"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Dra korten, välj nya nedan."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Panelen är tom. Använd pennan för att lägga till kort."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Välj vad som ska visas"
+
+msgid "Pil %{}"
+msgstr "Batteri {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Batteri {}%, laddar"
+
+msgid "Ağ parolası"
+msgstr "Nätverkslösenord"
+
+msgid "Bağlan"
+msgstr "Anslut"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Ingen app spelar ljud just nu."
+
+msgid "Uygulama sesleri"
+msgstr "Appvolymer"
+
+msgid "En çok kullandıkların"
+msgstr "Mest använda"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Klicka på det du vill lägga i “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Ta bort från mapp"
+
+msgid "Klasöre ekle"
+msgstr "Lägg till i mapp"
+
+msgid "Uygula"
+msgstr "Tillämpa"
+
+msgid "Klasörünü göster"
+msgstr "Visa i mapp"
+
+msgid "Uygulama ara"
+msgstr "Sök appar"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Sök appar, filer, inställningar eller räkna"
+
+msgid "Widget'lar"
+msgstr "Widgetar"
+
+msgid "Görünüm"
+msgstr "Utseende"
+
+msgid "Widget ara"
+msgstr "Sök widgetar"
+
+msgid "Bu adda bir widget yok"
+msgstr "Ingen widget med det namnet"
+
+msgid "Vurgu rengi"
+msgstr "Accentfärg"
+
+msgid "Köşeler"
+msgstr "Hörn"
+
+msgid "Bar düzeni"
+msgstr "Liststil"
+
+msgid "Doluluk"
+msgstr "Opacitet"
+
+msgid "Kalınlık"
+msgstr "Tjocklek"
+
+msgid "{} piksel"
+msgstr "{} pixlar"
+
+msgid "Dil"
+msgstr "Språk"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Uppdateringar kommer från Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Nya versioner kontrolleras bara när du klickar. Ingen information skickas."
+
+msgid "Güncelle"
+msgstr "Uppdatera"
+
+msgid "Denetle"
+msgstr "Sök"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Dra till listen eller klicka. Dra bort från listen för att ta bort."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Den klassiska stilen har sina egna widgetar. Dina gamla kommer tillbaka som de var när du byter tillbaka."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Ditt val gäller direkt."
+
+msgid "Ayar dosyasını aç"
+msgstr "Öppna inställningsfilen"
+
+msgid "Ara"
+msgstr "Sök"
+
+msgid "Pil yok"
+msgstr "Inget batteri"
+
+msgid "Müzik yok"
+msgstr "Ingen musik"
+
+msgid "Açık pencere yok"
+msgstr "Inga öppna fönster"
+
+msgid "Önceki"
+msgstr "Föregående"
+
+msgid "Sonraki"
+msgstr "Nästa"
+
+msgid "Oynat"
+msgstr "Spela"
+
+msgid "Sil"
+msgstr "Ta bort"
+
+msgid "Hepsini sil"
+msgstr "Ta bort alla"
+
+msgid "Geri"
+msgstr "Tillbaka"
+
+msgid "Geri al"
+msgstr "Ångra"
+
+msgid "İleri al"
+msgstr "Gör om"
+
+msgid "Uyut"
+msgstr "Strömsparläge"
+
+msgid "Yeniden başlat"
+msgstr "Starta om"
+
+msgid "Bilgisayarı kapat"
+msgstr "Stäng av"
+
+msgid "Resim"
+msgstr "Bild"
+
+msgid "UV endeksi"
+msgstr "UV-index"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "vecka"
+
+msgid "nem"
+msgstr "fuktighet"
+
+msgid "bardak"
+msgstr "glas"
+
+msgid "kurulu"
+msgstr "satt"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "timer"
+
+msgid "Alarm"
+msgstr "Alarm"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Installerat, startar om"
+
+msgid "Ekran görüntüsü"
+msgstr "Skärmbild"
+
+msgid "Dikkat istiyor"
+msgstr "Kräver uppmärksamhet"
+
+msgid "Etkin"
+msgstr "Aktiv"
+
+msgid "Simge durumunda"
+msgstr "Minimerad"
+
+msgid "Açık değil"
+msgstr "Inte öppen"
+
+msgid "{} ile aç"
+msgstr "Öppna med {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Den här appen kunde inte öppna filen"
+
+msgid "Hizalama"
+msgstr "Justering"
+
+msgid "Solda"
+msgstr "Vänster"
+
+msgid "Ortada"
+msgstr "Mitten"
+
+msgid "Sağda"
+msgstr "Höger"
+
+msgid "Üstte"
+msgstr "Överst"
+
+msgid "Altta"
+msgstr "Nederst"
+
+msgid "Sabitle"
+msgstr "Fäst"
+
+msgid "Sabitlenemedi"
+msgstr "Kunde inte fästa"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Det finns ingen plats kvar för fästa urklipp"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Rensa allt utom fästa"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Text som liknar ett lösenord sparas inte på disk"
+
+msgid "Açılamadı"
+msgstr "Kunde inte öppna"
+
+msgid "Solis'e hoş geldin"
+msgstr "Välkommen till Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Vilka av Windows uppgifter ska Solis ta över?"
+
+msgid "Önce dene"
+msgstr "Prova först"
+
+msgid "Başla"
+msgstr "Starta"
+
+msgid "Dosya Gezgini"
+msgstr "Utforskaren"
+
+msgid "Renk"
+msgstr "Färg"
+
+msgid "Kendi rengi"
+msgstr "Egen färg"
+
+msgid "Bedava oyun"
+msgstr "Gratisspel"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Spelet som är gratis på Epic Games just nu och tiden som är kvar."
+
+msgid "Steam indirimleri"
+msgstr "Steam-reor"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Utvalda reor på Steam. Skrolla för att bläddra, klicka för listan."
+
+msgid "Uygulama süreleri"
+msgstr "Apptid"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Hur länge du varit i varje app. Det lämnar aldrig din dator."
+
+msgid "Bedava oyunlar"
+msgstr "Gratisspel"
+
+msgid "Yılbaşı efekti"
+msgstr "Nyårseffekt"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Butiken går inte att nå"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Kunde inte nå butiken, försöker igen snart."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Inget gratisspel just nu"
+
+msgid "Şu an indirim yok"
+msgstr "Inga reor just nu"
+
+msgid "Saymaya başladı"
+msgstr "Började räkna"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Började räkna. En app visas här efter en minuts användning."
+
+msgid "Bedava"
+msgstr "Gratis"
+
+msgid "Sırada"
+msgstr "Härnäst"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% rabatt, var {}"
+
+msgid "Son 7 gün"
+msgstr "Senaste 7 dagarna"
+
+msgid "{} kaldı"
+msgstr "{} kvar"
+
+msgid "{} sonra"
+msgstr "om {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Fler appar"
+
+msgid "Saniyeyi göster"
+msgstr "Visa sekunder"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Den här appen spelar inget ljud"
+
+msgid "Yeni not"
+msgstr "Ny anteckning"
+
+msgid "{} harf"
+msgstr "{} tecken"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Den här dagen är tom. Skriv nedan: imorgon 15.00 tandläkare"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Ny uppgift: imorgon 15.00 tandläkare"
+
+msgid "Henüz not yok"
+msgstr "Inga anteckningar än"
+
+msgid "Bulunamadı"
+msgstr "Hittades inte"
+
+msgid "Not rengi {}"
+msgstr "Anteckningsfärg {}"
+
+msgid "Üstte tut"
+msgstr "Håll överst"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Din anteckningsbok. Klicka för att öppna dina anteckningar i sina färger."
+
+msgid "Notlar"
+msgstr "Anteckningar"
+
+msgid "Tuşlar"
+msgstr "Tangenter"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Tryck på pennan och välj tangenterna du vill ha."
+
+msgid "Hızlı ayarlar"
+msgstr "Snabbinställningar"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Studier, spel, jobb: placera dina appar på skärmen för varje. Ett klick öppnar och ordnar dem."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Studier, spel, jobb: ett klick öppnar dina appar och sätter dem på plats."
+
+msgid "Yeni düzen"
+msgstr "Ny layout"
+
+msgid "Diğerlerini küçült"
+msgstr "Minimera övriga"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Eller spara nuvarande fönster under ett namn"
+
+msgid "Bölünüş {}"
+msgstr "Delning {}"
+
+msgid "Uygulama seç"
+msgstr "Välj en app"
+
+msgid "Düzenin adı"
+msgstr "Layoutnamn"
+
+msgid "Ders"
+msgstr "Studier"
+
+msgid "Oyun"
+msgstr "Spel"
+
+msgid "İş"
+msgstr "Jobb"
+
+msgid "Kaydet"
+msgstr "Spara"
+
+msgid "Aranıyor"
+msgstr "Söker"
+
+msgid "GIF indirilemedi"
+msgstr "Kunde inte ladda ner GIF:en"
+
+msgid "Emoji grubu {}"
+msgstr "Emojigrupp {}"
+
+msgid "Ten rengi"
+msgstr "Hudton"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Symboler"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Sök emoji, högerklicka för att samla"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Behörighet att läsa Windows-aviseringar är av"
+
+msgid "{} bildirim"
+msgstr "{} aviseringar"
+
+msgid "Gönderildi"
+msgstr "Skickat"
+
+msgid "Gönderiliyor"
+msgstr "Skickar"
+
+msgid "Sunucu bulunamadı"
+msgstr "Servern hittades inte"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Adressen eller applösenordet godkändes inte"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Servern stängde anslutningen"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Mottagarens adress ser inte rätt ut"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Skriv in applösenordet igen"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Skriv in din adress och ditt applösenord"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook och Hotmail stängde av applösenord, de här kontona kan inte ansluta"
+
+msgid "Bağlanıyor"
+msgstr "Ansluter"
+
+msgid "Bu postada yazı yok"
+msgstr "Det finns ingen text i det här mejlet"
+
+msgid "Konu yok"
+msgstr "Inget ämne"
+
+msgid "{} yeni posta"
+msgstr "{} nya mejl"
+
+msgid "Ekler: {}"
+msgstr "Bilagor: {}"
+
+msgid "Gönder"
+msgstr "Skicka"
+
+msgid "Postanı bağla"
+msgstr "Anslut din mejl"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Datorn ansluter direkt till din mejlserver. Lösenordet sparas i Windows autentiseringshanterare, ingen annan ser din mejl."
+
+msgid "Posta adresin"
+msgstr "Din mejladress"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Applösenord (inte ditt vanliga)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Var hittar jag det?"
+
+msgid "Sunucular"
+msgstr "Servrar"
+
+msgid "Yeni posta"
+msgstr "Nytt mejl"
+
+msgid "Tarayıcıda aç"
+msgstr "Öppna i webbläsare"
+
+msgid "Hesaptan çık"
+msgstr "Logga ut"
+
+msgid "Gelen kutusu boş"
+msgstr "Inkorgen är tom"
+
+msgid "Okumak için bir posta seç"
+msgstr "Välj ett mejl att läsa"
+
+msgid "Kime: {}"
+msgstr "Till: {}"
+
+msgid "Kime"
+msgstr "Till"
+
+msgid "Konu"
+msgstr "Ämne"
+
+msgid "Cevapla"
+msgstr "Svara"
+
+msgid "Yazını buraya yaz"
+msgstr "Skriv ditt meddelande här"
+
+msgid "Her şeye baktın"
+msgstr "Du är helt ikapp"
+
+msgid "Bildirim ayarları"
+msgstr "Aviseringsinställningar"
+
+msgid "Rahatsız etme"
+msgstr "Stör ej"
+
+msgid "Hepsini temizle"
+msgstr "Rensa alla"
+
+msgid "Bildirim yok"
+msgstr "Inga aviseringar"
+
+msgid "İzin sayfasını aç"
+msgstr "Öppna behörighetssidan"
+
+msgid "Bildirimi kaldır"
+msgstr "Stäng aviseringen"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Aviseringar från datorn och mejlen på ett ställe."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Din inkorg: läs, svara, skriv nya mejl."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Öppnar emoji-, GIF- och symbolfönstret."
+
+msgid "Posta"
+msgstr "Mejl"
+
+msgid "Bilgisayar"
+msgstr "Dator"
+
+msgid "Bu deftere ad ver"
+msgstr "Namnge den här anteckningsboken"
+
+msgid "Defter {}, {} not"
+msgstr "Anteckningsbok {}, {} anteckningar"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Lägg till en punkt, tryck på Enter"
+
+msgid "Liste"
+msgstr "Checklista"
+
+msgid "Hatırlat"
+msgstr "Påminn"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "När? Till exempel imorgon 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIF:ar kan inte nås just nu"
+
+msgid "Güneş arkadaş"
+msgstr "Solig vän"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solis sol bor på listen: hoppar, blinkar, dansar till musik och sover på natten. Klicka på den för en glädjevåg."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Solis-visning för volymknappar"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Ingen Windows-volymruta, nivån visas i ön"
+
+msgid "Sabitlenenler"
+msgstr "Fästa"
+
+msgid "Tümü"
+msgstr "Alla"
+
+msgid "Başlat'a sabitle"
+msgstr "Fäst på Start"
+
+msgid "Başlat'tan kaldır"
+msgstr "Ta bort från Start"
+
+msgid "5 dk sonra"
+msgstr "Om 5 min"
+
+msgid "Petrol"
+msgstr "Petroleum"
+
+msgid "Zeytin"
+msgstr "Oliv"
+
+msgid "Kehribar"
+msgstr "Bärnsten"
+
+msgid "Çelik"
+msgstr "Stål"
+
+msgid "Kum"
+msgstr "Sand"
+
+msgid "Gökyüzü"
+msgstr "Himmel"
+
+msgid "Limon"
+msgstr "Citron"
+
+msgid "Kutup ışığı"
+msgstr "Norrsken"
+
+msgid "Lagün"
+msgstr "Lagun"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Bär"
+
+msgid "Pamuk şeker"
+msgstr "Sockervadd"
+
+msgid "Limonata"
+msgstr "Lemonad"
+
+msgid "Damla"
+msgstr "Droppe"
+
+msgid "Buğu"
+msgstr "Dimma"
+
+msgid "Billur"
+msgstr "Kvarts"
+
+msgid "Sis"
+msgstr "Dis"
+
+msgid "Göl"
+msgstr "Sjö"
+
+msgid "Hava"
+msgstr "Luft"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Hänger färgglada lampor längs listen"
+
+msgid "Yan uygulamalar"
+msgstr "Sidoappar"
+
+msgid "Yan uygulamalar 2"
+msgstr "Sidoappar 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Sidoappar 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Appar du har dragit hit."
+
+msgid "Kaldır"
+msgstr "Avinstallera"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Avinstallera {}?"
+
+msgid "Evet, kaldır"
+msgstr "Ja, avinstallera"
+
+msgid "Başa taşı"
+msgstr "Flytta längst fram"
+
+msgid "Uygulama ayarları"
+msgstr "Appinställningar"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows avinstallerade inte den här appen"
+
+msgid "Enerji tasarrufu"
+msgstr "Energisparläge"
+
+msgid "Yapay zekâ limitleri"
+msgstr "AI-gränser"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Hur mycket av dina gränser i Claude Code, Codex och Antigravity som använts. Skrolla för att välja program, klicka för att se alla."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex eller Antigravity (agy) hittades inte på den här datorn."
+
+msgid "Soruluyor…"
+msgstr "Frågar…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Återställs om {}"
+
+msgid "{} saatlik limit"
+msgstr "{} timmars gräns"
+
+msgid "{} günlük limit"
+msgstr "{} dagars gräns"
+
+msgid "Haftalık limit"
+msgstr "Veckogräns"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Inte inloggad, klicka för att logga in"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Svarar inte just nu"
+
+msgid "Hafif mod"
+msgstr "Lugnt läge"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Dekorationer står stilla, även när energisparläget är på"
+
+msgid "Uygulamayı kapat"
+msgstr "Stäng app"
+
+msgid "Bar"
+msgstr "List"
+
+msgid "Kısayollar"
+msgstr "Genvägar"
+
+msgid "Genel"
+msgstr "Allmänt"
+
+msgid "Tuş ata"
+msgstr "Ange tangenter"
+
+msgid "Tuşlara bas"
+msgstr "Tryck på tangenterna"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Klicka på en knapp till höger och tryck sedan på de tangenter du vill ha tillsammans."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Slutför redigering"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Stäng av eller slå på mikrofonen"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Spela eller pausa musik"
+
+msgid "Sonraki parça"
+msgstr "Nästa spår"
+
+msgid "Önceki parça"
+msgstr "Föregående spår"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Håll inne Ctrl, Alt eller Win samtidigt"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Alla program behöver de här tangenterna"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "De här tangenterna skriver {}, välj en annan tangent"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows eller ett annat program använder de här tangenterna"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Medan du testar förblir Windows aktivitetsfält och tangenter som de är. Du kan ändra allt det här senare i Inställningar."
+
+msgid "Oku"
+msgstr "Läs"
+
+msgid "Barın yanında"
+msgstr "Bredvid fältet"
+
+msgid "Sol üst köşede"
+msgstr "Uppe till vänster"
+
+msgid "Üst ortada"
+msgstr "Uppe i mitten"
+
+msgid "Sağ üst köşede"
+msgstr "Uppe till höger"
+
+msgid "Sol alt köşede"
+msgstr "Nere till vänster"
+
+msgid "Alt ortada"
+msgstr "Nere i mitten"
+
+msgid "Sağ alt köşede"
+msgstr "Nere till höger"
+
+msgid "Bildirimlerin yeri"
+msgstr "Var aviseringar visas"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Skärmdumpar visas också här. Windows väljer var den egna rutan hamnar."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Visa skärmdumpar jag tar"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Visa inkommande aviseringar"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Visas i några sekunder på platsen du väljer nedan"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Antal aviseringar på ikoner"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Försvinner när du tittar på appen"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc för att avbryta, Backspace för att rensa"
+
+msgid "Kendi kısayolların"
+msgstr "Dina egna genvägar"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Väderenheter"
+
+msgid "Bu ekranda gizle"
+msgstr "Dölj på den här skärmen"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Dolda på den här skärmen"
+
+msgid "Klavye dili"
+msgstr "Tangentbordsspråk"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Gå till språk- och tangentbordsinställningar"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Språket du skriver på. Klicka eller skrolla för att byta till det andra tangentbordet."
+
+msgid "Windows'un rengi"
+msgstr "Windows-färg"
+
+msgid "GIF ara"
+msgstr "Sök GIF:ar"
+
+msgid "İfade ara"
+msgstr "Sök kaomoji"
+
+msgid "Sembol ara"
+msgstr "Sök symboler"
+
+msgid "Kendi renk geçişin"
+msgstr "Din egen färgövergång"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Klicka på en tom plats: ny punkt. Dra nedåt: tas bort."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Blanda fältets färger själv med punkter"
+
+msgid "Renk noktası {}"
+msgstr "Färgpunkt {}"
+
+msgid "Renk tonu"
+msgstr "Nyans"
+
+msgid "Noktayı sil"
+msgstr "Ta bort punkt"
+
+msgid "Ters çevir"
+msgstr "Vänd"
+
+msgid "Rastgele"
+msgstr "Slumpa"
+
+msgid "Sadece logolar"
+msgstr "Bara ikoner"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Fältet visar bara appar; dina widgetar sparas och kommer tillbaka med en annan stil."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

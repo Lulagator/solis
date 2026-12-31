@@ -68,6 +68,8 @@ choices!(Theme {
     Berry "berry" "Böğürtlen";
     Candy "candy" "Pamuk şeker";
     Lemonade "lemonade" "Limonata";
+    // Renkleri ayarlardaki `gradient` satırından gelir.
+    Custom "custom" "Kendi renk geçişin";
 });
 
 choices!(Accent {
@@ -81,6 +83,7 @@ choices!(Accent {
     Pink "pink" "Pembe";
     Violet "violet" "Mor";
     Plain "plain" "Renksiz";
+    Windows "windows" "Windows'un rengi";
 });
 
 choices!(
@@ -113,6 +116,7 @@ choices!(
         Mirror "mirror" "Göl";
         Clear "clear" "Hava";
         Windows "windows" "Klasik";
+        Logos "logos" "Sadece logolar";
     }
 );
 
@@ -120,6 +124,11 @@ impl Style {
     /// Barın arkasında işlenmiş bir duvar kağıdı mı durur?
     pub fn is_pane(self) -> bool {
         matches!(self, Self::Liquid | Self::Frosted | Self::Flat)
+    }
+
+    /// Barda uygulamaların logolarından başka bir şey görünmez mi?
+    pub fn is_logos(self) -> bool {
+        self == Self::Logos
     }
 }
 
@@ -162,8 +171,7 @@ impl Theme {
         match self {
             Self::Wallpaper | Self::Glass => tone.dark(),
             Self::WallpaperLight | Self::GlassLight => tone.light(),
-            Self::System if system_light => tone.light(),
-            Self::System => tone.dark(),
+            Self::System => if system_light { tone.light() } else { tone.dark() }.with_accent(crate::appearance::windows_accent()),
             Self::Graphite => dark(0x111215, 0x1b1c20, 0xe4e6ec),
             Self::Black => dark(0x000000, 0x000000, 0xffffff),
             Self::Midnight => dark(0x0a1020, 0x131b30, 0x8ab4ff),
@@ -191,6 +199,7 @@ impl Theme {
             Self::Berry => with(dark(0x180a14, 0x3a1226, 0xff9fb2), 0x1f1a4a, 0xc3b0ff),
             Self::Candy => with(light(0xf1e6f4, 0xffe6f1, 0xb4307c), 0xe2eeff, 0x2a62e0),
             Self::Lemonade => with(light(0xeaf0d6, 0xfff6cf, 0x7a5600), 0xdcf5e4, 0x1c6e38),
+            Self::Custom => crate::ramp::Ramp::default().colors(),
         }
     }
 }
@@ -199,7 +208,7 @@ impl Accent {
     /// Koyu ve açık zeminde okunan iki hali.
     fn pair(self) -> Option<[u32; 2]> {
         Some(match self {
-            Self::Auto => return None,
+            Self::Auto | Self::Windows => return None,
             Self::Blue => [0x8ab4ff, 0x2a62e0],
             Self::Teal => [0x6fdbe0, 0x0d7280],
             Self::Green => [0x86dd9a, 0x1f7a3c],
@@ -213,6 +222,9 @@ impl Accent {
     }
 
     pub fn apply(self, colors: Colors) -> Colors {
+        if self == Self::Windows {
+            return colors.with_accent(crate::appearance::windows_accent());
+        }
         match self.pair() {
             Some([_, bright]) if colors.light => Colors { accent: hex(bright), on_accent: hex(0xffffff), ..colors },
             Some([soft, _]) => Colors { accent: hex(soft), on_accent: hex(0x101114), ..colors },
@@ -230,9 +242,13 @@ pub fn fonts() -> [&'static str; 3] {
         let [text, display, icons] = choose(has("SegUIVar.ttf"), has("SegoeIcons.ttf"));
         // Bu yazılar Windows'un yeni yazı tipinde yoktur.
         match crate::lang::current() {
-            Language::Arabic | Language::Persian => ["Segoe UI", "Segoe UI", icons],
+            Language::Arabic | Language::Persian | Language::Urdu | Language::Hebrew | Language::Georgian | Language::Armenian => ["Segoe UI", "Segoe UI", icons],
             Language::Korean => ["Malgun Gothic", "Malgun Gothic", icons],
             Language::Chinese => ["Microsoft YaHei UI", "Microsoft YaHei UI", icons],
+            Language::TraditionalChinese => ["Microsoft JhengHei UI", "Microsoft JhengHei UI", icons],
+            Language::Japanese => ["Yu Gothic UI", "Yu Gothic UI", icons],
+            Language::Thai => ["Leelawadee UI", "Leelawadee UI", icons],
+            Language::Hindi | Language::Bengali => ["Nirmala UI", "Nirmala UI", icons],
             _ => [text, display, icons],
         }
     });
@@ -248,7 +264,7 @@ impl Accent {
     /// Bir widget'a seçilince arayüzdeki tonu; `theme.slint` ile aynı sayılar.
     pub fn hue(self) -> Option<f32> {
         Some(match self {
-            Self::Auto => return None,
+            Self::Auto | Self::Windows => return None,
             Self::Red => 1025.0,
             Self::Orange => 1055.0,
             Self::Yellow => 1092.0,

@@ -66,7 +66,15 @@ fn wall(x: u32, y: u32) -> [u8; 4] {
     [b, g, r, 0]
 }
 
+/// `SOLIS_YALNIZ=gecis,studio1`: adı bunlardan biriyle başlayanlar çizilir.
+fn is_wanted(name: &str) -> bool {
+    std::env::var("SOLIS_YALNIZ").map_or(true, |only| only.split(',').any(|start| name.starts_with(start)))
+}
+
 fn shoot(name: &str, width: u32, height: u32, show: impl Fn()) {
+    if !is_wanted(name) {
+        return;
+    }
     let window = LAST.with_borrow(|w| w.clone()).unwrap();
     window.set_size(PhysicalSize::new(width, height));
     show();
@@ -114,13 +122,14 @@ fn tint(theme: Theme<'_>) {
     if config.theme.is_glass() {
         // Arkada renkli bir masaüstü ve beyaz bir pencere varmış gibi.
         let area = crate::geometry::Rect { left: 0, top: 0, right: 1920, bottom: 1100 };
-        let light = config.theme.colors(Tone::default(), false).light;
+        let light = config.colors(Tone::default(), false).light;
         crate::glass::sample(&theme, area, light);
     }
-    paint(theme, &config, config.accent.apply(config.theme.colors(Tone { h: 0.62, accent_s: 0.7, surface_s: 0.16 }, false)));
+    paint(theme, &config, config.colors(Tone { h: 0.62, accent_s: 0.7, surface_s: 0.16 }, false));
 }
 
 fn data(data: Data<'_>) {
+    data.on_app_place(|apps, x, button, more| crate::apps::place_at(&apps, x, button, more));
     data.set_time("18:21".into());
     data.set_long_date("24 Aralık Perşembe".into());
     data.set_sun(0.5);
@@ -138,20 +147,22 @@ fn data(data: Data<'_>) {
             .collect(),
     ));
     let colors = [(255, 170, 40), (40, 200, 90), (235, 50, 90), (217, 119, 87), (88, 101, 242), (230, 230, 235)];
-    data.set_apps(list(
-        colors
+    let mut apps: Vec<AppItem> = colors
             .iter()
             .enumerate()
             .map(|(i, c)| AppItem { id: i as i32,
+                badge: [0, 3, 0, 0, 12, 0][i % 6],
                 active: i == 5,
-                closed: i == 4,
+                closed: i == 4 || i == 2,
+                minimized: i == 1 || i == 3,
                 calling: i == 1,
                 progress: 0.6,
-                progress_state: [0, 0, 2, 1, 0, 0][i],
+                progress_state: [0, 0, 2, 0, 0, 0][i],
                 ..crate::apps::item(crate::icon::Face::of(&icon(c.0, c.1, c.2)))
             })
-            .collect(),
-    ));
+            .collect();
+    crate::apps::count_open(&mut apps);
+    data.set_apps(list(apps));
     data.set_media_active(true);
     data.set_media_playing(true);
     play(&data, album(40, 150, 84));
@@ -176,6 +187,7 @@ fn tile(kind: Kind) -> Tile {
     match kind {
         Kind::FreeGame => return shop("Kayıp Orman", "3 sa 12 dk kaldı"),
         Kind::Deals => return shop("Yıldız Yolu", "-%75 $4,99"),
+        Kind::Keyboard => return Tile { glyph: info.glyph.into(), text: "TR 2".into(), chars: 2, ..Default::default() },
         Kind::Limits => return Tile { text: "%42".into(), sub: "Claude".into(), value: 0.42, chars: 4, ..Default::default() },
         Kind::AppTime => return shop("Tarayıcı", "2 sa 14 dk"),
         Kind::Sunny => return Tile { on: true, ..Default::default() },
@@ -485,13 +497,21 @@ fn gallery() {
     }
     for style in themes::Style::ALL {
         for light in [false, true] {
+            // Yalnızca logolar: öteki widget'ları yerleşim çıkarır.
+            if style.is_logos() {
+                boards.push((format!("stil-{}{}", style.id(), if light { "-acik" } else { "" }), vec![(Apps, 0.0)]));
+                continue;
+            }
             boards.push((format!("stil-{}{}", style.id(), if light { "-acik" } else { "" }), [Start, Apps, Clock, QuickPanel, Volume, Ram, Net, Island, Date].map(|k| (k, 0.0)).to_vec()));
         }
     }
     for theme in &themes::Theme::ALL[18..] {
         boards.push((format!("tema-{}", theme.id()), [Start, Apps, Clock, QuickPanel, Volume, Ram, Net, Bars, Island, Date].map(|k| (k, 0.0)).to_vec()));
     }
-    for (name, kinds) in boards {
+    for name in ["gecis", "gecis-acik", "gecis-serit", "gecis-saydam", "dik-gecis"] {
+        boards.push((name.into(), [Start, Apps, Clock, QuickPanel, Volume, Ram, Net, Bars, Date, Battery, Weather, Island].map(|k| (k, 0.0)).to_vec()));
+    }
+    for (name, kinds) in boards.into_iter().filter(|(name, _)| is_wanted(name)) {
         let shaped = name.starts_with("sekil");
         let editing = name == "edit";
         let bar = Bar::new().unwrap();
@@ -502,7 +522,8 @@ fn gallery() {
         bar.set_editing(editing || name == "dik-duzen");
         let upright = name.starts_with("dik");
         Data::get(&bar).set_upright(upright);
-        let (width, height) = if upright { (64, 1080) } else { (1920, if shaped { 48 } else { 40 }) };
+        Data::get(&bar).set_near(name == "dik0");
+        let (width, height) = if upright { (56, 1080) } else { (1920, if shaped { 48 } else { 40 }) };
         if shaped {
             let theme = Theme::get(&bar);
             theme.set_corner(20.0);
@@ -532,12 +553,21 @@ fn gallery() {
         }
         if let Some(theme) = name.strip_prefix("tema-") {
             let config = Config { height: 40, ..Config::parse(&format!("theme = \"{theme}\"")).unwrap() };
-            paint(Theme::get(&bar), &config, config.theme.colors(Tone::default(), false));
+            paint(Theme::get(&bar), &config, config.colors(Tone::default(), false));
+        }
+        if name.contains("gecis") {
+            let dots = if name.ends_with("acik") { "\"#ffe08a 0\", \"#9be8c8 45\", \"#8fc7ff 100\"" } else { "\"#6a3df0 0\", \"#d0468f 40\", \"#1f9fd0 100\"" };
+            let more = if name.ends_with("serit") { "surface = \"strip\"" } else if name.ends_with("saydam") { "solid = 60\nwidget_colors = false" } else { "" };
+            let edge = if upright { "left" } else { "bottom" };
+            let config = Config { height: 40, ..Config::parse(&format!("theme = \"custom\"\ngradient = [{dots}]\nedge = \"{edge}\"\n{more}")).unwrap() };
+            let colors = config.colors(Tone::default(), false);
+            paint(Theme::get(&bar), &config, colors);
+            dress(Theme::get(&bar), &config, colors);
         }
         if let Some(style) = name.strip_prefix("stil-") {
             let light = style.ends_with("-acik");
             let config = Config { height: 40, ..Config::parse(&format!("style = \"{}\"\ntheme = \"{}\"", style.trim_end_matches("-acik"), if light { "cloud" } else { "graphite" })).unwrap() };
-            let colors = config.theme.colors(Tone::default(), false);
+            let colors = config.colors(Tone::default(), false);
             paint(Theme::get(&bar), &config, colors);
             dress(Theme::get(&bar), &config, colors);
             if config.style.is_pane() {
@@ -831,6 +861,7 @@ fn gallery() {
         let search = Search::new().unwrap();
         search.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&search));
+        data(Data::get(&search));
         search.set_grid(grid);
         search.set_start(start);
         search.set_person("Deniz".into());
@@ -859,6 +890,27 @@ fn gallery() {
         }
         search.set_open(true);
         shoot(["baslat", "search", "search2"][at], 760, 700, || search.show().unwrap());
+        if start {
+            let data = Data::get(&search);
+            for (name, media, timer) in [("baslat-bos", false, false), ("baslat-sayac", true, true)] {
+                data.set_media_active(media);
+                data.set_timer_active(timer);
+                data.set_timer_running(true);
+                data.set_timer_text("4:05".into());
+                data.set_timer_progress(0.4);
+                shoot(name, 760, 700, || {});
+            }
+            data.set_media_active(true);
+            data.set_timer_active(false);
+        }
+        if start {
+            search.set_group_name("Oyunlar".into());
+            search.set_group_text("Oyunlar".into());
+            search.set_group_apps(list((0..7u8).map(|i| row(i, 34.0)).collect()));
+            search.set_group_open(true);
+            shoot("baslat-klasor", 760, 700, || {});
+            search.set_group_open(false);
+        }
         search.set_powering(true);
         shoot(["guc", "guc1", "guc2"][at], 760, 700, || {});
         search.set_powering(false);
@@ -870,7 +922,11 @@ fn gallery() {
     menu.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&menu));
     let row = |glyph: &str, text: &str| MenuRow { glyph: glyph.into(), text: text.into(), ..Default::default() };
-    menu.set_rows(list(vec![
+    let fill = |menu: &Menu, mut rows: Vec<MenuRow>| {
+        menu.set_tall(crate::menu::stack(&mut rows));
+        menu.set_rows(list(rows));
+    };
+    fill(&menu, vec![
         MenuRow { header: true, icon: icon(230, 230, 235), ..row("", "Roblox Studio") },
         row("\u{E710}", "Yeni pencere"),
         MenuRow { mark: "\u{E73E}".into(), ..row("\u{E718}", "Çubuğa sabitle") },
@@ -878,11 +934,23 @@ fn gallery() {
         MenuRow { separator: true, ..Default::default() },
         MenuRow { disabled: true, ..row("\u{E7EF}", "Yönetici olarak aç") },
         MenuRow { danger: true, ..row("\u{E711}", "Pencereyi kapat") },
-    ]));
+    ]);
     menu.set_open(true);
     menu.set_selected(1);
     shoot("menu", 268, 300, || menu.show().unwrap());
-    menu.set_rows(list((0..20).map(|i| row("\u{E710}", &format!("Satır {i}"))).collect()));
+    let mut hub: Vec<MenuRow> = crate::studio::Page::ALL.iter().map(|page| MenuRow { tile: true, ..row(page.face().0, page.face().1) }).collect();
+    hub.extend([
+        MenuRow { separator: true, ..Default::default() },
+        row("\u{E8B7}", "Yeni klasör"),
+        MenuRow { mark: "\u{E76C}".into(), ..row("\u{E748}", "Profiller") },
+        MenuRow { mark: "\u{E76C}".into(), ..row("\u{E90D}", "Pencere düzenleri") },
+        row("\u{E9D9}", "Görev Yöneticisi"),
+        MenuRow { separator: true, ..Default::default() },
+        row("\u{E7E8}", "Solis'i kapat"),
+    ]);
+    fill(&menu, hub);
+    shoot("menu-bar", 268, 360, || menu.show().unwrap());
+    fill(&menu, (0..20).map(|i| row("\u{E710}", &format!("Satır {i}"))).collect());
     menu.set_upward(true);
     small!(menu, "kucuk-menu", 268, 400);
 
@@ -895,7 +963,7 @@ fn gallery() {
     tray.set_selected(5);
     shoot("tray", 268, 160, || tray.show().unwrap());
 
-    for page in 0..3 {
+    for page in 0..6 {
         let studio = Studio::new().unwrap();
         studio.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&studio));
@@ -924,15 +992,37 @@ fn gallery() {
         studio.set_can_undo(true);
         crate::studio::show(&studio, &crate::config::Config { height: 44, solid: 80, ..Default::default() }, Default::default(), false);
         studio.set_page(page);
-        shoot(&format!("studio{page}"), 960, 490, || studio.show().unwrap());
-        if page == 2 {
-            for tab in 1..4 {
-                studio.set_tab(tab);
-                shoot(&format!("studio-ayar{tab}"), 960, 490, || studio.show().unwrap());
-            }
+        studio.set_recording(if page == 4 { 2 } else { -1 });
+        studio.set_news_place(3);
+        studio.set_shortcuts(list(vec![
+            ShortcutRow { glyph: "\u{E71D}".into(), name: "Başlat".into(), keys: "Ctrl + Alt + S".into(), note: "".into() },
+            ShortcutRow { glyph: "\u{E9E9}".into(), name: "Hızlı panel".into(), keys: "Win + J".into(), note: "Bu tuşları Windows ya da başka bir program kullanıyor".into() },
+            ShortcutRow { glyph: "\u{E70F}".into(), name: "Barı düzenle".into(), keys: "".into(), note: "".into() },
+            ShortcutRow { glyph: "\u{E7F4}".into(), name: "Masaüstünü göster".into(), keys: "".into(), note: "".into() },
+        ]));
+        shoot(&format!("studio{page}"), 820, 470, || studio.show().unwrap());
+        if page == 5 {
             studio.set_choosing_language(true);
-            shoot("studio-dil", 960, 490, || studio.show().unwrap());
+            shoot("studio-dil", 820, 470, || studio.show().unwrap());
+            let back: Vec<_> = config::Language::ALL.iter().rev().map(|l| tr(l.title())).collect();
+            studio.set_languages(words(&back));
+            shoot("studio-diller", 820, 470, || studio.show().unwrap());
             studio.set_choosing_language(false);
+        }
+        if page == 1 {
+            for (name, dots) in [("koyu", r##"["#6a3df0 0", "#d0468f 40", "#1f9fd0 100"]"##), ("acik", r##"["#ffe08a 0", "#9be8c8 45", "#8fc7ff 100"]"##)] {
+                let config = Config::parse(&format!("theme = \"custom\"\ngradient = {dots}")).unwrap();
+                paint(Theme::get(&studio), &config, config.colors(Tone::default(), false));
+                crate::studio::show(&studio, &config, Default::default(), false);
+                let rows = Rc::new(slint::VecModel::default());
+                studio.set_ramp_dots(slint::ModelRc::from(rows.clone()));
+                studio.set_ramp_chosen(1);
+                crate::studio::show_ramp(&studio, &rows, &config.gradient);
+                studio.set_ramp_turn(studio.get_ramp_turn() + 1);
+                shoot(&format!("studio-gecis-{name}"), 820, 470, || studio.show().unwrap());
+            }
+            tint(Theme::get(&studio));
+            crate::studio::show(&studio, &crate::config::Config { height: 44, solid: 80, ..Default::default() }, Default::default(), false);
         }
         small!(studio, &format!("kucuk-studio{page}"), 832, 440);
         small!(studio, &format!("mini-studio{page}"), 744, 364);
@@ -1038,11 +1128,14 @@ fn gallery() {
     small!(clips, "kucuk-kopya", 420, 440);
     let _ = unsafe { windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_APARTMENTTHREADED) };
     let book = crate::emoji::Book::new(&std::env::temp_dir().join("solis-emoji-yok"));
-    clips.set_groups(list(crate::emoji::GROUPS.iter().map(|g| (*g).into()).collect()));
+    use crate::emoji::Kind as Signs;
+    let groups = |kind| list(crate::emoji::shelf(kind).groups.iter().map(|g| (*g).into()).collect());
+    let signs = |kind, group| book.find(kind, "", group).into_iter().take(80).map(|(text, _)| text).collect::<Vec<String>>();
+    clips.set_groups(groups(Signs::Emoji));
     let grid = |columns: usize, height: f32, items: Vec<(String, Image)>| {
         list(items.into_iter().enumerate().map(|(i, (text, picture))| PickItem { x: (i % columns) as f32 * 388.0 / columns as f32, y: (i / columns) as f32 * height, width: 388.0 / columns as f32, height, picture, name: text.into() }).collect())
     };
-    let texts: Vec<String> = book.find("", 1).into_iter().take(80).map(|(text, _)| text).collect();
+    let texts = signs(Signs::Emoji, 1);
     let drawn = crate::emoji::draw(&texts, 30, 30, 0.74).unwrap();
     let pictures = |texts: Vec<String>, wide: u32, side: u32, share: f32| {
         let drawn = crate::emoji::draw(&texts, wide, side, share).unwrap();
@@ -1056,12 +1149,13 @@ fn gallery() {
     clips.set_tab(2);
     clips.set_cells(Default::default());
     small!(clips, "gif", 420, 580);
-    clips.set_gifs(false);
     clips.set_tab(3);
-    clips.set_cells(grid(3, 42.0, pictures(crate::emoji::FACES.iter().map(|f| (*f).to_owned()).collect(), 120, 30, 0.44)));
+    clips.set_groups(groups(Signs::Faces));
+    clips.set_cells(grid(3, 42.0, pictures(signs(Signs::Faces, 1), 120, 30, 0.44)));
     small!(clips, "ifadeler", 420, 580);
     clips.set_tab(4);
-    clips.set_cells(grid(8, 46.0, pictures(crate::emoji::SYMBOLS.split(' ').map(str::to_owned).collect(), 40, 40, 0.48)));
+    clips.set_groups(groups(Signs::Symbols));
+    clips.set_cells(grid(8, 46.0, pictures(signs(Signs::Symbols, 1), 40, 40, 0.48)));
     small!(clips, "semboller", 420, 580);
 
     let welcome = Welcome::new().unwrap();

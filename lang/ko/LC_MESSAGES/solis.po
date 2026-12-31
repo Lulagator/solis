@@ -122,8 +122,8 @@ msgstr "밝은 부분"
 msgid "{} gün kaldı"
 msgstr "{}일 남음"
 
-msgid "Hissedilen {}°"
-msgstr "체감 {}°"
+msgid "Hissedilen {}"
+msgstr "체감 {}"
 
 msgid "Nem %{}"
 msgstr "습도 {}%"
@@ -881,9 +881,6 @@ msgstr "배치 저장 또는 삭제"
 msgid "Barı düzenle"
 msgstr "바 편집"
 
-msgid "Görünüm ve davranış"
-msgstr "모양 및 동작"
-
 msgid "Görev Yöneticisi"
 msgstr "작업 관리자"
 
@@ -1378,9 +1375,6 @@ msgstr "Win+V를 Solis로 열기"
 
 msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
 msgstr "복사한 내용은 메모리에만 남고, 고정한 것은 보관됩니다"
-
-msgid "Ekran görüntüsü dinamik adada belirsin"
-msgstr "스크린샷을 다이내믹 아일랜드에 표시"
 
 msgid "Oradan istediğin yere sürüklenir"
 msgstr "거기서 원하는 곳으로 끌어가세요"
@@ -2489,9 +2483,6 @@ msgstr "가장 많이 사용"
 msgid "“{}” içine koymak istediklerine tıkla"
 msgstr "“{}”에 넣을 항목을 클릭하세요"
 
-msgid "Bütün uygulamalar"
-msgstr "모든 앱"
-
 msgid "Klasörden çıkar"
 msgstr "폴더에서 제거"
 
@@ -2515,9 +2506,6 @@ msgstr "위젯"
 
 msgid "Görünüm"
 msgstr "모양"
-
-msgid "Davranış"
-msgstr "동작"
 
 msgid "Widget ara"
 msgstr "위젯 검색"
@@ -2711,9 +2699,6 @@ msgstr "Solis에 오신 것을 환영합니다"
 msgid "Windows'un hangi işlerini Solis yapsın?"
 msgstr "Solis가 Windows 대신 맡을 일을 고르세요"
 
-msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
-msgstr "사용해 보는 동안 Windows 작업 표시줄과 키는 그대로입니다. 나중에 편집 > 동작에서 모두 바꿀 수 있습니다."
-
 msgid "Önce dene"
 msgstr "먼저 써 보기"
 
@@ -2900,9 +2885,6 @@ msgstr "기호"
 msgid "Emoji ara, sağ tıkla biriktir"
 msgstr "이모지 검색, 오른쪽 클릭으로 모으기"
 
-msgid "KLIPY'de ara"
-msgstr "KLIPY 검색"
-
 msgid "Windows bildirimlerini okuma izni kapalı"
 msgstr "Windows 알림 읽기 권한이 꺼져 있음"
 
@@ -3059,9 +3041,6 @@ msgstr "언제? 예: 내일 9:00"
 msgid "GIF'lere şu an ulaşılamıyor"
 msgstr "지금은 GIF를 불러올 수 없음"
 
-msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
-msgstr "검색이 너무 많습니다. 잠시 후 다시 시도하세요"
-
 msgid "Güneş arkadaş"
 msgstr "햇님 친구"
 
@@ -3073,12 +3052,6 @@ msgstr "볼륨 키에 Solis 표시 사용"
 
 msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
 msgstr "Windows 볼륨 상자 대신 아일랜드에 표시합니다"
-
-msgid "Bildirimler adada belirsin"
-msgstr "알림을 아일랜드에 표시"
-
-msgid "Gelen bildirim adada birkaç saniye görünür"
-msgstr "새 알림이 몇 초 동안 아일랜드에 나타납니다"
 
 msgid "Sabitlenenler"
 msgstr "고정됨"
@@ -3151,9 +3124,6 @@ msgstr "호수"
 
 msgid "Hava"
 msgstr "공기"
-
-msgid "Bar stili"
-msgstr "바 스타일"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "바를 따라 색색의 전구를 답니다"
@@ -3230,6 +3200,177 @@ msgstr "장식이 움직이지 않습니다. 에너지 절약 중에도 마찬�
 msgid "Uygulamayı kapat"
 msgstr "앱 닫기"
 
+msgid "Bar"
+msgstr "바"
+
+msgid "Kısayollar"
+msgstr "단축키"
+
+msgid "Genel"
+msgstr "일반"
+
+msgid "Tuş ata"
+msgstr "키 지정"
+
+msgid "Tuşlara bas"
+msgstr "키를 누르세요"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "오른쪽 버튼을 클릭한 다음 원하는 키를 함께 누르세요."
+
+msgid "Düzenlemeyi bitir"
+msgstr "편집 끝내기"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "마이크 끄기 또는 켜기"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "음악 재생 또는 일시 정지"
+
+msgid "Sonraki parça"
+msgstr "다음 곡"
+
+msgid "Önceki parça"
+msgstr "이전 곡"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Ctrl, Alt 또는 Win을 함께 누르세요"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "모든 프로그램에 필요한 키입니다"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "이 키는 {} 문자를 입력합니다. 다른 키를 고르세요"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows 또는 다른 프로그램이 이 키를 사용 중입니다"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "사용해 보는 동안 Windows 작업 표시줄과 키는 그대로 유지됩니다. 모두 나중에 설정에서 바꿀 수 있습니다."
+
+msgid "Oku"
+msgstr "읽기"
+
+msgid "Barın yanında"
+msgstr "바 옆"
+
+msgid "Sol üst köşede"
+msgstr "왼쪽 위 모서리"
+
+msgid "Üst ortada"
+msgstr "위쪽 가운데"
+
+msgid "Sağ üst köşede"
+msgstr "오른쪽 위 모서리"
+
+msgid "Sol alt köşede"
+msgstr "왼쪽 아래 모서리"
+
+msgid "Alt ortada"
+msgstr "아래쪽 가운데"
+
+msgid "Sağ alt köşede"
+msgstr "오른쪽 아래 모서리"
+
+msgid "Bildirimlerin yeri"
+msgstr "알림이 나타나는 위치"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "스크린샷도 여기에 나타납니다. Windows 자체 알림의 위치는 Windows가 정합니다."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "찍은 스크린샷 표시"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "받은 알림 표시"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "아래에서 고른 위치에 몇 초간 표시"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "아이콘에 알림 수 표시"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "앱을 보면 사라집니다"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc는 취소, Backspace는 지우기"
+
+msgid "Kendi kısayolların"
+msgstr "나만의 단축키"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "날씨 단위"
+
+msgid "Bu ekranda gizle"
+msgstr "이 화면에서 숨기기"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "이 화면에서 숨긴 항목"
+
+msgid "Klavye dili"
+msgstr "키보드 언어"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "언어 및 키보드 설정으로 이동"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "지금 입력하는 언어입니다. 클릭하거나 휠을 돌려 다른 키보드로 전환하세요."
+
+msgid "Windows'un rengi"
+msgstr "Windows 색상"
+
+msgid "GIF ara"
+msgstr "GIF 검색"
+
+msgid "İfade ara"
+msgstr "카오모지 검색"
+
+msgid "Sembol ara"
+msgstr "기호 검색"
+
+msgid "Kendi renk geçişin"
+msgstr "나만의 그라데이션"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "빈 곳을 클릭하면 점 추가, 아래로 끌면 삭제됩니다."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "점으로 바 색상을 직접 만들기"
+
+msgid "Renk noktası {}"
+msgstr "색상 점 {}"
+
+msgid "Renk tonu"
+msgstr "색조"
+
+msgid "Noktayı sil"
+msgstr "점 삭제"
+
+msgid "Ters çevir"
+msgstr "뒤집기"
+
+msgid "Rastgele"
+msgstr "무작위"
+
+msgid "Sadece logolar"
+msgstr "아이콘만"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "바에 앱만 보입니다. 위젯은 보관되며 다른 스타일로 바꾸면 돌아옵니다."
+
 msgid "Barda hiç gösterme"
 msgstr "작업 표시줄에 표시 안 함"
 
@@ -3301,9 +3442,6 @@ msgstr "화면마다 자기 앱만 표시"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "끄면 모든 바에 전부 표시됩니다"
-
-msgid "Bar"
-msgstr "바"
 
 msgid "Ayarların yedeği"
 msgstr "설정 백업"

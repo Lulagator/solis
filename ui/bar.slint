@@ -1,10 +1,11 @@
-import { Theme, Motion, Glass, Rim, Photo, Resize } from "theme.slint";
+import { Theme, Motion, Glass, Rim, Photo, Resize, Flow } from "theme.slint";
 import { WidgetHost, WidgetItem, WidgetStyle, PillItem } from "widgets.slint";
 import { Data, Flash, AppItem, SideApps, Tile, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour } from "data.slint";
 import { Panel, PanelData, CardKind, CardItem } from "panel.slint";
 import { Search, SearchRow, Letter } from "search.slint";
 import { Tooltip, Notice, Loudness } from "popups.slint";
-import { Studio, PaletteItem, Bead, ThemeCard, SwitchCard } from "studio.slint";
+import { RampDot } from "ramp.slint";
+import { Studio, PaletteItem, Bead, ThemeCard, SwitchCard, ShortcutRow } from "studio.slint";
 import { Switcher, SwitchItem } from "switcher.slint";
 import { Lens } from "lens.slint";
 import { Preview } from "preview.slint";
@@ -16,7 +17,7 @@ import { Welcome } from "welcome.slint";
 
 export { Panel, PanelData, CardKind, CardItem, TodoItem, DayCell, ForecastDay, PlaceItem, Line, CardState, Setting, Hour }
 export { Search, SearchRow, Letter, Switcher, SwitchItem, Preview, Lens, Quick, QuickTile, QuickRow, Menu, MenuRow, Clips, ClipRow, Capture, Welcome }
-export { Theme, Resize, Data, Flash, SideApps, Tile, WidgetItem, WidgetStyle, PillItem, AppItem, Tooltip, Notice, Loudness, Studio, PaletteItem, Bead, ThemeCard, SwitchCard }
+export { Theme, Resize, Data, Flash, SideApps, Tile, WidgetItem, WidgetStyle, PillItem, AppItem, Tooltip, Notice, Loudness, Studio, PaletteItem, Bead, ThemeCard, SwitchCard, ShortcutRow, RampDot }
 
 // Tahta. Üstünde ne olacağını ve nerede duracağını kullanıcı belirler.
 export component Bar inherits Window {
@@ -60,15 +61,16 @@ export component Bar inherits Window {
     background: transparent;
     default-font-family: Theme.font;
 
-    changed width => { root.resized(); }
-    changed height => { root.resized(); }
+    changed width => { root.resized(); Theme.flow-width = root.width; }
+    changed height => { root.resized(); Theme.flow-height = root.height; }
+    init => { Theme.flow-width = root.width; Theme.flow-height = root.height; }
     changed upright => { root.resized(); }
 
     // Gözle görülmez ama boş yere yapılan sağ tık da bara gelir.
     Rectangle { background: #00000003; }
 
     // Düzenlerken bütün tahta belli olsun.
-    if root.editing: Rectangle {
+    if root.editing && !Theme.logos: Rectangle {
         background: Theme.board.with-alpha(75%);
         Rectangle {
             x: root.upright && root.at-top ? parent.width - self.width : 0px;
@@ -98,6 +100,8 @@ export component Bar inherits Window {
         height: parent.height - 2 * self.x;
         border-radius: Theme.floating ? Theme.corner : 0px;
         background: Theme.base;
+        clip: Theme.custom;
+        Flow { }
         Glass { bare: Theme.haze; }
         if Theme.floating: Rim { corner: parent.border-radius; }
         if !Theme.floating: Rectangle {
@@ -127,16 +131,17 @@ export component Bar inherits Window {
         Rectangle {
             border-radius: Theme.corner;
             background: Theme.base;
-            clip: Theme.glass;
+            clip: Theme.glass || Theme.custom;
+            Flow { }
             Glass { bare: Theme.haze; sheen: 0.16; }
         }
         Rim { corner: Theme.corner; }
         if Theme.snow: Lights { inset: max(5px, Theme.corner * 0.6); upright: root.upright; }
     }
-    if Theme.snow && (Theme.strip || Theme.bare): Lights { inset: 10px; upright: root.upright; }
+    if Theme.snow && !Theme.logos && (Theme.strip || Theme.bare): Lights { inset: 10px; upright: root.upright; }
 
     // Düzenlerken sol, orta ve sağ bölgenin sınırları.
-    if root.editing && root.thirds: Rectangle {
+    if root.editing && root.thirds && !Theme.logos: Rectangle {
         for i in [1, 2]: Rectangle {
             x: root.upright ? 10px : parent.width * i / 3;
             y: root.upright ? parent.height * i / 3 : 10px;
@@ -146,7 +151,7 @@ export component Bar inherits Window {
         }
     }
 
-    if root.empty: Text {
+    if root.empty && !Theme.logos: Text {
         text: root.editing ? @tr("Widget'ları buraya sürükle.") : @tr("Boş tahta. Düzenlemek için sağ tıkla.");
         color: Theme.text;
         font-size: root.upright ? 10px : 12px;
@@ -178,7 +183,7 @@ export component Bar inherits Window {
         ready: root.ready == i;
         index: i;
         depth: root.depth;
-        editing: root.editing;
+        editing: root.editing && !Theme.logos;
         width-changed(w) => { root.widget-width(i, w); }
         drag-started => { root.drag-started(i); }
         drag-moved => { root.drag-moved(); }

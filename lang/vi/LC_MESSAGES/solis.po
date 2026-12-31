@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: vi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} đã trả về {}"
+
+msgid "Yeni ay"
+msgstr "Trăng non"
+
+msgid "Hilal"
+msgstr "Trăng lưỡi liềm"
+
+msgid "İlk dördün"
+msgstr "Trăng thượng huyền"
+
+msgid "Şişkin ay"
+msgstr "Trăng khuyết"
+
+msgid "Dolunay"
+msgstr "Trăng tròn"
+
+msgid "Son dördün"
+msgstr "Trăng hạ huyền"
+
+msgid "Günaydın"
+msgstr "Chào buổi sáng"
+
+msgid "İyi günler"
+msgstr "Chào buổi trưa"
+
+msgid "İyi akşamlar"
+msgstr "Chào buổi tối"
+
+msgid "İyi geceler"
+msgstr "Chúc ngủ ngon"
+
+msgid "Londra"
+msgstr "Luân Đôn"
+
+msgid "Seul"
+msgstr "Seoul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} phút"
+
+msgid "{} sa {} dk"
+msgstr "{} giờ {} phút"
+
+msgid "{} g {} sa"
+msgstr "{} ngày {} giờ"
+
+msgid "Klasör"
+msgstr "Thư mục"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Tai nghe này dùng bộ thu USB. Hãy bật bằng nút trên tai nghe."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Chỉ cần bật thiết bị này, nó sẽ tự kết nối."
+
+msgid "ayrılıyor…"
+msgstr "đang ngắt kết nối…"
+
+msgid "bağlanıyor…"
+msgstr "đang kết nối…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Đặt thiết bị ở chế độ ghép nối. Đang tìm…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Đang ghép nối…"
+
+msgid "Bağlandı"
+msgstr "Đã kết nối"
+
+msgid "Bağlantı kesildi"
+msgstr "Đã ngắt kết nối"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Không thể kết nối. Đảm bảo thiết bị đang bật và ở gần."
+
+msgid "Eşleştirildi."
+msgstr "Đã ghép nối."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Không thể ghép nối. Nếu thiết bị yêu cầu mã, hãy dùng cài đặt Windows từ biểu tượng bánh răng ở góc trên bên phải."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Ảnh chụp màn hình {}.png"
+
+msgid "Gün doğumu"
+msgstr "Bình minh"
+
+msgid "Gün batımı"
+msgstr "Hoàng hôn"
+
+msgid "Gün uzunluğu"
+msgstr "Độ dài ban ngày"
+
+msgid "En yüksek UV"
+msgstr "UV cao nhất"
+
+msgid "Bugün"
+msgstr "Hôm nay"
+
+msgid "{}, {} gün"
+msgstr "{}, {} ngày"
+
+msgid "Aydınlık"
+msgstr "Được chiếu sáng"
+
+msgid "{} gün kaldı"
+msgstr "Còn {} ngày"
+
+msgid "Hissedilen {}"
+msgstr "Cảm giác như {}"
+
+msgid "Nem %{}"
+msgstr "Độ ẩm {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Bụi mịn (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "Bụi (PM10)"
+
+msgid "Ozon"
+msgstr "Ozone"
+
+msgid "Süre"
+msgstr "Thời lượng"
+
+msgid "Bitti"
+msgstr "Xong"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Tạm dừng"
+
+msgid "Sürdür"
+msgstr "Tiếp tục"
+
+msgid "Bitir"
+msgstr "Kết thúc"
+
+msgid "Başlat"
+msgstr "Bắt đầu"
+
+msgid "Mola"
+msgstr "Nghỉ"
+
+msgid "Çalışma"
+msgstr "Làm việc"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Tự động tiếp tục"
+
+msgid "Sıfırla"
+msgstr "Đặt lại"
+
+msgid "Durdur"
+msgstr "Dừng"
+
+msgid "Kurulu"
+msgstr "Đã đặt"
+
+msgid "Kapalı"
+msgstr "Tắt"
+
+msgid "{} sonra çalacak"
+msgstr "Reo sau {}"
+
+msgid "Saat"
+msgstr "Giờ"
+
+msgid "Dakika"
+msgstr "Phút"
+
+msgid "Her gün çalsın"
+msgstr "Reo mỗi ngày"
+
+msgid "Alarmı kapat"
+msgstr "Tắt báo thức"
+
+msgid "Alarmı kur"
+msgstr "Đặt báo thức"
+
+msgid "sonra mesai bitiyor"
+msgstr "nữa là hết giờ làm"
+
+msgid "Bugünkü mesai"
+msgstr "Giờ làm hôm nay"
+
+msgid "Çıkış saati"
+msgstr "Giờ tan làm"
+
+msgid "Bugün {}"
+msgstr "Hôm nay {}"
+
+msgid "Haber ver"
+msgstr "Báo cho tôi"
+
+msgid "Ara verdim"
+msgstr "Tôi đã nghỉ giải lao"
+
+msgid "Adım"
+msgstr "Bước"
+
+msgid "Artır"
+msgstr "Tăng"
+
+msgid "Azalt"
+msgstr "Giảm"
+
+msgid "Bugün başla"
+msgstr "Bắt đầu hôm nay"
+
+msgid "{} günlük seri"
+msgstr "Chuỗi {} ngày"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Thói quen mới, nhấn Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Đọc sách, tập thể dục… Đánh dấu mỗi ngày để kéo dài chuỗi."
+
+msgid "/ {} bardak"
+msgstr "/ {} ly"
+
+msgid "Günlük hedef"
+msgstr "Mục tiêu hằng ngày"
+
+msgid "{} açık"
+msgstr "Đã bật {}"
+
+msgid "İşlemci"
+msgstr "Bộ xử lý"
+
+msgid "Bellek"
+msgstr "Bộ nhớ"
+
+msgid "Ekran kartı"
+msgstr "Card đồ họa"
+
+msgid "Disk"
+msgstr "Ổ đĩa"
+
+msgid "{} işlem"
+msgstr "{} tiến trình"
+
+msgid "Yerel disk"
+msgstr "Ổ đĩa cục bộ"
+
+msgid "{} toplam"
+msgstr "tổng {}"
+
+msgid "{} boş"
+msgstr "trống {}"
+
+msgid "Bağlantı yok"
+msgstr "Không có kết nối"
+
+msgid "Bağlı"
+msgstr "Đã kết nối"
+
+msgid "Bağlı değil"
+msgstr "Chưa kết nối"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Đã kết nối, không báo pin"
+
+msgid "%{} şarj"
+msgstr "{}% pin"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Máy tính này không có Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Chưa có thiết bị ghép nối. Bạn có thể thêm từ mũi tên trên ô Bluetooth trong bảng nhanh."
+
+msgid "Gecikmeli"
+msgstr "Trễ"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Giá có thể bị trễ"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Không lấy được giá. Sẽ thử lại sau ít phút."
+
+msgid "Yükleniyor…"
+msgstr "Đang tải…"
+
+msgid "Okunuyor…"
+msgstr "Đang đọc…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Vàng"
+
+msgid "ALTIN"
+msgstr "VÀNG"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Nhấn vào một dòng để sao chép kết quả."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Không lấy được tin tức. Sẽ thử lại sau ít phút."
+
+msgid "Son indirilenler"
+msgstr "Tải xuống gần đây"
+
+msgid "Son dosyalar"
+msgstr "Tệp gần đây"
+
+msgid "Henüz dosya yok"
+msgstr "Chưa có tệp nào"
+
+msgid "Aç"
+msgstr "Mở"
+
+msgid "Hepsi bitti"
+msgstr "Hoàn tất tất cả"
+
+msgid "{} iş kaldı"
+msgstr "Còn {} việc"
+
+msgid "Yerel IP"
+msgstr "IP cục bộ"
+
+msgid "Ağ geçidi"
+msgstr "Cổng mặc định"
+
+msgid "Bağlantı hızı"
+msgstr "Tốc độ liên kết"
+
+msgid "Gecikme"
+msgstr "Độ trễ"
+
+msgid "Cevap yok"
+msgstr "Không phản hồi"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Đang chờ thời tiết…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Hãy nhập thành phố của bạn ở thẻ \"Dự báo năm ngày\" trước."
+
+msgid "düşük"
+msgstr "thấp"
+
+msgid "orta"
+msgstr "trung bình"
+
+msgid "yüksek"
+msgstr "cao"
+
+msgid "çok yüksek"
+msgstr "rất cao"
+
+msgid "aşırı"
+msgstr "cực cao"
+
+msgid "Aynı saat"
+msgstr "Cùng giờ"
+
+msgid " {} dk"
+msgstr " {} phút"
+
+msgid "{} sa{} {}"
+msgstr "{} giờ{} {}"
+
+msgid "ileri"
+msgstr "sớm hơn"
+
+msgid "geri"
+msgstr "muộn hơn"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 phút"
+
+msgid "Ayarlar"
+msgstr "Cài đặt"
+
+msgid "settings windows"
+msgstr "cài đặt settings windows"
+
+msgid "Ekran"
+msgstr "Màn hình"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "độ phân giải tỉ lệ màn hình tần số quét display"
+
+msgid "Gece ışığı"
+msgstr "Ánh sáng đêm"
+
+msgid "mavi ışık night light"
+msgstr "ánh sáng xanh night light"
+
+msgid "Ses"
+msgstr "Âm thanh"
+
+msgid "hoparlör mikrofon sound"
+msgstr "loa micro âm thanh sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Bộ trộn âm lượng"
+
+msgid "uygulama sesi mixer"
+msgstr "âm lượng ứng dụng mixer"
+
+msgid "Bildirimler"
+msgstr "Thông báo"
+
+msgid "rahatsız etme notifications"
+msgstr "không làm phiền notifications"
+
+msgid "Güç ve pil"
+msgstr "Nguồn và pin"
+
+msgid "uyku ekran kapanma power"
+msgstr "ngủ tắt màn hình power pin"
+
+msgid "Depolama"
+msgstr "Bộ nhớ"
+
+msgid "disk alanı temizlik storage"
+msgstr "dung lượng ổ đĩa dọn dẹp storage"
+
+msgid "Çoklu görev"
+msgstr "Đa nhiệm"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "chia cửa sổ màn hình ảo multitasking"
+
+msgid "Pano"
+msgstr "Bảng tạm"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "sao chép lịch sử clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Giới thiệu"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "tên máy tính phiên bản bộ xử lý hệ thống about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth và thiết bị"
+
+msgid "kulaklık eşleştir"
+msgstr "tai nghe ghép nối bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Máy in và máy quét"
+
+msgid "Fare"
+msgstr "Chuột"
+
+msgid "imleç hızı mouse"
+msgstr "tốc độ con trỏ chuột mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Bàn di chuột"
+
+msgid "Klavye ve yazma"
+msgstr "Bàn phím và nhập liệu"
+
+msgid "typing keyboard"
+msgstr "nhập liệu bàn phím keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Mạng và internet"
+
+msgid "network bağlantı"
+msgstr "mạng kết nối network"
+
+msgid "kablosuz wifi internet"
+msgstr "không dây wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "có dây ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "Điểm phát sóng di động"
+
+msgid "hotspot internet paylaş"
+msgstr "điểm phát sóng chia sẻ mạng hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "Cá nhân hóa"
+
+msgid "tema personalization"
+msgstr "chủ đề giao diện theme personalization"
+
+msgid "Arka plan"
+msgstr "Nền"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "hình nền wallpaper"
+
+msgid "Renkler"
+msgstr "Màu sắc"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "chế độ tối sáng màu nhấn colors"
+
+msgid "Kilit ekranı"
+msgstr "Màn hình khóa"
+
+msgid "Yazı tipleri"
+msgstr "Phông chữ"
+
+msgid "Yüklü uygulamalar"
+msgstr "Ứng dụng đã cài đặt"
+
+msgid "kaldır sil program ekle apps"
+msgstr "gỡ cài đặt xóa thêm chương trình apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Ứng dụng mặc định"
+
+msgid "tarayıcı default apps"
+msgstr "trình duyệt default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Ứng dụng khởi động"
+
+msgid "açılışta startup"
+msgstr "khởi động cùng hệ thống startup"
+
+msgid "Hesap bilgileri"
+msgstr "Thông tin của bạn"
+
+msgid "account kullanıcı"
+msgstr "tài khoản người dùng account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Tùy chọn đăng nhập"
+
+msgid "parola pin parmak izi"
+msgstr "mật khẩu pin vân tay"
+
+msgid "Tarih ve saat"
+msgstr "Ngày và giờ"
+
+msgid "saat dilimi time"
+msgstr "múi giờ đồng hồ time"
+
+msgid "Dil ve bölge"
+msgstr "Ngôn ngữ và vùng"
+
+msgid "language klavye düzeni"
+msgstr "ngôn ngữ bố cục bàn phím language"
+
+msgid "Oyun modu"
+msgstr "Chế độ trò chơi"
+
+msgid "Erişilebilirlik"
+msgstr "Trợ năng"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "kính lúp cỡ chữ accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Quyền riêng tư và bảo mật"
+
+msgid "izinler privacy"
+msgstr "quyền privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Bảo mật Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "vi rút defender chống vi rút security"
+
+msgid "güncelleme güncelle"
+msgstr "cập nhật update"
+
+msgid "Kurtarma"
+msgstr "Khôi phục"
+
+msgid "sıfırla format recovery"
+msgstr "đặt lại định dạng recovery"
+
+msgid "Kopyala"
+msgstr "Sao chép"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Có thể là mật khẩu, đã ẩn"
+
+msgid "{} satır"
+msgstr "{} dòng"
+
+msgid "{} dosya"
+msgstr "{} tệp"
+
+msgid "Dosya"
+msgstr "Tệp"
+
+msgid "Yapıştırılamadı"
+msgstr "Không thể dán"
+
+msgid "Dolar"
+msgstr "Đô la"
+
+msgid "Sterlin"
+msgstr "Bảng Anh"
+
+msgid "Gram altın"
+msgstr "Chỉ vàng (gam)"
+
+msgid "Gün"
+msgstr "Ngày"
+
+msgid "Hafta"
+msgstr "Tuần"
+
+msgid "Ay"
+msgstr "Tháng"
+
+msgid "Yıl"
+msgstr "Năm"
+
+msgid "fiyat bulunamadı"
+msgstr "không tìm thấy giá"
+
+msgid "Klasör dolu"
+msgstr "Thư mục đã đầy"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Chứa tối đa {} ứng dụng"
+
+msgid "Ekle"
+msgstr "Thêm"
+
+msgid "Klasörden bara taşı"
+msgstr "Đưa từ thư mục ra thanh"
+
+msgid "Klasörden sil"
+msgstr "Xóa khỏi thư mục"
+
+msgid "Aç ve adını değiştir"
+msgstr "Mở và đổi tên"
+
+msgid "Uygulama ekle"
+msgstr "Thêm ứng dụng"
+
+msgid "Klasörü dağıt"
+msgstr "Hủy nhóm thư mục"
+
+msgid "Hangi klasöre?"
+msgstr "Vào thư mục nào?"
+
+msgid "Yeni klasör"
+msgstr "Thư mục mới"
+
+msgid "Cevap çok büyük"
+msgstr "Phản hồi quá lớn"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} việc đang chờ bạn"
+
+msgid "Şehir seç"
+msgstr "Chọn thành phố"
+
+msgid "Ulaşılamadı"
+msgstr "Không khả dụng"
+
+msgid "Aranıyor…"
+msgstr "Đang tìm…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Không tìm thấy nơi nào với tên này."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Không thể kết nối dịch vụ thời tiết."
+
+msgid "Hava durumu alınamadı."
+msgstr "Không lấy được thời tiết."
+
+msgid "Dün"
+msgstr "Hôm qua"
+
+msgid "Yarın"
+msgstr "Ngày mai"
+
+msgid "Renk kopyalanamadı"
+msgstr "Không thể sao chép màu"
+
+msgid "Renk kopyalandı"
+msgstr "Đã sao chép màu"
+
+msgid "Yazı bulunamadı"
+msgstr "Không tìm thấy chữ"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Hãy thử chọn vùng rộng hơn một chút"
+
+msgid "Yazı kopyalandı"
+msgstr "Đã sao chép chữ"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Không thể sao chép chữ"
+
+msgid "Yazı okunamadı"
+msgstr "Không thể đọc chữ"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Chưa cài ngôn ngữ nhận dạng chữ trong Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Vùng được chọn quá lớn"
+
+msgid "Şarj oluyor"
+msgstr "Đang sạc"
+
+msgid "Pille çalışıyor"
+msgstr "Dùng pin"
+
+msgid "Pil"
+msgstr "Pin"
+
+msgid "Masaüstünü göster"
+msgstr "Hiển thị màn hình nền"
+
+msgid "Hepsi"
+msgstr "Tất cả"
+
+msgid "En çok 3 simge"
+msgstr "Tối đa 3 biểu tượng"
+
+msgid "En çok 5 simge"
+msgstr "Tối đa 5 biểu tượng"
+
+msgid "En çok 8 simge"
+msgstr "Tối đa 8 biểu tượng"
+
+msgid "En çok 12 simge"
+msgstr "Tối đa 12 biểu tượng"
+
+msgid "Yalnızca kapak"
+msgstr "Chỉ ảnh bìa"
+
+msgid "Kısa"
+msgstr "Ngắn"
+
+msgid "Orta"
+msgstr "Vừa"
+
+msgid "Uzun"
+msgstr "Dài"
+
+msgid "Dar"
+msgstr "Hẹp"
+
+msgid "Geniş"
+msgstr "Rộng"
+
+msgid "Çok geniş"
+msgstr "Rất rộng"
+
+msgid "Bir saat"
+msgstr "Một giờ"
+
+msgid "İki saat"
+msgstr "Hai giờ"
+
+msgid "Üç saat"
+msgstr "Ba giờ"
+
+msgid "Yalnızca sayı"
+msgstr "Chỉ số"
+
+msgid "Yalnızca grafik"
+msgstr "Chỉ biểu đồ"
+
+msgid "Yazısız"
+msgstr "Không chữ"
+
+msgid "Yalnızca simge"
+msgstr "Chỉ biểu tượng"
+
+msgid "Kendiliğinden"
+msgstr "Tự động"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Kéo cạnh để đổi kích thước"
+
+msgid "Kartını aç"
+msgstr "Mở thẻ của nó"
+
+msgid "Paneli aç"
+msgstr "Mở bảng"
+
+msgid "Windows tepsisini göster"
+msgstr "Hiện khay Windows"
+
+msgid "Baştan başlat"
+msgstr "Bắt đầu lại"
+
+msgid "Bir bardak azalt"
+msgstr "Giảm một ly"
+
+msgid "Hisse listesini düzenle"
+msgstr "Sửa danh sách cổ phiếu"
+
+msgid "Genişlik"
+msgstr "Chiều rộng"
+
+msgid "Bardan kaldır"
+msgstr "Gỡ khỏi thanh"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Cài đặt ngày và giờ"
+
+msgid "Ses ayarlarına git"
+msgstr "Cài đặt âm thanh"
+
+msgid "Ekran ayarlarına git"
+msgstr "Cài đặt màn hình"
+
+msgid "Renk ayarlarına git"
+msgstr "Cài đặt màu sắc"
+
+msgid "Ağ ayarlarına git"
+msgstr "Cài đặt mạng"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Cài đặt Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Cài đặt nguồn"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Cài đặt thông báo"
+
+msgid "Pano ayarlarına git"
+msgstr "Cài đặt bảng tạm"
+
+msgid "Depolama ayarlarına git"
+msgstr "Cài đặt bộ nhớ"
+
+msgid "Ayarlara git"
+msgstr "Mở cài đặt"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Mở Task Manager"
+
+msgid "Profiller"
+msgstr "Hồ sơ"
+
+msgid "Profil ekle veya sil"
+msgstr "Thêm hoặc xóa hồ sơ"
+
+msgid "Pencere düzenleri"
+msgstr "Bố cục cửa sổ"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Lưu hoặc xóa bố cục"
+
+msgid "Barı düzenle"
+msgstr "Chỉnh sửa thanh"
+
+msgid "Görev Yöneticisi"
+msgstr "Task Manager"
+
+msgid "Solis'i kapat"
+msgstr "Thoát Solis"
+
+msgid "Yeni pencere"
+msgstr "Cửa sổ mới"
+
+msgid "Yönetici olarak aç"
+msgstr "Chạy với quyền quản trị viên"
+
+msgid "Dosya konumunu aç"
+msgstr "Mở vị trí tệp"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Bỏ ghim"
+
+msgid "Bara sabitle"
+msgstr "Ghim vào thanh"
+
+msgid "Klasöre koy"
+msgstr "Cho vào thư mục"
+
+msgid "Geri getir"
+msgstr "Khôi phục"
+
+msgid "Küçült"
+msgstr "Thu nhỏ"
+
+msgid "Önceki boyuta getir"
+msgstr "Khôi phục kích thước"
+
+msgid "Ekranı kapla"
+msgstr "Phóng to"
+
+msgid "Pencereyi kapat"
+msgstr "Đóng cửa sổ"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Đóng tất cả {} cửa sổ"
+
+msgid "Kapanmaya zorla"
+msgstr "Buộc thoát"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Dữ liệu chưa lưu sẽ bị mất"
+
+msgid "Evet, zorla kapat"
+msgstr "Có, buộc thoát"
+
+msgid "Vazgeç"
+msgstr "Hủy"
+
+msgid "Arka planda çalışan yok"
+msgstr "Không có ứng dụng chạy nền"
+
+msgid "Sistem sesleri"
+msgstr "Âm thanh hệ thống"
+
+msgid "Gündem"
+msgstr "Tin nổi bật"
+
+msgid "Dünya"
+msgstr "Thế giới"
+
+msgid "Ekonomi"
+msgstr "Kinh tế"
+
+msgid "Spor"
+msgstr "Thể thao"
+
+msgid "Bilim ve teknoloji"
+msgstr "Khoa học và công nghệ"
+
+msgid "Sağlık"
+msgstr "Sức khỏe"
+
+msgid "Kültür ve sanat"
+msgstr "Văn hóa và nghệ thuật"
+
+msgid "Profil eklenemedi"
+msgstr "Không thể thêm hồ sơ"
+
+msgid "En çok {} profil olabilir"
+msgstr "Tối đa {} hồ sơ"
+
+msgid "Açık"
+msgstr "Bật"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Lưu thanh với tên mới, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Thanh hiện tại sẽ thành hồ sơ đầu tiên. Sau đó thêm hồ sơ thứ hai và thay đổi thanh; mỗi hồ sơ sẽ nhớ thiết lập riêng."
+
+msgid "Ağ"
+msgstr "Mạng"
+
+msgid "Ses çıkışı"
+msgstr "Đầu ra âm thanh"
+
+msgid "Güç modu"
+msgstr "Chế độ nguồn"
+
+msgid "Koyu mod"
+msgstr "Chế độ tối"
+
+msgid "Uyanık tut"
+msgstr "Giữ màn hình sáng"
+
+msgid "Mikrofon"
+msgstr "Micro"
+
+msgid "Ekran alıntısı"
+msgstr "Chụp vùng màn hình"
+
+msgid "Yansıt"
+msgstr "Chiếu màn hình"
+
+msgid "Odaklan"
+msgstr "Tập trung"
+
+msgid "Simgeler"
+msgstr "Biểu tượng"
+
+msgid "Ekranı kapat"
+msgstr "Tắt màn hình"
+
+msgid "Masaüstü"
+msgstr "Màn hình nền"
+
+msgid "Kilitle"
+msgstr "Khóa"
+
+msgid "Dosyalar"
+msgstr "Tệp"
+
+msgid "Kopyalandı."
+msgstr "Đã sao chép."
+
+msgid "Kopyalandı"
+msgstr "Đã sao chép"
+
+msgid "Yeni cihaz ekle"
+msgstr "Thêm thiết bị mới"
+
+msgid "Ağları yeniden ara"
+msgstr "Tìm lại mạng"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi đã tắt"
+
+msgid "Alıcı yok"
+msgstr "Không có bộ chuyển đổi"
+
+msgid "Cihaz yok"
+msgstr "Không có thiết bị"
+
+msgid "Verimli"
+msgstr "Tiết kiệm"
+
+msgid "Dengeli"
+msgstr "Cân bằng"
+
+msgid "Performans"
+msgstr "Hiệu năng"
+
+msgid "Bilinmiyor"
+msgstr "Không rõ"
+
+msgid "Uyumayacak"
+msgstr "Không ngủ"
+
+msgid "Takılı değil"
+msgstr "Chưa cắm sạc"
+
+msgid "{} dakika"
+msgstr "{} phút"
+
+msgid "Görünüyor"
+msgstr "Hiển thị"
+
+msgid "Gizli"
+msgstr "Ẩn"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Đã kết nối, nhấn để ngắt"
+
+msgid "Parolalı"
+msgstr "Có bảo mật"
+
+msgid "Parolasız"
+msgstr "Mở"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Có dây, có internet"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Có dây, không có internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi đã tắt."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Không có kết nối mạng."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Nhấn vào địa chỉ để sao chép."
+
+msgid "{}, şarj %{}"
+msgstr "{}, pin {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Không tìm thấy bộ chuyển đổi Bluetooth trên máy tính này."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth đã tắt."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Chưa có thiết bị ghép nối."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Nhấn để ghép nối"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Chưa cắm thiết bị đầu ra âm thanh."
+
+msgid "Güç planı"
+msgstr "Gói nguồn"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Chưa kết nối màn hình thứ hai."
+
+msgid "Yeni cihaz"
+msgstr "Thiết bị mới"
+
+msgid "Güç"
+msgstr "Nguồn"
+
+msgid "Az önce"
+msgstr "Vừa xong"
+
+msgid "{} dk önce"
+msgstr "{} phút trước"
+
+msgid "{} sa önce"
+msgstr "{} giờ trước"
+
+msgid "{} gün önce"
+msgstr "{} ngày trước"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Không thể lưu bố cục"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Tối đa {} bố cục"
+
+msgid "Açılıyor"
+msgstr "Đang mở"
+
+msgid "Yerleşti"
+msgstr "Đã vào vị trí"
+
+msgid "{} pencere"
+msgstr "{} cửa sổ"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Đặt tên bố cục, nhấn Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Chỉ màn hình PC"
+
+msgid "Yinele"
+msgstr "Nhân bản"
+
+msgid "Genişlet"
+msgstr "Mở rộng"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Chỉ màn hình thứ hai"
+
+msgid "En iyi güç verimliliği"
+msgstr "Tiết kiệm điện nhất"
+
+msgid "En iyi performans"
+msgstr "Hiệu năng cao nhất"
+
+msgid "Sesi kapat veya aç"
+msgstr "Tắt hoặc bật âm thanh"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "tắt tiếng âm thanh im lặng mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Bật hoặc tắt chế độ tối"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "chế độ tối sáng chủ đề dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Bật hoặc tắt ánh sáng đêm"
+
+msgid "gece ışığı mavi göz"
+msgstr "ánh sáng đêm ánh sáng xanh mắt"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Giữ máy tính luôn thức"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "thức không ngủ caffeine sleep"
+
+msgid "ekran kapat monitör"
+msgstr "tắt màn hình monitor display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Khóa máy tính"
+
+msgid "kilitle kilit lock"
+msgstr "khóa lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "màn hình nền thu nhỏ tất cả cửa sổ"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Bắt đầu hoặc tạm dừng Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro tập trung làm việc hẹn giờ"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Kết quả của {}. Nhấn Enter để sao chép."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Hẹn giờ: {}"
+
+msgid "Enter başlatır"
+msgstr "Nhấn Enter để bắt đầu"
+
+msgid "Parlaklık"
+msgstr "Độ sáng"
+
+msgid "Enter uygular"
+msgstr "Nhấn Enter để áp dụng"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Nhấn Enter để sao chép."
+
+msgid "Kurlar alınıyor…"
+msgstr "Đang lấy tỷ giá…"
+
+msgid "Birazdan burada görünür"
+msgstr "Sẽ hiển thị tại đây sau ít phút"
+
+msgid "Komut"
+msgstr "Lệnh"
+
+msgid "Uygulama"
+msgstr "Ứng dụng"
+
+msgid "Windows ayarı"
+msgstr "Cài đặt Windows"
+
+msgid "Web'de ara: {}"
+msgstr "Tìm trên web: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Mở bằng trình duyệt mặc định"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Thêm vào việc cần làm: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Vào danh sách trên đảo động"
+
+msgid "Bugün boş"
+msgstr "Hôm nay trống"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Kéo thả tệp vào thanh để giữ ở đây. Sau đó kéo đi bất cứ đâu bạn muốn."
+
+msgid "Boşalt"
+msgstr "Dọn trống"
+
+msgid "Yapıştırıldı"
+msgstr "Đã dán"
+
+msgid "Eklenemedi"
+msgstr "Không thể thêm"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Không có văn bản dùng được trong bảng tạm"
+
+msgid "Eklenmedi"
+msgstr "Chưa thêm"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Có thể là mật khẩu. Nếu không, hãy dán vào ô trên thẻ."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Văn bản trong bảng tạm quá dài"
+
+msgid "Metin kopyalanamadı"
+msgstr "Không thể sao chép văn bản"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Đoạn văn bản mới, nhấn Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Thêm những gì bạn hay gõ: địa chỉ, chữ ký, câu trả lời sẵn. Nhấn vào là dán ngay chỗ bạn đang gõ."
+
+msgid "Panodakini ekle"
+msgstr "Thêm từ bảng tạm"
+
+msgid "Alt"
+msgstr "Dưới"
+
+msgid "Üst"
+msgstr "Trên"
+
+msgid "Sol"
+msgstr "Trái"
+
+msgid "Sağ"
+msgstr "Phải"
+
+msgid "Barın yeri"
+msgstr "Vị trí thanh"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Ẩn thanh tác vụ Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Tự hiện lại khi đóng Solis"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Ẩn khi cửa sổ phóng to"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Di chuột đến cạnh màn hình để hiện lại"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Phím Win mở Ứng dụng"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Khi tắt, phím này mở menu Start của Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis hiển thị Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Có nút tìm kiếm và nút đóng"
+
+msgid "Her widget kendi renginde"
+msgstr "Mỗi widget một màu riêng"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Khi tắt, tất cả dùng màu nhấn"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Giữ đồng hồ đo luôn hoạt động"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Khi tắt, chỉ cập nhật khi di chuột lên thanh"
+
+msgid "Masaüstü düğmesi"
+msgstr "Nút màn hình nền"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Dải mỏng ở cuối thanh"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Âm thanh cho báo thức và hẹn giờ"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Phát âm thanh ngắn khi hết giờ"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Khởi động cùng máy tính"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Thanh sẵn sàng khi bạn đăng nhập"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Hiện thanh trên mọi màn hình"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Trên từng màn hình khi kết nối nhiều màn hình"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis mở Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Bản sao lưu trong bộ nhớ, mục đã ghim được giữ lại"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Kéo từ đó đi bất cứ đâu"
+
+msgid "Otomatik"
+msgstr "Tự động"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Không có cửa sổ hoặc ứng dụng như vậy"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Chưa mở, thả ra để mở"
+
+msgid "Duvar kağıdı"
+msgstr "Hình nền"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Hình nền, sáng"
+
+msgid "Windows'a uyan"
+msgstr "Theo Windows"
+
+msgid "Cam"
+msgstr "Kính"
+
+msgid "Cam, açık"
+msgstr "Kính, sáng"
+
+msgid "Grafit"
+msgstr "Than chì"
+
+msgid "Tam siyah"
+msgstr "Đen tuyền"
+
+msgid "Gece mavisi"
+msgstr "Xanh đêm"
+
+msgid "Orman"
+msgstr "Rừng xanh"
+
+msgid "Mürdüm"
+msgstr "Mận chín"
+
+msgid "Kahve"
+msgstr "Cà phê"
+
+msgid "Vişne"
+msgstr "Anh đào"
+
+msgid "Kâğıt"
+msgstr "Giấy"
+
+msgid "Bulut"
+msgstr "Mây"
+
+msgid "Nane"
+msgstr "Bạc hà"
+
+msgid "Lavanta"
+msgstr "Oải hương"
+
+msgid "Şeftali"
+msgstr "Đào"
+
+msgid "Gül"
+msgstr "Hoa hồng"
+
+msgid "Temanınki"
+msgstr "Theo chủ đề"
+
+msgid "Mavi"
+msgstr "Xanh dương"
+
+msgid "Turkuaz"
+msgstr "Xanh ngọc"
+
+msgid "Yeşil"
+msgstr "Xanh lá"
+
+msgid "Sarı"
+msgstr "Vàng"
+
+msgid "Turuncu"
+msgstr "Cam"
+
+msgid "Kırmızı"
+msgstr "Đỏ"
+
+msgid "Pembe"
+msgstr "Hồng"
+
+msgid "Mor"
+msgstr "Tím"
+
+msgid "Renksiz"
+msgstr "Không màu"
+
+msgid "Yumuşak"
+msgstr "Mềm mại"
+
+msgid "Yuvarlak"
+msgstr "Bo tròn"
+
+msgid "Köşeli"
+msgstr "Góc cạnh"
+
+msgid "Adacıklar"
+msgstr "Đảo rời"
+
+msgid "Tek şerit"
+msgstr "Một dải"
+
+msgid "Zeminsiz"
+msgstr "Không nền"
+
+msgid "Klasik"
+msgstr "Cổ điển"
+
+msgid "Zar at"
+msgstr "Tung xúc xắc"
+
+msgid "Yazı tura"
+msgstr "Tung đồng xu"
+
+msgid "Karar ver"
+msgstr "Quyết định"
+
+msgid "gün"
+msgstr "ngày"
+
+msgid "yılbaşına"
+msgstr "đến năm mới"
+
+msgid "{} gün"
+msgstr "{} ngày"
+
+msgid "Mola zamanı"
+msgstr "Đến giờ nghỉ"
+
+msgid "Pomodoro bitti"
+msgstr "Đã hết Pomodoro"
+
+msgid "Çalışma zamanı"
+msgstr "Đến giờ làm"
+
+msgid "Mola bitti"
+msgstr "Đã hết giờ nghỉ"
+
+msgid "çalış"
+msgstr "làm"
+
+msgid "mola"
+msgstr "nghỉ"
+
+msgid "DİSK"
+msgstr "Ổ ĐĨA"
+
+msgid "işlem"
+msgstr "tiến trình"
+
+msgid "boş"
+msgstr "trống"
+
+msgid "{} disk"
+msgstr "{} ổ đĩa"
+
+msgid "Dosya yok"
+msgstr "Không có tệp"
+
+msgid "Habere ulaşılamadı"
+msgstr "Không có tin tức"
+
+msgid "Yazı yok"
+msgstr "Không có chữ"
+
+msgid "Gizli yazı"
+msgstr "Chữ ẩn"
+
+msgid "Biraz ara ver"
+msgstr "Nghỉ một chút nhé"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Bạn đã làm việc liên tục {} phút"
+
+msgid "Kapat"
+msgstr "Đóng"
+
+msgid "Yok"
+msgstr "Không có"
+
+msgid "Sessiz"
+msgstr "Đã tắt tiếng"
+
+msgid "İş yok"
+msgstr "Không có việc"
+
+msgid "bugün"
+msgstr "hôm nay"
+
+msgid "yarın"
+msgstr "ngày mai"
+
+msgid "gecikti"
+msgstr "quá hạn"
+
+msgid "Tarihli iş yok"
+msgstr "Không có việc có ngày"
+
+msgid "{}, {} sonra"
+msgstr "{}, sau {}"
+
+msgid "yağış"
+msgstr "mưa"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Không có số liệu"
+
+msgid "doğuş"
+msgstr "bình minh"
+
+msgid "batış"
+msgstr "hoàng hôn"
+
+msgid "Süre doldu"
+msgstr "Hết giờ"
+
+msgid "Not ekle"
+msgstr "Thêm ghi chú"
+
+msgid "kapalı"
+msgstr "tắt"
+
+msgid "{} çıkış"
+msgstr "{} tan làm"
+
+msgid "Mesai bitti"
+msgstr "Đã hết giờ làm"
+
+msgid "{}/{} dk"
+msgstr "{}/{} phút"
+
+msgid "Alışkanlık ekle"
+msgstr "Thêm thói quen"
+
+msgid "Yazı"
+msgstr "Ngửa"
+
+msgid "Tura"
+msgstr "Sấp"
+
+msgid "Evet"
+msgstr "Có"
+
+msgid "Hayır"
+msgstr "Không"
+
+msgid "Bir bardak ekle"
+msgstr "Thêm một ly"
+
+msgid "Bakılıyor…"
+msgstr "Đang kiểm tra…"
+
+msgid "İndiriliyor…"
+msgstr "Đang tải xuống…"
+
+msgid "{} hazır"
+msgstr "{} đã sẵn sàng"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Bạn đang dùng phiên bản mới nhất"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Không đọc được phiên bản đã phát hành"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Chưa có phiên bản nào được phát hành"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub đã trả về {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Tệp tải về bị hỏng, chưa cài đặt"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Không thể đưa phiên bản mới vào vị trí"
+
+msgid "İyi"
+msgstr "Tốt"
+
+msgid "Makul"
+msgstr "Khá"
+
+msgid "Kötü"
+msgstr "Kém"
+
+msgid "Çok kötü"
+msgstr "Rất kém"
+
+msgid "Tehlikeli"
+msgstr "Nguy hại"
+
+msgid "Güneşli"
+msgstr "Nắng"
+
+msgid "Parçalı bulutlu"
+msgstr "Ít mây"
+
+msgid "Az bulutlu"
+msgstr "Quang đãng"
+
+msgid "Bulutlu"
+msgstr "Nhiều mây"
+
+msgid "Sisli"
+msgstr "Sương mù"
+
+msgid "Çisenti"
+msgstr "Mưa phùn"
+
+msgid "Yağmurlu"
+msgstr "Mưa"
+
+msgid "Karlı"
+msgstr "Tuyết"
+
+msgid "Sağanak yağışlı"
+msgstr "Mưa rào"
+
+msgid "Fırtınalı"
+msgstr "Giông bão"
+
+msgid "Temel"
+msgstr "Cơ bản"
+
+msgid "Saatler"
+msgstr "Đồng hồ"
+
+msgid "Hava durumu"
+msgstr "Thời tiết"
+
+msgid "Üretkenlik"
+msgstr "Năng suất"
+
+msgid "Sistem"
+msgstr "Hệ thống"
+
+msgid "Finans"
+msgstr "Tài chính"
+
+msgid "Haber"
+msgstr "Tin tức"
+
+msgid "Uygulama ve dosya"
+msgstr "Ứng dụng và tệp"
+
+msgid "Ses ve ekran"
+msgstr "Âm thanh và màn hình"
+
+msgid "Araçlar"
+msgstr "Công cụ"
+
+msgid "Açık pencereler"
+msgstr "Cửa sổ đang mở"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Biểu tượng các cửa sổ đang mở."
+
+msgid "Uygulamalar"
+msgstr "Ứng dụng"
+
+msgid "Dinamik ada"
+msgstr "Đảo động"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Đồng hồ, nhạc và hẹn giờ. Nhấn để mở bảng."
+
+msgid "Uygulama aramasını açar."
+msgstr "Mở tìm kiếm ứng dụng."
+
+msgid "Arama kutusu"
+msgstr "Ô tìm kiếm"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Tìm ứng dụng, tệp và cài đặt."
+
+msgid "Hızlı panel"
+msgstr "Bảng nhanh"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Mạng, Bluetooth, âm thanh và độ sáng. Cuộn để đổi âm lượng."
+
+msgid "Tepsi"
+msgstr "Khay hệ thống"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Các ứng dụng chạy nền."
+
+msgid "Düzenle"
+msgstr "Chỉnh sửa"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Mở trình chỉnh sửa thanh."
+
+msgid "Ayraç"
+msgstr "Vạch ngăn"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Đường mảnh giữa hai widget."
+
+msgid "Ayraç 2"
+msgstr "Vạch ngăn 2"
+
+msgid "Ayraç 3"
+msgstr "Vạch ngăn 3"
+
+msgid "Boşluk"
+msgstr "Khoảng trống"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Khoảng trống giữa hai widget."
+
+msgid "Boşluk 2"
+msgstr "Khoảng trống 2"
+
+msgid "Saat ve tarih"
+msgstr "Ngày và giờ"
+
+msgid "Saat ve tarih."
+msgstr "Ngày và giờ."
+
+msgid "Saniyeli saat"
+msgstr "Đồng hồ có giây"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Thời gian kèm giây."
+
+msgid "Akrepli saat"
+msgstr "Đồng hồ kim"
+
+msgid "Küçük akrepli saat."
+msgstr "Đồng hồ kim nhỏ."
+
+msgid "Yaprak saat"
+msgstr "Đồng hồ lật"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Đồng hồ lật kiểu nhà ga cũ."
+
+msgid "Yazıyla saat"
+msgstr "Đồng hồ chữ"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Viết thời gian bằng chữ."
+
+msgid "İkili saat"
+msgstr "Đồng hồ nhị phân"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Giờ và phút bằng đèn thay vì chữ số."
+
+msgid "Dünya saati"
+msgstr "Đồng hồ thế giới"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Giờ ở thành phố khác. Cuộn để đổi, nhấp để xem tất cả."
+
+msgid "Dünya ortak saati."
+msgstr "Giờ phối hợp quốc tế."
+
+msgid "Takvim yaprağı"
+msgstr "Tờ lịch"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Thứ và ngày hôm nay."
+
+msgid "Hafta numarası"
+msgstr "Số tuần"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Tuần thứ mấy trong năm."
+
+msgid "Günün ilerleyişi"
+msgstr "Tiến độ ngày"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Phần trăm ngày đã trôi qua."
+
+msgid "Yılın ilerleyişi"
+msgstr "Tiến độ năm"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Phần trăm năm đã trôi qua."
+
+msgid "Yılbaşına kalan"
+msgstr "Đếm ngược năm mới"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Số ngày còn lại đến năm mới."
+
+msgid "Ay evresi"
+msgstr "Pha mặt trăng"
+
+msgid "Ayın bu geceki hali."
+msgstr "Trạng thái mặt trăng đêm nay."
+
+msgid "Kronometre"
+msgstr "Đồng hồ bấm giờ"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Nhấp để mở, nhấp chuột giữa để bắt đầu hoặc dừng."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Nhấp để chọn giờ, nhấp chuột giữa để bật hoặc tắt."
+
+msgid "Mesai bitimi"
+msgstr "Hết giờ làm"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Thời gian còn lại đến khi hết giờ làm. Nhấp để đặt giờ."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Nhiệt độ hiện tại và dự báo theo giờ."
+
+msgid "Yarının havası"
+msgstr "Thời tiết ngày mai"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Nhiệt độ cao nhất và thấp nhất ngày mai."
+
+msgid "Saatlik hava"
+msgstr "Thời tiết theo giờ"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Thời tiết trong bốn giờ tới."
+
+msgid "Yağış ihtimali"
+msgstr "Khả năng có mưa"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Khả năng mưa cao nhất trong những giờ tới."
+
+msgid "Rüzgar"
+msgstr "Gió"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Tốc độ và hướng gió."
+
+msgid "Nem"
+msgstr "Độ ẩm"
+
+msgid "Havadaki nem oranı."
+msgstr "Độ ẩm trong không khí."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Chỉ số UV cao nhất hôm nay."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Bình minh & hoàng hôn"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Lần bình minh hoặc hoàng hôn tiếp theo."
+
+msgid "Hava kalitesi"
+msgstr "Chất lượng không khí"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Chỉ số chất lượng không khí châu Âu. Càng thấp càng tốt."
+
+msgid "Ajanda"
+msgstr "Lịch trình"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Lịch và việc cần làm: công việc tiếp theo và lịch trình hôm nay."
+
+msgid "Sıradaki iş"
+msgstr "Việc tiếp theo"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Mục đầu tiên trong danh sách việc cần làm của bạn."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Tiến độ công việc"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Số việc cần làm đã hoàn thành."
+
+msgid "Bugünün işleri"
+msgstr "Việc hôm nay"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Số công việc bạn đặt cho hôm nay."
+
+msgid "Yaklaşan gün"
+msgstr "Ngày sắp tới"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Công việc có ngày gần nhất và số ngày còn lại."
+
+msgid "Zamanlayıcı"
+msgstr "Hẹn giờ"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Nhấp để đặt thời gian, nhấp chuột giữa để bắt đầu hoặc tạm dừng."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Hẹn giờ làm việc và nghỉ ngơi. Nhấp để thiết lập, nhấp chuột giữa để bắt đầu."
+
+msgid "Alışkanlıklar"
+msgstr "Thói quen"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Những thói quen bạn đã hoàn thành hôm nay."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Thời gian bạn làm việc liên tục, sẽ báo khi hết giờ. Nhấp để đặt thời gian."
+
+msgid "Ekran süresi"
+msgstr "Thời gian dùng máy"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Thời gian bạn dùng máy tính hôm nay."
+
+msgid "Son kopyalanan"
+msgstr "Vừa sao chép"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Văn bản trong khay nhớ tạm. Chỉ lưu trong bộ nhớ, nhấp để xem lịch sử."
+
+msgid "Not"
+msgstr "Ghi chú"
+
+msgid "Su"
+msgstr "Nước"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Số cốc bạn đã uống. Nhấp chuột giữa để thêm, nhấp để đặt mục tiêu."
+
+msgid "Sayaç"
+msgstr "Bộ đếm"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Cuộn hoặc nhấp chuột giữa để đếm, nhấp để thiết lập."
+
+msgid "Selamlama"
+msgstr "Lời chào"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Lời chào ngắn theo thời điểm trong ngày."
+
+msgid "Bellek kullanımı."
+msgstr "Mức sử dụng bộ nhớ."
+
+msgid "İşlemci kullanımı."
+msgstr "Mức sử dụng bộ xử lý."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Mức sử dụng card đồ họa."
+
+msgid "İşlemci grafiği"
+msgstr "Biểu đồ bộ xử lý"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Mức sử dụng bộ xử lý gần đây."
+
+msgid "Sistem çubukları"
+msgstr "Thanh hệ thống"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Bộ xử lý, bộ nhớ, card đồ họa và ổ đĩa cùng lúc."
+
+msgid "En çok bellek"
+msgstr "Tốn bộ nhớ nhất"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Ứng dụng đang dùng nhiều bộ nhớ nhất."
+
+msgid "İşlem sayısı"
+msgstr "Số tiến trình"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Số tiến trình đang chạy."
+
+msgid "Windows diskinde boş yer."
+msgstr "Dung lượng trống trên ổ đĩa Windows."
+
+msgid "Diskler"
+msgstr "Ổ đĩa"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Tổng dung lượng trống trên tất cả ổ đĩa."
+
+msgid "Ağ hızı"
+msgstr "Tốc độ mạng"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Tốc độ tải xuống và tải lên hiện tại."
+
+msgid "Bağlantı"
+msgstr "Kết nối"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Tên mạng bạn đang kết nối."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Thời gian phản hồi với internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Địa chỉ mạng của máy tính này. Nhấp để xem chi tiết."
+
+msgid "Kulaklık şarjı"
+msgstr "Pin tai nghe"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Pin của tai nghe không dây hoặc Bluetooth."
+
+msgid "Pil yüzdesi."
+msgstr "Phần trăm pin."
+
+msgid "Açık kalma süresi"
+msgstr "Thời gian hoạt động"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Máy tính đã bật được bao lâu."
+
+msgid "Piyasalar"
+msgstr "Thị trường"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Tiền tệ, vàng, tiền mã hóa và cổ phiếu cùng lúc."
+
+msgid "Dolar kaç lira."
+msgstr "Tỷ giá đô la sang lira."
+
+msgid "Euro kaç lira."
+msgstr "Tỷ giá euro sang lira."
+
+msgid "Sterlin kaç lira."
+msgstr "Tỷ giá bảng Anh sang lira."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Giá một gram vàng tính từ giá ounce."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Giá Bitcoin theo đô la."
+
+msgid "Ethereum kaç dolar."
+msgstr "Giá Ethereum theo đô la."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Chỉ số chứng khoán Borsa Istanbul."
+
+msgid "Hisse"
+msgstr "Cổ phiếu"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Một mã cổ phiếu. Cuộn để đổi mã."
+
+msgid "Döviz çevirici"
+msgstr "Chuyển đổi tiền tệ"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Nhập số tiền để xem giá trị ở các loại tiền khác."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Tin mới nhất. Cuộn để lướt, nhấp để mở danh sách."
+
+msgid "Dünya haberleri"
+msgstr "Tin thế giới"
+
+msgid "Dünyadan son haberler."
+msgstr "Tin tức mới nhất từ khắp nơi trên thế giới."
+
+msgid "Ekonomi haberleri"
+msgstr "Tin kinh tế"
+
+msgid "Ekonomiden son haberler."
+msgstr "Tin tức kinh tế mới nhất."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Tin tức khoa học và công nghệ mới nhất."
+
+msgid "Spor haberleri"
+msgstr "Tin thể thao"
+
+msgid "Spordan son haberler."
+msgstr "Tin tức thể thao mới nhất."
+
+msgid "Sağlık haberleri"
+msgstr "Tin sức khỏe"
+
+msgid "Sağlıktan son haberler."
+msgstr "Tin tức sức khỏe mới nhất."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Tin tức văn hóa và nghệ thuật mới nhất."
+
+msgid "Sık açtıkların"
+msgstr "Ứng dụng hay dùng"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Những ứng dụng bạn mở nhiều nhất."
+
+msgid "Son dosya"
+msgstr "Tệp gần đây"
+
+msgid "En son açtığın dosya."
+msgstr "Tệp bạn mở gần nhất."
+
+msgid "Son indirilen"
+msgstr "Tệp vừa tải"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Tệp tải xuống gần nhất. Nhấp để mở danh sách."
+
+msgid "Pencere sayısı"
+msgstr "Số cửa sổ"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Số cửa sổ đang mở. Nhấp để mở trình chuyển cửa sổ."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Mở File Explorer."
+
+msgid "İndirilenler"
+msgstr "Tải xuống"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Mở thư mục Tải xuống."
+
+msgid "Belgeler"
+msgstr "Tài liệu"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Mở thư mục Tài liệu."
+
+msgid "Resimler"
+msgstr "Hình ảnh"
+
+msgid "Resimler klasörünü açar."
+msgstr "Mở thư mục Hình ảnh."
+
+msgid "Ekran görüntüleri"
+msgstr "Ảnh chụp màn hình"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Mở thư mục Ảnh chụp màn hình."
+
+msgid "Çöp kutusu"
+msgstr "Thùng rác"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Số tệp bên trong. Nhấp để mở, không tự dọn sạch."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Thu nhỏ tất cả cửa sổ, nhấp lại để khôi phục."
+
+msgid "Görev görünümü"
+msgstr "Chế độ xem tác vụ"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Mở chế độ xem tác vụ của Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Mở Trình quản lý Tác vụ."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Cuộn để chỉnh âm lượng, nhấp để tắt tiếng."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Nhấp để tắt hoặc bật micrô."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Cuộn để chỉnh độ sáng màn hình."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Chuyển Windows giữa chế độ tối và sáng."
+
+msgid "Çalan parça"
+msgstr "Đang phát"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Ảnh bìa và tên bài hát đang phát. Nhấp để tạm dừng."
+
+msgid "Müzik düğmeleri"
+msgstr "Nút điều khiển nhạc"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Trước, tạm dừng, tiếp."
+
+msgid "Windows ayarlarını açar."
+msgstr "Mở cài đặt Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Khóa máy tính."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Chụp vùng màn hình bạn chọn."
+
+msgid "Hesap makinesi"
+msgstr "Máy tính bỏ túi"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Máy tính nhanh mở ngay trên thanh."
+
+msgid "Pano geçmişi"
+msgstr "Lịch sử khay nhớ tạm"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Mở danh sách nội dung bạn đã sao chép."
+
+msgid "Şifre üret"
+msgstr "Tạo mật khẩu"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Đặt một mật khẩu ngẫu nhiên 16 ký tự vào khay nhớ tạm."
+
+msgid "Zar"
+msgstr "Xúc xắc"
+
+msgid "Tıklayınca zar atar."
+msgstr "Nhấp để tung xúc xắc."
+
+msgid "Tıklayınca para atar."
+msgstr "Nhấp để tung đồng xu."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Đang phân vân thì nhấp: có hay không?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Làm việc, chơi game, học tập: mỗi việc một thanh riêng. Cuộn để đổi, nhấp để mở danh sách."
+
+msgid "Dosya rafı"
+msgstr "Kệ tệp"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Thả tệp lên thanh để tạm giữ ở đây. Sau đó kéo đi bất cứ đâu bạn muốn."
+
+msgid "Hazır metinler"
+msgstr "Đoạn văn bản mẫu"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Nội dung bạn hay gõ. Nhấp để dán ngay vào chỗ đang gõ."
+
+msgid "Renk seçici"
+msgstr "Chọn màu"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Sao chép mã của bất kỳ màu nào trên màn hình."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Sao chép chữ trên màn hình"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Đọc chữ trong vùng bạn chọn và sao chép. Hình ảnh không rời khỏi máy tính của bạn."
+
+msgid "Dünya saatleri"
+msgstr "Đồng hồ thế giới"
+
+msgid "Takvim"
+msgstr "Lịch"
+
+msgid "Güneş"
+msgstr "Mặt trời"
+
+msgid "Beş günlük hava"
+msgstr "Dự báo năm ngày"
+
+msgid "Yapılacaklar"
+msgstr "Việc cần làm"
+
+msgid "Bellek kullananlar"
+msgstr "Ứng dụng dùng bộ nhớ"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Tai nghe & thiết bị"
+
+msgid "Grafik"
+msgstr "Biểu đồ"
+
+msgid "Haberler"
+msgstr "Tin tức"
+
+msgid "Müzik"
+msgstr "Nhạc"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Không thể đọc danh sách mạng. Bạn có thể cần bật quyền truy cập vị trí trong Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Không thể tìm mạng."
+
+msgid "Parola yanlış."
+msgstr "Mật khẩu không đúng."
+
+msgid "Bağlanılamadı."
+msgstr "Không thể kết nối."
+
+msgid "Ağlar aranıyor…"
+msgstr "Đang tìm mạng…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Đang kết nối với {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/giây"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/giây"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Kéo tiện ích vào đây."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Bảng trống. Nhấp chuột phải để chỉnh sửa."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Nhập tên thành phố, nhấn Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Thời tiết lấy từ open-meteo.com. Chỉ tên thành phố bạn nhập được gửi đi."
+
+msgid "Yeniden dene"
+msgstr "Thử lại"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Việc mới, nhấn Enter"
+
+msgid "{} için görev"
+msgstr "Việc cho {}"
+
+msgid "Liste boş."
+msgstr "Danh sách trống."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Viết điều bạn nghĩ, nội dung sẽ tự lưu."
+
+msgid "Bir bardak daha"
+msgstr "Thêm một cốc nữa"
+
+msgid "Tutar"
+msgstr "Số tiền"
+
+msgid "Çalan bir şey yok"
+msgstr "Không có gì đang phát"
+
+msgid "Burası boş"
+msgstr "Không có gì ở đây"
+
+msgid "Sonuç yok"
+msgstr "Không có kết quả"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Văn bản, hình ảnh và tệp bạn sao chép sẽ nằm ở đây. Chúng chỉ được lưu trong bộ nhớ; những mục bạn ghim sẽ còn lại cả sau khi khởi động lại."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Tìm trong nội dung đã sao chép"
+
+msgid "Tut ve sürükle"
+msgstr "Giữ và kéo"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Nhấp để sao chép màu. Esc để hủy."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Kéo qua chữ để chọn. Esc để hủy."
+
+msgid "Klasör adı"
+msgstr "Tên thư mục"
+
+msgid "Paneli düzenle"
+msgstr "Chỉnh sửa bảng"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Kéo các thẻ, chọn thẻ mới ở bên dưới."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Bảng đang trống. Dùng biểu tượng bút chì để thêm thẻ."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Chọn nội dung hiển thị"
+
+msgid "Pil %{}"
+msgstr "Pin {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Pin {}%, đang sạc"
+
+msgid "Ağ parolası"
+msgstr "Mật khẩu mạng"
+
+msgid "Bağlan"
+msgstr "Kết nối"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Hiện không có ứng dụng nào phát âm thanh."
+
+msgid "Uygulama sesleri"
+msgstr "Âm lượng ứng dụng"
+
+msgid "En çok kullandıkların"
+msgstr "Dùng nhiều nhất"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Nhấp vào mục bạn muốn đưa vào “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Xóa khỏi thư mục"
+
+msgid "Klasöre ekle"
+msgstr "Thêm vào thư mục"
+
+msgid "Uygula"
+msgstr "Áp dụng"
+
+msgid "Klasörünü göster"
+msgstr "Hiện trong thư mục"
+
+msgid "Uygulama ara"
+msgstr "Tìm ứng dụng"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Tìm ứng dụng, tệp, cài đặt hoặc tính toán"
+
+msgid "Widget'lar"
+msgstr "Tiện ích"
+
+msgid "Görünüm"
+msgstr "Giao diện"
+
+msgid "Widget ara"
+msgstr "Tìm tiện ích"
+
+msgid "Bu adda bir widget yok"
+msgstr "Không có tiện ích nào tên này"
+
+msgid "Vurgu rengi"
+msgstr "Màu nhấn"
+
+msgid "Köşeler"
+msgstr "Góc bo"
+
+msgid "Bar düzeni"
+msgstr "Kiểu thanh"
+
+msgid "Doluluk"
+msgstr "Độ mờ đục"
+
+msgid "Kalınlık"
+msgstr "Độ dày"
+
+msgid "{} piksel"
+msgstr "{} pixel"
+
+msgid "Dil"
+msgstr "Ngôn ngữ"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Bản cập nhật đến từ Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Phiên bản mới chỉ được kiểm tra khi bạn nhấn. Không có thông tin nào được gửi đi."
+
+msgid "Güncelle"
+msgstr "Cập nhật"
+
+msgid "Denetle"
+msgstr "Kiểm tra"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Kéo vào thanh hoặc nhấp để thêm. Kéo ra ngoài thanh để gỡ bỏ."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Kiểu cổ điển lưu riêng các tiện ích của nó; khi quay lại, những tiện ích cũ sẽ trở về như ban đầu."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Lựa chọn của bạn được áp dụng ngay lập tức."
+
+msgid "Ayar dosyasını aç"
+msgstr "Mở tệp cài đặt"
+
+msgid "Ara"
+msgstr "Tìm kiếm"
+
+msgid "Pil yok"
+msgstr "Không có pin"
+
+msgid "Müzik yok"
+msgstr "Không có nhạc"
+
+msgid "Açık pencere yok"
+msgstr "Không có cửa sổ nào đang mở"
+
+msgid "Önceki"
+msgstr "Trước"
+
+msgid "Sonraki"
+msgstr "Tiếp"
+
+msgid "Oynat"
+msgstr "Phát"
+
+msgid "Sil"
+msgstr "Xóa"
+
+msgid "Hepsini sil"
+msgstr "Xóa tất cả"
+
+msgid "Geri"
+msgstr "Quay lại"
+
+msgid "Geri al"
+msgstr "Hoàn tác"
+
+msgid "İleri al"
+msgstr "Làm lại"
+
+msgid "Uyut"
+msgstr "Ngủ"
+
+msgid "Yeniden başlat"
+msgstr "Khởi động lại"
+
+msgid "Bilgisayarı kapat"
+msgstr "Tắt máy"
+
+msgid "Resim"
+msgstr "Hình ảnh"
+
+msgid "UV endeksi"
+msgstr "Chỉ số UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "tuần"
+
+msgid "nem"
+msgstr "độ ẩm"
+
+msgid "bardak"
+msgstr "cốc"
+
+msgid "kurulu"
+msgstr "đã đặt"
+
+msgid "km/sa {}"
+msgstr "km/giờ {}"
+
+msgid "zamanlayıcı"
+msgstr "hẹn giờ"
+
+msgid "Alarm"
+msgstr "Báo thức"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Đã cài đặt, đang khởi động lại"
+
+msgid "Ekran görüntüsü"
+msgstr "Ảnh chụp màn hình"
+
+msgid "Dikkat istiyor"
+msgstr "Cần chú ý"
+
+msgid "Etkin"
+msgstr "Đang hoạt động"
+
+msgid "Simge durumunda"
+msgstr "Đã thu nhỏ"
+
+msgid "Açık değil"
+msgstr "Chưa mở"
+
+msgid "{} ile aç"
+msgstr "Mở bằng {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Ứng dụng này không mở được tệp"
+
+msgid "Hizalama"
+msgstr "Căn chỉnh"
+
+msgid "Solda"
+msgstr "Trái"
+
+msgid "Ortada"
+msgstr "Giữa"
+
+msgid "Sağda"
+msgstr "Phải"
+
+msgid "Üstte"
+msgstr "Trên"
+
+msgid "Altta"
+msgstr "Dưới"
+
+msgid "Sabitle"
+msgstr "Ghim"
+
+msgid "Sabitlenemedi"
+msgstr "Không thể ghim"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Đã hết chỗ cho các mục được ghim"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Xóa tất cả trừ mục đã ghim"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Văn bản trông giống mật khẩu sẽ không được lưu vào ổ đĩa"
+
+msgid "Açılamadı"
+msgstr "Không thể mở"
+
+msgid "Solis'e hoş geldin"
+msgstr "Chào mừng đến với Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Bạn muốn Solis đảm nhận những việc nào của Windows?"
+
+msgid "Önce dene"
+msgstr "Dùng thử trước"
+
+msgid "Başla"
+msgstr "Bắt đầu"
+
+msgid "Dosya Gezgini"
+msgstr "File Explorer"
+
+msgid "Renk"
+msgstr "Màu sắc"
+
+msgid "Kendi rengi"
+msgstr "Màu riêng"
+
+msgid "Bedava oyun"
+msgstr "Game miễn phí"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Game đang miễn phí trên Epic Games và thời gian còn lại."
+
+msgid "Steam indirimleri"
+msgstr "Ưu đãi Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Các ưu đãi nổi bật trên Steam. Cuộn để lướt, nhấp để mở danh sách."
+
+msgid "Uygulama süreleri"
+msgstr "Thời gian dùng ứng dụng"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Thời gian bạn dành cho từng ứng dụng. Không rời khỏi máy tính của bạn."
+
+msgid "Bedava oyunlar"
+msgstr "Game miễn phí"
+
+msgid "Yılbaşı efekti"
+msgstr "Hiệu ứng năm mới"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Không thể truy cập cửa hàng"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Không thể truy cập cửa hàng, sẽ thử lại sau ít phút."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Hiện không có game miễn phí nào"
+
+msgid "Şu an indirim yok"
+msgstr "Hiện không có ưu đãi nào"
+
+msgid "Saymaya başladı"
+msgstr "Đã bắt đầu đếm"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Đã bắt đầu đếm. Ứng dụng sẽ hiện ở đây sau một phút sử dụng."
+
+msgid "Bedava"
+msgstr "Miễn phí"
+
+msgid "Sırada"
+msgstr "Tiếp theo"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "Giảm {}%, giá gốc {}"
+
+msgid "Son 7 gün"
+msgstr "7 ngày qua"
+
+msgid "{} kaldı"
+msgstr "Còn {}"
+
+msgid "{} sonra"
+msgstr "Trong {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Ứng dụng khác"
+
+msgid "Saniyeyi göster"
+msgstr "Hiển thị giây"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Ứng dụng này không phát âm thanh"
+
+msgid "Yeni not"
+msgstr "Ghi chú mới"
+
+msgid "{} harf"
+msgstr "{} ký tự"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Ngày này trống. Nhập bên dưới: ngày mai 15:00 nha sĩ"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Việc mới: ngày mai 15:00 nha sĩ"
+
+msgid "Henüz not yok"
+msgstr "Chưa có ghi chú nào"
+
+msgid "Bulunamadı"
+msgstr "Không tìm thấy"
+
+msgid "Not rengi {}"
+msgstr "Màu ghi chú {}"
+
+msgid "Üstte tut"
+msgstr "Luôn ở trên cùng"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Sổ ghi chú của bạn. Nhấp để mở các ghi chú với đúng màu của chúng."
+
+msgid "Notlar"
+msgstr "Ghi chú"
+
+msgid "Tuşlar"
+msgstr "Phím tắt"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Nhấn bút chì để chọn các phím bạn muốn."
+
+msgid "Hızlı ayarlar"
+msgstr "Cài đặt nhanh"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Học tập, chơi game, làm việc: xếp sẵn ứng dụng trên màn hình cho từng chế độ. Một nhấp để mở và sắp xếp."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Học tập, chơi game, làm việc: một nhấp để mở và xếp gọn các ứng dụng của bạn."
+
+msgid "Yeni düzen"
+msgstr "Bố cục mới"
+
+msgid "Diğerlerini küçült"
+msgstr "Thu nhỏ các cửa sổ khác"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Hoặc lưu các cửa sổ hiện tại bằng một tên"
+
+msgid "Bölünüş {}"
+msgstr "Chia đôi {}"
+
+msgid "Uygulama seç"
+msgstr "Chọn ứng dụng"
+
+msgid "Düzenin adı"
+msgstr "Tên bố cục"
+
+msgid "Ders"
+msgstr "Học tập"
+
+msgid "Oyun"
+msgstr "Chơi game"
+
+msgid "İş"
+msgstr "Làm việc"
+
+msgid "Kaydet"
+msgstr "Lưu"
+
+msgid "Aranıyor"
+msgstr "Đang tìm"
+
+msgid "GIF indirilemedi"
+msgstr "Không thể tải GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Nhóm biểu tượng cảm xúc {}"
+
+msgid "Ten rengi"
+msgstr "Tông màu da"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Ký hiệu"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Tìm biểu tượng cảm xúc, nhấp chuột phải để lưu"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Quyền đọc thông báo Windows đang tắt"
+
+msgid "{} bildirim"
+msgstr "{} thông báo"
+
+msgid "Gönderildi"
+msgstr "Đã gửi"
+
+msgid "Gönderiliyor"
+msgstr "Đang gửi"
+
+msgid "Sunucu bulunamadı"
+msgstr "Không tìm thấy máy chủ"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Địa chỉ hoặc mật khẩu ứng dụng không được chấp nhận"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Máy chủ đã ngắt kết nối"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Địa chỉ người nhận có vẻ không đúng"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Hãy nhập lại mật khẩu ứng dụng"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Hãy nhập địa chỉ và mật khẩu ứng dụng"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook và Hotmail đã tắt mật khẩu ứng dụng nên không thể kết nối các tài khoản này"
+
+msgid "Bağlanıyor"
+msgstr "Đang kết nối"
+
+msgid "Bu postada yazı yok"
+msgstr "Thư này không có nội dung"
+
+msgid "Konu yok"
+msgstr "Không có chủ đề"
+
+msgid "{} yeni posta"
+msgstr "{} thư mới"
+
+msgid "Ekler: {}"
+msgstr "Tệp đính kèm: {}"
+
+msgid "Gönder"
+msgstr "Gửi"
+
+msgid "Postanı bağla"
+msgstr "Kết nối thư của bạn"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Máy tính của bạn kết nối trực tiếp với máy chủ thư. Mật khẩu được lưu trong kho lưu trữ Windows, không ai khác thấy thư của bạn."
+
+msgid "Posta adresin"
+msgstr "Địa chỉ thư của bạn"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Mật khẩu ứng dụng (không phải mật khẩu thường)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Lấy mật khẩu ở đâu?"
+
+msgid "Sunucular"
+msgstr "Máy chủ"
+
+msgid "Yeni posta"
+msgstr "Thư mới"
+
+msgid "Tarayıcıda aç"
+msgstr "Mở trong trình duyệt"
+
+msgid "Hesaptan çık"
+msgstr "Đăng xuất"
+
+msgid "Gelen kutusu boş"
+msgstr "Hộp thư đến trống"
+
+msgid "Okumak için bir posta seç"
+msgstr "Chọn một thư để đọc"
+
+msgid "Kime: {}"
+msgstr "Đến: {}"
+
+msgid "Kime"
+msgstr "Đến"
+
+msgid "Konu"
+msgstr "Chủ đề"
+
+msgid "Cevapla"
+msgstr "Trả lời"
+
+msgid "Yazını buraya yaz"
+msgstr "Viết tin nhắn của bạn ở đây"
+
+msgid "Her şeye baktın"
+msgstr "Bạn đã xem hết rồi"
+
+msgid "Bildirim ayarları"
+msgstr "Cài đặt thông báo"
+
+msgid "Rahatsız etme"
+msgstr "Không làm phiền"
+
+msgid "Hepsini temizle"
+msgstr "Xóa tất cả"
+
+msgid "Bildirim yok"
+msgstr "Không có thông báo"
+
+msgid "İzin sayfasını aç"
+msgstr "Mở trang cấp quyền"
+
+msgid "Bildirimi kaldır"
+msgstr "Bỏ qua thông báo"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Thông báo từ máy tính và thư của bạn ở cùng một nơi."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Hộp thư đến của bạn: đọc, trả lời, viết thư mới."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Mở cửa sổ biểu tượng cảm xúc, GIF và ký hiệu."
+
+msgid "Posta"
+msgstr "Thư"
+
+msgid "Bilgisayar"
+msgstr "Máy tính"
+
+msgid "Bu deftere ad ver"
+msgstr "Đặt tên cho sổ ghi chú này"
+
+msgid "Defter {}, {} not"
+msgstr "Sổ tay {}, {} ghi chú"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Thêm mục, nhấn Enter"
+
+msgid "Liste"
+msgstr "Danh sách"
+
+msgid "Hatırlat"
+msgstr "Nhắc nhở"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Khi nào? Ví dụ: ngày mai 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "Hiện không thể truy cập GIF"
+
+msgid "Güneş arkadaş"
+msgstr "Bạn mặt trời"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Mặt trời của Solis sống trên thanh: nhảy nhót, nháy mắt, nhảy theo nhạc, ngủ vào ban đêm. Nhấp vào để nó vui sướng."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Hiển thị âm lượng kiểu Solis"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Ẩn hộp âm lượng của Windows, mức âm lượng hiện trong đảo"
+
+msgid "Sabitlenenler"
+msgstr "Đã ghim"
+
+msgid "Tümü"
+msgstr "Tất cả"
+
+msgid "Başlat'a sabitle"
+msgstr "Ghim vào Start"
+
+msgid "Başlat'tan kaldır"
+msgstr "Bỏ ghim khỏi Start"
+
+msgid "5 dk sonra"
+msgstr "Sau 5 phút"
+
+msgid "Petrol"
+msgstr "Xăng"
+
+msgid "Zeytin"
+msgstr "Ô liu"
+
+msgid "Kehribar"
+msgstr "Hổ phách"
+
+msgid "Çelik"
+msgstr "Thép"
+
+msgid "Kum"
+msgstr "Cát"
+
+msgid "Gökyüzü"
+msgstr "Bầu trời"
+
+msgid "Limon"
+msgstr "Chanh"
+
+msgid "Kutup ışığı"
+msgstr "Cực quang"
+
+msgid "Lagün"
+msgstr "Đầm phá"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Quả mọng"
+
+msgid "Pamuk şeker"
+msgstr "Kẹo bông"
+
+msgid "Limonata"
+msgstr "Nước chanh"
+
+msgid "Damla"
+msgstr "Giọt nước"
+
+msgid "Buğu"
+msgstr "Sương mỏng"
+
+msgid "Billur"
+msgstr "Thạch anh"
+
+msgid "Sis"
+msgstr "Sương mù"
+
+msgid "Göl"
+msgstr "Hồ"
+
+msgid "Hava"
+msgstr "Không khí"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Giăng dây đèn nhiều màu dọc theo thanh"
+
+msgid "Yan uygulamalar"
+msgstr "Ứng dụng bên hông"
+
+msgid "Yan uygulamalar 2"
+msgstr "Ứng dụng bên hông 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Ứng dụng bên hông 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Các ứng dụng bạn đã kéo vào đây."
+
+msgid "Kaldır"
+msgstr "Gỡ cài đặt"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Gỡ cài đặt {}?"
+
+msgid "Evet, kaldır"
+msgstr "Có, gỡ cài đặt"
+
+msgid "Başa taşı"
+msgstr "Đưa lên đầu"
+
+msgid "Uygulama ayarları"
+msgstr "Cài đặt ứng dụng"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows không gỡ cài đặt ứng dụng này"
+
+msgid "Enerji tasarrufu"
+msgstr "Tiết kiệm năng lượng"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Giới hạn AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Mức sử dụng giới hạn Claude Code, Codex và Antigravity của bạn. Cuộn để chọn chương trình, nhấp để xem tất cả."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Không tìm thấy Claude Code, Codex hoặc Antigravity (agy) trên máy tính này."
+
+msgid "Soruluyor…"
+msgstr "Đang hỏi…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Đặt lại sau {}"
+
+msgid "{} saatlik limit"
+msgstr "Giới hạn {} giờ"
+
+msgid "{} günlük limit"
+msgstr "Giới hạn {} ngày"
+
+msgid "Haftalık limit"
+msgstr "Giới hạn hàng tuần"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Chưa đăng nhập, nhấp để đăng nhập"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Hiện không phản hồi"
+
+msgid "Hafif mod"
+msgstr "Chế độ nhẹ nhàng"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Các trang trí đứng yên, cả khi bật tiết kiệm năng lượng"
+
+msgid "Uygulamayı kapat"
+msgstr "Đóng ứng dụng"
+
+msgid "Bar"
+msgstr "Thanh"
+
+msgid "Kısayollar"
+msgstr "Phím tắt"
+
+msgid "Genel"
+msgstr "Chung"
+
+msgid "Tuş ata"
+msgstr "Đặt phím"
+
+msgid "Tuşlara bas"
+msgstr "Nhấn các phím"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Nhấp vào nút bên phải, sau đó nhấn cùng lúc các phím bạn muốn."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Hoàn tất chỉnh sửa"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Tắt hoặc bật tiếng micrô"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Phát hoặc tạm dừng nhạc"
+
+msgid "Sonraki parça"
+msgstr "Bài tiếp theo"
+
+msgid "Önceki parça"
+msgstr "Bài trước đó"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Giữ thêm Ctrl, Alt hoặc Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Mọi chương trình đều cần các phím này"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Các phím này gõ {}, hãy chọn phím khác"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows hoặc chương trình khác đang dùng các phím này"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Khi bạn dùng thử, thanh tác vụ và các phím của Windows vẫn giữ nguyên. Bạn có thể thay đổi tất cả sau trong Cài đặt."
+
+msgid "Oku"
+msgstr "Đọc"
+
+msgid "Barın yanında"
+msgstr "Cạnh thanh tác vụ"
+
+msgid "Sol üst köşede"
+msgstr "Góc trên bên trái"
+
+msgid "Üst ortada"
+msgstr "Giữa phía trên"
+
+msgid "Sağ üst köşede"
+msgstr "Góc trên bên phải"
+
+msgid "Sol alt köşede"
+msgstr "Góc dưới bên trái"
+
+msgid "Alt ortada"
+msgstr "Giữa phía dưới"
+
+msgid "Sağ alt köşede"
+msgstr "Góc dưới bên phải"
+
+msgid "Bildirimlerin yeri"
+msgstr "Vị trí hiển thị thông báo"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Ảnh chụp màn hình cũng hiện ở đây. Windows tự chọn vị trí cho hộp của mình."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Hiện ảnh chụp màn hình tôi chụp"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Hiện thông báo đến"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Hiện trong vài giây tại vị trí bạn chọn bên dưới"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Số lượng thông báo trên biểu tượng"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Biến mất khi bạn mở xem ứng dụng"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc để hủy, Backspace để xóa"
+
+msgid "Kendi kısayolların"
+msgstr "Phím tắt của bạn"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Đơn vị thời tiết"
+
+msgid "Bu ekranda gizle"
+msgstr "Ẩn trên màn hình này"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Đã ẩn trên màn hình này"
+
+msgid "Klavye dili"
+msgstr "Ngôn ngữ bàn phím"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Đi tới cài đặt ngôn ngữ và bàn phím"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Ngôn ngữ bạn đang gõ. Nhấp hoặc cuộn để chuyển sang bàn phím khác."
+
+msgid "Windows'un rengi"
+msgstr "Màu của Windows"
+
+msgid "GIF ara"
+msgstr "Tìm GIF"
+
+msgid "İfade ara"
+msgstr "Tìm kaomoji"
+
+msgid "Sembol ara"
+msgstr "Tìm ký hiệu"
+
+msgid "Kendi renk geçişin"
+msgstr "Dải màu của riêng bạn"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Nhấp chỗ trống: thêm điểm. Kéo xuống: xóa."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Tự pha màu thanh bằng các điểm"
+
+msgid "Renk noktası {}"
+msgstr "Điểm màu {}"
+
+msgid "Renk tonu"
+msgstr "Sắc độ"
+
+msgid "Noktayı sil"
+msgstr "Xóa điểm"
+
+msgid "Ters çevir"
+msgstr "Đảo ngược"
+
+msgid "Rastgele"
+msgstr "Ngẫu nhiên"
+
+msgid "Sadece logolar"
+msgstr "Chỉ biểu tượng"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Thanh chỉ hiện ứng dụng; tiện ích được giữ lại và trở về khi đổi kiểu."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

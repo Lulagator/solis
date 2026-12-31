@@ -122,8 +122,8 @@ msgstr "الإضاءة"
 msgid "{} gün kaldı"
 msgstr "بقي {} يوم"
 
-msgid "Hissedilen {}°"
-msgstr "المحسوسة {}°"
+msgid "Hissedilen {}"
+msgstr "المحسوسة {}"
 
 msgid "Nem %{}"
 msgstr "الرطوبة {}%"
@@ -465,7 +465,7 @@ msgid "bilgisayar adı sürüm işlemci about"
 msgstr "اسم الحاسوب الإصدار المعالج النظام"
 
 msgid "Bluetooth ve cihazlar"
-msgstr "Bluetooth والأجهزة"
+msgstr "‏Bluetooth والأجهزة"
 
 msgid "kulaklık eşleştir"
 msgstr "سماعة اقتران"
@@ -880,9 +880,6 @@ msgstr "حفظ التخطيطات أو حذفها"
 
 msgid "Barı düzenle"
 msgstr "تحرير الشريط"
-
-msgid "Görünüm ve davranış"
-msgstr "المظهر والسلوك"
 
 msgid "Görev Yöneticisi"
 msgstr "إدارة المهام"
@@ -1378,9 +1375,6 @@ msgstr "‏Solis يفتح Win+V"
 
 msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
 msgstr "تبقى النسخ في الذاكرة، ويُحفظ المثبت منها"
-
-msgid "Ekran görüntüsü dinamik adada belirsin"
-msgstr "عرض لقطات الشاشة في الجزيرة الديناميكية"
 
 msgid "Oradan istediğin yere sürüklenir"
 msgstr "اسحبها من هناك إلى أي مكان"
@@ -2489,9 +2483,6 @@ msgstr "الأكثر استخدامًا"
 msgid "“{}” içine koymak istediklerine tıkla"
 msgstr "انقر ما تريد وضعه في «{}»"
 
-msgid "Bütün uygulamalar"
-msgstr "كل التطبيقات"
-
 msgid "Klasörden çıkar"
 msgstr "إزالة من المجلد"
 
@@ -2515,9 +2506,6 @@ msgstr "الأدوات"
 
 msgid "Görünüm"
 msgstr "المظهر"
-
-msgid "Davranış"
-msgstr "السلوك"
 
 msgid "Widget ara"
 msgstr "البحث عن أدوات"
@@ -2711,9 +2699,6 @@ msgstr "مرحبًا بك في Solis"
 msgid "Windows'un hangi işlerini Solis yapsın?"
 msgstr "ما الذي يتولاه Solis بدل Windows؟"
 
-msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
-msgstr "أثناء التجربة يبقى شريط مهام Windows ومفاتيحه كما هي. يمكنك تغيير كل ذلك لاحقًا من تحرير > السلوك."
-
 msgid "Önce dene"
 msgstr "جرّبه أولًا"
 
@@ -2900,9 +2885,6 @@ msgstr "الرموز"
 msgid "Emoji ara, sağ tıkla biriktir"
 msgstr "ابحث عن رمز، انقر يمينًا للتجميع"
 
-msgid "KLIPY'de ara"
-msgstr "ابحث في KLIPY"
-
 msgid "Windows bildirimlerini okuma izni kapalı"
 msgstr "إذن قراءة إشعارات ويندوز معطّل"
 
@@ -3059,9 +3041,6 @@ msgstr "متى؟ مثلًا غدًا 9:00"
 msgid "GIF'lere şu an ulaşılamıyor"
 msgstr "تعذّر الوصول إلى صور GIF الآن"
 
-msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
-msgstr "عمليات البحث كثيرة الآن، حاول بعد قليل"
-
 msgid "Güneş arkadaş"
 msgstr "صديقتي الشمس"
 
@@ -3073,12 +3052,6 @@ msgstr "مؤشر Solis لأزرار الصوت"
 
 msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
 msgstr "لا يظهر مربع صوت Windows، ويظهر المستوى في الجزيرة"
-
-msgid "Bildirimler adada belirsin"
-msgstr "إظهار الإشعارات في الجزيرة"
-
-msgid "Gelen bildirim adada birkaç saniye görünür"
-msgstr "يظهر الإشعار الجديد في الجزيرة لبضع ثوانٍ"
 
 msgid "Sabitlenenler"
 msgstr "المثبّتة"
@@ -3151,9 +3124,6 @@ msgstr "بحيرة"
 
 msgid "Hava"
 msgstr "هواء"
-
-msgid "Bar stili"
-msgstr "نمط الشريط"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "يعلّق أضواء ملوّنة على الشريط"
@@ -3230,6 +3200,177 @@ msgstr "تبقى الزينة ثابتة، وكذلك عند توفير الطا
 msgid "Uygulamayı kapat"
 msgstr "إغلاق التطبيق"
 
+msgid "Bar"
+msgstr "الشريط"
+
+msgid "Kısayollar"
+msgstr "الاختصارات"
+
+msgid "Genel"
+msgstr "عام"
+
+msgid "Tuş ata"
+msgstr "تعيين المفاتيح"
+
+msgid "Tuşlara bas"
+msgstr "اضغط المفاتيح"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "انقر زرًا من الأزرار الجانبية، ثم اضغط المفاتيح التي تريدها معًا."
+
+msgid "Düzenlemeyi bitir"
+msgstr "إنهاء التعديل"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "كتم الميكروفون أو تشغيله"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "تشغيل الموسيقى أو إيقافها مؤقتًا"
+
+msgid "Sonraki parça"
+msgstr "المقطع التالي"
+
+msgid "Önceki parça"
+msgstr "المقطع السابق"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "اضغط معه أيضًا Ctrl أو Alt أو Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "كل البرامج تحتاج إلى هذه المفاتيح"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "هذه المفاتيح تكتب {}، اختر مفتاحًا آخر"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "يستخدم Windows أو برنامج آخر هذه المفاتيح"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "أثناء التجربة يبقى شريط مهام Windows ومفاتيحه كما هي. يمكنك تغيير كل ذلك لاحقًا من الإعدادات."
+
+msgid "Oku"
+msgstr "قراءة"
+
+msgid "Barın yanında"
+msgstr "بجانب الشريط"
+
+msgid "Sol üst köşede"
+msgstr "الزاوية العلوية اليسرى"
+
+msgid "Üst ortada"
+msgstr "أعلى الوسط"
+
+msgid "Sağ üst köşede"
+msgstr "الزاوية العلوية اليمنى"
+
+msgid "Sol alt köşede"
+msgstr "الزاوية السفلية اليسرى"
+
+msgid "Alt ortada"
+msgstr "أسفل الوسط"
+
+msgid "Sağ alt köşede"
+msgstr "الزاوية السفلية اليمنى"
+
+msgid "Bildirimlerin yeri"
+msgstr "مكان ظهور الإشعارات"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "تظهر لقطات الشاشة هنا أيضًا. أما مربع Windows نفسه فيحدد Windows مكانه."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "إظهار لقطات الشاشة الملتقطة"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "إظهار الإشعارات الواردة"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "لبضع ثوانٍ في المكان الذي تختاره أدناه"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "عدد الإشعارات على الأيقونات"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "يختفي عند النظر إلى التطبيق"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "‏Esc للإلغاء، وBackspace للمسح"
+
+msgid "Kendi kısayolların"
+msgstr "اختصاراتك الخاصة"
+
+msgid "°C, km/sa"
+msgstr "°م، كم/س"
+
+msgid "°F, mil/sa"
+msgstr "°ف، ميل/س"
+
+msgid "{} mil/sa {}"
+msgstr "{} ميل/س {}"
+
+msgid "mil/sa {}"
+msgstr "ميل/س {}"
+
+msgid "Hava durumu birimi"
+msgstr "وحدات الطقس"
+
+msgid "Bu ekranda gizle"
+msgstr "إخفاء على هذه الشاشة"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "المخفية على هذه الشاشة"
+
+msgid "Klavye dili"
+msgstr "لغة لوحة المفاتيح"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "الانتقال إلى إعدادات اللغة ولوحة المفاتيح"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "اللغة التي تكتب بها. انقر أو استخدم العجلة للتبديل إلى لوحة المفاتيح الأخرى."
+
+msgid "Windows'un rengi"
+msgstr "لون Windows"
+
+msgid "GIF ara"
+msgstr "ابحث عن GIF"
+
+msgid "İfade ara"
+msgstr "ابحث عن وجوه نصية"
+
+msgid "Sembol ara"
+msgstr "ابحث عن رموز"
+
+msgid "Kendi renk geçişin"
+msgstr "تدرّجك الخاص"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "انقر مكانًا فارغًا لإضافة نقطة، واسحبها لأسفل لحذفها."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "اصنع ألوان الشريط بنفسك بالنقاط"
+
+msgid "Renk noktası {}"
+msgstr "نقطة اللون {}"
+
+msgid "Renk tonu"
+msgstr "درجة اللون"
+
+msgid "Noktayı sil"
+msgstr "حذف النقطة"
+
+msgid "Ters çevir"
+msgstr "عكس"
+
+msgid "Rastgele"
+msgstr "عشوائي"
+
+msgid "Sadece logolar"
+msgstr "الأيقونات فقط"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "يعرض الشريط التطبيقات فقط؛ أدواتك محفوظة وتعود مع نمط آخر."
+
 msgid "Barda hiç gösterme"
 msgstr "عدم الإظهار في الشريط أبدًا"
 
@@ -3301,9 +3442,6 @@ msgstr "يعرض كل شاشة تطبيقاتها الخاصة"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "عند الإيقاف تظهر جميعها على كل الأشرطة"
-
-msgid "Bar"
-msgstr "الشريط"
 
 msgid "Ayarların yedeği"
 msgstr "نسخة احتياطية للإعدادات"

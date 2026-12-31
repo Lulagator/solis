@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ca\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} ha retornat {}"
+
+msgid "Yeni ay"
+msgstr "Lluna nova"
+
+msgid "Hilal"
+msgstr "Lluna creixent"
+
+msgid "İlk dördün"
+msgstr "Quart creixent"
+
+msgid "Şişkin ay"
+msgstr "Lluna gibosa"
+
+msgid "Dolunay"
+msgstr "Lluna plena"
+
+msgid "Son dördün"
+msgstr "Quart minvant"
+
+msgid "Günaydın"
+msgstr "Bon dia"
+
+msgid "İyi günler"
+msgstr "Bon dia"
+
+msgid "İyi akşamlar"
+msgstr "Bona tarda"
+
+msgid "İyi geceler"
+msgstr "Bona nit"
+
+msgid "Londra"
+msgstr "Londres"
+
+msgid "Seul"
+msgstr "Seül"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Bakú"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} h {} min"
+
+msgid "{} g {} sa"
+msgstr "{} d {} h"
+
+msgid "Klasör"
+msgstr "Carpeta"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Aquests auriculars fan servir un receptor USB. Encén-los amb el seu propi botó."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Només cal que encenguis aquest dispositiu, es connecta tot sol."
+
+msgid "ayrılıyor…"
+msgstr "desconnectant…"
+
+msgid "bağlanıyor…"
+msgstr "connectant…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Posa el dispositiu en mode d'emparellament. S'està cercant…"
+
+msgid "Eşleştiriliyor…"
+msgstr "S'està emparellant…"
+
+msgid "Bağlandı"
+msgstr "Connectat"
+
+msgid "Bağlantı kesildi"
+msgstr "Desconnectat"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "No s'ha pogut connectar. Assegura't que el dispositiu estigui encès i a prop."
+
+msgid "Eşleştirildi."
+msgstr "Emparellat."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "No s'ha pogut emparellar. Si el dispositiu demana un codi, fes servir la configuració de Windows des de la roda dentada de dalt a la dreta."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Captura de pantalla {}.png"
+
+msgid "Gün doğumu"
+msgstr "Sortida del sol"
+
+msgid "Gün batımı"
+msgstr "Posta de sol"
+
+msgid "Gün uzunluğu"
+msgstr "Durada del dia"
+
+msgid "En yüksek UV"
+msgstr "UV màxim"
+
+msgid "Bugün"
+msgstr "Avui"
+
+msgid "{}, {} gün"
+msgstr "{}, {} dia"
+
+msgid "Aydınlık"
+msgstr "Il·luminada"
+
+msgid "{} gün kaldı"
+msgstr "Queden {} dies"
+
+msgid "Hissedilen {}"
+msgstr "Sensació tèrmica {}"
+
+msgid "Nem %{}"
+msgstr "Humitat {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Pols fina (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Pols (PM10)"
+
+msgid "Ozon"
+msgstr "Ozó"
+
+msgid "Süre"
+msgstr "Durada"
+
+msgid "Bitti"
+msgstr "Fet"
+
+msgid "Tamam"
+msgstr "D'acord"
+
+msgid "Duraklat"
+msgstr "Pausa"
+
+msgid "Sürdür"
+msgstr "Reprèn"
+
+msgid "Bitir"
+msgstr "Acaba"
+
+msgid "Başlat"
+msgstr "Inicia"
+
+msgid "Mola"
+msgstr "Descans"
+
+msgid "Çalışma"
+msgstr "Feina"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Continua automàticament"
+
+msgid "Sıfırla"
+msgstr "Reinicia"
+
+msgid "Durdur"
+msgstr "Atura"
+
+msgid "Kurulu"
+msgstr "Programada"
+
+msgid "Kapalı"
+msgstr "Desactivada"
+
+msgid "{} sonra çalacak"
+msgstr "Sonarà d'aquí a {}"
+
+msgid "Saat"
+msgstr "Hora"
+
+msgid "Dakika"
+msgstr "Minut"
+
+msgid "Her gün çalsın"
+msgstr "Sona cada dia"
+
+msgid "Alarmı kapat"
+msgstr "Desactiva l'alarma"
+
+msgid "Alarmı kur"
+msgstr "Programa l'alarma"
+
+msgid "sonra mesai bitiyor"
+msgstr "fins al final de la jornada"
+
+msgid "Bugünkü mesai"
+msgstr "Jornada d'avui"
+
+msgid "Çıkış saati"
+msgstr "Hora de sortida"
+
+msgid "Bugün {}"
+msgstr "Avui {}"
+
+msgid "Haber ver"
+msgstr "Avisa'm"
+
+msgid "Ara verdim"
+msgstr "He fet una pausa"
+
+msgid "Adım"
+msgstr "Pas"
+
+msgid "Artır"
+msgstr "Augmenta"
+
+msgid "Azalt"
+msgstr "Disminueix"
+
+msgid "Bugün başla"
+msgstr "Comença avui"
+
+msgid "{} günlük seri"
+msgstr "Ratxa de {} dies"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Nou hàbit, prem Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Llegeix, fes esport… Marca'l cada dia per allargar la ratxa."
+
+msgid "/ {} bardak"
+msgstr "/ {} gots"
+
+msgid "Günlük hedef"
+msgstr "Objectiu diari"
+
+msgid "{} açık"
+msgstr "Actiu {}"
+
+msgid "İşlemci"
+msgstr "Processador"
+
+msgid "Bellek"
+msgstr "Memòria"
+
+msgid "Ekran kartı"
+msgstr "Targeta gràfica"
+
+msgid "Disk"
+msgstr "Disc"
+
+msgid "{} işlem"
+msgstr "{} processos"
+
+msgid "Yerel disk"
+msgstr "Disc local"
+
+msgid "{} toplam"
+msgstr "{} en total"
+
+msgid "{} boş"
+msgstr "{} lliures"
+
+msgid "Bağlantı yok"
+msgstr "Sense connexió"
+
+msgid "Bağlı"
+msgstr "Connectat"
+
+msgid "Bağlı değil"
+msgstr "No connectat"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Connectat, no informa de la bateria"
+
+msgid "%{} şarj"
+msgstr "{}% de bateria"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Aquest ordinador no té Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "No hi ha dispositius emparellats. Pots afegir-ne un des de la fletxa de la icona de Bluetooth al tauler ràpid."
+
+msgid "Gecikmeli"
+msgstr "Amb retard"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "El preu pot tenir retard"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "No s'ha pogut obtenir el preu. Es tornarà a provar d'aquí a poc."
+
+msgid "Yükleniyor…"
+msgstr "S'està carregant…"
+
+msgid "Okunuyor…"
+msgstr "S'està llegint…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Or"
+
+msgid "ALTIN"
+msgstr "OR"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Fes clic en una fila per copiar el resultat."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "No s'han pogut obtenir les notícies. Es tornarà a provar d'aquí a poc."
+
+msgid "Son indirilenler"
+msgstr "Baixades recents"
+
+msgid "Son dosyalar"
+msgstr "Fitxers recents"
+
+msgid "Henüz dosya yok"
+msgstr "Encara no hi ha fitxers"
+
+msgid "Aç"
+msgstr "Obre"
+
+msgid "Hepsi bitti"
+msgstr "Tot fet"
+
+msgid "{} iş kaldı"
+msgstr "Queden {} tasques"
+
+msgid "Yerel IP"
+msgstr "IP local"
+
+msgid "Ağ geçidi"
+msgstr "Passarel·la"
+
+msgid "Bağlantı hızı"
+msgstr "Velocitat d'enllaç"
+
+msgid "Gecikme"
+msgstr "Latència"
+
+msgid "Cevap yok"
+msgstr "Sense resposta"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "S'està esperant la previsió del temps…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Primer escriu la teva ciutat a la targeta \"Previsió de cinc dies\"."
+
+msgid "düşük"
+msgstr "baix"
+
+msgid "orta"
+msgstr "moderat"
+
+msgid "yüksek"
+msgstr "alt"
+
+msgid "çok yüksek"
+msgstr "molt alt"
+
+msgid "aşırı"
+msgstr "extrem"
+
+msgid "Aynı saat"
+msgstr "Mateixa hora"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} h{} {}"
+
+msgid "ileri"
+msgstr "endavant"
+
+msgid "geri"
+msgstr "enrere"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Configuració"
+
+msgid "settings windows"
+msgstr "configuració windows settings"
+
+msgid "Ekran"
+msgstr "Pantalla"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "resolució escala monitor freqüència actualització pantalla screen"
+
+msgid "Gece ışığı"
+msgstr "Llum nocturna"
+
+msgid "mavi ışık night light"
+msgstr "llum blava night light"
+
+msgid "Ses"
+msgstr "So"
+
+msgid "hoparlör mikrofon sound"
+msgstr "altaveu micròfon àudio so sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Mesclador de volum"
+
+msgid "uygulama sesi mixer"
+msgstr "volum aplicació mesclador mixer"
+
+msgid "Bildirimler"
+msgstr "Notificacions"
+
+msgid "rahatsız etme notifications"
+msgstr "no molestis notificacions notifications"
+
+msgid "Güç ve pil"
+msgstr "Energia i bateria"
+
+msgid "uyku ekran kapanma power"
+msgstr "suspensió apagar pantalla energia power"
+
+msgid "Depolama"
+msgstr "Emmagatzematge"
+
+msgid "disk alanı temizlik storage"
+msgstr "espai disc neteja storage"
+
+msgid "Çoklu görev"
+msgstr "Multitasca"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "acoblar finestres escriptori virtual multitasking"
+
+msgid "Pano"
+msgstr "Porta-retalls"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "copia historial porta-retalls clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Quant a"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "nom ordinador versió processador sistema about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth i dispositius"
+
+msgid "kulaklık eşleştir"
+msgstr "auriculars emparella bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Impressores i escàners"
+
+msgid "Fare"
+msgstr "Ratolí"
+
+msgid "imleç hızı mouse"
+msgstr "velocitat cursor punter mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Àrea tàctil"
+
+msgid "Klavye ve yazma"
+msgstr "Teclat i escriptura"
+
+msgid "typing keyboard"
+msgstr "teclat escriptura keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Xarxa i internet"
+
+msgid "network bağlantı"
+msgstr "xarxa connexió network"
+
+msgid "kablosuz wifi internet"
+msgstr "sense fil wifi internet wireless"
+
+msgid "kablolu ip dns"
+msgstr "cable ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "Punt d'accés mòbil"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot compartir internet"
+
+msgid "Kişiselleştirme"
+msgstr "Personalització"
+
+msgid "tema personalization"
+msgstr "tema personalització personalization"
+
+msgid "Arka plan"
+msgstr "Fons"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "fons de pantalla wallpaper"
+
+msgid "Renkler"
+msgstr "Colors"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "mode fosc clar accent colors"
+
+msgid "Kilit ekranı"
+msgstr "Pantalla de bloqueig"
+
+msgid "Yazı tipleri"
+msgstr "Tipus de lletra"
+
+msgid "Yüklü uygulamalar"
+msgstr "Aplicacions instal·lades"
+
+msgid "kaldır sil program ekle apps"
+msgstr "desinstal·la elimina afegeix programes apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Aplicacions per defecte"
+
+msgid "tarayıcı default apps"
+msgstr "navegador apps per defecte browser"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Aplicacions d'inici"
+
+msgid "açılışta startup"
+msgstr "en iniciar sessió startup"
+
+msgid "Hesap bilgileri"
+msgstr "La teva informació"
+
+msgid "account kullanıcı"
+msgstr "compte usuari account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Opcions d'inici de sessió"
+
+msgid "parola pin parmak izi"
+msgstr "contrasenya pin empremta dactilar"
+
+msgid "Tarih ve saat"
+msgstr "Data i hora"
+
+msgid "saat dilimi time"
+msgstr "fus horari rellotge hora time"
+
+msgid "Dil ve bölge"
+msgstr "Idioma i regió"
+
+msgid "language klavye düzeni"
+msgstr "idioma disposició teclat keyboard layout"
+
+msgid "Oyun modu"
+msgstr "Mode de joc"
+
+msgid "Erişilebilirlik"
+msgstr "Accessibilitat"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "lupa mida text accessibilitat accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Privadesa i seguretat"
+
+msgid "izinler privacy"
+msgstr "permisos privadesa privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Seguretat de Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "virus defender antivirus seguretat security"
+
+msgid "güncelleme güncelle"
+msgstr "actualitzacions actualitza updates"
+
+msgid "Kurtarma"
+msgstr "Recuperació"
+
+msgid "sıfırla format recovery"
+msgstr "restableix format recuperació recovery"
+
+msgid "Kopyala"
+msgstr "Copia"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Amagat, pot ser una contrasenya"
+
+msgid "{} satır"
+msgstr "{} línia/es"
+
+msgid "{} dosya"
+msgstr "{} fitxer/s"
+
+msgid "Dosya"
+msgstr "Fitxer"
+
+msgid "Yapıştırılamadı"
+msgstr "No s'ha pogut enganxar"
+
+msgid "Dolar"
+msgstr "Dòlar"
+
+msgid "Sterlin"
+msgstr "Lliura"
+
+msgid "Gram altın"
+msgstr "Gram d'or"
+
+msgid "Gün"
+msgstr "Dia"
+
+msgid "Hafta"
+msgstr "Setmana"
+
+msgid "Ay"
+msgstr "Mes"
+
+msgid "Yıl"
+msgstr "Any"
+
+msgid "fiyat bulunamadı"
+msgstr "no s'ha trobat el preu"
+
+msgid "Klasör dolu"
+msgstr "La carpeta és plena"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Hi caben com a màxim {} aplicacions"
+
+msgid "Ekle"
+msgstr "Afegeix"
+
+msgid "Klasörden bara taşı"
+msgstr "Mou de la carpeta a la barra"
+
+msgid "Klasörden sil"
+msgstr "Elimina de la carpeta"
+
+msgid "Aç ve adını değiştir"
+msgstr "Obre i canvia el nom"
+
+msgid "Uygulama ekle"
+msgstr "Afegeix aplicacions"
+
+msgid "Klasörü dağıt"
+msgstr "Desagrupa la carpeta"
+
+msgid "Hangi klasöre?"
+msgstr "A quina carpeta?"
+
+msgid "Yeni klasör"
+msgstr "Nova carpeta"
+
+msgid "Cevap çok büyük"
+msgstr "La resposta és massa gran"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} tasques pendents"
+
+msgid "Şehir seç"
+msgstr "Tria una ciutat"
+
+msgid "Ulaşılamadı"
+msgstr "No disponible"
+
+msgid "Aranıyor…"
+msgstr "S'està cercant…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "No s'ha trobat cap lloc amb aquest nom."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "No s'ha pogut connectar amb el servei meteorològic."
+
+msgid "Hava durumu alınamadı."
+msgstr "No s'ha pogut obtenir el temps."
+
+msgid "Dün"
+msgstr "Ahir"
+
+msgid "Yarın"
+msgstr "Demà"
+
+msgid "Renk kopyalanamadı"
+msgstr "No s'ha pogut copiar el color"
+
+msgid "Renk kopyalandı"
+msgstr "Color copiat"
+
+msgid "Yazı bulunamadı"
+msgstr "No s'ha trobat text"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Prova de seleccionar una àrea una mica més gran"
+
+msgid "Yazı kopyalandı"
+msgstr "Text copiat"
+
+msgid "Yazı kopyalanamadı"
+msgstr "No s'ha pogut copiar el text"
+
+msgid "Yazı okunamadı"
+msgstr "No s'ha pogut llegir el text"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "No hi ha cap idioma de reconeixement de text instal·lat a Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "L'àrea seleccionada és massa gran"
+
+msgid "Şarj oluyor"
+msgstr "S'està carregant"
+
+msgid "Pille çalışıyor"
+msgstr "Amb bateria"
+
+msgid "Pil"
+msgstr "Bateria"
+
+msgid "Masaüstünü göster"
+msgstr "Mostra l'escriptori"
+
+msgid "Hepsi"
+msgstr "Tot"
+
+msgid "En çok 3 simge"
+msgstr "Fins a 3 icones"
+
+msgid "En çok 5 simge"
+msgstr "Fins a 5 icones"
+
+msgid "En çok 8 simge"
+msgstr "Fins a 8 icones"
+
+msgid "En çok 12 simge"
+msgstr "Fins a 12 icones"
+
+msgid "Yalnızca kapak"
+msgstr "Només caràtula"
+
+msgid "Kısa"
+msgstr "Curt"
+
+msgid "Orta"
+msgstr "Mitjà"
+
+msgid "Uzun"
+msgstr "Llarg"
+
+msgid "Dar"
+msgstr "Estret"
+
+msgid "Geniş"
+msgstr "Ample"
+
+msgid "Çok geniş"
+msgstr "Molt ample"
+
+msgid "Bir saat"
+msgstr "Una hora"
+
+msgid "İki saat"
+msgstr "Dues hores"
+
+msgid "Üç saat"
+msgstr "Tres hores"
+
+msgid "Yalnızca sayı"
+msgstr "Només número"
+
+msgid "Yalnızca grafik"
+msgstr "Només gràfic"
+
+msgid "Yazısız"
+msgstr "Sense text"
+
+msgid "Yalnızca simge"
+msgstr "Només icona"
+
+msgid "Kendiliğinden"
+msgstr "Automàtic"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Arrossega la vora per canviar la mida"
+
+msgid "Kartını aç"
+msgstr "Obre la seva targeta"
+
+msgid "Paneli aç"
+msgstr "Obre el tauler"
+
+msgid "Windows tepsisini göster"
+msgstr "Mostra la safata de Windows"
+
+msgid "Baştan başlat"
+msgstr "Torna a començar"
+
+msgid "Bir bardak azalt"
+msgstr "Un got menys"
+
+msgid "Hisse listesini düzenle"
+msgstr "Edita la llista d'accions"
+
+msgid "Genişlik"
+msgstr "Amplada"
+
+msgid "Bardan kaldır"
+msgstr "Elimina de la barra"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Configuració de data i hora"
+
+msgid "Ses ayarlarına git"
+msgstr "Configuració de so"
+
+msgid "Ekran ayarlarına git"
+msgstr "Configuració de pantalla"
+
+msgid "Renk ayarlarına git"
+msgstr "Configuració de color"
+
+msgid "Ağ ayarlarına git"
+msgstr "Configuració de xarxa"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Configuració de Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Configuració d'energia"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Configuració de notificacions"
+
+msgid "Pano ayarlarına git"
+msgstr "Configuració del porta-retalls"
+
+msgid "Depolama ayarlarına git"
+msgstr "Configuració d'emmagatzematge"
+
+msgid "Ayarlara git"
+msgstr "Obre la configuració"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Obre l'Administrador de tasques"
+
+msgid "Profiller"
+msgstr "Perfils"
+
+msgid "Profil ekle veya sil"
+msgstr "Afegeix o elimina perfils"
+
+msgid "Pencere düzenleri"
+msgstr "Dissenys de finestres"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Desa o elimina dissenys"
+
+msgid "Barı düzenle"
+msgstr "Edita la barra"
+
+msgid "Görev Yöneticisi"
+msgstr "Administrador de tasques"
+
+msgid "Solis'i kapat"
+msgstr "Surt de Solis"
+
+msgid "Yeni pencere"
+msgstr "Nova finestra"
+
+msgid "Yönetici olarak aç"
+msgstr "Executa com a administrador"
+
+msgid "Dosya konumunu aç"
+msgstr "Obre la ubicació del fitxer"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Desancora"
+
+msgid "Bara sabitle"
+msgstr "Ancora a la barra"
+
+msgid "Klasöre koy"
+msgstr "Posa en una carpeta"
+
+msgid "Geri getir"
+msgstr "Restaura"
+
+msgid "Küçült"
+msgstr "Minimitza"
+
+msgid "Önceki boyuta getir"
+msgstr "Restaura avall"
+
+msgid "Ekranı kapla"
+msgstr "Maximitza"
+
+msgid "Pencereyi kapat"
+msgstr "Tanca la finestra"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Tanca totes les {} finestres"
+
+msgid "Kapanmaya zorla"
+msgstr "Força el tancament"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Es perdrà la feina no desada"
+
+msgid "Evet, zorla kapat"
+msgstr "Sí, força el tancament"
+
+msgid "Vazgeç"
+msgstr "Cancel·la"
+
+msgid "Arka planda çalışan yok"
+msgstr "No hi ha res en segon pla"
+
+msgid "Sistem sesleri"
+msgstr "Sons del sistema"
+
+msgid "Gündem"
+msgstr "Destacades"
+
+msgid "Dünya"
+msgstr "Món"
+
+msgid "Ekonomi"
+msgstr "Economia"
+
+msgid "Spor"
+msgstr "Esports"
+
+msgid "Bilim ve teknoloji"
+msgstr "Ciència i tecnologia"
+
+msgid "Sağlık"
+msgstr "Salut"
+
+msgid "Kültür ve sanat"
+msgstr "Cultura i art"
+
+msgid "Profil eklenemedi"
+msgstr "No s'ha pogut afegir el perfil"
+
+msgid "En çok {} profil olabilir"
+msgstr "Pots tenir fins a {} perfils"
+
+msgid "Açık"
+msgstr "Activat"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Desa la barra amb un nom nou, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "La barra tal com és ara es converteix en el teu primer perfil. Després afegeix-ne un segon i canvia la barra; cada perfil recorda la seva configuració."
+
+msgid "Ağ"
+msgstr "Xarxa"
+
+msgid "Ses çıkışı"
+msgstr "Sortida d'àudio"
+
+msgid "Güç modu"
+msgstr "Mode d'energia"
+
+msgid "Koyu mod"
+msgstr "Mode fosc"
+
+msgid "Uyanık tut"
+msgstr "Mantén despert"
+
+msgid "Mikrofon"
+msgstr "Micròfon"
+
+msgid "Ekran alıntısı"
+msgstr "Retall de pantalla"
+
+msgid "Yansıt"
+msgstr "Projecta"
+
+msgid "Odaklan"
+msgstr "Concentració"
+
+msgid "Simgeler"
+msgstr "Icones"
+
+msgid "Ekranı kapat"
+msgstr "Apaga la pantalla"
+
+msgid "Masaüstü"
+msgstr "Escriptori"
+
+msgid "Kilitle"
+msgstr "Bloqueja"
+
+msgid "Dosyalar"
+msgstr "Fitxers"
+
+msgid "Kopyalandı."
+msgstr "Copiat."
+
+msgid "Kopyalandı"
+msgstr "Copiat"
+
+msgid "Yeni cihaz ekle"
+msgstr "Afegeix un nou dispositiu"
+
+msgid "Ağları yeniden ara"
+msgstr "Torna a cercar xarxes"
+
+msgid "Wi-Fi kapalı"
+msgstr "El Wi-Fi està desactivat"
+
+msgid "Alıcı yok"
+msgstr "Sense adaptador"
+
+msgid "Cihaz yok"
+msgstr "Sense dispositiu"
+
+msgid "Verimli"
+msgstr "Eficient"
+
+msgid "Dengeli"
+msgstr "Equilibrat"
+
+msgid "Performans"
+msgstr "Rendiment"
+
+msgid "Bilinmiyor"
+msgstr "Desconegut"
+
+msgid "Uyumayacak"
+msgstr "No entrarà en suspensió"
+
+msgid "Takılı değil"
+msgstr "No endollat"
+
+msgid "{} dakika"
+msgstr "{} minut/s"
+
+msgid "Görünüyor"
+msgstr "Visible"
+
+msgid "Gizli"
+msgstr "Amagat"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Connectat, fes clic per desconnectar"
+
+msgid "Parolalı"
+msgstr "Protegida"
+
+msgid "Parolasız"
+msgstr "Oberta"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Per cable, amb internet"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Per cable, sense internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "El Wi-Fi està desactivat."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Sense connexió de xarxa."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Fes clic en una adreça per copiar-la."
+
+msgid "{}, şarj %{}"
+msgstr "{}, bateria {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "No s'ha trobat cap adaptador Bluetooth en aquest ordinador."
+
+msgid "Bluetooth kapalı."
+msgstr "El Bluetooth està desactivat."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "No hi ha dispositius emparellats."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Fes clic per emparellar"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "No hi ha cap sortida d'àudio connectada."
+
+msgid "Güç planı"
+msgstr "Pla d'energia"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "No hi ha cap segona pantalla connectada."
+
+msgid "Yeni cihaz"
+msgstr "Nou dispositiu"
+
+msgid "Güç"
+msgstr "Energia"
+
+msgid "Az önce"
+msgstr "Ara mateix"
+
+msgid "{} dk önce"
+msgstr "Fa {} min"
+
+msgid "{} sa önce"
+msgstr "Fa {} h"
+
+msgid "{} gün önce"
+msgstr "Fa {} dies"
+
+msgid "Düzen kaydedilemedi"
+msgstr "No s'ha pogut desar el disseny"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Pots tenir fins a {} dissenys"
+
+msgid "Açılıyor"
+msgstr "S'està obrint"
+
+msgid "Yerleşti"
+msgstr "Col·locada"
+
+msgid "{} pencere"
+msgstr "{} finestra/es"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Posa un nom al disseny, prem Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Només pantalla de l'ordinador"
+
+msgid "Yinele"
+msgstr "Duplica"
+
+msgid "Genişlet"
+msgstr "Estén"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Només segona pantalla"
+
+msgid "En iyi güç verimliliği"
+msgstr "Millor eficiència energètica"
+
+msgid "En iyi performans"
+msgstr "Millor rendiment"
+
+msgid "Sesi kapat veya aç"
+msgstr "Silencia o activa el so"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "silenci so volum mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Commuta el mode fosc"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "mode fosc clar tema dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Commuta la llum nocturna"
+
+msgid "gece ışığı mavi göz"
+msgstr "llum nocturna blava ulls blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Mantén l'ordinador despert"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "despert suspensió cafeïna sleep"
+
+msgid "ekran kapat monitör"
+msgstr "apaga pantalla monitor display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Bloqueja l'ordinador"
+
+msgid "kilitle kilit lock"
+msgstr "bloqueja bloqueig lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "minimitza totes les finestres escriptori"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Inicia o posa en pausa el Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro concentració feina temporitzador timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Resultat de {}. Enter ho copia."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Temporitzador: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter ho inicia"
+
+msgid "Parlaklık"
+msgstr "Brillantor"
+
+msgid "Enter uygular"
+msgstr "Enter ho aplica"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter ho copia."
+
+msgid "Kurlar alınıyor…"
+msgstr "S'estan obtenint els tipus de canvi…"
+
+msgid "Birazdan burada görünür"
+msgstr "Apareixerà aquí d'aquí a poc"
+
+msgid "Komut"
+msgstr "Ordre"
+
+msgid "Uygulama"
+msgstr "Aplicació"
+
+msgid "Windows ayarı"
+msgstr "Configuració de Windows"
+
+msgid "Web'de ara: {}"
+msgstr "Cerca al web: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "S'obre al navegador per defecte"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Afegeix a les tasques: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "A la llista de l'illa dinàmica"
+
+msgid "Bugün boş"
+msgstr "Res per avui"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Deixa anar fitxers a la barra i t'esperaran aquí. Després arrossega'ls on vulguis."
+
+msgid "Boşalt"
+msgstr "Buida"
+
+msgid "Yapıştırıldı"
+msgstr "Enganxat"
+
+msgid "Eklenemedi"
+msgstr "No s'ha pogut afegir"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "No hi ha text utilitzable al porta-retalls"
+
+msgid "Eklenmedi"
+msgstr "No s'ha afegit"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Pot ser una contrasenya. Si no ho és, enganxa-la al quadre de la targeta."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "El text del porta-retalls és massa llarg"
+
+msgid "Metin kopyalanamadı"
+msgstr "No s'ha pogut copiar el text"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Nou fragment, prem Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Afegeix el que escrius sovint: adreça, signatura, resposta ràpida. Un clic ho enganxa on escriguis."
+
+msgid "Panodakini ekle"
+msgstr "Afegeix des del porta-retalls"
+
+msgid "Alt"
+msgstr "A baix"
+
+msgid "Üst"
+msgstr "A dalt"
+
+msgid "Sol"
+msgstr "Esquerra"
+
+msgid "Sağ"
+msgstr "Dreta"
+
+msgid "Barın yeri"
+msgstr "Posició de la barra"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Amaga la barra de tasques de Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Torna quan Solis es tanca"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Amaga quan una finestra està maximitzada"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Mou el ratolí a la vora de la pantalla per recuperar-la"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "La tecla Win obre Aplicacions"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Quan està desactivat, obre el menú Inici de Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis mostra Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Amb botons de cerca i tancament"
+
+msgid "Her widget kendi renginde"
+msgstr "Cada widget amb el seu propi color"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Quan està desactivat, tots fan servir el color d'accent"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Mantén els indicadors sempre actius"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Quan està desactivat, s'actualitzen quan el ratolí és sobre la barra"
+
+msgid "Masaüstü düğmesi"
+msgstr "Botó d'escriptori"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "La franja prima al final de la barra"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "So per a alarmes i temporitzadors"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Un so breu quan s'acaba el temps"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Inicia amb l'ordinador"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "La barra estarà llesta en iniciar sessió"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Barra en totes les pantalles"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "A cadascuna quan n'hi ha diverses de connectades"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis obre Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Les còpies queden a la memòria, les ancorades es conserven"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Arrossega-les des d'allà a qualsevol lloc"
+
+msgid "Otomatik"
+msgstr "Automàtic"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "No existeix aquesta finestra o aplicació"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "No està oberta, deixa anar per obrir-la"
+
+msgid "Duvar kağıdı"
+msgstr "Fons de pantalla"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Fons de pantalla, clar"
+
+msgid "Windows'a uyan"
+msgstr "Segueix Windows"
+
+msgid "Cam"
+msgstr "Vidre"
+
+msgid "Cam, açık"
+msgstr "Vidre, clar"
+
+msgid "Grafit"
+msgstr "Grafit"
+
+msgid "Tam siyah"
+msgstr "Negre pur"
+
+msgid "Gece mavisi"
+msgstr "Blau mitjanit"
+
+msgid "Orman"
+msgstr "Bosc"
+
+msgid "Mürdüm"
+msgstr "Pruna"
+
+msgid "Kahve"
+msgstr "Cafè"
+
+msgid "Vişne"
+msgstr "Cirera"
+
+msgid "Kâğıt"
+msgstr "Paper"
+
+msgid "Bulut"
+msgstr "Núvol"
+
+msgid "Nane"
+msgstr "Menta"
+
+msgid "Lavanta"
+msgstr "Lavanda"
+
+msgid "Şeftali"
+msgstr "Préssec"
+
+msgid "Gül"
+msgstr "Rosa"
+
+msgid "Temanınki"
+msgstr "Del tema"
+
+msgid "Mavi"
+msgstr "Blau"
+
+msgid "Turkuaz"
+msgstr "Turquesa"
+
+msgid "Yeşil"
+msgstr "Verd"
+
+msgid "Sarı"
+msgstr "Groc"
+
+msgid "Turuncu"
+msgstr "Taronja"
+
+msgid "Kırmızı"
+msgstr "Vermell"
+
+msgid "Pembe"
+msgstr "Rosa"
+
+msgid "Mor"
+msgstr "Violeta"
+
+msgid "Renksiz"
+msgstr "Sense color"
+
+msgid "Yumuşak"
+msgstr "Suau"
+
+msgid "Yuvarlak"
+msgstr "Rodó"
+
+msgid "Köşeli"
+msgstr "Angular"
+
+msgid "Adacıklar"
+msgstr "Illes"
+
+msgid "Tek şerit"
+msgstr "Franja única"
+
+msgid "Zeminsiz"
+msgstr "Sense fons"
+
+msgid "Klasik"
+msgstr "Clàssic"
+
+msgid "Zar at"
+msgstr "Tira els daus"
+
+msgid "Yazı tura"
+msgstr "Cara o creu"
+
+msgid "Karar ver"
+msgstr "Decideix"
+
+msgid "gün"
+msgstr "dia"
+
+msgid "yılbaşına"
+msgstr "per a Cap d'Any"
+
+msgid "{} gün"
+msgstr "{} dies"
+
+msgid "Mola zamanı"
+msgstr "Hora de descansar"
+
+msgid "Pomodoro bitti"
+msgstr "El Pomodoro ha acabat"
+
+msgid "Çalışma zamanı"
+msgstr "Hora de treballar"
+
+msgid "Mola bitti"
+msgstr "El descans ha acabat"
+
+msgid "çalış"
+msgstr "treball"
+
+msgid "mola"
+msgstr "descans"
+
+msgid "DİSK"
+msgstr "DISC"
+
+msgid "işlem"
+msgstr "processos"
+
+msgid "boş"
+msgstr "lliures"
+
+msgid "{} disk"
+msgstr "{} disc/s"
+
+msgid "Dosya yok"
+msgstr "Sense fitxers"
+
+msgid "Habere ulaşılamadı"
+msgstr "Notícies no disponibles"
+
+msgid "Yazı yok"
+msgstr "Sense text"
+
+msgid "Gizli yazı"
+msgstr "Text amagat"
+
+msgid "Biraz ara ver"
+msgstr "Fes una petita pausa"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Portes {} minuts treballant seguits"
+
+msgid "Kapat"
+msgstr "Descarta"
+
+msgid "Yok"
+msgstr "Cap"
+
+msgid "Sessiz"
+msgstr "Silenciat"
+
+msgid "İş yok"
+msgstr "Sense tasques"
+
+msgid "bugün"
+msgstr "avui"
+
+msgid "yarın"
+msgstr "demà"
+
+msgid "gecikti"
+msgstr "endarrerida"
+
+msgid "Tarihli iş yok"
+msgstr "Sense tasques amb data"
+
+msgid "{}, {} sonra"
+msgstr "{}, d'aquí a {}"
+
+msgid "yağış"
+msgstr "pluja"
+
+msgid "HKİ {}"
+msgstr "ICA {}"
+
+msgid "Ölçüm yok"
+msgstr "Sense lectura"
+
+msgid "doğuş"
+msgstr "sortida"
+
+msgid "batış"
+msgstr "posta"
+
+msgid "Süre doldu"
+msgstr "S'ha acabat el temps"
+
+msgid "Not ekle"
+msgstr "Afegeix una nota"
+
+msgid "kapalı"
+msgstr "desactivat"
+
+msgid "{} çıkış"
+msgstr "{} fi"
+
+msgid "Mesai bitti"
+msgstr "Fi de la jornada"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Afegeix un hàbit"
+
+msgid "Yazı"
+msgstr "Cara"
+
+msgid "Tura"
+msgstr "Creu"
+
+msgid "Evet"
+msgstr "Sí"
+
+msgid "Hayır"
+msgstr "No"
+
+msgid "Bir bardak ekle"
+msgstr "Afegeix un got"
+
+msgid "Bakılıyor…"
+msgstr "S'està comprovant…"
+
+msgid "İndiriliyor…"
+msgstr "S'està baixant…"
+
+msgid "{} hazır"
+msgstr "{} llesta"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Ja tens la darrera versió"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "No s'ha pogut llegir la versió publicada"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Encara no s'ha publicat cap versió"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub ha retornat {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "El fitxer baixat està malmès i no s'ha instal·lat"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "No s'ha pogut col·locar la nova versió al seu lloc"
+
+msgid "İyi"
+msgstr "Bo"
+
+msgid "Makul"
+msgstr "Acceptable"
+
+msgid "Kötü"
+msgstr "Dolent"
+
+msgid "Çok kötü"
+msgstr "Molt dolent"
+
+msgid "Tehlikeli"
+msgstr "Perillós"
+
+msgid "Güneşli"
+msgstr "Assolellat"
+
+msgid "Parçalı bulutlu"
+msgstr "Parcialment ennuvolat"
+
+msgid "Az bulutlu"
+msgstr "Majoritàriament serè"
+
+msgid "Bulutlu"
+msgstr "Ennuvolat"
+
+msgid "Sisli"
+msgstr "Boirós"
+
+msgid "Çisenti"
+msgstr "Plugim"
+
+msgid "Yağmurlu"
+msgstr "Plujós"
+
+msgid "Karlı"
+msgstr "Nevat"
+
+msgid "Sağanak yağışlı"
+msgstr "Ruixats"
+
+msgid "Fırtınalı"
+msgstr "Tempestuós"
+
+msgid "Temel"
+msgstr "Bàsics"
+
+msgid "Saatler"
+msgstr "Rellotges"
+
+msgid "Hava durumu"
+msgstr "Temps"
+
+msgid "Üretkenlik"
+msgstr "Productivitat"
+
+msgid "Sistem"
+msgstr "Sistema"
+
+msgid "Finans"
+msgstr "Finances"
+
+msgid "Haber"
+msgstr "Notícies"
+
+msgid "Uygulama ve dosya"
+msgstr "Aplicacions i fitxers"
+
+msgid "Ses ve ekran"
+msgstr "So i pantalla"
+
+msgid "Araçlar"
+msgstr "Eines"
+
+msgid "Açık pencereler"
+msgstr "Finestres obertes"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Icones de les finestres obertes."
+
+msgid "Uygulamalar"
+msgstr "Aplicacions"
+
+msgid "Dinamik ada"
+msgstr "Illa dinàmica"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Rellotge, música i temporitzador. Fes clic per obrir el tauler."
+
+msgid "Uygulama aramasını açar."
+msgstr "Obre la cerca d'aplicacions."
+
+msgid "Arama kutusu"
+msgstr "Quadre de cerca"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Cerca aplicacions, fitxers i configuració."
+
+msgid "Hızlı panel"
+msgstr "Tauler ràpid"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Xarxa, Bluetooth, so i brillantor. Fes rodar la roda per canviar el volum."
+
+msgid "Tepsi"
+msgstr "Safata"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Aplicacions que s'executen en segon pla."
+
+msgid "Düzenle"
+msgstr "Edita"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Obre l'editor de la barra."
+
+msgid "Ayraç"
+msgstr "Separador"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Una línia fina entre dos widgets."
+
+msgid "Ayraç 2"
+msgstr "Separador 2"
+
+msgid "Ayraç 3"
+msgstr "Separador 3"
+
+msgid "Boşluk"
+msgstr "Espai"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Espai buit entre dos widgets."
+
+msgid "Boşluk 2"
+msgstr "Espai 2"
+
+msgid "Saat ve tarih"
+msgstr "Rellotge i data"
+
+msgid "Saat ve tarih."
+msgstr "Hora i data."
+
+msgid "Saniyeli saat"
+msgstr "Rellotge amb segons"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "L'hora amb els segons."
+
+msgid "Akrepli saat"
+msgstr "Rellotge analògic"
+
+msgid "Küçük akrepli saat."
+msgstr "Un petit rellotge amb busques."
+
+msgid "Yaprak saat"
+msgstr "Rellotge de solapes"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "El rellotge de solapes de les antigues estacions de tren."
+
+msgid "Yazıyla saat"
+msgstr "Rellotge en lletres"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Escriu l'hora en paraules."
+
+msgid "İkili saat"
+msgstr "Rellotge binari"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Hores i minuts com a llums en lloc de dígits."
+
+msgid "Dünya saati"
+msgstr "Rellotge mundial"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "L'hora en una altra ciutat. Fes rodar la roda per canviar-la, clica per veure-les totes."
+
+msgid "Dünya ortak saati."
+msgstr "Hora universal coordinada."
+
+msgid "Takvim yaprağı"
+msgstr "Full de calendari"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Dia de la setmana i número d'avui."
+
+msgid "Hafta numarası"
+msgstr "Número de setmana"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "La setmana de l'any."
+
+msgid "Günün ilerleyişi"
+msgstr "Progrés del dia"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Quant del dia ha passat."
+
+msgid "Yılın ilerleyişi"
+msgstr "Progrés de l'any"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Quant de l'any ha passat."
+
+msgid "Yılbaşına kalan"
+msgstr "Compte enrere d'any nou"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Dies que falten per a l'any nou."
+
+msgid "Ay evresi"
+msgstr "Fase lunar"
+
+msgid "Ayın bu geceki hali."
+msgstr "La lluna d'aquesta nit."
+
+msgid "Kronometre"
+msgstr "Cronòmetre"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Clica per obrir, clic central per iniciar o aturar."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Clica per triar l'hora, clic central per activar-la o desactivar-la."
+
+msgid "Mesai bitimi"
+msgstr "Fi de la jornada"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Temps que falta per acabar la jornada. Clica per fixar l'hora."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Temperatura actual i previsió horària."
+
+msgid "Yarının havası"
+msgstr "El temps de demà"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Màxima i mínima de demà."
+
+msgid "Saatlik hava"
+msgstr "Temps per hores"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "El temps de les pròximes quatre hores."
+
+msgid "Yağış ihtimali"
+msgstr "Probabilitat de pluja"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "La probabilitat de pluja més alta en les pròximes hores."
+
+msgid "Rüzgar"
+msgstr "Vent"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Velocitat i direcció del vent."
+
+msgid "Nem"
+msgstr "Humitat"
+
+msgid "Havadaki nem oranı."
+msgstr "Humitat de l'aire."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Índex UV més alt d'avui."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Sortida i posta de sol"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "La pròxima sortida o posta de sol."
+
+msgid "Hava kalitesi"
+msgstr "Qualitat de l'aire"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Índex europeu de qualitat de l'aire. Com més baix, millor."
+
+msgid "Ajanda"
+msgstr "Agenda"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Calendari i tasques junts: la següent tasca i l'horari d'avui."
+
+msgid "Sıradaki iş"
+msgstr "Següent tasca"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "El primer element de la teva llista de tasques."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Progrés de les tasques"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Quantes tasques s'han completat."
+
+msgid "Bugünün işleri"
+msgstr "Tasques d'avui"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "El nombre de tasques per avui."
+
+msgid "Yaklaşan gün"
+msgstr "Data pròxima"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "La tasca amb data més pròxima i els dies que falten."
+
+msgid "Zamanlayıcı"
+msgstr "Temporitzador"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Clica per ajustar el temps, clic central per iniciar o posar en pausa."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Temporitzador de feina i descans. Clica per configurar-lo, clic central per iniciar."
+
+msgid "Alışkanlıklar"
+msgstr "Hàbits"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Els hàbits que has completat avui."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Quant de temps has treballat sense descansar. T'avisa quan s'acaba el temps. Clica per ajustar-lo."
+
+msgid "Ekran süresi"
+msgstr "Temps de pantalla"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Temps passat a l'ordinador avui."
+
+msgid "Son kopyalanan"
+msgstr "Últim copiat"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "El text del porta-retalls. Només es guarda a la memòria, clica per veure l'historial."
+
+msgid "Not"
+msgstr "Nota"
+
+msgid "Su"
+msgstr "Aigua"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Gots que has begut. Clic central per afegir-ne un, clica per fixar l'objectiu."
+
+msgid "Sayaç"
+msgstr "Comptador"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Compta amb la roda o el clic central, clica per configurar-lo."
+
+msgid "Selamlama"
+msgstr "Salutació"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Una salutació curta segons l'hora del dia."
+
+msgid "Bellek kullanımı."
+msgstr "Ús de memòria."
+
+msgid "İşlemci kullanımı."
+msgstr "Ús del processador."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Ús de la targeta gràfica."
+
+msgid "İşlemci grafiği"
+msgstr "Gràfic del processador"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Ús recent del processador."
+
+msgid "Sistem çubukları"
+msgstr "Barres del sistema"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Processador, memòria, targeta gràfica i disc junts."
+
+msgid "En çok bellek"
+msgstr "Més memòria"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "L'aplicació que fa servir més memòria."
+
+msgid "İşlem sayısı"
+msgstr "Nombre de processos"
+
+msgid "Çalışan işlem sayısı."
+msgstr "El nombre de processos en execució."
+
+msgid "Windows diskinde boş yer."
+msgstr "Espai lliure al disc de Windows."
+
+msgid "Diskler"
+msgstr "Discos"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Espai lliure total a tots els discos."
+
+msgid "Ağ hızı"
+msgstr "Velocitat de xarxa"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Velocitat actual de baixada i pujada."
+
+msgid "Bağlantı"
+msgstr "Connexió"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "El nom de la teva xarxa."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Temps d'anada i tornada a internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "L'adreça de xarxa d'aquest ordinador. Clica per veure'n els detalls."
+
+msgid "Kulaklık şarjı"
+msgstr "Bateria dels auriculars"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Bateria dels teus auriculars sense fil o Bluetooth."
+
+msgid "Pil yüzdesi."
+msgstr "Percentatge de bateria."
+
+msgid "Açık kalma süresi"
+msgstr "Temps en funcionament"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Quant de temps fa que l'ordinador està encès."
+
+msgid "Piyasalar"
+msgstr "Mercats"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Divises, or, criptomonedes i borsa junts."
+
+msgid "Dolar kaç lira."
+msgstr "El dòlar en lires."
+
+msgid "Euro kaç lira."
+msgstr "L'euro en lires."
+
+msgid "Sterlin kaç lira."
+msgstr "La lliura en lires."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Un gram d'or, calculat a partir del preu de l'unça."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin en dòlars."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum en dòlars."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "L'índex Borsa Istanbul."
+
+msgid "Hisse"
+msgstr "Acció"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Una sola acció. Fes rodar la roda per canviar-la."
+
+msgid "Döviz çevirici"
+msgstr "Conversor de divises"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Introdueix un import i mira'l en altres monedes."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Últimes notícies. Fes rodar la roda per navegar, clica per veure la llista."
+
+msgid "Dünya haberleri"
+msgstr "Notícies del món"
+
+msgid "Dünyadan son haberler."
+msgstr "Les últimes notícies d'arreu del món."
+
+msgid "Ekonomi haberleri"
+msgstr "Notícies d'economia"
+
+msgid "Ekonomiden son haberler."
+msgstr "Les últimes notícies econòmiques."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Les últimes notícies de ciència i tecnologia."
+
+msgid "Spor haberleri"
+msgstr "Notícies d'esports"
+
+msgid "Spordan son haberler."
+msgstr "Les últimes notícies esportives."
+
+msgid "Sağlık haberleri"
+msgstr "Notícies de salut"
+
+msgid "Sağlıktan son haberler."
+msgstr "Les últimes notícies de salut."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Les últimes notícies de cultura i art."
+
+msgid "Sık açtıkların"
+msgstr "Les teves preferides"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Les aplicacions que obres més sovint."
+
+msgid "Son dosya"
+msgstr "Últim fitxer"
+
+msgid "En son açtığın dosya."
+msgstr "El fitxer que has obert per última vegada."
+
+msgid "Son indirilen"
+msgstr "Última baixada"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "L'últim fitxer baixat. Clica per veure la llista."
+
+msgid "Pencere sayısı"
+msgstr "Nombre de finestres"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "El nombre de finestres obertes. Clica per al selector de finestres."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Obre l'Explorador de fitxers."
+
+msgid "İndirilenler"
+msgstr "Baixades"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Obre la carpeta de Baixades."
+
+msgid "Belgeler"
+msgstr "Documents"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Obre la carpeta de Documents."
+
+msgid "Resimler"
+msgstr "Imatges"
+
+msgid "Resimler klasörünü açar."
+msgstr "Obre la carpeta d'Imatges."
+
+msgid "Ekran görüntüleri"
+msgstr "Captures de pantalla"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Obre la carpeta de Captures de pantalla."
+
+msgid "Çöp kutusu"
+msgstr "Paperera de reciclatge"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "El nombre de fitxers que hi ha. Un clic l'obre i mai la buida."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Minimitza totes les finestres, torna a clicar per recuperar-les."
+
+msgid "Görev görünümü"
+msgstr "Visualització de tasques"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Obre la visualització de tasques de Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Obre el Gestor de tasques."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Fes rodar la roda per al volum, clica per silenciar."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Clica per silenciar o activar el micròfon."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Fes rodar la roda per a la brillantor de la pantalla."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Canvia Windows entre el mode fosc i el clar."
+
+msgid "Çalan parça"
+msgstr "S'està reproduint"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Portada i títol de la pista actual. Clica per posar en pausa."
+
+msgid "Müzik düğmeleri"
+msgstr "Botons de música"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Anterior, pausa, següent."
+
+msgid "Windows ayarlarını açar."
+msgstr "Obre la configuració de Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Bloca l'ordinador."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Captura l'àrea que seleccionis."
+
+msgid "Hesap makinesi"
+msgstr "Calculadora"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Calculadora ràpida que s'obre a la barra."
+
+msgid "Pano geçmişi"
+msgstr "Historial del porta-retalls"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Obre la llista del que has copiat."
+
+msgid "Şifre üret"
+msgstr "Genera una contrasenya"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Posa una contrasenya aleatòria de 16 caràcters al porta-retalls."
+
+msgid "Zar"
+msgstr "Dau"
+
+msgid "Tıklayınca zar atar."
+msgstr "Clica per tirar el dau."
+
+msgid "Tıklayınca para atar."
+msgstr "Clica per llançar una moneda."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Clica si no et decideixes: sí o no?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Feina, jocs, escola: una barra per a cada cosa. Fes rodar la roda per canviar, clica per veure la llista."
+
+msgid "Dosya rafı"
+msgstr "Prestatge de fitxers"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Deixa anar fitxers a la barra i s'esperaran aquí. Després arrossega'ls on vulguis."
+
+msgid "Hazır metinler"
+msgstr "Fragments"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Text que escrius sovint. Un clic l'enganxa allà on escriguis."
+
+msgid "Renk seçici"
+msgstr "Selector de color"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Copia el codi de qualsevol color de la pantalla."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Copia text de la pantalla"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Llegeix el text de l'àrea que seleccionis i el copia. La imatge no surt mai del teu ordinador."
+
+msgid "Dünya saatleri"
+msgstr "Rellotges del món"
+
+msgid "Takvim"
+msgstr "Calendari"
+
+msgid "Güneş"
+msgstr "Sol"
+
+msgid "Beş günlük hava"
+msgstr "Previsió de cinc dies"
+
+msgid "Yapılacaklar"
+msgstr "Tasques"
+
+msgid "Bellek kullananlar"
+msgstr "Ús de memòria"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Auriculars i dispositius"
+
+msgid "Grafik"
+msgstr "Gràfic"
+
+msgid "Haberler"
+msgstr "Notícies"
+
+msgid "Müzik"
+msgstr "Música"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "No s'han pogut llegir les xarxes. Potser has de permetre l'accés a la ubicació a Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "No s'han pogut cercar xarxes."
+
+msgid "Parola yanlış."
+msgstr "Contrasenya incorrecta."
+
+msgid "Bağlanılamadı."
+msgstr "No s'ha pogut connectar."
+
+msgid "Ağlar aranıyor…"
+msgstr "S'estan cercant xarxes…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "S'està connectant a {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Arrossega els ginys aquí."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Un tauler buit. Fes clic dret per editar-lo."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Escriu una ciutat, prem Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "El temps ve d'open-meteo.com. Només s'envia la ciutat que escrius."
+
+msgid "Yeniden dene"
+msgstr "Torna-ho a provar"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Nova tasca, prem Enter"
+
+msgid "{} için görev"
+msgstr "Tasca per a {}"
+
+msgid "Liste boş."
+msgstr "La llista és buida."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Escriu el que tens al cap, es desa sol."
+
+msgid "Bir bardak daha"
+msgstr "Un got més"
+
+msgid "Tutar"
+msgstr "Import"
+
+msgid "Çalan bir şey yok"
+msgstr "No s'està reproduint res"
+
+msgid "Burası boş"
+msgstr "Aquí no hi ha res"
+
+msgid "Sonuç yok"
+msgstr "Sense resultats"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "El text, les imatges i els fitxers que copies s'esperen aquí. Només es guarden a la memòria; els que fixes es mantenen fins i tot després de reiniciar."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Cerca al que has copiat"
+
+msgid "Tut ve sürükle"
+msgstr "Mantén premut i arrossega"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Clica per copiar el color. Esc cancel·la."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Arrossega sobre el text per seleccionar-lo. Esc cancel·la."
+
+msgid "Klasör adı"
+msgstr "Nom de la carpeta"
+
+msgid "Paneli düzenle"
+msgstr "Edita el tauler"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Arrossega les targetes, tria'n de noves a sota."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "El tauler és buit. Fes servir el llapis per afegir targetes."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Tria què vols mostrar"
+
+msgid "Pil %{}"
+msgstr "Bateria {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Bateria {}%, carregant-se"
+
+msgid "Ağ parolası"
+msgstr "Contrasenya de xarxa"
+
+msgid "Bağlan"
+msgstr "Connecta"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Ara mateix no hi ha cap aplicació reproduint so."
+
+msgid "Uygulama sesleri"
+msgstr "Volum de les aplicacions"
+
+msgid "En çok kullandıkların"
+msgstr "Les que més fas servir"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Clica el que vulguis posar a “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Treu de la carpeta"
+
+msgid "Klasöre ekle"
+msgstr "Afegeix a la carpeta"
+
+msgid "Uygula"
+msgstr "Aplica"
+
+msgid "Klasörünü göster"
+msgstr "Mostra a la carpeta"
+
+msgid "Uygulama ara"
+msgstr "Cerca aplicacions"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Cerca aplicacions, fitxers, configuració o calcula"
+
+msgid "Widget'lar"
+msgstr "Ginys"
+
+msgid "Görünüm"
+msgstr "Aspecte"
+
+msgid "Widget ara"
+msgstr "Cerca ginys"
+
+msgid "Bu adda bir widget yok"
+msgstr "No hi ha cap giny amb aquest nom"
+
+msgid "Vurgu rengi"
+msgstr "Color d'accent"
+
+msgid "Köşeler"
+msgstr "Cantonades"
+
+msgid "Bar düzeni"
+msgstr "Estil de la barra"
+
+msgid "Doluluk"
+msgstr "Opacitat"
+
+msgid "Kalınlık"
+msgstr "Gruix"
+
+msgid "{} piksel"
+msgstr "{} píxels"
+
+msgid "Dil"
+msgstr "Idioma"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Les actualitzacions vénen de la Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Només es comproven noves versions quan hi cliques. No s'envia cap informació."
+
+msgid "Güncelle"
+msgstr "Actualitza"
+
+msgid "Denetle"
+msgstr "Comprova"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Arrossega a la barra o clica. Treu-lo de la barra per eliminar-lo."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "L'estil clàssic guarda els seus propis ginys. Quan hi tornis, els anteriors reapareixeran tal com estaven."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "La teva tria s'aplica de seguida."
+
+msgid "Ayar dosyasını aç"
+msgstr "Obre el fitxer de configuració"
+
+msgid "Ara"
+msgstr "Cerca"
+
+msgid "Pil yok"
+msgstr "Sense bateria"
+
+msgid "Müzik yok"
+msgstr "Sense música"
+
+msgid "Açık pencere yok"
+msgstr "No hi ha finestres obertes"
+
+msgid "Önceki"
+msgstr "Anterior"
+
+msgid "Sonraki"
+msgstr "Següent"
+
+msgid "Oynat"
+msgstr "Reprodueix"
+
+msgid "Sil"
+msgstr "Suprimeix"
+
+msgid "Hepsini sil"
+msgstr "Suprimeix-ho tot"
+
+msgid "Geri"
+msgstr "Enrere"
+
+msgid "Geri al"
+msgstr "Desfés"
+
+msgid "İleri al"
+msgstr "Refés"
+
+msgid "Uyut"
+msgstr "Suspèn"
+
+msgid "Yeniden başlat"
+msgstr "Reinicia"
+
+msgid "Bilgisayarı kapat"
+msgstr "Apaga"
+
+msgid "Resim"
+msgstr "Imatge"
+
+msgid "UV endeksi"
+msgstr "Índex UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "setmana"
+
+msgid "nem"
+msgstr "humitat"
+
+msgid "bardak"
+msgstr "gots"
+
+msgid "kurulu"
+msgstr "fixat"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "temporitzador"
+
+msgid "Alarm"
+msgstr "Alarma"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Instal·lat, reiniciant"
+
+msgid "Ekran görüntüsü"
+msgstr "Captura de pantalla"
+
+msgid "Dikkat istiyor"
+msgstr "Requereix atenció"
+
+msgid "Etkin"
+msgstr "Actiu"
+
+msgid "Simge durumunda"
+msgstr "Minimitzat"
+
+msgid "Açık değil"
+msgstr "No obert"
+
+msgid "{} ile aç"
+msgstr "Obre amb {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Aquesta aplicació no ha pogut obrir el fitxer"
+
+msgid "Hizalama"
+msgstr "Alineació"
+
+msgid "Solda"
+msgstr "Esquerra"
+
+msgid "Ortada"
+msgstr "Centre"
+
+msgid "Sağda"
+msgstr "Dreta"
+
+msgid "Üstte"
+msgstr "A dalt"
+
+msgid "Altta"
+msgstr "A baix"
+
+msgid "Sabitle"
+msgstr "Fixa"
+
+msgid "Sabitlenemedi"
+msgstr "No s'ha pogut fixar"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "No queda espai per a còpies fixades"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Esborra-ho tot menys les fixades"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "El text que sembla una contrasenya no es desa al disc"
+
+msgid "Açılamadı"
+msgstr "No s'ha pogut obrir"
+
+msgid "Solis'e hoş geldin"
+msgstr "Et donem la benvinguda a Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Què vols que Solis faci en lloc de Windows?"
+
+msgid "Önce dene"
+msgstr "Prova-ho primer"
+
+msgid "Başla"
+msgstr "Comença"
+
+msgid "Dosya Gezgini"
+msgstr "Explorador de fitxers"
+
+msgid "Renk"
+msgstr "Color"
+
+msgid "Kendi rengi"
+msgstr "El seu propi color"
+
+msgid "Bedava oyun"
+msgstr "Joc gratuït"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "El joc gratuït ara mateix a Epic Games i el temps que queda."
+
+msgid "Steam indirimleri"
+msgstr "Ofertes de Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Ofertes destacades de Steam. Fes rodar la roda per navegar, clica per veure la llista."
+
+msgid "Uygulama süreleri"
+msgstr "Temps d'aplicacions"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Quant de temps has passat a cada aplicació. No surt mai del teu ordinador."
+
+msgid "Bedava oyunlar"
+msgstr "Jocs gratuïts"
+
+msgid "Yılbaşı efekti"
+msgstr "Efecte d'any nou"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Botiga inaccessible"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "No s'ha pogut accedir a la botiga, es tornarà a provar aviat."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Ara mateix no hi ha cap joc gratuït"
+
+msgid "Şu an indirim yok"
+msgstr "Ara mateix no hi ha cap oferta"
+
+msgid "Saymaya başladı"
+msgstr "Ha començat a comptar"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Ha començat a comptar. Una aplicació apareix aquí després d'un minut d'ús."
+
+msgid "Bedava"
+msgstr "Gratuït"
+
+msgid "Sırada"
+msgstr "A continuació"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% de descompte, abans {}"
+
+msgid "Son 7 gün"
+msgstr "Últims 7 dies"
+
+msgid "{} kaldı"
+msgstr "Queden {}"
+
+msgid "{} sonra"
+msgstr "en {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Més aplicacions"
+
+msgid "Saniyeyi göster"
+msgstr "Mostra els segons"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Aquesta aplicació no reprodueix so"
+
+msgid "Yeni not"
+msgstr "Nova nota"
+
+msgid "{} harf"
+msgstr "{} caràcters"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "No hi ha res per a aquest dia. Escriu a sota: demà 15:00 dentista"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Nova tasca: demà 15:00 dentista"
+
+msgid "Henüz not yok"
+msgstr "Encara no hi ha notes"
+
+msgid "Bulunamadı"
+msgstr "No s'ha trobat"
+
+msgid "Not rengi {}"
+msgstr "Color de la nota {}"
+
+msgid "Üstte tut"
+msgstr "Mantén a dalt"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "La teva llibreta. Clica per obrir les notes amb els seus colors."
+
+msgid "Notlar"
+msgstr "Notes"
+
+msgid "Tuşlar"
+msgstr "Tecles"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Prem el llapis i tria les tecles que vulguis."
+
+msgid "Hızlı ayarlar"
+msgstr "Configuració ràpida"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Estudi, jocs, feina: col·loca les teves aplicacions a la pantalla per a cada cosa. Un clic les obre i les ordena."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Estudi, jocs, feina: un clic obre les aplicacions i les posa al seu lloc."
+
+msgid "Yeni düzen"
+msgstr "Nova disposició"
+
+msgid "Diğerlerini küçült"
+msgstr "Minimitza les altres"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "O desa les finestres actuals amb un nom"
+
+msgid "Bölünüş {}"
+msgstr "Divisió {}"
+
+msgid "Uygulama seç"
+msgstr "Tria una aplicació"
+
+msgid "Düzenin adı"
+msgstr "Nom de la disposició"
+
+msgid "Ders"
+msgstr "Estudi"
+
+msgid "Oyun"
+msgstr "Jocs"
+
+msgid "İş"
+msgstr "Feina"
+
+msgid "Kaydet"
+msgstr "Desa"
+
+msgid "Aranıyor"
+msgstr "S'està cercant"
+
+msgid "GIF indirilemedi"
+msgstr "No s'ha pogut baixar el GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Grup d'emojis {}"
+
+msgid "Ten rengi"
+msgstr "To de pell"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Símbols"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Cerca emojis, clic dret per col·leccionar"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "El permís per llegir notificacions de Windows està desactivat"
+
+msgid "{} bildirim"
+msgstr "{} notificacions"
+
+msgid "Gönderildi"
+msgstr "Enviat"
+
+msgid "Gönderiliyor"
+msgstr "S'està enviant"
+
+msgid "Sunucu bulunamadı"
+msgstr "No s'ha trobat el servidor"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "L'adreça o la contrasenya d'aplicació no s'han acceptat"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "El servidor ha tancat la connexió"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "L'adreça del destinatari no sembla correcta"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Torna a introduir la contrasenya d'aplicació"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Introdueix la teva adreça i la contrasenya d'aplicació"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook i Hotmail han desactivat les contrasenyes d'aplicació, aquests comptes no es poden connectar"
+
+msgid "Bağlanıyor"
+msgstr "S'està connectant"
+
+msgid "Bu postada yazı yok"
+msgstr "Aquest correu no té text"
+
+msgid "Konu yok"
+msgstr "Sense assumpte"
+
+msgid "{} yeni posta"
+msgstr "{} correus nous"
+
+msgid "Ekler: {}"
+msgstr "Adjunts: {}"
+
+msgid "Gönder"
+msgstr "Envia"
+
+msgid "Postanı bağla"
+msgstr "Connecta el teu correu"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "El teu ordinador es connecta directament al servidor de correu. La contrasenya es queda a la caixa forta de Windows, ningú més veu el teu correu."
+
+msgid "Posta adresin"
+msgstr "La teva adreça de correu"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Contrasenya d'aplicació (no la teva habitual)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "On la puc aconseguir?"
+
+msgid "Sunucular"
+msgstr "Servidors"
+
+msgid "Yeni posta"
+msgstr "Correu nou"
+
+msgid "Tarayıcıda aç"
+msgstr "Obre al navegador"
+
+msgid "Hesaptan çık"
+msgstr "Tanca la sessió"
+
+msgid "Gelen kutusu boş"
+msgstr "La safata d'entrada és buida"
+
+msgid "Okumak için bir posta seç"
+msgstr "Tria un correu per llegir"
+
+msgid "Kime: {}"
+msgstr "Per a: {}"
+
+msgid "Kime"
+msgstr "Per a"
+
+msgid "Konu"
+msgstr "Assumpte"
+
+msgid "Cevapla"
+msgstr "Respon"
+
+msgid "Yazını buraya yaz"
+msgstr "Escriu el teu missatge aquí"
+
+msgid "Her şeye baktın"
+msgstr "Ja estàs al dia"
+
+msgid "Bildirim ayarları"
+msgstr "Configuració de notificacions"
+
+msgid "Rahatsız etme"
+msgstr "No molestis"
+
+msgid "Hepsini temizle"
+msgstr "Esborra-ho tot"
+
+msgid "Bildirim yok"
+msgstr "No hi ha notificacions"
+
+msgid "İzin sayfasını aç"
+msgstr "Obre la pàgina de permisos"
+
+msgid "Bildirimi kaldır"
+msgstr "Descarta la notificació"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Notificacions del teu ordinador i correu en un sol lloc."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "La teva safata d'entrada: llegeix, respon, escriu nous correus."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Obre la finestra d'emojis, GIF i símbols."
+
+msgid "Posta"
+msgstr "Correu"
+
+msgid "Bilgisayar"
+msgstr "Ordinador"
+
+msgid "Bu deftere ad ver"
+msgstr "Posa nom a aquesta llibreta"
+
+msgid "Defter {}, {} not"
+msgstr "Llibreta {}, {} notes"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Afegeix un element, prem Enter"
+
+msgid "Liste"
+msgstr "Llista"
+
+msgid "Hatırlat"
+msgstr "Recorda"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Quan? Per exemple demà 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "Ara mateix no es pot accedir als GIF"
+
+msgid "Güneş arkadaş"
+msgstr "Amic assolellat"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "El sol de Solis viu a la barra: salta, pica l'ullet, balla amb la música, dorm a la nit. Clica'l per alegrar-lo."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Indicador de Solis per a les tecles de volum"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Sense quadre de volum de Windows, el nivell es mostra a l'illa"
+
+msgid "Sabitlenenler"
+msgstr "Fixats"
+
+msgid "Tümü"
+msgstr "Tots"
+
+msgid "Başlat'a sabitle"
+msgstr "Fixa a l'Inici"
+
+msgid "Başlat'tan kaldır"
+msgstr "Treu de l'Inici"
+
+msgid "5 dk sonra"
+msgstr "En 5 min"
+
+msgid "Petrol"
+msgstr "Petroli"
+
+msgid "Zeytin"
+msgstr "Oliva"
+
+msgid "Kehribar"
+msgstr "Ambre"
+
+msgid "Çelik"
+msgstr "Acer"
+
+msgid "Kum"
+msgstr "Sorra"
+
+msgid "Gökyüzü"
+msgstr "Cel"
+
+msgid "Limon"
+msgstr "Llimona"
+
+msgid "Kutup ışığı"
+msgstr "Aurora"
+
+msgid "Lagün"
+msgstr "Llacuna"
+
+msgid "Neon"
+msgstr "Neó"
+
+msgid "Böğürtlen"
+msgstr "Móra"
+
+msgid "Pamuk şeker"
+msgstr "Cotó de sucre"
+
+msgid "Limonata"
+msgstr "Llimonada"
+
+msgid "Damla"
+msgstr "Gota"
+
+msgid "Buğu"
+msgstr "Bruma"
+
+msgid "Billur"
+msgstr "Quars"
+
+msgid "Sis"
+msgstr "Boira"
+
+msgid "Göl"
+msgstr "Llac"
+
+msgid "Hava"
+msgstr "Aire"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Penja llums de colors al llarg de la barra"
+
+msgid "Yan uygulamalar"
+msgstr "Aplicacions laterals"
+
+msgid "Yan uygulamalar 2"
+msgstr "Aplicacions laterals 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Aplicacions laterals 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Aplicacions que has arrossegat aquí."
+
+msgid "Kaldır"
+msgstr "Desinstal·la"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Vols desinstal·lar {}?"
+
+msgid "Evet, kaldır"
+msgstr "Sí, desinstal·la"
+
+msgid "Başa taşı"
+msgstr "Mou al davant"
+
+msgid "Uygulama ayarları"
+msgstr "Configuració de l'aplicació"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows no ha desinstal·lat aquesta aplicació"
+
+msgid "Enerji tasarrufu"
+msgstr "Estalvi d'energia"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Límits d'IA"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Quant s'ha fet servir dels teus límits de Claude Code, Codex i Antigravity. Fes rodar la roda per triar el programa, clica per veure'ls tots."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "No s'ha trobat Claude Code, Codex ni Antigravity (agy) en aquest ordinador."
+
+msgid "Soruluyor…"
+msgstr "S'està consultant…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Es reinicia en {}"
+
+msgid "{} saatlik limit"
+msgstr "Límit de {} hores"
+
+msgid "{} günlük limit"
+msgstr "Límit de {} dies"
+
+msgid "Haftalık limit"
+msgstr "Límit setmanal"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "No has iniciat sessió, clica per iniciar-la"
+
+msgid "Şu an cevap vermiyor"
+msgstr "No respon ara mateix"
+
+msgid "Hafif mod"
+msgstr "Mode tranquil"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Les decoracions no es mouen, tampoc amb l'estalvi d'energia activat"
+
+msgid "Uygulamayı kapat"
+msgstr "Tanca l'aplicació"
+
+msgid "Bar"
+msgstr "Barra"
+
+msgid "Kısayollar"
+msgstr "Dreceres"
+
+msgid "Genel"
+msgstr "General"
+
+msgid "Tuş ata"
+msgstr "Assigna tecles"
+
+msgid "Tuşlara bas"
+msgstr "Prem les tecles"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Fes clic en un botó de la dreta i prem juntes les tecles que vulguis."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Acaba d'editar"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Silencia o activa el micròfon"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Reprodueix o posa en pausa la música"
+
+msgid "Sonraki parça"
+msgstr "Pista següent"
+
+msgid "Önceki parça"
+msgstr "Pista anterior"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Mantén premuda Ctrl, Alt o Win a la vegada"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Tots els programes necessiten aquestes tecles"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Aquestes tecles escriuen {}, tria una altra tecla"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows o un altre programa fa servir aquestes tecles"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Mentre ho proves, la barra de tasques i les tecles de Windows es queden com estan. Ho podràs canviar tot més endavant a Configuració."
+
+msgid "Oku"
+msgstr "Llegeix"
+
+msgid "Barın yanında"
+msgstr "Al costat de la barra"
+
+msgid "Sol üst köşede"
+msgstr "Cantonada superior esquerra"
+
+msgid "Üst ortada"
+msgstr "Part superior central"
+
+msgid "Sağ üst köşede"
+msgstr "Cantonada superior dreta"
+
+msgid "Sol alt köşede"
+msgstr "Cantonada inferior esquerra"
+
+msgid "Alt ortada"
+msgstr "Part inferior central"
+
+msgid "Sağ alt köşede"
+msgstr "Cantonada inferior dreta"
+
+msgid "Bildirimlerin yeri"
+msgstr "On apareixen les notificacions"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Les captures de pantalla també apareixen aquí. Windows decideix on va el seu propi quadre."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Mostra les captures de pantalla que faci"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Mostra les notificacions entrants"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Durant uns segons, al lloc que triïs a sota"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Comptador de notificacions a les icones"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Desapareix quan mires l'aplicació"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc per cancel·lar, Backspace per esborrar"
+
+msgid "Kendi kısayolların"
+msgstr "Les teves dreceres"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Unitats del temps"
+
+msgid "Bu ekranda gizle"
+msgstr "Amaga en aquesta pantalla"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Amagats en aquesta pantalla"
+
+msgid "Klavye dili"
+msgstr "Idioma del teclat"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Ves a la configuració d'idioma i teclat"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "L'idioma en què escrius. Fes clic o desplaça amb la roda per canviar a l'altre teclat."
+
+msgid "Windows'un rengi"
+msgstr "Color de Windows"
+
+msgid "GIF ara"
+msgstr "Cerca GIF"
+
+msgid "İfade ara"
+msgstr "Cerca kaomojis"
+
+msgid "Sembol ara"
+msgstr "Cerca símbols"
+
+msgid "Kendi renk geçişin"
+msgstr "El teu degradat"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Clic en un buit: punt nou. Arrossega'l avall: s'esborra."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Fes els colors de la barra amb punts"
+
+msgid "Renk noktası {}"
+msgstr "Punt de color {}"
+
+msgid "Renk tonu"
+msgstr "To"
+
+msgid "Noktayı sil"
+msgstr "Suprimeix el punt"
+
+msgid "Ters çevir"
+msgstr "Inverteix"
+
+msgid "Rastgele"
+msgstr "Aleatori"
+
+msgid "Sadece logolar"
+msgstr "Només icones"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "La barra només mostra apps; els teus ginys es guarden i tornen amb un altre estil."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

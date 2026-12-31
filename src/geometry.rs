@@ -65,6 +65,16 @@ pub struct Spot {
     pub from_top: bool,
 }
 
+/// Ekranın bir köşesinde ya da kenarının ortasında: `side` -1 sol, 0 orta, 1 sağ.
+pub fn corner(free: Rect, side: i32, top: bool, (width, height): (i32, i32), margin: i32) -> Spot {
+    let x = match side {
+        -1 => free.left + margin,
+        0 => (free.left + free.right - width) / 2,
+        _ => free.right - width - margin,
+    };
+    Spot { x, y: if top { free.top + margin } else { free.bottom - height - margin }, from_top: top }
+}
+
 /// Barın yanında açılan pencereye kalan en ve boy; `gap` dört yanda boş kalır.
 pub fn room(screen: Rect, bar: Rect, edge: Edge, gap: i32) -> (i32, i32) {
     let (wide, tall) = match edge {
@@ -116,6 +126,14 @@ mod tests {
     use super::*;
 
     const SCREEN: Rect = Rect { left: 0, top: 0, right: 1920, bottom: 1080 };
+
+    #[test]
+    fn a_notice_stays_inside_the_free_space() {
+        let free = Rect { left: 0, top: 0, right: 1920, bottom: 1036 };
+        assert_eq!(corner(free, 1, false, (300, 200), 10), Spot { x: 1610, y: 826, from_top: false });
+        assert_eq!(corner(free, -1, true, (300, 200), 10), Spot { x: 10, y: 10, from_top: true });
+        assert_eq!(corner(free, 0, true, (300, 200), 10).x, 810);
+    }
 
     #[test]
     fn bar_overlaps_free_space_only_when_its_space_is_not_kept() {

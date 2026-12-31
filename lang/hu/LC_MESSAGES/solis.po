@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: hu\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "A(z) {} válasza: {}"
+
+msgid "Yeni ay"
+msgstr "Újhold"
+
+msgid "Hilal"
+msgstr "Sarló"
+
+msgid "İlk dördün"
+msgstr "Első negyed"
+
+msgid "Şişkin ay"
+msgstr "Domború hold"
+
+msgid "Dolunay"
+msgstr "Telihold"
+
+msgid "Son dördün"
+msgstr "Utolsó negyed"
+
+msgid "Günaydın"
+msgstr "Jó reggelt"
+
+msgid "İyi günler"
+msgstr "Jó napot"
+
+msgid "İyi akşamlar"
+msgstr "Jó estét"
+
+msgid "İyi geceler"
+msgstr "Jó éjszakát"
+
+msgid "Londra"
+msgstr "London"
+
+msgid "Seul"
+msgstr "Szöul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} perc"
+
+msgid "{} sa {} dk"
+msgstr "{} ó {} perc"
+
+msgid "{} g {} sa"
+msgstr "{} n {} ó"
+
+msgid "Klasör"
+msgstr "Mappa"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Ez a headset USB-vevővel működik, kapcsold be a saját gombjával."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Csak kapcsold be ezt az eszközt, magától csatlakozik."
+
+msgid "ayrılıyor…"
+msgstr "leválasztás…"
+
+msgid "bağlanıyor…"
+msgstr "csatlakozás…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Tedd párosítási módba az eszközt. Keresés…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Párosítás…"
+
+msgid "Bağlandı"
+msgstr "Csatlakoztatva"
+
+msgid "Bağlantı kesildi"
+msgstr "Leválasztva"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Nem sikerült csatlakozni. Győződj meg róla, hogy az eszköz be van kapcsolva és a közelben van."
+
+msgid "Eşleştirildi."
+msgstr "Párosítva."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Nem sikerült párosítani. Ha az eszköz kódot kér, használd a Windows-beállításokat a jobb felső fogaskeréknél."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Képernyőkép {}.png"
+
+msgid "Gün doğumu"
+msgstr "Napkelte"
+
+msgid "Gün batımı"
+msgstr "Napnyugta"
+
+msgid "Gün uzunluğu"
+msgstr "Nappal hossza"
+
+msgid "En yüksek UV"
+msgstr "Legmagasabb UV"
+
+msgid "Bugün"
+msgstr "Ma"
+
+msgid "{}, {} gün"
+msgstr "{}, {} nap"
+
+msgid "Aydınlık"
+msgstr "Megvilágított"
+
+msgid "{} gün kaldı"
+msgstr "{} nap van hátra"
+
+msgid "Hissedilen {}"
+msgstr "Hőérzet: {}"
+
+msgid "Nem %{}"
+msgstr "Páratartalom: {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Finom por (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Por (PM10)"
+
+msgid "Ozon"
+msgstr "Ózon"
+
+msgid "Süre"
+msgstr "Időtartam"
+
+msgid "Bitti"
+msgstr "Kész"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Szünet"
+
+msgid "Sürdür"
+msgstr "Folytatás"
+
+msgid "Bitir"
+msgstr "Befejezés"
+
+msgid "Başlat"
+msgstr "Indítás"
+
+msgid "Mola"
+msgstr "Szünet"
+
+msgid "Çalışma"
+msgstr "Munka"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Folytassa automatikusan"
+
+msgid "Sıfırla"
+msgstr "Visszaállítás"
+
+msgid "Durdur"
+msgstr "Leállítás"
+
+msgid "Kurulu"
+msgstr "Beállítva"
+
+msgid "Kapalı"
+msgstr "Kikapcsolva"
+
+msgid "{} sonra çalacak"
+msgstr "{} múlva szól"
+
+msgid "Saat"
+msgstr "Óra"
+
+msgid "Dakika"
+msgstr "Perc"
+
+msgid "Her gün çalsın"
+msgstr "Minden nap szóljon"
+
+msgid "Alarmı kapat"
+msgstr "Ébresztő kikapcsolása"
+
+msgid "Alarmı kur"
+msgstr "Ébresztő beállítása"
+
+msgid "sonra mesai bitiyor"
+msgstr "van hátra a munkaidőből"
+
+msgid "Bugünkü mesai"
+msgstr "Mai munkaidő"
+
+msgid "Çıkış saati"
+msgstr "Munkaidő vége"
+
+msgid "Bugün {}"
+msgstr "Ma {}"
+
+msgid "Haber ver"
+msgstr "Értesíts"
+
+msgid "Ara verdim"
+msgstr "Tartottam egy szünetet"
+
+msgid "Adım"
+msgstr "Lépés"
+
+msgid "Artır"
+msgstr "Növelés"
+
+msgid "Azalt"
+msgstr "Csökkentés"
+
+msgid "Bugün başla"
+msgstr "Kezdd ma"
+
+msgid "{} günlük seri"
+msgstr "{} napos sorozat"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Új szokás, nyomj Entert"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Olvass, sportolj… Pipáld ki minden nap, és növeld a sorozatot."
+
+msgid "/ {} bardak"
+msgstr "/ {} pohár"
+
+msgid "Günlük hedef"
+msgstr "Napi cél"
+
+msgid "{} açık"
+msgstr "Üzemidő: {}"
+
+msgid "İşlemci"
+msgstr "Processzor"
+
+msgid "Bellek"
+msgstr "Memória"
+
+msgid "Ekran kartı"
+msgstr "Videokártya"
+
+msgid "Disk"
+msgstr "Lemez"
+
+msgid "{} işlem"
+msgstr "{} folyamat"
+
+msgid "Yerel disk"
+msgstr "Helyi lemez"
+
+msgid "{} toplam"
+msgstr "{} összesen"
+
+msgid "{} boş"
+msgstr "{} szabad"
+
+msgid "Bağlantı yok"
+msgstr "Nincs kapcsolat"
+
+msgid "Bağlı"
+msgstr "Csatlakoztatva"
+
+msgid "Bağlı değil"
+msgstr "Nincs csatlakoztatva"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Csatlakoztatva, nem jelzi az akkumulátort"
+
+msgid "%{} şarj"
+msgstr "{}% akkumulátor"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Ezen a számítógépen nincs Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Nincsenek párosított eszközök. A gyorspanel Bluetooth-csempéjének nyilával adhatsz hozzá."
+
+msgid "Gecikmeli"
+msgstr "Késleltetett"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Az ár késleltetett lehet"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nem sikerült lekérni az árat, hamarosan újra próbáljuk."
+
+msgid "Yükleniyor…"
+msgstr "Betöltés…"
+
+msgid "Okunuyor…"
+msgstr "Olvasás…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Arany"
+
+msgid "ALTIN"
+msgstr "ARANY"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Kattints egy sorra az eredmény másolásához."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nem sikerült lekérni a híreket, hamarosan újra próbáljuk."
+
+msgid "Son indirilenler"
+msgstr "Legutóbbi letöltések"
+
+msgid "Son dosyalar"
+msgstr "Legutóbbi fájlok"
+
+msgid "Henüz dosya yok"
+msgstr "Még nincsenek fájlok"
+
+msgid "Aç"
+msgstr "Megnyitás"
+
+msgid "Hepsi bitti"
+msgstr "Minden kész"
+
+msgid "{} iş kaldı"
+msgstr "{} feladat van hátra"
+
+msgid "Yerel IP"
+msgstr "Helyi IP"
+
+msgid "Ağ geçidi"
+msgstr "Átjáró"
+
+msgid "Bağlantı hızı"
+msgstr "Kapcsolat sebessége"
+
+msgid "Gecikme"
+msgstr "Késleltetés"
+
+msgid "Cevap yok"
+msgstr "Nincs válasz"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Várakozás az időjárásra…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Először add meg a városod az \"Ötnapos előrejelzés\" kártyán."
+
+msgid "düşük"
+msgstr "alacsony"
+
+msgid "orta"
+msgstr "közepes"
+
+msgid "yüksek"
+msgstr "magas"
+
+msgid "çok yüksek"
+msgstr "nagyon magas"
+
+msgid "aşırı"
+msgstr "szélsőséges"
+
+msgid "Aynı saat"
+msgstr "Azonos idő"
+
+msgid " {} dk"
+msgstr " {} perc"
+
+msgid "{} sa{} {}"
+msgstr "{} ó{} {}"
+
+msgid "ileri"
+msgstr "előrébb"
+
+msgid "geri"
+msgstr "hátrébb"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 perc"
+
+msgid "Ayarlar"
+msgstr "Beállítások"
+
+msgid "settings windows"
+msgstr "beállítások windows settings"
+
+msgid "Ekran"
+msgstr "Képernyő"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "felbontás méretezés monitor frissítési gyakoriság display"
+
+msgid "Gece ışığı"
+msgstr "Éjszakai fény"
+
+msgid "mavi ışık night light"
+msgstr "kék fény night light"
+
+msgid "Ses"
+msgstr "Hang"
+
+msgid "hoparlör mikrofon sound"
+msgstr "hangszóró mikrofon sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Hangerőkeverő"
+
+msgid "uygulama sesi mixer"
+msgstr "alkalmazás hangereje mixer"
+
+msgid "Bildirimler"
+msgstr "Értesítések"
+
+msgid "rahatsız etme notifications"
+msgstr "ne zavarjanak notifications"
+
+msgid "Güç ve pil"
+msgstr "Energiagazdálkodás és akkumulátor"
+
+msgid "uyku ekran kapanma power"
+msgstr "alvó állapot képernyő kikapcsolás power"
+
+msgid "Depolama"
+msgstr "Tárhely"
+
+msgid "disk alanı temizlik storage"
+msgstr "lemezterület tisztítás storage"
+
+msgid "Çoklu görev"
+msgstr "Többfeladatos munkavégzés"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "ablakok illesztése virtuális asztal multitasking"
+
+msgid "Pano"
+msgstr "Vágólap"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "másolás előzmények clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Névjegy"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "számítógép neve verzió processzor about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth és eszközök"
+
+msgid "kulaklık eşleştir"
+msgstr "fejhallgató párosítás bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Nyomtatók és szkennerek"
+
+msgid "Fare"
+msgstr "Egér"
+
+msgid "imleç hızı mouse"
+msgstr "mutató sebessége kurzor mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Érintőpad"
+
+msgid "Klavye ve yazma"
+msgstr "Gépelés"
+
+msgid "typing keyboard"
+msgstr "billentyűzet gépelés keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Hálózat és internet"
+
+msgid "network bağlantı"
+msgstr "hálózat kapcsolat network"
+
+msgid "kablosuz wifi internet"
+msgstr "vezeték nélküli wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "vezetékes ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "Mobil hotspot"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot internetmegosztás"
+
+msgid "Kişiselleştirme"
+msgstr "Személyre szabás"
+
+msgid "tema personalization"
+msgstr "téma személyre szabás theme"
+
+msgid "Arka plan"
+msgstr "Háttér"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "háttérkép wallpaper"
+
+msgid "Renkler"
+msgstr "Színek"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "sötét világos mód kiemelőszín colors"
+
+msgid "Kilit ekranı"
+msgstr "Zárolási képernyő"
+
+msgid "Yazı tipleri"
+msgstr "Betűtípusok"
+
+msgid "Yüklü uygulamalar"
+msgstr "Telepített alkalmazások"
+
+msgid "kaldır sil program ekle apps"
+msgstr "eltávolítás törlés programok apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Alapértelmezett alkalmazások"
+
+msgid "tarayıcı default apps"
+msgstr "böngésző alapértelmezett apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Indítópult"
+
+msgid "açılışta startup"
+msgstr "indítás bejelentkezéskor startup"
+
+msgid "Hesap bilgileri"
+msgstr "Saját adatok"
+
+msgid "account kullanıcı"
+msgstr "fiók felhasználó account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Bejelentkezési lehetőségek"
+
+msgid "parola pin parmak izi"
+msgstr "jelszó pin ujjlenyomat"
+
+msgid "Tarih ve saat"
+msgstr "Dátum és idő"
+
+msgid "saat dilimi time"
+msgstr "időzóna óra time"
+
+msgid "Dil ve bölge"
+msgstr "Nyelv és régió"
+
+msgid "language klavye düzeni"
+msgstr "nyelv billentyűzetkiosztás language"
+
+msgid "Oyun modu"
+msgstr "Játékmód"
+
+msgid "Erişilebilirlik"
+msgstr "Kisegítő lehetőségek"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "nagyító szövegméret accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Adatvédelem és biztonság"
+
+msgid "izinler privacy"
+msgstr "engedélyek adatvédelem privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows biztonság"
+
+msgid "virüs defender antivirüs security"
+msgstr "vírus defender vírusirtó security"
+
+msgid "güncelleme güncelle"
+msgstr "frissítés frissítések update"
+
+msgid "Kurtarma"
+msgstr "Helyreállítás"
+
+msgid "sıfırla format recovery"
+msgstr "visszaállítás újratelepítés recovery"
+
+msgid "Kopyala"
+msgstr "Másolás"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Lehet, hogy jelszó, elrejtve"
+
+msgid "{} satır"
+msgstr "{} sor"
+
+msgid "{} dosya"
+msgstr "{} fájl"
+
+msgid "Dosya"
+msgstr "Fájl"
+
+msgid "Yapıştırılamadı"
+msgstr "Nem sikerült beilleszteni"
+
+msgid "Dolar"
+msgstr "Dollár"
+
+msgid "Sterlin"
+msgstr "Font"
+
+msgid "Gram altın"
+msgstr "Gramm arany"
+
+msgid "Gün"
+msgstr "Nap"
+
+msgid "Hafta"
+msgstr "Hét"
+
+msgid "Ay"
+msgstr "Hónap"
+
+msgid "Yıl"
+msgstr "Év"
+
+msgid "fiyat bulunamadı"
+msgstr "nem található ár"
+
+msgid "Klasör dolu"
+msgstr "A mappa megtelt"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Legfeljebb {} alkalmazás fér bele"
+
+msgid "Ekle"
+msgstr "Hozzáadás"
+
+msgid "Klasörden bara taşı"
+msgstr "Áthelyezés mappából a sávra"
+
+msgid "Klasörden sil"
+msgstr "Eltávolítás a mappából"
+
+msgid "Aç ve adını değiştir"
+msgstr "Megnyitás és átnevezés"
+
+msgid "Uygulama ekle"
+msgstr "Alkalmazások hozzáadása"
+
+msgid "Klasörü dağıt"
+msgstr "Mappa felbontása"
+
+msgid "Hangi klasöre?"
+msgstr "Melyik mappába?"
+
+msgid "Yeni klasör"
+msgstr "Új mappa"
+
+msgid "Cevap çok büyük"
+msgstr "A válasz túl nagy"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} feladat vár rád"
+
+msgid "Şehir seç"
+msgstr "Válassz várost"
+
+msgid "Ulaşılamadı"
+msgstr "Nem elérhető"
+
+msgid "Aranıyor…"
+msgstr "Keresés…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Nem található ilyen nevű hely."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Nem sikerült elérni az időjárás-szolgáltatást."
+
+msgid "Hava durumu alınamadı."
+msgstr "Nem sikerült lekérni az időjárást."
+
+msgid "Dün"
+msgstr "Tegnap"
+
+msgid "Yarın"
+msgstr "Holnap"
+
+msgid "Renk kopyalanamadı"
+msgstr "Nem sikerült másolni a színt"
+
+msgid "Renk kopyalandı"
+msgstr "Szín másolva"
+
+msgid "Yazı bulunamadı"
+msgstr "Nem található szöveg"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Próbálj egy kicsit nagyobb területet kijelölni"
+
+msgid "Yazı kopyalandı"
+msgstr "Szöveg másolva"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Nem sikerült másolni a szöveget"
+
+msgid "Yazı okunamadı"
+msgstr "Nem sikerült beolvasni a szöveget"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Nincs szövegfelismerő nyelv telepítve a Windowsban"
+
+msgid "Seçilen alan çok büyük"
+msgstr "A kijelölt terület túl nagy"
+
+msgid "Şarj oluyor"
+msgstr "Töltés"
+
+msgid "Pille çalışıyor"
+msgstr "Akkumulátorról működik"
+
+msgid "Pil"
+msgstr "Akkumulátor"
+
+msgid "Masaüstünü göster"
+msgstr "Asztal megjelenítése"
+
+msgid "Hepsi"
+msgstr "Összes"
+
+msgid "En çok 3 simge"
+msgstr "Legfeljebb 3 ikon"
+
+msgid "En çok 5 simge"
+msgstr "Legfeljebb 5 ikon"
+
+msgid "En çok 8 simge"
+msgstr "Legfeljebb 8 ikon"
+
+msgid "En çok 12 simge"
+msgstr "Legfeljebb 12 ikon"
+
+msgid "Yalnızca kapak"
+msgstr "Csak borító"
+
+msgid "Kısa"
+msgstr "Rövid"
+
+msgid "Orta"
+msgstr "Közepes"
+
+msgid "Uzun"
+msgstr "Hosszú"
+
+msgid "Dar"
+msgstr "Keskeny"
+
+msgid "Geniş"
+msgstr "Széles"
+
+msgid "Çok geniş"
+msgstr "Nagyon széles"
+
+msgid "Bir saat"
+msgstr "Egy óra"
+
+msgid "İki saat"
+msgstr "Két óra"
+
+msgid "Üç saat"
+msgstr "Három óra"
+
+msgid "Yalnızca sayı"
+msgstr "Csak szám"
+
+msgid "Yalnızca grafik"
+msgstr "Csak grafikon"
+
+msgid "Yazısız"
+msgstr "Szöveg nélkül"
+
+msgid "Yalnızca simge"
+msgstr "Csak ikon"
+
+msgid "Kendiliğinden"
+msgstr "Automatikus"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Húzd a szélét az átméretezéshez"
+
+msgid "Kartını aç"
+msgstr "Kártya megnyitása"
+
+msgid "Paneli aç"
+msgstr "Panel megnyitása"
+
+msgid "Windows tepsisini göster"
+msgstr "Windows tálcaikonok megjelenítése"
+
+msgid "Baştan başlat"
+msgstr "Kezdés elölről"
+
+msgid "Bir bardak azalt"
+msgstr "Egy pohárral kevesebb"
+
+msgid "Hisse listesini düzenle"
+msgstr "Részvénylista szerkesztése"
+
+msgid "Genişlik"
+msgstr "Szélesség"
+
+msgid "Bardan kaldır"
+msgstr "Eltávolítás a sávról"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Dátum és idő beállításai"
+
+msgid "Ses ayarlarına git"
+msgstr "Hangbeállítások"
+
+msgid "Ekran ayarlarına git"
+msgstr "Képernyő-beállítások"
+
+msgid "Renk ayarlarına git"
+msgstr "Színbeállítások"
+
+msgid "Ağ ayarlarına git"
+msgstr "Hálózati beállítások"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth-beállítások"
+
+msgid "Güç ayarlarına git"
+msgstr "Energiagazdálkodási beállítások"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Értesítési beállítások"
+
+msgid "Pano ayarlarına git"
+msgstr "Vágólap-beállítások"
+
+msgid "Depolama ayarlarına git"
+msgstr "Tárhely-beállítások"
+
+msgid "Ayarlara git"
+msgstr "Beállítások megnyitása"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Feladatkezelő megnyitása"
+
+msgid "Profiller"
+msgstr "Profilok"
+
+msgid "Profil ekle veya sil"
+msgstr "Profilok hozzáadása vagy törlése"
+
+msgid "Pencere düzenleri"
+msgstr "Ablakelrendezések"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Elrendezés mentése vagy törlése"
+
+msgid "Barı düzenle"
+msgstr "Sáv szerkesztése"
+
+msgid "Görev Yöneticisi"
+msgstr "Feladatkezelő"
+
+msgid "Solis'i kapat"
+msgstr "Kilépés a Solisból"
+
+msgid "Yeni pencere"
+msgstr "Új ablak"
+
+msgid "Yönetici olarak aç"
+msgstr "Futtatás rendszergazdaként"
+
+msgid "Dosya konumunu aç"
+msgstr "Fájl helyének megnyitása"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Rögzítés feloldása"
+
+msgid "Bara sabitle"
+msgstr "Rögzítés a sávra"
+
+msgid "Klasöre koy"
+msgstr "Helyezés mappába"
+
+msgid "Geri getir"
+msgstr "Visszaállítás"
+
+msgid "Küçült"
+msgstr "Kis méret"
+
+msgid "Önceki boyuta getir"
+msgstr "Előző méret"
+
+msgid "Ekranı kapla"
+msgstr "Teljes méret"
+
+msgid "Pencereyi kapat"
+msgstr "Ablak bezárása"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Mind a(z) {} ablak bezárása"
+
+msgid "Kapanmaya zorla"
+msgstr "Kényszerített bezárás"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "A nem mentett munka elvész"
+
+msgid "Evet, zorla kapat"
+msgstr "Igen, kényszerített bezárás"
+
+msgid "Vazgeç"
+msgstr "Mégse"
+
+msgid "Arka planda çalışan yok"
+msgstr "Semmi nem fut a háttérben"
+
+msgid "Sistem sesleri"
+msgstr "Rendszerhangok"
+
+msgid "Gündem"
+msgstr "Vezető hírek"
+
+msgid "Dünya"
+msgstr "Világ"
+
+msgid "Ekonomi"
+msgstr "Gazdaság"
+
+msgid "Spor"
+msgstr "Sport"
+
+msgid "Bilim ve teknoloji"
+msgstr "Tudomány és technológia"
+
+msgid "Sağlık"
+msgstr "Egészség"
+
+msgid "Kültür ve sanat"
+msgstr "Kultúra és művészet"
+
+msgid "Profil eklenemedi"
+msgstr "Nem sikerült hozzáadni a profilt"
+
+msgid "En çok {} profil olabilir"
+msgstr "Legfeljebb {} profilod lehet"
+
+msgid "Açık"
+msgstr "Be"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Sáv mentése új néven, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "A sáv jelenlegi állapota lesz az első profilod. Adj hozzá egy másodikat és módosítsd a sávot; minden profil megjegyzi a saját beállításait."
+
+msgid "Ağ"
+msgstr "Hálózat"
+
+msgid "Ses çıkışı"
+msgstr "Hangkimenet"
+
+msgid "Güç modu"
+msgstr "Teljesítménymód"
+
+msgid "Koyu mod"
+msgstr "Sötét mód"
+
+msgid "Uyanık tut"
+msgstr "Ébren tartás"
+
+msgid "Mikrofon"
+msgstr "Mikrofon"
+
+msgid "Ekran alıntısı"
+msgstr "Képmetszés"
+
+msgid "Yansıt"
+msgstr "Kivetítés"
+
+msgid "Odaklan"
+msgstr "Fókusz"
+
+msgid "Simgeler"
+msgstr "Ikonok"
+
+msgid "Ekranı kapat"
+msgstr "Képernyő kikapcsolása"
+
+msgid "Masaüstü"
+msgstr "Asztal"
+
+msgid "Kilitle"
+msgstr "Zárolás"
+
+msgid "Dosyalar"
+msgstr "Fájlok"
+
+msgid "Kopyalandı."
+msgstr "Másolva."
+
+msgid "Kopyalandı"
+msgstr "Másolva"
+
+msgid "Yeni cihaz ekle"
+msgstr "Új eszköz hozzáadása"
+
+msgid "Ağları yeniden ara"
+msgstr "Hálózatok újbóli keresése"
+
+msgid "Wi-Fi kapalı"
+msgstr "A Wi-Fi ki van kapcsolva"
+
+msgid "Alıcı yok"
+msgstr "Nincs adapter"
+
+msgid "Cihaz yok"
+msgstr "Nincs eszköz"
+
+msgid "Verimli"
+msgstr "Hatékony"
+
+msgid "Dengeli"
+msgstr "Kiegyensúlyozott"
+
+msgid "Performans"
+msgstr "Teljesítmény"
+
+msgid "Bilinmiyor"
+msgstr "Ismeretlen"
+
+msgid "Uyumayacak"
+msgstr "Nem alszik el"
+
+msgid "Takılı değil"
+msgstr "Nincs csatlakoztatva"
+
+msgid "{} dakika"
+msgstr "{} perc"
+
+msgid "Görünüyor"
+msgstr "Látható"
+
+msgid "Gizli"
+msgstr "Rejtett"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Csatlakoztatva, kattints a leválasztáshoz"
+
+msgid "Parolalı"
+msgstr "Védett"
+
+msgid "Parolasız"
+msgstr "Nyílt"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Vezetékes, van internet"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Vezetékes, nincs internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "A Wi-Fi ki van kapcsolva."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Nincs hálózati kapcsolat."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Kattints egy címre a másoláshoz."
+
+msgid "{}, şarj %{}"
+msgstr "{}, akkumulátor {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Nem található Bluetooth-adapter ezen a számítógépen."
+
+msgid "Bluetooth kapalı."
+msgstr "A Bluetooth ki van kapcsolva."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Nincsenek párosított eszközök."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Kattints a párosításhoz"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Nincs csatlakoztatott hangkimenet."
+
+msgid "Güç planı"
+msgstr "Energiagazdálkodási séma"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Nincs csatlakoztatva második képernyő."
+
+msgid "Yeni cihaz"
+msgstr "Új eszköz"
+
+msgid "Güç"
+msgstr "Tápellátás"
+
+msgid "Az önce"
+msgstr "Éppen most"
+
+msgid "{} dk önce"
+msgstr "{} perce"
+
+msgid "{} sa önce"
+msgstr "{} órája"
+
+msgid "{} gün önce"
+msgstr "{} napja"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Nem sikerült menteni az elrendezést"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Legfeljebb {} elrendezésed lehet"
+
+msgid "Açılıyor"
+msgstr "Megnyitás"
+
+msgid "Yerleşti"
+msgstr "Helyén van"
+
+msgid "{} pencere"
+msgstr "{} ablak"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Nevezd el az elrendezést, nyomj Entert"
+
+msgid "Yalnızca bu ekran"
+msgstr "Csak a számítógép képernyője"
+
+msgid "Yinele"
+msgstr "Megkettőzés"
+
+msgid "Genişlet"
+msgstr "Kiterjesztés"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Csak a második képernyő"
+
+msgid "En iyi güç verimliliği"
+msgstr "Legjobb energiahatékonyság"
+
+msgid "En iyi performans"
+msgstr "Legjobb teljesítmény"
+
+msgid "Sesi kapat veya aç"
+msgstr "Némítás vagy hang visszaadása"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "némítás hang kikapcsolás bekapcsolás mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Sötét mód be- vagy kikapcsolása"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "sötét világos mód téma dark"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Éjszakai fény be- vagy kikapcsolása"
+
+msgid "gece ışığı mavi göz"
+msgstr "éjszakai fény kék fény szem"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Számítógép ébren tartása"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "ébren alvás nem alszik sleep"
+
+msgid "ekran kapat monitör"
+msgstr "képernyő kikapcsolás monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Számítógép zárolása"
+
+msgid "kilitle kilit lock"
+msgstr "zárolás zár lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "asztal kis méret összes ablak"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Pomodoro indítása vagy szüneteltetése"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro fókusz munka időzítő"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} eredménye. Az Enter másolja."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Időzítő: {}"
+
+msgid "Enter başlatır"
+msgstr "Az Enter elindítja"
+
+msgid "Parlaklık"
+msgstr "Fényerő"
+
+msgid "Enter uygular"
+msgstr "Az Enter alkalmazza"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Az Enter másolja."
+
+msgid "Kurlar alınıyor…"
+msgstr "Árfolyamok lekérése…"
+
+msgid "Birazdan burada görünür"
+msgstr "Hamarosan itt jelenik meg"
+
+msgid "Komut"
+msgstr "Parancs"
+
+msgid "Uygulama"
+msgstr "Alkalmazás"
+
+msgid "Windows ayarı"
+msgstr "Windows-beállítás"
+
+msgid "Web'de ara: {}"
+msgstr "Keresés a weben: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Az alapértelmezett böngészőben nyílik meg"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Hozzáadás a teendőkhöz: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "A dinamikus sziget listájához"
+
+msgid "Bugün boş"
+msgstr "Ma üres"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Húzz ide fájlokat a sávra, itt várakoznak. Utána húzd őket bárhová."
+
+msgid "Boşalt"
+msgstr "Ürítés"
+
+msgid "Yapıştırıldı"
+msgstr "Beillesztve"
+
+msgid "Eklenemedi"
+msgstr "Nem sikerült hozzáadni"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Nincs használható szöveg a vágólapon"
+
+msgid "Eklenmedi"
+msgstr "Nincs hozzáadva"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Lehet, hogy jelszó. Ha nem, illeszd be a kártyán lévő mezőbe."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "A vágólapon lévő szöveg túl hosszú"
+
+msgid "Metin kopyalanamadı"
+msgstr "Nem sikerült másolni a szöveget"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Új szövegrészlet, nyomj Entert"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Add hozzá, amit gyakran írsz: cím, aláírás, sablonválasz. Kattintásra oda illesztődik, ahova írsz."
+
+msgid "Panodakini ekle"
+msgstr "Hozzáadás a vágólapról"
+
+msgid "Alt"
+msgstr "Alul"
+
+msgid "Üst"
+msgstr "Felül"
+
+msgid "Sol"
+msgstr "Balra"
+
+msgid "Sağ"
+msgstr "Jobbra"
+
+msgid "Barın yeri"
+msgstr "Sáv helye"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Windows tálca elrejtése"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "A Solis bezárásakor automatikusan visszajön"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Elrejtés, ha egy ablak teljes méretű"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Vidd az egeret a képernyő szélére a megjelenítéshez"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "A Win billentyű az Alkalmazásokat nyitja meg"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Kikapcsolva a Windows Start menüje nyílik meg"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "A Solis jeleníti meg az Alt+Tab-ot"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Keresés és ablakbezárás gombokkal"
+
+msgid "Her widget kendi renginde"
+msgstr "Minden widget a saját színében"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Kikapcsolva mind a kiemelőszínt használja"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "A mérők maradjanak mindig élők"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Kikapcsolva akkor frissülnek, ha az egér a sávon van"
+
+msgid "Masaüstü düğmesi"
+msgstr "Asztal gomb"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "A vékony csík a sáv végén"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Hang az ébresztőkhöz és időzítőkhöz"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Rövid hang, amikor lejár az idő"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Indítás a számítógéppel együtt"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Bejelentkezéskor készen áll a sáv"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Sáv minden képernyőn"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Több csatlakoztatott képernyő esetén mindegyiken"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "A Solis nyitja meg a Win+V-t"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "A másolások a memóriában maradnak, a rögzítettek megmaradnak"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Onnan bárhová áthúzhatod őket"
+
+msgid "Otomatik"
+msgstr "Automatikus"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Nincs ilyen ablak vagy alkalmazás"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Nincs megnyitva, elengedéskor megnyílik"
+
+msgid "Duvar kağıdı"
+msgstr "Háttérkép"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Háttérkép, világos"
+
+msgid "Windows'a uyan"
+msgstr "Windows követése"
+
+msgid "Cam"
+msgstr "Üveg"
+
+msgid "Cam, açık"
+msgstr "Üveg, világos"
+
+msgid "Grafit"
+msgstr "Grafit"
+
+msgid "Tam siyah"
+msgstr "Tiszta fekete"
+
+msgid "Gece mavisi"
+msgstr "Éjkék"
+
+msgid "Orman"
+msgstr "Erdő"
+
+msgid "Mürdüm"
+msgstr "Szilva"
+
+msgid "Kahve"
+msgstr "Kávé"
+
+msgid "Vişne"
+msgstr "Cseresznye"
+
+msgid "Kâğıt"
+msgstr "Papír"
+
+msgid "Bulut"
+msgstr "Felhő"
+
+msgid "Nane"
+msgstr "Menta"
+
+msgid "Lavanta"
+msgstr "Levendula"
+
+msgid "Şeftali"
+msgstr "Barack"
+
+msgid "Gül"
+msgstr "Rózsa"
+
+msgid "Temanınki"
+msgstr "A témából"
+
+msgid "Mavi"
+msgstr "Kék"
+
+msgid "Turkuaz"
+msgstr "Türkiz"
+
+msgid "Yeşil"
+msgstr "Zöld"
+
+msgid "Sarı"
+msgstr "Sárga"
+
+msgid "Turuncu"
+msgstr "Narancs"
+
+msgid "Kırmızı"
+msgstr "Piros"
+
+msgid "Pembe"
+msgstr "Rózsaszín"
+
+msgid "Mor"
+msgstr "Lila"
+
+msgid "Renksiz"
+msgstr "Színtelen"
+
+msgid "Yumuşak"
+msgstr "Puha"
+
+msgid "Yuvarlak"
+msgstr "Kerekített"
+
+msgid "Köşeli"
+msgstr "Szögletes"
+
+msgid "Adacıklar"
+msgstr "Szigetek"
+
+msgid "Tek şerit"
+msgstr "Egyetlen sáv"
+
+msgid "Zeminsiz"
+msgstr "Háttér nélkül"
+
+msgid "Klasik"
+msgstr "Klasszikus"
+
+msgid "Zar at"
+msgstr "Dobókocka"
+
+msgid "Yazı tura"
+msgstr "Pénzfeldobás"
+
+msgid "Karar ver"
+msgstr "Döntés"
+
+msgid "gün"
+msgstr "nap"
+
+msgid "yılbaşına"
+msgstr "újévig"
+
+msgid "{} gün"
+msgstr "{} nap"
+
+msgid "Mola zamanı"
+msgstr "Szünet ideje"
+
+msgid "Pomodoro bitti"
+msgstr "A Pomodoro véget ért"
+
+msgid "Çalışma zamanı"
+msgstr "Munkaidő"
+
+msgid "Mola bitti"
+msgstr "A szünet véget ért"
+
+msgid "çalış"
+msgstr "munka"
+
+msgid "mola"
+msgstr "szünet"
+
+msgid "DİSK"
+msgstr "LEMEZ"
+
+msgid "işlem"
+msgstr "folyamat"
+
+msgid "boş"
+msgstr "szabad"
+
+msgid "{} disk"
+msgstr "{} lemez"
+
+msgid "Dosya yok"
+msgstr "Nincsenek fájlok"
+
+msgid "Habere ulaşılamadı"
+msgstr "Hírek nem elérhetők"
+
+msgid "Yazı yok"
+msgstr "Nincs szöveg"
+
+msgid "Gizli yazı"
+msgstr "Rejtett szöveg"
+
+msgid "Biraz ara ver"
+msgstr "Tarts egy kis szünetet"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "{} perce dolgozol folyamatosan"
+
+msgid "Kapat"
+msgstr "Bezárás"
+
+msgid "Yok"
+msgstr "Nincs"
+
+msgid "Sessiz"
+msgstr "Némítva"
+
+msgid "İş yok"
+msgstr "Nincs feladat"
+
+msgid "bugün"
+msgstr "ma"
+
+msgid "yarın"
+msgstr "holnap"
+
+msgid "gecikti"
+msgstr "késett"
+
+msgid "Tarihli iş yok"
+msgstr "Nincs dátumozott feladat"
+
+msgid "{}, {} sonra"
+msgstr "{}, {} múlva"
+
+msgid "yağış"
+msgstr "csapadék"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Nincs mérés"
+
+msgid "doğuş"
+msgstr "napkelte"
+
+msgid "batış"
+msgstr "napnyugta"
+
+msgid "Süre doldu"
+msgstr "Lejárt az idő"
+
+msgid "Not ekle"
+msgstr "Jegyzet hozzáadása"
+
+msgid "kapalı"
+msgstr "kikapcsolva"
+
+msgid "{} çıkış"
+msgstr "{} vége"
+
+msgid "Mesai bitti"
+msgstr "Vége a munkaidőnek"
+
+msgid "{}/{} dk"
+msgstr "{}/{} perc"
+
+msgid "Alışkanlık ekle"
+msgstr "Szokás hozzáadása"
+
+msgid "Yazı"
+msgstr "Fej"
+
+msgid "Tura"
+msgstr "Írás"
+
+msgid "Evet"
+msgstr "Igen"
+
+msgid "Hayır"
+msgstr "Nem"
+
+msgid "Bir bardak ekle"
+msgstr "Egy pohár hozzáadása"
+
+msgid "Bakılıyor…"
+msgstr "Ellenőrzés…"
+
+msgid "İndiriliyor…"
+msgstr "Letöltés…"
+
+msgid "{} hazır"
+msgstr "{} kész"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "A legújabb verziót használod"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Nem sikerült beolvasni a kiadott verziót"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Még nincs kiadott verzió"
+
+msgid "GitHub {} döndürdü"
+msgstr "A GitHub válasza: {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "A letöltött fájl sérült, nem lett telepítve"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Nem sikerült a helyére tenni az új verziót"
+
+msgid "İyi"
+msgstr "Jó"
+
+msgid "Makul"
+msgstr "Közepes"
+
+msgid "Kötü"
+msgstr "Rossz"
+
+msgid "Çok kötü"
+msgstr "Nagyon rossz"
+
+msgid "Tehlikeli"
+msgstr "Veszélyes"
+
+msgid "Güneşli"
+msgstr "Napos"
+
+msgid "Parçalı bulutlu"
+msgstr "Részben felhős"
+
+msgid "Az bulutlu"
+msgstr "Többnyire derült"
+
+msgid "Bulutlu"
+msgstr "Felhős"
+
+msgid "Sisli"
+msgstr "Ködös"
+
+msgid "Çisenti"
+msgstr "Szitálás"
+
+msgid "Yağmurlu"
+msgstr "Esős"
+
+msgid "Karlı"
+msgstr "Havas"
+
+msgid "Sağanak yağışlı"
+msgstr "Záporok"
+
+msgid "Fırtınalı"
+msgstr "Viharos"
+
+msgid "Temel"
+msgstr "Alapok"
+
+msgid "Saatler"
+msgstr "Órák"
+
+msgid "Hava durumu"
+msgstr "Időjárás"
+
+msgid "Üretkenlik"
+msgstr "Hatékonyság"
+
+msgid "Sistem"
+msgstr "Rendszer"
+
+msgid "Finans"
+msgstr "Pénzügy"
+
+msgid "Haber"
+msgstr "Hírek"
+
+msgid "Uygulama ve dosya"
+msgstr "Alkalmazások és fájlok"
+
+msgid "Ses ve ekran"
+msgstr "Hang és képernyő"
+
+msgid "Araçlar"
+msgstr "Eszközök"
+
+msgid "Açık pencereler"
+msgstr "Nyitott ablakok"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "A megnyitott ablakok ikonjai."
+
+msgid "Uygulamalar"
+msgstr "Alkalmazások"
+
+msgid "Dinamik ada"
+msgstr "Dinamikus sziget"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Óra, zene és időzítő. Kattints a panel megnyitásához."
+
+msgid "Uygulama aramasını açar."
+msgstr "Megnyitja az alkalmazáskeresőt."
+
+msgid "Arama kutusu"
+msgstr "Keresőmező"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Alkalmazásokat, fájlokat és beállításokat keres."
+
+msgid "Hızlı panel"
+msgstr "Gyorspanel"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Hálózat, Bluetooth, hang és fényerő. Görgess a hangerő módosításához."
+
+msgid "Tepsi"
+msgstr "Tálcaikonok"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "A háttérben futó alkalmazások."
+
+msgid "Düzenle"
+msgstr "Szerkesztés"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Megnyitja a sáv szerkesztőjét."
+
+msgid "Ayraç"
+msgstr "Elválasztó"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Vékony vonal két widget között."
+
+msgid "Ayraç 2"
+msgstr "Elválasztó 2"
+
+msgid "Ayraç 3"
+msgstr "Elválasztó 3"
+
+msgid "Boşluk"
+msgstr "Térköz"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Üres hely két widget között."
+
+msgid "Boşluk 2"
+msgstr "Térköz 2"
+
+msgid "Saat ve tarih"
+msgstr "Óra és dátum"
+
+msgid "Saat ve tarih."
+msgstr "Idő és dátum."
+
+msgid "Saniyeli saat"
+msgstr "Másodperces óra"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Az idő másodpercekkel."
+
+msgid "Akrepli saat"
+msgstr "Analóg óra"
+
+msgid "Küçük akrepli saat."
+msgstr "Kis mutatós óra."
+
+msgid "Yaprak saat"
+msgstr "Lapozós óra"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Régi vasútállomások lapozós órája."
+
+msgid "Yazıyla saat"
+msgstr "Szöveges óra"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Szavakkal írja ki az időt."
+
+msgid "İkili saat"
+msgstr "Bináris óra"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Óra és perc számok helyett fényekkel."
+
+msgid "Dünya saati"
+msgstr "Világóra"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Idő egy másik városban. Görgess a váltáshoz, kattints az összeshez."
+
+msgid "Dünya ortak saati."
+msgstr "Koordinált világidő."
+
+msgid "Takvim yaprağı"
+msgstr "Naptárlap"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "A mai nap neve és száma."
+
+msgid "Hafta numarası"
+msgstr "Hétszám"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Az év hányadik hete."
+
+msgid "Günün ilerleyişi"
+msgstr "A nap előrehaladása"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Mennyi telt el a napból."
+
+msgid "Yılın ilerleyişi"
+msgstr "Az év előrehaladása"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Mennyi telt el az évből."
+
+msgid "Yılbaşına kalan"
+msgstr "Visszaszámlálás újévig"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Hány nap van hátra újévig."
+
+msgid "Ay evresi"
+msgstr "Holdfázis"
+
+msgid "Ayın bu geceki hali."
+msgstr "A Hold mai állása."
+
+msgid "Kronometre"
+msgstr "Stopper"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Kattints a megnyitáshoz, középső gombbal indítsd vagy állítsd meg."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Kattints az idő beállításához, középső gombbal kapcsold be vagy ki."
+
+msgid "Mesai bitimi"
+msgstr "Munkaidő vége"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "A munkaidő végéig hátralévő idő. Kattints az óra beállításához."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Jelenlegi hőmérséklet és óránkénti előrejelzés."
+
+msgid "Yarının havası"
+msgstr "Holnapi időjárás"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "A holnapi legmagasabb és legalacsonyabb hőmérséklet."
+
+msgid "Saatlik hava"
+msgstr "Óránkénti időjárás"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "A következő négy óra időjárása."
+
+msgid "Yağış ihtimali"
+msgstr "Eső valószínűsége"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "A következő órák legnagyobb esővalószínűsége."
+
+msgid "Rüzgar"
+msgstr "Szél"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "A szél sebessége és iránya."
+
+msgid "Nem"
+msgstr "Páratartalom"
+
+msgid "Havadaki nem oranı."
+msgstr "A levegő páratartalma."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "A mai legmagasabb UV-index."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Napkelte és napnyugta"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "A következő napkelte vagy napnyugta."
+
+msgid "Hava kalitesi"
+msgstr "Levegőminőség"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Európai levegőminőségi index. Az alacsonyabb érték jobb."
+
+msgid "Ajanda"
+msgstr "Napirend"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Naptár és teendők együtt: a következő feladat és a mai idővonal."
+
+msgid "Sıradaki iş"
+msgstr "Következő feladat"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "A teendőlistád első eleme."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Feladatok haladása"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Hány teendő készült el."
+
+msgid "Bugünün işleri"
+msgstr "Mai feladatok"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "A mára felvett feladatok száma."
+
+msgid "Yaklaşan gün"
+msgstr "Közelgő dátum"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "A legközelebbi határidős feladat és a hátralévő napok."
+
+msgid "Zamanlayıcı"
+msgstr "Időzítő"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Kattints az idő beállításához, középső gombbal indítsd vagy szüneteltesd."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Munka- és szünetidőzítő. Kattints a beállításhoz, középső gombbal indítsd."
+
+msgid "Alışkanlıklar"
+msgstr "Szokások"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "A ma teljesített szokásaid."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "A megszakítás nélküli munkaidőd; jelzi, ha lejárt. Kattints a beállításhoz."
+
+msgid "Ekran süresi"
+msgstr "Képernyőidő"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "A ma a gép előtt töltött idő."
+
+msgid "Son kopyalanan"
+msgstr "Utoljára másolt"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "A vágólapon lévő szöveg. Csak a memóriában marad, kattints az előzményekhez."
+
+msgid "Not"
+msgstr "Jegyzet"
+
+msgid "Su"
+msgstr "Víz"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Megivott poharak. Középső gombbal adj hozzá, kattints a cél beállításához."
+
+msgid "Sayaç"
+msgstr "Számláló"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Számolj görgetéssel vagy középső gombbal, kattints a beállításhoz."
+
+msgid "Selamlama"
+msgstr "Köszöntés"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Rövid köszöntés a napszaknak megfelelően."
+
+msgid "Bellek kullanımı."
+msgstr "Memóriahasználat."
+
+msgid "İşlemci kullanımı."
+msgstr "Processzorhasználat."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Videokártya-használat."
+
+msgid "İşlemci grafiği"
+msgstr "Processzorgrafikon"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "A processzorhasználat legutóbbi értékei."
+
+msgid "Sistem çubukları"
+msgstr "Rendszersávok"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Processzor, memória, videokártya és lemez együtt."
+
+msgid "En çok bellek"
+msgstr "Legtöbb memória"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "A legtöbb memóriát használó alkalmazás."
+
+msgid "İşlem sayısı"
+msgstr "Folyamatok száma"
+
+msgid "Çalışan işlem sayısı."
+msgstr "A futó folyamatok száma."
+
+msgid "Windows diskinde boş yer."
+msgstr "Szabad hely a Windows lemezén."
+
+msgid "Diskler"
+msgstr "Lemezek"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Összes szabad hely az összes lemezen."
+
+msgid "Ağ hızı"
+msgstr "Hálózati sebesség"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Jelenlegi letöltési és feltöltési sebesség."
+
+msgid "Bağlantı"
+msgstr "Kapcsolat"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "A hálózatod neve."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Oda-vissza válaszidő az internethez."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "A számítógép hálózati címe. Kattints a részletekért."
+
+msgid "Kulaklık şarjı"
+msgstr "Fejhallgató töltöttsége"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "A vezeték nélküli vagy Bluetooth-fejhallgatód töltöttsége."
+
+msgid "Pil yüzdesi."
+msgstr "Akkumulátor százaléka."
+
+msgid "Açık kalma süresi"
+msgstr "Üzemidő"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Mióta van bekapcsolva a számítógép."
+
+msgid "Piyasalar"
+msgstr "Piacok"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Valuták, arany, kripto és részvények együtt."
+
+msgid "Dolar kaç lira."
+msgstr "Dollár árfolyama lírában."
+
+msgid "Euro kaç lira."
+msgstr "Euró árfolyama lírában."
+
+msgid "Sterlin kaç lira."
+msgstr "Font árfolyama lírában."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Egy gramm arany ára az unciaár alapján."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin ára dollárban."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum ára dollárban."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "A Borsa Istanbul indexe."
+
+msgid "Hisse"
+msgstr "Részvény"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Egyetlen részvény. Görgess a váltáshoz."
+
+msgid "Döviz çevirici"
+msgstr "Valutaváltó"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Írj be egy összeget, és nézd meg más pénznemekben."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Friss hírek. Görgess köztük, kattints a listához."
+
+msgid "Dünya haberleri"
+msgstr "Világhírek"
+
+msgid "Dünyadan son haberler."
+msgstr "A legfrissebb hírek a világból."
+
+msgid "Ekonomi haberleri"
+msgstr "Gazdasági hírek"
+
+msgid "Ekonomiden son haberler."
+msgstr "A legfrissebb gazdasági hírek."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "A legfrissebb tudományos és technológiai hírek."
+
+msgid "Spor haberleri"
+msgstr "Sporthírek"
+
+msgid "Spordan son haberler."
+msgstr "A legfrissebb sporthírek."
+
+msgid "Sağlık haberleri"
+msgstr "Egészségügyi hírek"
+
+msgid "Sağlıktan son haberler."
+msgstr "A legfrissebb egészségügyi hírek."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "A legfrissebb kulturális és művészeti hírek."
+
+msgid "Sık açtıkların"
+msgstr "Kedvenceid"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "A leggyakrabban megnyitott alkalmazások."
+
+msgid "Son dosya"
+msgstr "Legutóbbi fájl"
+
+msgid "En son açtığın dosya."
+msgstr "Az utoljára megnyitott fájl."
+
+msgid "Son indirilen"
+msgstr "Legutóbbi letöltés"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Az utoljára letöltött fájl. Kattints a listához."
+
+msgid "Pencere sayısı"
+msgstr "Ablakok száma"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "A nyitott ablakok száma. Kattints az ablakváltóhoz."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Megnyitja a Fájlkezelőt."
+
+msgid "İndirilenler"
+msgstr "Letöltések"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Megnyitja a Letöltések mappát."
+
+msgid "Belgeler"
+msgstr "Dokumentumok"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Megnyitja a Dokumentumok mappát."
+
+msgid "Resimler"
+msgstr "Képek"
+
+msgid "Resimler klasörünü açar."
+msgstr "Megnyitja a Képek mappát."
+
+msgid "Ekran görüntüleri"
+msgstr "Képernyőképek"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Megnyitja a Képernyőképek mappát."
+
+msgid "Çöp kutusu"
+msgstr "Lomtár"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "A benne lévő fájlok száma. Kattintásra megnyílik, nem üríti ki."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Kis méretűre teszi az összes ablakot, újabb kattintásra visszaállítja."
+
+msgid "Görev görünümü"
+msgstr "Feladatnézet"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Megnyitja a Windows feladatnézetét."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Megnyitja a Feladatkezelőt."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Görgetéssel hangerő, kattintással némítás."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Kattintással némítja vagy visszakapcsolja a mikrofont."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Görgetéssel képernyőfényerő."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Átváltja a Windowst sötét és világos mód között."
+
+msgid "Çalan parça"
+msgstr "Most játszott"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "A jelenlegi dal borítója és címe. Kattintásra szünetelteti."
+
+msgid "Müzik düğmeleri"
+msgstr "Zenevezérlők"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Előző, szünet, következő."
+
+msgid "Windows ayarlarını açar."
+msgstr "Megnyitja a Windows Gépházat."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Zárolja a számítógépet."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "A kijelölt területről készít képernyőképet."
+
+msgid "Hesap makinesi"
+msgstr "Számológép"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "A sávon megnyíló gyors számológép."
+
+msgid "Pano geçmişi"
+msgstr "Vágólap előzményei"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Megnyitja a másolt elemek listáját."
+
+msgid "Şifre üret"
+msgstr "Jelszó generálása"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "16 karakteres véletlen jelszót tesz a vágólapra."
+
+msgid "Zar"
+msgstr "Dobókocka"
+
+msgid "Tıklayınca zar atar."
+msgstr "Kattintásra dob a kockával."
+
+msgid "Tıklayınca para atar."
+msgstr "Kattintásra feldob egy érmét."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Ha nem tudsz dönteni, kattints: igen vagy nem?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Munka, játék, iskola: külön sáv mindegyikhez. Görgess a váltáshoz, kattints a listához."
+
+msgid "Dosya rafı"
+msgstr "Fájlpolc"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Húzd a fájlokat a sávra, és itt várnak rád. Aztán húzd őket bárhová."
+
+msgid "Hazır metinler"
+msgstr "Szövegtöredékek"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Gyakran beírt szövegek. Kattintásra odailleszti, ahol épp írsz."
+
+msgid "Renk seçici"
+msgstr "Színválasztó"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Kimásolja a képernyőn lévő bármely szín kódját."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Szöveg másolása képernyőről"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Kiolvassa és kimásolja a kijelölt terület szövegét. A kép nem hagyja el a géped."
+
+msgid "Dünya saatleri"
+msgstr "Világórák"
+
+msgid "Takvim"
+msgstr "Naptár"
+
+msgid "Güneş"
+msgstr "Nap"
+
+msgid "Beş günlük hava"
+msgstr "Ötnapos előrejelzés"
+
+msgid "Yapılacaklar"
+msgstr "Teendők"
+
+msgid "Bellek kullananlar"
+msgstr "Memóriahasználók"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Fejhallgató és eszközök"
+
+msgid "Grafik"
+msgstr "Grafikon"
+
+msgid "Haberler"
+msgstr "Hírek"
+
+msgid "Müzik"
+msgstr "Zene"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Nem sikerült beolvasni a hálózatokat. Lehet, hogy engedélyezned kell a helymeghatározást a Windowsban."
+
+msgid "Ağlar aranamadı."
+msgstr "Nem sikerült hálózatokat keresni."
+
+msgid "Parola yanlış."
+msgstr "Hibás jelszó."
+
+msgid "Bağlanılamadı."
+msgstr "Nem sikerült csatlakozni."
+
+msgid "Ağlar aranıyor…"
+msgstr "Hálózatok keresése…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Csatlakozás ehhez: {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Húzz ide widgeteket."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Üres tábla. Kattints jobb gombbal a szerkesztéshez."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Írj be egy várost, nyomj Entert"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Az időjárás az open-meteo.com oldalról jön. Csak a beírt város nevét küldi el."
+
+msgid "Yeniden dene"
+msgstr "Próbáld újra"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Új feladat, nyomj Entert"
+
+msgid "{} için görev"
+msgstr "Feladat ehhez: {}"
+
+msgid "Liste boş."
+msgstr "A lista üres."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Írd le, ami eszedbe jut, automatikusan menti."
+
+msgid "Bir bardak daha"
+msgstr "Még egy pohár"
+
+msgid "Tutar"
+msgstr "Összeg"
+
+msgid "Çalan bir şey yok"
+msgstr "Semmi sem szól"
+
+msgid "Burası boş"
+msgstr "Itt nincs semmi"
+
+msgid "Sonuç yok"
+msgstr "Nincs találat"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "A másolt szövegek, képek és fájlok itt várakoznak. Csak a memóriában maradnak; a rögzítettek újraindítás után is megmaradnak."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Keresés a másolt elemekben"
+
+msgid "Tut ve sürükle"
+msgstr "Fogd meg és húzd"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Kattints a szín másolásához. Esc: mégse."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Húzd az egeret a szöveg fölött a kijelöléshez. Esc: mégse."
+
+msgid "Klasör adı"
+msgstr "Mappa neve"
+
+msgid "Paneli düzenle"
+msgstr "Panel szerkesztése"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Húzd a kártyákat, alul válassz újakat."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "A panel üres. A ceruzával adhatsz hozzá kártyákat."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Válaszd ki, mi jelenjen meg"
+
+msgid "Pil %{}"
+msgstr "Akkumulátor {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Akkumulátor {}%, töltődik"
+
+msgid "Ağ parolası"
+msgstr "Hálózati jelszó"
+
+msgid "Bağlan"
+msgstr "Csatlakozás"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Jelenleg egyetlen alkalmazás sem ad ki hangot."
+
+msgid "Uygulama sesleri"
+msgstr "Alkalmazáshangerők"
+
+msgid "En çok kullandıkların"
+msgstr "Leggyakrabban használtak"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Kattints arra, amit ide szeretnél tenni: „{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Eltávolítás mappából"
+
+msgid "Klasöre ekle"
+msgstr "Hozzáadás mappához"
+
+msgid "Uygula"
+msgstr "Alkalmaz"
+
+msgid "Klasörünü göster"
+msgstr "Megjelenítés mappában"
+
+msgid "Uygulama ara"
+msgstr "Alkalmazások keresése"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Alkalmazás, fájl, beállítás keresése vagy számolás"
+
+msgid "Widget'lar"
+msgstr "Widgetek"
+
+msgid "Görünüm"
+msgstr "Megjelenés"
+
+msgid "Widget ara"
+msgstr "Widget keresése"
+
+msgid "Bu adda bir widget yok"
+msgstr "Nincs ilyen nevű widget"
+
+msgid "Vurgu rengi"
+msgstr "Kiemelőszín"
+
+msgid "Köşeler"
+msgstr "Sarkok"
+
+msgid "Bar düzeni"
+msgstr "Sáv stílusa"
+
+msgid "Doluluk"
+msgstr "Átlátszatlanság"
+
+msgid "Kalınlık"
+msgstr "Vastagság"
+
+msgid "{} piksel"
+msgstr "{} képpont"
+
+msgid "Dil"
+msgstr "Nyelv"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "A frissítések a Microsoft Store-ból érkeznek."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Új verziót csak akkor ellenőriz, ha rákattintasz. Semmilyen adatot nem küld el."
+
+msgid "Güncelle"
+msgstr "Frissítés"
+
+msgid "Denetle"
+msgstr "Ellenőrzés"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Húzd a sávra vagy kattints. A sávról lehúzva eltávolíthatod."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "A klasszikus stílus külön tárolja a widgetjeit. Ha visszaváltasz, a régiek változatlanul visszatérnek."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "A választásod azonnal életbe lép."
+
+msgid "Ayar dosyasını aç"
+msgstr "Beállításfájl megnyitása"
+
+msgid "Ara"
+msgstr "Keresés"
+
+msgid "Pil yok"
+msgstr "Nincs akkumulátor"
+
+msgid "Müzik yok"
+msgstr "Nincs zene"
+
+msgid "Açık pencere yok"
+msgstr "Nincs nyitott ablak"
+
+msgid "Önceki"
+msgstr "Előző"
+
+msgid "Sonraki"
+msgstr "Következő"
+
+msgid "Oynat"
+msgstr "Lejátszás"
+
+msgid "Sil"
+msgstr "Törlés"
+
+msgid "Hepsini sil"
+msgstr "Összes törlése"
+
+msgid "Geri"
+msgstr "Vissza"
+
+msgid "Geri al"
+msgstr "Visszavonás"
+
+msgid "İleri al"
+msgstr "Ismét"
+
+msgid "Uyut"
+msgstr "Alvás"
+
+msgid "Yeniden başlat"
+msgstr "Újraindítás"
+
+msgid "Bilgisayarı kapat"
+msgstr "Leállítás"
+
+msgid "Resim"
+msgstr "Kép"
+
+msgid "UV endeksi"
+msgstr "UV-index"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "hét"
+
+msgid "nem"
+msgstr "páratartalom"
+
+msgid "bardak"
+msgstr "pohár"
+
+msgid "kurulu"
+msgstr "beállítva"
+
+msgid "km/sa {}"
+msgstr "{} km/h"
+
+msgid "zamanlayıcı"
+msgstr "időzítő"
+
+msgid "Alarm"
+msgstr "Ébresztő"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Telepítve, újraindítás"
+
+msgid "Ekran görüntüsü"
+msgstr "Képernyőkép"
+
+msgid "Dikkat istiyor"
+msgstr "Figyelmet igényel"
+
+msgid "Etkin"
+msgstr "Aktív"
+
+msgid "Simge durumunda"
+msgstr "Kis méretű"
+
+msgid "Açık değil"
+msgstr "Nincs nyitva"
+
+msgid "{} ile aç"
+msgstr "Megnyitás ezzel: {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Ez az alkalmazás nem tudta megnyitni a fájlt"
+
+msgid "Hizalama"
+msgstr "Igazítás"
+
+msgid "Solda"
+msgstr "Balra"
+
+msgid "Ortada"
+msgstr "Középre"
+
+msgid "Sağda"
+msgstr "Jobbra"
+
+msgid "Üstte"
+msgstr "Felül"
+
+msgid "Altta"
+msgstr "Alul"
+
+msgid "Sabitle"
+msgstr "Rögzítés"
+
+msgid "Sabitlenemedi"
+msgstr "Nem sikerült rögzíteni"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Nincs több hely a rögzített elemeknek"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Minden törlése a rögzítettek kivételével"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "A jelszónak tűnő szövegeket nem menti lemezre"
+
+msgid "Açılamadı"
+msgstr "Nem sikerült megnyitni"
+
+msgid "Solis'e hoş geldin"
+msgstr "Üdv a Solisban"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "A Windows mely feladatait vegye át a Solis?"
+
+msgid "Önce dene"
+msgstr "Előbb kipróbálom"
+
+msgid "Başla"
+msgstr "Indítás"
+
+msgid "Dosya Gezgini"
+msgstr "Fájlkezelő"
+
+msgid "Renk"
+msgstr "Szín"
+
+msgid "Kendi rengi"
+msgstr "Saját szín"
+
+msgid "Bedava oyun"
+msgstr "Ingyenes játék"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Az Epic Games aktuális ingyenes játéka és a hátralévő idő."
+
+msgid "Steam indirimleri"
+msgstr "Steam-akciók"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "A Steam kiemelt akciói. Görgess a böngészéshez, kattints a listához."
+
+msgid "Uygulama süreleri"
+msgstr "Alkalmazásidő"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Mennyi időt töltöttél az egyes alkalmazásokban. Nem hagyja el a géped."
+
+msgid "Bedava oyunlar"
+msgstr "Ingyenes játékok"
+
+msgid "Yılbaşı efekti"
+msgstr "Újévi effekt"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Az áruház nem érhető el"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Az áruház nem érhető el, hamarosan újrapróbáljuk."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Jelenleg nincs ingyenes játék"
+
+msgid "Şu an indirim yok"
+msgstr "Jelenleg nincs akció"
+
+msgid "Saymaya başladı"
+msgstr "Számlálás elindítva"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Számlálás elindítva. Egy alkalmazás egy perc használat után jelenik meg itt."
+
+msgid "Bedava"
+msgstr "Ingyenes"
+
+msgid "Sırada"
+msgstr "Következik"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% kedvezmény, korábban {}"
+
+msgid "Son 7 gün"
+msgstr "Elmúlt 7 nap"
+
+msgid "{} kaldı"
+msgstr "{} van hátra"
+
+msgid "{} sonra"
+msgstr "{} múlva"
+
+msgid "Diğer uygulamalar"
+msgstr "További alkalmazások"
+
+msgid "Saniyeyi göster"
+msgstr "Másodpercek megjelenítése"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Ez az alkalmazás nem ad ki hangot"
+
+msgid "Yeni not"
+msgstr "Új jegyzet"
+
+msgid "{} harf"
+msgstr "{} karakter"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Ez a nap üres. Írd be alul: holnap 15:00 fogorvos"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Új feladat: holnap 15:00 fogorvos"
+
+msgid "Henüz not yok"
+msgstr "Még nincsenek jegyzetek"
+
+msgid "Bulunamadı"
+msgstr "Nem található"
+
+msgid "Not rengi {}"
+msgstr "Jegyzet színe {}"
+
+msgid "Üstte tut"
+msgstr "Mindig felül"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "A jegyzetfüzeted. Kattints, és a jegyzeteid színesben nyílnak meg."
+
+msgid "Notlar"
+msgstr "Jegyzetek"
+
+msgid "Tuşlar"
+msgstr "Billentyűk"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Nyomd meg a ceruzát, és válaszd ki a kívánt billentyűket."
+
+msgid "Hızlı ayarlar"
+msgstr "Gyorsbeállítások"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Tanulás, játék, munka: rendezd el az alkalmazásaidat a képernyőn. Egy kattintás megnyitja és elrendezi őket."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Tanulás, játék, munka: egy kattintás megnyitja és a helyére teszi az alkalmazásaidat."
+
+msgid "Yeni düzen"
+msgstr "Új elrendezés"
+
+msgid "Diğerlerini küçült"
+msgstr "Többi kis méretűre"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Vagy mentsd el a jelenlegi ablakokat egy név alatt"
+
+msgid "Bölünüş {}"
+msgstr "Felosztás {}"
+
+msgid "Uygulama seç"
+msgstr "Válassz alkalmazást"
+
+msgid "Düzenin adı"
+msgstr "Elrendezés neve"
+
+msgid "Ders"
+msgstr "Tanulás"
+
+msgid "Oyun"
+msgstr "Játék"
+
+msgid "İş"
+msgstr "Munka"
+
+msgid "Kaydet"
+msgstr "Mentés"
+
+msgid "Aranıyor"
+msgstr "Keresés"
+
+msgid "GIF indirilemedi"
+msgstr "Nem sikerült letölteni a GIF-et"
+
+msgid "Emoji grubu {}"
+msgstr "Emoji-csoport {}"
+
+msgid "Ten rengi"
+msgstr "Bőrszín"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Szimbólumok"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Emoji keresése, jobb gombbal gyűjtés"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "A Windows-értesítések olvasási engedélye ki van kapcsolva"
+
+msgid "{} bildirim"
+msgstr "{} értesítés"
+
+msgid "Gönderildi"
+msgstr "Elküldve"
+
+msgid "Gönderiliyor"
+msgstr "Küldés"
+
+msgid "Sunucu bulunamadı"
+msgstr "A kiszolgáló nem található"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "A cím vagy az alkalmazásjelszó nem lett elfogadva"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "A kiszolgáló bontotta a kapcsolatot"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "A címzett címe nem tűnik helyesnek"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Írd be újra az alkalmazásjelszót"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Írd be a címedet és az alkalmazásjelszavadat"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Az Outlook és a Hotmail kikapcsolta az alkalmazásjelszavakat, ezek a fiókok nem kapcsolódhatnak"
+
+msgid "Bağlanıyor"
+msgstr "Csatlakozás"
+
+msgid "Bu postada yazı yok"
+msgstr "Ez a levél nem tartalmaz szöveget"
+
+msgid "Konu yok"
+msgstr "Nincs tárgy"
+
+msgid "{} yeni posta"
+msgstr "{} új levél"
+
+msgid "Ekler: {}"
+msgstr "Mellékletek: {}"
+
+msgid "Gönder"
+msgstr "Küldés"
+
+msgid "Postanı bağla"
+msgstr "Kapcsold össze a levelezésed"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "A géped közvetlenül csatlakozik a levelezőszerverhez. A jelszó a Windows tárolójában marad, senki más nem látja a leveleid."
+
+msgid "Posta adresin"
+msgstr "E-mail-címed"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Alkalmazásjelszó (nem a szokásos jelszavad)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Hol kapok ilyet?"
+
+msgid "Sunucular"
+msgstr "Szerverek"
+
+msgid "Yeni posta"
+msgstr "Új levél"
+
+msgid "Tarayıcıda aç"
+msgstr "Megnyitás böngészőben"
+
+msgid "Hesaptan çık"
+msgstr "Kijelentkezés"
+
+msgid "Gelen kutusu boş"
+msgstr "A beérkezett üzenetek mappája üres"
+
+msgid "Okumak için bir posta seç"
+msgstr "Válassz egy levelet az olvasáshoz"
+
+msgid "Kime: {}"
+msgstr "Címzett: {}"
+
+msgid "Kime"
+msgstr "Címzett"
+
+msgid "Konu"
+msgstr "Tárgy"
+
+msgid "Cevapla"
+msgstr "Válasz"
+
+msgid "Yazını buraya yaz"
+msgstr "Írd ide az üzeneted"
+
+msgid "Her şeye baktın"
+msgstr "Mindenre ránéztél"
+
+msgid "Bildirim ayarları"
+msgstr "Értesítési beállítások"
+
+msgid "Rahatsız etme"
+msgstr "Ne zavarjanak"
+
+msgid "Hepsini temizle"
+msgstr "Összes törlése"
+
+msgid "Bildirim yok"
+msgstr "Nincsenek értesítések"
+
+msgid "İzin sayfasını aç"
+msgstr "Engedélyoldal megnyitása"
+
+msgid "Bildirimi kaldır"
+msgstr "Értesítés bezárása"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "A géped és a leveleid értesítései egy helyen."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "A beérkezett leveleid: olvasd el, válaszolj, írj újat."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Megnyitja az emoji-, GIF- és szimbólumablakot."
+
+msgid "Posta"
+msgstr "Levelezés"
+
+msgid "Bilgisayar"
+msgstr "Számítógép"
+
+msgid "Bu deftere ad ver"
+msgstr "Nevezd el ezt a jegyzetfüzetet"
+
+msgid "Defter {}, {} not"
+msgstr "{} jegyzetfüzet, {} jegyzet"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Adj hozzá egy elemet, nyomj Entert"
+
+msgid "Liste"
+msgstr "Ellenőrzőlista"
+
+msgid "Hatırlat"
+msgstr "Emlékeztető"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Mikor? Például holnap 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "A GIF-ek jelenleg nem érhetők el"
+
+msgid "Güneş arkadaş"
+msgstr "Napocska barát"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "A Solis napocskája a sávon él: ugrál, kacsint, táncol a zenére, éjjel alszik. Kattints rá, hogy felviduljon."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Solis hangerőjelző a hangerőgombokhoz"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Nincs Windows hangerőablak, a szint a szigeten jelenik meg"
+
+msgid "Sabitlenenler"
+msgstr "Rögzítettek"
+
+msgid "Tümü"
+msgstr "Összes"
+
+msgid "Başlat'a sabitle"
+msgstr "Rögzítés a Start menühöz"
+
+msgid "Başlat'tan kaldır"
+msgstr "Levétel a Start menüről"
+
+msgid "5 dk sonra"
+msgstr "5 perc múlva"
+
+msgid "Petrol"
+msgstr "Benzin"
+
+msgid "Zeytin"
+msgstr "Olíva"
+
+msgid "Kehribar"
+msgstr "Borostyán"
+
+msgid "Çelik"
+msgstr "Acél"
+
+msgid "Kum"
+msgstr "Homok"
+
+msgid "Gökyüzü"
+msgstr "Égbolt"
+
+msgid "Limon"
+msgstr "Citrom"
+
+msgid "Kutup ışığı"
+msgstr "Sarki fény"
+
+msgid "Lagün"
+msgstr "Lagúna"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Bogyó"
+
+msgid "Pamuk şeker"
+msgstr "Vattacukor"
+
+msgid "Limonata"
+msgstr "Limonádé"
+
+msgid "Damla"
+msgstr "Csepp"
+
+msgid "Buğu"
+msgstr "Pára"
+
+msgid "Billur"
+msgstr "Kvarc"
+
+msgid "Sis"
+msgstr "Köd"
+
+msgid "Göl"
+msgstr "Tó"
+
+msgid "Hava"
+msgstr "Levegő"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Színes fények futnak végig a sávon"
+
+msgid "Yan uygulamalar"
+msgstr "Oldalsó alkalmazások"
+
+msgid "Yan uygulamalar 2"
+msgstr "Oldalsó alkalmazások 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Oldalsó alkalmazások 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Az ide húzott alkalmazásaid."
+
+msgid "Kaldır"
+msgstr "Eltávolítás"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Eltávolítod ezt: {}?"
+
+msgid "Evet, kaldır"
+msgstr "Igen, eltávolítom"
+
+msgid "Başa taşı"
+msgstr "Mozgatás előre"
+
+msgid "Uygulama ayarları"
+msgstr "Alkalmazásbeállítások"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "A Windows nem távolította el ezt az alkalmazást"
+
+msgid "Enerji tasarrufu"
+msgstr "Energiatakarékos mód"
+
+msgid "Yapay zekâ limitleri"
+msgstr "MI-limitek"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Mennyi fogyott el a Claude Code, a Codex és az Antigravity limitjeiből. Görgess a programválasztáshoz, kattints az összeshez."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "A Claude Code, a Codex vagy az Antigravity (agy) nem található ezen a gépen."
+
+msgid "Soruluyor…"
+msgstr "Lekérdezés…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "{} múlva nullázódik"
+
+msgid "{} saatlik limit"
+msgstr "{} órás limit"
+
+msgid "{} günlük limit"
+msgstr "{} napos limit"
+
+msgid "Haftalık limit"
+msgstr "Heti limit"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Nem vagy bejelentkezve, kattints a belépéshez"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Most nem válaszol"
+
+msgid "Hafif mod"
+msgstr "Nyugodt mód"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "A díszek mozdulatlanok maradnak, energiatakarékos módban is"
+
+msgid "Uygulamayı kapat"
+msgstr "Alkalmazás bezárása"
+
+msgid "Bar"
+msgstr "Sáv"
+
+msgid "Kısayollar"
+msgstr "Gyorsbillentyűk"
+
+msgid "Genel"
+msgstr "Általános"
+
+msgid "Tuş ata"
+msgstr "Billentyűk beállítása"
+
+msgid "Tuşlara bas"
+msgstr "Nyomd meg a billentyűket"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Kattints egy gombra jobb oldalt, majd nyomd meg egyszerre a kívánt billentyűket."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Szerkesztés befejezése"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Mikrofon némítása vagy bekapcsolása"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Zene lejátszása vagy szüneteltetése"
+
+msgid "Sonraki parça"
+msgstr "Következő szám"
+
+msgid "Önceki parça"
+msgstr "Előző szám"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Tartsd lenyomva mellette a Ctrl, Alt vagy Win billentyűt"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Minden programnak szüksége van ezekre a billentyűkre"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Ezek a billentyűk ezt írják: {}, válassz másikat"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "A Windows vagy egy másik program használja ezeket a billentyűket"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Amíg kipróbálod, a Windows tálcája és billentyűi változatlanok maradnak. Mindezt később a Beállításokban módosíthatod."
+
+msgid "Oku"
+msgstr "Olvasás"
+
+msgid "Barın yanında"
+msgstr "A sáv mellett"
+
+msgid "Sol üst köşede"
+msgstr "Bal felső sarok"
+
+msgid "Üst ortada"
+msgstr "Felül középen"
+
+msgid "Sağ üst köşede"
+msgstr "Jobb felső sarok"
+
+msgid "Sol alt köşede"
+msgstr "Bal alsó sarok"
+
+msgid "Alt ortada"
+msgstr "Alul középen"
+
+msgid "Sağ alt köşede"
+msgstr "Jobb alsó sarok"
+
+msgid "Bildirimlerin yeri"
+msgstr "Értesítések helye"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "A képernyőképek is itt jelennek meg. A Windows saját ablakának helyét a Windows dönti el."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Készített képernyőképek megjelenítése"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Bejövő értesítések megjelenítése"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Néhány másodpercig látszik az alább választott helyen"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Értesítések száma az ikonokon"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Eltűnik, amint ránézel az alkalmazásra"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Mégse: Esc, törlés: Backspace"
+
+msgid "Kendi kısayolların"
+msgstr "Saját gyorsbillentyűk"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Időjárás mértékegységei"
+
+msgid "Bu ekranda gizle"
+msgstr "Elrejtés ezen a kijelzőn"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Rejtett ezen a kijelzőn"
+
+msgid "Klavye dili"
+msgstr "Billentyűzet nyelve"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Nyelvi és billentyűzet-beállítások megnyitása"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "A nyelv, amin gépelsz. Kattints vagy görgess a másik billentyűzetre váltáshoz."
+
+msgid "Windows'un rengi"
+msgstr "Windows-szín"
+
+msgid "GIF ara"
+msgstr "GIF keresése"
+
+msgid "İfade ara"
+msgstr "Kaomoji keresése"
+
+msgid "Sembol ara"
+msgstr "Szimbólum keresése"
+
+msgid "Kendi renk geçişin"
+msgstr "Saját színátmenet"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Kattints üres helyre: új pont. Húzd le: törlődik."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Keverd ki a sáv színeit pontokkal"
+
+msgid "Renk noktası {}"
+msgstr "{}. színpont"
+
+msgid "Renk tonu"
+msgstr "Színárnyalat"
+
+msgid "Noktayı sil"
+msgstr "Pont törlése"
+
+msgid "Ters çevir"
+msgstr "Megfordítás"
+
+msgid "Rastgele"
+msgstr "Véletlen"
+
+msgid "Sadece logolar"
+msgstr "Csak ikonok"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "A sávon csak alkalmazások látszanak; a widgetjeid megmaradnak, és más stílussal visszatérnek."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

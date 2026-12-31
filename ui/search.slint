@@ -1,4 +1,7 @@
 import { Bezel, Theme, Motion, Icon, IconButton, Badge, Chip, Trail, Glass, Photo } from "theme.slint";
+import { StartIsland } from "widgets.slint";
+import { Data } from "data.slint";
+export { Data }
 
 export struct SearchRow {
     icon: image,
@@ -10,7 +13,7 @@ export struct SearchRow {
     letter: string,
     // Klasöre seçerken: uygulama klasörde.
     on: bool,
-    // 0 diğer, 1 uygulama, 2 dosya.
+    // 0 diğer, 1 uygulama, 2 dosya, 3 klasör.
     kind: int,
 }
 
@@ -21,8 +24,10 @@ component Face inherits Rectangle {
     in property <length> size: 34px;
     width: root.size;
     height: root.size;
-    if root.item.icon.width > 0: Photo { width: 100%; height: 100%; source: root.item.icon; }
-    if root.item.icon.width == 0: Badge { size: root.size; glyph: root.item.glyph; }
+    if root.item.kind == 3: Rectangle { border-radius: root.size * 0.3; background: Theme.pill; border-width: 1px; border-color: Theme.line; }
+    if root.item.kind == 3 && root.item.icon.width > 0: Photo { width: 72%; height: 72%; source: root.item.icon; }
+    if root.item.kind != 3 && root.item.icon.width > 0: Photo { width: 100%; height: 100%; source: root.item.icon; }
+    if root.item.kind != 3 && root.item.icon.width == 0: Badge { size: root.size; glyph: root.item.glyph; }
 }
 
 component Tick inherits Rectangle {
@@ -47,6 +52,8 @@ component PinTile inherits Rectangle {
     in property <SearchRow> item;
     in property <bool> chosen;
     in property <bool> movable;
+    // Üstüne bırakılırsa klasör olacak.
+    in property <bool> joining;
     accessible-role: button;
     accessible-label: root.item.title;
     accessible-action-default => { root.clicked(); }
@@ -57,7 +64,9 @@ component PinTile inherits Rectangle {
     callback dropped(length, length);
     out property <bool> dragging;
     border-radius: 14px;
-    background: root.chosen ? Theme.accent.with-alpha(24%) : touch.has-hover && !root.dragging ? Theme.pill : transparent;
+    border-width: root.joining ? 2px : 0px;
+    border-color: Theme.accent;
+    background: root.joining ? Theme.accent.with-alpha(18%) : root.chosen ? Theme.accent.with-alpha(24%) : touch.has-hover && !root.dragging ? Theme.pill : transparent;
     animate background { duration: 120ms; }
     Face {
         y: 13px - (touch.pressed ? -1px : touch.has-hover ? 3px : 0px);
@@ -79,20 +88,25 @@ component PinTile inherits Rectangle {
     }
     touch := TouchArea {
         property <bool> was;
+        // Simge farenin altında kaydığı için fark, son kaymanın üstüne eklenir.
+        property <length> by-x;
+        property <length> by-y;
         clicked => { if (!self.was) { root.clicked(); } }
         moved => {
             if (self.pressed && root.movable && (root.dragging || abs(self.mouse-x - self.pressed-x) + abs(self.mouse-y - self.pressed-y) > 8px)) {
                 root.dragging = true;
                 self.was = true;
-                root.dragged(self.mouse-x - self.pressed-x, self.mouse-y - self.pressed-y);
+                self.by-x += self.mouse-x - self.pressed-x;
+                self.by-y += self.mouse-y - self.pressed-y;
+                root.dragged(self.by-x, self.by-y);
             }
         }
         pointer-event(event) => {
-            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.was = false; }
+            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.was = false; self.by-x = 0px; self.by-y = 0px; }
             if (root.dragging && (event.kind == PointerEventKind.cancel || (event.kind == PointerEventKind.up && event.button == PointerEventButton.left))) {
                 root.dragging = false;
                 // Yarıda kesilen sürükleme yerine döner.
-                root.dropped(event.kind == PointerEventKind.cancel ? 0px : self.mouse-x - self.pressed-x, event.kind == PointerEventKind.cancel ? 0px : self.mouse-y - self.pressed-y);
+                root.dropped(event.kind == PointerEventKind.cancel ? 0px : self.by-x + self.mouse-x - self.pressed-x, event.kind == PointerEventKind.cancel ? 0px : self.by-y + self.mouse-y - self.pressed-y);
             }
             if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.menu(); }
         }
@@ -135,6 +149,20 @@ export component Search inherits Window {
     callback aside-action(int, int);
     callback row-menu(int);
     callback pin-moved(int, int);
+    callback pin-joined(int, int);
+    // Açık klasör.
+    in property <bool> group-open;
+    in property <string> group-name;
+    // Yazılmakta olan ad; kapanırken `group-name`den farklıysa o olur.
+    in-out property <string> group-text;
+    in property <[SearchRow]> group-apps;
+    in-out property <int> group-selected: -1;
+    callback group-chosen(int, bool);
+    callback group-menu(int);
+    callback group-moved(int, int);
+    callback group-out(int);
+    callback group-renamed(string);
+    callback group-closed();
     callback open-settings();
     callback open-person();
     callback person-menu();
@@ -144,11 +172,16 @@ export component Search inherits Window {
     public function reset() {
         input.text = "";
         root.powering = false;
+        root.from = -1;
         view.content-y = 0px;
         input.focus();
     }
     public function rewind() { view.content-y = 0px; }
 
+    // Ada yalnızca Başlat'ta durur, yazmaya başlayınca çekilir.
+    property <bool> isle: root.start && root.grid && root.picking == "" && root.height > 400px;
+    property <length> lift: root.isle ? 58px : 0px;
+    animate lift { duration: root.open ? 220ms : 0ms; easing: Motion.soft; }
     property <int> base: root.aside.length;
     property <int> total: root.base + root.results.length;
     property <int> tops: root.base - root.pins;
@@ -170,6 +203,12 @@ export component Search inherits Window {
     property <int> to: clamp(floor((floor(max(0, root.from) / root.across) * root.tall + root.shift-y + root.tall / 2) / root.tall), 0, floor((root.pins - 1) / root.across)) * root.across
         + clamp(floor((mod(max(0, root.from), root.across) * root.cell + root.shift-x + root.cell / 2) / root.cell), 0, root.across - 1);
     property <int> spot: min(root.to, root.pins - 1);
+    // Simge başka bir simgenin tam üstünde: bırakılınca klasör olurlar.
+    property <float> aim-x: mod(max(0, root.from), root.across) + root.shift-x / root.cell + 0.5;
+    property <float> aim-y: floor(max(0, root.from) / root.across) + root.shift-y / root.tall + 0.5;
+    property <int> onto: root.from >= 0 && root.to != root.from && root.to < root.pins && root.aside[root.from].kind != 3
+        && floor(root.aim-x) == mod(root.to, root.across) && floor(root.aim-y) == floor(root.to / root.across)
+        && abs(root.aim-x - floor(root.aim-x) - 0.5) < 0.27 && abs(root.aim-y - floor(root.aim-y) - 0.5) < 0.3 ? root.to : -1;
     function row-top(i: int) -> length {
         i < root.pins ? root.pins-at + floor(i / root.across) * root.tall
             : i < root.base ? root.tops-at + floor((i - root.pins) / root.across) * root.tall
@@ -241,10 +280,12 @@ export component Search inherits Window {
         animate y { duration: root.open ? 240ms : 140ms; easing: Motion.soft; }
         animate opacity { duration: 120ms; }
 
+        if root.isle: StartIsland { x: (parent.width - self.width) / 2; y: 18px; room: parent.width - 44px; awake: root.open; }
+
         // Arama kutusu.
         Rectangle {
             x: 22px;
-            y: 20px;
+            y: 20px + root.lift;
             width: parent.width - 44px;
             height: 42px;
             border-radius: 21px;
@@ -284,6 +325,14 @@ export component Search inherits Window {
                         root.powering = false;
                         if (event.text == Key.Escape || event.text == Key.Return) { return accept; }
                     }
+                    if (root.group-open) {
+                        if (event.text == Key.Escape) { root.group-closed(); return accept; }
+                        if (event.text == Key.RightArrow || event.text == Key.Tab) { root.group-selected = min(root.group-selected + 1, root.group-apps.length - 1); return accept; }
+                        if (event.text == Key.LeftArrow || event.text == Key.Backtab) { root.group-selected = max(root.group-selected - 1, 0); return accept; }
+                        if (event.text == Key.DownArrow) { root.group-selected = min(root.group-selected + (root.group-selected < 0 ? 1 : 5), root.group-apps.length - 1); return accept; }
+                        if (event.text == Key.UpArrow) { root.group-selected = max(root.group-selected - 5, 0); return accept; }
+                        if (event.text == Key.Return) { if (root.group-selected >= 0) { root.group-chosen(root.group-selected, event.modifiers.control); } return accept; }
+                    }
                     if (event.text == Key.Escape) { root.dismissed(); return accept; }
                     if (event.text == Key.DownArrow) { root.down(1); return accept; }
                     if (event.text == Key.UpArrow) { root.down(-1); return accept; }
@@ -303,7 +352,7 @@ export component Search inherits Window {
 
         board := Rectangle {
             x: 28px;
-            y: 74px;
+            y: 74px + root.lift;
             width: parent.width - 50px;
             height: parent.height - self.y - (root.picking != "" ? 14px : 56px);
 
@@ -327,7 +376,7 @@ export component Search inherits Window {
                     font-size: 13px;
                 }
                 // Sürüklenen simge buraya düşecek.
-                if root.from >= 0: Rectangle {
+                if root.from >= 0 && root.onto < 0: Rectangle {
                     x: mod(root.spot, root.across) * root.cell + 2px;
                     y: root.pins-at + floor(root.spot / root.across) * root.tall;
                     width: root.cell - 4px;
@@ -347,6 +396,7 @@ export component Search inherits Window {
                     item: tile;
                     chosen: i == root.selected;
                     movable: self.pinned;
+                    joining: root.onto == i;
                     clicked => { root.chosen(i, false); }
                     menu => { root.row-menu(i); }
                     dragged(x, y) => {
@@ -355,7 +405,9 @@ export component Search inherits Window {
                         root.shift-y = y;
                     }
                     dropped(x, y) => {
-                        if (root.spot != root.from) { root.pin-moved(root.from, root.spot); }
+                        root.shift-x = x;
+                        root.shift-y = y;
+                        if (root.onto >= 0) { root.pin-joined(root.from, root.onto); } else if (root.spot != root.from) { root.pin-moved(root.from, root.spot); }
                         root.from = -1;
                     }
                 }
@@ -460,6 +512,79 @@ export component Search inherits Window {
                     if root.current.kind == 1 && root.picking == "": Chip { text: @tr("Yönetici olarak aç"); clicked => { root.chosen(root.selected, true); } }
                     if root.current.kind == 1 && root.picking == "": Chip { text: @tr("Bara sabitle"); clicked => { root.aside-action(root.selected, 0); } }
                     if root.current.kind == 2: Chip { text: @tr("Klasörünü göster"); clicked => { root.aside-action(root.selected, 1); } }
+                }
+            }
+        }
+
+        // Açık klasör: arkası kararır, dışına tıklayınca kapanır.
+        Rectangle {
+            visible: self.opacity > 0;
+            opacity: root.group-open ? 1 : 0;
+            animate opacity { duration: 140ms; }
+            background: Theme.light ? #ffffffa8 : #000000a0;
+            TouchArea { enabled: root.group-open; clicked => { root.group-closed(); input.focus(); } scroll-event(event) => { accept } }
+            tray := Rectangle {
+                property <length> cell: 88px;
+                property <int> rows: max(1, ceil(root.group-apps.length / 5));
+                property <int> held: -1;
+                property <length> by-x;
+                property <length> by-y;
+                // Sürüklenenin ortası; tepsinin dışındaysa klasörden çıkar.
+                property <length> at-x: mod(max(0, self.held), 5) * self.cell + self.by-x + self.cell / 2;
+                property <length> at-y: floor(max(0, self.held) / 5) * root.tall + self.by-y + root.tall / 2;
+                property <bool> leaving: self.held >= 0 && (self.at-x < -14px || self.at-x > 5 * self.cell + 14px || self.at-y < -60px || self.at-y > self.rows * root.tall + 14px);
+                property <int> to: clamp(floor(self.at-y / root.tall), 0, self.rows - 1) * 5 + clamp(floor(self.at-x / self.cell), 0, 4);
+                width: 5 * self.cell + 32px;
+                height: self.rows * root.tall + 76px;
+                y: (parent.height - self.height) / 2 + (root.group-open ? 0px : 14px);
+                animate y { duration: 220ms; easing: Motion.soft; }
+                border-radius: 24px;
+                background: Theme.panel;
+                border-width: 1px;
+                border-color: self.leaving ? Theme.accent : Theme.line;
+                TouchArea { }
+                caption := TextInput {
+                    x: 24px;
+                    y: 16px;
+                    width: parent.width - 48px;
+                    height: 28px;
+                    text <=> root.group-text;
+                    color: Theme.text;
+                    font-size: 16px;
+                    font-weight: 700;
+                    single-line: true;
+                    horizontal-alignment: center;
+                    vertical-alignment: center;
+                    accessible-label: @tr("Klasör adı");
+                    selection-background-color: Theme.accent;
+                    selection-foreground-color: Theme.on-accent;
+                    accepted => { root.group-renamed(self.text); input.focus(); }
+                    key-pressed(event) => {
+                        if (event.text == Key.Escape) { self.text = root.group-name; input.focus(); return accept; }
+                        reject
+                    }
+                    changed has-focus => { if (!self.has-focus && root.group-open && self.text != root.group-name) { root.group-renamed(self.text); } }
+                }
+                // Adın değiştirilebildiğini gösterir.
+                if !caption.has-focus: Icon { x: min(tray.width - 34px, (tray.width + caption.preferred-width) / 2 + 8px); y: 16px; height: 28px; width: 14px; text: "\u{E70F}"; font-size: 11px; color: Theme.muted; }
+                for app[i] in root.group-apps: PinTile {
+                    x: 16px + mod(i, 5) * tray.cell + 2px + (tray.held == i ? tray.by-x : 0px);
+                    y: 58px + floor(i / 5) * root.tall + (tray.held == i ? tray.by-y : 0px);
+                    width: tray.cell - 4px;
+                    height: root.tall - 4px;
+                    opacity: tray.held >= 0 && tray.held != i ? 0.6 : 1;
+                    item: app;
+                    chosen: i == root.group-selected || (tray.held >= 0 && tray.held != i && !tray.leaving && tray.to == i);
+                    movable: true;
+                    clicked => { root.group-chosen(i, false); }
+                    menu => { root.group-menu(i); }
+                    dragged(x, y) => { tray.held = i; tray.by-x = x; tray.by-y = y; }
+                    dropped(x, y) => {
+                        tray.by-x = x;
+                        tray.by-y = y;
+                        if (tray.leaving) { root.group-out(i); } else if (tray.to != i && tray.to < root.group-apps.length) { root.group-moved(i, tray.to); }
+                        tray.held = -1;
+                    }
                 }
             }
         }

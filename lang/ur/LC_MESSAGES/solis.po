@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ur\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "‏{} نے {} واپس کیا"
+
+msgid "Yeni ay"
+msgstr "نیا چاند"
+
+msgid "Hilal"
+msgstr "ہلال"
+
+msgid "İlk dördün"
+msgstr "پہلی تہائی"
+
+msgid "Şişkin ay"
+msgstr "بڑھتا چاند"
+
+msgid "Dolunay"
+msgstr "پورا چاند"
+
+msgid "Son dördün"
+msgstr "آخری تہائی"
+
+msgid "Günaydın"
+msgstr "صبح بخیر"
+
+msgid "İyi günler"
+msgstr "آپ کا دن اچھا گزرے"
+
+msgid "İyi akşamlar"
+msgstr "شام بخیر"
+
+msgid "İyi geceler"
+msgstr "شب بخیر"
+
+msgid "Londra"
+msgstr "لندن"
+
+msgid "Seul"
+msgstr "سیول"
+
+msgid "Sidney"
+msgstr "سڈنی"
+
+msgid "Bakü"
+msgstr "باکو"
+
+msgid "{} dk"
+msgstr "‏{} منٹ"
+
+msgid "{} sa {} dk"
+msgstr "‏{} گھنٹہ {} منٹ"
+
+msgid "{} g {} sa"
+msgstr "‏{} دن {} گھنٹہ"
+
+msgid "Klasör"
+msgstr "فولڈر"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "یہ ہیڈسیٹ USB ریسیور استعمال کرتا ہے۔ اسے اس کے اپنے بٹن سے آن کریں۔"
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "بس اس آلے کو آن کریں، یہ خود بخود جڑ جاتا ہے۔"
+
+msgid "ayrılıyor…"
+msgstr "منقطع ہو رہا ہے…"
+
+msgid "bağlanıyor…"
+msgstr "جڑ رہا ہے…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "اپنے آلے کو پیئرنگ موڈ میں رکھیں۔ تلاش جاری ہے…"
+
+msgid "Eşleştiriliyor…"
+msgstr "پیئر ہو رہا ہے…"
+
+msgid "Bağlandı"
+msgstr "جڑا ہوا"
+
+msgid "Bağlantı kesildi"
+msgstr "منقطع"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "جڑ نہ سکا۔ یقینی بنائیں کہ آلہ آن اور قریب ہے۔"
+
+msgid "Eşleştirildi."
+msgstr "پیئر ہو گیا۔"
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "پیئر نہ ہو سکا۔ اگر آلہ کوڈ مانگے تو اوپر دائیں جانب گیئر سے ونڈوز کی ترتیبات استعمال کریں۔"
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "اسکرین شاٹ {}.png"
+
+msgid "Gün doğumu"
+msgstr "طلوع آفتاب"
+
+msgid "Gün batımı"
+msgstr "غروب آفتاب"
+
+msgid "Gün uzunluğu"
+msgstr "دن کی لمبائی"
+
+msgid "En yüksek UV"
+msgstr "زیادہ سے زیادہ UV"
+
+msgid "Bugün"
+msgstr "آج"
+
+msgid "{}, {} gün"
+msgstr "‏{}, {} دن"
+
+msgid "Aydınlık"
+msgstr "روشن"
+
+msgid "{} gün kaldı"
+msgstr "‏{} دن باقی"
+
+msgid "Hissedilen {}"
+msgstr "محسوس ہوتا ہے {}"
+
+msgid "Nem %{}"
+msgstr "نمی {}%"
+
+msgid "{} km/sa {}"
+msgstr "‏{} کلومیٹر/گھنٹہ {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "باریک گرد (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "گرد (PM10)"
+
+msgid "Ozon"
+msgstr "اوزون"
+
+msgid "Süre"
+msgstr "دورانیہ"
+
+msgid "Bitti"
+msgstr "مکمل"
+
+msgid "Tamam"
+msgstr "ٹھیک ہے"
+
+msgid "Duraklat"
+msgstr "روکیں"
+
+msgid "Sürdür"
+msgstr "جاری رکھیں"
+
+msgid "Bitir"
+msgstr "ختم کریں"
+
+msgid "Başlat"
+msgstr "شروع کریں"
+
+msgid "Mola"
+msgstr "وقفہ"
+
+msgid "Çalışma"
+msgstr "کام"
+
+msgid "Kendiliğinden sürsün"
+msgstr "خودکار طور پر جاری رکھیں"
+
+msgid "Sıfırla"
+msgstr "دوبارہ ترتیب دیں"
+
+msgid "Durdur"
+msgstr "بند کریں"
+
+msgid "Kurulu"
+msgstr "مقرر ہے"
+
+msgid "Kapalı"
+msgstr "بند"
+
+msgid "{} sonra çalacak"
+msgstr "‏{} میں بجے گا"
+
+msgid "Saat"
+msgstr "گھنٹہ"
+
+msgid "Dakika"
+msgstr "منٹ"
+
+msgid "Her gün çalsın"
+msgstr "روزانہ بجائیں"
+
+msgid "Alarmı kapat"
+msgstr "الارم بند کریں"
+
+msgid "Alarmı kur"
+msgstr "الارم سیٹ کریں"
+
+msgid "sonra mesai bitiyor"
+msgstr "کام ختم ہونے تک"
+
+msgid "Bugünkü mesai"
+msgstr "آج کا کام"
+
+msgid "Çıkış saati"
+msgstr "جانے کا وقت"
+
+msgid "Bugün {}"
+msgstr "آج {}"
+
+msgid "Haber ver"
+msgstr "مجھے مطلع کریں"
+
+msgid "Ara verdim"
+msgstr "میں نے وقفہ لیا"
+
+msgid "Adım"
+msgstr "قدم"
+
+msgid "Artır"
+msgstr "بڑھائیں"
+
+msgid "Azalt"
+msgstr "کم کریں"
+
+msgid "Bugün başla"
+msgstr "آج شروع کریں"
+
+msgid "{} günlük seri"
+msgstr "‏{} دن کا سلسلہ"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "نئی عادت، Enter دبائیں"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "پڑھیں، ورزش کریں… روزانہ نشان لگائیں اور سلسلہ بڑھائیں۔"
+
+msgid "/ {} bardak"
+msgstr "/ {} گلاس"
+
+msgid "Günlük hedef"
+msgstr "روزانہ ہدف"
+
+msgid "{} açık"
+msgstr "‏{} سے آن ہے"
+
+msgid "İşlemci"
+msgstr "پروسیسر"
+
+msgid "Bellek"
+msgstr "میموری"
+
+msgid "Ekran kartı"
+msgstr "گرافکس کارڈ"
+
+msgid "Disk"
+msgstr "ڈسک"
+
+msgid "{} işlem"
+msgstr "‏{} پروسیس"
+
+msgid "Yerel disk"
+msgstr "لوکل ڈسک"
+
+msgid "{} toplam"
+msgstr "‏کل {}"
+
+msgid "{} boş"
+msgstr "‏{} خالی"
+
+msgid "Bağlantı yok"
+msgstr "کوئی کنکشن نہیں"
+
+msgid "Bağlı"
+msgstr "جڑا ہوا"
+
+msgid "Bağlı değil"
+msgstr "جڑا نہیں"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "جڑا ہوا، بیٹری کی اطلاع نہیں دیتا"
+
+msgid "%{} şarj"
+msgstr "{}% بیٹری"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "اس کمپیوٹر میں بلوٹوتھ نہیں ہے۔"
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "کوئی پیئر شدہ آلہ نہیں۔ کوئک پینل میں بلوٹوتھ ٹائل کے تیر سے شامل کر سکتے ہیں۔"
+
+msgid "Gecikmeli"
+msgstr "تاخیر سے"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "قیمت تاخیر سے ہو سکتی ہے"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "قیمت حاصل نہ ہو سکی۔ جلد دوبارہ کوشش کی جائے گی۔"
+
+msgid "Yükleniyor…"
+msgstr "لوڈ ہو رہا ہے…"
+
+msgid "Okunuyor…"
+msgstr "پڑھا جا رہا ہے…"
+
+msgid "{} gr"
+msgstr "‏{} گرام"
+
+msgid "Altın"
+msgstr "سونا"
+
+msgid "ALTIN"
+msgstr "سونا"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "نتیجہ کاپی کرنے کے لیے قطار پر کلک کریں۔"
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "خبریں حاصل نہ ہو سکیں۔ جلد دوبارہ کوشش کی جائے گی۔"
+
+msgid "Son indirilenler"
+msgstr "حالیہ ڈاؤن لوڈز"
+
+msgid "Son dosyalar"
+msgstr "حالیہ فائلیں"
+
+msgid "Henüz dosya yok"
+msgstr "ابھی کوئی فائل نہیں"
+
+msgid "Aç"
+msgstr "کھولیں"
+
+msgid "Hepsi bitti"
+msgstr "سب مکمل"
+
+msgid "{} iş kaldı"
+msgstr "‏{} کام باقی"
+
+msgid "Yerel IP"
+msgstr "‏لوکل IP"
+
+msgid "Ağ geçidi"
+msgstr "گیٹ وے"
+
+msgid "Bağlantı hızı"
+msgstr "لنک کی رفتار"
+
+msgid "Gecikme"
+msgstr "تاخیر"
+
+msgid "Cevap yok"
+msgstr "کوئی جواب نہیں"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "موسم کی معلومات کا انتظار…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "پہلے \"پانچ دن کی پیش گوئی\" کارڈ پر اپنا شہر درج کریں۔"
+
+msgid "düşük"
+msgstr "کم"
+
+msgid "orta"
+msgstr "درمیانہ"
+
+msgid "yüksek"
+msgstr "زیادہ"
+
+msgid "çok yüksek"
+msgstr "بہت زیادہ"
+
+msgid "aşırı"
+msgstr "انتہائی"
+
+msgid "Aynı saat"
+msgstr "یکساں وقت"
+
+msgid " {} dk"
+msgstr " {} منٹ"
+
+msgid "{} sa{} {}"
+msgstr "‏{} گھنٹہ{} {}"
+
+msgid "ileri"
+msgstr "آگے"
+
+msgid "geri"
+msgstr "پیچھے"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 منٹ"
+
+msgid "Ayarlar"
+msgstr "ترتیبات"
+
+msgid "settings windows"
+msgstr "ترتیبات ونڈوز settings windows"
+
+msgid "Ekran"
+msgstr "ڈسپلے"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "ریزولوشن اسکیل مانیٹر ریفریش ریٹ اسکرین display"
+
+msgid "Gece ışığı"
+msgstr "نائٹ لائٹ"
+
+msgid "mavi ışık night light"
+msgstr "نیلی روشنی night light"
+
+msgid "Ses"
+msgstr "آواز"
+
+msgid "hoparlör mikrofon sound"
+msgstr "اسپیکر مائیکروفون آڈیو sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "والیوم مکسر"
+
+msgid "uygulama sesi mixer"
+msgstr "ایپ کی آواز mixer"
+
+msgid "Bildirimler"
+msgstr "اطلاعات"
+
+msgid "rahatsız etme notifications"
+msgstr "تنگ نہ کریں notifications"
+
+msgid "Güç ve pil"
+msgstr "پاور اور بیٹری"
+
+msgid "uyku ekran kapanma power"
+msgstr "نیند اسکرین بند power"
+
+msgid "Depolama"
+msgstr "اسٹوریج"
+
+msgid "disk alanı temizlik storage"
+msgstr "ڈسک کی جگہ صفائی storage"
+
+msgid "Çoklu görev"
+msgstr "ملٹی ٹاسکنگ"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "ونڈوز سنیپ ورچوئل ڈیسک ٹاپ multitasking"
+
+msgid "Pano"
+msgstr "کلپ بورڈ"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "کاپی ہسٹری clipboard"
+
+msgid "Sistem hakkında"
+msgstr "متعلق"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "کمپیوٹر کا نام ورژن پروسیسر سسٹم about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "‏بلوٹوتھ اور آلات"
+
+msgid "kulaklık eşleştir"
+msgstr "ہیڈفون پیئر headphones"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "پرنٹرز اور اسکینرز"
+
+msgid "Fare"
+msgstr "ماؤس"
+
+msgid "imleç hızı mouse"
+msgstr "کرسر کی رفتار پوائنٹر mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "ٹچ پیڈ"
+
+msgid "Klavye ve yazma"
+msgstr "ٹائپنگ"
+
+msgid "typing keyboard"
+msgstr "کی بورڈ ٹائپنگ keyboard"
+
+msgid "Ağ ve internet"
+msgstr "نیٹ ورک اور انٹرنیٹ"
+
+msgid "network bağlantı"
+msgstr "کنکشن نیٹ ورک network"
+
+msgid "kablosuz wifi internet"
+msgstr "وائرلیس وائی فائی انٹرنیٹ wifi"
+
+msgid "kablolu ip dns"
+msgstr "وائرڈ ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "موبائل ہاٹ اسپاٹ"
+
+msgid "hotspot internet paylaş"
+msgstr "انٹرنیٹ شیئر کریں hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "ذاتی نوعیت"
+
+msgid "tema personalization"
+msgstr "تھیم personalization"
+
+msgid "Arka plan"
+msgstr "پس منظر"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "وال پیپر wallpaper"
+
+msgid "Renkler"
+msgstr "رنگ"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "ڈارک لائٹ موڈ ایکسنٹ colors"
+
+msgid "Kilit ekranı"
+msgstr "لاک اسکرین"
+
+msgid "Yazı tipleri"
+msgstr "فونٹس"
+
+msgid "Yüklü uygulamalar"
+msgstr "انسٹال کردہ ایپس"
+
+msgid "kaldır sil program ekle apps"
+msgstr "ان انسٹال ہٹائیں پروگرام شامل کریں apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "پہلے سے طے شدہ ایپس"
+
+msgid "tarayıcı default apps"
+msgstr "براؤزر default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "اسٹارٹ اپ ایپس"
+
+msgid "açılışta startup"
+msgstr "لاگ ان پر چلائیں startup"
+
+msgid "Hesap bilgileri"
+msgstr "آپ کی معلومات"
+
+msgid "account kullanıcı"
+msgstr "اکاؤنٹ صارف account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "سائن ان کے اختیارات"
+
+msgid "parola pin parmak izi"
+msgstr "پاس ورڈ پن فنگر پرنٹ"
+
+msgid "Tarih ve saat"
+msgstr "تاریخ اور وقت"
+
+msgid "saat dilimi time"
+msgstr "ٹائم زون گھڑی time"
+
+msgid "Dil ve bölge"
+msgstr "زبان اور علاقہ"
+
+msgid "language klavye düzeni"
+msgstr "کی بورڈ لے آؤٹ زبان language"
+
+msgid "Oyun modu"
+msgstr "گیم موڈ"
+
+msgid "Erişilebilirlik"
+msgstr "رسائی کی سہولت"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "میگنیفائر ٹیکسٹ سائز accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "رازداری اور سیکیورٹی"
+
+msgid "izinler privacy"
+msgstr "اجازتیں privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows Security"
+
+msgid "virüs defender antivirüs security"
+msgstr "وائرس ڈیفنڈر اینٹی وائرس security"
+
+msgid "güncelleme güncelle"
+msgstr "اپ ڈیٹس"
+
+msgid "Kurtarma"
+msgstr "بحالی"
+
+msgid "sıfırla format recovery"
+msgstr "ری سیٹ فارمیٹ recovery"
+
+msgid "Kopyala"
+msgstr "کاپی کریں"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "پوشیدہ، یہ پاس ورڈ ہو سکتا ہے"
+
+msgid "{} satır"
+msgstr "‏{} سطر"
+
+msgid "{} dosya"
+msgstr "‏{} فائل"
+
+msgid "Dosya"
+msgstr "فائل"
+
+msgid "Yapıştırılamadı"
+msgstr "پیسٹ نہ ہو سکا"
+
+msgid "Dolar"
+msgstr "ڈالر"
+
+msgid "Sterlin"
+msgstr "پاؤنڈ"
+
+msgid "Gram altın"
+msgstr "ایک گرام سونا"
+
+msgid "Gün"
+msgstr "دن"
+
+msgid "Hafta"
+msgstr "ہفتہ"
+
+msgid "Ay"
+msgstr "مہینہ"
+
+msgid "Yıl"
+msgstr "سال"
+
+msgid "fiyat bulunamadı"
+msgstr "قیمت نہیں ملی"
+
+msgid "Klasör dolu"
+msgstr "فولڈر بھرا ہوا ہے"
+
+msgid "En çok {} uygulama sığar"
+msgstr "اس میں زیادہ سے زیادہ {} ایپس آ سکتی ہیں"
+
+msgid "Ekle"
+msgstr "شامل کریں"
+
+msgid "Klasörden bara taşı"
+msgstr "فولڈر سے بار میں منتقل کریں"
+
+msgid "Klasörden sil"
+msgstr "فولڈر سے ہٹائیں"
+
+msgid "Aç ve adını değiştir"
+msgstr "کھولیں اور نام بدلیں"
+
+msgid "Uygulama ekle"
+msgstr "ایپس شامل کریں"
+
+msgid "Klasörü dağıt"
+msgstr "فولڈر ختم کریں"
+
+msgid "Hangi klasöre?"
+msgstr "کس فولڈر میں؟"
+
+msgid "Yeni klasör"
+msgstr "نیا فولڈر"
+
+msgid "Cevap çok büyük"
+msgstr "جواب بہت بڑا ہے"
+
+msgid "{} iş seni bekliyor"
+msgstr "‏{} کام منتظر ہیں"
+
+msgid "Şehir seç"
+msgstr "شہر منتخب کریں"
+
+msgid "Ulaşılamadı"
+msgstr "دستیاب نہیں"
+
+msgid "Aranıyor…"
+msgstr "تلاش جاری ہے…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "اس نام کی کوئی جگہ نہیں ملی۔"
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "موسم کی سروس تک رسائی نہ ہو سکی۔"
+
+msgid "Hava durumu alınamadı."
+msgstr "موسم کی معلومات نہ مل سکیں۔"
+
+msgid "Dün"
+msgstr "کل (گزرا ہوا)"
+
+msgid "Yarın"
+msgstr "کل"
+
+msgid "Renk kopyalanamadı"
+msgstr "رنگ کاپی نہ ہو سکا"
+
+msgid "Renk kopyalandı"
+msgstr "رنگ کاپی ہو گیا"
+
+msgid "Yazı bulunamadı"
+msgstr "کوئی متن نہیں ملا"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "تھوڑا بڑا علاقہ منتخب کرنے کی کوشش کریں"
+
+msgid "Yazı kopyalandı"
+msgstr "متن کاپی ہو گیا"
+
+msgid "Yazı kopyalanamadı"
+msgstr "متن کاپی نہ ہو سکا"
+
+msgid "Yazı okunamadı"
+msgstr "متن پڑھا نہ جا سکا"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "‏Windows میں متن شناخت کرنے والی زبان انسٹال نہیں ہے"
+
+msgid "Seçilen alan çok büyük"
+msgstr "منتخب کردہ علاقہ بہت بڑا ہے"
+
+msgid "Şarj oluyor"
+msgstr "چارج ہو رہا ہے"
+
+msgid "Pille çalışıyor"
+msgstr "بیٹری پر"
+
+msgid "Pil"
+msgstr "بیٹری"
+
+msgid "Masaüstünü göster"
+msgstr "ڈیسک ٹاپ دکھائیں"
+
+msgid "Hepsi"
+msgstr "سب"
+
+msgid "En çok 3 simge"
+msgstr "زیادہ سے زیادہ 3 آئیکنز"
+
+msgid "En çok 5 simge"
+msgstr "زیادہ سے زیادہ 5 آئیکنز"
+
+msgid "En çok 8 simge"
+msgstr "زیادہ سے زیادہ 8 آئیکنز"
+
+msgid "En çok 12 simge"
+msgstr "زیادہ سے زیادہ 12 آئیکنز"
+
+msgid "Yalnızca kapak"
+msgstr "صرف کور"
+
+msgid "Kısa"
+msgstr "مختصر"
+
+msgid "Orta"
+msgstr "درمیانہ"
+
+msgid "Uzun"
+msgstr "لمبا"
+
+msgid "Dar"
+msgstr "تنگ"
+
+msgid "Geniş"
+msgstr "چوڑا"
+
+msgid "Çok geniş"
+msgstr "بہت چوڑا"
+
+msgid "Bir saat"
+msgstr "ایک گھنٹہ"
+
+msgid "İki saat"
+msgstr "دو گھنٹے"
+
+msgid "Üç saat"
+msgstr "تین گھنٹے"
+
+msgid "Yalnızca sayı"
+msgstr "صرف نمبر"
+
+msgid "Yalnızca grafik"
+msgstr "صرف گراف"
+
+msgid "Yazısız"
+msgstr "بغیر متن"
+
+msgid "Yalnızca simge"
+msgstr "صرف آئیکن"
+
+msgid "Kendiliğinden"
+msgstr "خودکار"
+
+msgid "Kenarından tutup ayarla"
+msgstr "سائز بدلنے کے لیے کنارہ کھینچیں"
+
+msgid "Kartını aç"
+msgstr "اس کا کارڈ کھولیں"
+
+msgid "Paneli aç"
+msgstr "پینل کھولیں"
+
+msgid "Windows tepsisini göster"
+msgstr "‏Windows ٹرے دکھائیں"
+
+msgid "Baştan başlat"
+msgstr "دوبارہ شروع کریں"
+
+msgid "Bir bardak azalt"
+msgstr "ایک گلاس کم"
+
+msgid "Hisse listesini düzenle"
+msgstr "اسٹاک کی فہرست ترمیم کریں"
+
+msgid "Genişlik"
+msgstr "چوڑائی"
+
+msgid "Bardan kaldır"
+msgstr "بار سے ہٹائیں"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "تاریخ اور وقت کی ترتیبات"
+
+msgid "Ses ayarlarına git"
+msgstr "آواز کی ترتیبات"
+
+msgid "Ekran ayarlarına git"
+msgstr "ڈسپلے کی ترتیبات"
+
+msgid "Renk ayarlarına git"
+msgstr "رنگ کی ترتیبات"
+
+msgid "Ağ ayarlarına git"
+msgstr "نیٹ ورک کی ترتیبات"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "بلوٹوتھ کی ترتیبات"
+
+msgid "Güç ayarlarına git"
+msgstr "پاور کی ترتیبات"
+
+msgid "Bildirim ayarlarına git"
+msgstr "اطلاعات کی ترتیبات"
+
+msgid "Pano ayarlarına git"
+msgstr "کلپ بورڈ کی ترتیبات"
+
+msgid "Depolama ayarlarına git"
+msgstr "اسٹوریج کی ترتیبات"
+
+msgid "Ayarlara git"
+msgstr "ترتیبات کھولیں"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "ٹاسک مینیجر کھولیں"
+
+msgid "Profiller"
+msgstr "پروفائلز"
+
+msgid "Profil ekle veya sil"
+msgstr "پروفائل شامل کریں یا حذف کریں"
+
+msgid "Pencere düzenleri"
+msgstr "ونڈو لے آؤٹس"
+
+msgid "Düzen kaydet veya sil"
+msgstr "لے آؤٹ محفوظ کریں یا حذف کریں"
+
+msgid "Barı düzenle"
+msgstr "بار میں ترمیم کریں"
+
+msgid "Görev Yöneticisi"
+msgstr "ٹاسک مینیجر"
+
+msgid "Solis'i kapat"
+msgstr "‏Solis بند کریں"
+
+msgid "Yeni pencere"
+msgstr "نئی ونڈو"
+
+msgid "Yönetici olarak aç"
+msgstr "بطور ایڈمنسٹریٹر چلائیں"
+
+msgid "Dosya konumunu aç"
+msgstr "فائل کا مقام کھولیں"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "ان پن کریں"
+
+msgid "Bara sabitle"
+msgstr "بار پر پن کریں"
+
+msgid "Klasöre koy"
+msgstr "فولڈر میں رکھیں"
+
+msgid "Geri getir"
+msgstr "بحال کریں"
+
+msgid "Küçült"
+msgstr "چھوٹا کریں"
+
+msgid "Önceki boyuta getir"
+msgstr "چھوٹے سائز میں بحال کریں"
+
+msgid "Ekranı kapla"
+msgstr "بڑا کریں"
+
+msgid "Pencereyi kapat"
+msgstr "ونڈو بند کریں"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "تمام {} ونڈوز بند کریں"
+
+msgid "Kapanmaya zorla"
+msgstr "زبردستی بند کریں"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "غیر محفوظ کردہ کام ضائع ہو جائے گا"
+
+msgid "Evet, zorla kapat"
+msgstr "جی ہاں، زبردستی بند کریں"
+
+msgid "Vazgeç"
+msgstr "منسوخ کریں"
+
+msgid "Arka planda çalışan yok"
+msgstr "پس منظر میں کچھ نہیں چل رہا"
+
+msgid "Sistem sesleri"
+msgstr "سسٹم کی آوازیں"
+
+msgid "Gündem"
+msgstr "اہم خبریں"
+
+msgid "Dünya"
+msgstr "دنیا"
+
+msgid "Ekonomi"
+msgstr "کاروبار"
+
+msgid "Spor"
+msgstr "کھیل"
+
+msgid "Bilim ve teknoloji"
+msgstr "سائنس اور ٹیکنالوجی"
+
+msgid "Sağlık"
+msgstr "صحت"
+
+msgid "Kültür ve sanat"
+msgstr "ثقافت اور فن"
+
+msgid "Profil eklenemedi"
+msgstr "پروفائل شامل نہ ہو سکا"
+
+msgid "En çok {} profil olabilir"
+msgstr "آپ کے پاس زیادہ سے زیادہ {} پروفائل ہو سکتے ہیں"
+
+msgid "Açık"
+msgstr "آن"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "بار کو نئے نام سے محفوظ کریں، Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "بار جیسا ابھی ہے آپ کا پہلا پروفائل بن جاتا ہے۔ پھر دوسرا شامل کریں اور بار بدلیں۔ ہر پروفائل اپنی ترتیب یاد رکھتا ہے۔"
+
+msgid "Ağ"
+msgstr "نیٹ ورک"
+
+msgid "Ses çıkışı"
+msgstr "آڈیو آؤٹ پٹ"
+
+msgid "Güç modu"
+msgstr "پاور موڈ"
+
+msgid "Koyu mod"
+msgstr "ڈارک موڈ"
+
+msgid "Uyanık tut"
+msgstr "جاگتے رکھیں"
+
+msgid "Mikrofon"
+msgstr "مائیکروفون"
+
+msgid "Ekran alıntısı"
+msgstr "اسکرین سنیپ"
+
+msgid "Yansıt"
+msgstr "پروجیکٹ کریں"
+
+msgid "Odaklan"
+msgstr "فوکس"
+
+msgid "Simgeler"
+msgstr "آئیکنز"
+
+msgid "Ekranı kapat"
+msgstr "اسکرین بند کریں"
+
+msgid "Masaüstü"
+msgstr "ڈیسک ٹاپ"
+
+msgid "Kilitle"
+msgstr "لاک کریں"
+
+msgid "Dosyalar"
+msgstr "فائلیں"
+
+msgid "Kopyalandı."
+msgstr "کاپی ہو گیا۔"
+
+msgid "Kopyalandı"
+msgstr "کاپی ہو گیا"
+
+msgid "Yeni cihaz ekle"
+msgstr "نیا آلہ شامل کریں"
+
+msgid "Ağları yeniden ara"
+msgstr "نیٹ ورکس دوبارہ تلاش کریں"
+
+msgid "Wi-Fi kapalı"
+msgstr "‏Wi-Fi بند ہے"
+
+msgid "Alıcı yok"
+msgstr "کوئی اڈاپٹر نہیں"
+
+msgid "Cihaz yok"
+msgstr "کوئی آلہ نہیں"
+
+msgid "Verimli"
+msgstr "مؤثر"
+
+msgid "Dengeli"
+msgstr "متوازن"
+
+msgid "Performans"
+msgstr "کارکردگی"
+
+msgid "Bilinmiyor"
+msgstr "نامعلوم"
+
+msgid "Uyumayacak"
+msgstr "سونے نہیں جائے گا"
+
+msgid "Takılı değil"
+msgstr "لگا ہوا نہیں"
+
+msgid "{} dakika"
+msgstr "‏{} منٹ"
+
+msgid "Görünüyor"
+msgstr "نظر آنے والا"
+
+msgid "Gizli"
+msgstr "پوشیدہ"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "جڑا ہوا، منقطع کرنے کے لیے کلک کریں"
+
+msgid "Parolalı"
+msgstr "محفوظ"
+
+msgid "Parolasız"
+msgstr "کھلا"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "وائرڈ، انٹرنیٹ دستیاب ہے"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "وائرڈ، انٹرنیٹ نہیں ہے"
+
+msgid "Wi-Fi kapalı."
+msgstr "‏Wi-Fi بند ہے۔"
+
+msgid "Ağ bağlantısı yok."
+msgstr "نیٹ ورک کنکشن نہیں ہے۔"
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "کاپی کرنے کے لیے ایڈریس پر کلک کریں۔"
+
+msgid "{}, şarj %{}"
+msgstr "‏{}, بیٹری {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "اس کمپیوٹر پر کوئی بلوٹوتھ اڈاپٹر نہیں ملا۔"
+
+msgid "Bluetooth kapalı."
+msgstr "‏بلوٹوتھ بند ہے۔"
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "کوئی پیئر شدہ آلہ نہیں۔"
+
+msgid "Eşleştirmek için tıkla"
+msgstr "پیئر کرنے کے لیے کلک کریں"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "کوئی آڈیو آؤٹ پٹ نہیں لگا ہوا۔"
+
+msgid "Güç planı"
+msgstr "پاور پلان"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "کوئی دوسرا ڈسپلے منسلک نہیں ہے۔"
+
+msgid "Yeni cihaz"
+msgstr "نیا آلہ"
+
+msgid "Güç"
+msgstr "پاور"
+
+msgid "Az önce"
+msgstr "ابھی ابھی"
+
+msgid "{} dk önce"
+msgstr "‏{} منٹ پہلے"
+
+msgid "{} sa önce"
+msgstr "‏{} گھنٹہ پہلے"
+
+msgid "{} gün önce"
+msgstr "‏{} دن پہلے"
+
+msgid "Düzen kaydedilemedi"
+msgstr "لے آؤٹ محفوظ نہ ہو سکا"
+
+msgid "En çok {} düzen olabilir"
+msgstr "آپ کے پاس زیادہ سے زیادہ {} لے آؤٹ ہو سکتے ہیں"
+
+msgid "Açılıyor"
+msgstr "کھل رہا ہے"
+
+msgid "Yerleşti"
+msgstr "اپنی جگہ پر"
+
+msgid "{} pencere"
+msgstr "‏{} ونڈو"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "لے آؤٹ کو نام دیں، Enter دبائیں"
+
+msgid "Yalnızca bu ekran"
+msgstr "صرف پی سی اسکرین"
+
+msgid "Yinele"
+msgstr "نقل بنائیں"
+
+msgid "Genişlet"
+msgstr "توسیع کریں"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "صرف دوسری اسکرین"
+
+msgid "En iyi güç verimliliği"
+msgstr "بہترین پاور کارکردگی"
+
+msgid "En iyi performans"
+msgstr "بہترین کارکردگی"
+
+msgid "Sesi kapat veya aç"
+msgstr "آواز بند یا چالو کریں"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "آواز والیوم خاموش mute sound"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "ڈارک موڈ آن یا آف کریں"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "لائٹ تھیم ڈارک light theme"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "نائٹ لائٹ آن یا آف کریں"
+
+msgid "gece ışığı mavi göz"
+msgstr "نیلی روشنی آنکھیں blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "کمپیوٹر کو جاگتا رکھیں"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "نیند کیفین sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "ڈسپلے مانیٹر display monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "کمپیوٹر لاک کریں"
+
+msgid "kilitle kilit lock"
+msgstr "لاک تالا lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "تمام ونڈوز چھوٹی کریں"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "پومودورو شروع یا موقوف کریں"
+
+msgid "pomodoro odaklan çalış"
+msgstr "فوکس کام ٹائمر focus work"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} کا نتیجہ۔ Enter کاپی کرتا ہے۔"
+
+msgid "Zamanlayıcı: {}"
+msgstr "ٹائمر: {}"
+
+msgid "Enter başlatır"
+msgstr "‏Enter شروع کرتا ہے"
+
+msgid "Parlaklık"
+msgstr "چمک"
+
+msgid "Enter uygular"
+msgstr "‏Enter لاگو کرتا ہے"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "‏{} {}۔ Enter کاپی کرتا ہے۔"
+
+msgid "Kurlar alınıyor…"
+msgstr "تبادلہ کی شرحیں حاصل کی جا رہی ہیں…"
+
+msgid "Birazdan burada görünür"
+msgstr "یہ جلد یہاں ظاہر ہو گا"
+
+msgid "Komut"
+msgstr "کمانڈ"
+
+msgid "Uygulama"
+msgstr "ایپ"
+
+msgid "Windows ayarı"
+msgstr "‏Windows کی ترتیب"
+
+msgid "Web'de ara: {}"
+msgstr "ویب پر تلاش کریں: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "آپ کے پہلے سے طے شدہ براؤزر میں کھلتا ہے"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "کرنے کے کاموں میں شامل کریں: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "ڈائنامک آئی لینڈ کی فہرست میں"
+
+msgid "Bugün boş"
+msgstr "آج کچھ نہیں"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "فائلیں بار پر چھوڑیں اور وہ یہاں انتظار کریں گی۔ پھر جہاں چاہیں گھسیٹیں۔"
+
+msgid "Boşalt"
+msgstr "خالی کریں"
+
+msgid "Yapıştırıldı"
+msgstr "پیسٹ ہو گیا"
+
+msgid "Eklenemedi"
+msgstr "شامل نہ ہو سکا"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "کلپ بورڈ پر کوئی قابل استعمال متن نہیں ہے"
+
+msgid "Eklenmedi"
+msgstr "شامل نہیں کیا گیا"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "یہ پاس ورڈ ہو سکتا ہے۔ اگر نہیں، تو اسے کارڈ کے خانے میں پیسٹ کریں۔"
+
+msgid "Panodaki yazı çok uzun"
+msgstr "کلپ بورڈ کا متن بہت لمبا ہے"
+
+msgid "Metin kopyalanamadı"
+msgstr "متن کاپی نہ ہو سکا"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "نیا ٹکڑا، Enter دبائیں"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "جو آپ اکثر لکھتے ہیں وہ شامل کریں: پتہ، دستخط، تیار جواب۔ کلک کرنے سے جہاں لکھ رہے ہوں وہاں پیسٹ ہو جاتا ہے۔"
+
+msgid "Panodakini ekle"
+msgstr "کلپ بورڈ سے شامل کریں"
+
+msgid "Alt"
+msgstr "نیچے"
+
+msgid "Üst"
+msgstr "اوپر"
+
+msgid "Sol"
+msgstr "بائیں"
+
+msgid "Sağ"
+msgstr "دائیں"
+
+msgid "Barın yeri"
+msgstr "بار کی پوزیشن"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "‏Windows ٹاسک بار چھپائیں"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "‏Solis بند ہونے پر یہ واپس آ جاتا ہے"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "جب ونڈو بڑی ہو تو چھپائیں"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "اسے واپس لانے کے لیے ماؤس کو اسکرین کے کنارے لے جائیں"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "‏Win کلید ایپس کھولتی ہے"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "بند ہونے پر، یہ Windows اسٹارٹ مینیو کھولتی ہے"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "‏Solis Alt+Tab دکھاتا ہے"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "تلاش اور بند کرنے کے بٹنوں کے ساتھ"
+
+msgid "Her widget kendi renginde"
+msgstr "ہر ویجیٹ اپنے رنگ میں"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "بند ہونے پر، سب ایکسنٹ رنگ استعمال کرتے ہیں"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "گیجز کو لائیو رکھیں"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "بند ہونے پر، ماؤس بار پر ہونے پر وہ اپ ڈیٹ ہوتے ہیں"
+
+msgid "Masaüstü düğmesi"
+msgstr "ڈیسک ٹاپ بٹن"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "بار کے آخر میں پتلی پٹی"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "الارم اور ٹائمرز کے لیے آواز"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "وقت ختم ہونے پر ایک مختصر آواز"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "کمپیوٹر کے ساتھ شروع کریں"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "سائن ان کرنے پر بار تیار ہوتا ہے"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "ہر ڈسپلے پر بار"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "جب کئی ڈسپلے جڑے ہوں تو ہر ایک پر"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "‏Solis Win+V کھولتا ہے"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "کاپیاں میموری میں رہتی ہیں، پن شدہ محفوظ رہتی ہیں"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "انہیں وہاں سے کہیں بھی گھسیٹیں"
+
+msgid "Otomatik"
+msgstr "خودکار"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "ایسی کوئی ونڈو یا ایپ نہیں"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "کھلا نہیں، کھولنے کے لیے چھوڑیں"
+
+msgid "Duvar kağıdı"
+msgstr "وال پیپر"
+
+msgid "Duvar kağıdı, açık"
+msgstr "وال پیپر، ہلکا"
+
+msgid "Windows'a uyan"
+msgstr "‏Windows کی پیروی کریں"
+
+msgid "Cam"
+msgstr "شیشہ"
+
+msgid "Cam, açık"
+msgstr "شیشہ، ہلکا"
+
+msgid "Grafit"
+msgstr "گریفائٹ"
+
+msgid "Tam siyah"
+msgstr "خالص سیاہ"
+
+msgid "Gece mavisi"
+msgstr "نصف شب"
+
+msgid "Orman"
+msgstr "جنگل"
+
+msgid "Mürdüm"
+msgstr "بیر"
+
+msgid "Kahve"
+msgstr "کافی"
+
+msgid "Vişne"
+msgstr "چیری"
+
+msgid "Kâğıt"
+msgstr "کاغذ"
+
+msgid "Bulut"
+msgstr "بادل"
+
+msgid "Nane"
+msgstr "پودینہ"
+
+msgid "Lavanta"
+msgstr "لیونڈر"
+
+msgid "Şeftali"
+msgstr "آڑو"
+
+msgid "Gül"
+msgstr "گلاب"
+
+msgid "Temanınki"
+msgstr "تھیم سے"
+
+msgid "Mavi"
+msgstr "نیلا"
+
+msgid "Turkuaz"
+msgstr "فیروزی"
+
+msgid "Yeşil"
+msgstr "سبز"
+
+msgid "Sarı"
+msgstr "پیلا"
+
+msgid "Turuncu"
+msgstr "نارنجی"
+
+msgid "Kırmızı"
+msgstr "سرخ"
+
+msgid "Pembe"
+msgstr "گلابی"
+
+msgid "Mor"
+msgstr "بنفشی"
+
+msgid "Renksiz"
+msgstr "سادہ"
+
+msgid "Yumuşak"
+msgstr "نرم"
+
+msgid "Yuvarlak"
+msgstr "گول"
+
+msgid "Köşeli"
+msgstr "تیز"
+
+msgid "Adacıklar"
+msgstr "جزائر"
+
+msgid "Tek şerit"
+msgstr "پٹی"
+
+msgid "Zeminsiz"
+msgstr "بے پس منظر"
+
+msgid "Klasik"
+msgstr "کلاسک"
+
+msgid "Zar at"
+msgstr "پانسہ پھینکیں"
+
+msgid "Yazı tura"
+msgstr "سکہ اچھالیں"
+
+msgid "Karar ver"
+msgstr "فیصلہ کریں"
+
+msgid "gün"
+msgstr "دن"
+
+msgid "yılbaşına"
+msgstr "نئے سال تک"
+
+msgid "{} gün"
+msgstr "‏{} دن"
+
+msgid "Mola zamanı"
+msgstr "وقفے کا وقت"
+
+msgid "Pomodoro bitti"
+msgstr "پومودورو ختم ہوا"
+
+msgid "Çalışma zamanı"
+msgstr "کام کا وقت"
+
+msgid "Mola bitti"
+msgstr "وقفہ ختم ہوا"
+
+msgid "çalış"
+msgstr "کام"
+
+msgid "mola"
+msgstr "وقفہ"
+
+msgid "DİSK"
+msgstr "ڈسک"
+
+msgid "işlem"
+msgstr "پروسیس"
+
+msgid "boş"
+msgstr "خالی"
+
+msgid "{} disk"
+msgstr "‏{} ڈسک"
+
+msgid "Dosya yok"
+msgstr "کوئی فائل نہیں"
+
+msgid "Habere ulaşılamadı"
+msgstr "خبریں دستیاب نہیں"
+
+msgid "Yazı yok"
+msgstr "کوئی متن نہیں"
+
+msgid "Gizli yazı"
+msgstr "پوشیدہ متن"
+
+msgid "Biraz ara ver"
+msgstr "مختصر وقفہ لیں"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "‏آپ مسلسل {} منٹ سے کام کر رہے ہیں"
+
+msgid "Kapat"
+msgstr "بند کریں"
+
+msgid "Yok"
+msgstr "کوئی نہیں"
+
+msgid "Sessiz"
+msgstr "خاموش"
+
+msgid "İş yok"
+msgstr "کوئی کام نہیں"
+
+msgid "bugün"
+msgstr "آج"
+
+msgid "yarın"
+msgstr "کل"
+
+msgid "gecikti"
+msgstr "مؤخر"
+
+msgid "Tarihli iş yok"
+msgstr "کوئی تاریخ والا کام نہیں"
+
+msgid "{}, {} sonra"
+msgstr "‏{}, {} میں"
+
+msgid "yağış"
+msgstr "بارش"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "کوئی ریڈنگ نہیں"
+
+msgid "doğuş"
+msgstr "طلوع آفتاب"
+
+msgid "batış"
+msgstr "غروب آفتاب"
+
+msgid "Süre doldu"
+msgstr "وقت ختم ہوا"
+
+msgid "Not ekle"
+msgstr "نوٹ شامل کریں"
+
+msgid "kapalı"
+msgstr "بند"
+
+msgid "{} çıkış"
+msgstr "{} اختتام"
+
+msgid "Mesai bitti"
+msgstr "کام ختم ہوا"
+
+msgid "{}/{} dk"
+msgstr "‏{}/{} منٹ"
+
+msgid "Alışkanlık ekle"
+msgstr "عادت شامل کریں"
+
+msgid "Yazı"
+msgstr "چت"
+
+msgid "Tura"
+msgstr "پٹ"
+
+msgid "Evet"
+msgstr "جی ہاں"
+
+msgid "Hayır"
+msgstr "نہیں"
+
+msgid "Bir bardak ekle"
+msgstr "ایک گلاس شامل کریں"
+
+msgid "Bakılıyor…"
+msgstr "جانچ جاری ہے…"
+
+msgid "İndiriliyor…"
+msgstr "ڈاؤن لوڈ ہو رہا ہے…"
+
+msgid "{} hazır"
+msgstr "‏{} تیار ہے"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "آپ کے پاس تازہ ترین ورژن ہے"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "شائع شدہ ورژن پڑھا نہ جا سکا"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "ابھی کوئی ورژن شائع نہیں ہوا"
+
+msgid "GitHub {} döndürdü"
+msgstr "‏GitHub نے {} واپس کیا"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "ڈاؤن لوڈ کی گئی فائل خراب ہے، انسٹال نہیں کی گئی"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "نیا ورژن اپنی جگہ پر نہیں رکھا جا سکا"
+
+msgid "İyi"
+msgstr "اچھا"
+
+msgid "Makul"
+msgstr "مناسب"
+
+msgid "Kötü"
+msgstr "خراب"
+
+msgid "Çok kötü"
+msgstr "بہت خراب"
+
+msgid "Tehlikeli"
+msgstr "خطرناک"
+
+msgid "Güneşli"
+msgstr "دھوپ"
+
+msgid "Parçalı bulutlu"
+msgstr "جزوی ابر آلود"
+
+msgid "Az bulutlu"
+msgstr "زیادہ تر صاف"
+
+msgid "Bulutlu"
+msgstr "ابر آلود"
+
+msgid "Sisli"
+msgstr "دھند"
+
+msgid "Çisenti"
+msgstr "بوندا باندی"
+
+msgid "Yağmurlu"
+msgstr "بارش"
+
+msgid "Karlı"
+msgstr "برفباری"
+
+msgid "Sağanak yağışlı"
+msgstr "موسلا دھار بارش"
+
+msgid "Fırtınalı"
+msgstr "طوفانی"
+
+msgid "Temel"
+msgstr "بنیادی باتیں"
+
+msgid "Saatler"
+msgstr "گھڑیاں"
+
+msgid "Hava durumu"
+msgstr "موسم"
+
+msgid "Üretkenlik"
+msgstr "پیداواری صلاحیت"
+
+msgid "Sistem"
+msgstr "سسٹم"
+
+msgid "Finans"
+msgstr "مالیات"
+
+msgid "Haber"
+msgstr "خبریں"
+
+msgid "Uygulama ve dosya"
+msgstr "ایپس اور فائلیں"
+
+msgid "Ses ve ekran"
+msgstr "آواز اور ڈسپلے"
+
+msgid "Araçlar"
+msgstr "اوزار"
+
+msgid "Açık pencereler"
+msgstr "کھلی ونڈوز"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "آپ کی کھلی ونڈوز کے آئیکنز۔"
+
+msgid "Uygulamalar"
+msgstr "ایپس"
+
+msgid "Dinamik ada"
+msgstr "ڈائنامک آئی لینڈ"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "گھڑی، موسیقی اور ٹائمر۔ پینل کھولنے کے لیے کلک کریں۔"
+
+msgid "Uygulama aramasını açar."
+msgstr "ایپ کی تلاش کھولتا ہے۔"
+
+msgid "Arama kutusu"
+msgstr "تلاش خانہ"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "ایپس، فائلیں اور ترتیبات تلاش کرتا ہے۔"
+
+msgid "Hızlı panel"
+msgstr "کوئک پینل"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "نیٹ ورک، بلوٹوتھ، آواز اور چمک۔ والیوم بدلنے کے لیے اسکرول کریں۔"
+
+msgid "Tepsi"
+msgstr "ٹرے"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "پس منظر میں چلنے والی ایپس۔"
+
+msgid "Düzenle"
+msgstr "ترمیم"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "بار ایڈیٹر کھولتا ہے۔"
+
+msgid "Ayraç"
+msgstr "تقسیم کار"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "دو ویجیٹس کے درمیان پتلی لکیر۔"
+
+msgid "Ayraç 2"
+msgstr "تقسیم کار 2"
+
+msgid "Ayraç 3"
+msgstr "تقسیم کار 3"
+
+msgid "Boşluk"
+msgstr "خالی جگہ"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "دو ویجیٹس کے درمیان خالی جگہ۔"
+
+msgid "Boşluk 2"
+msgstr "خالی جگہ 2"
+
+msgid "Saat ve tarih"
+msgstr "گھڑی اور تاریخ"
+
+msgid "Saat ve tarih."
+msgstr "وقت اور تاریخ۔"
+
+msgid "Saniyeli saat"
+msgstr "سیکنڈ کے ساتھ گھڑی"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "سیکنڈ کے ساتھ وقت۔"
+
+msgid "Akrepli saat"
+msgstr "اینالاگ گھڑی"
+
+msgid "Küçük akrepli saat."
+msgstr "سوئیوں والی چھوٹی گھڑی۔"
+
+msgid "Yaprak saat"
+msgstr "فلپ گھڑی"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "پرانے ٹرین اسٹیشنوں کی پلٹنے والی گھڑی۔"
+
+msgid "Yazıyla saat"
+msgstr "الفاظ میں گھڑی"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "وقت الفاظ میں لکھتی ہے۔"
+
+msgid "İkili saat"
+msgstr "بائنری گھڑی"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "ہندسوں کی بجائے روشنیوں کے طور پر گھنٹے اور منٹ۔"
+
+msgid "Dünya saati"
+msgstr "عالمی گھڑی"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "دوسرے شہر کا وقت۔ بدلنے کے لیے سکرول کریں، سب دیکھنے کے لیے کلک کریں۔"
+
+msgid "Dünya ortak saati."
+msgstr "عالمی ہم آہنگ وقت۔"
+
+msgid "Takvim yaprağı"
+msgstr "کیلنڈر کا صفحہ"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "آج کا دن اور تاریخ۔"
+
+msgid "Hafta numarası"
+msgstr "ہفتہ نمبر"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "سال کا کون سا ہفتہ ہے۔"
+
+msgid "Günün ilerleyişi"
+msgstr "دن کی پیش رفت"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "دن کا کتنا حصہ گزر گیا۔"
+
+msgid "Yılın ilerleyişi"
+msgstr "سال کی پیش رفت"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "سال کا کتنا حصہ گزر گیا۔"
+
+msgid "Yılbaşına kalan"
+msgstr "نئے سال کی الٹی گنتی"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "نئے سال میں کتنے دن باقی ہیں۔"
+
+msgid "Ay evresi"
+msgstr "چاند کی حالت"
+
+msgid "Ayın bu geceki hali."
+msgstr "آج رات چاند کیسا ہے۔"
+
+msgid "Kronometre"
+msgstr "اسٹاپ واچ"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "کھولنے کے لیے کلک کریں، شروع یا بند کرنے کے لیے درمیانی کلک کریں۔"
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "وقت منتخب کرنے کے لیے کلک کریں، آن یا آف کرنے کے لیے درمیانی کلک کریں۔"
+
+msgid "Mesai bitimi"
+msgstr "کام کے اختتام کا وقت"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "کام ختم ہونے میں باقی وقت۔ گھنٹہ سیٹ کرنے کے لیے کلک کریں۔"
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "موجودہ درجہ حرارت اور گھنٹہ وار پیشن گوئی۔"
+
+msgid "Yarının havası"
+msgstr "کل کا موسم"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "کل کا زیادہ سے زیادہ اور کم سے کم درجہ حرارت۔"
+
+msgid "Saatlik hava"
+msgstr "گھنٹہ وار موسم"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "اگلے چار گھنٹوں کا موسم۔"
+
+msgid "Yağış ihtimali"
+msgstr "بارش کا امکان"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "آنے والے گھنٹوں میں بارش کا سب سے زیادہ امکان۔"
+
+msgid "Rüzgar"
+msgstr "ہوا"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "ہوا کی رفتار اور سمت۔"
+
+msgid "Nem"
+msgstr "نمی"
+
+msgid "Havadaki nem oranı."
+msgstr "ہوا میں نمی کا تناسب۔"
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "آج کا سب سے زیادہ UV انڈیکس۔"
+
+msgid "Gün doğumu ve batımı"
+msgstr "طلوع اور غروب آفتاب"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "اگلا طلوع یا غروب آفتاب۔"
+
+msgid "Hava kalitesi"
+msgstr "ہوا کا معیار"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "یورپی ہوا کے معیار کا اشاریہ۔ کم قدر بہتر ہے۔"
+
+msgid "Ajanda"
+msgstr "ایجنڈا"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "کیلنڈر اور کام ایک ساتھ: اگلا کام اور آج کا ٹائم لائن۔"
+
+msgid "Sıradaki iş"
+msgstr "اگلا کام"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "آپ کی کاموں کی فہرست کا پہلا آئٹم۔"
+
+msgid "İşlerin ilerleyişi"
+msgstr "کاموں کی پیش رفت"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "کتنے کام مکمل ہو چکے ہیں۔"
+
+msgid "Bugünün işleri"
+msgstr "آج کے کام"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "آج کے لیے لکھے گئے کاموں کی تعداد۔"
+
+msgid "Yaklaşan gün"
+msgstr "آنے والی تاریخ"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "تاریخ والے کاموں میں قریب ترین اور باقی دن۔"
+
+msgid "Zamanlayıcı"
+msgstr "ٹائمر"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "وقت سیٹ کرنے کے لیے کلک کریں، شروع یا روکنے کے لیے درمیانی کلک کریں۔"
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "کام اور وقفے کا ٹائمر۔ سیٹ کرنے کے لیے کلک کریں، شروع کرنے کے لیے درمیانی کلک کریں۔"
+
+msgid "Alışkanlıklar"
+msgstr "عادات"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "آج آپ نے جو عادات مکمل کیں۔"
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "بغیر وقفے کے کام کرنے کا وقت۔ وقت پورا ہونے پر بتاتا ہے۔ سیٹ کرنے کے لیے کلک کریں۔"
+
+msgid "Ekran süresi"
+msgstr "اسکرین ٹائم"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "آج کمپیوٹر پر گزارا گیا وقت۔"
+
+msgid "Son kopyalanan"
+msgstr "آخری کاپی شدہ"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "کلپ بورڈ پر موجود متن۔ صرف میموری میں رہتا ہے، ہسٹری دیکھنے کے لیے کلک کریں۔"
+
+msgid "Not"
+msgstr "نوٹ"
+
+msgid "Su"
+msgstr "پانی"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "پئے گئے گلاس۔ شامل کرنے کے لیے درمیانی کلک کریں، ہدف سیٹ کرنے کے لیے کلک کریں۔"
+
+msgid "Sayaç"
+msgstr "کاؤنٹر"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "وہیل یا درمیانی کلک سے گنیں، سیٹ کرنے کے لیے کلک کریں۔"
+
+msgid "Selamlama"
+msgstr "سلام"
+
+msgid "Saate göre kısa bir selam."
+msgstr "وقت کے لحاظ سے ایک مختصر سلام۔"
+
+msgid "Bellek kullanımı."
+msgstr "میموری کا استعمال۔"
+
+msgid "İşlemci kullanımı."
+msgstr "پروسیسر کا استعمال۔"
+
+msgid "Ekran kartı kullanımı."
+msgstr "گرافکس کارڈ کا استعمال۔"
+
+msgid "İşlemci grafiği"
+msgstr "پروسیسر گراف"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "پروسیسر کے استعمال کی حالیہ پیمائشیں۔"
+
+msgid "Sistem çubukları"
+msgstr "سسٹم بارز"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "پروسیسر، میموری، گرافکس کارڈ اور ڈسک ایک ساتھ۔"
+
+msgid "En çok bellek"
+msgstr "سب سے زیادہ میموری"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "سب سے زیادہ میموری استعمال کرنے والی ایپ۔"
+
+msgid "İşlem sayısı"
+msgstr "پروسیس کی تعداد"
+
+msgid "Çalışan işlem sayısı."
+msgstr "چلنے والے پروسیس کی تعداد۔"
+
+msgid "Windows diskinde boş yer."
+msgstr "‏Windows ڈسک پر خالی جگہ۔"
+
+msgid "Diskler"
+msgstr "ڈسکس"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "تمام ڈسکس پر کل خالی جگہ۔"
+
+msgid "Ağ hızı"
+msgstr "نیٹ ورک کی رفتار"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "موجودہ ڈاؤن لوڈ اور اپ لوڈ کی رفتار۔"
+
+msgid "Bağlantı"
+msgstr "کنکشن"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "آپ کے نیٹ ورک کا نام۔"
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "انٹرنیٹ تک آنے جانے کا وقت۔"
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "اس کمپیوٹر کا نیٹ ورک پتہ۔ تفصیلات کے لیے کلک کریں۔"
+
+msgid "Kulaklık şarjı"
+msgstr "ہیڈ فون کی بیٹری"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "آپ کے وائرلیس یا Bluetooth ہیڈ فون کی بیٹری۔"
+
+msgid "Pil yüzdesi."
+msgstr "بیٹری کا فیصد۔"
+
+msgid "Açık kalma süresi"
+msgstr "اپ ٹائم"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "کمپیوٹر کتنی دیر سے آن ہے۔"
+
+msgid "Piyasalar"
+msgstr "مارکیٹس"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "کرنسی، سونا، کرپٹو اور اسٹاکس ایک ساتھ۔"
+
+msgid "Dolar kaç lira."
+msgstr "ڈالر لیرا میں۔"
+
+msgid "Euro kaç lira."
+msgstr "یورو لیرا میں۔"
+
+msgid "Sterlin kaç lira."
+msgstr "پاؤنڈ لیرا میں۔"
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "اونس کی قیمت سے حساب کیا گیا گرام سونا۔"
+
+msgid "Bitcoin kaç dolar."
+msgstr "بٹ کوائن ڈالر میں۔"
+
+msgid "Ethereum kaç dolar."
+msgstr "ایتھریم ڈالر میں۔"
+
+msgid "Borsa İstanbul endeksi."
+msgstr "بورسا استنبول انڈیکس۔"
+
+msgid "Hisse"
+msgstr "اسٹاک"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "ایک واحد اسٹاک۔ بدلنے کے لیے سکرول کریں۔"
+
+msgid "Döviz çevirici"
+msgstr "کرنسی کنورٹر"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "رقم درج کریں اور دیگر کرنسیوں میں دیکھیں۔"
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "تازہ ترین خبریں۔ دیکھنے کے لیے سکرول کریں، فہرست کے لیے کلک کریں۔"
+
+msgid "Dünya haberleri"
+msgstr "عالمی خبریں"
+
+msgid "Dünyadan son haberler."
+msgstr "دنیا بھر کی تازہ ترین خبریں۔"
+
+msgid "Ekonomi haberleri"
+msgstr "کاروباری خبریں"
+
+msgid "Ekonomiden son haberler."
+msgstr "معیشت اور کاروبار کی تازہ ترین خبریں۔"
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "سائنس اور ٹیکنالوجی کی تازہ ترین خبریں۔"
+
+msgid "Spor haberleri"
+msgstr "کھیلوں کی خبریں"
+
+msgid "Spordan son haberler."
+msgstr "کھیلوں کی تازہ ترین خبریں۔"
+
+msgid "Sağlık haberleri"
+msgstr "صحت کی خبریں"
+
+msgid "Sağlıktan son haberler."
+msgstr "صحت کی تازہ ترین خبریں۔"
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "ثقافت اور فنون کی تازہ ترین خبریں۔"
+
+msgid "Sık açtıkların"
+msgstr "پسندیدہ ایپس"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "آپ سب سے زیادہ جو ایپس کھولتے ہیں۔"
+
+msgid "Son dosya"
+msgstr "آخری فائل"
+
+msgid "En son açtığın dosya."
+msgstr "آپ نے جو فائل آخری بار کھولی۔"
+
+msgid "Son indirilen"
+msgstr "آخری ڈاؤن لوڈ"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "آخری ڈاؤن لوڈ کی گئی فائل۔ فہرست کے لیے کلک کریں۔"
+
+msgid "Pencere sayısı"
+msgstr "ونڈوز کی تعداد"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "کھلی ہوئی ونڈوز کی تعداد۔ ونڈو سوئچر کے لیے کلک کریں۔"
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "‏File Explorer کھولتا ہے۔"
+
+msgid "İndirilenler"
+msgstr "ڈاؤن لوڈز"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "ڈاؤن لوڈز فولڈر کھولتا ہے۔"
+
+msgid "Belgeler"
+msgstr "دستاویزات"
+
+msgid "Belgeler klasörünü açar."
+msgstr "دستاویزات فولڈر کھولتا ہے۔"
+
+msgid "Resimler"
+msgstr "تصاویر"
+
+msgid "Resimler klasörünü açar."
+msgstr "تصاویر فولڈر کھولتا ہے۔"
+
+msgid "Ekran görüntüleri"
+msgstr "اسکرین شاٹس"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "اسکرین شاٹس فولڈر کھولتا ہے۔"
+
+msgid "Çöp kutusu"
+msgstr "Recycle Bin"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "اس میں موجود فائلوں کی تعداد۔ کلک کرنے سے کھلتا ہے، خالی نہیں ہوتا۔"
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "تمام ونڈوز چھوٹی کرتا ہے، دوبارہ کلک کرنے پر واپس لاتا ہے۔"
+
+msgid "Görev görünümü"
+msgstr "ٹاسک ویو"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "‏Windows کا ٹاسک ویو کھولتا ہے۔"
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "‏Task Manager کھولتا ہے۔"
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "آواز کے لیے سکرول کریں، خاموش کرنے کے لیے کلک کریں۔"
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "مائیکروفون خاموش یا چالو کرنے کے لیے کلک کریں۔"
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "اسکرین کی چمک کے لیے سکرول کریں۔"
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "‏Windows کو ڈارک اور لائٹ موڈ کے درمیان بدلتا ہے۔"
+
+msgid "Çalan parça"
+msgstr "چل رہا ہے"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "چلنے والے گانے کا کور اور نام۔ روکنے کے لیے کلک کریں۔"
+
+msgid "Müzik düğmeleri"
+msgstr "میوزک بٹنز"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "پچھلا، وقفہ، اگلا۔"
+
+msgid "Windows ayarlarını açar."
+msgstr "‏Windows کی ترتیبات کھولتا ہے۔"
+
+msgid "Bilgisayarı kilitler."
+msgstr "کمپیوٹر کو لاک کرتا ہے۔"
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "آپ کے منتخب کردہ حصے کی تصویر لیتا ہے۔"
+
+msgid "Hesap makinesi"
+msgstr "کیلکولیٹر"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "بار پر کھلنے والا تیز کیلکولیٹر۔"
+
+msgid "Pano geçmişi"
+msgstr "کلپ بورڈ ہسٹری"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "آپ نے جو کاپی کیا اس کی فہرست کھولتا ہے۔"
+
+msgid "Şifre üret"
+msgstr "پاس ورڈ بنائیں"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "16 حروف کا بے ترتیب پاس ورڈ کلپ بورڈ پر رکھتا ہے۔"
+
+msgid "Zar"
+msgstr "پاسا"
+
+msgid "Tıklayınca zar atar."
+msgstr "پاسا پھینکنے کے لیے کلک کریں۔"
+
+msgid "Tıklayınca para atar."
+msgstr "سکہ اچھالنے کے لیے کلک کریں۔"
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "فیصلہ نہ کر سکیں تو کلک کریں: ہاں یا نہیں؟"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "کام، گیمز، اسکول: ہر ایک کے لیے الگ بار۔ بدلنے کے لیے سکرول کریں، فہرست کے لیے کلک کریں۔"
+
+msgid "Dosya rafı"
+msgstr "فائل شیلف"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "فائلیں بار پر چھوڑیں اور وہ یہاں انتظار کریں گی۔ پھر جہاں چاہیں ڈریگ کریں۔"
+
+msgid "Hazır metinler"
+msgstr "تیار متن"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "وہ متن جو آپ اکثر لکھتے ہیں۔ کلک کرنے سے وہ جہاں آپ لکھ رہے ہیں وہاں پیسٹ ہو جاتا ہے۔"
+
+msgid "Renk seçici"
+msgstr "رنگ منتخب کنندہ"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "اسکرین پر موجود کسی بھی رنگ کا کوڈ کاپی کرتا ہے۔"
+
+msgid "Ekrandan yazı kopyala"
+msgstr "اسکرین سے متن کاپی کریں"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "منتخب کردہ حصے کا متن پڑھ کر کاپی کرتا ہے۔ تصویر کمپیوٹر سے باہر نہیں جاتی۔"
+
+msgid "Dünya saatleri"
+msgstr "عالمی گھڑیاں"
+
+msgid "Takvim"
+msgstr "کیلنڈر"
+
+msgid "Güneş"
+msgstr "سورج"
+
+msgid "Beş günlük hava"
+msgstr "پانچ دن کا موسم"
+
+msgid "Yapılacaklar"
+msgstr "کرنے کے کام"
+
+msgid "Bellek kullananlar"
+msgstr "میموری استعمال کرنے والے"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "ہیڈ فون اور ڈیوائسز"
+
+msgid "Grafik"
+msgstr "چارٹ"
+
+msgid "Haberler"
+msgstr "خبریں"
+
+msgid "Müzik"
+msgstr "میوزک"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "نیٹ ورک نہیں پڑھے جا سکے۔ آپ کو Windows میں مقام کی اجازت آن کرنی پڑ سکتی ہے۔"
+
+msgid "Ağlar aranamadı."
+msgstr "نیٹ ورک تلاش نہیں کیے جا سکے۔"
+
+msgid "Parola yanlış."
+msgstr "پاس ورڈ غلط ہے۔"
+
+msgid "Bağlanılamadı."
+msgstr "کنیکٹ نہیں ہو سکا۔"
+
+msgid "Ağlar aranıyor…"
+msgstr "نیٹ ورک تلاش کیے جا رہے ہیں…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "{} سے کنیکٹ ہو رہا ہے…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "ویجیٹس یہاں ڈریگ کریں۔"
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "خالی بورڈ۔ ترمیم کے لیے رائٹ کلک کریں۔"
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "شہر لکھیں، Enter دبائیں"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "موسم کی معلومات open-meteo.com سے آتی ہیں۔ صرف آپ کا لکھا ہوا شہر بھیجا جاتا ہے۔"
+
+msgid "Yeniden dene"
+msgstr "دوبارہ کوشش کریں"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "نیا کام، Enter دبائیں"
+
+msgid "{} için görev"
+msgstr "{} کے لیے کام"
+
+msgid "Liste boş."
+msgstr "فہرست خالی ہے۔"
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "ذہن میں جو ہے لکھیں، یہ خود بخود محفوظ ہو جاتا ہے۔"
+
+msgid "Bir bardak daha"
+msgstr "ایک اور گلاس"
+
+msgid "Tutar"
+msgstr "رقم"
+
+msgid "Çalan bir şey yok"
+msgstr "کچھ نہیں چل رہا"
+
+msgid "Burası boş"
+msgstr "یہاں کچھ نہیں ہے"
+
+msgid "Sonuç yok"
+msgstr "کوئی نتیجہ نہیں ملا"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "آپ کا کاپی کردہ متن، تصاویر اور فائلیں یہاں انتظار کرتی ہیں۔ یہ صرف میموری میں رہتی ہیں؛ جنہیں آپ پن کرتے ہیں وہ دوبارہ شروع ہونے کے بعد بھی محفوظ رہتی ہیں۔"
+
+msgid "Kopyaladıklarında ara"
+msgstr "کاپی شدہ چیزوں میں تلاش کریں"
+
+msgid "Tut ve sürükle"
+msgstr "پکڑیں اور ڈریگ کریں"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "رنگ کاپی کرنے کے لیے کلک کریں۔ Esc منسوخ کرتا ہے۔"
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "متن منتخب کرنے کے لیے اوپر ڈریگ کریں۔ Esc منسوخ کرتا ہے۔"
+
+msgid "Klasör adı"
+msgstr "فولڈر کا نام"
+
+msgid "Paneli düzenle"
+msgstr "پینل میں ترمیم کریں"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "کارڈز ڈریگ کریں، نیچے سے نئے منتخب کریں۔"
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "پینل خالی ہے۔ کارڈ شامل کرنے کے لیے پنسل استعمال کریں۔"
+
+msgid "Göstermek istediklerini seç"
+msgstr "منتخب کریں کہ کیا دکھانا ہے"
+
+msgid "Pil %{}"
+msgstr "بیٹری {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "بیٹری {}%، چارج ہو رہی ہے"
+
+msgid "Ağ parolası"
+msgstr "نیٹ ورک پاس ورڈ"
+
+msgid "Bağlan"
+msgstr "کنیکٹ کریں"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "اس وقت کوئی ایپ آواز نہیں چلا رہی۔"
+
+msgid "Uygulama sesleri"
+msgstr "ایپس کی آواز"
+
+msgid "En çok kullandıkların"
+msgstr "سب سے زیادہ استعمال شدہ"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "“{}” میں رکھنے کے لیے اپنی پسند پر کلک کریں"
+
+msgid "Klasörden çıkar"
+msgstr "فولڈر سے نکالیں"
+
+msgid "Klasöre ekle"
+msgstr "فولڈر میں شامل کریں"
+
+msgid "Uygula"
+msgstr "لاگو کریں"
+
+msgid "Klasörünü göster"
+msgstr "فولڈر میں دکھائیں"
+
+msgid "Uygulama ara"
+msgstr "ایپس تلاش کریں"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "ایپس، فائلیں، ترتیبات تلاش کریں یا حساب کریں"
+
+msgid "Widget'lar"
+msgstr "ویجیٹس"
+
+msgid "Görünüm"
+msgstr "ظاہری شکل"
+
+msgid "Widget ara"
+msgstr "ویجیٹس تلاش کریں"
+
+msgid "Bu adda bir widget yok"
+msgstr "اس نام کا کوئی ویجیٹ نہیں ہے"
+
+msgid "Vurgu rengi"
+msgstr "ایکسنت رنگ"
+
+msgid "Köşeler"
+msgstr "کونے"
+
+msgid "Bar düzeni"
+msgstr "بار کا انداز"
+
+msgid "Doluluk"
+msgstr "شفافیت"
+
+msgid "Kalınlık"
+msgstr "موٹائی"
+
+msgid "{} piksel"
+msgstr "‏{} پکسلز"
+
+msgid "Dil"
+msgstr "زبان"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "اپ ڈیٹس Microsoft Store سے آتی ہیں۔"
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "نئے ورژن صرف آپ کے کلک کرنے پر چیک ہوتے ہیں۔ کوئی معلومات نہیں بھیجی جاتی۔"
+
+msgid "Güncelle"
+msgstr "اپ ڈیٹ کریں"
+
+msgid "Denetle"
+msgstr "چیک کریں"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "بار پر ڈریگ کریں یا کلک کریں۔ ہٹانے کے لیے بار سے باہر کھینچیں۔"
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "کلاسک انداز اپنے ویجیٹس الگ رکھتا ہے۔ واپس آنے پر آپ کے پرانے ویجیٹس ویسے ہی واپس آ جائیں گے۔"
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "آپ کا انتخاب فوری طور پر لاگو ہوتا ہے۔"
+
+msgid "Ayar dosyasını aç"
+msgstr "ترتیبات کی فائل کھولیں"
+
+msgid "Ara"
+msgstr "تلاش کریں"
+
+msgid "Pil yok"
+msgstr "بیٹری نہیں ہے"
+
+msgid "Müzik yok"
+msgstr "میوزک نہیں ہے"
+
+msgid "Açık pencere yok"
+msgstr "کوئی کھلی ونڈو نہیں ہے"
+
+msgid "Önceki"
+msgstr "پچھلا"
+
+msgid "Sonraki"
+msgstr "اگلا"
+
+msgid "Oynat"
+msgstr "چلائیں"
+
+msgid "Sil"
+msgstr "حذف کریں"
+
+msgid "Hepsini sil"
+msgstr "سب حذف کریں"
+
+msgid "Geri"
+msgstr "واپس"
+
+msgid "Geri al"
+msgstr "ان ڈو"
+
+msgid "İleri al"
+msgstr "ری ڈو"
+
+msgid "Uyut"
+msgstr "سلیپ"
+
+msgid "Yeniden başlat"
+msgstr "دوبارہ شروع کریں"
+
+msgid "Bilgisayarı kapat"
+msgstr "بند کریں"
+
+msgid "Resim"
+msgstr "تصویر"
+
+msgid "UV endeksi"
+msgstr "‏UV انڈیکس"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "ہفتہ"
+
+msgid "nem"
+msgstr "نمی"
+
+msgid "bardak"
+msgstr "گلاس"
+
+msgid "kurulu"
+msgstr "سیٹ"
+
+msgid "km/sa {}"
+msgstr "{} کلومیٹر/گھنٹہ"
+
+msgid "zamanlayıcı"
+msgstr "ٹائمر"
+
+msgid "Alarm"
+msgstr "الارم"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "انسٹال ہو گیا، دوبارہ شروع ہو رہا ہے"
+
+msgid "Ekran görüntüsü"
+msgstr "اسکرین شاٹ"
+
+msgid "Dikkat istiyor"
+msgstr "توجہ درکار ہے"
+
+msgid "Etkin"
+msgstr "فعال"
+
+msgid "Simge durumunda"
+msgstr "چھوٹا کیا گیا"
+
+msgid "Açık değil"
+msgstr "کھلا نہیں ہے"
+
+msgid "{} ile aç"
+msgstr "{} کے ساتھ کھولیں"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "یہ ایپ فائل نہیں کھول سکی"
+
+msgid "Hizalama"
+msgstr "سیدھ"
+
+msgid "Solda"
+msgstr "بائیں"
+
+msgid "Ortada"
+msgstr "درمیان"
+
+msgid "Sağda"
+msgstr "دائیں"
+
+msgid "Üstte"
+msgstr "اوپر"
+
+msgid "Altta"
+msgstr "نیچے"
+
+msgid "Sabitle"
+msgstr "پن کریں"
+
+msgid "Sabitlenemedi"
+msgstr "پن نہیں ہو سکا"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "پن شدہ کاپیوں کے لیے جگہ باقی نہیں ہے"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "پن شدہ کے علاوہ سب صاف کریں"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "پاس ورڈ جیسا لگنے والا متن ڈسک پر محفوظ نہیں کیا جاتا"
+
+msgid "Açılamadı"
+msgstr "کھل نہیں سکا"
+
+msgid "Solis'e hoş geldin"
+msgstr "‏Solis میں خوش آمدید"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "‏Windows کے کون سے کام Solis سنبھالے؟"
+
+msgid "Önce dene"
+msgstr "پہلے آزمائیں"
+
+msgid "Başla"
+msgstr "شروع کریں"
+
+msgid "Dosya Gezgini"
+msgstr "File Explorer"
+
+msgid "Renk"
+msgstr "رنگ"
+
+msgid "Kendi rengi"
+msgstr "اپنا رنگ"
+
+msgid "Bedava oyun"
+msgstr "مفت گیم"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "‏Epic Games پر اس وقت مفت گیم اور باقی وقت۔"
+
+msgid "Steam indirimleri"
+msgstr "‏Steam ڈیلز"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "‏Steam کی نمایاں ڈیلز۔ دیکھنے کے لیے سکرول کریں، فہرست کے لیے کلک کریں۔"
+
+msgid "Uygulama süreleri"
+msgstr "ایپ کا وقت"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "آپ نے کس ایپ میں کتنا وقت گزارا۔ یہ آپ کے کمپیوٹر سے باہر نہیں جاتا۔"
+
+msgid "Bedava oyunlar"
+msgstr "مفت گیمز"
+
+msgid "Yılbaşı efekti"
+msgstr "نئے سال کا ایفیکٹ"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "اسٹور تک رسائی نہیں ہو سکی"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "اسٹور تک رسائی نہیں ہو سکی، تھوڑی دیر میں دوبارہ کوشش کی جائے گی۔"
+
+msgid "Şu an bedava oyun yok"
+msgstr "اس وقت کوئی مفت گیم نہیں ہے"
+
+msgid "Şu an indirim yok"
+msgstr "اس وقت کوئی ڈیل نہیں ہے"
+
+msgid "Saymaya başladı"
+msgstr "گنتی شروع ہو گئی"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "گنتی شروع ہو گئی۔ ایک منٹ استعمال کے بعد کوئی ایپ یہاں ظاہر ہوتی ہے۔"
+
+msgid "Bedava"
+msgstr "مفت"
+
+msgid "Sırada"
+msgstr "اگلا"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% رعایت، پہلے {}"
+
+msgid "Son 7 gün"
+msgstr "آخری 7 دن"
+
+msgid "{} kaldı"
+msgstr "{} باقی"
+
+msgid "{} sonra"
+msgstr "{} میں"
+
+msgid "Diğer uygulamalar"
+msgstr "مزید ایپس"
+
+msgid "Saniyeyi göster"
+msgstr "سیکنڈ دکھائیں"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "یہ ایپ آواز نہیں چلا رہی"
+
+msgid "Yeni not"
+msgstr "نیا نوٹ"
+
+msgid "{} harf"
+msgstr "{} حروف"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "اس دن کچھ نہیں ہے۔ نیچے لکھیں: کل 15:00 ڈینٹسٹ"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "نیا کام: کل 15:00 ڈینٹسٹ"
+
+msgid "Henüz not yok"
+msgstr "ابھی تک کوئی نوٹ نہیں"
+
+msgid "Bulunamadı"
+msgstr "نہیں ملا"
+
+msgid "Not rengi {}"
+msgstr "نوٹ کا رنگ {}"
+
+msgid "Üstte tut"
+msgstr "اوپر رکھیں"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "آپ کی نوٹ بک۔ اپنے نوٹس کو ان کے رنگوں میں کھولنے کے لیے کلک کریں۔"
+
+msgid "Notlar"
+msgstr "نوٹس"
+
+msgid "Tuşlar"
+msgstr "کلیدیں"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "پنسل دبائیں اور اپنی پسند کی کلیدیں منتخب کریں۔"
+
+msgid "Hızlı ayarlar"
+msgstr "فوری ترتیبات"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "پڑھائی، گیمز، کام: ہر ایک کے لیے اپنی ایپس کو اسکرین پر اپنی جگہ رکھیں۔ ایک کلک سے کھل کر ترتیب میں آ جائیں گی۔"
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "پڑھائی، گیمز، کام: ایک کلک سے ایپس کھلیں اور اپنی جگہ پر لگ جائیں۔"
+
+msgid "Yeni düzen"
+msgstr "نیا لے آؤٹ"
+
+msgid "Diğerlerini küçült"
+msgstr "باقی سب چھوٹا کریں"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "یا موجودہ ونڈوز کو کسی نام سے محفوظ کریں"
+
+msgid "Bölünüş {}"
+msgstr "تقسیم {}"
+
+msgid "Uygulama seç"
+msgstr "ایک ایپ منتخب کریں"
+
+msgid "Düzenin adı"
+msgstr "لے آؤٹ کا نام"
+
+msgid "Ders"
+msgstr "پڑھائی"
+
+msgid "Oyun"
+msgstr "گیمز"
+
+msgid "İş"
+msgstr "کام"
+
+msgid "Kaydet"
+msgstr "محفوظ کریں"
+
+msgid "Aranıyor"
+msgstr "تلاش جاری ہے"
+
+msgid "GIF indirilemedi"
+msgstr "‏GIF ڈاؤن لوڈ نہیں ہو سکا"
+
+msgid "Emoji grubu {}"
+msgstr "ایموجی گروپ {}"
+
+msgid "Ten rengi"
+msgstr "جلد کا رنگ"
+
+msgid "Emoji"
+msgstr "ایموجی"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "کاموجی"
+
+msgid "Semboller"
+msgstr "علامات"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "ایموجی تلاش کریں، جمع کرنے کے لیے رائٹ کلک کریں"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "‏Windows اطلاعات پڑھنے کی اجازت بند ہے"
+
+msgid "{} bildirim"
+msgstr "{} اطلاعات"
+
+msgid "Gönderildi"
+msgstr "بھیج دیا گیا"
+
+msgid "Gönderiliyor"
+msgstr "بھیجا جا رہا ہے"
+
+msgid "Sunucu bulunamadı"
+msgstr "سرور نہیں ملا"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "پتہ یا ایپ پاس ورڈ قبول نہیں کیا گیا"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "سرور نے کنکشن منقطع کر دیا"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "وصول کنندہ کا پتہ درست نہیں لگتا"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "ایپ پاس ورڈ دوبارہ درج کریں"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "اپنا پتہ اور ایپ پاس ورڈ درج کریں"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "‏Outlook اور Hotmail نے ایپ پاس ورڈ بند کر دیا ہے، یہ اکاؤنٹس کنیکٹ نہیں ہو سکتے"
+
+msgid "Bağlanıyor"
+msgstr "کنیکٹ ہو رہا ہے"
+
+msgid "Bu postada yazı yok"
+msgstr "اس میل میں کوئی متن نہیں ہے"
+
+msgid "Konu yok"
+msgstr "کوئی موضوع نہیں"
+
+msgid "{} yeni posta"
+msgstr "{} نئی میلز"
+
+msgid "Ekler: {}"
+msgstr "منسلکات: {}"
+
+msgid "Gönder"
+msgstr "بھیجیں"
+
+msgid "Postanı bağla"
+msgstr "اپنی میل کنیکٹ کریں"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "آپ کا کمپیوٹر براہ راست آپ کے میل سرور سے جڑتا ہے۔ پاس ورڈ Windows کے والٹ میں رہتا ہے، کوئی اور آپ کی میل نہیں دیکھتا۔"
+
+msgid "Posta adresin"
+msgstr "آپ کا میل پتہ"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "ایپ پاس ورڈ (آپ کا عام پاس ورڈ نہیں)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "مجھے یہ کہاں سے ملے گا؟"
+
+msgid "Sunucular"
+msgstr "سرورز"
+
+msgid "Yeni posta"
+msgstr "نئی میل"
+
+msgid "Tarayıcıda aç"
+msgstr "براؤزر میں کھولیں"
+
+msgid "Hesaptan çık"
+msgstr "سائن آؤٹ کریں"
+
+msgid "Gelen kutusu boş"
+msgstr "ان باکس خالی ہے"
+
+msgid "Okumak için bir posta seç"
+msgstr "پڑھنے کے لیے کوئی میل منتخب کریں"
+
+msgid "Kime: {}"
+msgstr "بنام: {}"
+
+msgid "Kime"
+msgstr "بنام"
+
+msgid "Konu"
+msgstr "موضوع"
+
+msgid "Cevapla"
+msgstr "جواب دیں"
+
+msgid "Yazını buraya yaz"
+msgstr "اپنا پیغام یہاں لکھیں"
+
+msgid "Her şeye baktın"
+msgstr "آپ سب کچھ دیکھ چکے ہیں"
+
+msgid "Bildirim ayarları"
+msgstr "اطلاعات کی ترتیبات"
+
+msgid "Rahatsız etme"
+msgstr "پریشان نہ کریں"
+
+msgid "Hepsini temizle"
+msgstr "سب صاف کریں"
+
+msgid "Bildirim yok"
+msgstr "کوئی اطلاع نہیں"
+
+msgid "İzin sayfasını aç"
+msgstr "اجازت کا صفحہ کھولیں"
+
+msgid "Bildirimi kaldır"
+msgstr "اطلاع ہٹائیں"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "آپ کے کمپیوٹر اور میل کی اطلاعات ایک جگہ۔"
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "آپ کا ان باکس: پڑھیں، جواب دیں، نئی میل لکھیں۔"
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "ایموجی، GIF اور علامات کی ونڈو کھولتا ہے۔"
+
+msgid "Posta"
+msgstr "میل"
+
+msgid "Bilgisayar"
+msgstr "کمپیوٹر"
+
+msgid "Bu deftere ad ver"
+msgstr "اس نوٹ بک کو نام دیں"
+
+msgid "Defter {}, {} not"
+msgstr "نوٹ بک {}، {} نوٹس"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "آئٹم شامل کریں، Enter دبائیں"
+
+msgid "Liste"
+msgstr "چیک لسٹ"
+
+msgid "Hatırlat"
+msgstr "یاد دلائیں"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "کب؟ مثلاً کل 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "اس وقت GIFs تک رسائی نہیں ہو سکتی"
+
+msgid "Güneş arkadaş"
+msgstr "سنی دوست"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "‏Solis کا سورج بار پر رہتا ہے: اچھلتا ہے، آنکھ مارتا ہے، موسیقی پر ناچتا ہے، رات کو سوتا ہے۔ خوشی کے لیے اس پر کلک کریں۔"
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "آواز کی کلیدوں کے لیے Solis ڈسپلے"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "‏Windows کا والیوم باکس نہیں آتا، لیول جزیرے میں دکھتا ہے"
+
+msgid "Sabitlenenler"
+msgstr "پن شدہ"
+
+msgid "Tümü"
+msgstr "تمام"
+
+msgid "Başlat'a sabitle"
+msgstr "اسٹارٹ میں پن کریں"
+
+msgid "Başlat'tan kaldır"
+msgstr "اسٹارٹ سے ہٹائیں"
+
+msgid "5 dk sonra"
+msgstr "5 منٹ میں"
+
+msgid "Petrol"
+msgstr "پیٹرول"
+
+msgid "Zeytin"
+msgstr "زیتونی"
+
+msgid "Kehribar"
+msgstr "عنبر"
+
+msgid "Çelik"
+msgstr "اسٹیل"
+
+msgid "Kum"
+msgstr "ریت"
+
+msgid "Gökyüzü"
+msgstr "آسمانی"
+
+msgid "Limon"
+msgstr "لیموں"
+
+msgid "Kutup ışığı"
+msgstr "اورورا"
+
+msgid "Lagün"
+msgstr "لیگون"
+
+msgid "Neon"
+msgstr "نیون"
+
+msgid "Böğürtlen"
+msgstr "بیری"
+
+msgid "Pamuk şeker"
+msgstr "کاٹن کینڈی"
+
+msgid "Limonata"
+msgstr "لیمونیڈ"
+
+msgid "Damla"
+msgstr "بوند"
+
+msgid "Buğu"
+msgstr "دھند"
+
+msgid "Billur"
+msgstr "کوارٹز"
+
+msgid "Sis"
+msgstr "کہرا"
+
+msgid "Göl"
+msgstr "جھیل"
+
+msgid "Hava"
+msgstr "ہوا"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "بار کے ساتھ رنگین روشنیاں لٹکتی ہیں"
+
+msgid "Yan uygulamalar"
+msgstr "سائیڈ ایپس"
+
+msgid "Yan uygulamalar 2"
+msgstr "سائیڈ ایپس 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "سائیڈ ایپس 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "وہ ایپس جو آپ نے یہاں ڈریگ کیں۔"
+
+msgid "Kaldır"
+msgstr "ان انسٹال کریں"
+
+msgid "{} kaldırılsın mı?"
+msgstr "{} کو ان انسٹال کریں؟"
+
+msgid "Evet, kaldır"
+msgstr "ہاں، ان انسٹال کریں"
+
+msgid "Başa taşı"
+msgstr "آگے لائیں"
+
+msgid "Uygulama ayarları"
+msgstr "ایپ کی ترتیبات"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "‏Windows نے اس ایپ کو ان انسٹال نہیں کیا"
+
+msgid "Enerji tasarrufu"
+msgstr "توانائی کی بچت"
+
+msgid "Yapay zekâ limitleri"
+msgstr "‏AI کی حدود"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "آپ کی Claude Code، Codex اور Antigravity کی کتنی حدود استعمال ہو چکی ہیں۔ پروگرام منتخب کرنے کے لیے سکرول کریں، سب دیکھنے کے لیے کلک کریں۔"
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "‏اس کمپیوٹر پر Claude Code، Codex یا Antigravity (agy) نہیں ملا۔"
+
+msgid "Soruluyor…"
+msgstr "پوچھا جا رہا ہے…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "{} میں ری سیٹ ہوتا ہے"
+
+msgid "{} saatlik limit"
+msgstr "{}-گھنٹے کی حد"
+
+msgid "{} günlük limit"
+msgstr "{}-دن کی حد"
+
+msgid "Haftalık limit"
+msgstr "ہفتہ وار حد"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "سائن ان نہیں کیا گیا، سائن ان کرنے کے لیے کلک کریں"
+
+msgid "Şu an cevap vermiyor"
+msgstr "اس وقت جواب نہیں دے رہا"
+
+msgid "Hafif mod"
+msgstr "پرسکون موڈ"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "سجاوٹیں ساکت رہتی ہیں، توانائی کی بچت آن ہونے پر بھی"
+
+msgid "Uygulamayı kapat"
+msgstr "ایپ بند کریں"
+
+msgid "Bar"
+msgstr "بار"
+
+msgid "Kısayollar"
+msgstr "شارٹ کٹس"
+
+msgid "Genel"
+msgstr "عمومی"
+
+msgid "Tuş ata"
+msgstr "کلیدیں سیٹ کریں"
+
+msgid "Tuşlara bas"
+msgstr "کلیدیں دبائیں"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "اس کی کلیدوں پر کلک کریں، پھر اپنی پسند کی کلیدیں ایک ساتھ دبائیں۔"
+
+msgid "Düzenlemeyi bitir"
+msgstr "ترمیم مکمل کریں"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "مائیکروفون بند یا چالو کریں"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "موسیقی چلائیں یا روکیں"
+
+msgid "Sonraki parça"
+msgstr "اگلا ٹریک"
+
+msgid "Önceki parça"
+msgstr "پچھلا ٹریک"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "اس کے ساتھ Ctrl، Alt یا Win بھی دبائے رکھیں"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "یہ کلیدیں ہر پروگرام میں ضروری ہیں"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "یہ کلیدیں {} لکھتی ہیں، کوئی اور کلید منتخب کریں"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "‏یہ کلیدیں Windows یا کوئی اور پروگرام استعمال کر رہا ہے"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "تجربے کے دوران Windows کی ٹاسک بار اور کلیدیں جوں کی توں رہیں گی۔ آپ یہ سب بعد میں ترتیبات سے بدل سکتے ہیں۔"
+
+msgid "Oku"
+msgstr "پڑھیں"
+
+msgid "Barın yanında"
+msgstr "بار کے ساتھ"
+
+msgid "Sol üst köşede"
+msgstr "اوپر بائیں کونے میں"
+
+msgid "Üst ortada"
+msgstr "اوپر درمیان میں"
+
+msgid "Sağ üst köşede"
+msgstr "اوپر دائیں کونے میں"
+
+msgid "Sol alt köşede"
+msgstr "نیچے بائیں کونے میں"
+
+msgid "Alt ortada"
+msgstr "نیچے درمیان میں"
+
+msgid "Sağ alt köşede"
+msgstr "نیچے دائیں کونے میں"
+
+msgid "Bildirimlerin yeri"
+msgstr "اطلاعات کی جگہ"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "اسکرین شاٹس بھی یہاں نظر آتے ہیں۔ Windows کے اپنے باکس کی جگہ Windows خود طے کرتا ہے۔"
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "لیے گئے اسکرین شاٹس دکھائیں"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "آنے والی اطلاعات دکھائیں"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "نیچے منتخب کی گئی جگہ پر چند سیکنڈ کے لیے نظر آتی ہیں"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "آئیکنز پر اطلاعات کی تعداد"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "ایپ دیکھنے پر غائب ہو جاتی ہے"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "‏منسوخ کرنے کے لیے Esc، صاف کرنے کے لیے Backspace"
+
+msgid "Kendi kısayolların"
+msgstr "آپ کے اپنے شارٹ کٹس"
+
+msgid "°C, km/sa"
+msgstr "‏°C، کلومیٹر/گھنٹہ"
+
+msgid "°F, mil/sa"
+msgstr "‏°F، میل/گھنٹہ"
+
+msgid "{} mil/sa {}"
+msgstr "{} میل/گھنٹہ {}"
+
+msgid "mil/sa {}"
+msgstr "میل/گھنٹہ {}"
+
+msgid "Hava durumu birimi"
+msgstr "موسم کی اکائیاں"
+
+msgid "Bu ekranda gizle"
+msgstr "اس اسکرین پر چھپائیں"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "اس اسکرین پر چھپی ہوئی چیزیں"
+
+msgid "Klavye dili"
+msgstr "کی بورڈ کی زبان"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "زبان اور کی بورڈ کی ترتیبات پر جائیں"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "آپ کے لکھنے کی زبان۔ دوسرے کی بورڈ پر جانے کے لیے کلک یا اسکرول کریں۔"
+
+msgid "Windows'un rengi"
+msgstr "‏Windows کا رنگ"
+
+msgid "GIF ara"
+msgstr "‏GIF تلاش کریں"
+
+msgid "İfade ara"
+msgstr "کاموجی تلاش کریں"
+
+msgid "Sembol ara"
+msgstr "علامات تلاش کریں"
+
+msgid "Kendi renk geçişin"
+msgstr "آپ کا اپنا گریڈینٹ"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "خالی جگہ پر کلک کریں: نیا نقطہ۔ نیچے کھینچیں: حذف۔"
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "نقطوں سے بار کے رنگ خود بنائیں"
+
+msgid "Renk noktası {}"
+msgstr "رنگ کا نقطہ {}"
+
+msgid "Renk tonu"
+msgstr "رنگت"
+
+msgid "Noktayı sil"
+msgstr "نقطہ حذف کریں"
+
+msgid "Ters çevir"
+msgstr "الٹائیں"
+
+msgid "Rastgele"
+msgstr "بے ترتیب"
+
+msgid "Sadece logolar"
+msgstr "صرف آئیکن"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "بار پر صرف ایپس دکھتی ہیں؛ آپ کے ویجٹ محفوظ رہتے ہیں اور دوسرے انداز پر لوٹ آتے ہیں۔"
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

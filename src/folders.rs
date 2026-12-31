@@ -63,7 +63,10 @@ pub fn land(app: &App, program: String, at: f32) {
 
 /// Klasörün kutusundan ekranın `x`, `y` noktasına çekilen uygulama; kutunun dışına çıkınca barda yeri görünür.
 pub fn dragged(app: &App, folder: &str, row: usize, (x, y): (i32, i32), out: bool, dropped: bool) {
-    let Some(inside) = app.apps.folder_apps(folder).and_then(|(_, apps)| apps.into_iter().nth(row)) else { return };
+    let Some(inside) = app.apps.folder_apps(folder).and_then(|(_, apps)| apps.into_iter().nth(row)) else {
+        app.here_ui(|ui| ui.set_visitor(Default::default()));
+        return app.board.mark(app, None, 0.0);
+    };
     let bar = app.here();
     let over = (out && bar.rect().contains(x, y)).then(|| bar.along_at(x, y) as f32 / app.scale());
     app.here_ui(|ui| {

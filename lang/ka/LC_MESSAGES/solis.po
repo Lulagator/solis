@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ka\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} დააბრუნა {}"
+
+msgid "Yeni ay"
+msgstr "ახალი მთვარე"
+
+msgid "Hilal"
+msgstr "ნამგალა მთვარე"
+
+msgid "İlk dördün"
+msgstr "პირველი მეოთხედი"
+
+msgid "Şişkin ay"
+msgstr "კუზა მთვარე"
+
+msgid "Dolunay"
+msgstr "სავსემთვარეობა"
+
+msgid "Son dördün"
+msgstr "ბოლო მეოთხედი"
+
+msgid "Günaydın"
+msgstr "დილა მშვიდობისა"
+
+msgid "İyi günler"
+msgstr "დღე მშვიდობისა"
+
+msgid "İyi akşamlar"
+msgstr "საღამო მშვიდობისა"
+
+msgid "İyi geceler"
+msgstr "ღამე მშვიდობისა"
+
+msgid "Londra"
+msgstr "ლონდონი"
+
+msgid "Seul"
+msgstr "სეული"
+
+msgid "Sidney"
+msgstr "სიდნეი"
+
+msgid "Bakü"
+msgstr "ბაქო"
+
+msgid "{} dk"
+msgstr "{} წთ"
+
+msgid "{} sa {} dk"
+msgstr "{} სთ {} წთ"
+
+msgid "{} g {} sa"
+msgstr "{} დღ {} სთ"
+
+msgid "Klasör"
+msgstr "საქაღალდე"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "ეს ყურსასმენი USB მიმღებით მუშაობს. ჩართეთ მისი საკუთარი ღილაკით."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "უბრალოდ ჩართეთ ეს მოწყობილობა, ის თავისით დაუკავშირდება."
+
+msgid "ayrılıyor…"
+msgstr "გათიშვა…"
+
+msgid "bağlanıyor…"
+msgstr "დაკავშირება…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "გადაიყვანეთ მოწყობილობა დაწყვილების რეჟიმში. ძიება…"
+
+msgid "Eşleştiriliyor…"
+msgstr "დაწყვილება…"
+
+msgid "Bağlandı"
+msgstr "დაკავშირებულია"
+
+msgid "Bağlantı kesildi"
+msgstr "გათიშულია"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "დაკავშირება ვერ მოხერხდა. დარწმუნდით, რომ მოწყობილობა ჩართულია და ახლოსაა."
+
+msgid "Eşleştirildi."
+msgstr "დაწყვილებულია."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "დაწყვილება ვერ მოხერხდა. თუ მოწყობილობა კოდს ითხოვს, გამოიყენეთ Windows-ის პარამეტრები ზედა მარჯვენა კუთხეში არსებული კბილანიდან."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "ეკრანის ანაბეჭდი {}.png"
+
+msgid "Gün doğumu"
+msgstr "მზის ამოსვლა"
+
+msgid "Gün batımı"
+msgstr "მზის ჩასვლა"
+
+msgid "Gün uzunluğu"
+msgstr "დღის ხანგრძლივობა"
+
+msgid "En yüksek UV"
+msgstr "უმაღლესი UV"
+
+msgid "Bugün"
+msgstr "დღეს"
+
+msgid "{}, {} gün"
+msgstr "{}, {} დღე"
+
+msgid "Aydınlık"
+msgstr "განათებული"
+
+msgid "{} gün kaldı"
+msgstr "დარჩა {} დღე"
+
+msgid "Hissedilen {}"
+msgstr "იგრძნობა {}"
+
+msgid "Nem %{}"
+msgstr "ტენიანობა {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} კმ/სთ {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "წვრილი მტვერი (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "მტვერი (PM10)"
+
+msgid "Ozon"
+msgstr "ოზონი"
+
+msgid "Süre"
+msgstr "ხანგრძლივობა"
+
+msgid "Bitti"
+msgstr "მზადაა"
+
+msgid "Tamam"
+msgstr "კარგი"
+
+msgid "Duraklat"
+msgstr "პაუზა"
+
+msgid "Sürdür"
+msgstr "გაგრძელება"
+
+msgid "Bitir"
+msgstr "დასრულება"
+
+msgid "Başlat"
+msgstr "დაწყება"
+
+msgid "Mola"
+msgstr "შესვენება"
+
+msgid "Çalışma"
+msgstr "მუშაობა"
+
+msgid "Kendiliğinden sürsün"
+msgstr "ავტომატურად გაგრძელება"
+
+msgid "Sıfırla"
+msgstr "გადატვირთვა"
+
+msgid "Durdur"
+msgstr "შეჩერება"
+
+msgid "Kurulu"
+msgstr "დაყენებულია"
+
+msgid "Kapalı"
+msgstr "გამორთულია"
+
+msgid "{} sonra çalacak"
+msgstr "დარეკავს {}-ში"
+
+msgid "Saat"
+msgstr "საათი"
+
+msgid "Dakika"
+msgstr "წუთი"
+
+msgid "Her gün çalsın"
+msgstr "ყოველდღე დარეკოს"
+
+msgid "Alarmı kapat"
+msgstr "მაღვიძარას გამორთვა"
+
+msgid "Alarmı kur"
+msgstr "მაღვიძარას დაყენება"
+
+msgid "sonra mesai bitiyor"
+msgstr "სამუშაოს დასრულებამდე"
+
+msgid "Bugünkü mesai"
+msgstr "დღევანდელი სამუშაო"
+
+msgid "Çıkış saati"
+msgstr "გასვლის დრო"
+
+msgid "Bugün {}"
+msgstr "დღეს {}"
+
+msgid "Haber ver"
+msgstr "შემატყობინე"
+
+msgid "Ara verdim"
+msgstr "შესვენება გავაკეთე"
+
+msgid "Adım"
+msgstr "ნაბიჯი"
+
+msgid "Artır"
+msgstr "გაზრდა"
+
+msgid "Azalt"
+msgstr "შემცირება"
+
+msgid "Bugün başla"
+msgstr "დღეს დაწყება"
+
+msgid "{} günlük seri"
+msgstr "{}-დღიანი სერია"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "ახალი ჩვევა, დააჭირეთ Enter-ს"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "წაიკითხეთ წიგნი, ივარჯიშეთ… მონიშნეთ ყოველდღე და გაზარდეთ სერია."
+
+msgid "/ {} bardak"
+msgstr "/ {} ჭიქა"
+
+msgid "Günlük hedef"
+msgstr "დღიური მიზანი"
+
+msgid "{} açık"
+msgstr "ჩართულია {}"
+
+msgid "İşlemci"
+msgstr "პროცესორი"
+
+msgid "Bellek"
+msgstr "მეხსიერება"
+
+msgid "Ekran kartı"
+msgstr "ვიდეობარათი"
+
+msgid "Disk"
+msgstr "დისკი"
+
+msgid "{} işlem"
+msgstr "{} პროცესი"
+
+msgid "Yerel disk"
+msgstr "ლოკალური დისკი"
+
+msgid "{} toplam"
+msgstr "სულ {}"
+
+msgid "{} boş"
+msgstr "თავისუფალია {}"
+
+msgid "Bağlantı yok"
+msgstr "კავშირი არ არის"
+
+msgid "Bağlı"
+msgstr "დაკავშირებულია"
+
+msgid "Bağlı değil"
+msgstr "არ არის დაკავშირებული"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "დაკავშირებულია, ბატარეის დონეს არ ატყობინებს"
+
+msgid "%{} şarj"
+msgstr "{}% ბატარეა"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "ამ კომპიუტერს Bluetooth არ აქვს."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "დაწყვილებული მოწყობილობები არ არის. შეგიძლიათ დაამატოთ სწრაფი პანელის Bluetooth ფილის ისრიდან."
+
+msgid "Gecikmeli"
+msgstr "დაგვიანებული"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "ფასი შეიძლება დაგვიანებული იყოს"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "ფასის მიღება ვერ მოხერხდა. მალე ხელახლა ვცდით."
+
+msgid "Yükleniyor…"
+msgstr "იტვირთება…"
+
+msgid "Okunuyor…"
+msgstr "იკითხება…"
+
+msgid "{} gr"
+msgstr "{} გ"
+
+msgid "Altın"
+msgstr "ოქრო"
+
+msgid "ALTIN"
+msgstr "ოქრო"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "სტრიქონზე დაწკაპუნებით შედეგი კოპირდება."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "სიახლეების მიღება ვერ მოხერხდა. მალე ხელახლა ვცდით."
+
+msgid "Son indirilenler"
+msgstr "ბოლო ჩამოტვირთვები"
+
+msgid "Son dosyalar"
+msgstr "ბოლო ფაილები"
+
+msgid "Henüz dosya yok"
+msgstr "ფაილები ჯერ არ არის"
+
+msgid "Aç"
+msgstr "გახსნა"
+
+msgid "Hepsi bitti"
+msgstr "ყველაფერი დასრულდა"
+
+msgid "{} iş kaldı"
+msgstr "დარჩა {} დავალება"
+
+msgid "Yerel IP"
+msgstr "ლოკალური IP"
+
+msgid "Ağ geçidi"
+msgstr "კარიბჭე"
+
+msgid "Bağlantı hızı"
+msgstr "კავშირის სიჩქარე"
+
+msgid "Gecikme"
+msgstr "დაყოვნება"
+
+msgid "Cevap yok"
+msgstr "პასუხი არ არის"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "ამინდის ინფორმაციის მოლოდინში…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "ჯერ შეიყვანეთ თქვენი ქალაქი \"ხუთდღიანი ამინდის\" ბარათზე."
+
+msgid "düşük"
+msgstr "დაბალი"
+
+msgid "orta"
+msgstr "საშუალო"
+
+msgid "yüksek"
+msgstr "მაღალი"
+
+msgid "çok yüksek"
+msgstr "ძალიან მაღალი"
+
+msgid "aşırı"
+msgstr "ექსტრემალური"
+
+msgid "Aynı saat"
+msgstr "იგივე დრო"
+
+msgid " {} dk"
+msgstr " {} წთ"
+
+msgid "{} sa{} {}"
+msgstr "{} სთ{} {}"
+
+msgid "ileri"
+msgstr "წინ"
+
+msgid "geri"
+msgstr "უკან"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 წთ"
+
+msgid "Ayarlar"
+msgstr "პარამეტრები"
+
+msgid "settings windows"
+msgstr "პარამეტრები settings windows"
+
+msgid "Ekran"
+msgstr "ეკრანი"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "გარჩევადობა მასშტაბი მონიტორი განახლების სიხშირე ეკრანი display screen"
+
+msgid "Gece ışığı"
+msgstr "ღამის განათება"
+
+msgid "mavi ışık night light"
+msgstr "ლურჯი შუქი ღამის განათება night light blue light"
+
+msgid "Ses"
+msgstr "ხმა"
+
+msgid "hoparlör mikrofon sound"
+msgstr "დინამიკი მიკროფონი ხმა აუდიო sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "ხმის მიქსერი"
+
+msgid "uygulama sesi mixer"
+msgstr "აპლიკაციის ხმა მიქსერი mixer volume"
+
+msgid "Bildirimler"
+msgstr "შეტყობინებები"
+
+msgid "rahatsız etme notifications"
+msgstr "არ შემაწუხო შეტყობინებები notifications"
+
+msgid "Güç ve pil"
+msgstr "კვება და ბატარეა"
+
+msgid "uyku ekran kapanma power"
+msgstr "ძილი ეკრანის გამორთვა კვება power battery"
+
+msgid "Depolama"
+msgstr "მეხსიერება"
+
+msgid "disk alanı temizlik storage"
+msgstr "დისკის სივრცე გასუფთავება მეხსიერება storage"
+
+msgid "Çoklu görev"
+msgstr "მრავალდავალებიანობა"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "მიმაგრება ფანჯარა ვირტუალური სამუშაო მაგიდა multitasking"
+
+msgid "Pano"
+msgstr "გაცვლის ბუფერი"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "კოპირება ისტორია ბუფერი clipboard"
+
+msgid "Sistem hakkında"
+msgstr "სისტემის შესახებ"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "კომპიუტერის სახელი ვერსია პროცესორი სისტემა about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth და მოწყობილობები"
+
+msgid "kulaklık eşleştir"
+msgstr "ყურსასმენი დაწყვილება bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "პრინტერები და სკანერები"
+
+msgid "Fare"
+msgstr "მაუსი"
+
+msgid "imleç hızı mouse"
+msgstr "კურსორის სიჩქარე მაუსი mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "სენსორული პანელი"
+
+msgid "Klavye ve yazma"
+msgstr "კლავიატურა და აკრეფა"
+
+msgid "typing keyboard"
+msgstr "აკრეფა კლავიატურა keyboard typing"
+
+msgid "Ağ ve internet"
+msgstr "ქსელი და ინტერნეტი"
+
+msgid "network bağlantı"
+msgstr "ქსელი კავშირი network"
+
+msgid "kablosuz wifi internet"
+msgstr "უკაბელო wifi ინტერნეტი wireless"
+
+msgid "kablolu ip dns"
+msgstr "სადენიანი ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "მობილური ცხელი წერტილი"
+
+msgid "hotspot internet paylaş"
+msgstr "ცხელი წერტილი ინტერნეტის გაზიარება hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "პერსონალიზაცია"
+
+msgid "tema personalization"
+msgstr "თემა პერსონალიზაცია theme personalization"
+
+msgid "Arka plan"
+msgstr "ფონი"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "ფონი შპალერი wallpaper background"
+
+msgid "Renkler"
+msgstr "ფერები"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "მუქი ღია რეჟიმი აქცენტი ფერები colors dark light"
+
+msgid "Kilit ekranı"
+msgstr "დაბლოკვის ეკრანი"
+
+msgid "Yazı tipleri"
+msgstr "შრიფტები"
+
+msgid "Yüklü uygulamalar"
+msgstr "დაინსტალირებული აპლიკაციები"
+
+msgid "kaldır sil program ekle apps"
+msgstr "წაშლა პროგრამის დამატება აპლიკაციები apps uninstall"
+
+msgid "Varsayılan uygulamalar"
+msgstr "ნაგულისხმევი აპლიკაციები"
+
+msgid "tarayıcı default apps"
+msgstr "ბრაუზერი ნაგულისხმევი აპლიკაციები default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "ავტოგაშვების აპლიკაციები"
+
+msgid "açılışta startup"
+msgstr "ჩართვისას გაშვება startup"
+
+msgid "Hesap bilgileri"
+msgstr "თქვენი ინფორმაცია"
+
+msgid "account kullanıcı"
+msgstr "ანგარიში მომხმარებელი account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "შესვლის პარამეტრები"
+
+msgid "parola pin parmak izi"
+msgstr "პაროლი pin თითის ანაბეჭდი password"
+
+msgid "Tarih ve saat"
+msgstr "თარიღი და დრო"
+
+msgid "saat dilimi time"
+msgstr "დროის სარტყელი დრო საათი time zone"
+
+msgid "Dil ve bölge"
+msgstr "ენა და რეგიონი"
+
+msgid "language klavye düzeni"
+msgstr "ენა კლავიატურის განლაგება language keyboard layout"
+
+msgid "Oyun modu"
+msgstr "თამაშის რეჟიმი"
+
+msgid "Erişilebilirlik"
+msgstr "ხელმისაწვდომობა"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "გამადიდებელი ტექსტის ზომა accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "კონფიდენციალურობა და უსაფრთხოება"
+
+msgid "izinler privacy"
+msgstr "ნებართვები კონფიდენციალურობა privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows-ის უსაფრთხოება"
+
+msgid "virüs defender antivirüs security"
+msgstr "ვირუსი defender ანტივირუსი უსაფრთხოება security"
+
+msgid "güncelleme güncelle"
+msgstr "განახლება განახლებები updates"
+
+msgid "Kurtarma"
+msgstr "აღდგენა"
+
+msgid "sıfırla format recovery"
+msgstr "გადატვირთვა ფორმატი აღდგენა recovery reset"
+
+msgid "Kopyala"
+msgstr "კოპირება"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "შესაძლოა პაროლია, დამალულია"
+
+msgid "{} satır"
+msgstr "{} სტრიქონი"
+
+msgid "{} dosya"
+msgstr "{} ფაილი"
+
+msgid "Dosya"
+msgstr "ფაილი"
+
+msgid "Yapıştırılamadı"
+msgstr "ჩასმა ვერ მოხერხდა"
+
+msgid "Dolar"
+msgstr "დოლარი"
+
+msgid "Sterlin"
+msgstr "ფუნტი"
+
+msgid "Gram altın"
+msgstr "გრამი ოქრო"
+
+msgid "Gün"
+msgstr "დღე"
+
+msgid "Hafta"
+msgstr "კვირა"
+
+msgid "Ay"
+msgstr "თვე"
+
+msgid "Yıl"
+msgstr "წელი"
+
+msgid "fiyat bulunamadı"
+msgstr "ფასი ვერ მოიძებნა"
+
+msgid "Klasör dolu"
+msgstr "საქაღალდე სავსეა"
+
+msgid "En çok {} uygulama sığar"
+msgstr "ეტევა მაქსიმუმ {} აპლიკაცია"
+
+msgid "Ekle"
+msgstr "დამატება"
+
+msgid "Klasörden bara taşı"
+msgstr "საქაღალდიდან ბარზე გადატანა"
+
+msgid "Klasörden sil"
+msgstr "საქაღალდიდან ამოშლა"
+
+msgid "Aç ve adını değiştir"
+msgstr "გახსნა და სახელის შეცვლა"
+
+msgid "Uygulama ekle"
+msgstr "აპლიკაციების დამატება"
+
+msgid "Klasörü dağıt"
+msgstr "საქაღალდის დაშლა"
+
+msgid "Hangi klasöre?"
+msgstr "რომელ საქაღალდეში?"
+
+msgid "Yeni klasör"
+msgstr "ახალი საქაღალდე"
+
+msgid "Cevap çok büyük"
+msgstr "პასუხი ძალიან დიდია"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} დავალება გელოდებათ"
+
+msgid "Şehir seç"
+msgstr "აირჩიეთ ქალაქი"
+
+msgid "Ulaşılamadı"
+msgstr "მიუწვდომელია"
+
+msgid "Aranıyor…"
+msgstr "ძიება…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "ამ სახელით ადგილი ვერ მოიძებნა."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "ამინდის სერვისთან დაკავშირება ვერ მოხერხდა."
+
+msgid "Hava durumu alınamadı."
+msgstr "ამინდის მიღება ვერ მოხერხდა."
+
+msgid "Dün"
+msgstr "გუშინ"
+
+msgid "Yarın"
+msgstr "ხვალ"
+
+msgid "Renk kopyalanamadı"
+msgstr "ფერის კოპირება ვერ მოხერხდა"
+
+msgid "Renk kopyalandı"
+msgstr "ფერი დაკოპირდა"
+
+msgid "Yazı bulunamadı"
+msgstr "ტექსტი ვერ მოიძებნა"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "სცადეთ ოდნავ უფრო დიდი არის არჩევა"
+
+msgid "Yazı kopyalandı"
+msgstr "ტექსტი დაკოპირდა"
+
+msgid "Yazı kopyalanamadı"
+msgstr "ტექსტის კოპირება ვერ მოხერხდა"
+
+msgid "Yazı okunamadı"
+msgstr "ტექსტის წაკითხვა ვერ მოხერხდა"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Windows-ში ტექსტის ამოცნობის ენა არ არის დაინსტალირებული"
+
+msgid "Seçilen alan çok büyük"
+msgstr "არჩეული არე ძალიან დიდია"
+
+msgid "Şarj oluyor"
+msgstr "იტენება"
+
+msgid "Pille çalışıyor"
+msgstr "ბატარეაზე მუშაობს"
+
+msgid "Pil"
+msgstr "ბატარეა"
+
+msgid "Masaüstünü göster"
+msgstr "სამუშაო მაგიდის ჩვენება"
+
+msgid "Hepsi"
+msgstr "ყველა"
+
+msgid "En çok 3 simge"
+msgstr "მაქსიმუმ 3 ხატულა"
+
+msgid "En çok 5 simge"
+msgstr "მაქსიმუმ 5 ხატულა"
+
+msgid "En çok 8 simge"
+msgstr "მაქსიმუმ 8 ხატულა"
+
+msgid "En çok 12 simge"
+msgstr "მაქსიმუმ 12 ხატულა"
+
+msgid "Yalnızca kapak"
+msgstr "მხოლოდ ყდა"
+
+msgid "Kısa"
+msgstr "მოკლე"
+
+msgid "Orta"
+msgstr "საშუალო"
+
+msgid "Uzun"
+msgstr "გრძელი"
+
+msgid "Dar"
+msgstr "ვიწრო"
+
+msgid "Geniş"
+msgstr "ფართო"
+
+msgid "Çok geniş"
+msgstr "ძალიან ფართო"
+
+msgid "Bir saat"
+msgstr "ერთი საათი"
+
+msgid "İki saat"
+msgstr "ორი საათი"
+
+msgid "Üç saat"
+msgstr "სამი საათი"
+
+msgid "Yalnızca sayı"
+msgstr "მხოლოდ რიცხვი"
+
+msgid "Yalnızca grafik"
+msgstr "მხოლოდ გრაფიკი"
+
+msgid "Yazısız"
+msgstr "ტექსტის გარეშე"
+
+msgid "Yalnızca simge"
+msgstr "მხოლოდ ხატულა"
+
+msgid "Kendiliğinden"
+msgstr "ავტომატური"
+
+msgid "Kenarından tutup ayarla"
+msgstr "გადაათრიეთ კიდე ზომის შესაცვლელად"
+
+msgid "Kartını aç"
+msgstr "ბარათის გახსნა"
+
+msgid "Paneli aç"
+msgstr "პანელის გახსნა"
+
+msgid "Windows tepsisini göster"
+msgstr "Windows-ის უჯრის ჩვენება"
+
+msgid "Baştan başlat"
+msgstr "თავიდან დაწყება"
+
+msgid "Bir bardak azalt"
+msgstr "ერთი ჭიქით ნაკლები"
+
+msgid "Hisse listesini düzenle"
+msgstr "აქციების სიის რედაქტირება"
+
+msgid "Genişlik"
+msgstr "სიგანე"
+
+msgid "Bardan kaldır"
+msgstr "ბარიდან ამოშლა"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "თარიღისა და დროის პარამეტრები"
+
+msgid "Ses ayarlarına git"
+msgstr "ხმის პარამეტრები"
+
+msgid "Ekran ayarlarına git"
+msgstr "ეკრანის პარამეტრები"
+
+msgid "Renk ayarlarına git"
+msgstr "ფერების პარამეტრები"
+
+msgid "Ağ ayarlarına git"
+msgstr "ქსელის პარამეტრები"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth-ის პარამეტრები"
+
+msgid "Güç ayarlarına git"
+msgstr "კვების პარამეტრები"
+
+msgid "Bildirim ayarlarına git"
+msgstr "შეტყობინებების პარამეტრები"
+
+msgid "Pano ayarlarına git"
+msgstr "გაცვლის ბუფერის პარამეტრები"
+
+msgid "Depolama ayarlarına git"
+msgstr "მეხსიერების პარამეტრები"
+
+msgid "Ayarlara git"
+msgstr "პარამეტრების გახსნა"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "დავალებების მმართველის გახსნა"
+
+msgid "Profiller"
+msgstr "პროფილები"
+
+msgid "Profil ekle veya sil"
+msgstr "პროფილის დამატება ან წაშლა"
+
+msgid "Pencere düzenleri"
+msgstr "ფანჯრების განლაგება"
+
+msgid "Düzen kaydet veya sil"
+msgstr "განლაგების შენახვა ან წაშლა"
+
+msgid "Barı düzenle"
+msgstr "ბარის რედაქტირება"
+
+msgid "Görev Yöneticisi"
+msgstr "დავალებების მმართველი"
+
+msgid "Solis'i kapat"
+msgstr "Solis-ის დახურვა"
+
+msgid "Yeni pencere"
+msgstr "ახალი ფანჯარა"
+
+msgid "Yönetici olarak aç"
+msgstr "ადმინისტრატორის სახელით გაშვება"
+
+msgid "Dosya konumunu aç"
+msgstr "ფაილის მდებარეობის გახსნა"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "მომაგრების მოხსნა"
+
+msgid "Bara sabitle"
+msgstr "ბარზე მიმაგრება"
+
+msgid "Klasöre koy"
+msgstr "საქაღალდეში ჩადება"
+
+msgid "Geri getir"
+msgstr "აღდგენა"
+
+msgid "Küçült"
+msgstr "ჩაკეცვა"
+
+msgid "Önceki boyuta getir"
+msgstr "წინა ზომაზე დაბრუნება"
+
+msgid "Ekranı kapla"
+msgstr "გაშლა"
+
+msgid "Pencereyi kapat"
+msgstr "ფანჯრის დახურვა"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "ყველა {} ფანჯრის დახურვა"
+
+msgid "Kapanmaya zorla"
+msgstr "იძულებით დახურვა"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "შეუნახავი სამუშაო წაიშლება"
+
+msgid "Evet, zorla kapat"
+msgstr "დიახ, იძულებით დახურვა"
+
+msgid "Vazgeç"
+msgstr "გაუქმება"
+
+msgid "Arka planda çalışan yok"
+msgstr "ფონში არაფერი მუშაობს"
+
+msgid "Sistem sesleri"
+msgstr "სისტემის ხმები"
+
+msgid "Gündem"
+msgstr "მთავარი ამბები"
+
+msgid "Dünya"
+msgstr "მსოფლიო"
+
+msgid "Ekonomi"
+msgstr "ეკონომიკა"
+
+msgid "Spor"
+msgstr "სპორტი"
+
+msgid "Bilim ve teknoloji"
+msgstr "მეცნიერება და ტექნოლოგიები"
+
+msgid "Sağlık"
+msgstr "ჯანმრთელობა"
+
+msgid "Kültür ve sanat"
+msgstr "კულტურა და ხელოვნება"
+
+msgid "Profil eklenemedi"
+msgstr "პროფილის დამატება ვერ მოხერხდა"
+
+msgid "En çok {} profil olabilir"
+msgstr "შეიძლება გქონდეთ მაქსიმუმ {} პროფილი"
+
+msgid "Açık"
+msgstr "ჩართულია"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "ბარის შენახვა ახალი სახელით, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "ბარის ამჟამინდელი სახე გახდება თქვენი პირველი პროფილი. შემდეგ დაამატეთ მეორე და შეცვალეთ ბარი; თითოეული პროფილი იმახსოვრებს თავის პარამეტრებს."
+
+msgid "Ağ"
+msgstr "ქსელი"
+
+msgid "Ses çıkışı"
+msgstr "აუდიო გამოსასვლელი"
+
+msgid "Güç modu"
+msgstr "კვების რეჟიმი"
+
+msgid "Koyu mod"
+msgstr "მუქი რეჟიმი"
+
+msgid "Uyanık tut"
+msgstr "ფხიზლად ყოფნა"
+
+msgid "Mikrofon"
+msgstr "მიკროფონი"
+
+msgid "Ekran alıntısı"
+msgstr "ეკრანის ანაბეჭდი"
+
+msgid "Yansıt"
+msgstr "პროექცია"
+
+msgid "Odaklan"
+msgstr "ფოკუსი"
+
+msgid "Simgeler"
+msgstr "ხატულები"
+
+msgid "Ekranı kapat"
+msgstr "ეკრანის გამორთვა"
+
+msgid "Masaüstü"
+msgstr "სამუშაო მაგიდა"
+
+msgid "Kilitle"
+msgstr "დაბლოკვა"
+
+msgid "Dosyalar"
+msgstr "ფაილები"
+
+msgid "Kopyalandı."
+msgstr "დაკოპირდა."
+
+msgid "Kopyalandı"
+msgstr "დაკოპირდა"
+
+msgid "Yeni cihaz ekle"
+msgstr "ახალი მოწყობილობის დამატება"
+
+msgid "Ağları yeniden ara"
+msgstr "ქსელების ხელახლა ძიება"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi გამორთულია"
+
+msgid "Alıcı yok"
+msgstr "ადაპტერი არ არის"
+
+msgid "Cihaz yok"
+msgstr "მოწყობილობა არ არის"
+
+msgid "Verimli"
+msgstr "ეფექტური"
+
+msgid "Dengeli"
+msgstr "დაბალანსებული"
+
+msgid "Performans"
+msgstr "წარმადობა"
+
+msgid "Bilinmiyor"
+msgstr "უცნობია"
+
+msgid "Uyumayacak"
+msgstr "არ დაიძინებს"
+
+msgid "Takılı değil"
+msgstr "არ არის შეერთებული"
+
+msgid "{} dakika"
+msgstr "{} წუთი"
+
+msgid "Görünüyor"
+msgstr "ხილულია"
+
+msgid "Gizli"
+msgstr "დამალულია"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "დაკავშირებულია, გასათიშად დააწკაპუნეთ"
+
+msgid "Parolalı"
+msgstr "დაცული"
+
+msgid "Parolasız"
+msgstr "ღია"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "სადენით დაკავშირებული, ინტერნეტი არის"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "სადენით დაკავშირებული, ინტერნეტი არ არის"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi გამორთულია."
+
+msgid "Ağ bağlantısı yok."
+msgstr "ქსელური კავშირი არ არის."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "მისამართზე დაწკაპუნებით ის კოპირდება."
+
+msgid "{}, şarj %{}"
+msgstr "{}, ბატარეა {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "ამ კომპიუტერზე Bluetooth ადაპტერი ვერ მოიძებნა."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth გამორთულია."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "დაწყვილებული მოწყობილობები არ არის."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "დასაწყვილებლად დააწკაპუნეთ"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "აუდიო გამოსასვლელი არ არის შეერთებული."
+
+msgid "Güç planı"
+msgstr "კვების გეგმა"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "მეორე ეკრანი არ არის დაკავშირებული."
+
+msgid "Yeni cihaz"
+msgstr "ახალი მოწყობილობა"
+
+msgid "Güç"
+msgstr "კვება"
+
+msgid "Az önce"
+msgstr "ახლახან"
+
+msgid "{} dk önce"
+msgstr "{} წთ წინ"
+
+msgid "{} sa önce"
+msgstr "{} სთ წინ"
+
+msgid "{} gün önce"
+msgstr "{} დღის წინ"
+
+msgid "Düzen kaydedilemedi"
+msgstr "განლაგების შენახვა ვერ მოხერხდა"
+
+msgid "En çok {} düzen olabilir"
+msgstr "შეიძლება გქონდეთ მაქსიმუმ {} განლაგება"
+
+msgid "Açılıyor"
+msgstr "იხსნება"
+
+msgid "Yerleşti"
+msgstr "ადგილზეა"
+
+msgid "{} pencere"
+msgstr "{} ფანჯარა"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "დაარქვით განლაგებას სახელი, დააჭირეთ Enter-ს"
+
+msgid "Yalnızca bu ekran"
+msgstr "მხოლოდ ეს ეკრანი"
+
+msgid "Yinele"
+msgstr "დუბლირება"
+
+msgid "Genişlet"
+msgstr "გაფართოება"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "მხოლოდ მეორე ეკრანი"
+
+msgid "En iyi güç verimliliği"
+msgstr "საუკეთესო ენერგოეფექტურობა"
+
+msgid "En iyi performans"
+msgstr "საუკეთესო წარმადობა"
+
+msgid "Sesi kapat veya aç"
+msgstr "ხმის გამორთვა ან ჩართვა"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "ჩუმი ხმა გამორთვა ჩართვა mute sound"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "მუქი რეჟიმის გადართვა"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "მუქი ღია რეჟიმი თემა dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "ღამის განათების გადართვა"
+
+msgid "gece ışığı mavi göz"
+msgstr "ღამის განათება ლურჯი შუქი თვალები blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "კომპიუტერის ფხიზლად შენახვა"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "ფხიზლად ძილი არ დაიძინოს sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "ეკრანის გამორთვა მონიტორი display monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "კომპიუტერის დაბლოკვა"
+
+msgid "kilitle kilit lock"
+msgstr "დაბლოკვა ბლოკი lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "სამუშაო მაგიდა ყველას ჩაკეცვა minimize"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Pomodoro-ს დაწყება ან დაპაუზება"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro ფოკუსი მუშაობა ტაიმერი focus timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{}-ის შედეგი. Enter აკოპირებს."
+
+msgid "Zamanlayıcı: {}"
+msgstr "ტაიმერი: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter იწყებს"
+
+msgid "Parlaklık"
+msgstr "სიკაშკაშე"
+
+msgid "Enter uygular"
+msgstr "Enter იყენებს"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter აკოპირებს."
+
+msgid "Kurlar alınıyor…"
+msgstr "კურსების მიღება…"
+
+msgid "Birazdan burada görünür"
+msgstr "მალე აქ გამოჩნდება"
+
+msgid "Komut"
+msgstr "ბრძანება"
+
+msgid "Uygulama"
+msgstr "აპლიკაცია"
+
+msgid "Windows ayarı"
+msgstr "Windows-ის პარამეტრი"
+
+msgid "Web'de ara: {}"
+msgstr "ძიება ინტერნეტში: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "იხსნება ნაგულისხმევ ბრაუზერში"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "დავალებებში დამატება: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "დინამიკური კუნძულის სიაში"
+
+msgid "Bugün boş"
+msgstr "დღეს ცარიელია"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "ჩააგდეთ ფაილები ბარზე და ისინი აქ დაგელოდებიან. შემდეგ გადაათრიეთ სადაც გსურთ."
+
+msgid "Boşalt"
+msgstr "გასუფთავება"
+
+msgid "Yapıştırıldı"
+msgstr "ჩასმულია"
+
+msgid "Eklenemedi"
+msgstr "დამატება ვერ მოხერხდა"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "გაცვლის ბუფერში გამოსადეგი ტექსტი არ არის"
+
+msgid "Eklenmedi"
+msgstr "არ დაემატა"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "შესაძლოა პაროლია. თუ არა, ჩასვით ბარათის ველში."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "ბუფერში არსებული ტექსტი ძალიან გრძელია"
+
+msgid "Metin kopyalanamadı"
+msgstr "ტექსტის კოპირება ვერ მოხერხდა"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "ახალი ფრაგმენტი, დააჭირეთ Enter-ს"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "დაამატეთ ის, რასაც ხშირად წერთ: მისამართი, ხელმოწერა, მზა პასუხი. დაწკაპუნებით ჩაისმება იქ, სადაც წერთ."
+
+msgid "Panodakini ekle"
+msgstr "ბუფერიდან დამატება"
+
+msgid "Alt"
+msgstr "ქვემოთ"
+
+msgid "Üst"
+msgstr "ზემოთ"
+
+msgid "Sol"
+msgstr "მარცხნივ"
+
+msgid "Sağ"
+msgstr "მარჯვნივ"
+
+msgid "Barın yeri"
+msgstr "ბარის მდებარეობა"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Windows-ის დავალებების ზოლის დამალვა"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Solis-ის დახურვისას თავისით ბრუნდება"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "დამალვა ფანჯრის გაშლისას"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "მაუსის ეკრანის კიდესთან მიტანისას ბრუნდება"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win კლავიში ხსნის აპლიკაციებს"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "გამორთულზე იხსნება Windows-ის „დაწყების“ მენიუ"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Alt+Tab-ს აჩვენებს Solis"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "ძიების და ფანჯრის დახურვის ღილაკებით"
+
+msgid "Her widget kendi renginde"
+msgstr "თითოეული ვიჯეტი თავის ფერში"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "გამორთულზე ყველა აქცენტის ფერშია"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "მაჩვენებლები სულ ცოცხალი დარჩეს"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "გამორთულზე განახლდება მაუსის ბარზე ყოფნისას"
+
+msgid "Masaüstü düğmesi"
+msgstr "სამუშაო მაგიდის ღილაკი"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "თხელი ზოლი ბარის ბოლოში"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "ხმა მაღვიძარასა და ტაიმერისთვის"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "დროის ამოწურვისას მოკლე ხმა"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "კომპიუტერთან ერთად ჩართვა"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "სისტემაში შესვლისას ბარი მზად იქნება"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "ბარი ყველა ეკრანზე"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "რამდენიმე ეკრანის შეერთებისას თითოეულზე"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Win+V-ს ხსნის Solis"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "კოპირებულები მეხსიერებაშია, მიმაგრებულები ინახება"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "იქიდან ნებისმიერ ადგილას გადაათრევთ"
+
+msgid "Otomatik"
+msgstr "ავტომატური"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "ასეთი ფანჯარა ან აპლიკაცია არ არსებობს"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "არ არის გახსნილი, გაშვებისას გაიხსნება"
+
+msgid "Duvar kağıdı"
+msgstr "ფონი"
+
+msgid "Duvar kağıdı, açık"
+msgstr "ფონი, ღია"
+
+msgid "Windows'a uyan"
+msgstr "Windows-ის მიხედვით"
+
+msgid "Cam"
+msgstr "მინა"
+
+msgid "Cam, açık"
+msgstr "მინა, ღია"
+
+msgid "Grafit"
+msgstr "გრაფიტი"
+
+msgid "Tam siyah"
+msgstr "სუფთა შავი"
+
+msgid "Gece mavisi"
+msgstr "შუაღამე"
+
+msgid "Orman"
+msgstr "ტყე"
+
+msgid "Mürdüm"
+msgstr "ქლიავი"
+
+msgid "Kahve"
+msgstr "ყავა"
+
+msgid "Vişne"
+msgstr "ალუბალი"
+
+msgid "Kâğıt"
+msgstr "ქაღალდი"
+
+msgid "Bulut"
+msgstr "ღრუბელი"
+
+msgid "Nane"
+msgstr "პიტნა"
+
+msgid "Lavanta"
+msgstr "ლავანდა"
+
+msgid "Şeftali"
+msgstr "ატამი"
+
+msgid "Gül"
+msgstr "ვარდი"
+
+msgid "Temanınki"
+msgstr "თემის ფერი"
+
+msgid "Mavi"
+msgstr "ლურჯი"
+
+msgid "Turkuaz"
+msgstr "ფირუზისფერი"
+
+msgid "Yeşil"
+msgstr "მწვანე"
+
+msgid "Sarı"
+msgstr "ყვითელი"
+
+msgid "Turuncu"
+msgstr "ნარინჯისფერი"
+
+msgid "Kırmızı"
+msgstr "წითელი"
+
+msgid "Pembe"
+msgstr "ვარდისფერი"
+
+msgid "Mor"
+msgstr "იისფერი"
+
+msgid "Renksiz"
+msgstr "უფერო"
+
+msgid "Yumuşak"
+msgstr "რბილი"
+
+msgid "Yuvarlak"
+msgstr "მრგვალი"
+
+msgid "Köşeli"
+msgstr "ბასრი"
+
+msgid "Adacıklar"
+msgstr "კუნძულები"
+
+msgid "Tek şerit"
+msgstr "ერთი ზოლი"
+
+msgid "Zeminsiz"
+msgstr "უფონო"
+
+msgid "Klasik"
+msgstr "კლასიკური"
+
+msgid "Zar at"
+msgstr "კამათლის გაგორება"
+
+msgid "Yazı tura"
+msgstr "მონეტის აგდება"
+
+msgid "Karar ver"
+msgstr "გადაწყვიტე"
+
+msgid "gün"
+msgstr "დღე"
+
+msgid "yılbaşına"
+msgstr "ახალ წლამდე"
+
+msgid "{} gün"
+msgstr "{} დღე"
+
+msgid "Mola zamanı"
+msgstr "შესვენების დროა"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro დასრულდა"
+
+msgid "Çalışma zamanı"
+msgstr "მუშაობის დროა"
+
+msgid "Mola bitti"
+msgstr "შესვენება დასრულდა"
+
+msgid "çalış"
+msgstr "მუშაობა"
+
+msgid "mola"
+msgstr "შესვენება"
+
+msgid "DİSK"
+msgstr "დისკი"
+
+msgid "işlem"
+msgstr "პროცესი"
+
+msgid "boş"
+msgstr "თავისუფალი"
+
+msgid "{} disk"
+msgstr "{} დისკი"
+
+msgid "Dosya yok"
+msgstr "ფაილები არ არის"
+
+msgid "Habere ulaşılamadı"
+msgstr "სიახლე მიუწვდომელია"
+
+msgid "Yazı yok"
+msgstr "ტექსტი არ არის"
+
+msgid "Gizli yazı"
+msgstr "დამალული ტექსტი"
+
+msgid "Biraz ara ver"
+msgstr "ცოტა შეისვენეთ"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "უწყვეტად მუშაობთ {} წუთია"
+
+msgid "Kapat"
+msgstr "დახურვა"
+
+msgid "Yok"
+msgstr "არა"
+
+msgid "Sessiz"
+msgstr "დადუმებულია"
+
+msgid "İş yok"
+msgstr "დავალებები არ არის"
+
+msgid "bugün"
+msgstr "დღეს"
+
+msgid "yarın"
+msgstr "ხვალ"
+
+msgid "gecikti"
+msgstr "ვადაგასული"
+
+msgid "Tarihli iş yok"
+msgstr "თარიღიანი დავალებები არ არის"
+
+msgid "{}, {} sonra"
+msgstr "{}, {}-ში"
+
+msgid "yağış"
+msgstr "ნალექი"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "გაზომვა არ არის"
+
+msgid "doğuş"
+msgstr "ამოსვლა"
+
+msgid "batış"
+msgstr "ჩასვლა"
+
+msgid "Süre doldu"
+msgstr "დრო ამოიწურა"
+
+msgid "Not ekle"
+msgstr "შენიშვნის დამატება"
+
+msgid "kapalı"
+msgstr "გამორთულია"
+
+msgid "{} çıkış"
+msgstr "{} დასასრული"
+
+msgid "Mesai bitti"
+msgstr "სამუშაო დასრულდა"
+
+msgid "{}/{} dk"
+msgstr "{}/{} წთ"
+
+msgid "Alışkanlık ekle"
+msgstr "ჩვევის დამატება"
+
+msgid "Yazı"
+msgstr "საფასური"
+
+msgid "Tura"
+msgstr "გერბი"
+
+msgid "Evet"
+msgstr "დიახ"
+
+msgid "Hayır"
+msgstr "არა"
+
+msgid "Bir bardak ekle"
+msgstr "ერთი ჭიქის დამატება"
+
+msgid "Bakılıyor…"
+msgstr "შემოწმება…"
+
+msgid "İndiriliyor…"
+msgstr "იტვირთება…"
+
+msgid "{} hazır"
+msgstr "{} მზადაა"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "იყენებთ უახლეს ვერსიას"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "გამოქვეყნებული ვერსიის წაკითხვა ვერ მოხერხდა"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "ჯერ არცერთი ვერსია არ გამოქვეყნებულა"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub-მა დააბრუნა {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "ჩამოტვირთული ფაილი დაზიანებულია, არ დაინსტალირდა"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "ახალი ვერსიის ჩანაცვლება ვერ მოხერხდა"
+
+msgid "İyi"
+msgstr "კარგი"
+
+msgid "Makul"
+msgstr "მისაღები"
+
+msgid "Kötü"
+msgstr "ცუდი"
+
+msgid "Çok kötü"
+msgstr "ძალიან ცუდი"
+
+msgid "Tehlikeli"
+msgstr "საშიში"
+
+msgid "Güneşli"
+msgstr "მზიანი"
+
+msgid "Parçalı bulutlu"
+msgstr "ნაწილობრივ მოღრუბლული"
+
+msgid "Az bulutlu"
+msgstr "უმეტესად მოწმენდილი"
+
+msgid "Bulutlu"
+msgstr "მოღრუბლული"
+
+msgid "Sisli"
+msgstr "ნისლიანი"
+
+msgid "Çisenti"
+msgstr "ჟინჟღლი"
+
+msgid "Yağmurlu"
+msgstr "წვიმიანი"
+
+msgid "Karlı"
+msgstr "თოვლიანი"
+
+msgid "Sağanak yağışlı"
+msgstr "თავსხმა წვიმა"
+
+msgid "Fırtınalı"
+msgstr "ჭექა-ქუხილი"
+
+msgid "Temel"
+msgstr "ძირითადი"
+
+msgid "Saatler"
+msgstr "საათები"
+
+msgid "Hava durumu"
+msgstr "ამინდი"
+
+msgid "Üretkenlik"
+msgstr "პროდუქტიულობა"
+
+msgid "Sistem"
+msgstr "სისტემა"
+
+msgid "Finans"
+msgstr "ფინანსები"
+
+msgid "Haber"
+msgstr "სიახლეები"
+
+msgid "Uygulama ve dosya"
+msgstr "აპლიკაციები და ფაილები"
+
+msgid "Ses ve ekran"
+msgstr "ხმა და ეკრანი"
+
+msgid "Araçlar"
+msgstr "ხელსაწყოები"
+
+msgid "Açık pencereler"
+msgstr "ღია ფანჯრები"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "თქვენი ღია ფანჯრების ხატულები."
+
+msgid "Uygulamalar"
+msgstr "აპლიკაციები"
+
+msgid "Dinamik ada"
+msgstr "დინამიკური კუნძული"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "საათი, მუსიკა და ტაიმერი. პანელის გასახსნელად დააწკაპუნეთ."
+
+msgid "Uygulama aramasını açar."
+msgstr "ხსნის აპლიკაციების ძიებას."
+
+msgid "Arama kutusu"
+msgstr "საძიებო ველი"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "ეძებს აპლიკაციებს, ფაილებსა და პარამეტრებს."
+
+msgid "Hızlı panel"
+msgstr "სწრაფი პანელი"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "ქსელი, Bluetooth, ხმა და სიკაშკაშე. ხმის შესაცვლელად დაატრიალეთ ბორბალი."
+
+msgid "Tepsi"
+msgstr "უჯრა"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "ფონში მომუშავე აპლიკაციები."
+
+msgid "Düzenle"
+msgstr "რედაქტირება"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "ხსნის ბარის რედაქტორს."
+
+msgid "Ayraç"
+msgstr "გამყოფი"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "თხელი ხაზი ორ ვიჯეტს შორის."
+
+msgid "Ayraç 2"
+msgstr "გამყოფი 2"
+
+msgid "Ayraç 3"
+msgstr "გამყოფი 3"
+
+msgid "Boşluk"
+msgstr "სივრცე"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "ცარიელი ადგილი ორ ვიჯეტს შორის."
+
+msgid "Boşluk 2"
+msgstr "სივრცე 2"
+
+msgid "Saat ve tarih"
+msgstr "საათი და თარიღი"
+
+msgid "Saat ve tarih."
+msgstr "დრო და თარიღი."
+
+msgid "Saniyeli saat"
+msgstr "საათი წამებით"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "დრო წამებთან ერთად."
+
+msgid "Akrepli saat"
+msgstr "ანალოგური საათი"
+
+msgid "Küçük akrepli saat."
+msgstr "პატარა საათი ისრებით."
+
+msgid "Yaprak saat"
+msgstr "გადასაფურცლი საათი"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "ძველი სადგურების გადასაფურცლი საათი."
+
+msgid "Yazıyla saat"
+msgstr "საათი სიტყვებით"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "დროს სიტყვებით წერს."
+
+msgid "İkili saat"
+msgstr "ორობითი საათი"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "საათი და წუთები ციფრების ნაცვლად ნათურებით."
+
+msgid "Dünya saati"
+msgstr "მსოფლიო საათი"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "დრო სხვა ქალაქში. გადართეთ გორგოლაჭით, დააწკაპუნეთ ყველას სანახავად."
+
+msgid "Dünya ortak saati."
+msgstr "კოორდინირებული უნივერსალური დრო."
+
+msgid "Takvim yaprağı"
+msgstr "კალენდრის ფურცელი"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "დღევანდელი კვირის დღე და რიცხვი."
+
+msgid "Hafta numarası"
+msgstr "კვირის ნომერი"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "წლის მერამდენე კვირაა."
+
+msgid "Günün ilerleyişi"
+msgstr "დღის პროგრესი"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "დღის რა ნაწილი გავიდა."
+
+msgid "Yılın ilerleyişi"
+msgstr "წლის პროგრესი"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "წლის რა ნაწილი გავიდა."
+
+msgid "Yılbaşına kalan"
+msgstr "ახალ წლამდე დარჩენილი"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "რამდენი დღე დარჩა ახალ წლამდე."
+
+msgid "Ay evresi"
+msgstr "მთვარის ფაზა"
+
+msgid "Ayın bu geceki hali."
+msgstr "მთვარის მდგომარეობა ამაღამ."
+
+msgid "Kronometre"
+msgstr "წამმზომი"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "დააწკაპუნეთ გასახსნელად, შუა ღილაკით დასაწყებად ან გასაჩერებლად."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "დააწკაპუნეთ დროის ასარჩევად, შუა ღილაკით ჩასართავად ან გამოსართავად."
+
+msgid "Mesai bitimi"
+msgstr "სამუშაოს დასრულება"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "სამუშაოს დასრულებამდე დარჩენილი დრო. დააწკაპუნეთ საათის დასაყენებლად."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "მიმდინარე ტემპერატურა და საათობრივი პროგნოზი."
+
+msgid "Yarının havası"
+msgstr "ხვალინდელი ამინდი"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "ხვალინდელი მაქსიმალური და მინიმალური ტემპერატურა."
+
+msgid "Saatlik hava"
+msgstr "საათობრივი ამინდი"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "მომდევნო ოთხი საათის ამინდი."
+
+msgid "Yağış ihtimali"
+msgstr "ნალექის ალბათობა"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "ნალექის ყველაზე მაღალი ალბათობა მომდევნო საათებში."
+
+msgid "Rüzgar"
+msgstr "ქარი"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "ქარის სიჩქარე და მიმართულება."
+
+msgid "Nem"
+msgstr "ტენიანობა"
+
+msgid "Havadaki nem oranı."
+msgstr "ჰაერის ტენიანობა."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "დღევანდელი უმაღლესი ულტრაიისფერი ინდექსი."
+
+msgid "Gün doğumu ve batımı"
+msgstr "მზის ამოსვლა და ჩასვლა"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "მომდევნო მზის ამოსვლა ან ჩასვლა."
+
+msgid "Hava kalitesi"
+msgstr "ჰაერის ხარისხი"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "ჰაერის ხარისხის ევროპული ინდექსი. ნაკლები უკეთესია."
+
+msgid "Ajanda"
+msgstr "დღის წესრიგი"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "კალენდარი და დავალებები ერთად: შემდეგი საქმე და დღის განრიგი."
+
+msgid "Sıradaki iş"
+msgstr "შემდეგი დავალება"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "თქვენი დავალებების სიის პირველი პუნქტი."
+
+msgid "İşlerin ilerleyişi"
+msgstr "დავალებების პროგრესი"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "რამდენი დავალება შესრულდა."
+
+msgid "Bugünün işleri"
+msgstr "დღევანდელი დავალებები"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "დღეისთვის ჩაწერილი დავალებების რაოდენობა."
+
+msgid "Yaklaşan gün"
+msgstr "მოახლოებული თარიღი"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "უახლოესი თარიღიანი დავალება და დარჩენილი დღეები."
+
+msgid "Zamanlayıcı"
+msgstr "ტაიმერი"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "დააწკაპუნეთ დროის დასაყენებლად, შუა ღილაკით დასაწყებად ან დასაპაუზებლად."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "მუშაობისა და შესვენების ტაიმერი. დააწკაპუნეთ დასაყენებლად, შუა ღილაკით დასაწყებად."
+
+msgid "Alışkanlıklar"
+msgstr "ჩვევები"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "ჩვევები, რომლებიც დღეს შეასრულეთ."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "რამდენ ხანს იმუშავეთ შეუსვენებლად. დროის ამოწურვისას შეგატყობინებთ. დააწკაპუნეთ დასაყენებლად."
+
+msgid "Ekran süresi"
+msgstr "ეკრანის დრო"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "დღეს კომპიუტერთან გატარებული დრო."
+
+msgid "Son kopyalanan"
+msgstr "ბოლოს დაკოპირებული"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "ტექსტი ბუფერში. ინახება მხოლოდ მეხსიერებაში, დააწკაპუნეთ ისტორიის სანახავად."
+
+msgid "Not"
+msgstr "შენიშვნა"
+
+msgid "Su"
+msgstr "წყალი"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "დალეული ჭიქები. შუა ღილაკით დაამატეთ, დააწკაპუნეთ მიზნის დასაყენებლად."
+
+msgid "Sayaç"
+msgstr "მთვლელი"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "დათვალეთ გორგოლაჭით ან შუა ღილაკით, დააწკაპუნეთ დასაყენებლად."
+
+msgid "Selamlama"
+msgstr "მისალმება"
+
+msgid "Saate göre kısa bir selam."
+msgstr "მოკლე მისალმება დღის მონაკვეთის მიხედვით."
+
+msgid "Bellek kullanımı."
+msgstr "მეხსიერების გამოყენება."
+
+msgid "İşlemci kullanımı."
+msgstr "პროცესორის გამოყენება."
+
+msgid "Ekran kartı kullanımı."
+msgstr "ვიდეობარათის გამოყენება."
+
+msgid "İşlemci grafiği"
+msgstr "პროცესორის გრაფიკი"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "პროცესორის ბოლო დატვირთვის მაჩვენებლები."
+
+msgid "Sistem çubukları"
+msgstr "სისტემის ზოლები"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "პროცესორი, მეხსიერება, ვიდეობარათი და დისკი ერთად."
+
+msgid "En çok bellek"
+msgstr "ყველაზე მეტი მეხსიერება"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "აპლიკაცია, რომელიც ყველაზე მეტ მეხსიერებას იყენებს."
+
+msgid "İşlem sayısı"
+msgstr "პროცესების რაოდენობა"
+
+msgid "Çalışan işlem sayısı."
+msgstr "გაშვებული პროცესების რაოდენობა."
+
+msgid "Windows diskinde boş yer."
+msgstr "თავისუფალი ადგილი Windows-ის დისკზე."
+
+msgid "Diskler"
+msgstr "დისკები"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "საერთო თავისუფალი ადგილი ყველა დისკზე."
+
+msgid "Ağ hızı"
+msgstr "ქსელის სიჩქარე"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "ჩამოტვირთვისა და ატვირთვის მიმდინარე სიჩქარე."
+
+msgid "Bağlantı"
+msgstr "კავშირი"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "თქვენი ქსელის სახელი."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "ინტერნეტთან პასუხის დრო."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "ამ კომპიუტერის ქსელური მისამართი. დააწკაპუნეთ დეტალებისთვის."
+
+msgid "Kulaklık şarjı"
+msgstr "ყურსასმენის ბატარეა"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "თქვენი უსადენო ან Bluetooth ყურსასმენის ბატარეა."
+
+msgid "Pil yüzdesi."
+msgstr "ბატარეის პროცენტი."
+
+msgid "Açık kalma süresi"
+msgstr "მუშაობის დრო"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "რამდენი ხანია კომპიუტერი ჩართულია."
+
+msgid "Piyasalar"
+msgstr "ბაზრები"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "ვალუტები, ოქრო, კრიპტო და აქციები ერთად."
+
+msgid "Dolar kaç lira."
+msgstr "დოლარის კურსი ლირაში."
+
+msgid "Euro kaç lira."
+msgstr "ევროს კურსი ლირაში."
+
+msgid "Sterlin kaç lira."
+msgstr "ფუნტის კურსი ლირაში."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "გრამი ოქროს ფასი, გამოთვლილი უნციის ფასიდან."
+
+msgid "Bitcoin kaç dolar."
+msgstr "ბიტკოინის ფასი დოლარში."
+
+msgid "Ethereum kaç dolar."
+msgstr "ეთერიუმის ფასი დოლარში."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Borsa Istanbul-ის ინდექსი."
+
+msgid "Hisse"
+msgstr "აქცია"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "ერთი აქცია. გადართეთ გორგოლაჭით."
+
+msgid "Döviz çevirici"
+msgstr "ვალუტის კონვერტორი"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "ჩაწერეთ თანხა და ნახეთ სხვა ვალუტებში."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "უახლესი ამბები. დაათვალიერეთ გორგოლაჭით, დააწკაპუნეთ სიის სანახავად."
+
+msgid "Dünya haberleri"
+msgstr "მსოფლიო ამბები"
+
+msgid "Dünyadan son haberler."
+msgstr "უახლესი ამბები მსოფლიოდან."
+
+msgid "Ekonomi haberleri"
+msgstr "ეკონომიკის ამბები"
+
+msgid "Ekonomiden son haberler."
+msgstr "ეკონომიკის უახლესი ამბები."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "მეცნიერებისა და ტექნოლოგიების უახლესი ამბები."
+
+msgid "Spor haberleri"
+msgstr "სპორტის ამბები"
+
+msgid "Spordan son haberler."
+msgstr "სპორტის უახლესი ამბები."
+
+msgid "Sağlık haberleri"
+msgstr "ჯანდაცვის ამბები"
+
+msgid "Sağlıktan son haberler."
+msgstr "ჯანდაცვის უახლესი ამბები."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "კულტურისა და ხელოვნების უახლესი ამბები."
+
+msgid "Sık açtıkların"
+msgstr "თქვენი რჩეულები"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "აპლიკაციები, რომლებსაც ყველაზე ხშირად ხსნით."
+
+msgid "Son dosya"
+msgstr "ბოლო ფაილი"
+
+msgid "En son açtığın dosya."
+msgstr "ფაილი, რომელიც ბოლოს გახსენით."
+
+msgid "Son indirilen"
+msgstr "ბოლო ჩამოტვირთვა"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "ბოლოს ჩამოტვირთული ფაილი. დააწკაპუნეთ სიის სანახავად."
+
+msgid "Pencere sayısı"
+msgstr "ფანჯრების რაოდენობა"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "ღია ფანჯრების რაოდენობა. დააწკაპუნეთ გადამრთველის გასახსნელად."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "ხსნის File Explorer-ს."
+
+msgid "İndirilenler"
+msgstr "ჩამოტვირთვები"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "ხსნის ჩამოტვირთვების საქაღალდეს."
+
+msgid "Belgeler"
+msgstr "დოკუმენტები"
+
+msgid "Belgeler klasörünü açar."
+msgstr "ხსნის დოკუმენტების საქაღალდეს."
+
+msgid "Resimler"
+msgstr "სურათები"
+
+msgid "Resimler klasörünü açar."
+msgstr "ხსნის სურათების საქაღალდეს."
+
+msgid "Ekran görüntüleri"
+msgstr "ეკრანის ანაბეჭდები"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "ხსნის ეკრანის ანაბეჭდების საქაღალდეს."
+
+msgid "Çöp kutusu"
+msgstr "ნაგვის ყუთი"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "მასში არსებული ფაილების რაოდენობა. დაწკაპუნებით იხსნება და არასდროს იცლება."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "ჩაკეცავს ყველა ფანჯარას, განმეორებით დაწკაპუნებით დააბრუნებს."
+
+msgid "Görev görünümü"
+msgstr "დავალებების ხედი"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "ხსნის Windows-ის დავალებების ხედს."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "ხსნის Task Manager-ს."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "ხმის რეგულირება გორგოლაჭით, დადუმება დაწკაპუნებით."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "დააწკაპუნეთ მიკროფონის გამოსართავად ან ჩასართავად."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "ეკრანის სიკაშკაშე გორგოლაჭით."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "გადართავს Windows-ს მუქ და ღია თემას შორის."
+
+msgid "Çalan parça"
+msgstr "ახლა უკრავს"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "მიმდინარე ტრეკის ყდა და სათაური. დააწკაპუნეთ დასაპაუზებლად."
+
+msgid "Müzik düğmeleri"
+msgstr "მუსიკის ღილაკები"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "წინა, პაუზა, შემდეგი."
+
+msgid "Windows ayarlarını açar."
+msgstr "ხსნის Windows-ის პარამეტრებს."
+
+msgid "Bilgisayarı kilitler."
+msgstr "კეტავს კომპიუტერს."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "იღებს არჩეული არეს ანაბეჭდს."
+
+msgid "Hesap makinesi"
+msgstr "კალკულატორი"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "სწრაფი კალკულატორი, რომელიც პანელზე იხსნება."
+
+msgid "Pano geçmişi"
+msgstr "ბუფერის ისტორია"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "ხსნის დაკოპირებულების სიას."
+
+msgid "Şifre üret"
+msgstr "პაროლის გენერატორი"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "სვამს 16-სიმბოლოიან შემთხვევით პაროლს ბუფერში."
+
+msgid "Zar"
+msgstr "კამათელი"
+
+msgid "Tıklayınca zar atar."
+msgstr "დააწკაპუნეთ კამათლის გასაგორებლად."
+
+msgid "Tıklayınca para atar."
+msgstr "დააწკაპუნეთ მონეტის ასაგდებად."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "დააწკაპუნეთ, თუ ვერ წყვეტთ: კი თუ არა?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "სამუშაო, თამაშები, სწავლა: თითოეულს თავისი პანელი. გადართეთ გორგოლაჭით, დააწკაპუნეთ სიის სანახავად."
+
+msgid "Dosya rafı"
+msgstr "ფაილების თარო"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "ჩააგდეთ ფაილები პანელზე და აქ დაგელოდებათ. შემდეგ გადაათრიეთ სადაც გსურთ."
+
+msgid "Hazır metinler"
+msgstr "მზა ტექსტები"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "ტექსტი, რომელსაც ხშირად წერთ. დაწკაპუნებით ჩაისმება ტექსტის ველში."
+
+msgid "Renk seçici"
+msgstr "ფერის ამრჩევი"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "აკოპირებს ეკრანზე ნებისმიერი ფერის კოდს."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "ტექსტის კოპირება ეკრანიდან"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "კითხულობს ტექსტს არჩეული არედან და აკოპირებს. სურათი თქვენს კომპიუტერს არ ტოვებს."
+
+msgid "Dünya saatleri"
+msgstr "მსოფლიო საათები"
+
+msgid "Takvim"
+msgstr "კალენდარი"
+
+msgid "Güneş"
+msgstr "მზე"
+
+msgid "Beş günlük hava"
+msgstr "ხუთდღიანი პროგნოზი"
+
+msgid "Yapılacaklar"
+msgstr "დავალებები"
+
+msgid "Bellek kullananlar"
+msgstr "მეხსიერების მომხმარებლები"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "ყურსასმენები და მოწყობილობები"
+
+msgid "Grafik"
+msgstr "დიაგრამა"
+
+msgid "Haberler"
+msgstr "ახალი ამბები"
+
+msgid "Müzik"
+msgstr "მუსიკა"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "ქსელების წაკითხვა ვერ მოხერხდა. შეიძლება Windows-ში მდებარეობაზე წვდომის ჩართვა დაგჭირდეთ."
+
+msgid "Ağlar aranamadı."
+msgstr "ქსელების ძიება ვერ მოხერხდა."
+
+msgid "Parola yanlış."
+msgstr "არასწორი პაროლი."
+
+msgid "Bağlanılamadı."
+msgstr "დაკავშირება ვერ მოხერხდა."
+
+msgid "Ağlar aranıyor…"
+msgstr "ქსელების ძიება…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "უკავშირდება {} ქსელს…"
+
+msgid "{} Gb/sn"
+msgstr "{} გბ/წმ"
+
+msgid "{} Mb/sn"
+msgstr "{} მბ/წმ"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "გადმოათრიეთ ვიჯეტები აქ."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "ცარიელი დაფა. რედაქტირებისთვის დააწკაპუნეთ მარჯვენა ღილაკით."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "ჩაწერეთ ქალაქი, დააჭირეთ Enter-ს"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "ამინდის მონაცემები მოდის open-meteo.com-დან. იგზავნება მხოლოდ თქვენი ჩაწერილი ქალაქი."
+
+msgid "Yeniden dene"
+msgstr "თავიდან ცდა"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "ახალი დავალება, დააჭირეთ Enter-ს"
+
+msgid "{} için görev"
+msgstr "დავალება {} თარიღისთვის"
+
+msgid "Liste boş."
+msgstr "სია ცარიელია."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "ჩაწერეთ რაც გახსენდებათ, თავისით შეინახება."
+
+msgid "Bir bardak daha"
+msgstr "კიდევ ერთი ჭიქა"
+
+msgid "Tutar"
+msgstr "თანხა"
+
+msgid "Çalan bir şey yok"
+msgstr "არაფერი უკრავს"
+
+msgid "Burası boş"
+msgstr "აქ არაფერია"
+
+msgid "Sonuç yok"
+msgstr "შედეგი არ არის"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "დაკოპირებული ტექსტი, სურათები და ფაილები აქ ინახება. ისინი მხოლოდ მეხსიერებაშია; ჩამაგრებულები გადატვირთვის შემდეგაც რჩება."
+
+msgid "Kopyaladıklarında ara"
+msgstr "ძიება დაკოპირებულებში"
+
+msgid "Tut ve sürükle"
+msgstr "დაიჭირეთ და გადაათრიეთ"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "დააწკაპუნეთ ფერის დასაკოპირებლად. Esc აუქმებს."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "გადაათრიეთ ტექსტზე მის მოსანიშნად. Esc აუქმებს."
+
+msgid "Klasör adı"
+msgstr "საქაღალდის სახელი"
+
+msgid "Paneli düzenle"
+msgstr "პანელის რედაქტირება"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "გადაათრიეთ ბარათები, ახლები აირჩიეთ ქვემოთ."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "პანელი ცარიელია. ფანქრით დაამატეთ ბარათები."
+
+msgid "Göstermek istediklerini seç"
+msgstr "აირჩიეთ რა გამოჩნდეს"
+
+msgid "Pil %{}"
+msgstr "ბატარეა {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "ბატარეა {}%, იტენება"
+
+msgid "Ağ parolası"
+msgstr "ქსელის პაროლი"
+
+msgid "Bağlan"
+msgstr "დაკავშირება"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "ამჟამად არცერთი აპლიკაცია არ უკრავს ხმას."
+
+msgid "Uygulama sesleri"
+msgstr "აპლიკაციების ხმა"
+
+msgid "En çok kullandıkların"
+msgstr "ხშირად გამოყენებული"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "დააწკაპუნეთ იმაზე, რის ჩადებაც გსურთ „{}“-ში"
+
+msgid "Klasörden çıkar"
+msgstr "საქაღალდიდან ამოღება"
+
+msgid "Klasöre ekle"
+msgstr "საქაღალდეში დამატება"
+
+msgid "Uygula"
+msgstr "გამოყენება"
+
+msgid "Klasörünü göster"
+msgstr "საქაღალდეში ჩვენება"
+
+msgid "Uygulama ara"
+msgstr "აპლიკაციების ძიება"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "აპლიკაციების, ფაილების, პარამეტრების ძიება ან გამოთვლა"
+
+msgid "Widget'lar"
+msgstr "ვიჯეტები"
+
+msgid "Görünüm"
+msgstr "გარეგნობა"
+
+msgid "Widget ara"
+msgstr "ვიჯეტების ძიება"
+
+msgid "Bu adda bir widget yok"
+msgstr "ამ სახელით ვიჯეტი არ არის"
+
+msgid "Vurgu rengi"
+msgstr "აქცენტის ფერი"
+
+msgid "Köşeler"
+msgstr "კუთხეები"
+
+msgid "Bar düzeni"
+msgstr "პანელის სტილი"
+
+msgid "Doluluk"
+msgstr "გაუმჭვირვალობა"
+
+msgid "Kalınlık"
+msgstr "სისქე"
+
+msgid "{} piksel"
+msgstr "{} პიქსელი"
+
+msgid "Dil"
+msgstr "ენა"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "განახლებები მოდის Microsoft Store-იდან."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "ახალი ვერსია მოწმდება მხოლოდ თქვენი დაჭერისას. ინფორმაცია არ იგზავნება."
+
+msgid "Güncelle"
+msgstr "განახლება"
+
+msgid "Denetle"
+msgstr "შემოწმება"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "გადმოათრიეთ პანელზე ან დააწკაპუნეთ. მოსაშორებლად გადაათრიეთ გარეთ."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "კლასიკური სტილი საკუთარ ვიჯეტებს ინახავს. დაბრუნებისას ძველები უცვლელად დაბრუნდება."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "თქვენი არჩევანი მაშინვე ამოქმედდება."
+
+msgid "Ayar dosyasını aç"
+msgstr "პარამეტრების ფაილის გახსნა"
+
+msgid "Ara"
+msgstr "ძიება"
+
+msgid "Pil yok"
+msgstr "ბატარეა არ არის"
+
+msgid "Müzik yok"
+msgstr "მუსიკა არ არის"
+
+msgid "Açık pencere yok"
+msgstr "ღია ფანჯრები არ არის"
+
+msgid "Önceki"
+msgstr "წინა"
+
+msgid "Sonraki"
+msgstr "შემდეგი"
+
+msgid "Oynat"
+msgstr "დაკვრა"
+
+msgid "Sil"
+msgstr "წაშლა"
+
+msgid "Hepsini sil"
+msgstr "ყველას წაშლა"
+
+msgid "Geri"
+msgstr "უკან"
+
+msgid "Geri al"
+msgstr "გაუქმება"
+
+msgid "İleri al"
+msgstr "გამეორება"
+
+msgid "Uyut"
+msgstr "ძილის რეჟიმი"
+
+msgid "Yeniden başlat"
+msgstr "გადატვირთვა"
+
+msgid "Bilgisayarı kapat"
+msgstr "გამორთვა"
+
+msgid "Resim"
+msgstr "სურათი"
+
+msgid "UV endeksi"
+msgstr "UV ინდექსი"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "კვირა"
+
+msgid "nem"
+msgstr "ტენიანობა"
+
+msgid "bardak"
+msgstr "ჭიქა"
+
+msgid "kurulu"
+msgstr "დაყენებულია"
+
+msgid "km/sa {}"
+msgstr "კმ/სთ {}"
+
+msgid "zamanlayıcı"
+msgstr "ტაიმერი"
+
+msgid "Alarm"
+msgstr "მაღვიძარა"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "დაინსტალირდა, იტვირთება ხელახლა"
+
+msgid "Ekran görüntüsü"
+msgstr "ეკრანის ანაბეჭდი"
+
+msgid "Dikkat istiyor"
+msgstr "ყურადღებას ითხოვს"
+
+msgid "Etkin"
+msgstr "აქტიური"
+
+msgid "Simge durumunda"
+msgstr "ჩაკეცილი"
+
+msgid "Açık değil"
+msgstr "არ არის გახსნილი"
+
+msgid "{} ile aç"
+msgstr "გახსნა {}-ით"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "ამ აპლიკაციამ ფაილი ვერ გახსნა"
+
+msgid "Hizalama"
+msgstr "გასწორება"
+
+msgid "Solda"
+msgstr "მარცხნივ"
+
+msgid "Ortada"
+msgstr "ცენტრში"
+
+msgid "Sağda"
+msgstr "მარჯვნივ"
+
+msgid "Üstte"
+msgstr "ზემოთ"
+
+msgid "Altta"
+msgstr "ქვემოთ"
+
+msgid "Sabitle"
+msgstr "ჩამაგრება"
+
+msgid "Sabitlenemedi"
+msgstr "ჩამაგრება ვერ მოხერხდა"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "ჩამაგრებული ასლებისთვის ადგილი აღარ დარჩა"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "ყველას წაშლა ჩამაგრებულების გარდა"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "პაროლის მსგავსი ტექსტი დისკზე არ ინახება"
+
+msgid "Açılamadı"
+msgstr "გახსნა ვერ მოხერხდა"
+
+msgid "Solis'e hoş geldin"
+msgstr "მოგესალმებათ Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Windows-ის რომელი ფუნქციები გადაიბაროს Solis-მა?"
+
+msgid "Önce dene"
+msgstr "ჯერ სცადეთ"
+
+msgid "Başla"
+msgstr "დაწყება"
+
+msgid "Dosya Gezgini"
+msgstr "File Explorer"
+
+msgid "Renk"
+msgstr "ფერი"
+
+msgid "Kendi rengi"
+msgstr "საკუთარი ფერი"
+
+msgid "Bedava oyun"
+msgstr "უფასო თამაში"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "ამჟამად უფასო თამაში Epic Games-ზე და დარჩენილი დრო."
+
+msgid "Steam indirimleri"
+msgstr "Steam-ის ფასდაკლებები"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Steam-ის გამორჩეული ფასდაკლებები. დაათვალიერეთ გორგოლაჭით, დააწკაპუნეთ სიის სანახავად."
+
+msgid "Uygulama süreleri"
+msgstr "აპლიკაციის დრო"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "რამდენი ხანი გაატარეთ თითოეულ აპლიკაციაში. კომპიუტერს არ ტოვებს."
+
+msgid "Bedava oyunlar"
+msgstr "უფასო თამაშები"
+
+msgid "Yılbaşı efekti"
+msgstr "საახალწლო ეფექტი"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "მაღაზია მიუწვდომელია"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "მაღაზიასთან დაკავშირება ვერ მოხერხდა, მალე ხელახლა ვცდით."
+
+msgid "Şu an bedava oyun yok"
+msgstr "ამჟამად უფასო თამაში არ არის"
+
+msgid "Şu an indirim yok"
+msgstr "ამჟამად ფასდაკლებები არ არის"
+
+msgid "Saymaya başladı"
+msgstr "ათვლა დაიწყო"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "ათვლა დაიწყო. აპლიკაცია აქ ერთი წუთის გამოყენების შემდეგ გამოჩნდება."
+
+msgid "Bedava"
+msgstr "უფასო"
+
+msgid "Sırada"
+msgstr "შემდეგი"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% ფასდაკლება, იყო {}"
+
+msgid "Son 7 gün"
+msgstr "ბოლო 7 დღე"
+
+msgid "{} kaldı"
+msgstr "დარჩა {}"
+
+msgid "{} sonra"
+msgstr "{}-ში"
+
+msgid "Diğer uygulamalar"
+msgstr "სხვა აპლიკაციები"
+
+msgid "Saniyeyi göster"
+msgstr "წამების ჩვენება"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "ეს აპლიკაცია ხმას არ უკრავს"
+
+msgid "Yeni not"
+msgstr "ახალი შენიშვნა"
+
+msgid "{} harf"
+msgstr "{} სიმბოლო"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "ეს დღე თავისუფალია. ჩაწერეთ ქვემოთ: ხვალ 15:00 სტომატოლოგი"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "ახალი დავალება: ხვალ 15:00 სტომატოლოგი"
+
+msgid "Henüz not yok"
+msgstr "შენიშვნები ჯერ არ არის"
+
+msgid "Bulunamadı"
+msgstr "ვერ მოიძებნა"
+
+msgid "Not rengi {}"
+msgstr "შენიშვნის ფერი {}"
+
+msgid "Üstte tut"
+msgstr "სულ ზემოთ"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "თქვენი რვეული. დააწკაპუნეთ ფერადი შენიშვნების გასახსნელად."
+
+msgid "Notlar"
+msgstr "შენიშვნები"
+
+msgid "Tuşlar"
+msgstr "კლავიშები"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "დააჭირეთ ფანქარს და აირჩიეთ სასურველი კლავიშები."
+
+msgid "Hızlı ayarlar"
+msgstr "სწრაფი მართვა"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "სწავლა, თამაშები, სამუშაო: განალაგეთ აპლიკაციები ეკრანზე თითოეულისთვის. ერთი დაწკაპუნება ხსნის და ალაგებს მათ."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "სწავლა, თამაშები, სამუშაო: ერთი დაწკაპუნება ხსნის და ალაგებს თქვენს აპლიკაციებს."
+
+msgid "Yeni düzen"
+msgstr "ახალი განლაგება"
+
+msgid "Diğerlerini küçült"
+msgstr "დანარჩენების ჩაკეცვა"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "ან შეინახეთ მიმდინარე ფანჯრები სახელით"
+
+msgid "Bölünüş {}"
+msgstr "დაყოფა {}"
+
+msgid "Uygulama seç"
+msgstr "აირჩიეთ აპლიკაცია"
+
+msgid "Düzenin adı"
+msgstr "განლაგების სახელი"
+
+msgid "Ders"
+msgstr "სწავლა"
+
+msgid "Oyun"
+msgstr "თამაშები"
+
+msgid "İş"
+msgstr "სამუშაო"
+
+msgid "Kaydet"
+msgstr "შენახვა"
+
+msgid "Aranıyor"
+msgstr "ძიება"
+
+msgid "GIF indirilemedi"
+msgstr "GIF-ის ჩამოტვირთვა ვერ მოხერხდა"
+
+msgid "Emoji grubu {}"
+msgstr "ემოჯის ჯგუფი {}"
+
+msgid "Ten rengi"
+msgstr "კანის ტონი"
+
+msgid "Emoji"
+msgstr "ემოჯი"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "კაომოჯი"
+
+msgid "Semboller"
+msgstr "სიმბოლოები"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "ემოჯის ძიება, შესაგროვებლად მარჯვენა ღილაკით დააწკაპუნეთ"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Windows-ის შეტყობინებების წაკითხვის ნებართვა გამორთულია"
+
+msgid "{} bildirim"
+msgstr "{} შეტყობინება"
+
+msgid "Gönderildi"
+msgstr "გაიგზავნა"
+
+msgid "Gönderiliyor"
+msgstr "იგზავნება"
+
+msgid "Sunucu bulunamadı"
+msgstr "სერვერი ვერ მოიძებნა"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "მისამართი ან აპლიკაციის პაროლი არ იქნა მიღებული"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "სერვერმა გაწყვიტა კავშირი"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "მიმღების მისამართი არასწორი ჩანს"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "ხელახლა შეიყვანეთ აპლიკაციის პაროლი"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "შეიყვანეთ თქვენი მისამართი და აპლიკაციის პაროლი"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook-მა და Hotmail-მა გამორთეს აპლიკაციის პაროლები, ამ ანგარიშების დაკავშირება შეუძლებელია"
+
+msgid "Bağlanıyor"
+msgstr "უკავშირდება"
+
+msgid "Bu postada yazı yok"
+msgstr "ამ წერილში ტექსტი არ არის"
+
+msgid "Konu yok"
+msgstr "თემის გარეშე"
+
+msgid "{} yeni posta"
+msgstr "{} ახალი წერილი"
+
+msgid "Ekler: {}"
+msgstr "დანართები: {}"
+
+msgid "Gönder"
+msgstr "გაგზავნა"
+
+msgid "Postanı bağla"
+msgstr "დააკავშირეთ თქვენი ფოსტა"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "თქვენი კომპიუტერი პირდაპირ უკავშირდება ფოსტის სერვერს. პაროლი Windows-ის საცავში ინახება, თქვენს ფოსტას სხვა ვერავინ ნახავს."
+
+msgid "Posta adresin"
+msgstr "თქვენი ელფოსტის მისამართი"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "აპლიკაციის პაროლი (არა ჩვეულებრივი)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "სად ვიპოვო?"
+
+msgid "Sunucular"
+msgstr "სერვერები"
+
+msgid "Yeni posta"
+msgstr "ახალი წერილი"
+
+msgid "Tarayıcıda aç"
+msgstr "ბრაუზერში გახსნა"
+
+msgid "Hesaptan çık"
+msgstr "გასვლა"
+
+msgid "Gelen kutusu boş"
+msgstr "შემოსულები ცარიელია"
+
+msgid "Okumak için bir posta seç"
+msgstr "წასაკითხად აირჩიეთ წერილი"
+
+msgid "Kime: {}"
+msgstr "ვის: {}"
+
+msgid "Kime"
+msgstr "ვის"
+
+msgid "Konu"
+msgstr "თემა"
+
+msgid "Cevapla"
+msgstr "პასუხი"
+
+msgid "Yazını buraya yaz"
+msgstr "ჩაწერეთ თქვენი შეტყობინება აქ"
+
+msgid "Her şeye baktın"
+msgstr "ყველაფერი ნანახი გაქვთ"
+
+msgid "Bildirim ayarları"
+msgstr "შეტყობინებების პარამეტრები"
+
+msgid "Rahatsız etme"
+msgstr "არ შემაწუხოთ"
+
+msgid "Hepsini temizle"
+msgstr "ყველას გასუფთავება"
+
+msgid "Bildirim yok"
+msgstr "შეტყობინებები არ არის"
+
+msgid "İzin sayfasını aç"
+msgstr "ნებართვების გვერდის გახსნა"
+
+msgid "Bildirimi kaldır"
+msgstr "შეტყობინების დახურვა"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "შეტყობინებები კომპიუტერიდან და ფოსტიდან ერთ ადგილას."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "თქვენი შემოსულები: წაიკითხეთ, უპასუხეთ, დაწერეთ ახალი წერილი."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "ხსნის ემოჯის, GIF-ისა და სიმბოლოების ფანჯარას."
+
+msgid "Posta"
+msgstr "ფოსტა"
+
+msgid "Bilgisayar"
+msgstr "კომპიუტერი"
+
+msgid "Bu deftere ad ver"
+msgstr "დაარქვით სახელი ამ რვეულს"
+
+msgid "Defter {}, {} not"
+msgstr "რვეული {}, {} შენიშვნა"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "დაამატეთ პუნქტი, დააჭირეთ Enter-ს"
+
+msgid "Liste"
+msgstr "სია"
+
+msgid "Hatırlat"
+msgstr "შეხსენება"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "როდის? მაგალითად, ხვალ 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIF-ებზე წვდომა ამჟამად შეუძლებელია"
+
+msgid "Güneş arkadaş"
+msgstr "მზიანი მეგობარი"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solis-ის მზე პანელზე ცხოვრობს: ხტუნავს, თვალს უკრავს, მუსიკაზე ცეკვავს, ღამით სძინავს. დააწკაპუნეთ გასახარებლად."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Solis-ის ხმის ინდიკატორი"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Windows-ის ხმის ყუთი არ გამოჩნდება, დონე კუნძულზე იქნება"
+
+msgid "Sabitlenenler"
+msgstr "ჩამაგრებული"
+
+msgid "Tümü"
+msgstr "ყველა"
+
+msgid "Başlat'a sabitle"
+msgstr "Start-ზე ჩამაგრება"
+
+msgid "Başlat'tan kaldır"
+msgstr "Start-იდან მოხსნა"
+
+msgid "5 dk sonra"
+msgstr "5 წთ-ში"
+
+msgid "Petrol"
+msgstr "ნავთობი"
+
+msgid "Zeytin"
+msgstr "ზეთისხილი"
+
+msgid "Kehribar"
+msgstr "ქარვა"
+
+msgid "Çelik"
+msgstr "ფოლადი"
+
+msgid "Kum"
+msgstr "ქვიშა"
+
+msgid "Gökyüzü"
+msgstr "ცა"
+
+msgid "Limon"
+msgstr "ლიმონი"
+
+msgid "Kutup ışığı"
+msgstr "ჩრდილოეთის ციალი"
+
+msgid "Lagün"
+msgstr "ლაგუნა"
+
+msgid "Neon"
+msgstr "ნეონი"
+
+msgid "Böğürtlen"
+msgstr "კენკრა"
+
+msgid "Pamuk şeker"
+msgstr "ბამბის ნაყინი"
+
+msgid "Limonata"
+msgstr "ლიმონათი"
+
+msgid "Damla"
+msgstr "წვეთი"
+
+msgid "Buğu"
+msgstr "ნისლი"
+
+msgid "Billur"
+msgstr "კვარცი"
+
+msgid "Sis"
+msgstr "ბურუსი"
+
+msgid "Göl"
+msgstr "ტბა"
+
+msgid "Hava"
+msgstr "ჰაერი"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "პანელზე ფერადი ნათურები ეკიდება"
+
+msgid "Yan uygulamalar"
+msgstr "გვერდითი აპლიკაციები"
+
+msgid "Yan uygulamalar 2"
+msgstr "გვერდითი აპლიკაციები 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "გვერდითი აპლიკაციები 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "აპლიკაციები, რომლებიც აქ გადმოათრიეთ."
+
+msgid "Kaldır"
+msgstr "წაშლა"
+
+msgid "{} kaldırılsın mı?"
+msgstr "წაიშალოს {}?"
+
+msgid "Evet, kaldır"
+msgstr "დიახ, წაშლა"
+
+msgid "Başa taşı"
+msgstr "წინ გადატანა"
+
+msgid "Uygulama ayarları"
+msgstr "აპლიკაციის პარამეტრები"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows-მა ეს აპლიკაცია ვერ წაშალა"
+
+msgid "Enerji tasarrufu"
+msgstr "ენერგიის დაზოგვა"
+
+msgid "Yapay zekâ limitleri"
+msgstr "ხელოვნური ინტელექტის ლიმიტები"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "რამდენია გამოყენებული Claude Code-ის, Codex-ისა და Antigravity-ის ლიმიტებიდან. გადართეთ გორგოლაჭით, დააწკაპუნეთ ყველას სანახავად."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex ან Antigravity (agy) ამ კომპიუტერზე ვერ მოიძებნა."
+
+msgid "Soruluyor…"
+msgstr "მოთხოვნა…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "განულდება {}-ში"
+
+msgid "{} saatlik limit"
+msgstr "{}-საათიანი ლიმიტი"
+
+msgid "{} günlük limit"
+msgstr "{}-დღიანი ლიმიტი"
+
+msgid "Haftalık limit"
+msgstr "კვირის ლიმიტი"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "შესული არ ხართ, დააწკაპუნეთ შესასვლელად"
+
+msgid "Şu an cevap vermiyor"
+msgstr "ამჟამად არ პასუხობს"
+
+msgid "Hafif mod"
+msgstr "მშვიდი რეჟიმი"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "დეკორაციები არ მოძრაობს, მათ შორის ენერგიის დაზოგვისას"
+
+msgid "Uygulamayı kapat"
+msgstr "აპლიკაციის დახურვა"
+
+msgid "Bar"
+msgstr "პანელი"
+
+msgid "Kısayollar"
+msgstr "მალსახმობები"
+
+msgid "Genel"
+msgstr "ზოგადი"
+
+msgid "Tuş ata"
+msgstr "კლავიშების დაყენება"
+
+msgid "Tuşlara bas"
+msgstr "დააჭირეთ კლავიშებს"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "დააწკაპუნეთ ღილაკზე, შემდეგ ერთდროულად დააჭირეთ სასურველ კლავიშებს."
+
+msgid "Düzenlemeyi bitir"
+msgstr "რედაქტირების დასრულება"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "მიკროფონის გამორთვა ან ჩართვა"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "მუსიკის დაკვრა ან დაპაუზება"
+
+msgid "Sonraki parça"
+msgstr "შემდეგი ჩანაწერი"
+
+msgid "Önceki parça"
+msgstr "წინა ჩანაწერი"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "მასთან ერთად დააჭირეთ Ctrl, Alt ან Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "ეს კლავიშები ყველა პროგრამას სჭირდება"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "ეს კლავიშები წერს {}, აირჩიეთ სხვა კლავიში"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "ამ კლავიშებს Windows ან სხვა პროგრამა იყენებს"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "ცდისას Windows-ის ამოცანათა პანელი და კლავიშები უცვლელი რჩება. ამ ყველაფრის შეცვლა მოგვიანებით პარამეტრებიდან შეგიძლიათ."
+
+msgid "Oku"
+msgstr "წაკითხვა"
+
+msgid "Barın yanında"
+msgstr "პანელის გვერდით"
+
+msgid "Sol üst köşede"
+msgstr "ზედა მარცხენა კუთხეში"
+
+msgid "Üst ortada"
+msgstr "ზემოთ შუაში"
+
+msgid "Sağ üst köşede"
+msgstr "ზედა მარჯვენა კუთხეში"
+
+msgid "Sol alt köşede"
+msgstr "ქვედა მარცხენა კუთხეში"
+
+msgid "Alt ortada"
+msgstr "ქვემოთ შუაში"
+
+msgid "Sağ alt köşede"
+msgstr "ქვედა მარჯვენა კუთხეში"
+
+msgid "Bildirimlerin yeri"
+msgstr "შეტყობინებების ადგილი"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "ეკრანის ანაბეჭდებიც აქ გამოჩნდება. Windows-ის საკუთარი ფანჯრის ადგილს Windows ირჩევს."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "გადაღებული ეკრანის ანაბეჭდის ჩვენება"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "შემომავალი შეტყობინებების ჩვენება"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "რამდენიმე წამით, ქვემოთ არჩეულ ადგილას"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "შეტყობინებების რაოდენობა ხატულებზე"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "ქრება აპის ნახვისას"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc — გაუქმება, Backspace — წაშლა"
+
+msgid "Kendi kısayolların"
+msgstr "საკუთარი მალსახმობები"
+
+msgid "°C, km/sa"
+msgstr "°C, კმ/სთ"
+
+msgid "°F, mil/sa"
+msgstr "°F, მილი/სთ"
+
+msgid "{} mil/sa {}"
+msgstr "{} მილი/სთ {}"
+
+msgid "mil/sa {}"
+msgstr "მილი/სთ {}"
+
+msgid "Hava durumu birimi"
+msgstr "ამინდის ერთეულები"
+
+msgid "Bu ekranda gizle"
+msgstr "ამ ეკრანზე დამალვა"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "ამ ეკრანზე დამალულები"
+
+msgid "Klavye dili"
+msgstr "კლავიატურის ენა"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "ენისა და კლავიატურის პარამეტრებზე გადასვლა"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "ენა, რომელზეც წერთ. დააწკაპუნეთ ან ბორბლით გადადით სხვა კლავიატურაზე."
+
+msgid "Windows'un rengi"
+msgstr "Windows-ის ფერი"
+
+msgid "GIF ara"
+msgstr "GIF-ის ძიება"
+
+msgid "İfade ara"
+msgstr "კაომოჯის ძიება"
+
+msgid "Sembol ara"
+msgstr "სიმბოლოს ძიება"
+
+msgid "Kendi renk geçişin"
+msgstr "თქვენი გრადიენტი"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "დააწკაპუნეთ ცარიელ ადგილას: ახალი წერტილი. ქვემოთ გადათრევა: წაიშლება."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "ააწყვეთ ბარის ფერები წერტილებით"
+
+msgid "Renk noktası {}"
+msgstr "ფერის წერტილი {}"
+
+msgid "Renk tonu"
+msgstr "ელფერი"
+
+msgid "Noktayı sil"
+msgstr "წერტილის წაშლა"
+
+msgid "Ters çevir"
+msgstr "შებრუნება"
+
+msgid "Rastgele"
+msgstr "შემთხვევითი"
+
+msgid "Sadece logolar"
+msgstr "მხოლოდ ხატულები"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "ზოლზე მხოლოდ აპებია; ვიჯეტები ინახება და სხვა სტილით ბრუნდება."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

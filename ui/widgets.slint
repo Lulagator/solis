@@ -1,4 +1,4 @@
-import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath, Photo } from "theme.slint";
+import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath, Photo, Flow } from "theme.slint";
 import { Data, Flash, AppItem, TrayIcon, Tile, Hour, Equalizer } from "data.slint";
 import { SkyIcon, LiveSky } from "sky.slint";
 import { SunnyFace } from "festive.slint";
@@ -72,9 +72,11 @@ component Cell inherits Rectangle {
     // Arama kutusunun kendi zemini var.
     in property <bool> skinless;
     if !root.skinless: Rectangle {
-        y: Theme.pod-gap;
+        x: Data.upright ? 2px : 0px;
+        width: parent.width - 2 * self.x;
+        y: Data.upright ? 1px : Theme.pod-gap;
         height: parent.height - 2 * self.y;
-        border-radius: Theme.pod(self.width, self.height);
+        border-radius: Data.upright ? min(12px, Theme.pod(self.width, self.height)) : Theme.pod(self.width, self.height);
         background: touch.pressed ? root.tint.with-alpha(10%) : touch.has-hover ? root.tint.with-alpha(Theme.glass ? 22% : 16%) : transparent;
         animate background { duration: 120ms; }
         if !Theme.plain: Rim { thin: true; corner: parent.border-radius; opacity: touch.has-hover ? 1 : 0; visible: self.opacity > 0; animate opacity { duration: 120ms; } }
@@ -145,7 +147,7 @@ component AppFace inherits Rectangle {
     // Simgenin boyu, 22 ile 30 arası.
     in property <float> size: 22;
     property <length> side: clamp(round(root.size), 22, 30) * 1px;
-    if app.folder: Rectangle {
+    if app.folder && !Theme.logos: Rectangle {
         width: min(30px, root.width, root.height);
         height: self.width;
         border-radius: 9px;
@@ -654,7 +656,7 @@ component AppButton inherits Rectangle {
     in property <AppItem> app;
     accessible-role: button;
     accessible-label: root.app.name;
-    accessible-description: app.calling ? @tr("Dikkat istiyor") : app.active ? @tr("Etkin") : app.minimized ? @tr("Simge durumunda") : app.closed ? @tr("Açık değil") : "";
+    accessible-description: app.badge > 0 ? @tr("{} bildirim", app.badge) : app.calling ? @tr("Dikkat istiyor") : app.active ? @tr("Etkin") : app.minimized ? @tr("Simge durumunda") : app.closed ? @tr("Açık değil") : "";
     accessible-action-default => { root.clicked(); }
     // Sürüklenirken yeri boş görünür, simgeyi üstteki kopyası gösterir.
     in property <bool> lifted;
@@ -672,14 +674,24 @@ component AppButton inherits Rectangle {
     callback moved(length);
     callback released();
 
+    // Dik barda açık pencerenin izi ekranın kenarına yaslanır.
+    if Data.upright && !root.lifted && !app.closed && app.progress-state == 0 && !Theme.logos: Rectangle {
+        x: Data.near ? 0px : parent.width - self.width;
+        width: 3px;
+        height: app.active ? 18px : root.away == 0 ? 12px : 5px;
+        border-radius: 1.5px;
+        background: app.calling ? Theme.warning : app.active ? Theme.accent : root.away == 0 ? (Theme.light ? root.glow.darker(40%) : root.glow) : Theme.muted;
+        animate height { duration: 200ms; easing: Motion.bounce; }
+    }
     Rectangle {
-        x: 1.5px;
-        width: parent.width - 3px;
-        y: Theme.pod-gap;
+        // Dik barda zemin kareye yakın durur, bar boyunca uzamaz.
+        width: Data.upright ? min(38px, parent.width - 8px) : parent.width - 3px;
+        x: (parent.width - self.width) / 2;
+        y: Data.upright ? 1px : Theme.pod-gap;
         height: parent.height - 2 * self.y;
         visible: !root.lifted;
-        border-radius: Theme.pod(self.width, self.height);
-        background: root.joining ? Theme.accent.with-alpha(30%) : touch.pressed ? Theme.pill : app.active ? (Theme.plain ? Theme.text.with-alpha(9%) : Theme.accent.with-alpha(16%)) : transparent;
+        border-radius: Data.upright ? min(12px, Theme.pod(self.width, self.height)) : Theme.pod(self.width, self.height);
+        background: root.joining ? Theme.accent.with-alpha(30%) : Theme.logos ? transparent : touch.pressed ? Theme.pill : app.active ? (Theme.plain ? Theme.text.with-alpha(9%) : Theme.accent.with-alpha(16%)) : app.closed ? transparent : Theme.text.with-alpha(5%);
         border-width: root.joining ? 1.5px : 0px;
         border-color: Theme.accent;
         animate background { duration: 120ms; }
@@ -691,6 +703,7 @@ component AppButton inherits Rectangle {
             border-width: 1px;
             border-color: Theme.warning.with-alpha(70%);
             opacity: app.calling ? 1 : 0;
+            visible: !Theme.logos;
             animate opacity { duration: app.calling ? 420ms : 160ms; iteration-count: app.calling ? 5 : 1; direction: alternate; }
         }
 
@@ -698,10 +711,10 @@ component AppButton inherits Rectangle {
         Rectangle {
             border-radius: parent.border-radius;
             background: @linear-gradient(0deg, root.glow.with-alpha(46%) 0%, root.glow.with-alpha(10%) 100%);
-            opacity: root.away != 0 ? 0 : Theme.plain ? 0.3 : 1;
+            opacity: root.away != 0 || Theme.logos ? 0 : Theme.plain ? 0.3 : 1;
             animate opacity { duration: 140ms; }
         }
-        if !Theme.plain: Rim { thin: true; corner: parent.border-radius; opacity: root.away == 0 ? 1 : app.active ? 0.7 : 0; visible: self.opacity > 0; animate opacity { duration: 140ms; } }
+        if !Theme.plain && !Theme.logos: Rim { thin: true; corner: parent.border-radius; opacity: root.away == 0 ? 1 : app.active ? 0.7 : app.closed ? 0 : 0.4; visible: self.opacity > 0; animate opacity { duration: 140ms; } }
 
         // Yansıma: simge yukarı çekilir, altında kendi görüntüsü solar.
         if Theme.mirror && app.mirror.width > 0: Image {
@@ -716,11 +729,24 @@ component AppButton inherits Rectangle {
             y: (root.away == 0 && !touch.pressed && !Theme.plain ? -2px : 0px) - (Theme.mirror ? 4px : 0px);
             height: parent.height;
             app: root.app;
+            // Küçültülmüş uygulama soluk durur, üstüne gelince canlanır.
+            opacity: app.minimized && !app.calling && root.away != 0 ? 0.55 : 1;
+            animate opacity { duration: 140ms; }
             size: min(touch.pressed ? 24 : root.away == 0 ? (Theme.plain ? 24 : 27) : root.away == 1 && !Theme.plain ? 24 : 22, parent.height / 1px - 3, parent.width / 1px - 1);
             animate size, y { duration: 140ms; easing: Motion.bounce; }
         }
 
-        if app.progress-state != 0: Rectangle {
+        if app.badge > 0 && !Theme.logos: Rectangle {
+            x: min(parent.width - self.width - 1px, parent.width / 2 + 3px);
+            y: max(0px, parent.height / 2 - 17px) + (root.away == 0 && !Theme.plain ? -1px : 0px);
+            width: max(14px, count.preferred-width + 7px);
+            height: 14px;
+            border-radius: 7px;
+            background: #e5484d;
+            count := Text { text: app.badge > 9 ? "9+" : app.badge; color: #ffffff; font-size: 9px; font-weight: 700; horizontal-alignment: center; vertical-alignment: center; }
+        }
+
+        if app.progress-state != 0 && !Theme.logos: Rectangle {
             property <color> ink: app.progress-state == 4 ? Theme.bad : app.progress-state == 8 ? Theme.warning : Theme.good;
             y: parent.height - self.height - (Theme.plain ? 1px : 2px);
             // Hap biçimli zeminin alt kavisine sığar.
@@ -743,7 +769,7 @@ component AppButton inherits Rectangle {
                 background: parent.ink;
             }
         }
-        if !app.closed && app.progress-state == 0: Rectangle {
+        if !Data.upright && !app.closed && app.progress-state == 0 && !Theme.logos: Rectangle {
             y: parent.height - self.height - (Theme.mirror ? 0px : 1px);
             width: app.active ? 14px : root.away == 0 ? 10px : 4px;
             height: 3px;
@@ -784,12 +810,17 @@ component AppsWidget inherits Rectangle {
     // Kullanıcının seçtiği en büyük genişlik, 0 ise yer yettiğince.
     in property <length> limit;
     property <length> room: root.group > 0 ? 4000px : root.limit > 0px ? min(Data.apps-max-width, max(1, floor(root.limit / root.loose)) * root.loose) : Data.apps-max-width;
-    property <length> wanted: root.apps.length * root.button;
-    property <bool> crowded: root.apps.length > 1 && root.wanted > root.room;
+    // Açık uygulamalar yer varken biraz daha geniştir.
+    property <int> open: root.apps.length == 0 ? 0 : root.apps[root.apps.length - 1].before + (root.apps[root.apps.length - 1].closed ? 0 : 1);
+    property <length> grow: Data.upright || Theme.logos || root.open == 0 ? 0px : clamp((root.room - root.apps.length * root.loose) / root.open, 0px, 10px);
+    pure function left-of(i: int) -> length { i * root.button + root.apps[i].before * root.grow }
+    pure function width-of(i: int) -> length { root.button + (root.apps[i].closed ? 0px : root.grow) }
+    property <length> wanted: root.apps.length * root.button + root.open * root.grow;
+    property <bool> crowded: root.apps.length > 1 && root.apps.length * root.button > root.room;
     // Yerinde görünenler.
     property <int> shown: root.crowded ? max(0, floor(root.room / root.button) - 1) : root.apps.length;
     // Bar boyunca kapladığı yer.
-    property <length> extent: root.apps.length == 0 ? (root.group > 0 ? 0px : Data.upright ? 38px : 132px) : (root.shown + (root.crowded ? 1 : 0)) * root.button;
+    property <length> extent: root.apps.length == 0 ? (root.group > 0 ? 0px : Data.upright ? 38px : 132px) : root.crowded ? (root.shown + 1) * root.button : root.wanted;
     preferred-width: Data.upright ? 0px : root.extent;
     preferred-height: Data.upright ? root.extent : 0px;
     // Sürüklenen simge grubunun dışına da çıkar.
@@ -802,10 +833,10 @@ component AppsWidget inherits Rectangle {
     property <length> shift;
     property <bool> dragging;
     // Sürüklenen simgenin ortası grubun dışında mı?
-    property <length> middle: (root.from + 0.5) * root.button + root.shift;
+    property <length> middle: root.from < 0 ? 0px : root.left-of(root.from) + root.width-of(root.from) / 2 + root.shift;
     property <bool> out: root.dragging && (root.middle < -root.button * 0.35 || root.middle > root.extent + root.button * 0.35);
     // Sürüklenenin ortası, simge sırası cinsinden.
-    property <float> place: clamp(root.from + root.shift / root.button, 0, root.shown - 1);
+    property <float> place: root.from < 0 ? 0 : clamp(Data.app-place(root.apps, root.middle, root.button, root.grow), 0, root.shown - 1);
     // Bir komşu, ortası dörtte bir kadar geçilince kenara çekilir.
     // Tam üstünde bırakılırsa onun yerine geçilir.
     property <int> to: root.place >= root.from ? root.from + max(0, floor(root.place - root.from - 0.25))
@@ -839,21 +870,21 @@ component AppsWidget inherits Rectangle {
         root.from = -1;
     }
 
-    if root.group == 0 && root.apps.length == 0 && !Data.upright: Text {
+    if root.group == 0 && root.apps.length == 0 && !Data.upright && !Theme.logos: Text {
         text: @tr("Açık pencere yok");
         color: Theme.muted;
         font-size: 12px;
     }
-    if root.group == 0 && root.apps.length == 0 && Data.upright: Icon { text: "\u{E737}"; color: Theme.muted; }
+    if root.group == 0 && root.apps.length == 0 && Data.upright && !Theme.logos: Icon { text: "\u{E737}"; color: Theme.muted; }
 
     Rectangle {
         for app[i] in root.apps: button := AppButton {
             // Aradaki simgeler sürüklenene yer açar.
-            property <length> at: (i + (!root.dragging || i == root.from ? 0 : i > root.from && i <= root.to ? -1 : i < root.from && i >= root.to ? 1 : 0)) * root.button;
+            property <length> at: root.left-of(i) + (!root.dragging || i == root.from ? 0 : i > root.from && i <= root.to ? -1 : i < root.from && i >= root.to ? 1 : 0) * root.width-of(max(0, root.from));
             x: Data.upright ? 0px : self.at;
             animate at { duration: root.dragging ? 200ms : 0ms; easing: Motion.soft; }
             y: Data.upright ? self.at : 0px;
-            width: Data.upright ? root.width : root.button;
+            width: Data.upright ? root.width : root.width-of(i);
             height: Data.upright ? root.button : root.height;
             visible: i < root.shown || (root.dragging && i == root.from);
             app: app;
@@ -901,7 +932,7 @@ component AppsWidget inherits Rectangle {
             width: min(rest.width, root.apps.length - root.shown > 9 ? 30px : 26px);
             height: 26px;
             border-radius: 9px;
-            background: rest-touch.has-hover ? Theme.hover : Theme.pill;
+            background: rest-touch.has-hover ? Theme.hover : Theme.logos ? transparent : Theme.pill;
             Text { text: "+" + (root.apps.length - root.shown); color: Theme.text; font-size: 11px; font-weight: 600; horizontal-alignment: center; vertical-alignment: center; }
         }
         rest-touch := TouchArea {
@@ -912,26 +943,26 @@ component AppsWidget inherits Rectangle {
     property <length> start: Data.upright ? root.absolute-position.y : root.absolute-position.x;
     property <length> reach: Data.files-at - root.start;
     property <int> aimed: Data.files-over && Data.files-at >= 0px && root.reach >= 0px && root.reach < root.extent
-        ? floor(root.reach / root.button) : -1;
+        ? round(Data.app-place(root.apps, root.reach, root.button, root.grow)) : -1;
     property <int> taker: root.aimed >= 0 && root.aimed < root.shown && !root.apps[root.aimed].folder ? root.aimed : -1;
     changed taker => {
-        Data.files-aimed(root.group, root.taker < 0 ? -1 : root.apps[root.taker].id, root.start + (root.taker + 0.5) * root.button);
+        Data.files-aimed(root.group, root.taker < 0 ? -1 : root.apps[root.taker].id, root.start + (root.taker < 0 ? 0px : root.left-of(root.taker) + root.width-of(root.taker) / 2));
     }
     // Son basışta sürükleme oldu mu? Tıklama haberi bırakmadan sonra da gelebilir.
     property <bool> dragged;
 
     if root.dragging: Rectangle {
-        property <length> at: root.from * root.button + root.shift;
+        property <length> at: root.left-of(root.from) + root.shift;
         x: Data.upright ? 0px : self.at + 1.5px;
         y: (Data.upright ? self.at : 0px) + (root.join >= 0 ? 2px : 0px);
-        width: Data.upright ? parent.width : root.button - 3px;
+        width: Data.upright ? parent.width : root.width-of(root.from) - 3px;
         height: Data.upright ? root.button : parent.height;
         opacity: root.join >= 0 ? 0.75 : 1;
         Rectangle {
             width: 32px;
             height: 32px;
             border-radius: 10px;
-            background: Theme.hover;
+            background: Theme.logos ? transparent : Theme.hover;
         }
         AppFace { app: root.apps[root.from]; }
     }
@@ -1007,6 +1038,7 @@ global Mood {
 // Adanın zemini: barınkiyle aynı cam, üstünde çalan parçanın rengi.
 component IslandGround inherits Rectangle {
     in property <float> hue;
+    if Theme.custom && root.hue < 1000 && !Theme.strip && !Theme.bare && !Data.timer-over: Flow { }
     if Theme.glass && root.hue < 1000 && !Theme.strip && !Theme.bare && !Data.timer-over: Glass { bare: Theme.haze; sheen: 0.16; }
     Rectangle {
         background: Mood.ground;
@@ -1384,6 +1416,88 @@ component UprightIsland inherits Rectangle {
     }
 }
 
+// Başlat ekranının adası: saat ve tarih, süren sayaç, çalan parça ve düğmeleri.
+export component StartIsland inherits Rectangle {
+    in property <length> room;
+    // Ekran kapalıyken hiçbir şey kıpırdamaz.
+    in property <bool> awake;
+    property <color> tint: Mood.tint(Theme.accent);
+    property <bool> media: Data.media-active && !Data.timer-over;
+    property <bool> counting: Data.timer-active && !Data.timer-over;
+    // Yer darsa önce tarih, sonra parça adı kısalır.
+    property <bool> dated: root.room >= (root.media ? 500px : 220px) + (root.counting ? 130px : 0px);
+    property <length> title-room: clamp(root.room - (root.dated ? 380px : 270px) - (root.counting ? 130px : 0px), 60px, 210px);
+    width: min(root.room, content.preferred-width);
+    height: 46px;
+    border-radius: 23px;
+    background: Data.timer-over ? Theme.accent : root.media && Mood.dyed ? transparent : Theme.pill;
+    border-width: 1px;
+    border-color: Theme.line;
+    clip: true;
+    animate width { duration: 260ms; easing: Motion.soft; }
+    if root.media && Mood.dyed: Rectangle { background: Mood.ground; }
+    TouchArea {
+        scroll-event(event) => {
+            if (event.delta-y == 0) { return reject; }
+            Data.island-scrolled(event.delta-y > 0 ? 1 : -1);
+            accept
+        }
+    }
+    content := HorizontalLayout {
+        x: (parent.width - self.width) / 2;
+        width: self.preferred-width;
+        padding-left: 16px;
+        padding-right: root.media || Data.timer-active ? 8px : 18px;
+        spacing: 14px;
+        if !Data.timer-over: HorizontalLayout {
+            spacing: 9px;
+            VerticalLayout { alignment: center; DayPath { width: 28px; horizon: 15px; body: 8px; stroke: 1.5px; sun: Data.sun; night: Data.night; } }
+            Text { text: Data.time; color: Mood.ink; font-size: 17px; font-weight: 700; vertical-alignment: center; }
+            if root.dated: Text { text: Data.long-date; color: Mood.faint; font-size: 12px; font-weight: 500; vertical-alignment: center; }
+        }
+        if Data.timer-over: Label { text: Data.timer-kind == 3 ? @tr("Alarm") + " " + Data.timer-text : @tr("Süre doldu"); color: Theme.on-accent; }
+        if Data.timer-over: VerticalLayout { alignment: center; IconButton { glyph: "\u{E711}"; size: 30px; tint: Theme.on-accent; clicked => { Data.timer-cancel(); } } }
+        if root.counting: Rectangle { width: 1px; Rectangle { height: 18px; background: Mood.hover; } }
+        if root.counting: HorizontalLayout {
+            spacing: 7px;
+            VerticalLayout {
+                alignment: center;
+                if Data.timer-kind != 1: Ring { size: 18px; thickness: 2.5; value: Data.timer-progress; tint: Data.timer-running ? root.tint : Mood.faint; }
+                if Data.timer-kind == 1: Mark { glyph: "\u{E916}"; size: 16px; tint: Data.timer-running ? root.tint : Mood.faint; }
+            }
+            Text { width: Data.timer-text.character-count * 8px; text: Data.timer-text; color: Mood.ink; font-size: 13px; font-weight: 600; horizontal-alignment: center; vertical-alignment: center; }
+            VerticalLayout { alignment: center; IconButton { glyph: Data.timer-running ? "\u{E769}" : "\u{E768}"; size: 30px; tint: Mood.ink; clicked => { Data.timer-toggle(); } } }
+        }
+        if root.media: Rectangle { width: 1px; Rectangle { height: 18px; background: Mood.hover; } }
+        if root.media: HorizontalLayout {
+            spacing: 10px;
+            VerticalLayout {
+                alignment: center;
+                Rectangle {
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 9px;
+                    clip: true;
+                    background: Mood.hover;
+                    if Data.media-cover.width > 0: Photo { width: 100%; height: 100%; source: Data.media-cover; }
+                    if Data.media-cover.width == 0: Icon { text: "\u{E8D6}"; font-size: 14px; color: root.tint; }
+                }
+            }
+            VerticalLayout {
+                alignment: center;
+                Text { max-width: root.title-room; text: Data.media-title; color: Mood.ink; font-size: 12px; font-weight: 600; overflow: elide; }
+                if Data.media-artist != "": Text { max-width: root.title-room; text: Data.media-artist; color: Mood.faint; font-size: 10px; overflow: elide; }
+            }
+            VerticalLayout { alignment: center; Equalizer { playing: Data.media-playing && root.awake; tint: root.tint; } }
+            HorizontalLayout {
+                VerticalLayout { alignment: center; IconButton { glyph: "\u{E892}"; size: 30px; tint: Mood.ink; enabled: Data.media-can-previous; clicked => { Data.media-previous(); } } }
+                VerticalLayout { alignment: center; IconButton { glyph: Data.media-playing ? "\u{E769}" : "\u{E768}"; size: 30px; tint: Mood.ink; clicked => { Data.media-toggle(); } } }
+                VerticalLayout { alignment: center; IconButton { glyph: "\u{E893}"; size: 30px; tint: Mood.ink; enabled: Data.media-can-next; clicked => { Data.media-next(); } } }
+            }
+        }
+    }
+}
+
 component Caption inherits Text {
     color: Theme.text;
     font-size: 11px;
@@ -1423,9 +1537,9 @@ component UprightWidget inherits VerticalLayout {
         hue: item.hue;
         pad: 4px;
         VerticalLayout {
-            padding-top: 6px;
-            padding-bottom: 6px;
-            spacing: 3px;
+            padding-top: 7px;
+            padding-bottom: 7px;
+            spacing: 4px;
             alignment: center;
             if root.style == WidgetStyle.quote || root.style == WidgetStyle.date: Caption { text: tile.sub; color: cell.tint; font-size: 9px; font-weight: 700; }
             if cell.drawn: HorizontalLayout {
@@ -1490,7 +1604,7 @@ component UprightWidget inherits VerticalLayout {
                     stroke-width: 1.5px;
                 }
                 if root.style == WidgetStyle.graph: Rectangle {
-                    width: 47px;
+                    width: 38px;
                     height: 20px;
                     clip: true;
                     for sample[i] in Data.cpu-history: Rectangle {

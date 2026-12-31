@@ -18,7 +18,7 @@ use crate::gauges::link_speed;
 use crate::meters::size;
 use crate::news::Topic;
 use crate::widgets::{Card, Kind};
-use crate::{App, CardState, Line, PanelData, Setting, apps, clipboard, launch, recent, with_app};
+use crate::{App, CardState, Line, PanelData, Setting, apps, clipboard, launch, recent, weather, with_app};
 
 /// Kartta yeri olmayan hatalar bildirim olarak görünür.
 pub fn tell(app: &App, name: &'static str, detail: String) {
@@ -340,9 +340,12 @@ impl Cards {
                 let greeting = almanac::greeting(almanac::minute_of_day() / 60);
                 let lines = forecast.map_or(vec![], |f| {
                     vec![
-                        line("\u{E9CA}", trf!("Hissedilen {}°", f.feels_like)),
+                        line("\u{E9CA}", trf!("Hissedilen {}", weather::degrees(f.feels_like))),
                         line("\u{EB42}", trf!("Nem %{}", f.humidity)),
-                        line("\u{EBE6}", format!("{} mph {}", f.wind, f.wind_from)),
+                        line("\u{EBE6}", match weather::wind(f.wind) {
+                            (speed, true) => trf!("{} mil/sa {}", speed, f.wind_from),
+                            (speed, false) => trf!("{} km/sa {}", speed, f.wind_from),
+                        }),
                         line("\u{E706}", format!("UV {}", finance::number(f.uv as f64, 1))),
                     ]
                 });

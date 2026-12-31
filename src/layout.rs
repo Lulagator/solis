@@ -21,6 +21,8 @@ const PAD: f32 = 5.0;
 const INNER: f32 = 1.0;
 /// Klasik düzende widget'ların arası.
 const CLOSE: f32 = 4.0;
+/// Uygulamalara en az iki simgelik yer kalır.
+const LEAST_APPS: f32 = 84.0;
 
 fn first_cards() -> Vec<Card> {
     vec![Card::Hourly, Card::Calendar, Card::Todos]
@@ -191,6 +193,17 @@ impl Layout {
         Self { left: vec![], center: vec![Start, SearchBox, Apps], right: vec![Tray, QuickPanel, Clock], widths: BTreeMap::new(), classic: true, ..self.clone() }
     }
 
+    /// Yalnızca uygulamalar kalır; bardan kaldırılmışlarsa ortaya gelirler.
+    pub fn only_apps(mut self) -> Self {
+        for zone in [&mut self.left, &mut self.center, &mut self.right] {
+            zone.retain(|kind| kind.holds_apps());
+        }
+        if !self.contains(Kind::Apps) {
+            self.center.push(Kind::Apps);
+        }
+        self
+    }
+
     fn pad(&self, kind: Kind) -> f32 {
         if has_pill(kind) && !self.classic { PAD } else { 0.0 }
     }
@@ -308,6 +321,17 @@ impl Layout {
             Zone::Right => &mut self.right,
         };
         zone.insert(index.min(zone.len()), kind);
+    }
+
+    /// Yeri, bazı widget'ların gizli olduğu `seen` dizilişinde seçilen widget'ı
+    /// burada da aynı komşunun yanına koyar.
+    pub fn put_as_seen(&mut self, kind: Kind, zone: Zone, index: usize, seen: &Self) {
+        let members = |layout: &Self| layout.zones()[zone as usize].iter().copied().filter(|k| *k != kind).collect::<Vec<_>>();
+        let (seen, mine) = (members(seen), members(self));
+        let at = |k: &Kind| mine.iter().position(|m| m == k);
+        let index = index.min(seen.len());
+        let before = index.checked_sub(1).and_then(|i| at(&seen[i])).map(|at| at + 1);
+        self.put(kind, zone, before.or_else(|| at(seen.get(index)?)).unwrap_or(index));
     }
 
     /// Panel kartını verilen sıraya koyar, yoksa ekler.
@@ -445,8 +469,27 @@ impl Layout {
         (zone, index)
     }
 
+    /// Dar barda widget'lar üst üste binmesin: sığmayanlar o barda gösterilmez.
+    /// Önce süsler ve ek widget'lar gider, uygulamalar, saat ve Başlat en sona kalır.
+    pub fn fitted(&self, total: f32, reserved: f32, width: impl Fn(Kind) -> f32) -> Self {
+        let mut out = self.clone();
+        let least = if self.contains(Kind::Apps) { LEAST_APPS } else { 0.0 };
+        while out.spare(total, reserved, &width) < least {
+            let shown = out.zones().into_iter().flatten().copied().filter(|kind| *kind != Kind::Apps);
+            // Aynı önemdekilerden en geniş olan gider, böylece en azı eksilir.
+            let Some(next) = shown.min_by(|a, b| need(*a).cmp(&need(*b)).then(width(*b).total_cmp(&width(*a)))) else { break };
+            out.remove(next);
+        }
+        out
+    }
+
     /// Diğer widget'lardan sonra pencere listesine kalan genişlik.
     pub fn room_for_apps(&self, total: f32, reserved: f32, width: impl Fn(Kind) -> f32) -> f32 {
+        self.spare(total, reserved, width).max(0.0)
+    }
+
+    /// Eksiyse widget'lar bara sığmıyor demektir.
+    fn spare(&self, total: f32, reserved: f32, width: impl Fn(Kind) -> f32) -> f32 {
         let others: f32 = self
             .zones()
             .into_iter()
@@ -457,7 +500,7 @@ impl Layout {
                 widths + gaps + self.pad(zone[0]) + self.pad(zone[zone.len() - 1])
             })
             .sum();
-        (total - 2.0 * (EDGE + BETWEEN) - reserved - others).max(0.0)
+        total - 2.0 * (EDGE + BETWEEN) - reserved - others
     }
 
     /// `item`i `target`ın yerine taşır; ötekiler kayar.
@@ -490,6 +533,23 @@ fn reorder<T: PartialEq + Copy>(list: &mut Vec<T>, item: T, target: T) {
     list.insert(to, item);
 }
 
+/// Yer yetmeyince widget'ın ne kadar vazgeçilmez olduğu.
+fn need(kind: Kind) -> u8 {
+    use Kind::*;
+    match kind {
+        Separator | Separator2 | Separator3 | Space | Space2 => 0,
+        Island => 2,
+        SearchBox => 3,
+        Battery => 4,
+        Tray => 5,
+        QuickPanel => 6,
+        Start => 8,
+        Clock => 9,
+        _ if kind.side() > 0 => 7,
+        _ => 1,
+    }
+}
+
 /// Kartların panelde oturduğu sütun ve satır. Her kart sığdığı ilk boşluğa
 /// girer: geniş kartın bıraktığı yere sonraki dar kart geçer, arada delik kalmaz.
 pub fn grid(cards: &[Card], columns: usize) -> Vec<(usize, usize)> {
@@ -517,6 +577,15 @@ pub fn grid(cards: &[Card], columns: usize) -> Vec<(usize, usize)> {
 mod tests {
     use super::*;
     use Kind::*;
+
+    #[test]
+    fn logos_leave_only_the_apps() {
+        let layout = Layout { left: vec![Start, Side], center: vec![Island, Apps], right: vec![Clock], ..Layout::default() };
+        let shown = layout.clone().only_apps();
+        assert_eq!((shown.left, shown.center, shown.right), (vec![Side], vec![Apps], vec![]));
+        // Uygulamalar bardan kaldırılmışsa bile bar boş kalmaz.
+        assert_eq!(Layout { center: vec![Clock], ..layout }.only_apps().center, [Apps]);
+    }
 
     fn hundred(_: Kind) -> f32 {
         100.0
@@ -556,6 +625,47 @@ mod tests {
         assert!(width(Apps) > 300.0, "{}", width(Apps));
         let placed = first.positions(1280.0, 10.0, width);
         assert!(placed.windows(2).all(|pair| pair[0].1 + width(pair[0].0) <= pair[1].1), "{placed:?}");
+    }
+
+    /// Dik duran bir ekranın eninde (GitHub'daki 14. kayıt).
+    #[test]
+    fn a_narrow_bar_leaves_out_what_does_not_fit() {
+        let layout = Layout { left: vec![Start, SearchBox, Weather, Separator, Ram], ..Layout::default() };
+        let width = |kind| match kind {
+            Island => 320.0,
+            SearchBox => 188.0,
+            Weather => 130.0,
+            Clock => 90.0,
+            Apps => 200.0,
+            Separator => 9.0,
+            _ => 44.0,
+        };
+        assert_eq!(layout.fitted(1920.0, 10.0, width), layout);
+        for total in [300.0, 420.0, 600.0, 720.0, 864.0, 1080.0] {
+            let fitted = layout.fitted(total, 10.0, width);
+            let width = |kind| if kind == Apps { width(Apps).min(fitted.room_for_apps(total, 10.0, width)) } else { width(kind) };
+            assert!(width(Apps) >= LEAST_APPS && fitted.contains(Clock), "{total}");
+            let mut placed = fitted.positions(total, 10.0, width);
+            placed.sort_by(|a, b| a.1.total_cmp(&b.1));
+            assert!(placed.windows(2).all(|pair| pair[0].1 + width(pair[0].0) <= pair[1].1 + 0.01), "{total}: {placed:?}");
+        }
+        // Önce ekler, sonra ada gider; Başlat ve hızlı panel kalır.
+        let narrow = layout.fitted(720.0, 10.0, width);
+        assert!([Weather, Separator, Island].iter().all(|kind| !narrow.contains(*kind)));
+        assert!([Start, QuickPanel, Tray, Clock].iter().all(|kind| narrow.contains(*kind)));
+    }
+
+    #[test]
+    fn a_place_chosen_among_the_visible_holds_for_all() {
+        let seen = Layout { left: vec![Start, Ram], ..Layout::default() };
+        let put = |index| {
+            let mut all = Layout { left: vec![Weather, Start, Wind, Ram], ..Layout::default() };
+            all.put_as_seen(Todo, Zone::Left, index, &seen);
+            all.left
+        };
+        assert_eq!(put(0), [Weather, Todo, Start, Wind, Ram]);
+        assert_eq!(put(1), [Weather, Start, Todo, Wind, Ram]);
+        assert_eq!(put(2), [Weather, Start, Wind, Ram, Todo]);
     }
 
     /// Eskiden iki ayrı widget'tı ve ikisi de aynı paneli açıyordu.

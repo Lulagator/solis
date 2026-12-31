@@ -1,6 +1,6 @@
 [package]
 name = "solis"
-version = "1.4.4"
+version = "1.5.0"
 description = "Windows 11 görev çubuğunun yerine geçen, düzenini senin kurduğun bar"
 license = "GPL-3.0-only"
 repository = "https://github.com/Lulagator/solis"
@@ -12,6 +12,10 @@ build = "build.rs"
 image = { version = "0.25", default-features = false, features = ["bmp", "gif", "ico", "jpeg", "png", "webp"] }
 # Slint zaten bunu kullanıyor; kopyalanan resimleri bellekte sıkıştırmak için.
 png = "0.18"
+# Çeviriler ve emoji listesi exe'de sıkıştırılmış durur.
+miniz_oxide = { version = "0.9", features = ["with-alloc"] }
+# Slint'in yazıları bizim sıkıştırılmış çevirilerimizden okuması için; sürüm Slint'inkiyle aynı olmalı.
+i-slint-core = { version = "=1.19.1", default-features = false, features = ["tr"] }
 raw-window-handle = "0.6"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
@@ -58,6 +62,7 @@ windows = { version = "0.101", features = [
     "Win32_Media_Audio",
     "Win32_Media_Audio_Endpoints",
     "Win32_Media_KernelStreaming",
+    "Win32_Media_MediaFoundation",
     "Win32_NetworkManagement_IpHelper",
     "Win32_NetworkManagement_Ndis",
     "Win32_Networking_WinHttp",
@@ -119,17 +124,71 @@ softbuffer = { path = "vendor/softbuffer" }
 
 [build-dependencies]
 embed-manifest = "1.5.1"
+miniz_oxide = "0.9"
 slint-build = "1.19"
 
 [profile.release]
-lto = "thin"
+lto = "fat"
 codegen-units = 1
+opt-level = "z"
 strip = true
+
+# Dosya küçük kalsın; her karede çalışanlar ise hız için derlenir.
+[profile.release.package]
+slint = { opt-level = 3 }
+i-slint-core = { opt-level = 3 }
+i-slint-renderer-software = { opt-level = 3 }
+i-slint-backend-winit = { opt-level = 3 }
+winit = { opt-level = 3 }
+softbuffer = { opt-level = 3 }
+vtable = { opt-level = 3 }
+const-field-offset = { opt-level = 3 }
+pin-weak = { opt-level = 3 }
+euclid = { opt-level = 3 }
+lyon_path = { opt-level = 3 }
+parley = { opt-level = 3 }
+parley_engine = { opt-level = 3 }
+fontique = { opt-level = 3 }
+harfrust = { opt-level = 3 }
+"skrifa@0.44.0" = { opt-level = 3 }
+"skrifa@0.50.0" = { opt-level = 3 }
+"read-fonts@0.41.0" = { opt-level = 3 }
+"read-fonts@0.47.0" = { opt-level = 3 }
+font-types = { opt-level = 3 }
+icu_segmenter = { opt-level = 3 }
+icu_properties = { opt-level = 3 }
+icu_collections = { opt-level = 3 }
+icu_normalizer = { opt-level = 3 }
+icu_provider = { opt-level = 3 }
+zerovec = { opt-level = 3 }
+swash = { opt-level = 3 }
+zeno = { opt-level = 3 }
+yazi = { opt-level = 3 }
+tiny-skia = { opt-level = 3 }
+tiny-skia-path = { opt-level = 3 }
+image = { opt-level = 3 }
+zune-jpeg = { opt-level = 3 }
+png = { opt-level = 3 }
+fdeflate = { opt-level = 3 }
+"miniz_oxide@0.8.9" = { opt-level = 3 }
+"miniz_oxide@0.9.1" = { opt-level = 3 }
+flate2 = { opt-level = 3 }
+simd-adler32 = { opt-level = 3 }
+crc32fast = { opt-level = 3 }
+gif = { opt-level = 3 }
+weezl = { opt-level = 3 }
+color_quant = { opt-level = 3 }
+image-webp = { opt-level = 3 }
+memchr = { opt-level = 3 }
+"hashbrown@0.14.5" = { opt-level = 3 }
+"hashbrown@0.16.1" = { opt-level = 3 }
+"hashbrown@0.17.2" = { opt-level = 3 }
 
 # Denemeler için hızlı derlenen sürüm.
 [profile.fast]
 inherits = "release"
 lto = false
+opt-level = 2
 incremental = true
 codegen-units = 16
 # Ölçüm yaparken işlev adları görünsün.

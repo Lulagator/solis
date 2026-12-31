@@ -3,7 +3,7 @@
 use windows::Win32::Foundation::{HWND, LPARAM, POINT, RECT};
 use windows::Win32::Graphics::Gdi::*;
 use windows::Win32::UI::HiDpi::{GetDpiForMonitor, MDT_EFFECTIVE_DPI};
-use windows::core::BOOL;
+use windows::core::{BOOL, HSTRING};
 
 use crate::geometry::Rect;
 
@@ -51,6 +51,20 @@ pub fn from_win(r: RECT) -> Rect {
     Rect { left: r.left, top: r.top, right: r.right, bottom: r.bottom }
 }
 
+/// Ekranın kendisine ait kimlik. `\\\\.\\DISPLAY2` gibi adlar takma sırasına göre
+/// değişir, bu değişmez; bulunamazsa ad kullanılır.
+pub fn identity(name: &str) -> String {
+    /// Kimliği, ekranın aygıt yolu olarak ister.
+    const AS_PATH: u32 = 1;
+    let mut device = DISPLAY_DEVICEW { cb: size_of::<DISPLAY_DEVICEW>() as u32, ..Default::default() };
+    let found = unsafe { EnumDisplayDevicesW(&HSTRING::from(name), 0, &mut device, AS_PATH) }.as_bool();
+    let end = device.DeviceID.iter().position(|c| *c == 0).unwrap_or(device.DeviceID.len());
+    let path = String::from_utf16_lossy(&device.DeviceID[..end]);
+    // \\?\DISPLAY#DELA0A1#5&1c2d&0&UID4352#{...}
+    let parts: Vec<&str> = path.split('#').collect();
+    if found && parts.len() > 2 { format!("{}#{}", parts[1], parts[2]) } else { name.to_owned() }
+}
+
 pub fn primary() -> Option<Monitor> {
     Monitor::read(unsafe { MonitorFromPoint(POINT::default(), MONITOR_DEFAULTTOPRIMARY) })
 }
@@ -86,6 +100,7 @@ mod tests {
         let all = all();
         assert_eq!(all.iter().filter(|m| m.primary).count(), 1);
         let primary = primary().unwrap();
+        assert!(!identity(&primary.name).is_empty() && identity("yok") == "yok");
         assert!(all.contains(&primary) && !primary.name.is_empty() && primary.dpi >= 96);
         assert_eq!(at(POINT { x: primary.area.left + 5, y: primary.area.top + 5 }), primary);
     }

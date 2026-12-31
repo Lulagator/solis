@@ -1,9 +1,14 @@
 //! Hava durumu, open-meteo.com'dan (anahtar istemez). İnternete yalnızca
 //! kullanıcının yazdığı şehir adı ve o şehrin koordinatı gider.
 
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::thread;
 
 use serde::{Deserialize, Serialize};
+use windows::Win32::Globalization::{GetLocaleInfoEx, LOCALE_IMEASURE};
+use windows::core::PCWSTR;
+
+use crate::config::Units;
 use crate::lang::tr;
 use crate::calendar::Date;
 use crate::http;
@@ -36,8 +41,8 @@ pub enum Sky {
 pub struct Day {
     pub date: Date,
     pub sky: Sky,
-    pub high: i32,
-    pub low: i32,
+    pub high: f32,
+    pub low: f32,
 }
 
 #[derive(Clone, Debug, PartialEq)]
@@ -45,7 +50,7 @@ pub struct Hour {
     /// "14:00".
     pub time: String,
     pub sky: Sky,
-    pub degrees: i32,
+    pub degrees: f32,
     /// Yağış ihtimali, yüzde.
     pub rain: i32,
 }
@@ -74,21 +79,60 @@ impl Air {
 
 #[derive(Clone, Debug, PartialEq)]
 pub struct Forecast {
-    pub temperature: i32,
-    pub feels_like: i32,
+    /// °C.
+    pub temperature: f32,
+    pub feels_like: f32,
     pub sky: Sky,
     pub text: &'static str,
     pub days: Vec<Day>,
     pub hours: Vec<Hour>,
     pub humidity: i32,
-    /// mil/sa.
-    pub wind: i32,
+    /// km/sa.
+    pub wind: f32,
     pub wind_from: &'static str,
     pub uv: f32,
     /// Bugünün ve yarının gün doğumu ve batımı, gece yarısından beri dakika.
     pub sun: Vec<(u32, u32)>,
     /// Ayrı bir servisten gelir, alınamamış olabilir.
     pub air: Option<Air>,
+}
+
+/// Değerler hep °C ve km/sa olarak saklanır, gösterilirken çevrilir.
+static IMPERIAL: AtomicBool = AtomicBool::new(false);
+
+pub fn set_units(units: Units) {
+    let imperial = match units {
+        Units::System => region_is_imperial(),
+        Units::Metric => false,
+        Units::Imperial => true,
+    };
+    IMPERIAL.store(imperial, Ordering::Relaxed);
+}
+
+/// Windows'un bölge ayarındaki ölçü sistemi ABD'ninki mi?
+fn region_is_imperial() -> bool {
+    let mut system = [0u16; 2];
+    let read = unsafe { GetLocaleInfoEx(PCWSTR::null(), LOCALE_IMEASURE, Some(&mut system)) };
+    read > 0 && system[0] == '1' as u16
+}
+
+pub fn degrees(celsius: f32) -> String {
+    degrees_in(celsius, IMPERIAL.load(Ordering::Relaxed))
+}
+
+fn degrees_in(celsius: f32, imperial: bool) -> String {
+    let value = if imperial { celsius * 1.8 + 32.0 } else { celsius };
+    format!("{}°", value.round() as i32)
+}
+
+/// Rüzgarın hızı ve mil mi olduğu.
+pub fn wind(kilometres: f32) -> (i32, bool) {
+    let imperial = IMPERIAL.load(Ordering::Relaxed);
+    (speed(kilometres, imperial), imperial)
+}
+
+fn speed(kilometres: f32, imperial: bool) -> i32 {
+    (if imperial { kilometres / 1.609_344 } else { kilometres }).round() as i32
 }
 
 type Done<T> = Box<dyn FnOnce(Result<T, String>) + Send>;
@@ -104,7 +148,7 @@ pub fn fetch(place: &Place, done: Done<Forecast>) {
         "/v1/forecast?latitude={:.2}&longitude={:.2}\
          &current=temperature_2m,apparent_temperature,weather_code,is_day,relative_humidity_2m,wind_speed_10m,wind_direction_10m\
          &hourly=temperature_2m,precipitation_probability,weather_code,is_day&forecast_hours=12\
-         &daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=5&temperature_unit=fahrenheit&wind_speed_unit=mph",
+         &daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=5",
         place.latitude, place.longitude
     );
     let air = format!(
@@ -179,7 +223,7 @@ fn minutes(time: &str) -> Option<u32> {
 
 /// Yer adlarını bu dillerde bilir, ötekilerde İngilizcesi gelir.
 fn geocoder_language() -> &'static str {
-    Some(crate::lang::code()).filter(|code| ["tr", "en", "de", "es", "fr", "pt", "ru"].contains(code)).unwrap_or("en")
+    Some(crate::lang::code()).filter(|code| ["tr", "en", "de", "es", "fr", "pt", "ru", "it", "hi"].contains(code)).unwrap_or("en")
 }
 
 /// Rüzgarın estiği yön.
@@ -194,7 +238,8 @@ fn compass(degrees: f32) -> &'static str {
         Arabic => ["شمال", "شمال شرق", "شرق", "جنوب شرق", "جنوب", "جنوب غرب", "غرب", "شمال غرب"],
         Chinese => ["北", "东北", "东", "东南", "南", "西南", "西", "西北"],
         Korean => ["북", "북동", "동", "남동", "남", "남서", "서", "북서"],
-        _ => ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
+        English => ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
+        other => return crate::spoken::compass(other, ((degrees / 45.0).round() as i32).rem_euclid(8) as usize),
     };
     names[((degrees / 45.0).round() as i32).rem_euclid(8) as usize]
 }
@@ -248,7 +293,7 @@ fn parse_forecast(body: &str) -> Result<Forecast, String> {
         .zip(daily.weather_code)
         .zip(daily.temperature_2m_max.iter().zip(daily.temperature_2m_min))
         .filter_map(|((time, code), (high, low))| {
-            Some(Day { date: Date::parse(time)?, sky: sky(code, true).0, high: high.round() as i32, low: low.round() as i32 })
+            Some(Day { date: Date::parse(time)?, sky: sky(code, true).0, high: *high, low })
         })
         .collect();
     let hours = (0..hourly.time.len())
@@ -258,7 +303,7 @@ fn parse_forecast(body: &str) -> Result<Forecast, String> {
             Some(Hour {
                 time: hourly.time[i].split_once('T')?.1.to_owned(),
                 sky: sky(code, day).0,
-                degrees: (*hourly.temperature_2m.get(i)?)?.round() as i32,
+                degrees: (*hourly.temperature_2m.get(i)?)?,
                 rain: hourly.precipitation_probability.get(i).copied().flatten().unwrap_or(0.0).round() as i32,
             })
         })
@@ -266,14 +311,14 @@ fn parse_forecast(body: &str) -> Result<Forecast, String> {
     let sun = daily.sunrise.iter().zip(&daily.sunset).filter_map(|(up, down)| Some((minutes(up)?, minutes(down)?))).collect();
     let (sky, text) = sky(current.weather_code, current.is_day == 1);
     Ok(Forecast {
-        temperature: current.temperature_2m.round() as i32,
-        feels_like: current.apparent_temperature.round() as i32,
+        temperature: current.temperature_2m,
+        feels_like: current.apparent_temperature,
         sky,
         text,
         days,
         hours,
         humidity: current.relative_humidity_2m.round() as i32,
-        wind: current.wind_speed_10m.round() as i32,
+        wind: current.wind_speed_10m,
         wind_from: compass(current.wind_direction_10m),
         uv: daily.uv_index_max.first().copied().flatten().unwrap_or(0.0),
         sun,
@@ -304,12 +349,19 @@ mod tests {
     use super::*;
 
     #[test]
+    fn units_are_only_changed_while_showing() {
+        assert_eq!((degrees_in(22.0, false), degrees_in(22.0, true)), ("22°".into(), "72°".into()));
+        assert_eq!((degrees_in(-0.4, false), degrees_in(-40.0, true)), ("0°".into(), "-40°".into()));
+        assert_eq!((speed(12.6, false), speed(100.0, true)), (13, 62));
+    }
+
+    #[test]
     fn forecast_is_read() {
         let body = r#"{"current":{"time":"2026-12-24T01:15","temperature_2m":2.4,"apparent_temperature":-0.6,"weather_code":3,"is_day":0},
             "daily":{"time":["2026-12-24","2026-12-25"],"weather_code":[3,80],"temperature_2m_max":[11.1,14.6],"temperature_2m_min":[2.1,-4.8]}}"#;
         let forecast = parse_forecast(body).unwrap();
-        assert_eq!((forecast.temperature, forecast.feels_like, forecast.text), (2, -1, "Bulutlu"));
-        assert_eq!(forecast.days[1], Day { date: Date::new(2026, 12, 25), sky: Sky::Rain, high: 15, low: -5 });
+        assert_eq!((forecast.temperature, forecast.feels_like, forecast.text), (2.4, -0.6, "Bulutlu"));
+        assert_eq!(forecast.days[1], Day { date: Date::new(2026, 12, 25), sky: Sky::Rain, high: 14.6, low: -4.8 });
     }
 
     #[test]
@@ -321,8 +373,8 @@ mod tests {
             "daily":{"time":["2026-12-24"],"weather_code":[3],"temperature_2m_max":[11.1],"temperature_2m_min":[2.1],
             "sunrise":["2026-12-24T07:09"],"sunset":["2026-12-24T16:31"],"uv_index_max":[1.6]}}"#;
         let f = parse_forecast(body).unwrap();
-        assert_eq!(f.hours, [Hour { time: "14:00".into(), sky: Sky::Rain, degrees: 8, rain: 35 }]);
-        assert_eq!((f.humidity, f.wind, f.wind_from, f.uv), (81, 13, "K", 1.6));
+        assert_eq!(f.hours, [Hour { time: "14:00".into(), sky: Sky::Rain, degrees: 7.6, rain: 35 }]);
+        assert_eq!((f.humidity, f.wind, f.wind_from, f.uv), (81, 12.6, "K", 1.6));
         assert_eq!(f.sun, [(429, 991)]);
         let air = parse_air(r#"{"current":{"european_aqi":42,"pm2_5":18.3,"pm10":null}}"#).unwrap();
         assert_eq!((air.index, air.text(), air.coarse), (42, "Orta", 0.0));

@@ -250,6 +250,8 @@ impl Twin {
             ui.set_desktop_width(app.ui.get_desktop_width());
         });
         let face = Face::new(&ui, || _ = with_app(|app| app.board.refresh()));
+        let screen = monitors::identity(name.trim_end_matches(PRETEND));
+        face.on_screen(if name.ends_with(PRETEND) { format!("{screen}{PRETEND}") } else { screen });
         Ok(Self { name: name.to_owned(), ui, bar, face })
     }
 }
@@ -333,7 +335,7 @@ mod tests {
         let global = &source[source.find("export global Data").unwrap()..source.find("export component Equalizer").unwrap()];
         for line in global.lines().filter(|l| l.trim_start().starts_with("in property")) {
             let name = line.split('>').next_back().unwrap().split([';', ':']).next().unwrap().trim().replace('-', "_");
-            assert!(["apps_max_width", "apps", "side_apps", "upright", "files_at"].contains(&name.as_str()) || COPIED.contains(&format!("get_{name}").as_str()), "{name}");
+            assert!(["apps_max_width", "apps", "side_apps", "upright", "near", "files_at"].contains(&name.as_str()) || COPIED.contains(&format!("get_{name}").as_str()), "{name}");
         }
     }
 

@@ -26,6 +26,8 @@ const CALLBACK: u32 = WM_APP + 1;
 /// Ayrılan yere bakmadan önce Windows'a ve öteki pencerelere tanınan süre.
 const SPACE_WAIT: Duration = Duration::from_millis(1500);
 const SPACE_TRIES: u32 = 3;
+/// Masaüstü öne gelince bara bakılan anlar, ardı ardına, milisaniye.
+const LIFTS: [u64; 4] = [80, 120, 300, 700];
 
 pub enum Event {
     /// Bara sağ tıklandı.
@@ -103,6 +105,7 @@ pub struct AppBar {
     registered: Cell<bool>,
     space_check: Timer,
     space_tries: Cell<u32>,
+    lift: Timer,
 }
 
 impl AppBar {
@@ -150,6 +153,7 @@ impl AppBar {
             registered: Cell::new(false),
             space_check: Timer::default(),
             space_tries: Cell::new(0),
+            lift: Timer::default(),
         }));
         unsafe {
             if !SetWindowSubclass(hwnd, Some(subclass), 1, bar as *const Self as usize).as_bool() {
@@ -347,6 +351,11 @@ impl AppBar {
             crate::log("bar Windows'a kaydedilemedi");
         }
         self.registered.set(true);
+        // Kayıttan önce açılmış tam ekran uygulamayı Windows haber vermez.
+        if self.monitor().and_then(|m| crate::apps::covering(m.area)).is_some_and(crate::apps::is_full_front) {
+            self.covered.set(true);
+            slint::Timer::single_shot(Duration::ZERO, || self.update_fullscreen());
+        }
         self.reposition();
     }
 
@@ -368,7 +377,7 @@ impl AppBar {
         // Tam ekran bir uygulama öndeyken Explorer yer hesabını tazelemiyor;
         // o kapanınca yeniden bakılır.
         if self.fullscreen.get() {
-            return;
+            return self.space_tries.set(0);
         }
         let tries = self.space_tries.get();
         if tries == SPACE_TRIES {
@@ -437,6 +446,23 @@ impl AppBar {
         if let Err(e) = result {
             crate::log(&format!("bar yerleştirilemedi: {e}"));
         }
+    }
+
+    /// "Masaüstünü göster" masaüstünü hep üstte duran pencerelerin de önüne
+    /// alır ve bunu öndeki pencere değiştikten biraz sonra yapar. Bar altında
+    /// kalmışsa yeniden üste konur; kısa süre birkaç kez bakılır.
+    pub fn stay_above_desktop(&'static self) {
+        self.lift_in(0);
+    }
+
+    fn lift_in(&'static self, turn: usize) {
+        let Some(wait) = LIFTS.get(turn) else { return };
+        self.lift.start(TimerMode::SingleShot, Duration::from_millis(*wait), move || {
+            if !self.is_hidden() && crate::apps::desktop_above(self.hwnd) {
+                self.set_pos(Some(HWND_TOPMOST), RECT::default(), SWP_NOACTIVATE | SWP_NOMOVE | SWP_NOSIZE);
+            }
+            self.lift_in(turn + 1);
+        });
     }
 
     pub fn step_aside(&self, aside: bool) {
@@ -561,6 +587,15 @@ unsafe extern "system" fn subclass(
                 bar.check_space_soon();
             }
             next()
+        }
+        // Ayarlar'da vurgu rengi değişti.
+        WM_DWMCOLORIZATIONCOLORCHANGED => {
+            (bar.on_event)(Event::Appearance);
+            next()
+        }
+        WM_HOTKEY => {
+            crate::with_app(|app| app.shortcuts.fired(app, wparam.0));
+            LRESULT(0)
         }
         WM_CLIPBOARDUPDATE => {
             (bar.on_event)(Event::Copied);

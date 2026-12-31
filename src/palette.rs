@@ -56,6 +56,22 @@ pub struct Colors {
     pub other: Option<[[u8; 3]; 2]>,
 }
 
+impl Colors {
+    /// Vurguyu değiştirir. Zeminde okunmayan renk, tonu korunup okunana kadar
+    /// açılır ya da koyulur.
+    pub fn with_accent(self, color: [u8; 3]) -> Self {
+        let on_accent = if self.light { [255; 3] } else { [16, 17, 20] };
+        let backs = [Some(self.panel), self.other.map(|[panel, _]| panel), Some(on_accent)];
+        let base = Hsl::from_rgb(color);
+        let step = if self.light { -0.01 } else { 0.01 };
+        let accent = (0..100)
+            .map(|i| if i == 0 { color } else { Hsl { l: (base.l + i as f32 * step).clamp(0.0, 1.0), ..base }.to_rgb() })
+            .find(|accent| backs.iter().flatten().all(|back| contrast(*accent, *back) > 4.6))
+            .unwrap_or(self.accent);
+        Self { accent, on_accent, ..self }
+    }
+}
+
 /// Duvar kağıdının baskın tonu.
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Tone {
@@ -111,7 +127,7 @@ impl Tone {
     }
 }
 
-fn linear(c: u8) -> f32 {
+pub fn linear(c: u8) -> f32 {
     let c = c as f32 / 255.0;
     if c <= 0.04045 { c / 12.92 } else { ((c + 0.055) / 1.055).powf(2.4) }
 }
@@ -167,6 +183,20 @@ mod tests {
     fn colors_survive_the_round_trip() {
         for rgb in [[255, 0, 0], [12, 200, 90], [40, 60, 200], [128, 128, 128], [0, 0, 0]] {
             assert_eq!(Hsl::from_rgb(rgb).to_rgb(), rgb);
+        }
+    }
+
+    #[test]
+    fn any_accent_ends_up_readable() {
+        for r in (0..=255).step_by(51) {
+            for g in (0..=255).step_by(51) {
+                for b in (0..=255).step_by(51) {
+                    for colors in [Tone::default().dark(), Tone::default().light()] {
+                        let c = colors.with_accent([r, g, b].map(|v: i32| v as u8));
+                        assert!(contrast(c.accent, c.panel) > 4.5 && contrast(c.accent, c.on_accent) > 4.5, "{r} {g} {b}: {c:?}");
+                    }
+                }
+            }
         }
     }
 

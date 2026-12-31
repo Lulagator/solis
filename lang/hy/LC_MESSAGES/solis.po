@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: hy\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} վերադարձրեց {}"
+
+msgid "Yeni ay"
+msgstr "Նորալուսին"
+
+msgid "Hilal"
+msgstr "Մահիկ"
+
+msgid "İlk dördün"
+msgstr "Առաջին քառորդ"
+
+msgid "Şişkin ay"
+msgstr "Ուռուցիկ լուսին"
+
+msgid "Dolunay"
+msgstr "Լիալուսին"
+
+msgid "Son dördün"
+msgstr "Վերջին քառորդ"
+
+msgid "Günaydın"
+msgstr "Բարի լույս"
+
+msgid "İyi günler"
+msgstr "Բարի օր"
+
+msgid "İyi akşamlar"
+msgstr "Բարի երեկո"
+
+msgid "İyi geceler"
+msgstr "Բարի գիշեր"
+
+msgid "Londra"
+msgstr "Լոնդոն"
+
+msgid "Seul"
+msgstr "Սեուլ"
+
+msgid "Sidney"
+msgstr "Սիդնեյ"
+
+msgid "Bakü"
+msgstr "Բաքու"
+
+msgid "{} dk"
+msgstr "{} ր"
+
+msgid "{} sa {} dk"
+msgstr "{} ժ {} ր"
+
+msgid "{} g {} sa"
+msgstr "{} օր {} ժ"
+
+msgid "Klasör"
+msgstr "Պանակ"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Այս ականջակալը աշխատում է USB ընդունիչով։ Միացրեք այն իր սեփական կոճակով։"
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Պարզապես միացրեք այս սարքը, այն ինքնուրույն կմիանա։"
+
+msgid "ayrılıyor…"
+msgstr "անջատվում է…"
+
+msgid "bağlanıyor…"
+msgstr "միանում է…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Դրեք սարքը զուգակցման ռեժիմում։ Որոնում…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Զուգակցում…"
+
+msgid "Bağlandı"
+msgstr "Միացված է"
+
+msgid "Bağlantı kesildi"
+msgstr "Անջատված է"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Չհաջողվեց միանալ։ Համոզվեք, որ սարքը միացված է և մոտակայքում է։"
+
+msgid "Eşleştirildi."
+msgstr "Զուգակցված է։"
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Չհաջողվեց զուգակցել։ Եթե սարքը կոդ է պահանջում, օգտվեք վերին աջ անկյունի ատամնանիվից՝ Windows-ի կարգավորումներից։"
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Էկրանի լուսանկար {}.png"
+
+msgid "Gün doğumu"
+msgstr "Արևածագ"
+
+msgid "Gün batımı"
+msgstr "Արևամուտ"
+
+msgid "Gün uzunluğu"
+msgstr "Ցերեկվա տևողություն"
+
+msgid "En yüksek UV"
+msgstr "Առավելագույն UV"
+
+msgid "Bugün"
+msgstr "Այսօր"
+
+msgid "{}, {} gün"
+msgstr "{}, {} օր"
+
+msgid "Aydınlık"
+msgstr "Լուսավորված"
+
+msgid "{} gün kaldı"
+msgstr "Մնացել է {} օր"
+
+msgid "Hissedilen {}"
+msgstr "Զգացվում է {}"
+
+msgid "Nem %{}"
+msgstr "Խոնավություն {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} կմ/ժ {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Մանր փոշի (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Փոշի (PM10)"
+
+msgid "Ozon"
+msgstr "Օզոն"
+
+msgid "Süre"
+msgstr "Տևողություն"
+
+msgid "Bitti"
+msgstr "Վերջ"
+
+msgid "Tamam"
+msgstr "Լավ"
+
+msgid "Duraklat"
+msgstr "Դադար"
+
+msgid "Sürdür"
+msgstr "Շարունակել"
+
+msgid "Bitir"
+msgstr "Ավարտել"
+
+msgid "Başlat"
+msgstr "Սկսել"
+
+msgid "Mola"
+msgstr "Ընդմիջում"
+
+msgid "Çalışma"
+msgstr "Աշխատանք"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Ինքնաբերաբար շարունակել"
+
+msgid "Sıfırla"
+msgstr "Վերակայել"
+
+msgid "Durdur"
+msgstr "Կանգնեցնել"
+
+msgid "Kurulu"
+msgstr "Դրված է"
+
+msgid "Kapalı"
+msgstr "Անջատված"
+
+msgid "{} sonra çalacak"
+msgstr "Կզանգի {} անց"
+
+msgid "Saat"
+msgstr "Ժամ"
+
+msgid "Dakika"
+msgstr "Րոպե"
+
+msgid "Her gün çalsın"
+msgstr "Զանգել ամեն օր"
+
+msgid "Alarmı kapat"
+msgstr "Անջատել զարթուցիչը"
+
+msgid "Alarmı kur"
+msgstr "Դնել զարթուցիչ"
+
+msgid "sonra mesai bitiyor"
+msgstr "անց աշխատանքը կավարտվի"
+
+msgid "Bugünkü mesai"
+msgstr "Այսօրվա աշխատանքը"
+
+msgid "Çıkış saati"
+msgstr "Ավարտի ժամ"
+
+msgid "Bugün {}"
+msgstr "Այսօր {}"
+
+msgid "Haber ver"
+msgstr "Տեղեկացնել"
+
+msgid "Ara verdim"
+msgstr "Ընդմիջում արեցի"
+
+msgid "Adım"
+msgstr "Քայլ"
+
+msgid "Artır"
+msgstr "Ավելացնել"
+
+msgid "Azalt"
+msgstr "Պակասեցնել"
+
+msgid "Bugün başla"
+msgstr "Սկսել այսօր"
+
+msgid "{} günlük seri"
+msgstr "{}-օրյա շարք"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Նոր սովորություն, սեղմեք Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Գիրք կարդալ, մարզվել… Ամեն օր նշեք, որ շարքը երկարի։"
+
+msgid "/ {} bardak"
+msgstr "/ {} բաժակ"
+
+msgid "Günlük hedef"
+msgstr "Օրական նպատակ"
+
+msgid "{} açık"
+msgstr "Միացված է {}"
+
+msgid "İşlemci"
+msgstr "Պրոցեսոր"
+
+msgid "Bellek"
+msgstr "Հիշողություն"
+
+msgid "Ekran kartı"
+msgstr "Տեսաքարտ"
+
+msgid "Disk"
+msgstr "Սկավառակ"
+
+msgid "{} işlem"
+msgstr "{} գործընթաց"
+
+msgid "Yerel disk"
+msgstr "Տեղական սկավառակ"
+
+msgid "{} toplam"
+msgstr "Ընդամենը {}"
+
+msgid "{} boş"
+msgstr "Ազատ {}"
+
+msgid "Bağlantı yok"
+msgstr "Կապ չկա"
+
+msgid "Bağlı"
+msgstr "Միացված"
+
+msgid "Bağlı değil"
+msgstr "Միացված չէ"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Միացված է, լիցքավորումը չի հաղորդում"
+
+msgid "%{} şarj"
+msgstr "{}% լիցք"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Այս համակարգիչը Bluetooth չունի։"
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Զուգակցված սարքեր չկան։ Կարող եք ավելացնել արագ վահանակի Bluetooth սալիկի սլաքից։"
+
+msgid "Gecikmeli"
+msgstr "Ուշացումով"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Գինը կարող է ուշանալ"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Չհաջողվեց ստանալ գինը, շուտով նորից կփորձվի։"
+
+msgid "Yükleniyor…"
+msgstr "Բեռնվում է…"
+
+msgid "Okunuyor…"
+msgstr "Կարդացվում է…"
+
+msgid "{} gr"
+msgstr "{} գ"
+
+msgid "Altın"
+msgstr "Ոսկի"
+
+msgid "ALTIN"
+msgstr "ՈՍԿԻ"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Տողի վրա սեղմելիս արդյունքը պատճենվում է։"
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Չհաջողվեց ստանալ լուրերը, շուտով նորից կփորձվի։"
+
+msgid "Son indirilenler"
+msgstr "Վերջին ներբեռնումները"
+
+msgid "Son dosyalar"
+msgstr "Վերջին ֆայլերը"
+
+msgid "Henüz dosya yok"
+msgstr "Ֆայլեր դեռ չկան"
+
+msgid "Aç"
+msgstr "Բացել"
+
+msgid "Hepsi bitti"
+msgstr "Բոլորն ավարտված են"
+
+msgid "{} iş kaldı"
+msgstr "Մնացել է {} գործ"
+
+msgid "Yerel IP"
+msgstr "Տեղական IP"
+
+msgid "Ağ geçidi"
+msgstr "Դարպաս"
+
+msgid "Bağlantı hızı"
+msgstr "Կապի արագություն"
+
+msgid "Gecikme"
+msgstr "Ուշացում"
+
+msgid "Cevap yok"
+msgstr "Պատասխան չկա"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Սպասում է եղանակի տվյալներին…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Նախ գրեք ձեր քաղաքը \"Հնգօրյա եղանակ\" քարտի վրա։"
+
+msgid "düşük"
+msgstr "ցածր"
+
+msgid "orta"
+msgstr "միջին"
+
+msgid "yüksek"
+msgstr "բարձր"
+
+msgid "çok yüksek"
+msgstr "շատ բարձր"
+
+msgid "aşırı"
+msgstr "ծայրահեղ"
+
+msgid "Aynı saat"
+msgstr "Նույն ժամը"
+
+msgid " {} dk"
+msgstr " {} ր"
+
+msgid "{} sa{} {}"
+msgstr "{} ժ{} {}"
+
+msgid "ileri"
+msgstr "առաջ"
+
+msgid "geri"
+msgstr "ետ"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 ր"
+
+msgid "Ayarlar"
+msgstr "Կարգավորումներ"
+
+msgid "settings windows"
+msgstr "կարգավորումներ settings windows"
+
+msgid "Ekran"
+msgstr "Էկրան"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "լուծաչափ մասշտաբ մոնիտոր թարմացման հաճախություն էկրան display"
+
+msgid "Gece ışığı"
+msgstr "Գիշերային լույս"
+
+msgid "mavi ışık night light"
+msgstr "կապույտ լույս գիշերային night light"
+
+msgid "Ses"
+msgstr "Ձայն"
+
+msgid "hoparlör mikrofon sound"
+msgstr "բարձրախոս խոսափող ձայն sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Ձայնի խառնիչ"
+
+msgid "uygulama sesi mixer"
+msgstr "հավելվածի ձայն խառնիչ mixer"
+
+msgid "Bildirimler"
+msgstr "Ծանուցումներ"
+
+msgid "rahatsız etme notifications"
+msgstr "չանհանգստացնել ծանուցումներ notifications"
+
+msgid "Güç ve pil"
+msgstr "Սնուցում և մարտկոց"
+
+msgid "uyku ekran kapanma power"
+msgstr "քուն էկրանի անջատում սնուցում մարտկոց power"
+
+msgid "Depolama"
+msgstr "Պահեստ"
+
+msgid "disk alanı temizlik storage"
+msgstr "սկավառակի տարածք մաքրում պահեստ storage"
+
+msgid "Çoklu görev"
+msgstr "Բազմախնդրություն"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "պատուհանների ամրացում վիրտուալ աշխատասեղան multitasking"
+
+msgid "Pano"
+msgstr "Սեղմատախտակ"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "պատճենել պատմություն սեղմատախտակ clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Համակարգի մասին"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "համակարգչի անուն տարբերակ պրոցեսոր about system"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth և սարքեր"
+
+msgid "kulaklık eşleştir"
+msgstr "ականջակալ զուգակցել bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Տպիչներ և սկաներներ"
+
+msgid "Fare"
+msgstr "Մկնիկ"
+
+msgid "imleç hızı mouse"
+msgstr "կուրսոր արագություն մկնիկ mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Սենսորային վահանակ"
+
+msgid "Klavye ve yazma"
+msgstr "Ստեղնաշար և մուտքագրում"
+
+msgid "typing keyboard"
+msgstr "մուտքագրում ստեղնաշար typing keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Ցանց և ինտերնետ"
+
+msgid "network bağlantı"
+msgstr "ցանց կապ network connection"
+
+msgid "kablosuz wifi internet"
+msgstr "անլար wifi ինտերնետ wireless"
+
+msgid "kablolu ip dns"
+msgstr "լարային ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "Բջջային մուտքի կետ"
+
+msgid "hotspot internet paylaş"
+msgstr "ինտերնետ կիսվել hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "Անհատականացում"
+
+msgid "tema personalization"
+msgstr "թեմա անհատականացում personalization theme"
+
+msgid "Arka plan"
+msgstr "Ֆոն"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "պաստառ ֆոն wallpaper"
+
+msgid "Renkler"
+msgstr "Գույներ"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "մուգ բաց ռեժիմ շեշտադրում գույներ colors"
+
+msgid "Kilit ekranı"
+msgstr "Կողպեքի էկրան"
+
+msgid "Yazı tipleri"
+msgstr "Տառատեսակներ"
+
+msgid "Yüklü uygulamalar"
+msgstr "Տեղադրված հավելվածներ"
+
+msgid "kaldır sil program ekle apps"
+msgstr "հեռացնել ջնջել ծրագրեր ավելացնել հավելվածներ apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Կանխադրված հավելվածներ"
+
+msgid "tarayıcı default apps"
+msgstr "բրաուզեր կանխադրված default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Մեկնարկային հավելվածներ"
+
+msgid "açılışta startup"
+msgstr "մեկնարկի ժամանակ startup"
+
+msgid "Hesap bilgileri"
+msgstr "Ձեր տվյալները"
+
+msgid "account kullanıcı"
+msgstr "հաշիվ օգտատեր account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Մուտքի տարբերակներ"
+
+msgid "parola pin parmak izi"
+msgstr "գաղտնաբառ pin մատնահետք password"
+
+msgid "Tarih ve saat"
+msgstr "Ամսաթիվ և ժամ"
+
+msgid "saat dilimi time"
+msgstr "ժամային գոտի ժամ time clock"
+
+msgid "Dil ve bölge"
+msgstr "Լեզու և տարածաշրջան"
+
+msgid "language klavye düzeni"
+msgstr "լեզու ստեղնաշարի դասավորություն language keyboard layout"
+
+msgid "Oyun modu"
+msgstr "Խաղային ռեժիմ"
+
+msgid "Erişilebilirlik"
+msgstr "Հասանելիություն"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "խոշորացույց տեքստի չափ հասանելիություն accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Գաղտնիություն և անվտանգություն"
+
+msgid "izinler privacy"
+msgstr "թույլտվություններ գաղտնիություն privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows-ի անվտանգություն"
+
+msgid "virüs defender antivirüs security"
+msgstr "վիրուս defender հակավիրուս անվտանգություն security"
+
+msgid "güncelleme güncelle"
+msgstr "թարմացում թարմացնել updates"
+
+msgid "Kurtarma"
+msgstr "Վերականգնում"
+
+msgid "sıfırla format recovery"
+msgstr "վերակայել ֆորմատ վերականգնում recovery reset"
+
+msgid "Kopyala"
+msgstr "Պատճենել"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Կարող է գաղտնաբառ լինել, թաքցված է"
+
+msgid "{} satır"
+msgstr "{} տող"
+
+msgid "{} dosya"
+msgstr "{} ֆայլ"
+
+msgid "Dosya"
+msgstr "Ֆայլ"
+
+msgid "Yapıştırılamadı"
+msgstr "Չհաջողվեց տեղադրել"
+
+msgid "Dolar"
+msgstr "Դոլար"
+
+msgid "Sterlin"
+msgstr "Ֆունտ"
+
+msgid "Gram altın"
+msgstr "Գրամ ոսկի"
+
+msgid "Gün"
+msgstr "Օր"
+
+msgid "Hafta"
+msgstr "Շաբաթ"
+
+msgid "Ay"
+msgstr "Ամիս"
+
+msgid "Yıl"
+msgstr "Տարի"
+
+msgid "fiyat bulunamadı"
+msgstr "գինը չի գտնվել"
+
+msgid "Klasör dolu"
+msgstr "Պանակը լիքն է"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Կարող է պարունակել առավելագույնը {} հավելված"
+
+msgid "Ekle"
+msgstr "Ավելացնել"
+
+msgid "Klasörden bara taşı"
+msgstr "Պանակից տեղափոխել վահանակ"
+
+msgid "Klasörden sil"
+msgstr "Հեռացնել պանակից"
+
+msgid "Aç ve adını değiştir"
+msgstr "Բացել և վերանվանել"
+
+msgid "Uygulama ekle"
+msgstr "Ավելացնել հավելված"
+
+msgid "Klasörü dağıt"
+msgstr "Բաժանել պանակը"
+
+msgid "Hangi klasöre?"
+msgstr "Ո՞ր պանակը"
+
+msgid "Yeni klasör"
+msgstr "Նոր պանակ"
+
+msgid "Cevap çok büyük"
+msgstr "Պատասխանը չափազանց մեծ է"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} գործ սպասում է ձեզ"
+
+msgid "Şehir seç"
+msgstr "Ընտրեք քաղաքը"
+
+msgid "Ulaşılamadı"
+msgstr "Անհասանելի է"
+
+msgid "Aranıyor…"
+msgstr "Որոնում…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Այս անունով վայր չի գտնվել։"
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Չհաջողվեց կապվել եղանակի ծառայության հետ։"
+
+msgid "Hava durumu alınamadı."
+msgstr "Չհաջողվեց ստանալ եղանակի տվյալները։"
+
+msgid "Dün"
+msgstr "Երեկ"
+
+msgid "Yarın"
+msgstr "Վաղը"
+
+msgid "Renk kopyalanamadı"
+msgstr "Չհաջողվեց պատճենել գույնը"
+
+msgid "Renk kopyalandı"
+msgstr "Գույնը պատճենվեց"
+
+msgid "Yazı bulunamadı"
+msgstr "Տեքստ չի գտնվել"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Փորձեք ընտրել մի փոքր ավելի մեծ տարածք"
+
+msgid "Yazı kopyalandı"
+msgstr "Տեքստը պատճենվեց"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Չհաջողվեց պատճենել տեքստը"
+
+msgid "Yazı okunamadı"
+msgstr "Չհաջողվեց կարդալ տեքստը"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Windows-ում տեքստի ճանաչման լեզու տեղադրված չէ"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Ընտրված տարածքը չափազանց մեծ է"
+
+msgid "Şarj oluyor"
+msgstr "Լիցքավորվում է"
+
+msgid "Pille çalışıyor"
+msgstr "Աշխատում է մարտկոցով"
+
+msgid "Pil"
+msgstr "Մարտկոց"
+
+msgid "Masaüstünü göster"
+msgstr "Ցուցադրել աշխատասեղանը"
+
+msgid "Hepsi"
+msgstr "Բոլորը"
+
+msgid "En çok 3 simge"
+msgstr "Մինչև 3 պատկերակ"
+
+msgid "En çok 5 simge"
+msgstr "Մինչև 5 պատկերակ"
+
+msgid "En çok 8 simge"
+msgstr "Մինչև 8 պատկերակ"
+
+msgid "En çok 12 simge"
+msgstr "Մինչև 12 պատկերակ"
+
+msgid "Yalnızca kapak"
+msgstr "Միայն շապիկը"
+
+msgid "Kısa"
+msgstr "Կարճ"
+
+msgid "Orta"
+msgstr "Միջին"
+
+msgid "Uzun"
+msgstr "Երկար"
+
+msgid "Dar"
+msgstr "Նեղ"
+
+msgid "Geniş"
+msgstr "Լայն"
+
+msgid "Çok geniş"
+msgstr "Շատ լայն"
+
+msgid "Bir saat"
+msgstr "Մեկ ժամ"
+
+msgid "İki saat"
+msgstr "Երկու ժամ"
+
+msgid "Üç saat"
+msgstr "Երեք ժամ"
+
+msgid "Yalnızca sayı"
+msgstr "Միայն թիվը"
+
+msgid "Yalnızca grafik"
+msgstr "Միայն գրաֆիկը"
+
+msgid "Yazısız"
+msgstr "Առանց տեքստի"
+
+msgid "Yalnızca simge"
+msgstr "Միայն պատկերակը"
+
+msgid "Kendiliğinden"
+msgstr "Ինքնաբերաբար"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Քաշեք եզրից՝ չափը փոխելու համար"
+
+msgid "Kartını aç"
+msgstr "Բացել քարտը"
+
+msgid "Paneli aç"
+msgstr "Բացել վահանակը"
+
+msgid "Windows tepsisini göster"
+msgstr "Ցուցադրել Windows-ի ծանուցումների դաշտը"
+
+msgid "Baştan başlat"
+msgstr "Սկսել նորից"
+
+msgid "Bir bardak azalt"
+msgstr "Պակասեցնել մեկ բաժակ"
+
+msgid "Hisse listesini düzenle"
+msgstr "Խմբագրել բաժնետոմսերի ցանկը"
+
+msgid "Genişlik"
+msgstr "Լայնություն"
+
+msgid "Bardan kaldır"
+msgstr "Հեռացնել վահանակից"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Ամսաթվի և ժամի կարգավորումներ"
+
+msgid "Ses ayarlarına git"
+msgstr "Ձայնի կարգավորումներ"
+
+msgid "Ekran ayarlarına git"
+msgstr "Էկրանի կարգավորումներ"
+
+msgid "Renk ayarlarına git"
+msgstr "Գույների կարգավորումներ"
+
+msgid "Ağ ayarlarına git"
+msgstr "Ցանցի կարգավորումներ"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth-ի կարգավորումներ"
+
+msgid "Güç ayarlarına git"
+msgstr "Սնուցման կարգավորումներ"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Ծանուցումների կարգավորումներ"
+
+msgid "Pano ayarlarına git"
+msgstr "Սեղմատախտակի կարգավորումներ"
+
+msgid "Depolama ayarlarına git"
+msgstr "Պահեստի կարգավորումներ"
+
+msgid "Ayarlara git"
+msgstr "Բացել կարգավորումները"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Բացել Առաջադրանքների կառավարիչը"
+
+msgid "Profiller"
+msgstr "Պրոֆիլներ"
+
+msgid "Profil ekle veya sil"
+msgstr "Ավելացնել կամ ջնջել պրոֆիլներ"
+
+msgid "Pencere düzenleri"
+msgstr "Պատուհանների դասավորություններ"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Պահպանել կամ ջնջել դասավորություններ"
+
+msgid "Barı düzenle"
+msgstr "Խմբագրել վահանակը"
+
+msgid "Görev Yöneticisi"
+msgstr "Առաջադրանքների կառավարիչ"
+
+msgid "Solis'i kapat"
+msgstr "Փակել Solis-ը"
+
+msgid "Yeni pencere"
+msgstr "Նոր պատուհան"
+
+msgid "Yönetici olarak aç"
+msgstr "Գործարկել որպես ադմինիստրատոր"
+
+msgid "Dosya konumunu aç"
+msgstr "Բացել ֆայլի գտնվելու վայրը"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Ապամրացնել"
+
+msgid "Bara sabitle"
+msgstr "Ամրացնել վահանակին"
+
+msgid "Klasöre koy"
+msgstr "Տեղադրել պանակում"
+
+msgid "Geri getir"
+msgstr "Վերականգնել"
+
+msgid "Küçült"
+msgstr "Փոքրացնել"
+
+msgid "Önceki boyuta getir"
+msgstr "Վերադարձնել նախորդ չափը"
+
+msgid "Ekranı kapla"
+msgstr "Առավելագույնացնել"
+
+msgid "Pencereyi kapat"
+msgstr "Փակել պատուհանը"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Փակել բոլոր {} պատուհանները"
+
+msgid "Kapanmaya zorla"
+msgstr "Հարկադրված փակել"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Չպահպանված աշխատանքը կկորչի"
+
+msgid "Evet, zorla kapat"
+msgstr "Այո, հարկադրված փակել"
+
+msgid "Vazgeç"
+msgstr "Չեղարկել"
+
+msgid "Arka planda çalışan yok"
+msgstr "Ֆոնային ռեժիմում ոչինչ չի աշխատում"
+
+msgid "Sistem sesleri"
+msgstr "Համակարգային ձայներ"
+
+msgid "Gündem"
+msgstr "Գլխավոր լուրեր"
+
+msgid "Dünya"
+msgstr "Աշխարհ"
+
+msgid "Ekonomi"
+msgstr "Տնտեսություն"
+
+msgid "Spor"
+msgstr "Սպորտ"
+
+msgid "Bilim ve teknoloji"
+msgstr "Գիտություն և տեխնոլոգիա"
+
+msgid "Sağlık"
+msgstr "Առողջություն"
+
+msgid "Kültür ve sanat"
+msgstr "Մշակույթ և արվեստ"
+
+msgid "Profil eklenemedi"
+msgstr "Չհաջողվեց ավելացնել պրոֆիլը"
+
+msgid "En çok {} profil olabilir"
+msgstr "Կարող եք ունենալ առավելագույնը {} պրոֆիլ"
+
+msgid "Açık"
+msgstr "Միացված"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Պահպանել վահանակը նոր անունով, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Վահանակի ներկայիս տեսքը կդառնա ձեր առաջին պրոֆիլը։ Հետո ավելացրեք երկրորդը և փոխեք վահանակը։ Յուրաքանչյուր պրոֆիլ հիշում է իր վիճակը։"
+
+msgid "Ağ"
+msgstr "Ցանց"
+
+msgid "Ses çıkışı"
+msgstr "Ձայնի ելք"
+
+msgid "Güç modu"
+msgstr "Սնուցման ռեժիմ"
+
+msgid "Koyu mod"
+msgstr "Մուգ ռեժիմ"
+
+msgid "Uyanık tut"
+msgstr "Արթուն պահել"
+
+msgid "Mikrofon"
+msgstr "Խոսափող"
+
+msgid "Ekran alıntısı"
+msgstr "Էկրանի կտրվածք"
+
+msgid "Yansıt"
+msgstr "Պրոյեկտել"
+
+msgid "Odaklan"
+msgstr "Կենտրոնանալ"
+
+msgid "Simgeler"
+msgstr "Պատկերակներ"
+
+msgid "Ekranı kapat"
+msgstr "Անջատել էկրանը"
+
+msgid "Masaüstü"
+msgstr "Աշխատասեղան"
+
+msgid "Kilitle"
+msgstr "Կողպել"
+
+msgid "Dosyalar"
+msgstr "Ֆայլեր"
+
+msgid "Kopyalandı."
+msgstr "Պատճենված է։"
+
+msgid "Kopyalandı"
+msgstr "Պատճենված է"
+
+msgid "Yeni cihaz ekle"
+msgstr "Ավելացնել նոր սարք"
+
+msgid "Ağları yeniden ara"
+msgstr "Նորից որոնել ցանցերը"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi-ն անջատված է"
+
+msgid "Alıcı yok"
+msgstr "Ընդունիչ չկա"
+
+msgid "Cihaz yok"
+msgstr "Սարք չկա"
+
+msgid "Verimli"
+msgstr "Արդյունավետ"
+
+msgid "Dengeli"
+msgstr "Հավասարակշռված"
+
+msgid "Performans"
+msgstr "Արտադրողականություն"
+
+msgid "Bilinmiyor"
+msgstr "Անհայտ"
+
+msgid "Uyumayacak"
+msgstr "Չի քնի"
+
+msgid "Takılı değil"
+msgstr "Միացված չէ վարդակին"
+
+msgid "{} dakika"
+msgstr "{} րոպե"
+
+msgid "Görünüyor"
+msgstr "Տեսանելի է"
+
+msgid "Gizli"
+msgstr "Թաքնված է"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Միացված է, սեղմեք՝ անջատելու համար"
+
+msgid "Parolalı"
+msgstr "Պաշտպանված"
+
+msgid "Parolasız"
+msgstr "Բաց"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Միացված է լարով, ինտերնետ կա"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Միացված է լարով, ինտերնետ չկա"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi-ն անջատված է։"
+
+msgid "Ağ bağlantısı yok."
+msgstr "Ցանցային կապ չկա։"
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Հասցեի վրա սեղմելիս այն պատճենվում է։"
+
+msgid "{}, şarj %{}"
+msgstr "{}, լիցք {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Այս համակարգչում Bluetooth ընդունիչ չի գտնվել։"
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth-ն անջատված է։"
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Զուգակցված սարքեր չկան։"
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Սեղմեք՝ զուգակցելու համար"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Ձայնի ելքի սարք միացված չէ։"
+
+msgid "Güç planı"
+msgstr "Սնուցման պլան"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Երկրորդ էկրան միացված չէ։"
+
+msgid "Yeni cihaz"
+msgstr "Նոր սարք"
+
+msgid "Güç"
+msgstr "Սնուցում"
+
+msgid "Az önce"
+msgstr "Հենց նոր"
+
+msgid "{} dk önce"
+msgstr "{} ր առաջ"
+
+msgid "{} sa önce"
+msgstr "{} ժ առաջ"
+
+msgid "{} gün önce"
+msgstr "{} օր առաջ"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Չհաջողվեց պահպանել դասավորությունը"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Կարող եք ունենալ առավելագույնը {} դասավորություն"
+
+msgid "Açılıyor"
+msgstr "Բացվում է"
+
+msgid "Yerleşti"
+msgstr "Տեղում է"
+
+msgid "{} pencere"
+msgstr "{} պատուհան"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Անվանեք դասավորությունը, սեղմեք Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Միայն համակարգչի էկրանը"
+
+msgid "Yinele"
+msgstr "Կրկնօրինակել"
+
+msgid "Genişlet"
+msgstr "Ընդլայնել"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Միայն երկրորդ էկրանը"
+
+msgid "En iyi güç verimliliği"
+msgstr "Առավելագույն էներգաարդյունավետություն"
+
+msgid "En iyi performans"
+msgstr "Առավելագույն արտադրողականություն"
+
+msgid "Sesi kapat veya aç"
+msgstr "Անջատել կամ միացնել ձայնը"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "անձայն ձայն անջատել միացնել mute volume"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Միացնել կամ անջատել մուգ ռեժիմը"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "մուգ խավար ռեժիմ բաց dark theme"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Միացնել կամ անջատել գիշերային լույսը"
+
+msgid "gece ışığı mavi göz"
+msgstr "գիշերային լույս կապույտ աչքեր blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Համակարգիչը արթուն պահել"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "արթուն քուն չքնել sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "էկրան անջատել մոնիտոր display monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Կողպել համակարգիչը"
+
+msgid "kilitle kilit lock"
+msgstr "կողպել կողպեք lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "աշխատասեղան փոքրացնել բոլորը minimize desktop"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Սկսել կամ դադարեցնել Pomodoro-ն"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro կենտրոնանալ աշխատանք focus timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} արդյունքը։ Enter-ը պատճենում է։"
+
+msgid "Zamanlayıcı: {}"
+msgstr "Ժամաչափ՝ {}"
+
+msgid "Enter başlatır"
+msgstr "Enter-ը սկսում է"
+
+msgid "Parlaklık"
+msgstr "Պայծառություն"
+
+msgid "Enter uygular"
+msgstr "Enter-ը կիրառում է"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}։ Enter-ը պատճենում է։"
+
+msgid "Kurlar alınıyor…"
+msgstr "Ստանում է փոխարժեքները…"
+
+msgid "Birazdan burada görünür"
+msgstr "Շուտով կհայտնվի այստեղ"
+
+msgid "Komut"
+msgstr "Հրաման"
+
+msgid "Uygulama"
+msgstr "Հավելված"
+
+msgid "Windows ayarı"
+msgstr "Windows-ի կարգավորում"
+
+msgid "Web'de ara: {}"
+msgstr "Որոնել համացանցում՝ {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Բացվում է կանխադրված բրաուզերում"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Ավելացնել գործերի ցանկում՝ {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Դինամիկ կղզու ցանկում"
+
+msgid "Bugün boş"
+msgstr "Այսօր դատարկ է"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Քաշեք ու թողեք ֆայլերը վահանակի վրա, և դրանք կսպասեն այստեղ։ Հետո քաշեք ուր ուզում եք։"
+
+msgid "Boşalt"
+msgstr "Դատարկել"
+
+msgid "Yapıştırıldı"
+msgstr "Տեղադրված է"
+
+msgid "Eklenemedi"
+msgstr "Չհաջողվեց ավելացնել"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Սեղմատախտակում պիտանի տեքստ չկա"
+
+msgid "Eklenmedi"
+msgstr "Չավելացվեց"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Կարող է գաղտնաբառ լինել։ Եթե ոչ, տեղադրեք քարտի դաշտում։"
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Սեղմատախտակի տեքստը չափազանց երկար է"
+
+msgid "Metin kopyalanamadı"
+msgstr "Չհաջողվեց պատճենել տեքստը"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Նոր տեքստ, սեղմեք Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Ավելացրեք հաճախ գրվող տեքստեր՝ հասցե, ստորագրություն, պատրաստի պատասխան։ Սեղմելիս տեղադրվում է գրելու տեղում։"
+
+msgid "Panodakini ekle"
+msgstr "Ավելացնել սեղմատախտակից"
+
+msgid "Alt"
+msgstr "Ներքևում"
+
+msgid "Üst"
+msgstr "Վերևում"
+
+msgid "Sol"
+msgstr "Ձախից"
+
+msgid "Sağ"
+msgstr "Աջից"
+
+msgid "Barın yeri"
+msgstr "Վահանակի դիրքը"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Թաքցնել Windows-ի առաջադրանքների տողը"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Solis-ը փակելիս ինքնաբերաբար վերադառնում է"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Թաքցնել, երբ պատուհանը առավելագույնացված է"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Մկնիկը էկրանի եզր տանելիս վերադառնում է"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win ստեղնը բացում է Հավելվածները"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Անջատված վիճակում բացվում է Windows-ի Մեկնարկ մենյուն"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis-ը ցուցադրում է Alt+Tab-ը"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Որոնման և պատուհան փակելու կոճակներով"
+
+msgid "Her widget kendi renginde"
+msgstr "Յուրաքանչյուր վիջեթ՝ իր գույնով"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Անջատված վիճակում բոլորը շեշտադրման գույնով են"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Ցուցիչները միշտ աշխույժ պահել"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Անջատված վիճակում թարմանում են, երբ մկնիկը վահանակի վրա է"
+
+msgid "Masaüstü düğmesi"
+msgstr "Աշխատասեղանի կոճակ"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Վահանակի վերջում գտնվող բարակ շերտը"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Ձայն զարթուցիչի և ժամաչափի համար"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Ժամանակն ավարտվելիս կարճ ձայն"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Միանալ համակարգչի հետ"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Մուտք գործելիս վահանակը պատրաստ կլինի"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Վահանակը բոլոր էկրաններին"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Մի քանի էկրան միացված լինելիս՝ յուրաքանչյուրում"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis-ը բացում է Win+V-ն"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Պատճենվածները մնում են հիշողության մեջ, ամրացվածները պահպանվում են"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Այնտեղից կարող եք քաշել ուր ուզում եք"
+
+msgid "Otomatik"
+msgstr "Ինքնաբերաբար"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Այդպիսի պատուհան կամ հավելված չկա"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Բացված չէ, թողնելիս կբացվի"
+
+msgid "Duvar kağıdı"
+msgstr "Պաստառ"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Պաստառ, բաց"
+
+msgid "Windows'a uyan"
+msgstr "Հետևել Windows-ին"
+
+msgid "Cam"
+msgstr "Ապակի"
+
+msgid "Cam, açık"
+msgstr "Ապակի, բաց"
+
+msgid "Grafit"
+msgstr "Գրաֆիտ"
+
+msgid "Tam siyah"
+msgstr "Մաքուր սև"
+
+msgid "Gece mavisi"
+msgstr "Կեսգիշերային կապույտ"
+
+msgid "Orman"
+msgstr "Անտառ"
+
+msgid "Mürdüm"
+msgstr "Սալոր"
+
+msgid "Kahve"
+msgstr "Սուրճ"
+
+msgid "Vişne"
+msgstr "Բալ"
+
+msgid "Kâğıt"
+msgstr "Թուղթ"
+
+msgid "Bulut"
+msgstr "Ամպ"
+
+msgid "Nane"
+msgstr "Անանուխ"
+
+msgid "Lavanta"
+msgstr "Նարդոս"
+
+msgid "Şeftali"
+msgstr "Դեղձ"
+
+msgid "Gül"
+msgstr "Վարդ"
+
+msgid "Temanınki"
+msgstr "Թեմայի գույնը"
+
+msgid "Mavi"
+msgstr "Կապույտ"
+
+msgid "Turkuaz"
+msgstr "Փիրուզագույն"
+
+msgid "Yeşil"
+msgstr "Կանաչ"
+
+msgid "Sarı"
+msgstr "Դեղին"
+
+msgid "Turuncu"
+msgstr "Նարնջագույն"
+
+msgid "Kırmızı"
+msgstr "Կարմիր"
+
+msgid "Pembe"
+msgstr "Վարդագույն"
+
+msgid "Mor"
+msgstr "Մանուշակագույն"
+
+msgid "Renksiz"
+msgstr "Անգույն"
+
+msgid "Yumuşak"
+msgstr "Փափուկ"
+
+msgid "Yuvarlak"
+msgstr "Կլոր"
+
+msgid "Köşeli"
+msgstr "Սուր"
+
+msgid "Adacıklar"
+msgstr "Կղզյակներ"
+
+msgid "Tek şerit"
+msgstr "Մեկ շերտ"
+
+msgid "Zeminsiz"
+msgstr "Առանց ֆոնի"
+
+msgid "Klasik"
+msgstr "Դասական"
+
+msgid "Zar at"
+msgstr "Գցել զառը"
+
+msgid "Yazı tura"
+msgstr "Գցել մետաղադրամ"
+
+msgid "Karar ver"
+msgstr "Որոշել"
+
+msgid "gün"
+msgstr "օր"
+
+msgid "yılbaşına"
+msgstr "մինչև Նոր տարի"
+
+msgid "{} gün"
+msgstr "{} օր"
+
+msgid "Mola zamanı"
+msgstr "Ընդմիջման ժամանակն է"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro-ն ավարտվեց"
+
+msgid "Çalışma zamanı"
+msgstr "Աշխատանքի ժամանակն է"
+
+msgid "Mola bitti"
+msgstr "Ընդմիջումն ավարտվեց"
+
+msgid "çalış"
+msgstr "աշխատել"
+
+msgid "mola"
+msgstr "ընդմիջում"
+
+msgid "DİSK"
+msgstr "ՍԿԱՎԱՌԱԿ"
+
+msgid "işlem"
+msgstr "գործընթաց"
+
+msgid "boş"
+msgstr "ազատ"
+
+msgid "{} disk"
+msgstr "{} սկավառակ"
+
+msgid "Dosya yok"
+msgstr "Ֆայլեր չկան"
+
+msgid "Habere ulaşılamadı"
+msgstr "Լուրերն անհասանելի են"
+
+msgid "Yazı yok"
+msgstr "Տեքստ չկա"
+
+msgid "Gizli yazı"
+msgstr "Թաքնված տեքստ"
+
+msgid "Biraz ara ver"
+msgstr "Մի փոքր ընդմիջում արեք"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Արդեն {} րոպե անընդմեջ աշխատում եք"
+
+msgid "Kapat"
+msgstr "Փակել"
+
+msgid "Yok"
+msgstr "Չկա"
+
+msgid "Sessiz"
+msgstr "Անձայն"
+
+msgid "İş yok"
+msgstr "Գործեր չկան"
+
+msgid "bugün"
+msgstr "այսօր"
+
+msgid "yarın"
+msgstr "վաղը"
+
+msgid "gecikti"
+msgstr "ուշացած"
+
+msgid "Tarihli iş yok"
+msgstr "Ժամկետով գործեր չկան"
+
+msgid "{}, {} sonra"
+msgstr "{}, {} անց"
+
+msgid "yağış"
+msgstr "տեղումներ"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Չափում չկա"
+
+msgid "doğuş"
+msgstr "արևածագ"
+
+msgid "batış"
+msgstr "արևամուտ"
+
+msgid "Süre doldu"
+msgstr "Ժամանակն ավարտվեց"
+
+msgid "Not ekle"
+msgstr "Ավելացնել նշում"
+
+msgid "kapalı"
+msgstr "անջատված"
+
+msgid "{} çıkış"
+msgstr "{} ավարտ"
+
+msgid "Mesai bitti"
+msgstr "Աշխատանքն ավարտվեց"
+
+msgid "{}/{} dk"
+msgstr "{}/{} ր"
+
+msgid "Alışkanlık ekle"
+msgstr "Ավելացնել սովորություն"
+
+msgid "Yazı"
+msgstr "Գիր"
+
+msgid "Tura"
+msgstr "Ղուշ"
+
+msgid "Evet"
+msgstr "Այո"
+
+msgid "Hayır"
+msgstr "Ոչ"
+
+msgid "Bir bardak ekle"
+msgstr "Ավելացնել մեկ բաժակ"
+
+msgid "Bakılıyor…"
+msgstr "Ստուգվում է…"
+
+msgid "İndiriliyor…"
+msgstr "Ներբեռնվում է…"
+
+msgid "{} hazır"
+msgstr "{} պատրաստ է"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Դուք օգտագործում եք վերջին տարբերակը"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Չհաջողվեց կարդալ հրապարակված տարբերակը"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Դեռ հրապարակված տարբերակ չկա"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub-ը վերադարձրեց {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Ներբեռնված ֆայլը վնասված է, չի տեղադրվել"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Չհաջողվեց տեղադրել նոր տարբերակը"
+
+msgid "İyi"
+msgstr "Լավ"
+
+msgid "Makul"
+msgstr "Բավարար"
+
+msgid "Kötü"
+msgstr "Վատ"
+
+msgid "Çok kötü"
+msgstr "Շատ վատ"
+
+msgid "Tehlikeli"
+msgstr "Վտանգավոր"
+
+msgid "Güneşli"
+msgstr "Արևոտ"
+
+msgid "Parçalı bulutlu"
+msgstr "Մասնակի ամպամած"
+
+msgid "Az bulutlu"
+msgstr "Հիմնականում պարզ"
+
+msgid "Bulutlu"
+msgstr "Ամպամած"
+
+msgid "Sisli"
+msgstr "Մառախլապատ"
+
+msgid "Çisenti"
+msgstr "Մանր անձրև"
+
+msgid "Yağmurlu"
+msgstr "Անձրևոտ"
+
+msgid "Karlı"
+msgstr "Ձյունոտ"
+
+msgid "Sağanak yağışlı"
+msgstr "Տեղատարափ"
+
+msgid "Fırtınalı"
+msgstr "Ամպրոպային"
+
+msgid "Temel"
+msgstr "Հիմնական"
+
+msgid "Saatler"
+msgstr "Ժամացույցներ"
+
+msgid "Hava durumu"
+msgstr "Եղանակ"
+
+msgid "Üretkenlik"
+msgstr "Արդյունավետություն"
+
+msgid "Sistem"
+msgstr "Համակարգ"
+
+msgid "Finans"
+msgstr "Ֆինանսներ"
+
+msgid "Haber"
+msgstr "Լուրեր"
+
+msgid "Uygulama ve dosya"
+msgstr "Հավելվածներ և ֆայլեր"
+
+msgid "Ses ve ekran"
+msgstr "Ձայն և էկրան"
+
+msgid "Araçlar"
+msgstr "Գործիքներ"
+
+msgid "Açık pencereler"
+msgstr "Բաց պատուհաններ"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Բաց պատուհանների պատկերակները։"
+
+msgid "Uygulamalar"
+msgstr "Հավելվածներ"
+
+msgid "Dinamik ada"
+msgstr "Դինամիկ կղզի"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Ժամ, երաժշտություն և ժամաչափ։ Սեղմեք՝ վահանակը բացելու համար։"
+
+msgid "Uygulama aramasını açar."
+msgstr "Բացում է հավելվածների որոնումը։"
+
+msgid "Arama kutusu"
+msgstr "Որոնման դաշտ"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Գտնում է հավելվածներ, ֆայլեր և կարգավորումներ։"
+
+msgid "Hızlı panel"
+msgstr "Արագ վահանակ"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Ցանց, Bluetooth, ձայն և պայծառություն։ Թերթեք՝ ձայնը փոխելու համար։"
+
+msgid "Tepsi"
+msgstr "Ծանուցումների դաշտ"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Ֆոնային ռեժիմում աշխատող հավելվածներ։"
+
+msgid "Düzenle"
+msgstr "Խմբագրել"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Բացում է վահանակի խմբագրիչը։"
+
+msgid "Ayraç"
+msgstr "Բաժանիչ"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Բարակ գիծ երկու վիջեթի միջև։"
+
+msgid "Ayraç 2"
+msgstr "Բաժանիչ 2"
+
+msgid "Ayraç 3"
+msgstr "Բաժանիչ 3"
+
+msgid "Boşluk"
+msgstr "Տարածք"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Դատարկ տեղ երկու վիջեթի միջև։"
+
+msgid "Boşluk 2"
+msgstr "Տարածք 2"
+
+msgid "Saat ve tarih"
+msgstr "Ժամ և ամսաթիվ"
+
+msgid "Saat ve tarih."
+msgstr "Ժամը և ամսաթիվը։"
+
+msgid "Saniyeli saat"
+msgstr "Վայրկյաններով ժամացույց"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Ժամը վայրկյանների հետ միասին։"
+
+msgid "Akrepli saat"
+msgstr "Սլաքներով ժամացույց"
+
+msgid "Küçük akrepli saat."
+msgstr "Փոքր սլաքներով ժամացույց։"
+
+msgid "Yaprak saat"
+msgstr "Թերթվող ժամացույց"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Հին կայարանների թերթվող ժամացույցը։"
+
+msgid "Yazıyla saat"
+msgstr "Բառերով ժամացույց"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Ժամը գրում է բառերով։"
+
+msgid "İkili saat"
+msgstr "Երկուական ժամացույց"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Ժամն ու րոպեն՝ թվերի փոխարեն լույսերով։"
+
+msgid "Dünya saati"
+msgstr "Համաշխարհային ժամացույց"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Ժամանակը մեկ այլ քաղաքում։ Պտտեք անիվը՝ փոխելու համար, սեղմեք՝ բոլորը տեսնելու։"
+
+msgid "Dünya ortak saati."
+msgstr "Համաշխարհային համակարգված ժամանակ։"
+
+msgid "Takvim yaprağı"
+msgstr "Օրացույցի թերթիկ"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Այսօրվա օրն ու ամսաթիվը։"
+
+msgid "Hafta numarası"
+msgstr "Շաբաթվա համար"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Տարվա որերորդ շաբաթն է։"
+
+msgid "Günün ilerleyişi"
+msgstr "Օրվա ընթացք"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Օրվա որ տոկոսն է անցել։"
+
+msgid "Yılın ilerleyişi"
+msgstr "Տարվա ընթացք"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Տարվա որ տոկոսն է անցել։"
+
+msgid "Yılbaşına kalan"
+msgstr "Մինչև Ամանոր"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Քանի օր է մնացել Ամանորին։"
+
+msgid "Ay evresi"
+msgstr "Լուսնի փուլ"
+
+msgid "Ayın bu geceki hali."
+msgstr "Լուսինն այս գիշեր։"
+
+msgid "Kronometre"
+msgstr "Վայրկյանաչափ"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Սեղմեք՝ բացելու, միջին կոճակով՝ սկսելու կամ կանգնեցնելու համար։"
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Սեղմեք՝ ժամը նշելու, միջին կոճակով՝ միացնելու կամ անջատելու համար։"
+
+msgid "Mesai bitimi"
+msgstr "Աշխատանքի ավարտ"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Աշխատանքի ավարտին մնացած ժամանակը։ Սեղմեք՝ ժամը նշելու։"
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Ներկա ջերմաստիճանն ու ժամային կանխատեսումը։"
+
+msgid "Yarının havası"
+msgstr "Վաղվա եղանակը"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Վաղվա առավելագույն և նվազագույն ջերմաստիճանը։"
+
+msgid "Saatlik hava"
+msgstr "Ժամային եղանակ"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Հաջորդ չորս ժամվա եղանակը։"
+
+msgid "Yağış ihtimali"
+msgstr "Անձրևի հավանականություն"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Անձրևի առավելագույն հավանականությունն առաջիկա ժամերին։"
+
+msgid "Rüzgar"
+msgstr "Քամի"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Քամու արագությունն ու ուղղությունը։"
+
+msgid "Nem"
+msgstr "Խոնավություն"
+
+msgid "Havadaki nem oranı."
+msgstr "Օդի խոնավությունը։"
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Այսօրվա առավելագույն UV ցուցիչը։"
+
+msgid "Gün doğumu ve batımı"
+msgstr "Արևածագ և մայրամուտ"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Հաջորդ արևածագը կամ մայրամուտը։"
+
+msgid "Hava kalitesi"
+msgstr "Օդի որակ"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Օդի որակի եվրոպական ցուցիչ։ Որքան փոքր, այնքան լավ։"
+
+msgid "Ajanda"
+msgstr "Օրակարգ"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Օրացույց և գործեր մեկ տեղում. հաջորդ գործը և օրվա գրաֆիկը։"
+
+msgid "Sıradaki iş"
+msgstr "Հաջորդ գործը"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Գործերի ցանկի առաջին կետը։"
+
+msgid "İşlerin ilerleyişi"
+msgstr "Գործերի առաջընթաց"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Քանի գործ է ավարտվել։"
+
+msgid "Bugünün işleri"
+msgstr "Այսօրվա գործերը"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Այսօրվա համար գրված գործերի քանակը։"
+
+msgid "Yaklaşan gün"
+msgstr "Մոտեցող ամսաթիվ"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Ամսաթիվ ունեցող ամենամոտ գործը և մնացած օրերը։"
+
+msgid "Zamanlayıcı"
+msgstr "Ժամաչափ"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Սեղմեք՝ ժամանակը նշելու, միջին կոճակով՝ սկսելու կամ դադարեցնելու համար։"
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Աշխատանքի և հանգստի ժամաչափ։ Սեղմեք՝ կարգավորելու, միջին կոճակով՝ սկսելու համար։"
+
+msgid "Alışkanlıklar"
+msgstr "Սովորություններ"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Այսօր կատարած սովորությունները։"
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Առանց ընդմիջման աշխատանքի տևողությունը։ Ավարտին տեղեկացնում է։ Սեղմեք՝ կարգավորելու։"
+
+msgid "Ekran süresi"
+msgstr "Էկրանի ժամանակ"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Այսօր համակարգչի առջև անցկացրած ժամանակը։"
+
+msgid "Son kopyalanan"
+msgstr "Վերջին պատճենվածը"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Փոխանակման բուֆերի տեքստը։ Պահվում է միայն հիշողության մեջ, սեղմեք՝ պատմությունը բացելու։"
+
+msgid "Not"
+msgstr "Նշում"
+
+msgid "Su"
+msgstr "Ջուր"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Խմած բաժակները։ Միջին կոճակով ավելացրեք, սեղմեք՝ նպատակը նշելու։"
+
+msgid "Sayaç"
+msgstr "Հաշվիչ"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Հաշվեք անիվով կամ միջին կոճակով, սեղմեք՝ կարգավորելու։"
+
+msgid "Selamlama"
+msgstr "Ողջույն"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Օրվա ժամին համապատասխան կարճ ողջույն։"
+
+msgid "Bellek kullanımı."
+msgstr "Հիշողության օգտագործում։"
+
+msgid "İşlemci kullanımı."
+msgstr "Պրոցեսորի օգտագործում։"
+
+msgid "Ekran kartı kullanımı."
+msgstr "Տեսաքարտի օգտագործում։"
+
+msgid "İşlemci grafiği"
+msgstr "Պրոցեսորի գրաֆիկ"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Պրոցեսորի վերջին ծանրաբեռնվածությունը։"
+
+msgid "Sistem çubukları"
+msgstr "Համակարգի սանդղակներ"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Պրոցեսոր, հիշողություն, տեսաքարտ և սկավառակ մեկ տեղում։"
+
+msgid "En çok bellek"
+msgstr "Ամենաշատ հիշողություն"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Ամենաշատ հիշողություն օգտագործող հավելվածը։"
+
+msgid "İşlem sayısı"
+msgstr "Գործընթացների քանակ"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Գործարկված գործընթացների քանակը։"
+
+msgid "Windows diskinde boş yer."
+msgstr "Ազատ տեղ Windows-ի սկավառակում։"
+
+msgid "Diskler"
+msgstr "Սկավառակներ"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Բոլոր սկավառակների ընդհանուր ազատ տեղը։"
+
+msgid "Ağ hızı"
+msgstr "Ցանցի արագություն"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Ներկա ներբեռնման և վերբեռնման արագությունը։"
+
+msgid "Bağlantı"
+msgstr "Կապ"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Միացված ցանցի անունը։"
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Ինտերնետի հետադարձ ժամանակը։"
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Այս համակարգչի ցանցային հասցեն։ Սեղմեք՝ մանրամասների համար։"
+
+msgid "Kulaklık şarjı"
+msgstr "Ականջակալի լիցք"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Անլար կամ Bluetooth ականջակալի մարտկոցի լիցքը։"
+
+msgid "Pil yüzdesi."
+msgstr "Մարտկոցի տոկոս։"
+
+msgid "Açık kalma süresi"
+msgstr "Աշխատանքի ժամանակ"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Որքան ժամանակ է միացված համակարգիչը։"
+
+msgid "Piyasalar"
+msgstr "Շուկաներ"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Արժույթ, ոսկի, կրիպտո և բորսա մեկ տեղում։"
+
+msgid "Dolar kaç lira."
+msgstr "Դոլարի փոխարժեքը լիրայով։"
+
+msgid "Euro kaç lira."
+msgstr "Եվրոյի փոխարժեքը լիրայով։"
+
+msgid "Sterlin kaç lira."
+msgstr "Ֆունտի փոխարժեքը լիրայով։"
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Գրամ ոսկի՝ հաշվարկված ունցիայի գնից։"
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin-ը դոլարով։"
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum-ը դոլարով։"
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Բորսա Ստամբուլի ինդեքսը։"
+
+msgid "Hisse"
+msgstr "Բաժնետոմս"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Մեկ բաժնետոմս։ Պտտեք անիվը՝ փոխելու համար։"
+
+msgid "Döviz çevirici"
+msgstr "Արժույթի փոխարկիչ"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Մուտքագրեք գումարը և տեսեք այլ արժույթներով։"
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Վերջին լուրերը։ Պտտեք՝ թերթելու, սեղմեք՝ ցանկը բացելու։"
+
+msgid "Dünya haberleri"
+msgstr "Համաշխարհային լուրեր"
+
+msgid "Dünyadan son haberler."
+msgstr "Վերջին լուրերն աշխարհից։"
+
+msgid "Ekonomi haberleri"
+msgstr "Տնտեսական լուրեր"
+
+msgid "Ekonomiden son haberler."
+msgstr "Տնտեսության վերջին լուրերը։"
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Գիտության և տեխնոլոգիաների վերջին լուրերը։"
+
+msgid "Spor haberleri"
+msgstr "Մարզական լուրեր"
+
+msgid "Spordan son haberler."
+msgstr "Սպորտի վերջին լուրերը։"
+
+msgid "Sağlık haberleri"
+msgstr "Առողջապահական լուրեր"
+
+msgid "Sağlıktan son haberler."
+msgstr "Առողջապահության վերջին լուրերը։"
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Մշակույթի և արվեստի վերջին լուրերը։"
+
+msgid "Sık açtıkların"
+msgstr "Ընտրյալներ"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Ամենահաճախ բացվող հավելվածները։"
+
+msgid "Son dosya"
+msgstr "Վերջին ֆայլ"
+
+msgid "En son açtığın dosya."
+msgstr "Վերջին բացած ֆայլը։"
+
+msgid "Son indirilen"
+msgstr "Վերջին ներբեռնում"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Վերջին ներբեռնված ֆայլը։ Սեղմեք՝ ցանկը բացելու։"
+
+msgid "Pencere sayısı"
+msgstr "Պատուհանների քանակ"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Բաց պատուհանների քանակը։ Սեղմեք՝ պատուհանների միջև անցնելու համար։"
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Բացում է Ֆայլերի զննիչը։"
+
+msgid "İndirilenler"
+msgstr "Ներբեռնումներ"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Բացում է Ներբեռնումներ պանակը։"
+
+msgid "Belgeler"
+msgstr "Փաստաթղթեր"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Բացում է Փաստաթղթեր պանակը։"
+
+msgid "Resimler"
+msgstr "Նկարներ"
+
+msgid "Resimler klasörünü açar."
+msgstr "Բացում է Նկարներ պանակը։"
+
+msgid "Ekran görüntüleri"
+msgstr "Սքրինշոթներ"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Բացում է Սքրինշոթներ պանակը։"
+
+msgid "Çöp kutusu"
+msgstr "Զամբյուղ"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Մեջի ֆայլերի քանակը։ Սեղմելով բացվում է, չի դատարկվում։"
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Իջեցնում է բոլոր պատուհանները, կրկին սեղմեք՝ վերադարձնելու։"
+
+msgid "Görev görünümü"
+msgstr "Առաջադրանքների տեսք"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Բացում է Windows-ի առաջադրանքների տեսքը։"
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Բացում է Առաջադրանքների կառավարիչը։"
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Անիվով՝ ձայնի ուժգնություն, սեղմելով՝ անձայն։"
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Սեղմեք՝ խոսափողն անջատելու կամ միացնելու համար։"
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Անիվով՝ էկրանի պայծառություն։"
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Փոխում է Windows-ը մուգ և բաց տեսքի միջև։"
+
+msgid "Çalan parça"
+msgstr "Նվագարկվող երգ"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Ընթացիկ երգի շապիկն ու անունը։ Սեղմեք՝ դադարեցնելու։"
+
+msgid "Müzik düğmeleri"
+msgstr "Երաժշտության կոճակներ"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Նախորդ, դադար, հաջորդ։"
+
+msgid "Windows ayarlarını açar."
+msgstr "Բացում է Windows-ի կարգավորումները։"
+
+msgid "Bilgisayarı kilitler."
+msgstr "Արգելափակում է համակարգիչը։"
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Նկարում է ընտրված հատվածը։"
+
+msgid "Hesap makinesi"
+msgstr "Հաշվիչ"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Արագ հաշվիչ, որը բացվում է վահանակի վրա։"
+
+msgid "Pano geçmişi"
+msgstr "Փոխանակման բուֆերի պատմություն"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Բացում է պատճենվածների ցանկը։"
+
+msgid "Şifre üret"
+msgstr "Ստեղծել գաղտնաբառ"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "16 նիշանոց պատահական գաղտնաբառը տեղադրում է բուֆերում։"
+
+msgid "Zar"
+msgstr "Զառ"
+
+msgid "Tıklayınca zar atar."
+msgstr "Սեղմեք՝ զառը գցելու համար։"
+
+msgid "Tıklayınca para atar."
+msgstr "Սեղմեք՝ մետաղադրամ գցելու համար։"
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Չեք կողմնորոշվու՞մ, սեղմեք. այո՞, թե՞ ոչ։"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Աշխատանք, խաղեր, դասեր. յուրաքանչյուրին առանձին վահանակ։ Անիվով փոխեք, սեղմեք՝ ցանկը բացելու։"
+
+msgid "Dosya rafı"
+msgstr "Ֆայլերի դարակ"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Գցեք ֆայլերը վահանակի վրա, կսպասեն այստեղ։ Հետո քաշեք ուր ցանկանաք։"
+
+msgid "Hazır metinler"
+msgstr "Պատրաստի տեքստեր"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Հաճախ գրվող տեքստեր։ Սեղմելով տեղադրվում է տեքստի դաշտում։"
+
+msgid "Renk seçici"
+msgstr "Գույնի ընտրիչ"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Պատճենում է էկրանի ցանկացած գույնի կոդը։"
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Պատճենել տեքստն էկրանից"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Կարդում է ընտրված հատվածի տեքստն ու պատճենում։ Նկարը չի լքում համակարգիչը։"
+
+msgid "Dünya saatleri"
+msgstr "Աշխարհի ժամացույցներ"
+
+msgid "Takvim"
+msgstr "Օրացույց"
+
+msgid "Güneş"
+msgstr "Արև"
+
+msgid "Beş günlük hava"
+msgstr "Հինգ օրվա եղանակ"
+
+msgid "Yapılacaklar"
+msgstr "Գործեր"
+
+msgid "Bellek kullananlar"
+msgstr "Հիշողություն օգտագործողներ"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Ականջակալներ և սարքեր"
+
+msgid "Grafik"
+msgstr "Գրաֆիկ"
+
+msgid "Haberler"
+msgstr "Լուրեր"
+
+msgid "Müzik"
+msgstr "Երաժշտություն"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Հնարավոր չեղավ կարդալ ցանցերը։ Գուցե Windows-ում պետք է թույլատրել տեղորոշման հասանելիությունը։"
+
+msgid "Ağlar aranamadı."
+msgstr "Հնարավոր չեղավ որոնել ցանցեր։"
+
+msgid "Parola yanlış."
+msgstr "Սխալ գաղտնաբառ։"
+
+msgid "Bağlanılamadı."
+msgstr "Հնարավոր չեղավ միանալ։"
+
+msgid "Ağlar aranıyor…"
+msgstr "Ցանցերի որոնում…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Միացում {} ցանցին…"
+
+msgid "{} Gb/sn"
+msgstr "{} Գբ/վ"
+
+msgid "{} Mb/sn"
+msgstr "{} Մբ/վ"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Քաշեք վիջեթներն այստեղ։"
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Դատարկ տախտակ։ Խմբագրելու համար աջ սեղմեք։"
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Գրեք քաղաքը, սեղմեք Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Եղանակի տվյալները open-meteo.com-ից են։ Ուղարկվում է միայն ձեր գրած քաղաքը։"
+
+msgid "Yeniden dene"
+msgstr "Կրկին փորձել"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Նոր գործ, սեղմեք Enter"
+
+msgid "{} için görev"
+msgstr "Գործ {} համար"
+
+msgid "Liste boş."
+msgstr "Ցանկը դատարկ է։"
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Գրեք ինչ կա մտքին, ավտոմատ կպահվի։"
+
+msgid "Bir bardak daha"
+msgstr "Եվս մեկ բաժակ"
+
+msgid "Tutar"
+msgstr "Գումար"
+
+msgid "Çalan bir şey yok"
+msgstr "Ոչինչ չի նվագարկվում"
+
+msgid "Burası boş"
+msgstr "Այստեղ դատարկ է"
+
+msgid "Sonuç yok"
+msgstr "Արդյունք չկա"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Պատճենած տեքստերը, նկարներն ու ֆայլերն այստեղ են սպասում։ Պահվում են միայն հիշողության մեջ, ամրացվածները մնում են նաև վերագործարկումից հետո։"
+
+msgid "Kopyaladıklarında ara"
+msgstr "Որոնել պատճենածներում"
+
+msgid "Tut ve sürükle"
+msgstr "Պահել և քաշել"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Սեղմեք՝ գույնը պատճենելու համար։ Esc՝ չեղարկելու։"
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Քաշեք տեքստի վրայով՝ ընտրելու համար։ Esc՝ չեղարկելու։"
+
+msgid "Klasör adı"
+msgstr "Պանակի անուն"
+
+msgid "Paneli düzenle"
+msgstr "Խմբագրել վահանակը"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Քաշեք քարտերը, ներքևից ընտրեք նորերը։"
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Վահանակը դատարկ է։ Մատիտով ավելացրեք քարտեր։"
+
+msgid "Göstermek istediklerini seç"
+msgstr "Ընտրեք՝ ինչ ցույց տալ"
+
+msgid "Pil %{}"
+msgstr "Մարտկոց {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Մարտկոց {}%, լիցքավորվում է"
+
+msgid "Ağ parolası"
+msgstr "Ցանցի գաղտնաբառ"
+
+msgid "Bağlan"
+msgstr "Միանալ"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Այս պահին ոչ մի հավելված ձայն չի հանում։"
+
+msgid "Uygulama sesleri"
+msgstr "Հավելվածների ձայնը"
+
+msgid "En çok kullandıkların"
+msgstr "Ամենաշատ օգտագործվածները"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Սեղմեք՝ «{}»-ի մեջ տեղադրելու համար"
+
+msgid "Klasörden çıkar"
+msgstr "Հեռացնել պանակից"
+
+msgid "Klasöre ekle"
+msgstr "Ավելացնել պանակում"
+
+msgid "Uygula"
+msgstr "Կիրառել"
+
+msgid "Klasörünü göster"
+msgstr "Ցույց տալ պանակում"
+
+msgid "Uygulama ara"
+msgstr "Որոնել հավելվածներ"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Որոնեք հավելվածներ, ֆայլեր, կարգավորումներ կամ հաշվեք"
+
+msgid "Widget'lar"
+msgstr "Վիջեթներ"
+
+msgid "Görünüm"
+msgstr "Տեսք"
+
+msgid "Widget ara"
+msgstr "Որոնել վիջեթներ"
+
+msgid "Bu adda bir widget yok"
+msgstr "Այս անունով վիջեթ չկա"
+
+msgid "Vurgu rengi"
+msgstr "Շեշտադրման գույն"
+
+msgid "Köşeler"
+msgstr "Անկյուններ"
+
+msgid "Bar düzeni"
+msgstr "Վահանակի ոճ"
+
+msgid "Doluluk"
+msgstr "Թափանցիկություն"
+
+msgid "Kalınlık"
+msgstr "Հաստություն"
+
+msgid "{} piksel"
+msgstr "{} փիքսել"
+
+msgid "Dil"
+msgstr "Լեզու"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Թարմացումները գալիս են Microsoft Store-ից։"
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Նոր տարբերակները ստուգվում են միայն սեղմելիս։ Ոչ մի տեղեկություն չի ուղարկվում։"
+
+msgid "Güncelle"
+msgstr "Թարմացնել"
+
+msgid "Denetle"
+msgstr "Ստուգել"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Քաշեք վահանակի վրա կամ սեղմեք։ Հեռացնելու համար քաշեք վահանակից դուրս։"
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Դասական ոճը պահում է իր առանձին վիջեթները։ Վերադառնալիս հները կմնան իրենց տեղում։"
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Ընտրությունը կիրառվում է անմիջապես։"
+
+msgid "Ayar dosyasını aç"
+msgstr "Բացել կարգավորումների ֆայլը"
+
+msgid "Ara"
+msgstr "Որոնել"
+
+msgid "Pil yok"
+msgstr "Մարտկոց չկա"
+
+msgid "Müzik yok"
+msgstr "Երաժշտություն չկա"
+
+msgid "Açık pencere yok"
+msgstr "Բաց պատուհաններ չկան"
+
+msgid "Önceki"
+msgstr "Նախորդ"
+
+msgid "Sonraki"
+msgstr "Հաջորդ"
+
+msgid "Oynat"
+msgstr "Նվագարկել"
+
+msgid "Sil"
+msgstr "Ջնջել"
+
+msgid "Hepsini sil"
+msgstr "Ջնջել բոլորը"
+
+msgid "Geri"
+msgstr "Հետ"
+
+msgid "Geri al"
+msgstr "Հետարկել"
+
+msgid "İleri al"
+msgstr "Կրկնել"
+
+msgid "Uyut"
+msgstr "Քուն"
+
+msgid "Yeniden başlat"
+msgstr "Վերագործարկել"
+
+msgid "Bilgisayarı kapat"
+msgstr "Անջատել"
+
+msgid "Resim"
+msgstr "Նկար"
+
+msgid "UV endeksi"
+msgstr "UV ցուցիչ"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "շաբաթ"
+
+msgid "nem"
+msgstr "խոնավություն"
+
+msgid "bardak"
+msgstr "բաժակ"
+
+msgid "kurulu"
+msgstr "դրված"
+
+msgid "km/sa {}"
+msgstr "կմ/ժ {}"
+
+msgid "zamanlayıcı"
+msgstr "ժամաչափ"
+
+msgid "Alarm"
+msgstr "Զարթուցիչ"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Տեղադրված է, վերագործարկվում է"
+
+msgid "Ekran görüntüsü"
+msgstr "Սքրինշոթ"
+
+msgid "Dikkat istiyor"
+msgstr "Ուշադրություն է պահանջում"
+
+msgid "Etkin"
+msgstr "Ակտիվ"
+
+msgid "Simge durumunda"
+msgstr "Փոքրացված"
+
+msgid "Açık değil"
+msgstr "Բաց չէ"
+
+msgid "{} ile aç"
+msgstr "Բացել {}-ով"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Այս հավելվածը չկարողացավ բացել ֆայլը"
+
+msgid "Hizalama"
+msgstr "Հավասարեցում"
+
+msgid "Solda"
+msgstr "Ձախից"
+
+msgid "Ortada"
+msgstr "Կենտրոնում"
+
+msgid "Sağda"
+msgstr "Աջից"
+
+msgid "Üstte"
+msgstr "Վերևում"
+
+msgid "Altta"
+msgstr "Ներքևում"
+
+msgid "Sabitle"
+msgstr "Ամրացնել"
+
+msgid "Sabitlenemedi"
+msgstr "Չհաջողվեց ամրացնել"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Ամրացված պատճենների տեղը լցվել է"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Մաքրել բոլորը, բացի ամրացվածներից"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Գաղտնաբառի նմանվող տեքստերը սկավառակում չեն պահվում"
+
+msgid "Açılamadı"
+msgstr "Հնարավոր չեղավ բացել"
+
+msgid "Solis'e hoş geldin"
+msgstr "Բարի գալուստ Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Windows-ի ո՞ր գործառույթները ստանձնի Solis-ը։"
+
+msgid "Önce dene"
+msgstr "Նախ փորձել"
+
+msgid "Başla"
+msgstr "Սկսել"
+
+msgid "Dosya Gezgini"
+msgstr "Ֆայլերի զննիչ"
+
+msgid "Renk"
+msgstr "Գույն"
+
+msgid "Kendi rengi"
+msgstr "Իր գույնը"
+
+msgid "Bedava oyun"
+msgstr "Անվճար խաղ"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Epic Games-ի այս պահի անվճար խաղը և մնացած ժամանակը։"
+
+msgid "Steam indirimleri"
+msgstr "Steam-ի զեղչեր"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Steam-ի ընտրված զեղչերը։ Անիվով թերթեք, սեղմեք՝ ցանկը բացելու։"
+
+msgid "Uygulama süreleri"
+msgstr "Հավելվածների ժամանակ"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Որ հավելվածում որքան եք մնացել։ Չի լքում համակարգիչը։"
+
+msgid "Bedava oyunlar"
+msgstr "Անվճար խաղեր"
+
+msgid "Yılbaşı efekti"
+msgstr "Ամանորյա էֆեկտ"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Խանութն անհասանելի է"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Խանութին չհաջողվեց միանալ, շուտով կրկին կփորձի։"
+
+msgid "Şu an bedava oyun yok"
+msgstr "Այս պահին անվճար խաղ չկա"
+
+msgid "Şu an indirim yok"
+msgstr "Այս պահին զեղչեր չկան"
+
+msgid "Saymaya başladı"
+msgstr "Սկսել է հաշվել"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Սկսել է հաշվել։ Մեկ րոպե օգտագործելուց հետո հավելվածը կերևա այստեղ։"
+
+msgid "Bedava"
+msgstr "Անվճար"
+
+msgid "Sırada"
+msgstr "Հերթում"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% զեղչ, նախկինում {}"
+
+msgid "Son 7 gün"
+msgstr "Վերջին 7 օր"
+
+msgid "{} kaldı"
+msgstr "Մնաց {}"
+
+msgid "{} sonra"
+msgstr "{} հետո"
+
+msgid "Diğer uygulamalar"
+msgstr "Այլ հավելվածներ"
+
+msgid "Saniyeyi göster"
+msgstr "Ցույց տալ վայրկյանները"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Այս հավելվածը ձայն չի հանում"
+
+msgid "Yeni not"
+msgstr "Նոր նշում"
+
+msgid "{} harf"
+msgstr "{} նիշ"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Այս օրը դատարկ է։ Ներքևում գրեք. վաղը 15:00 ատամնաբույժ"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Նոր գործ. վաղը 15:00 ատամնաբույժ"
+
+msgid "Henüz not yok"
+msgstr "Դեռ նշումներ չկան"
+
+msgid "Bulunamadı"
+msgstr "Չի գտնվել"
+
+msgid "Not rengi {}"
+msgstr "Նշման գույնը՝ {}"
+
+msgid "Üstte tut"
+msgstr "Պահել վերևում"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Ձեր նոթատետրը։ Սեղմեք՝ գունավոր նշումները բացելու։"
+
+msgid "Notlar"
+msgstr "Նշումներ"
+
+msgid "Tuşlar"
+msgstr "Ստեղներ"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Սեղմեք մատիտը և ընտրեք անհրաժեշտ ստեղները։"
+
+msgid "Hızlı ayarlar"
+msgstr "Արագ կառավարում"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Դասեր, խաղեր, աշխատանք. դասավորեք հավելվածներն էկրանին յուրաքանչյուրի համար։ Մեկ սեղմումով կբացվեն ու կդասավորվեն։"
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Դասեր, խաղեր, աշխատանք. մեկ սեղմումով հավելվածները կբացվեն ու կդասավորվեն։"
+
+msgid "Yeni düzen"
+msgstr "Նոր դասավորություն"
+
+msgid "Diğerlerini küçült"
+msgstr "Փոքրացնել մյուսները"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Կամ պահեք ընթացիկ պատուհաններն անունով"
+
+msgid "Bölünüş {}"
+msgstr "Բաժանում {}"
+
+msgid "Uygulama seç"
+msgstr "Ընտրել հավելված"
+
+msgid "Düzenin adı"
+msgstr "Դասավորության անունը"
+
+msgid "Ders"
+msgstr "Դասեր"
+
+msgid "Oyun"
+msgstr "Խաղեր"
+
+msgid "İş"
+msgstr "Աշխատանք"
+
+msgid "Kaydet"
+msgstr "Պահպանել"
+
+msgid "Aranıyor"
+msgstr "Որոնում"
+
+msgid "GIF indirilemedi"
+msgstr "Չհաջողվեց ներբեռնել GIF-ը"
+
+msgid "Emoji grubu {}"
+msgstr "Էմոջի խումբ {}"
+
+msgid "Ten rengi"
+msgstr "Մաշկի գույն"
+
+msgid "Emoji"
+msgstr "Էմոջի"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Կաոմոջի"
+
+msgid "Semboller"
+msgstr "Նշաններ"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Որոնել էմոջի, աջ սեղմել՝ հավաքելու"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Windows-ի ծանուցումները կարդալու թույլտվությունն անջատված է"
+
+msgid "{} bildirim"
+msgstr "{} ծանուցում"
+
+msgid "Gönderildi"
+msgstr "Ուղարկված է"
+
+msgid "Gönderiliyor"
+msgstr "Ուղարկվում է"
+
+msgid "Sunucu bulunamadı"
+msgstr "Սերվերը չգտնվեց"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Հասցեն կամ հավելվածի գաղտնաբառը չընդունվեց"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Սերվերը խզեց կապը"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Ստացողի հասցեն սխալ է թվում"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Կրկին մուտքագրեք հավելվածի գաղտնաբառը"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Մուտքագրեք հասցեն և հավելվածի գաղտնաբառը"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook-ն ու Hotmail-ն անջատել են հավելվածի գաղտնաբառերը, այս հաշիվները չեն կարող միանալ"
+
+msgid "Bağlanıyor"
+msgstr "Միացում"
+
+msgid "Bu postada yazı yok"
+msgstr "Այս նամակում տեքստ չկա"
+
+msgid "Konu yok"
+msgstr "Առանց թեմայի"
+
+msgid "{} yeni posta"
+msgstr "{} նոր նամակ"
+
+msgid "Ekler: {}"
+msgstr "Կցվածքներ՝ {}"
+
+msgid "Gönder"
+msgstr "Ուղարկել"
+
+msgid "Postanı bağla"
+msgstr "Միացնել փոստը"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Համակարգիչն ուղիղ միանում է ձեր փոստի սերվերին։ Գաղտնաբառը պահվում է Windows-ի պահոցում, ոչ ոք չի տեսնում ձեր փոստը։"
+
+msgid "Posta adresin"
+msgstr "Ձեր էլ. հասցեն"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Հավելվածի գաղտնաբառ (ոչ սովորական գաղտնաբառը)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Որտեղի՞ց վերցնել։"
+
+msgid "Sunucular"
+msgstr "Սերվերներ"
+
+msgid "Yeni posta"
+msgstr "Նոր նամակ"
+
+msgid "Tarayıcıda aç"
+msgstr "Բացել դիտարկիչում"
+
+msgid "Hesaptan çık"
+msgstr "Դուրս գալ հաշվից"
+
+msgid "Gelen kutusu boş"
+msgstr "Մուտքային արկղը դատարկ է"
+
+msgid "Okumak için bir posta seç"
+msgstr "Ընտրեք նամակ՝ կարդալու համար"
+
+msgid "Kime: {}"
+msgstr "Ում՝ {}"
+
+msgid "Kime"
+msgstr "Ում"
+
+msgid "Konu"
+msgstr "Թեմա"
+
+msgid "Cevapla"
+msgstr "Պատասխանել"
+
+msgid "Yazını buraya yaz"
+msgstr "Գրեք ձեր հաղորդագրությունն այստեղ"
+
+msgid "Her şeye baktın"
+msgstr "Ամեն ինչ դիտել եք"
+
+msgid "Bildirim ayarları"
+msgstr "Ծանուցումների կարգավորումներ"
+
+msgid "Rahatsız etme"
+msgstr "Չանհանգստացնել"
+
+msgid "Hepsini temizle"
+msgstr "Մաքրել բոլորը"
+
+msgid "Bildirim yok"
+msgstr "Ծանուցումներ չկան"
+
+msgid "İzin sayfasını aç"
+msgstr "Բացել թույլտվությունների էջը"
+
+msgid "Bildirimi kaldır"
+msgstr "Փակել ծանուցումը"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Համակարգչի և փոստի ծանուցումները մեկ տեղում։"
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Ձեր մուտքային արկղը. կարդացեք, պատասխանեք, գրեք նոր նամակ։"
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Բացում է էմոջիների, GIF-երի և նշանների պատուհանը։"
+
+msgid "Posta"
+msgstr "Փոստ"
+
+msgid "Bilgisayar"
+msgstr "Համակարգիչ"
+
+msgid "Bu deftere ad ver"
+msgstr "Անվանեք այս նոթատետրը"
+
+msgid "Defter {}, {} not"
+msgstr "Նոթատետր {}, {} նշում"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Ավելացնել կետ, սեղմեք Enter"
+
+msgid "Liste"
+msgstr "Ցանկ"
+
+msgid "Hatırlat"
+msgstr "Հիշեցնել"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Ե՞րբ։ Օրինակ՝ վաղը 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIF-երն այս պահին անհասանելի են"
+
+msgid "Güneş arkadaş"
+msgstr "Արևոտ ընկեր"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solis-ի արևն ապրում է վահանակի վրա. թռչկոտում է, աչքով անում, պարում երաժշտության տակ, գիշերը քնում։ Սեղմեք՝ ուրախացնելու։"
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Solis-ի ցուցիչ ձայնի ստեղների համար"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Windows-ի ձայնի պատուհանը չի երևում, մակարդակը ցույց է տրվում կղզյակում"
+
+msgid "Sabitlenenler"
+msgstr "Ամրացվածներ"
+
+msgid "Tümü"
+msgstr "Բոլորը"
+
+msgid "Başlat'a sabitle"
+msgstr "Ամրացնել Մեկնարկում"
+
+msgid "Başlat'tan kaldır"
+msgstr "Ապամրացնել Մեկնարկից"
+
+msgid "5 dk sonra"
+msgstr "5 ր հետո"
+
+msgid "Petrol"
+msgstr "Պետրոլ"
+
+msgid "Zeytin"
+msgstr "Ձիթապտուղ"
+
+msgid "Kehribar"
+msgstr "Սաթ"
+
+msgid "Çelik"
+msgstr "Պողպատ"
+
+msgid "Kum"
+msgstr "Ավազ"
+
+msgid "Gökyüzü"
+msgstr "Երկինք"
+
+msgid "Limon"
+msgstr "Կիտրոն"
+
+msgid "Kutup ışığı"
+msgstr "Հյուսիսափայլ"
+
+msgid "Lagün"
+msgstr "Լագունա"
+
+msgid "Neon"
+msgstr "Նեոն"
+
+msgid "Böğürtlen"
+msgstr "Հատապտուղ"
+
+msgid "Pamuk şeker"
+msgstr "Բամբակե կոնֆետ"
+
+msgid "Limonata"
+msgstr "Լիմոնադ"
+
+msgid "Damla"
+msgstr "Կաթիլ"
+
+msgid "Buğu"
+msgstr "Մշուշ"
+
+msgid "Billur"
+msgstr "Բյուրեղ"
+
+msgid "Sis"
+msgstr "Մառախուղ"
+
+msgid "Göl"
+msgstr "Լիճ"
+
+msgid "Hava"
+msgstr "Օդ"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Վահանակի վրա գունավոր լույսեր է կախում"
+
+msgid "Yan uygulamalar"
+msgstr "Կողային հավելվածներ"
+
+msgid "Yan uygulamalar 2"
+msgstr "Կողային հավելվածներ 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Կողային հավելվածներ 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Այստեղ քաշած հավելվածները։"
+
+msgid "Kaldır"
+msgstr "Հեռացնել"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Հեռացնե՞լ {}-ը։"
+
+msgid "Evet, kaldır"
+msgstr "Այո, հեռացնել"
+
+msgid "Başa taşı"
+msgstr "Տեղափոխել առաջ"
+
+msgid "Uygulama ayarları"
+msgstr "Հավելվածի կարգավորումներ"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows-ը չհեռացրեց այս հավելվածը"
+
+msgid "Enerji tasarrufu"
+msgstr "Էներգախնայողություն"
+
+msgid "Yapay zekâ limitleri"
+msgstr "ԱԲ սահմանաչափեր"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Որքան է օգտագործվել Claude Code-ի, Codex-ի և Antigravity-ի սահմանաչափերից։ Անիվով ընտրեք ծրագիրը, սեղմեք՝ բոլորը տեսնելու։"
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex կամ Antigravity (agy) չգտնվեց այս համակարգչում։"
+
+msgid "Soruluyor…"
+msgstr "Հարցվում է…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Վերակայվում է {} հետո"
+
+msgid "{} saatlik limit"
+msgstr "{} ժամվա սահմանաչափ"
+
+msgid "{} günlük limit"
+msgstr "{} օրվա սահմանաչափ"
+
+msgid "Haftalık limit"
+msgstr "Շաբաթական սահմանաչափ"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Մուտք գործված չէ, սեղմեք՝ մուտք գործելու"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Այս պահին չի պատասխանում"
+
+msgid "Hafif mod"
+msgstr "Հանգիստ ռեժիմ"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Զարդարանքները չեն շարժվում, նաև էներգախնայողության ժամանակ"
+
+msgid "Uygulamayı kapat"
+msgstr "Փակել հավելվածը"
+
+msgid "Bar"
+msgstr "Վահանակ"
+
+msgid "Kısayollar"
+msgstr "Դյուրանցումներ"
+
+msgid "Genel"
+msgstr "Ընդհանուր"
+
+msgid "Tuş ata"
+msgstr "Նշել ստեղները"
+
+msgid "Tuşlara bas"
+msgstr "Սեղմեք ստեղները"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Սեղմեք աջ կողմի կոճակի վրա, ապա միասին սեղմեք ցանկալի ստեղները։"
+
+msgid "Düzenlemeyi bitir"
+msgstr "Ավարտել խմբագրումը"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Անջատել կամ միացնել խոսափողը"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Նվագարկել կամ դադարեցնել երաժշտությունը"
+
+msgid "Sonraki parça"
+msgstr "Հաջորդ երգը"
+
+msgid "Önceki parça"
+msgstr "Նախորդ երգը"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Պահեք Ctrl, Alt կամ Win ստեղնը հետը"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Այս ստեղներն անհրաժեշտ են բոլոր ծրագրերում"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Այս ստեղները գրում են {}, ընտրեք այլ ստեղն"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Այս ստեղներն օգտագործվում են Windows-ի կամ այլ ծրագրի կողմից"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Փորձարկման ընթացքում Windows-ի առաջադրանքների տողը և ստեղները մնում են անփոփոխ։ Այս ամենը կարող եք հետագայում փոխել Կարգավորումներում։"
+
+msgid "Oku"
+msgstr "Կարդալ"
+
+msgid "Barın yanında"
+msgstr "Տողի կողքին"
+
+msgid "Sol üst köşede"
+msgstr "Վերևի ձախ անկյունում"
+
+msgid "Üst ortada"
+msgstr "Վերևի կենտրոնում"
+
+msgid "Sağ üst köşede"
+msgstr "Վերևի աջ անկյունում"
+
+msgid "Sol alt köşede"
+msgstr "Ներքևի ձախ անկյունում"
+
+msgid "Alt ortada"
+msgstr "Ներքևի կենտրոնում"
+
+msgid "Sağ alt köşede"
+msgstr "Ներքևի աջ անկյունում"
+
+msgid "Bildirimlerin yeri"
+msgstr "Ծանուցումների տեղը"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Էկրանի նկարները ևս այստեղ են երևում։ Windows-ի սեփական պատուհանի տեղը որոշում է Windows-ը։"
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Ցույց տալ արված էկրանի նկարները"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Ցույց տալ ստացվող ծանուցումները"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Մի քանի վայրկյան կերևա ստորև ընտրված տեղում"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Ծանուցումների քանակը պատկերակների վրա"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Անհետանում է, երբ նայում եք հավելվածը"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Չեղարկելու համար՝ Esc, մաքրելու համար՝ Backspace"
+
+msgid "Kendi kısayolların"
+msgstr "Ձեր սեփական դյուրանցումները"
+
+msgid "°C, km/sa"
+msgstr "°C, կմ/ժ"
+
+msgid "°F, mil/sa"
+msgstr "°F, մղոն/ժ"
+
+msgid "{} mil/sa {}"
+msgstr "{} մղոն/ժ {}"
+
+msgid "mil/sa {}"
+msgstr "մղոն/ժ {}"
+
+msgid "Hava durumu birimi"
+msgstr "Եղանակի միավորներ"
+
+msgid "Bu ekranda gizle"
+msgstr "Թաքցնել այս էկրանին"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Թաքցված է այս էկրանին"
+
+msgid "Klavye dili"
+msgstr "Ստեղնաշարի լեզու"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Անցնել լեզվի և ստեղնաշարի կարգավորումներին"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Լեզուն, որով գրում եք։ Սեղմեք կամ ոլորեք՝ մյուս ստեղնաշարին անցնելու համար։"
+
+msgid "Windows'un rengi"
+msgstr "Windows-ի գույնը"
+
+msgid "GIF ara"
+msgstr "Որոնել GIF"
+
+msgid "İfade ara"
+msgstr "Որոնել կաոմոջի"
+
+msgid "Sembol ara"
+msgstr "Որոնել նշաններ"
+
+msgid "Kendi renk geçişin"
+msgstr "Ձեր սեփական գունանցումը"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Սեղմեք դատարկ տեղում՝ նոր կետ։ Քաշեք ներքև՝ կջնջվի։"
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Կազմեք վահանակի գույները կետերով"
+
+msgid "Renk noktası {}"
+msgstr "Գույնի կետ {}"
+
+msgid "Renk tonu"
+msgstr "Երանգ"
+
+msgid "Noktayı sil"
+msgstr "Ջնջել կետը"
+
+msgid "Ters çevir"
+msgstr "Շրջել"
+
+msgid "Rastgele"
+msgstr "Պատահական"
+
+msgid "Sadece logolar"
+msgstr "Միայն պատկերակներ"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Վահանակին միայն հավելվածներն են. վիջեթները պահվում են և վերադառնում այլ ոճով։"
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

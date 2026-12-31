@@ -15,23 +15,27 @@ use crate::shot::{self, Shot};
 
 /// Geçmişe alınan en uzun yazı, harf.
 const LONGEST: usize = 200_000;
+/// Yazının biçimli hallerinden geçmişe alınan en büyüğü, bayt.
+const WIDEST: usize = 1 << 20;
+const HTML: PCWSTR = w!("HTML Format");
+const RTF: PCWSTR = w!("Rich Text Format");
 const HIDDEN: [PCWSTR; 2] = [w!("ExcludeClipboardContentFromMonitorProcessing"), w!("Clipboard Viewer Ignore")];
 
 pub fn set(text: &str) -> Result<()> {
-    put(text, false)
+    put(text, &Dress::default(), false)
 }
 
 /// Şifre: Win+V geçmişine ve buluta gitmesin.
 pub fn set_secret(text: &str) -> Result<()> {
-    put(text, true)
+    put(text, &Dress::default(), true)
 }
 
 /// Parolaya benzeyen, Win+V geçmişine ve buluta gitmez.
-pub fn set_as_is(text: &str) -> Result<()> {
-    put(text, looks_secret(text))
+pub fn set_as_is(text: &str, dress: &Dress) -> Result<()> {
+    put(text, dress, looks_secret(text))
 }
 
-fn put(text: &str, secret: bool) -> Result<()> {
+fn put(text: &str, dress: &Dress, secret: bool) -> Result<()> {
     let wide: Vec<u16> = text.encode_utf16().chain([0]).collect();
     unsafe {
         OpenClipboard(None)?;
@@ -46,6 +50,11 @@ fn put(text: &str, secret: bool) -> Result<()> {
                 ] {
                     // İçindeki sıfır "hayır" demek.
                     give(RegisterClipboardFormatW(rule), &[0u16, 0])?;
+                }
+            }
+            for (format, bytes) in [(HTML, &dress.html), (RTF, &dress.rtf)].into_iter().filter(|(_, bytes)| !bytes.is_empty()) {
+                if let Err(e) = give(RegisterClipboardFormatW(format), &[&bytes[..], &[0]].concat()) {
+                    crate::log(&format!("yazının biçimi panoya konamadı: {e}"));
                 }
             }
             give(CF_UNICODETEXT.0 as u32, &wide)
@@ -110,10 +119,52 @@ unsafe fn read_text(most: usize) -> Option<String> {
     }
 }
 
+/// Yazının biçimi ve bağlantıları, kopyalayan programın verdiği gibi.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct Dress {
+    pub html: Arc<Vec<u8>>,
+    pub rtf: Arc<Vec<u8>>,
+}
+
+impl Dress {
+    pub fn is_empty(&self) -> bool {
+        self.weight() == 0
+    }
+
+    pub fn weight(&self) -> usize {
+        self.html.len() + self.rtf.len()
+    }
+
+    /// Pano açıkken.
+    unsafe fn read() -> Self {
+        let bytes = |format: PCWSTR| Arc::new(unsafe { read_bytes(RegisterClipboardFormatW(format)) }.unwrap_or_default());
+        Self { html: bytes(HTML), rtf: bytes(RTF) }
+    }
+}
+
+/// Pano açıkken. Çok büyük olan alınmaz, yarım biçim yazıyı bozar.
+unsafe fn read_bytes(format: u32) -> Option<Vec<u8>> {
+    unsafe {
+        let memory = HGLOBAL(GetClipboardData(format).ok()?.0);
+        let from = GlobalLock(memory).cast::<u8>();
+        if from.is_null() {
+            return None;
+        }
+        let size = GlobalSize(memory);
+        let bytes = (size <= WIDEST).then(|| {
+            let bytes = std::slice::from_raw_parts(from, size);
+            // Bellek yuvarlanarak ayrılır, sonunda sıfırlar kalır.
+            bytes[..bytes.iter().rposition(|b| *b != 0).map_or(0, |last| last + 1)].to_vec()
+        });
+        let _ = GlobalUnlock(memory);
+        bytes
+    }
+}
+
 /// Panodan alınmış bir şey.
 #[derive(Clone)]
 pub enum Copied {
-    Text(String),
+    Text(String, Dress),
     Picture(Arc<Shot>),
     Files(Vec<String>),
 }
@@ -142,7 +193,7 @@ pub fn read() -> Option<(Copied, String, u32)> {
             let files = crate::shelf::paths(HDROP(files.0));
             (!files.is_empty()).then_some(Copied::Files(files))
         } else if let Some(text) = read_text(LONGEST + 1).filter(|t| !t.trim().is_empty()) {
-            (text.chars().count() <= LONGEST).then_some(Copied::Text(text))
+            (text.chars().count() <= LONGEST).then(|| Copied::Text(text, Dress::read()))
         } else {
             bitmap = GetClipboardData(CF_BITMAP.0 as u32).ok().and_then(|b| shot::pixels_of(HBITMAP(b.0)));
             None
@@ -223,7 +274,28 @@ pub fn looks_secret(text: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::looks_secret;
+    use super::*;
+
+    /// Gerçek panoyu değiştirir; yalnızca kendi panosu olan ayrı bir pencere
+    /// istasyonunda çalıştırılır.
+    #[test]
+    #[ignore]
+    fn text_comes_back_with_its_format() {
+        assert!(std::env::var_os("SOLIS_CLIPBOARD").is_some());
+        let dress = Dress { html: Arc::new(b"Version:0.9\r\n<a href=\"https://a.b\">ba\xc4\x9f</a>".to_vec()), rtf: Arc::new(b"{\\rtf1 {\\b koyu}}".to_vec()) };
+        set_as_is("bağ koyu", &dress).unwrap();
+        let read = || match read() {
+            Some((Copied::Text(text, dress), ..)) => (text, dress),
+            _ => panic!("pano okunamadı"),
+        };
+        assert_eq!(read(), ("bağ koyu".into(), dress));
+        // Sade yapıştırmada eski biçim panoda kalmaz.
+        set_as_is("bağ koyu", &Dress::default()).unwrap();
+        assert_eq!(read(), ("bağ koyu".into(), Dress::default()));
+        let big = Dress { html: Arc::new(vec![b'x'; WIDEST + 1]), rtf: Arc::default() };
+        set_as_is("uzun", &big).unwrap();
+        assert_eq!(read(), ("uzun".into(), Dress::default()));
+    }
 
     #[test]
     fn passwords_are_told_apart_from_ordinary_text() {

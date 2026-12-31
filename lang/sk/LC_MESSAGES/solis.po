@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: sk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} vrátilo {}"
+
+msgid "Yeni ay"
+msgstr "Nov"
+
+msgid "Hilal"
+msgstr "Kosák"
+
+msgid "İlk dördün"
+msgstr "Prvá štvrť"
+
+msgid "Şişkin ay"
+msgstr "Dorastajúci mesiac"
+
+msgid "Dolunay"
+msgstr "Spln"
+
+msgid "Son dördün"
+msgstr "Posledná štvrť"
+
+msgid "Günaydın"
+msgstr "Dobré ráno"
+
+msgid "İyi günler"
+msgstr "Dobrý deň"
+
+msgid "İyi akşamlar"
+msgstr "Dobrý večer"
+
+msgid "İyi geceler"
+msgstr "Dobrú noc"
+
+msgid "Londra"
+msgstr "Londýn"
+
+msgid "Seul"
+msgstr "Soul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} h {} min"
+
+msgid "{} g {} sa"
+msgstr "{} d {} h"
+
+msgid "Klasör"
+msgstr "Priečinok"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Tieto slúchadlá používajú USB prijímač. Zapnite ich vlastným tlačidlom."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Stačí toto zariadenie zapnúť, pripojí sa samo."
+
+msgid "ayrılıyor…"
+msgstr "odpája sa…"
+
+msgid "bağlanıyor…"
+msgstr "pripája sa…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Prepnite zariadenie do režimu párovania. Vyhľadáva sa…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Páruje sa…"
+
+msgid "Bağlandı"
+msgstr "Pripojené"
+
+msgid "Bağlantı kesildi"
+msgstr "Odpojené"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Nepodarilo sa pripojiť. Uistite sa, že je zariadenie zapnuté a nablízku."
+
+msgid "Eşleştirildi."
+msgstr "Spárované."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Nepodarilo sa spárovať. Ak zariadenie vyžaduje kód, použite nastavenia Windowsu z ikony ozubeného kolieska vpravo hore."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Snímka obrazovky {}.png"
+
+msgid "Gün doğumu"
+msgstr "Východ slnka"
+
+msgid "Gün batımı"
+msgstr "Západ slnka"
+
+msgid "Gün uzunluğu"
+msgstr "Dĺžka dňa"
+
+msgid "En yüksek UV"
+msgstr "Najvyššie UV"
+
+msgid "Bugün"
+msgstr "Dnes"
+
+msgid "{}, {} gün"
+msgstr "{}, {} d."
+
+msgid "Aydınlık"
+msgstr "Osvetlenie"
+
+msgid "{} gün kaldı"
+msgstr "Zostáva {} d."
+
+msgid "Hissedilen {}"
+msgstr "Pocitová {}"
+
+msgid "Nem %{}"
+msgstr "Vlhkosť {} %"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Jemný prach (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Prach (PM10)"
+
+msgid "Ozon"
+msgstr "Ozón"
+
+msgid "Süre"
+msgstr "Trvanie"
+
+msgid "Bitti"
+msgstr "Hotovo"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Pozastaviť"
+
+msgid "Sürdür"
+msgstr "Pokračovať"
+
+msgid "Bitir"
+msgstr "Dokončiť"
+
+msgid "Başlat"
+msgstr "Spustiť"
+
+msgid "Mola"
+msgstr "Prestávka"
+
+msgid "Çalışma"
+msgstr "Práca"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Pokračovať automaticky"
+
+msgid "Sıfırla"
+msgstr "Resetovať"
+
+msgid "Durdur"
+msgstr "Zastaviť"
+
+msgid "Kurulu"
+msgstr "Nastavený"
+
+msgid "Kapalı"
+msgstr "Vypnutý"
+
+msgid "{} sonra çalacak"
+msgstr "Zazvoní o {}"
+
+msgid "Saat"
+msgstr "Hodina"
+
+msgid "Dakika"
+msgstr "Minúta"
+
+msgid "Her gün çalsın"
+msgstr "Zvoniť každý deň"
+
+msgid "Alarmı kapat"
+msgstr "Vypnúť budík"
+
+msgid "Alarmı kur"
+msgstr "Nastaviť budík"
+
+msgid "sonra mesai bitiyor"
+msgstr "do konca práce"
+
+msgid "Bugünkü mesai"
+msgstr "Dnešná práca"
+
+msgid "Çıkış saati"
+msgstr "Čas odchodu"
+
+msgid "Bugün {}"
+msgstr "Dnes {}"
+
+msgid "Haber ver"
+msgstr "Upozorniť ma"
+
+msgid "Ara verdim"
+msgstr "Dal som si prestávku"
+
+msgid "Adım"
+msgstr "Krok"
+
+msgid "Artır"
+msgstr "Zvýšiť"
+
+msgid "Azalt"
+msgstr "Znížiť"
+
+msgid "Bugün başla"
+msgstr "Začať dnes"
+
+msgid "{} günlük seri"
+msgstr "Séria {} d."
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Nový zvyk, stlačte Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Čítajte, cvičte… Označte ho každý deň a predlžujte sériu."
+
+msgid "/ {} bardak"
+msgstr "/ {} pohárov"
+
+msgid "Günlük hedef"
+msgstr "Denný cieľ"
+
+msgid "{} açık"
+msgstr "Zapnutý {}"
+
+msgid "İşlemci"
+msgstr "Procesor"
+
+msgid "Bellek"
+msgstr "Pamäť"
+
+msgid "Ekran kartı"
+msgstr "Grafická karta"
+
+msgid "Disk"
+msgstr "Disk"
+
+msgid "{} işlem"
+msgstr "{} procesov"
+
+msgid "Yerel disk"
+msgstr "Miestny disk"
+
+msgid "{} toplam"
+msgstr "{} celkom"
+
+msgid "{} boş"
+msgstr "{} voľné"
+
+msgid "Bağlantı yok"
+msgstr "Bez pripojenia"
+
+msgid "Bağlı"
+msgstr "Pripojené"
+
+msgid "Bağlı değil"
+msgstr "Nepripojené"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Pripojené, nehlási stav batérie"
+
+msgid "%{} şarj"
+msgstr "{} % batérie"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Tento počítač nemá Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Žiadne spárované zariadenia. Môžete pridať zariadenie pomocou šípky na dlaždici Bluetooth v rýchlom paneli."
+
+msgid "Gecikmeli"
+msgstr "Oneskorené"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Cena môže byť oneskorená"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nepodarilo sa získať cenu. Skúsi sa to znova o chvíľu."
+
+msgid "Yükleniyor…"
+msgstr "Načítava sa…"
+
+msgid "Okunuyor…"
+msgstr "Číta sa…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Zlato"
+
+msgid "ALTIN"
+msgstr "ZLATO"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Kliknutím na riadok skopírujete výsledok."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nepodarilo sa načítať správy. Skúsi sa to znova o chvíľu."
+
+msgid "Son indirilenler"
+msgstr "Nedávne stiahnuté"
+
+msgid "Son dosyalar"
+msgstr "Nedávne súbory"
+
+msgid "Henüz dosya yok"
+msgstr "Zatiaľ žiadne súbory"
+
+msgid "Aç"
+msgstr "Otvoriť"
+
+msgid "Hepsi bitti"
+msgstr "Všetko hotové"
+
+msgid "{} iş kaldı"
+msgstr "Zostáva úloh: {}"
+
+msgid "Yerel IP"
+msgstr "Miestna IP"
+
+msgid "Ağ geçidi"
+msgstr "Brána"
+
+msgid "Bağlantı hızı"
+msgstr "Rýchlosť linky"
+
+msgid "Gecikme"
+msgstr "Oneskorenie"
+
+msgid "Cevap yok"
+msgstr "Bez odpovede"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Čaká sa na počasie…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Najprv zadajte svoje mesto na karte \"Päťdňová predpoveď\"."
+
+msgid "düşük"
+msgstr "nízke"
+
+msgid "orta"
+msgstr "stredné"
+
+msgid "yüksek"
+msgstr "vysoké"
+
+msgid "çok yüksek"
+msgstr "veľmi vysoké"
+
+msgid "aşırı"
+msgstr "extrémne"
+
+msgid "Aynı saat"
+msgstr "Rovnaký čas"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} h{} {}"
+
+msgid "ileri"
+msgstr "dopredu"
+
+msgid "geri"
+msgstr "dozadu"
+
+msgid "%{}"
+msgstr "{} %"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Nastavenia"
+
+msgid "settings windows"
+msgstr "nastavenia windows settings"
+
+msgid "Ekran"
+msgstr "Obrazovka"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "rozlíšenie mierka monitor obnovovacia frekvencia display"
+
+msgid "Gece ışığı"
+msgstr "Nočné svetlo"
+
+msgid "mavi ışık night light"
+msgstr "modré svetlo night light"
+
+msgid "Ses"
+msgstr "Zvuk"
+
+msgid "hoparlör mikrofon sound"
+msgstr "reproduktor mikrofón sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Zmiešavač hlasitosti"
+
+msgid "uygulama sesi mixer"
+msgstr "hlasitosť aplikácií mixer"
+
+msgid "Bildirimler"
+msgstr "Oznámenia"
+
+msgid "rahatsız etme notifications"
+msgstr "nerušiť notifications"
+
+msgid "Güç ve pil"
+msgstr "Napájanie a batéria"
+
+msgid "uyku ekran kapanma power"
+msgstr "spánok vypnutie obrazovky power"
+
+msgid "Depolama"
+msgstr "Úložisko"
+
+msgid "disk alanı temizlik storage"
+msgstr "miesto na disku čistenie storage"
+
+msgid "Çoklu görev"
+msgstr "Viacúlohová práca"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "prichytávanie okien virtuálna plocha multitasking"
+
+msgid "Pano"
+msgstr "Schránka"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "kopírovať história clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Informácie o systéme"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "názov počítača verzia procesor systém about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth a zariadenia"
+
+msgid "kulaklık eşleştir"
+msgstr "slúchadlá párovanie pair"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Tlačiarne a skenery"
+
+msgid "Fare"
+msgstr "Myš"
+
+msgid "imleç hızı mouse"
+msgstr "rýchlosť kurzora mouse pointer"
+
+msgid "Dokunmatik yüzey"
+msgstr "Touchpad"
+
+msgid "Klavye ve yazma"
+msgstr "Písanie"
+
+msgid "typing keyboard"
+msgstr "klávesnica typing keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Sieť a internet"
+
+msgid "network bağlantı"
+msgstr "sieť pripojenie network"
+
+msgid "kablosuz wifi internet"
+msgstr "bezdrôtová wifi internet wireless"
+
+msgid "kablolu ip dns"
+msgstr "káblová ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "Mobilný hotspot"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot zdieľanie internetu"
+
+msgid "Kişiselleştirme"
+msgstr "Prispôsobenie"
+
+msgid "tema personalization"
+msgstr "motív téma personalization theme"
+
+msgid "Arka plan"
+msgstr "Pozadie"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "tapeta wallpaper"
+
+msgid "Renkler"
+msgstr "Farby"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "tmavý svetlý režim zvýraznenie colors"
+
+msgid "Kilit ekranı"
+msgstr "Obrazovka uzamknutia"
+
+msgid "Yazı tipleri"
+msgstr "Písma"
+
+msgid "Yüklü uygulamalar"
+msgstr "Nainštalované aplikácie"
+
+msgid "kaldır sil program ekle apps"
+msgstr "odinštalovať odstrániť pridať programy apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Predvolené aplikácie"
+
+msgid "tarayıcı default apps"
+msgstr "prehliadač default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Aplikácie pri spustení"
+
+msgid "açılışta startup"
+msgstr "pri prihlásení startup"
+
+msgid "Hesap bilgileri"
+msgstr "Vaše informácie"
+
+msgid "account kullanıcı"
+msgstr "účet používateľ account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Možnosti prihlásenia"
+
+msgid "parola pin parmak izi"
+msgstr "heslo pin odtlačok prsta"
+
+msgid "Tarih ve saat"
+msgstr "Dátum a čas"
+
+msgid "saat dilimi time"
+msgstr "časové pásmo hodiny time zone"
+
+msgid "Dil ve bölge"
+msgstr "Jazyk a oblasť"
+
+msgid "language klavye düzeni"
+msgstr "jazyk rozloženie klávesnice language"
+
+msgid "Oyun modu"
+msgstr "Herný režim"
+
+msgid "Erişilebilirlik"
+msgstr "Zjednodušenie ovládania"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "lupa veľkosť textu accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Ochrana osobných údajov a zabezpečenie"
+
+msgid "izinler privacy"
+msgstr "povolenia privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Zabezpečenie Windowsu"
+
+msgid "virüs defender antivirüs security"
+msgstr "vírus defender antivírus security"
+
+msgid "güncelleme güncelle"
+msgstr "aktualizácie update"
+
+msgid "Kurtarma"
+msgstr "Obnovenie"
+
+msgid "sıfırla format recovery"
+msgstr "obnoviť reset formát recovery"
+
+msgid "Kopyala"
+msgstr "Kopírovať"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Skryté, môže ísť o heslo"
+
+msgid "{} satır"
+msgstr "{} riadkov"
+
+msgid "{} dosya"
+msgstr "{} súborov"
+
+msgid "Dosya"
+msgstr "Súbor"
+
+msgid "Yapıştırılamadı"
+msgstr "Nepodarilo sa vložiť"
+
+msgid "Dolar"
+msgstr "Dolár"
+
+msgid "Sterlin"
+msgstr "Libra"
+
+msgid "Gram altın"
+msgstr "Gram zlata"
+
+msgid "Gün"
+msgstr "Deň"
+
+msgid "Hafta"
+msgstr "Týždeň"
+
+msgid "Ay"
+msgstr "Mesiac"
+
+msgid "Yıl"
+msgstr "Rok"
+
+msgid "fiyat bulunamadı"
+msgstr "cena sa nenašla"
+
+msgid "Klasör dolu"
+msgstr "Priečinok je plný"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Zmestí sa doň najviac {} aplikácií"
+
+msgid "Ekle"
+msgstr "Pridať"
+
+msgid "Klasörden bara taşı"
+msgstr "Presunúť z priečinka na panel"
+
+msgid "Klasörden sil"
+msgstr "Odstrániť z priečinka"
+
+msgid "Aç ve adını değiştir"
+msgstr "Otvoriť a premenovať"
+
+msgid "Uygulama ekle"
+msgstr "Pridať aplikácie"
+
+msgid "Klasörü dağıt"
+msgstr "Zrušiť zoskupenie priečinka"
+
+msgid "Hangi klasöre?"
+msgstr "Do ktorého priečinka?"
+
+msgid "Yeni klasör"
+msgstr "Nový priečinok"
+
+msgid "Cevap çok büyük"
+msgstr "Odpoveď je príliš veľká"
+
+msgid "{} iş seni bekliyor"
+msgstr "Čaká na vás úloh: {}"
+
+msgid "Şehir seç"
+msgstr "Vybrať mesto"
+
+msgid "Ulaşılamadı"
+msgstr "Nedostupné"
+
+msgid "Aranıyor…"
+msgstr "Vyhľadáva sa…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Nenašlo sa žiadne miesto s týmto názvom."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Nepodarilo sa spojiť so službou počasia."
+
+msgid "Hava durumu alınamadı."
+msgstr "Nepodarilo sa získať počasie."
+
+msgid "Dün"
+msgstr "Včera"
+
+msgid "Yarın"
+msgstr "Zajtra"
+
+msgid "Renk kopyalanamadı"
+msgstr "Nepodarilo sa skopírovať farbu"
+
+msgid "Renk kopyalandı"
+msgstr "Farba skopírovaná"
+
+msgid "Yazı bulunamadı"
+msgstr "Nenašiel sa žiadny text"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Skúste vybrať trochu väčšiu oblasť"
+
+msgid "Yazı kopyalandı"
+msgstr "Text skopírovaný"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Nepodarilo sa skopírovať text"
+
+msgid "Yazı okunamadı"
+msgstr "Nepodarilo sa prečítať text"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Vo Windowse nie je nainštalovaný jazyk pre rozpoznávanie textu"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Vybraná oblasť je príliš veľká"
+
+msgid "Şarj oluyor"
+msgstr "Nabíja sa"
+
+msgid "Pille çalışıyor"
+msgstr "Na batériu"
+
+msgid "Pil"
+msgstr "Batéria"
+
+msgid "Masaüstünü göster"
+msgstr "Zobraziť pracovnú plochu"
+
+msgid "Hepsi"
+msgstr "Všetko"
+
+msgid "En çok 3 simge"
+msgstr "Najviac 3 ikony"
+
+msgid "En çok 5 simge"
+msgstr "Najviac 5 ikon"
+
+msgid "En çok 8 simge"
+msgstr "Najviac 8 ikon"
+
+msgid "En çok 12 simge"
+msgstr "Najviac 12 ikon"
+
+msgid "Yalnızca kapak"
+msgstr "Iba obal"
+
+msgid "Kısa"
+msgstr "Krátke"
+
+msgid "Orta"
+msgstr "Stredné"
+
+msgid "Uzun"
+msgstr "Dlhé"
+
+msgid "Dar"
+msgstr "Úzky"
+
+msgid "Geniş"
+msgstr "Široký"
+
+msgid "Çok geniş"
+msgstr "Veľmi široký"
+
+msgid "Bir saat"
+msgstr "Jedna hodina"
+
+msgid "İki saat"
+msgstr "Dve hodiny"
+
+msgid "Üç saat"
+msgstr "Tri hodiny"
+
+msgid "Yalnızca sayı"
+msgstr "Iba číslo"
+
+msgid "Yalnızca grafik"
+msgstr "Iba graf"
+
+msgid "Yazısız"
+msgstr "Bez textu"
+
+msgid "Yalnızca simge"
+msgstr "Iba ikona"
+
+msgid "Kendiliğinden"
+msgstr "Automaticky"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Potiahnutím okraja upravíte veľkosť"
+
+msgid "Kartını aç"
+msgstr "Otvoriť kartu"
+
+msgid "Paneli aç"
+msgstr "Otvoriť panel"
+
+msgid "Windows tepsisini göster"
+msgstr "Zobraziť oblasť oznámení Windowsu"
+
+msgid "Baştan başlat"
+msgstr "Začať odznova"
+
+msgid "Bir bardak azalt"
+msgstr "O jeden pohár menej"
+
+msgid "Hisse listesini düzenle"
+msgstr "Upraviť zoznam akcií"
+
+msgid "Genişlik"
+msgstr "Šírka"
+
+msgid "Bardan kaldır"
+msgstr "Odstrániť z panela"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Nastavenia dátumu a času"
+
+msgid "Ses ayarlarına git"
+msgstr "Nastavenia zvuku"
+
+msgid "Ekran ayarlarına git"
+msgstr "Nastavenia obrazovky"
+
+msgid "Renk ayarlarına git"
+msgstr "Nastavenia farieb"
+
+msgid "Ağ ayarlarına git"
+msgstr "Nastavenia siete"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Nastavenia Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Nastavenia napájania"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Nastavenia oznámení"
+
+msgid "Pano ayarlarına git"
+msgstr "Nastavenia schránky"
+
+msgid "Depolama ayarlarına git"
+msgstr "Nastavenia úložiska"
+
+msgid "Ayarlara git"
+msgstr "Otvoriť nastavenia"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Otvoriť Správcu úloh"
+
+msgid "Profiller"
+msgstr "Profily"
+
+msgid "Profil ekle veya sil"
+msgstr "Pridať alebo odstrániť profily"
+
+msgid "Pencere düzenleri"
+msgstr "Rozloženia okien"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Uložiť alebo odstrániť rozloženia"
+
+msgid "Barı düzenle"
+msgstr "Upraviť panel"
+
+msgid "Görev Yöneticisi"
+msgstr "Správca úloh"
+
+msgid "Solis'i kapat"
+msgstr "Ukončiť Solis"
+
+msgid "Yeni pencere"
+msgstr "Nové okno"
+
+msgid "Yönetici olarak aç"
+msgstr "Spustiť ako správca"
+
+msgid "Dosya konumunu aç"
+msgstr "Otvoriť umiestnenie súboru"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Zrušiť pripnutie"
+
+msgid "Bara sabitle"
+msgstr "Pripnúť na panel"
+
+msgid "Klasöre koy"
+msgstr "Vložiť do priečinka"
+
+msgid "Geri getir"
+msgstr "Obnoviť"
+
+msgid "Küçült"
+msgstr "Minimalizovať"
+
+msgid "Önceki boyuta getir"
+msgstr "Obnoviť pôvodnú veľkosť"
+
+msgid "Ekranı kapla"
+msgstr "Maximalizovať"
+
+msgid "Pencereyi kapat"
+msgstr "Zavrieť okno"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Zavrieť všetky okná ({})"
+
+msgid "Kapanmaya zorla"
+msgstr "Vynútiť ukončenie"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Neuložená práca sa stratí"
+
+msgid "Evet, zorla kapat"
+msgstr "Áno, vynútiť ukončenie"
+
+msgid "Vazgeç"
+msgstr "Zrušiť"
+
+msgid "Arka planda çalışan yok"
+msgstr "Na pozadí nič nebeží"
+
+msgid "Sistem sesleri"
+msgstr "Systémové zvuky"
+
+msgid "Gündem"
+msgstr "Hlavné správy"
+
+msgid "Dünya"
+msgstr "Svet"
+
+msgid "Ekonomi"
+msgstr "Ekonomika"
+
+msgid "Spor"
+msgstr "Šport"
+
+msgid "Bilim ve teknoloji"
+msgstr "Veda a technika"
+
+msgid "Sağlık"
+msgstr "Zdravie"
+
+msgid "Kültür ve sanat"
+msgstr "Kultúra a umenie"
+
+msgid "Profil eklenemedi"
+msgstr "Nepodarilo sa pridať profil"
+
+msgid "En çok {} profil olabilir"
+msgstr "Môžete mať najviac {} profilov"
+
+msgid "Açık"
+msgstr "Zapnuté"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Uložiť panel pod novým názvom, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Súčasný stav panela sa stane vaším prvým profilom. Potom pridajte druhý a zmeňte panel. Každý profil si pamätá vlastné nastavenie."
+
+msgid "Ağ"
+msgstr "Sieť"
+
+msgid "Ses çıkışı"
+msgstr "Zvukový výstup"
+
+msgid "Güç modu"
+msgstr "Režim napájania"
+
+msgid "Koyu mod"
+msgstr "Tmavý režim"
+
+msgid "Uyanık tut"
+msgstr "Nezaspávať"
+
+msgid "Mikrofon"
+msgstr "Mikrofón"
+
+msgid "Ekran alıntısı"
+msgstr "Výstrižok obrazovky"
+
+msgid "Yansıt"
+msgstr "Premietnuť"
+
+msgid "Odaklan"
+msgstr "Sústredenie"
+
+msgid "Simgeler"
+msgstr "Ikony"
+
+msgid "Ekranı kapat"
+msgstr "Vypnúť obrazovku"
+
+msgid "Masaüstü"
+msgstr "Pracovná plocha"
+
+msgid "Kilitle"
+msgstr "Uzamknúť"
+
+msgid "Dosyalar"
+msgstr "Súbory"
+
+msgid "Kopyalandı."
+msgstr "Skopírované."
+
+msgid "Kopyalandı"
+msgstr "Skopírované"
+
+msgid "Yeni cihaz ekle"
+msgstr "Pridať nové zariadenie"
+
+msgid "Ağları yeniden ara"
+msgstr "Znova vyhľadať siete"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi je vypnuté"
+
+msgid "Alıcı yok"
+msgstr "Žiadny adaptér"
+
+msgid "Cihaz yok"
+msgstr "Žiadne zariadenie"
+
+msgid "Verimli"
+msgstr "Úsporný"
+
+msgid "Dengeli"
+msgstr "Vyvážený"
+
+msgid "Performans"
+msgstr "Výkon"
+
+msgid "Bilinmiyor"
+msgstr "Neznáme"
+
+msgid "Uyumayacak"
+msgstr "Nezaspí"
+
+msgid "Takılı değil"
+msgstr "Nepripojené"
+
+msgid "{} dakika"
+msgstr "{} min."
+
+msgid "Görünüyor"
+msgstr "Viditeľné"
+
+msgid "Gizli"
+msgstr "Skryté"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Pripojené, kliknutím odpojíte"
+
+msgid "Parolalı"
+msgstr "Zabezpečené"
+
+msgid "Parolasız"
+msgstr "Otvorené"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Káblové, internet dostupný"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Káblové, bez internetu"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi je vypnuté."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Žiadne sieťové pripojenie."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Kliknutím na adresu ju skopírujete."
+
+msgid "{}, şarj %{}"
+msgstr "{}, batéria {} %"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "V tomto počítači sa nenašiel adaptér Bluetooth."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth je vypnuté."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Žiadne spárované zariadenia."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Kliknutím spárujete"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Nie je pripojený žiadny zvukový výstup."
+
+msgid "Güç planı"
+msgstr "Plán napájania"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Nie je pripojená druhá obrazovka."
+
+msgid "Yeni cihaz"
+msgstr "Nové zariadenie"
+
+msgid "Güç"
+msgstr "Napájanie"
+
+msgid "Az önce"
+msgstr "Práve teraz"
+
+msgid "{} dk önce"
+msgstr "pred {} min"
+
+msgid "{} sa önce"
+msgstr "pred {} h"
+
+msgid "{} gün önce"
+msgstr "pred {} d."
+
+msgid "Düzen kaydedilemedi"
+msgstr "Nepodarilo sa uložiť rozloženie"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Môžete mať najviac {} rozložení"
+
+msgid "Açılıyor"
+msgstr "Otvára sa"
+
+msgid "Yerleşti"
+msgstr "Na mieste"
+
+msgid "{} pencere"
+msgstr "{} okien"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Pomenujte rozloženie, stlačte Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Iba obrazovka počítača"
+
+msgid "Yinele"
+msgstr "Duplikovať"
+
+msgid "Genişlet"
+msgstr "Rozšíriť"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Iba druhá obrazovka"
+
+msgid "En iyi güç verimliliği"
+msgstr "Najlepšia úspora energie"
+
+msgid "En iyi performans"
+msgstr "Najlepší výkon"
+
+msgid "Sesi kapat veya aç"
+msgstr "Stlmiť alebo zapnúť zvuk"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "stlm zvuk hlasitosť mute silent"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Prepnúť tmavý režim"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "tmavý svetlý režim motív dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Prepnúť nočné svetlo"
+
+msgid "gece ışığı mavi göz"
+msgstr "nočné svetlo modré oči blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Nenechať počítač zaspať"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "nezaspávať spánok bdieť sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "vypnúť obrazovku monitor display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Uzamknúť počítač"
+
+msgid "kilitle kilit lock"
+msgstr "uzamknúť zámok lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "pracovná plocha minimalizovať všetky okná"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Spustiť alebo pozastaviť Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro sústredenie práca časovač"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Výsledok {}. Enter skopíruje."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Časovač: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter spustí"
+
+msgid "Parlaklık"
+msgstr "Jas"
+
+msgid "Enter uygular"
+msgstr "Enter použije"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter skopíruje."
+
+msgid "Kurlar alınıyor…"
+msgstr "Načítavajú sa kurzy…"
+
+msgid "Birazdan burada görünür"
+msgstr "O chvíľu sa tu zobrazí"
+
+msgid "Komut"
+msgstr "Príkaz"
+
+msgid "Uygulama"
+msgstr "Aplikácia"
+
+msgid "Windows ayarı"
+msgstr "Nastavenie Windowsu"
+
+msgid "Web'de ara: {}"
+msgstr "Hľadať na webe: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Otvorí sa v predvolenom prehliadači"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Pridať do úloh: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Do zoznamu v dynamickom ostrove"
+
+msgid "Bugün boş"
+msgstr "Dnes prázdne"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Sem presuňte súbory a počkajú tu. Potom ich presuňte, kam chcete."
+
+msgid "Boşalt"
+msgstr "Vyprázdniť"
+
+msgid "Yapıştırıldı"
+msgstr "Vložené"
+
+msgid "Eklenemedi"
+msgstr "Nepodarilo sa pridať"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "V schránke nie je žiadny použiteľný text"
+
+msgid "Eklenmedi"
+msgstr "Nepridané"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Môže ísť o heslo. Ak nie, vložte ho do poľa na karte."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Text v schránke je príliš dlhý"
+
+msgid "Metin kopyalanamadı"
+msgstr "Nepodarilo sa skopírovať text"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Nový úryvok, stlačte Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Pridajte, čo často píšete: adresu, podpis, rýchlu odpoveď. Kliknutím sa vloží tam, kde píšete."
+
+msgid "Panodakini ekle"
+msgstr "Pridať zo schránky"
+
+msgid "Alt"
+msgstr "Dole"
+
+msgid "Üst"
+msgstr "Hore"
+
+msgid "Sol"
+msgstr "Vľavo"
+
+msgid "Sağ"
+msgstr "Vpravo"
+
+msgid "Barın yeri"
+msgstr "Poloha panela"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Skryť panel úloh Windowsu"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Keď sa Solis zavrie, automaticky sa vráti"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Skryť pri maximalizácii okna"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Posunutím myši k okraju obrazovky sa vráti"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Kláves Win otvorí Aplikácie"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Keď je vypnuté, otvorí sa ponuka Štart Windowsu"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis zobrazí Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "S vyhľadávaním a tlačidlami na zatvorenie"
+
+msgid "Her widget kendi renginde"
+msgstr "Každý widget vo vlastnej farbe"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Keď je vypnuté, všetky používajú farbu zvýraznenia"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Ponechať ukazovatele stále živé"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Keď je vypnuté, aktualizujú sa, keď je myš na paneli"
+
+msgid "Masaüstü düğmesi"
+msgstr "Tlačidlo pracovnej plochy"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Tenký pásik na konci panela"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Zvuk pre budíky a časovače"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Krátky zvuk po vypršaní času"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Spustiť s počítačom"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Panel bude pripravený po prihlásení"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Panel na každej obrazovke"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Na každej, keď je ich pripojených viac"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis otvorí Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Skopírované položky zostanú v pamäti, pripnuté sa zachovajú"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Odtiaľ ich môžete presunúť kamkoľvek"
+
+msgid "Otomatik"
+msgstr "Automaticky"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Takéto okno alebo aplikácia neexistuje"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Nie je otvorené, uvoľnením ho otvoríte"
+
+msgid "Duvar kağıdı"
+msgstr "Tapeta"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Tapeta, svetlá"
+
+msgid "Windows'a uyan"
+msgstr "Podľa Windowsu"
+
+msgid "Cam"
+msgstr "Sklo"
+
+msgid "Cam, açık"
+msgstr "Sklo, svetlé"
+
+msgid "Grafit"
+msgstr "Grafit"
+
+msgid "Tam siyah"
+msgstr "Čistá čierna"
+
+msgid "Gece mavisi"
+msgstr "Polnoc"
+
+msgid "Orman"
+msgstr "Les"
+
+msgid "Mürdüm"
+msgstr "Slivka"
+
+msgid "Kahve"
+msgstr "Káva"
+
+msgid "Vişne"
+msgstr "Čerešňa"
+
+msgid "Kâğıt"
+msgstr "Papier"
+
+msgid "Bulut"
+msgstr "Oblak"
+
+msgid "Nane"
+msgstr "Mäta"
+
+msgid "Lavanta"
+msgstr "Levanduľa"
+
+msgid "Şeftali"
+msgstr "Broskyňa"
+
+msgid "Gül"
+msgstr "Ruža"
+
+msgid "Temanınki"
+msgstr "Z motívu"
+
+msgid "Mavi"
+msgstr "Modrá"
+
+msgid "Turkuaz"
+msgstr "Tyrkysová"
+
+msgid "Yeşil"
+msgstr "Zelená"
+
+msgid "Sarı"
+msgstr "Žltá"
+
+msgid "Turuncu"
+msgstr "Oranžová"
+
+msgid "Kırmızı"
+msgstr "Červená"
+
+msgid "Pembe"
+msgstr "Ružová"
+
+msgid "Mor"
+msgstr "Fialová"
+
+msgid "Renksiz"
+msgstr "Bez farby"
+
+msgid "Yumuşak"
+msgstr "Jemné"
+
+msgid "Yuvarlak"
+msgstr "Okrúhle"
+
+msgid "Köşeli"
+msgstr "Ostré"
+
+msgid "Adacıklar"
+msgstr "Ostrovčeky"
+
+msgid "Tek şerit"
+msgstr "Jeden pásik"
+
+msgid "Zeminsiz"
+msgstr "Bez pozadia"
+
+msgid "Klasik"
+msgstr "Klasický"
+
+msgid "Zar at"
+msgstr "Hodiť kockou"
+
+msgid "Yazı tura"
+msgstr "Hod mincou"
+
+msgid "Karar ver"
+msgstr "Rozhodnúť"
+
+msgid "gün"
+msgstr "deň"
+
+msgid "yılbaşına"
+msgstr "do nového roka"
+
+msgid "{} gün"
+msgstr "{} d."
+
+msgid "Mola zamanı"
+msgstr "Čas na prestávku"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro sa skončilo"
+
+msgid "Çalışma zamanı"
+msgstr "Čas na prácu"
+
+msgid "Mola bitti"
+msgstr "Prestávka sa skončila"
+
+msgid "çalış"
+msgstr "práca"
+
+msgid "mola"
+msgstr "prestávka"
+
+msgid "DİSK"
+msgstr "DISK"
+
+msgid "işlem"
+msgstr "procesov"
+
+msgid "boş"
+msgstr "voľné"
+
+msgid "{} disk"
+msgstr "{} diskov"
+
+msgid "Dosya yok"
+msgstr "Žiadne súbory"
+
+msgid "Habere ulaşılamadı"
+msgstr "Správy nedostupné"
+
+msgid "Yazı yok"
+msgstr "Žiadny text"
+
+msgid "Gizli yazı"
+msgstr "Skrytý text"
+
+msgid "Biraz ara ver"
+msgstr "Dajte si krátku prestávku"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Pracujete v kuse už {} minút"
+
+msgid "Kapat"
+msgstr "Zavrieť"
+
+msgid "Yok"
+msgstr "Žiadne"
+
+msgid "Sessiz"
+msgstr "Stlmené"
+
+msgid "İş yok"
+msgstr "Žiadne úlohy"
+
+msgid "bugün"
+msgstr "dnes"
+
+msgid "yarın"
+msgstr "zajtra"
+
+msgid "gecikti"
+msgstr "po termíne"
+
+msgid "Tarihli iş yok"
+msgstr "Žiadne úlohy s dátumom"
+
+msgid "{}, {} sonra"
+msgstr "{}, o {}"
+
+msgid "yağış"
+msgstr "dážď"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Bez merania"
+
+msgid "doğuş"
+msgstr "východ"
+
+msgid "batış"
+msgstr "západ"
+
+msgid "Süre doldu"
+msgstr "Čas vypršal"
+
+msgid "Not ekle"
+msgstr "Pridať poznámku"
+
+msgid "kapalı"
+msgstr "vypnuté"
+
+msgid "{} çıkış"
+msgstr "koniec {}"
+
+msgid "Mesai bitti"
+msgstr "Práca sa skončila"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Pridať zvyk"
+
+msgid "Yazı"
+msgstr "Hlava"
+
+msgid "Tura"
+msgstr "Znak"
+
+msgid "Evet"
+msgstr "Áno"
+
+msgid "Hayır"
+msgstr "Nie"
+
+msgid "Bir bardak ekle"
+msgstr "Pridať pohár"
+
+msgid "Bakılıyor…"
+msgstr "Kontroluje sa…"
+
+msgid "İndiriliyor…"
+msgstr "Sťahuje sa…"
+
+msgid "{} hazır"
+msgstr "{} je pripravené"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Máte najnovšiu verziu"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Nepodarilo sa prečítať vydanú verziu"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Zatiaľ nebola vydaná žiadna verzia"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub vrátil {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Stiahnutý súbor je poškodený, nebol nainštalovaný"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Novú verziu sa nepodarilo umiestniť"
+
+msgid "İyi"
+msgstr "Dobrá"
+
+msgid "Makul"
+msgstr "Slušná"
+
+msgid "Kötü"
+msgstr "Zlá"
+
+msgid "Çok kötü"
+msgstr "Veľmi zlá"
+
+msgid "Tehlikeli"
+msgstr "Nebezpečná"
+
+msgid "Güneşli"
+msgstr "Slnečno"
+
+msgid "Parçalı bulutlu"
+msgstr "Polojasno"
+
+msgid "Az bulutlu"
+msgstr "Prevažne jasno"
+
+msgid "Bulutlu"
+msgstr "Oblačno"
+
+msgid "Sisli"
+msgstr "Hmlisto"
+
+msgid "Çisenti"
+msgstr "Mrholenie"
+
+msgid "Yağmurlu"
+msgstr "Dážď"
+
+msgid "Karlı"
+msgstr "Sneženie"
+
+msgid "Sağanak yağışlı"
+msgstr "Prehánky"
+
+msgid "Fırtınalı"
+msgstr "Búrka"
+
+msgid "Temel"
+msgstr "Základy"
+
+msgid "Saatler"
+msgstr "Hodiny"
+
+msgid "Hava durumu"
+msgstr "Počasie"
+
+msgid "Üretkenlik"
+msgstr "Produktivita"
+
+msgid "Sistem"
+msgstr "Systém"
+
+msgid "Finans"
+msgstr "Financie"
+
+msgid "Haber"
+msgstr "Správy"
+
+msgid "Uygulama ve dosya"
+msgstr "Aplikácie a súbory"
+
+msgid "Ses ve ekran"
+msgstr "Zvuk a obrazovka"
+
+msgid "Araçlar"
+msgstr "Nástroje"
+
+msgid "Açık pencereler"
+msgstr "Otvorené okná"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Ikony vašich otvorených okien."
+
+msgid "Uygulamalar"
+msgstr "Aplikácie"
+
+msgid "Dinamik ada"
+msgstr "Dynamický ostrov"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Hodiny, hudba a časovač. Kliknutím otvoríte panel."
+
+msgid "Uygulama aramasını açar."
+msgstr "Otvorí vyhľadávanie aplikácií."
+
+msgid "Arama kutusu"
+msgstr "Vyhľadávacie pole"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Vyhľadáva aplikácie, súbory a nastavenia."
+
+msgid "Hızlı panel"
+msgstr "Rýchly panel"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Sieť, Bluetooth, zvuk a jas. Kolieskom zmeníte hlasitosť."
+
+msgid "Tepsi"
+msgstr "Oblasť oznámení"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Aplikácie bežiace na pozadí."
+
+msgid "Düzenle"
+msgstr "Upraviť"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Otvorí editor panela."
+
+msgid "Ayraç"
+msgstr "Oddeľovač"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Tenká čiara medzi dvoma widgetmi."
+
+msgid "Ayraç 2"
+msgstr "Oddeľovač 2"
+
+msgid "Ayraç 3"
+msgstr "Oddeľovač 3"
+
+msgid "Boşluk"
+msgstr "Medzera"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Prázdne miesto medzi dvoma widgetmi."
+
+msgid "Boşluk 2"
+msgstr "Medzera 2"
+
+msgid "Saat ve tarih"
+msgstr "Hodiny a dátum"
+
+msgid "Saat ve tarih."
+msgstr "Čas a dátum."
+
+msgid "Saniyeli saat"
+msgstr "Hodiny so sekundami"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Čas aj so sekundami."
+
+msgid "Akrepli saat"
+msgstr "Analógové hodiny"
+
+msgid "Küçük akrepli saat."
+msgstr "Malé ručičkové hodiny."
+
+msgid "Yaprak saat"
+msgstr "Preklápacie hodiny"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Preklápacie hodiny zo starých staníc."
+
+msgid "Yazıyla saat"
+msgstr "Hodiny slovami"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Vypíše čas slovami."
+
+msgid "İkili saat"
+msgstr "Binárne hodiny"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Hodiny a minúty ako svetielka namiesto číslic."
+
+msgid "Dünya saati"
+msgstr "Svetové hodiny"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Čas v inom meste. Posúvaním kolieska mesto zmeníte, kliknutím zobrazíte všetky."
+
+msgid "Dünya ortak saati."
+msgstr "Koordinovaný svetový čas."
+
+msgid "Takvim yaprağı"
+msgstr "Kalendárny list"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Dnešný deň v týždni a dátum."
+
+msgid "Hafta numarası"
+msgstr "Číslo týždňa"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Koľký týždeň v roku je."
+
+msgid "Günün ilerleyişi"
+msgstr "Priebeh dňa"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Koľko percent dňa už uplynulo."
+
+msgid "Yılın ilerleyişi"
+msgstr "Priebeh roka"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Koľko percent roka už uplynulo."
+
+msgid "Yılbaşına kalan"
+msgstr "Odpočet do Nového roka"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Koľko dní zostáva do Nového roka."
+
+msgid "Ay evresi"
+msgstr "Fáza Mesiaca"
+
+msgid "Ayın bu geceki hali."
+msgstr "Ako vyzerá Mesiac dnes v noci."
+
+msgid "Kronometre"
+msgstr "Stopky"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Kliknutím otvoríte, stredným tlačidlom spustíte alebo zastavíte."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Kliknutím nastavíte čas, stredným tlačidlom zapnete alebo vypnete."
+
+msgid "Mesai bitimi"
+msgstr "Koniec pracovnej doby"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Čas do konca pracovnej doby. Kliknutím nastavíte hodinu."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Aktuálna teplota a hodinová predpoveď."
+
+msgid "Yarının havası"
+msgstr "Počasie zajtra"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Zajtrajšia najvyššia a najnižšia teplota."
+
+msgid "Saatlik hava"
+msgstr "Hodinové počasie"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Počasie na nasledujúce štyri hodiny."
+
+msgid "Yağış ihtimali"
+msgstr "Pravdepodobnosť zrážok"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Najvyššia pravdepodobnosť zrážok v najbližších hodinách."
+
+msgid "Rüzgar"
+msgstr "Vietor"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Rýchlosť a smer vetra."
+
+msgid "Nem"
+msgstr "Vlhkosť"
+
+msgid "Havadaki nem oranı."
+msgstr "Vlhkosť vzduchu."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Dnešná najvyššia hodnota UV indexu."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Východ a západ slnka"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Nasledujúci východ alebo západ slnka."
+
+msgid "Hava kalitesi"
+msgstr "Kvalita ovzdušia"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Európsky index kvality ovzdušia. Nižšia hodnota je lepšia."
+
+msgid "Ajanda"
+msgstr "Agenda"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Kalendár a úlohy spolu: ďalšia úloha a denný prehľad."
+
+msgid "Sıradaki iş"
+msgstr "Ďalšia úloha"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Prvá položka v zozname úloh."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Priebeh úloh"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Koľko úloh je splnených."
+
+msgid "Bugünün işleri"
+msgstr "Dnešné úlohy"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Počet úloh na dnes."
+
+msgid "Yaklaşan gün"
+msgstr "Blížiaci sa termín"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Najbližšia úloha s dátumom a zostávajúce dni."
+
+msgid "Zamanlayıcı"
+msgstr "Časovač"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Kliknutím nastavíte čas, stredným tlačidlom spustíte alebo pozastavíte."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Časovač práce a prestávok. Kliknutím ho nastavíte, stredným tlačidlom spustíte."
+
+msgid "Alışkanlıklar"
+msgstr "Zvyky"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Zvyky, ktoré ste dnes splnili."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Čas nepretržitej práce; po uplynutí vás upozorní. Kliknutím nastavíte dĺžku."
+
+msgid "Ekran süresi"
+msgstr "Čas pri počítači"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Čas strávený dnes pri počítači."
+
+msgid "Son kopyalanan"
+msgstr "Naposledy skopírované"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Text v schránke. Uchováva sa len v pamäti, kliknutím otvoríte históriu."
+
+msgid "Not"
+msgstr "Poznámka"
+
+msgid "Su"
+msgstr "Voda"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Vypité poháre. Stredným tlačidlom pridáte, kliknutím nastavíte cieľ."
+
+msgid "Sayaç"
+msgstr "Počítadlo"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Počítajte kolieskom alebo stredným tlačidlom, kliknutím nastavíte."
+
+msgid "Selamlama"
+msgstr "Pozdrav"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Krátky pozdrav podľa dennej doby."
+
+msgid "Bellek kullanımı."
+msgstr "Využitie pamäte."
+
+msgid "İşlemci kullanımı."
+msgstr "Využitie procesora."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Využitie grafickej karty."
+
+msgid "İşlemci grafiği"
+msgstr "Graf procesora"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Posledné hodnoty využitia procesora."
+
+msgid "Sistem çubukları"
+msgstr "Systémové pruhy"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Procesor, pamäť, grafická karta a disk spolu."
+
+msgid "En çok bellek"
+msgstr "Najviac pamäte"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Aplikácia využívajúca najviac pamäte."
+
+msgid "İşlem sayısı"
+msgstr "Počet procesov"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Počet spustených procesov."
+
+msgid "Windows diskinde boş yer."
+msgstr "Voľné miesto na disku s Windowsom."
+
+msgid "Diskler"
+msgstr "Disky"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Celkové voľné miesto na všetkých diskoch."
+
+msgid "Ağ hızı"
+msgstr "Rýchlosť siete"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Aktuálna rýchlosť sťahovania a nahrávania."
+
+msgid "Bağlantı"
+msgstr "Pripojenie"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Názov pripojenej siete."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Čas odozvy na internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Sieťová adresa tohto počítača. Kliknutím zobrazíte podrobnosti."
+
+msgid "Kulaklık şarjı"
+msgstr "Batéria slúchadiel"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Stav batérie bezdrôtových alebo Bluetooth slúchadiel."
+
+msgid "Pil yüzdesi."
+msgstr "Percento nabitia batérie."
+
+msgid "Açık kalma süresi"
+msgstr "Čas prevádzky"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Ako dlho je počítač zapnutý."
+
+msgid "Piyasalar"
+msgstr "Trhy"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Meny, zlato, kryptomeny a akcie spolu."
+
+msgid "Dolar kaç lira."
+msgstr "Kurz dolára v lírach."
+
+msgid "Euro kaç lira."
+msgstr "Kurz eura v lírach."
+
+msgid "Sterlin kaç lira."
+msgstr "Kurz libry v lírach."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Gram zlata vypočítaný z ceny za uncu."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin v dolároch."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum v dolároch."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Index burzy Borsa Istanbul."
+
+msgid "Hisse"
+msgstr "Akcia"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Jedna akcia. Kolieskom zmeníte akciu."
+
+msgid "Döviz çevirici"
+msgstr "Prevodník mien"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Zadajte sumu a zobrazte ju v iných menách."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Najnovšie správy. Kolieskom listujete, kliknutím otvoríte zoznam."
+
+msgid "Dünya haberleri"
+msgstr "Svetové správy"
+
+msgid "Dünyadan son haberler."
+msgstr "Najnovšie správy zo sveta."
+
+msgid "Ekonomi haberleri"
+msgstr "Ekonomické správy"
+
+msgid "Ekonomiden son haberler."
+msgstr "Najnovšie správy z ekonomiky."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Najnovšie správy z vedy a techniky."
+
+msgid "Spor haberleri"
+msgstr "Športové správy"
+
+msgid "Spordan son haberler."
+msgstr "Najnovšie správy zo športu."
+
+msgid "Sağlık haberleri"
+msgstr "Správy o zdraví"
+
+msgid "Sağlıktan son haberler."
+msgstr "Najnovšie správy o zdraví."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Najnovšie správy z kultúry a umenia."
+
+msgid "Sık açtıkların"
+msgstr "Obľúbené"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Aplikácie, ktoré otvárate najčastejšie."
+
+msgid "Son dosya"
+msgstr "Posledný súbor"
+
+msgid "En son açtığın dosya."
+msgstr "Súbor, ktorý ste otvorili naposledy."
+
+msgid "Son indirilen"
+msgstr "Posledné stiahnutie"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Naposledy stiahnutý súbor. Kliknutím otvoríte zoznam."
+
+msgid "Pencere sayısı"
+msgstr "Počet okien"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Počet otvorených okien. Kliknutím otvoríte prepínač okien."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Otvorí Prieskumníka súborov."
+
+msgid "İndirilenler"
+msgstr "Stiahnuté súbory"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Otvorí priečinok Stiahnuté súbory."
+
+msgid "Belgeler"
+msgstr "Dokumenty"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Otvorí priečinok Dokumenty."
+
+msgid "Resimler"
+msgstr "Obrázky"
+
+msgid "Resimler klasörünü açar."
+msgstr "Otvorí priečinok Obrázky."
+
+msgid "Ekran görüntüleri"
+msgstr "Snímky obrazovky"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Otvorí priečinok Snímky obrazovky."
+
+msgid "Çöp kutusu"
+msgstr "Kôš"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Počet súborov v koši. Kliknutím sa otvorí, ale nevyprázdni."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Minimalizuje všetky okná, ďalším kliknutím ich obnoví."
+
+msgid "Görev görünümü"
+msgstr "Zobrazenie úloh"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Otvorí zobrazenie úloh systému Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Otvorí Správcu úloh."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Kolieskom upravíte hlasitosť, kliknutím stlmíte."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Kliknutím stlmíte alebo zapnete mikrofón."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Kolieskom upravíte jas obrazovky."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Prepne Windows medzi tmavým a svetlým režimom."
+
+msgid "Çalan parça"
+msgstr "Práve hrá"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Obal a názov aktuálnej skladby. Kliknutím pozastavíte."
+
+msgid "Müzik düğmeleri"
+msgstr "Ovládanie hudby"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Predchádzajúca, pozastaviť, ďalšia."
+
+msgid "Windows ayarlarını açar."
+msgstr "Otvorí nastavenia systému Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Uzamkne počítač."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Vytvorí snímku vybranej oblasti."
+
+msgid "Hesap makinesi"
+msgstr "Kalkulačka"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Rýchla kalkulačka, ktorá sa otvorí nad panelom."
+
+msgid "Pano geçmişi"
+msgstr "História schránky"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Otvorí zoznam skopírovaných položiek."
+
+msgid "Şifre üret"
+msgstr "Generovať heslo"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Uloží náhodné 16-znakové heslo do schránky."
+
+msgid "Zar"
+msgstr "Kocka"
+
+msgid "Tıklayınca zar atar."
+msgstr "Kliknutím hodíte kockou."
+
+msgid "Tıklayınca para atar."
+msgstr "Kliknutím hodíte mincou."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Neviete sa rozhodnúť? Kliknite: áno alebo nie?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Práca, hry, škola: pre každé vlastný panel. Kolieskom prepínate, kliknutím otvoríte zoznam."
+
+msgid "Dosya rafı"
+msgstr "Polica na súbory"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Presuňte súbory na panel a počkajú tu. Potom ich pretiahnite kamkoľvek."
+
+msgid "Hazır metinler"
+msgstr "Úryvky"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Často písaný text. Kliknutím ho vložíte na miesto kurzora."
+
+msgid "Renk seçici"
+msgstr "Výber farby"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Skopíruje kód akejkoľvek farby na obrazovke."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Kopírovať text z obrazovky"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Prečíta text vo vybranej oblasti a skopíruje ho. Obrázok neopustí váš počítač."
+
+msgid "Dünya saatleri"
+msgstr "Svetový čas"
+
+msgid "Takvim"
+msgstr "Kalendár"
+
+msgid "Güneş"
+msgstr "Slnko"
+
+msgid "Beş günlük hava"
+msgstr "Predpoveď na päť dní"
+
+msgid "Yapılacaklar"
+msgstr "Úlohy"
+
+msgid "Bellek kullananlar"
+msgstr "Využitie pamäte"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Slúchadlá a zariadenia"
+
+msgid "Grafik"
+msgstr "Graf"
+
+msgid "Haberler"
+msgstr "Správy"
+
+msgid "Müzik"
+msgstr "Hudba"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Siete sa nepodarilo načítať. Možno bude potrebné povoliť prístup k polohe v systéme Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Siete sa nepodarilo vyhľadať."
+
+msgid "Parola yanlış."
+msgstr "Nesprávne heslo."
+
+msgid "Bağlanılamadı."
+msgstr "Nepodarilo sa pripojiť."
+
+msgid "Ağlar aranıyor…"
+msgstr "Vyhľadávajú sa siete…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Pripája sa k sieti {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Presuňte widgety sem."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Prázdna plocha. Kliknite pravým tlačidlom pre úpravy."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Zadajte mesto a stlačte Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Počasie pochádza z open-meteo.com. Odosiela sa iba zadané mesto."
+
+msgid "Yeniden dene"
+msgstr "Skúsiť znova"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Nová úloha, stlačte Enter"
+
+msgid "{} için görev"
+msgstr "Úloha na {}"
+
+msgid "Liste boş."
+msgstr "Zoznam je prázdny."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Napíšte, čo máte na mysli, uloží sa to samo."
+
+msgid "Bir bardak daha"
+msgstr "Ďalší pohár"
+
+msgid "Tutar"
+msgstr "Suma"
+
+msgid "Çalan bir şey yok"
+msgstr "Nič nehrá"
+
+msgid "Burası boş"
+msgstr "Tu nič nie je"
+
+msgid "Sonuç yok"
+msgstr "Žiadne výsledky"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Skopírovaný text, obrázky a súbory čakajú tu. Sú len v pamäti; pripnuté zostanú aj po reštarte."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Hľadať v skopírovaných položkách"
+
+msgid "Tut ve sürükle"
+msgstr "Podržte a presuňte"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Kliknutím skopírujete farbu. Esc zruší."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Potiahnutím označte text. Esc zruší."
+
+msgid "Klasör adı"
+msgstr "Názov priečinka"
+
+msgid "Paneli düzenle"
+msgstr "Upraviť panel"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Presuňte karty, nové vyberte nižšie."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Panel je prázdny. Pomocou ceruzky pridáte karty."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Vyberte, čo chcete zobraziť"
+
+msgid "Pil %{}"
+msgstr "Batéria {} %"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Batéria {} %, nabíja sa"
+
+msgid "Ağ parolası"
+msgstr "Heslo siete"
+
+msgid "Bağlan"
+msgstr "Pripojiť"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Momentálne neprehráva zvuk žiadna aplikácia."
+
+msgid "Uygulama sesleri"
+msgstr "Hlasitosť aplikácií"
+
+msgid "En çok kullandıkların"
+msgstr "Najpoužívanejšie"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Kliknite na to, čo chcete vložiť do „{}“"
+
+msgid "Klasörden çıkar"
+msgstr "Odstrániť z priečinka"
+
+msgid "Klasöre ekle"
+msgstr "Pridať do priečinka"
+
+msgid "Uygula"
+msgstr "Použiť"
+
+msgid "Klasörünü göster"
+msgstr "Zobraziť v priečinku"
+
+msgid "Uygulama ara"
+msgstr "Hľadať aplikácie"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Hľadať aplikácie, súbory, nastavenia alebo počítať"
+
+msgid "Widget'lar"
+msgstr "Widgety"
+
+msgid "Görünüm"
+msgstr "Vzhľad"
+
+msgid "Widget ara"
+msgstr "Hľadať widgety"
+
+msgid "Bu adda bir widget yok"
+msgstr "Žiadny widget s týmto názvom"
+
+msgid "Vurgu rengi"
+msgstr "Farba zvýraznenia"
+
+msgid "Köşeler"
+msgstr "Rohy"
+
+msgid "Bar düzeni"
+msgstr "Štýl panela"
+
+msgid "Doluluk"
+msgstr "Nepriehľadnosť"
+
+msgid "Kalınlık"
+msgstr "Hrúbka"
+
+msgid "{} piksel"
+msgstr "{} pixelov"
+
+msgid "Dil"
+msgstr "Jazyk"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Aktualizácie prichádzajú z Microsoft Storu."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Nové verzie sa kontrolujú len po kliknutí, žiadne údaje sa neodosielajú."
+
+msgid "Güncelle"
+msgstr "Aktualizovať"
+
+msgid "Denetle"
+msgstr "Skontrolovať"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Presuňte na panel alebo kliknite. Odstránite ho potiahnutím z panela."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Klasický štýl má vlastné widgety. Po návrate sa pôvodné vrátia tak, ako boli."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Výber sa použije okamžite."
+
+msgid "Ayar dosyasını aç"
+msgstr "Otvoriť súbor nastavení"
+
+msgid "Ara"
+msgstr "Hľadať"
+
+msgid "Pil yok"
+msgstr "Žiadna batéria"
+
+msgid "Müzik yok"
+msgstr "Žiadna hudba"
+
+msgid "Açık pencere yok"
+msgstr "Žiadne otvorené okná"
+
+msgid "Önceki"
+msgstr "Predchádzajúca"
+
+msgid "Sonraki"
+msgstr "Ďalšia"
+
+msgid "Oynat"
+msgstr "Prehrať"
+
+msgid "Sil"
+msgstr "Odstrániť"
+
+msgid "Hepsini sil"
+msgstr "Odstrániť všetko"
+
+msgid "Geri"
+msgstr "Späť"
+
+msgid "Geri al"
+msgstr "Späť"
+
+msgid "İleri al"
+msgstr "Znova"
+
+msgid "Uyut"
+msgstr "Spánok"
+
+msgid "Yeniden başlat"
+msgstr "Reštartovať"
+
+msgid "Bilgisayarı kapat"
+msgstr "Vypnúť počítač"
+
+msgid "Resim"
+msgstr "Obrázok"
+
+msgid "UV endeksi"
+msgstr "UV index"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "týždeň"
+
+msgid "nem"
+msgstr "vlhkosť"
+
+msgid "bardak"
+msgstr "poháre"
+
+msgid "kurulu"
+msgstr "nastavené"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "časovač"
+
+msgid "Alarm"
+msgstr "Budík"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Nainštalované, reštartuje sa"
+
+msgid "Ekran görüntüsü"
+msgstr "Snímka obrazovky"
+
+msgid "Dikkat istiyor"
+msgstr "Vyžaduje pozornosť"
+
+msgid "Etkin"
+msgstr "Aktívne"
+
+msgid "Simge durumunda"
+msgstr "Minimalizované"
+
+msgid "Açık değil"
+msgstr "Neotvorené"
+
+msgid "{} ile aç"
+msgstr "Otvoriť pomocou {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Táto aplikácia nedokázala otvoriť súbor"
+
+msgid "Hizalama"
+msgstr "Zarovnanie"
+
+msgid "Solda"
+msgstr "Vľavo"
+
+msgid "Ortada"
+msgstr "Na stred"
+
+msgid "Sağda"
+msgstr "Vpravo"
+
+msgid "Üstte"
+msgstr "Hore"
+
+msgid "Altta"
+msgstr "Dole"
+
+msgid "Sabitle"
+msgstr "Pripnúť"
+
+msgid "Sabitlenemedi"
+msgstr "Nepodarilo sa pripnúť"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Pre pripnuté položky už nezostalo miesto"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Vymazať všetko okrem pripnutých"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Text podobný heslu sa neukladá na disk"
+
+msgid "Açılamadı"
+msgstr "Nepodarilo sa otvoriť"
+
+msgid "Solis'e hoş geldin"
+msgstr "Vitajte v Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Ktoré úlohy systému Windows má Solis prevziať?"
+
+msgid "Önce dene"
+msgstr "Najprv vyskúšať"
+
+msgid "Başla"
+msgstr "Začať"
+
+msgid "Dosya Gezgini"
+msgstr "Prieskumník súborov"
+
+msgid "Renk"
+msgstr "Farba"
+
+msgid "Kendi rengi"
+msgstr "Vlastná farba"
+
+msgid "Bedava oyun"
+msgstr "Hra zadarmo"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Hra, ktorá je momentálne zadarmo v Epic Games, a zostávajúci čas."
+
+msgid "Steam indirimleri"
+msgstr "Zľavy na Steame"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Vybrané zľavy na Steame. Kolieskom listujete, kliknutím otvoríte zoznam."
+
+msgid "Uygulama süreleri"
+msgstr "Čas v aplikáciách"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Ako dlho ste strávili v jednotlivých aplikáciách. Nikdy neopustí váš počítač."
+
+msgid "Bedava oyunlar"
+msgstr "Hry zadarmo"
+
+msgid "Yılbaşı efekti"
+msgstr "Novoročný efekt"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Obchod je nedostupný"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Obchod nie je dostupný, o chvíľu to skúsime znova."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Momentálne nie je žiadna hra zadarmo"
+
+msgid "Şu an indirim yok"
+msgstr "Momentálne nie sú žiadne zľavy"
+
+msgid "Saymaya başladı"
+msgstr "Počítanie sa začalo"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Počítanie sa začalo. Aplikácia sa tu zobrazí po minúte používania."
+
+msgid "Bedava"
+msgstr "Zadarmo"
+
+msgid "Sırada"
+msgstr "Nasleduje"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "Zľava {} %, predtým {}"
+
+msgid "Son 7 gün"
+msgstr "Posledných 7 dní"
+
+msgid "{} kaldı"
+msgstr "Zostáva {}"
+
+msgid "{} sonra"
+msgstr "o {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Ďalšie aplikácie"
+
+msgid "Saniyeyi göster"
+msgstr "Zobraziť sekundy"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Táto aplikácia neprehráva zvuk"
+
+msgid "Yeni not"
+msgstr "Nová poznámka"
+
+msgid "{} harf"
+msgstr "{} znakov"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Tento deň je voľný. Napíšte nižšie: zajtra 15:00 zubár"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Nová úloha: zajtra 15:00 zubár"
+
+msgid "Henüz not yok"
+msgstr "Zatiaľ žiadne poznámky"
+
+msgid "Bulunamadı"
+msgstr "Nenájdené"
+
+msgid "Not rengi {}"
+msgstr "Farba poznámky {}"
+
+msgid "Üstte tut"
+msgstr "Vždy navrchu"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Váš zápisník. Kliknutím otvoríte poznámky vo farbách."
+
+msgid "Notlar"
+msgstr "Poznámky"
+
+msgid "Tuşlar"
+msgstr "Klávesy"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Stlačte ceruzku a vyberte požadované klávesy."
+
+msgid "Hızlı ayarlar"
+msgstr "Rýchle nastavenia"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Učenie, hry, práca: pre každé rozmiestnite aplikácie po obrazovke. Jedným kliknutím sa otvoria a usporiadajú."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Učenie, hry, práca: aplikácie sa otvoria a rozmiestnia jedným kliknutím."
+
+msgid "Yeni düzen"
+msgstr "Nové rozloženie"
+
+msgid "Diğerlerini küçült"
+msgstr "Minimalizovať ostatné"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Alebo uložte aktuálne okná pod názvom"
+
+msgid "Bölünüş {}"
+msgstr "Rozdelenie {}"
+
+msgid "Uygulama seç"
+msgstr "Vybrať aplikáciu"
+
+msgid "Düzenin adı"
+msgstr "Názov rozloženia"
+
+msgid "Ders"
+msgstr "Učenie"
+
+msgid "Oyun"
+msgstr "Hry"
+
+msgid "İş"
+msgstr "Práca"
+
+msgid "Kaydet"
+msgstr "Uložiť"
+
+msgid "Aranıyor"
+msgstr "Vyhľadáva sa"
+
+msgid "GIF indirilemedi"
+msgstr "GIF sa nepodarilo stiahnuť"
+
+msgid "Emoji grubu {}"
+msgstr "Skupina emoji {}"
+
+msgid "Ten rengi"
+msgstr "Odtieň pleti"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Symboly"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Hľadať emoji, pravým tlačidlom zbierať"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Povolenie na čítanie oznámení systému Windows je vypnuté"
+
+msgid "{} bildirim"
+msgstr "{} oznámení"
+
+msgid "Gönderildi"
+msgstr "Odoslané"
+
+msgid "Gönderiliyor"
+msgstr "Odosiela sa"
+
+msgid "Sunucu bulunamadı"
+msgstr "Server sa nenašiel"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Adresa alebo heslo aplikácie neboli prijaté"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Server ukončil pripojenie"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Adresa príjemcu nevyzerá správne"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Zadajte heslo aplikácie znova"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Zadajte svoju adresu a heslo aplikácie"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook a Hotmail vypnuli heslá aplikácií, tieto účty nie je možné pripojiť"
+
+msgid "Bağlanıyor"
+msgstr "Pripája sa"
+
+msgid "Bu postada yazı yok"
+msgstr "Táto správa neobsahuje žiadny text"
+
+msgid "Konu yok"
+msgstr "Bez predmetu"
+
+msgid "{} yeni posta"
+msgstr "{} nových správ"
+
+msgid "Ekler: {}"
+msgstr "Prílohy: {}"
+
+msgid "Gönder"
+msgstr "Odoslať"
+
+msgid "Postanı bağla"
+msgstr "Pripojte svoju poštu"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Počítač sa pripája priamo k vášmu poštovému serveru. Heslo zostáva v trezore Windows, vašu poštu nikto nevidí."
+
+msgid "Posta adresin"
+msgstr "Vaša e-mailová adresa"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Heslo aplikácie (nie vaše bežné heslo)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Kde ho získam?"
+
+msgid "Sunucular"
+msgstr "Servery"
+
+msgid "Yeni posta"
+msgstr "Nová správa"
+
+msgid "Tarayıcıda aç"
+msgstr "Otvoriť v prehliadači"
+
+msgid "Hesaptan çık"
+msgstr "Odhlásiť sa"
+
+msgid "Gelen kutusu boş"
+msgstr "Doručená pošta je prázdna"
+
+msgid "Okumak için bir posta seç"
+msgstr "Vyberte správu na prečítanie"
+
+msgid "Kime: {}"
+msgstr "Komu: {}"
+
+msgid "Kime"
+msgstr "Komu"
+
+msgid "Konu"
+msgstr "Predmet"
+
+msgid "Cevapla"
+msgstr "Odpovedať"
+
+msgid "Yazını buraya yaz"
+msgstr "Sem napíšte správu"
+
+msgid "Her şeye baktın"
+msgstr "Máte všetko prečítané"
+
+msgid "Bildirim ayarları"
+msgstr "Nastavenia oznámení"
+
+msgid "Rahatsız etme"
+msgstr "Nerušiť"
+
+msgid "Hepsini temizle"
+msgstr "Vymazať všetko"
+
+msgid "Bildirim yok"
+msgstr "Žiadne oznámenia"
+
+msgid "İzin sayfasını aç"
+msgstr "Otvoriť stránku povolení"
+
+msgid "Bildirimi kaldır"
+msgstr "Zavrieť oznámenie"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Oznámenia z počítača a pošty na jednom mieste."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Doručená pošta: čítajte, odpovedajte, píšte nové správy."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Otvorí okno s emoji, GIFmi a symbolmi."
+
+msgid "Posta"
+msgstr "Pošta"
+
+msgid "Bilgisayar"
+msgstr "Počítač"
+
+msgid "Bu deftere ad ver"
+msgstr "Pomenujte tento zápisník"
+
+msgid "Defter {}, {} not"
+msgstr "Zápisník {}, {} poznámok"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Pridať položku, stlačte Enter"
+
+msgid "Liste"
+msgstr "Zoznam"
+
+msgid "Hatırlat"
+msgstr "Pripomenúť"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Kedy? Napríklad zajtra 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIFy momentálne nie sú dostupné"
+
+msgid "Güneş arkadaş"
+msgstr "Slnečný kamarát"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Slnko Solis žije na paneli: poskakuje, žmurká, tancuje pri hudbe, v noci spí. Kliknutím sa rozradostí."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Indikátor Solis pre tlačidlá hlasitosti"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Nezobrazuje sa okno hlasitosti Windows, úroveň sa ukáže na ostrovčeku"
+
+msgid "Sabitlenenler"
+msgstr "Pripnuté"
+
+msgid "Tümü"
+msgstr "Všetky"
+
+msgid "Başlat'a sabitle"
+msgstr "Pripnúť do ponuky Štart"
+
+msgid "Başlat'tan kaldır"
+msgstr "Odopnúť z ponuky Štart"
+
+msgid "5 dk sonra"
+msgstr "o 5 min"
+
+msgid "Petrol"
+msgstr "Petrolejová"
+
+msgid "Zeytin"
+msgstr "Olivová"
+
+msgid "Kehribar"
+msgstr "Jantárová"
+
+msgid "Çelik"
+msgstr "Oceľová"
+
+msgid "Kum"
+msgstr "Piesková"
+
+msgid "Gökyüzü"
+msgstr "Nebeská"
+
+msgid "Limon"
+msgstr "Citrónová"
+
+msgid "Kutup ışığı"
+msgstr "Polárna žiara"
+
+msgid "Lagün"
+msgstr "Lagúna"
+
+msgid "Neon"
+msgstr "Neón"
+
+msgid "Böğürtlen"
+msgstr "Lesné plody"
+
+msgid "Pamuk şeker"
+msgstr "Cukrová vata"
+
+msgid "Limonata"
+msgstr "Limonáda"
+
+msgid "Damla"
+msgstr "Kvapka"
+
+msgid "Buğu"
+msgstr "Hmla"
+
+msgid "Billur"
+msgstr "Kremeň"
+
+msgid "Sis"
+msgstr "Opar"
+
+msgid "Göl"
+msgstr "Jazero"
+
+msgid "Hava"
+msgstr "Vzduch"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Pozdĺž panela sa zavesia farebné svetielka"
+
+msgid "Yan uygulamalar"
+msgstr "Bočné aplikácie"
+
+msgid "Yan uygulamalar 2"
+msgstr "Bočné aplikácie 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Bočné aplikácie 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Aplikácie, ktoré ste sem presunuli."
+
+msgid "Kaldır"
+msgstr "Odinštalovať"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Odinštalovať {}?"
+
+msgid "Evet, kaldır"
+msgstr "Áno, odinštalovať"
+
+msgid "Başa taşı"
+msgstr "Presunúť na začiatok"
+
+msgid "Uygulama ayarları"
+msgstr "Nastavenia aplikácie"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows túto aplikáciu neodinštaloval"
+
+msgid "Enerji tasarrufu"
+msgstr "Šetrič energie"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Limity AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Koľko z limitov Claude Code, Codex a Antigravity je vyčerpaných. Kolieskom vyberte program, kliknutím zobrazíte všetky."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex ani Antigravity (agy) sa na tomto počítači nenašli."
+
+msgid "Soruluyor…"
+msgstr "Zisťuje sa…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Obnoví sa o {}"
+
+msgid "{} saatlik limit"
+msgstr "{}-hodinový limit"
+
+msgid "{} günlük limit"
+msgstr "{}-dňový limit"
+
+msgid "Haftalık limit"
+msgstr "Týždenný limit"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Nie ste prihlásení, kliknutím sa prihlásite"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Momentálne neodpovedá"
+
+msgid "Hafif mod"
+msgstr "Pokojný režim"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Ozdoby sa nehýbu, platí to aj pri zapnutom šetriči energie"
+
+msgid "Uygulamayı kapat"
+msgstr "Zavrieť aplikáciu"
+
+msgid "Bar"
+msgstr "Panel"
+
+msgid "Kısayollar"
+msgstr "Skratky"
+
+msgid "Genel"
+msgstr "Všeobecné"
+
+msgid "Tuş ata"
+msgstr "Nastaviť klávesy"
+
+msgid "Tuşlara bas"
+msgstr "Stlačte klávesy"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Kliknite na tlačidlo vpravo a potom stlačte požadované klávesy naraz."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Dokončiť úpravy"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Stlmiť alebo zapnúť mikrofón"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Prehrať alebo pozastaviť hudbu"
+
+msgid "Sonraki parça"
+msgstr "Ďalšia skladba"
+
+msgid "Önceki parça"
+msgstr "Predchádzajúca skladba"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Podržte pritom Ctrl, Alt alebo Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Tieto klávesy potrebuje každý program"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Tieto klávesy píšu {}, vyberte iný kláves"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Tieto klávesy používa Windows alebo iný program"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Počas skúšania zostane panel úloh a klávesy systému Windows nezmenené. Všetko môžete neskôr zmeniť v Nastaveniach."
+
+msgid "Oku"
+msgstr "Prečítať"
+
+msgid "Barın yanında"
+msgstr "Vedľa panela"
+
+msgid "Sol üst köşede"
+msgstr "V ľavom hornom rohu"
+
+msgid "Üst ortada"
+msgstr "Hore v strede"
+
+msgid "Sağ üst köşede"
+msgstr "V pravom hornom rohu"
+
+msgid "Sol alt köşede"
+msgstr "V ľavom dolnom rohu"
+
+msgid "Alt ortada"
+msgstr "Dole v strede"
+
+msgid "Sağ alt köşede"
+msgstr "V pravom dolnom rohu"
+
+msgid "Bildirimlerin yeri"
+msgstr "Miesto zobrazenia upozornení"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Zobrazujú sa tu aj snímky obrazovky. Polohu vlastného okna systému Windows určuje Windows."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Zobrazovať vytvorené snímky obrazovky"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Zobrazovať prichádzajúce upozornenia"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Na niekoľko sekúnd na mieste, ktoré vyberiete nižšie"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Počet upozornení na ikonách"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Zmizne, keď sa pozriete na aplikáciu"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc pre zrušenie, Backspace pre vymazanie"
+
+msgid "Kendi kısayolların"
+msgstr "Vaše vlastné skratky"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Jednotky počasia"
+
+msgid "Bu ekranda gizle"
+msgstr "Skryť na tejto obrazovke"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Skryté na tejto obrazovke"
+
+msgid "Klavye dili"
+msgstr "Jazyk klávesnice"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Prejsť na nastavenia jazyka a klávesnice"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Jazyk, v ktorom píšete. Kliknutím alebo rolovaním prepnete na inú klávesnicu."
+
+msgid "Windows'un rengi"
+msgstr "Farba systému Windows"
+
+msgid "GIF ara"
+msgstr "Hľadať GIFy"
+
+msgid "İfade ara"
+msgstr "Hľadať kaomoji"
+
+msgid "Sembol ara"
+msgstr "Hľadať symboly"
+
+msgid "Kendi renk geçişin"
+msgstr "Vlastný prechod"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Kliknite do prázdna: nový bod. Potiahnutím nadol sa zmaže."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Namiešajte si farby panela pomocou bodov"
+
+msgid "Renk noktası {}"
+msgstr "Farebný bod {}"
+
+msgid "Renk tonu"
+msgstr "Odtieň"
+
+msgid "Noktayı sil"
+msgstr "Odstrániť bod"
+
+msgid "Ters çevir"
+msgstr "Obrátiť"
+
+msgid "Rastgele"
+msgstr "Náhodne"
+
+msgid "Sadece logolar"
+msgstr "Iba ikony"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Lišta ukazuje iba aplikácie; widgety zostanú uložené a vrátia sa s iným štýlom."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

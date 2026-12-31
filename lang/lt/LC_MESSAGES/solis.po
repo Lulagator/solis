@@ -1,0 +1,3477 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: lt\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} grąžino {}"
+
+msgid "Yeni ay"
+msgstr "Jaunatis"
+
+msgid "Hilal"
+msgstr "Priešpilnis"
+
+msgid "İlk dördün"
+msgstr "Pirmas ketvirtis"
+
+msgid "Şişkin ay"
+msgstr "Priešpilnis"
+
+msgid "Dolunay"
+msgstr "Pilnatis"
+
+msgid "Son dördün"
+msgstr "Paskutinis ketvirtis"
+
+msgid "Günaydın"
+msgstr "Labas rytas"
+
+msgid "İyi günler"
+msgstr "Laba diena"
+
+msgid "İyi akşamlar"
+msgstr "Labas vakaras"
+
+msgid "İyi geceler"
+msgstr "Labanakt"
+
+msgid "Londra"
+msgstr "Londonas"
+
+msgid "Seul"
+msgstr "Seulas"
+
+msgid "Sidney"
+msgstr "Sidnėjus"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} val. {} min"
+
+msgid "{} g {} sa"
+msgstr "{} d. {} val."
+
+msgid "Klasör"
+msgstr "Aplankas"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Šios ausinės veikia su USB imtuvu. Įjunk jas savo mygtuku."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Tiesiog įjunk šį įrenginį, jis prisijungs pats."
+
+msgid "ayrılıyor…"
+msgstr "atjungiama…"
+
+msgid "bağlanıyor…"
+msgstr "jungiamasi…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Įjunk įrenginio susiejimo režimą. Ieškoma…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Susiejama…"
+
+msgid "Bağlandı"
+msgstr "Prisijungta"
+
+msgid "Bağlantı kesildi"
+msgstr "Atjungta"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Nepavyko prisijungti. Įsitikink, kad įrenginys įjungtas ir yra netoliese."
+
+msgid "Eşleştirildi."
+msgstr "Susieta."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Nepavyko susieti. Jei įrenginys prašo kodo, naudok Windows nustatymus iš krumpliaračio viršuje dešinėje."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Ekrano kopija {}.png"
+
+msgid "Gün doğumu"
+msgstr "Saulėtekis"
+
+msgid "Gün batımı"
+msgstr "Saulėlydis"
+
+msgid "Gün uzunluğu"
+msgstr "Dienos ilgumas"
+
+msgid "En yüksek UV"
+msgstr "Didžiausias UV"
+
+msgid "Bugün"
+msgstr "Šiandien"
+
+msgid "{}, {} gün"
+msgstr "{}, {} d."
+
+msgid "Aydınlık"
+msgstr "Apšvietimas"
+
+msgid "{} gün kaldı"
+msgstr "Liko {} d."
+
+msgid "Hissedilen {}"
+msgstr "Jaučiama {}"
+
+msgid "Nem %{}"
+msgstr "Drėgmė {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Smulkios dulkės (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "Dulkės (PM10)"
+
+msgid "Ozon"
+msgstr "Ozonas"
+
+msgid "Süre"
+msgstr "Trukmė"
+
+msgid "Bitti"
+msgstr "Baigta"
+
+msgid "Tamam"
+msgstr "Gerai"
+
+msgid "Duraklat"
+msgstr "Pristabdyti"
+
+msgid "Sürdür"
+msgstr "Tęsti"
+
+msgid "Bitir"
+msgstr "Baigti"
+
+msgid "Başlat"
+msgstr "Pradėti"
+
+msgid "Mola"
+msgstr "Pertrauka"
+
+msgid "Çalışma"
+msgstr "Darbas"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Tęsti automatiškai"
+
+msgid "Sıfırla"
+msgstr "Atstatyti"
+
+msgid "Durdur"
+msgstr "Stabdyti"
+
+msgid "Kurulu"
+msgstr "Nustatyta"
+
+msgid "Kapalı"
+msgstr "Išjungta"
+
+msgid "{} sonra çalacak"
+msgstr "Skambės po {}"
+
+msgid "Saat"
+msgstr "Valanda"
+
+msgid "Dakika"
+msgstr "Minutė"
+
+msgid "Her gün çalsın"
+msgstr "Skambėti kasdien"
+
+msgid "Alarmı kapat"
+msgstr "Išjungti žadintuvą"
+
+msgid "Alarmı kur"
+msgstr "Nustatyti žadintuvą"
+
+msgid "sonra mesai bitiyor"
+msgstr "iki darbo pabaigos"
+
+msgid "Bugünkü mesai"
+msgstr "Šiandienos darbas"
+
+msgid "Çıkış saati"
+msgstr "Išėjimo laikas"
+
+msgid "Bugün {}"
+msgstr "Šiandien {}"
+
+msgid "Haber ver"
+msgstr "Pranešti man"
+
+msgid "Ara verdim"
+msgstr "Padariau pertrauką"
+
+msgid "Adım"
+msgstr "Žingsnis"
+
+msgid "Artır"
+msgstr "Padidinti"
+
+msgid "Azalt"
+msgstr "Sumažinti"
+
+msgid "Bugün başla"
+msgstr "Pradėti šiandien"
+
+msgid "{} günlük seri"
+msgstr "{} d. serija"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Naujas įprotis, spausk Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Skaityk, sportuok… Pažymėk kasdien ir augink seriją."
+
+msgid "/ {} bardak"
+msgstr "/ {} stiklinės"
+
+msgid "Günlük hedef"
+msgstr "Dienos tikslas"
+
+msgid "{} açık"
+msgstr "Veikia {}"
+
+msgid "İşlemci"
+msgstr "Procesorius"
+
+msgid "Bellek"
+msgstr "Atmintis"
+
+msgid "Ekran kartı"
+msgstr "Vaizdo plokštė"
+
+msgid "Disk"
+msgstr "Diskas"
+
+msgid "{} işlem"
+msgstr "{} procesai"
+
+msgid "Yerel disk"
+msgstr "Vietinis diskas"
+
+msgid "{} toplam"
+msgstr "Iš viso {}"
+
+msgid "{} boş"
+msgstr "Laisva {}"
+
+msgid "Bağlantı yok"
+msgstr "Nėra ryšio"
+
+msgid "Bağlı"
+msgstr "Prisijungta"
+
+msgid "Bağlı değil"
+msgstr "Neprisijungta"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Prisijungta, baterijos nerodo"
+
+msgid "%{} şarj"
+msgstr "{}% baterijos"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Šiame kompiuteryje nėra Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Nėra susietų įrenginių. Gali pridėti per rodyklę ant Bluetooth plytelės greitajame skydelyje."
+
+msgid "Gecikmeli"
+msgstr "Vėluoja"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Kaina gali vėluoti"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nepavyko gauti kainos. Netrukus bus bandoma dar kartą."
+
+msgid "Yükleniyor…"
+msgstr "Įkeliama…"
+
+msgid "Okunuyor…"
+msgstr "Skaitoma…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Auksas"
+
+msgid "ALTIN"
+msgstr "AUKSAS"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Spustelėk eilutę, kad nukopijuotum rezultatą."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nepavyko gauti naujienų. Netrukus bus bandoma dar kartą."
+
+msgid "Son indirilenler"
+msgstr "Naujausi atsisiuntimai"
+
+msgid "Son dosyalar"
+msgstr "Naujausi failai"
+
+msgid "Henüz dosya yok"
+msgstr "Failų dar nėra"
+
+msgid "Aç"
+msgstr "Atidaryti"
+
+msgid "Hepsi bitti"
+msgstr "Viskas atlikta"
+
+msgid "{} iş kaldı"
+msgstr "Liko {} užd."
+
+msgid "Yerel IP"
+msgstr "Vietinis IP"
+
+msgid "Ağ geçidi"
+msgstr "Šliuzas"
+
+msgid "Bağlantı hızı"
+msgstr "Ryšio sparta"
+
+msgid "Gecikme"
+msgstr "Delsa"
+
+msgid "Cevap yok"
+msgstr "Nėra atsakymo"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Laukiama orų…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Pirmiausia įrašyk savo miestą kortelėje \"Penkių dienų orai\"."
+
+msgid "düşük"
+msgstr "žemas"
+
+msgid "orta"
+msgstr "vidutinis"
+
+msgid "yüksek"
+msgstr "didelis"
+
+msgid "çok yüksek"
+msgstr "labai didelis"
+
+msgid "aşırı"
+msgstr "ekstremalus"
+
+msgid "Aynı saat"
+msgstr "Tas pats laikas"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} val.{} {}"
+
+msgid "ileri"
+msgstr "pirmyn"
+
+msgid "geri"
+msgstr "atgal"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Nustatymai"
+
+msgid "settings windows"
+msgstr "nustatymai settings windows"
+
+msgid "Ekran"
+msgstr "Ekranas"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "raiška mastelis monitorius atnaujinimo dažnis ekranas display"
+
+msgid "Gece ışığı"
+msgstr "Naktinė šviesa"
+
+msgid "mavi ışık night light"
+msgstr "mėlyna šviesa night light"
+
+msgid "Ses"
+msgstr "Garsas"
+
+msgid "hoparlör mikrofon sound"
+msgstr "garsiakalbis mikrofonas garsas sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Garso maišytuvas"
+
+msgid "uygulama sesi mixer"
+msgstr "programos garsas maišytuvas mixer"
+
+msgid "Bildirimler"
+msgstr "Pranešimai"
+
+msgid "rahatsız etme notifications"
+msgstr "netrukdyti pranešimai notifications"
+
+msgid "Güç ve pil"
+msgstr "Maitinimas ir baterija"
+
+msgid "uyku ekran kapanma power"
+msgstr "miegas ekrano išjungimas maitinimas power"
+
+msgid "Depolama"
+msgstr "Saugykla"
+
+msgid "disk alanı temizlik storage"
+msgstr "disko vieta valymas saugykla storage"
+
+msgid "Çoklu görev"
+msgstr "Daugiafunkcis darbas"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "langų pritraukimas virtualus darbalaukis multitasking"
+
+msgid "Pano"
+msgstr "Iškarpinė"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "kopijuoti istorija iškarpinė clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Apie"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "kompiuterio pavadinimas versija procesorius apie about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth ir įrenginiai"
+
+msgid "kulaklık eşleştir"
+msgstr "ausinės susieti bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Spausdintuvai ir skaitytuvai"
+
+msgid "Fare"
+msgstr "Pelė"
+
+msgid "imleç hızı mouse"
+msgstr "žymeklio greitis pelė mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Jutiklinis kilimėlis"
+
+msgid "Klavye ve yazma"
+msgstr "Rašymas"
+
+msgid "typing keyboard"
+msgstr "klaviatūra rašymas keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Tinklas ir internetas"
+
+msgid "network bağlantı"
+msgstr "tinklas ryšys network"
+
+msgid "kablosuz wifi internet"
+msgstr "belaidis wifi internetas"
+
+msgid "kablolu ip dns"
+msgstr "laidinis ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "Mobilioji prieigos taškas"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot interneto bendrinimas"
+
+msgid "Kişiselleştirme"
+msgstr "Personalizavimas"
+
+msgid "tema personalization"
+msgstr "tema personalizavimas theme"
+
+msgid "Arka plan"
+msgstr "Fonas"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "darbalaukio fonas tapetai wallpaper"
+
+msgid "Renkler"
+msgstr "Spalvos"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "tamsus šviesus režimas akcentas spalvos colors"
+
+msgid "Kilit ekranı"
+msgstr "Užrakinimo ekranas"
+
+msgid "Yazı tipleri"
+msgstr "Šriftai"
+
+msgid "Yüklü uygulamalar"
+msgstr "Įdiegtos programos"
+
+msgid "kaldır sil program ekle apps"
+msgstr "pašalinti ištrinti pridėti programas apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Numatytosios programos"
+
+msgid "tarayıcı default apps"
+msgstr "naršyklė numatytosios programos"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Paleisties programos"
+
+msgid "açılışta startup"
+msgstr "paleisti prisijungiant startup"
+
+msgid "Hesap bilgileri"
+msgstr "Tavo informacija"
+
+msgid "account kullanıcı"
+msgstr "paskyra naudotojas account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Prisijungimo parinktys"
+
+msgid "parola pin parmak izi"
+msgstr "slaptažodis pin piršto atspaudas"
+
+msgid "Tarih ve saat"
+msgstr "Data ir laikas"
+
+msgid "saat dilimi time"
+msgstr "laiko juosta laikrodis time"
+
+msgid "Dil ve bölge"
+msgstr "Kalba ir regionas"
+
+msgid "language klavye düzeni"
+msgstr "kalba klaviatūros išdėstymas"
+
+msgid "Oyun modu"
+msgstr "Žaidimų režimas"
+
+msgid "Erişilebilirlik"
+msgstr "Pritaikymas neįgaliesiems"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "didinamasis stiklas teksto dydis accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Privatumas ir saugumas"
+
+msgid "izinler privacy"
+msgstr "leidimai privatumas privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows sauga"
+
+msgid "virüs defender antivirüs security"
+msgstr "virusas defender antivirusinė security"
+
+msgid "güncelleme güncelle"
+msgstr "atnaujinimai updates"
+
+msgid "Kurtarma"
+msgstr "Atkūrimas"
+
+msgid "sıfırla format recovery"
+msgstr "atstatyti formatuoti atkūrimas recovery"
+
+msgid "Kopyala"
+msgstr "Kopijuoti"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Paslėpta, gali būti slaptažodis"
+
+msgid "{} satır"
+msgstr "{} eil."
+
+msgid "{} dosya"
+msgstr "{} fail."
+
+msgid "Dosya"
+msgstr "Failas"
+
+msgid "Yapıştırılamadı"
+msgstr "Nepavyko įklijuoti"
+
+msgid "Dolar"
+msgstr "Doleris"
+
+msgid "Sterlin"
+msgstr "Svaras"
+
+msgid "Gram altın"
+msgstr "Gramas aukso"
+
+msgid "Gün"
+msgstr "Diena"
+
+msgid "Hafta"
+msgstr "Savaitė"
+
+msgid "Ay"
+msgstr "Mėnuo"
+
+msgid "Yıl"
+msgstr "Metai"
+
+msgid "fiyat bulunamadı"
+msgstr "kaina nerasta"
+
+msgid "Klasör dolu"
+msgstr "Aplankas pilnas"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Telpa daugiausia {} programų"
+
+msgid "Ekle"
+msgstr "Pridėti"
+
+msgid "Klasörden bara taşı"
+msgstr "Perkelti iš aplanko į juostą"
+
+msgid "Klasörden sil"
+msgstr "Pašalinti iš aplanko"
+
+msgid "Aç ve adını değiştir"
+msgstr "Atidaryti ir pervadinti"
+
+msgid "Uygulama ekle"
+msgstr "Pridėti programų"
+
+msgid "Klasörü dağıt"
+msgstr "Išgrupuoti aplanką"
+
+msgid "Hangi klasöre?"
+msgstr "Į kurį aplanką?"
+
+msgid "Yeni klasör"
+msgstr "Naujas aplankas"
+
+msgid "Cevap çok büyük"
+msgstr "Atsakymas per didelis"
+
+msgid "{} iş seni bekliyor"
+msgstr "Laukia {} užd."
+
+msgid "Şehir seç"
+msgstr "Pasirink miestą"
+
+msgid "Ulaşılamadı"
+msgstr "Nepasiekiama"
+
+msgid "Aranıyor…"
+msgstr "Ieškoma…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Vietovės tokiu pavadinimu nerasta."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Nepavyko pasiekti orų tarnybos."
+
+msgid "Hava durumu alınamadı."
+msgstr "Nepavyko gauti orų."
+
+msgid "Dün"
+msgstr "Vakar"
+
+msgid "Yarın"
+msgstr "Rytoj"
+
+msgid "Renk kopyalanamadı"
+msgstr "Nepavyko nukopijuoti spalvos"
+
+msgid "Renk kopyalandı"
+msgstr "Spalva nukopijuota"
+
+msgid "Yazı bulunamadı"
+msgstr "Teksto nerasta"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Pabandyk pasirinkti šiek tiek didesnę sritį"
+
+msgid "Yazı kopyalandı"
+msgstr "Tekstas nukopijuotas"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Nepavyko nukopijuoti teksto"
+
+msgid "Yazı okunamadı"
+msgstr "Nepavyko perskaityti teksto"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Windows nėra įdiegtos teksto atpažinimo kalbos"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Pasirinkta sritis per didelė"
+
+msgid "Şarj oluyor"
+msgstr "Įkraunama"
+
+msgid "Pille çalışıyor"
+msgstr "Veikia su baterija"
+
+msgid "Pil"
+msgstr "Baterija"
+
+msgid "Masaüstünü göster"
+msgstr "Rodyti darbalaukį"
+
+msgid "Hepsi"
+msgstr "Visi"
+
+msgid "En çok 3 simge"
+msgstr "Iki 3 piktogramų"
+
+msgid "En çok 5 simge"
+msgstr "Iki 5 piktogramų"
+
+msgid "En çok 8 simge"
+msgstr "Iki 8 piktogramų"
+
+msgid "En çok 12 simge"
+msgstr "Iki 12 piktogramų"
+
+msgid "Yalnızca kapak"
+msgstr "Tik viršelis"
+
+msgid "Kısa"
+msgstr "Trumpas"
+
+msgid "Orta"
+msgstr "Vidutinis"
+
+msgid "Uzun"
+msgstr "Ilgas"
+
+msgid "Dar"
+msgstr "Siauras"
+
+msgid "Geniş"
+msgstr "Platus"
+
+msgid "Çok geniş"
+msgstr "Labai platus"
+
+msgid "Bir saat"
+msgstr "Viena valanda"
+
+msgid "İki saat"
+msgstr "Dvi valandos"
+
+msgid "Üç saat"
+msgstr "Trys valandos"
+
+msgid "Yalnızca sayı"
+msgstr "Tik skaičius"
+
+msgid "Yalnızca grafik"
+msgstr "Tik grafikas"
+
+msgid "Yazısız"
+msgstr "Be teksto"
+
+msgid "Yalnızca simge"
+msgstr "Tik piktograma"
+
+msgid "Kendiliğinden"
+msgstr "Automatinis"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Vilk kraštą, kad pakeistum dydį"
+
+msgid "Kartını aç"
+msgstr "Atidaryti kortelę"
+
+msgid "Paneli aç"
+msgstr "Atidaryti skydelį"
+
+msgid "Windows tepsisini göster"
+msgstr "Rodyti Windows dėklą"
+
+msgid "Baştan başlat"
+msgstr "Pradėti iš naujo"
+
+msgid "Bir bardak azalt"
+msgstr "Viena stikline mažiau"
+
+msgid "Hisse listesini düzenle"
+msgstr "Redaguoti akcijų sąrašą"
+
+msgid "Genişlik"
+msgstr "Plotis"
+
+msgid "Bardan kaldır"
+msgstr "Pašalinti iš juostos"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Datos ir laiko nustatymai"
+
+msgid "Ses ayarlarına git"
+msgstr "Garso nustatymai"
+
+msgid "Ekran ayarlarına git"
+msgstr "Ekrano nustatymai"
+
+msgid "Renk ayarlarına git"
+msgstr "Spalvų nustatymai"
+
+msgid "Ağ ayarlarına git"
+msgstr "Tinklo nustatymai"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth nustatymai"
+
+msgid "Güç ayarlarına git"
+msgstr "Maitinimo nustatymai"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Pranešimų nustatymai"
+
+msgid "Pano ayarlarına git"
+msgstr "Iškarpinės nustatymai"
+
+msgid "Depolama ayarlarına git"
+msgstr "Saugyklos nustatymai"
+
+msgid "Ayarlara git"
+msgstr "Atidaryti nustatymus"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Atidaryti Užduočių tvarkytuvą"
+
+msgid "Profiller"
+msgstr "Profiliai"
+
+msgid "Profil ekle veya sil"
+msgstr "Pridėti arba ištrinti profilius"
+
+msgid "Pencere düzenleri"
+msgstr "Langų išdėstymai"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Išsaugoti arba ištrinti išdėstymus"
+
+msgid "Barı düzenle"
+msgstr "Redaguoti juostą"
+
+msgid "Görev Yöneticisi"
+msgstr "Užduočių tvarkytuvas"
+
+msgid "Solis'i kapat"
+msgstr "Uždaryti Solis"
+
+msgid "Yeni pencere"
+msgstr "Naujas langas"
+
+msgid "Yönetici olarak aç"
+msgstr "Paleisti administratoriaus teisėmis"
+
+msgid "Dosya konumunu aç"
+msgstr "Atidaryti failo vietą"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Atsegti"
+
+msgid "Bara sabitle"
+msgstr "Prisegti prie juostos"
+
+msgid "Klasöre koy"
+msgstr "Įdėti į aplanką"
+
+msgid "Geri getir"
+msgstr "Atkurti"
+
+msgid "Küçült"
+msgstr "Sumažinti"
+
+msgid "Önceki boyuta getir"
+msgstr "Atkurti dydį"
+
+msgid "Ekranı kapla"
+msgstr "Išskleisti"
+
+msgid "Pencereyi kapat"
+msgstr "Uždaryti langą"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Uždaryti visus {} langus"
+
+msgid "Kapanmaya zorla"
+msgstr "Priverstinai uždaryti"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Neišsaugotas darbas bus prarastas"
+
+msgid "Evet, zorla kapat"
+msgstr "Taip, uždaryti"
+
+msgid "Vazgeç"
+msgstr "Atšaukti"
+
+msgid "Arka planda çalışan yok"
+msgstr "Fone niekas neveikia"
+
+msgid "Sistem sesleri"
+msgstr "Sistemos garsai"
+
+msgid "Gündem"
+msgstr "Pagrindinės naujienos"
+
+msgid "Dünya"
+msgstr "Pasaulis"
+
+msgid "Ekonomi"
+msgstr "Verslas"
+
+msgid "Spor"
+msgstr "Sportas"
+
+msgid "Bilim ve teknoloji"
+msgstr "Mokslas ir technologijos"
+
+msgid "Sağlık"
+msgstr "Sveikata"
+
+msgid "Kültür ve sanat"
+msgstr "Kultūra ir menas"
+
+msgid "Profil eklenemedi"
+msgstr "Nepavyko pridėti profilio"
+
+msgid "En çok {} profil olabilir"
+msgstr "Gali turėti iki {} profilių"
+
+msgid "Açık"
+msgstr "Įjungta"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Išsaugoti juostą nauju pavadinimu, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Dabartinė juosta taps tavo pirmuoju profiliu. Tada pridėk antrą ir pakeisk juostą. Kiekvienas profilis įsimena savo sąranką."
+
+msgid "Ağ"
+msgstr "Tinklas"
+
+msgid "Ses çıkışı"
+msgstr "Garso išvestis"
+
+msgid "Güç modu"
+msgstr "Maitinimo režimas"
+
+msgid "Koyu mod"
+msgstr "Tamsusis režimas"
+
+msgid "Uyanık tut"
+msgstr "Neleisti užmigti"
+
+msgid "Mikrofon"
+msgstr "Mikrofonas"
+
+msgid "Ekran alıntısı"
+msgstr "Ekrano karpymas"
+
+msgid "Yansıt"
+msgstr "Projektuoti"
+
+msgid "Odaklan"
+msgstr "Susikaupimas"
+
+msgid "Simgeler"
+msgstr "Piktogramos"
+
+msgid "Ekranı kapat"
+msgstr "Išjungti ekraną"
+
+msgid "Masaüstü"
+msgstr "Darbalaukis"
+
+msgid "Kilitle"
+msgstr "Užrakinti"
+
+msgid "Dosyalar"
+msgstr "Failai"
+
+msgid "Kopyalandı."
+msgstr "Nukopijuota."
+
+msgid "Kopyalandı"
+msgstr "Nukopijuota"
+
+msgid "Yeni cihaz ekle"
+msgstr "Pridėti naują įrenginį"
+
+msgid "Ağları yeniden ara"
+msgstr "Ieškoti tinklų dar kartą"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi išjungtas"
+
+msgid "Alıcı yok"
+msgstr "Nėra adapterio"
+
+msgid "Cihaz yok"
+msgstr "Nėra įrenginio"
+
+msgid "Verimli"
+msgstr "Taupus"
+
+msgid "Dengeli"
+msgstr "Subalansuotas"
+
+msgid "Performans"
+msgstr "Našumo"
+
+msgid "Bilinmiyor"
+msgstr "Nežinoma"
+
+msgid "Uyumayacak"
+msgstr "Neužmigs"
+
+msgid "Takılı değil"
+msgstr "Neprijungta"
+
+msgid "{} dakika"
+msgstr "{} min."
+
+msgid "Görünüyor"
+msgstr "Matoma"
+
+msgid "Gizli"
+msgstr "Paslėpta"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Prisijungta, spustelėk norėdamas atjungti"
+
+msgid "Parolalı"
+msgstr "Apsaugotas"
+
+msgid "Parolasız"
+msgstr "Atviras"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Laidinis, yra internetas"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Laidinis, nėra interneto"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi išjungtas."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Nėra tinklo ryšio."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Spustelėk adresą, kad nukopijuotum."
+
+msgid "{}, şarj %{}"
+msgstr "{}, baterija {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Šiame kompiuteryje Bluetooth adapterio nerasta."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth išjungtas."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Nėra susietų įrenginių."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Spustelėk, kad susietum"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Neprijungta jokia garso išvestis."
+
+msgid "Güç planı"
+msgstr "Maitinimo planas"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Antras ekranas neprijungtas."
+
+msgid "Yeni cihaz"
+msgstr "Naujas įrenginys"
+
+msgid "Güç"
+msgstr "Maitinimas"
+
+msgid "Az önce"
+msgstr "Ką tik"
+
+msgid "{} dk önce"
+msgstr "Prieš {} min"
+
+msgid "{} sa önce"
+msgstr "Prieš {} val."
+
+msgid "{} gün önce"
+msgstr "Prieš {} d."
+
+msgid "Düzen kaydedilemedi"
+msgstr "Nepavyko išsaugoti išdėstymo"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Gali turėti iki {} išdėstymų"
+
+msgid "Açılıyor"
+msgstr "Atidaroma"
+
+msgid "Yerleşti"
+msgstr "Vietoje"
+
+msgid "{} pencere"
+msgstr "{} lang."
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Suteik išdėstymui pavadinimą, spausk Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Tik kompiuterio ekranas"
+
+msgid "Yinele"
+msgstr "Dubliuoti"
+
+msgid "Genişlet"
+msgstr "Išplėsti"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Tik antras ekranas"
+
+msgid "En iyi güç verimliliği"
+msgstr "Didžiausias energijos taupymas"
+
+msgid "En iyi performans"
+msgstr "Didžiausias našumas"
+
+msgid "Sesi kapat veya aç"
+msgstr "Nutildyti arba įjungti garsą"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "garsas nutildyti tylu sound"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Perjungti tamsųjį režimą"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "tamsus šviesus tema dark"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Perjungti naktinę šviesą"
+
+msgid "gece ışığı mavi göz"
+msgstr "naktinė šviesa mėlyna akys"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Neleisti kompiuteriui užmigti"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "nemiegoti budėti sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "išjungti ekraną monitorius"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Užrakinti kompiuterį"
+
+msgid "kilitle kilit lock"
+msgstr "užrakinti užraktas lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "darbalaukis sumažinti visus langus"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Pradėti arba pristabdyti Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro susikaupti darbas laikmatis"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} rezultatas. Enter nukopijuoja."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Laikmatis: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter paleidžia"
+
+msgid "Parlaklık"
+msgstr "Ryškumas"
+
+msgid "Enter uygular"
+msgstr "Enter pritaiko"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter nukopijuoja."
+
+msgid "Kurlar alınıyor…"
+msgstr "Gaunami valiutų kursai…"
+
+msgid "Birazdan burada görünür"
+msgstr "Netrukus čia pasirodys"
+
+msgid "Komut"
+msgstr "Komanda"
+
+msgid "Uygulama"
+msgstr "Programa"
+
+msgid "Windows ayarı"
+msgstr "Windows nustatymas"
+
+msgid "Web'de ara: {}"
+msgstr "Ieškoti internete: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Atidaroma numatytojoje naršyklėje"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Pridėti prie užduočių: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Į sąrašą dinaminėje saloje"
+
+msgid "Bugün boş"
+msgstr "Šiandien tuščia"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Numesk failus ant juostos ir jie lauks čia. Tada vilk juos kur nori."
+
+msgid "Boşalt"
+msgstr "Išvalyti"
+
+msgid "Yapıştırıldı"
+msgstr "Įklijuota"
+
+msgid "Eklenemedi"
+msgstr "Nepavyko pridėti"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Iškarpinėje nėra tinkamo teksto"
+
+msgid "Eklenmedi"
+msgstr "Nepridėta"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Gali būti slaptažodis. Jei ne, įklijuok į laukelį kortelėje."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Tekstas iškarpinėje per ilgas"
+
+msgid "Metin kopyalanamadı"
+msgstr "Nepavyko nukopijuoti teksto"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Nauja iškarpa, spausk Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Pridėk dažnai rašomus tekstus: adresą, parašą, paruoštą atsakymą. Spustelėjus įklijuojama ten, kur rašai."
+
+msgid "Panodakini ekle"
+msgstr "Pridėti iš iškarpinės"
+
+msgid "Alt"
+msgstr "Apačioje"
+
+msgid "Üst"
+msgstr "Viršuje"
+
+msgid "Sol"
+msgstr "Kairėje"
+
+msgid "Sağ"
+msgstr "Dešinėje"
+
+msgid "Barın yeri"
+msgstr "Juostos vieta"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Slėpti Windows užduočių juostą"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Ji sugrįžta uždarius Solis"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Slėpti, kai langas išskleistas"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Perkelk pelę prie ekrano krašto, kad grąžintum"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win klavišas atidaro Programas"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Išjungus atidaro Windows Pradžios meniu"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis rodo Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Su paieškos ir uždarymo mygtukais"
+
+msgid "Her widget kendi renginde"
+msgstr "Kiekvienas valdiklis savo spalva"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Išjungus visi naudoja akcento spalvą"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Palikti matuoklius gyvus"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Išjungus jie atsinaujina užvedus pelę ant juostos"
+
+msgid "Masaüstü düğmesi"
+msgstr "Darbalaukio mygtukas"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Plona juostelė juostos gale"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Garsas žadintuvams ir laikmačiams"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Trumpas garsas pasibaigus laikui"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Paleisti kartu su kompiuteriu"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Juosta bus paruošta prisijungus"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Juosta visuose ekranuose"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Kiekviename, kai prijungti keli"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis atidaro Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Kopijos lieka atmintyje, prisegtos išsaugomos"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Iš ten jas galima vilkti bet kur"
+
+msgid "Otomatik"
+msgstr "Automatinis"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Tokio lango ar programos nėra"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Neatidaryta, atleisk kad atidarytum"
+
+msgid "Duvar kağıdı"
+msgstr "Tapetas"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Tapetas, šviesus"
+
+msgid "Windows'a uyan"
+msgstr "Pagal Windows"
+
+msgid "Cam"
+msgstr "Stiklas"
+
+msgid "Cam, açık"
+msgstr "Stiklas, šviesus"
+
+msgid "Grafit"
+msgstr "Grafitas"
+
+msgid "Tam siyah"
+msgstr "Gryna juoda"
+
+msgid "Gece mavisi"
+msgstr "Vidurnaktis"
+
+msgid "Orman"
+msgstr "Miškas"
+
+msgid "Mürdüm"
+msgstr "Slyva"
+
+msgid "Kahve"
+msgstr "Kava"
+
+msgid "Vişne"
+msgstr "Vyšnia"
+
+msgid "Kâğıt"
+msgstr "Popierius"
+
+msgid "Bulut"
+msgstr "Debesis"
+
+msgid "Nane"
+msgstr "Mėta"
+
+msgid "Lavanta"
+msgstr "Levanda"
+
+msgid "Şeftali"
+msgstr "Persikas"
+
+msgid "Gül"
+msgstr "Rožė"
+
+msgid "Temanınki"
+msgstr "Iš temos"
+
+msgid "Mavi"
+msgstr "Mėlyna"
+
+msgid "Turkuaz"
+msgstr "Turkis"
+
+msgid "Yeşil"
+msgstr "Žalia"
+
+msgid "Sarı"
+msgstr "Geltona"
+
+msgid "Turuncu"
+msgstr "Oranžinė"
+
+msgid "Kırmızı"
+msgstr "Raudona"
+
+msgid "Pembe"
+msgstr "Rožinė"
+
+msgid "Mor"
+msgstr "Violetinė"
+
+msgid "Renksiz"
+msgstr "Be spalvos"
+
+msgid "Yumuşak"
+msgstr "Minkštas"
+
+msgid "Yuvarlak"
+msgstr "Apvalus"
+
+msgid "Köşeli"
+msgstr "Aštrus"
+
+msgid "Adacıklar"
+msgstr "Salos"
+
+msgid "Tek şerit"
+msgstr "Juostelė"
+
+msgid "Zeminsiz"
+msgstr "Be fono"
+
+msgid "Klasik"
+msgstr "Klasikinis"
+
+msgid "Zar at"
+msgstr "Mesti kauliuką"
+
+msgid "Yazı tura"
+msgstr "Mesti monetą"
+
+msgid "Karar ver"
+msgstr "Nuspręsti"
+
+msgid "gün"
+msgstr "d."
+
+msgid "yılbaşına"
+msgstr "iki naujųjų"
+
+msgid "{} gün"
+msgstr "{} d."
+
+msgid "Mola zamanı"
+msgstr "Laikas pertraukai"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro baigėsi"
+
+msgid "Çalışma zamanı"
+msgstr "Laikas dirbti"
+
+msgid "Mola bitti"
+msgstr "Pertrauka baigėsi"
+
+msgid "çalış"
+msgstr "darbas"
+
+msgid "mola"
+msgstr "pertrauka"
+
+msgid "DİSK"
+msgstr "DISKAS"
+
+msgid "işlem"
+msgstr "procesai"
+
+msgid "boş"
+msgstr "laisva"
+
+msgid "{} disk"
+msgstr "{} disk."
+
+msgid "Dosya yok"
+msgstr "Failų nėra"
+
+msgid "Habere ulaşılamadı"
+msgstr "Naujienos nepasiekiamos"
+
+msgid "Yazı yok"
+msgstr "Teksto nėra"
+
+msgid "Gizli yazı"
+msgstr "Paslėptas tekstas"
+
+msgid "Biraz ara ver"
+msgstr "Padaryk trumpą pertrauką"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Dirbi jau {} min. be pertraukos"
+
+msgid "Kapat"
+msgstr "Uždaryti"
+
+msgid "Yok"
+msgstr "Nėra"
+
+msgid "Sessiz"
+msgstr "Nutildyta"
+
+msgid "İş yok"
+msgstr "Užduočių nėra"
+
+msgid "bugün"
+msgstr "šiandien"
+
+msgid "yarın"
+msgstr "rytoj"
+
+msgid "gecikti"
+msgstr "vėluoja"
+
+msgid "Tarihli iş yok"
+msgstr "Nėra užduočių su data"
+
+msgid "{}, {} sonra"
+msgstr "{}, po {}"
+
+msgid "yağış"
+msgstr "lietus"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Nėra rodmenų"
+
+msgid "doğuş"
+msgstr "saulėtekis"
+
+msgid "batış"
+msgstr "saulėlydis"
+
+msgid "Süre doldu"
+msgstr "Laikas baigėsi"
+
+msgid "Not ekle"
+msgstr "Pridėti pastabą"
+
+msgid "kapalı"
+msgstr "išjungta"
+
+msgid "{} çıkış"
+msgstr "{} pabaiga"
+
+msgid "Mesai bitti"
+msgstr "Darbas baigėsi"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Pridėti įprotį"
+
+msgid "Yazı"
+msgstr "Herbas"
+
+msgid "Tura"
+msgstr "Skaičius"
+
+msgid "Evet"
+msgstr "Taip"
+
+msgid "Hayır"
+msgstr "Ne"
+
+msgid "Bir bardak ekle"
+msgstr "Pridėti stiklinę"
+
+msgid "Bakılıyor…"
+msgstr "Tikrinama…"
+
+msgid "İndiriliyor…"
+msgstr "Atsisiunčiama…"
+
+msgid "{} hazır"
+msgstr "{} paruošta"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Turi naujausią versiją"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Nepavyko perskaityti paskelbtos versijos"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Dar nėra paskelbtos versijos"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub grąžino {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Atsisiųstas failas sugadintas, neįdiegtas"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Nepavyko įdėti naujos versijos"
+
+msgid "İyi"
+msgstr "Gera"
+
+msgid "Makul"
+msgstr "Patenkinama"
+
+msgid "Kötü"
+msgstr "Bloga"
+
+msgid "Çok kötü"
+msgstr "Labai bloga"
+
+msgid "Tehlikeli"
+msgstr "Pavojinga"
+
+msgid "Güneşli"
+msgstr "Saulėta"
+
+msgid "Parçalı bulutlu"
+msgstr "Nepastoviai debesuota"
+
+msgid "Az bulutlu"
+msgstr "Beveik giedra"
+
+msgid "Bulutlu"
+msgstr "Debesuota"
+
+msgid "Sisli"
+msgstr "Rūkas"
+
+msgid "Çisenti"
+msgstr "Dulksna"
+
+msgid "Yağmurlu"
+msgstr "Lietinga"
+
+msgid "Karlı"
+msgstr "Sniegas"
+
+msgid "Sağanak yağışlı"
+msgstr "Liūtys"
+
+msgid "Fırtınalı"
+msgstr "Audringa"
+
+msgid "Temel"
+msgstr "Pagrindai"
+
+msgid "Saatler"
+msgstr "Laikrodžiai"
+
+msgid "Hava durumu"
+msgstr "Oras"
+
+msgid "Üretkenlik"
+msgstr "Produktyvumas"
+
+msgid "Sistem"
+msgstr "Sistema"
+
+msgid "Finans"
+msgstr "Finansai"
+
+msgid "Haber"
+msgstr "Naujienos"
+
+msgid "Uygulama ve dosya"
+msgstr "Programos ir failai"
+
+msgid "Ses ve ekran"
+msgstr "Garsas ir ekranas"
+
+msgid "Araçlar"
+msgstr "Įrankiai"
+
+msgid "Açık pencereler"
+msgstr "Atviri langai"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Tavo atvirų langų piktogramos."
+
+msgid "Uygulamalar"
+msgstr "Programos"
+
+msgid "Dinamik ada"
+msgstr "Dinaminė sala"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Laikrodis, muzika ir laikmatis. Spustelėk, kad atidarytum skydelį."
+
+msgid "Uygulama aramasını açar."
+msgstr "Atidaro programų paiešką."
+
+msgid "Arama kutusu"
+msgstr "Paieškos laukelis"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Ieško programų, failų ir nustatymų."
+
+msgid "Hızlı panel"
+msgstr "Greitasis skydelis"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Tinklas, Bluetooth, garsas ir ryškumas. Suk ratuką garsui keisti."
+
+msgid "Tepsi"
+msgstr "Dėklas"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Fone veikiančios programos."
+
+msgid "Düzenle"
+msgstr "Redaguoti"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Atidaro juostos redaktorių."
+
+msgid "Ayraç"
+msgstr "Skirtukas"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Plona linija tarp dviejų valdiklių."
+
+msgid "Ayraç 2"
+msgstr "Skirtukas 2"
+
+msgid "Ayraç 3"
+msgstr "Skirtukas 3"
+
+msgid "Boşluk"
+msgstr "Tarpas"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Tuščia vieta tarp dviejų valdiklių."
+
+msgid "Boşluk 2"
+msgstr "Tarpas 2"
+
+msgid "Saat ve tarih"
+msgstr "Laikrodis ir data"
+
+msgid "Saat ve tarih."
+msgstr "Laikas ir data."
+
+msgid "Saniyeli saat"
+msgstr "Laikrodis su sekundėmis"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Laikas su sekundėmis."
+
+msgid "Akrepli saat"
+msgstr "Analoginis laikrodis"
+
+msgid "Küçük akrepli saat."
+msgstr "Mažas laikrodis su rodyklėmis."
+
+msgid "Yaprak saat"
+msgstr "Atverčiamas laikrodis"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Senų stočių atverčiamas laikrodis."
+
+msgid "Yazıyla saat"
+msgstr "Laikrodis žodžiais"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Rašo laiką žodžiais."
+
+msgid "İkili saat"
+msgstr "Dvejetainis laikrodis"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Valandos ir minutės švieselėmis vietoj skaitmenų."
+
+msgid "Dünya saati"
+msgstr "Pasaulio laikrodis"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Laikas kitame mieste. Slink ratuku, kad pakeistum, spustelėk, kad matytum visus."
+
+msgid "Dünya ortak saati."
+msgstr "Pasaulinis koordinuotasis laikas."
+
+msgid "Takvim yaprağı"
+msgstr "Kalendoriaus lapelis"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Šios dienos savaitės diena ir skaičius."
+
+msgid "Hafta numarası"
+msgstr "Savaitės numeris"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Metų savaitės numeris."
+
+msgid "Günün ilerleyişi"
+msgstr "Dienos eiga"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Kiek procentų dienos praėjo."
+
+msgid "Yılın ilerleyişi"
+msgstr "Metų eiga"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Kiek procentų metų praėjo."
+
+msgid "Yılbaşına kalan"
+msgstr "Iki Naujųjų metų"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Kiek dienų liko iki Naujųjų metų."
+
+msgid "Ay evresi"
+msgstr "Mėnulio fazė"
+
+msgid "Ayın bu geceki hali."
+msgstr "Mėnulis šiąnakt."
+
+msgid "Kronometre"
+msgstr "Chronometras"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Spustelėk, kad atidarytum, viduriniu mygtuku paleisk arba sustabdyk."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Spustelėk, kad pasirinktum laiką, viduriniu mygtuku įjunk arba išjunk."
+
+msgid "Mesai bitimi"
+msgstr "Darbo pabaiga"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Laikas, likęs iki darbo pabaigos. Spustelėk, kad nustatytum valandą."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Dabartinė temperatūra ir valandinė prognozė."
+
+msgid "Yarının havası"
+msgstr "Rytojaus orai"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Rytojaus aukščiausia ir žemiausia temperatūra."
+
+msgid "Saatlik hava"
+msgstr "Valandiniai orai"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Kitų keturių valandų orai."
+
+msgid "Yağış ihtimali"
+msgstr "Lietaus tikimybė"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Didžiausia lietaus tikimybė artimiausiomis valandomis."
+
+msgid "Rüzgar"
+msgstr "Vėjas"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Vėjo greitis ir kryptis."
+
+msgid "Nem"
+msgstr "Drėgmė"
+
+msgid "Havadaki nem oranı."
+msgstr "Oro drėgmė."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Didžiausias šios dienos UV indeksas."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Saulėtekis ir saulėlydis"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Kitas saulėtekis arba saulėlydis."
+
+msgid "Hava kalitesi"
+msgstr "Oro kokybė"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Europos oro kokybės indeksas. Mažesnis skaičius yra geresnis."
+
+msgid "Ajanda"
+msgstr "Darbotvarkė"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Kalendorius ir užduotys kartu: kita užduotis ir dienos grafikas."
+
+msgid "Sıradaki iş"
+msgstr "Kita užduotis"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Pirmas tavo užduočių sąrašo punktas."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Užduočių eiga"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Kiek užduočių atlikta."
+
+msgid "Bugünün işleri"
+msgstr "Šios dienos užduotys"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Šiandienai skirtų užduočių skaičius."
+
+msgid "Yaklaşan gün"
+msgstr "Artėjanti data"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Artimiausia užduotis su data ir likusios dienos."
+
+msgid "Zamanlayıcı"
+msgstr "Laikmatis"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Spustelėk, kad nustatytum laiką, viduriniu mygtuku paleisk arba pristabdyk."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Darbo ir pertraukų laikmatis. Spustelėk, kad nustatytum, viduriniu mygtuku paleisk."
+
+msgid "Alışkanlıklar"
+msgstr "Įpročiai"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Įpročiai, kuriuos šiandien atlikai."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Kiek laiko dirbi be pertraukos. Pasibaigus laikui praneš. Spustelėk, kad nustatytum."
+
+msgid "Ekran süresi"
+msgstr "Ekrano laikas"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Laikas, praleistas prie kompiuterio šiandien."
+
+msgid "Son kopyalanan"
+msgstr "Paskutinis nukopijuotas"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Tekstas mainų srityje. Laikomas tik atmintyje, spustelėk istorijai."
+
+msgid "Not"
+msgstr "Užrašas"
+
+msgid "Su"
+msgstr "Vanduo"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Išgertos stiklinės. Viduriniu mygtuku pridėk, spustelėk, kad nustatytum tikslą."
+
+msgid "Sayaç"
+msgstr "Skaitiklis"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Skaičiuok ratuku arba viduriniu mygtuku, spustelėk, kad nustatytum."
+
+msgid "Selamlama"
+msgstr "Pasisveikinimas"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Trumpas pasisveikinimas pagal paros laiką."
+
+msgid "Bellek kullanımı."
+msgstr "Atminties naudojimas."
+
+msgid "İşlemci kullanımı."
+msgstr "Procesoriaus naudojimas."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Vaizdo plokštės naudojimas."
+
+msgid "İşlemci grafiği"
+msgstr "Procesoriaus grafikas"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Naujausi procesoriaus naudojimo rodmenys."
+
+msgid "Sistem çubukları"
+msgstr "Sistemos juostos"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Procesorius, atmintis, vaizdo plokštė ir diskas kartu."
+
+msgid "En çok bellek"
+msgstr "Daugiausia atminties"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Programa, naudojanti daugiausia atminties."
+
+msgid "İşlem sayısı"
+msgstr "Procesų skaičius"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Veikiančių procesų skaičius."
+
+msgid "Windows diskinde boş yer."
+msgstr "Laisva vieta Windows diske."
+
+msgid "Diskler"
+msgstr "Diskai"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Bendra laisva vieta visuose diskuose."
+
+msgid "Ağ hızı"
+msgstr "Tinklo greitis"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Dabartinis atsisiuntimo ir įkėlimo greitis."
+
+msgid "Bağlantı"
+msgstr "Ryšys"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Tavo tinklo pavadinimas."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Ryšio su internetu delsos laikas."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Šio kompiuterio tinklo adresas. Spustelėk išsamiai informacijai."
+
+msgid "Kulaklık şarjı"
+msgstr "Ausinių baterija"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Tavo belaidžių arba Bluetooth ausinių baterija."
+
+msgid "Pil yüzdesi."
+msgstr "Baterijos procentai."
+
+msgid "Açık kalma süresi"
+msgstr "Veikimo laikas"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Kiek laiko kompiuteris yra įjungtas."
+
+msgid "Piyasalar"
+msgstr "Rinkos"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Valiutos, auksas, kriptovaliutos ir akcijos kartu."
+
+msgid "Dolar kaç lira."
+msgstr "Doleris liromis."
+
+msgid "Euro kaç lira."
+msgstr "Euras liromis."
+
+msgid "Sterlin kaç lira."
+msgstr "Svaras liromis."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Gramas aukso, apskaičiuotas pagal uncijos kainą."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin doleriais."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum doleriais."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Borsa Istanbul indeksas."
+
+msgid "Hisse"
+msgstr "Akcija"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Viena akcija. Slink ratuku, kad pakeistum."
+
+msgid "Döviz çevirici"
+msgstr "Valiutų skaičiuoklė"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Įvesk sumą ir pamatyk kitomis valiutomis."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Naujausios naujienos. Slink ratuku, spustelėk sąrašui."
+
+msgid "Dünya haberleri"
+msgstr "Pasaulio naujienos"
+
+msgid "Dünyadan son haberler."
+msgstr "Naujausios naujienos iš viso pasaulio."
+
+msgid "Ekonomi haberleri"
+msgstr "Verslo naujienos"
+
+msgid "Ekonomiden son haberler."
+msgstr "Naujausios ekonomikos ir verslo naujienos."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Naujausios mokslo ir technologijų naujienos."
+
+msgid "Spor haberleri"
+msgstr "Sporto naujienos"
+
+msgid "Spordan son haberler."
+msgstr "Naujausios sporto naujienos."
+
+msgid "Sağlık haberleri"
+msgstr "Sveikatos naujienos"
+
+msgid "Sağlıktan son haberler."
+msgstr "Naujausios sveikatos naujienos."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Naujausios kultūros ir meno naujienos."
+
+msgid "Sık açtıkların"
+msgstr "Tavo mėgstamiausios"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Programos, kurias atidarai dažniausiai."
+
+msgid "Son dosya"
+msgstr "Paskutinis failas"
+
+msgid "En son açtığın dosya."
+msgstr "Failas, kurį atidarei paskutinį."
+
+msgid "Son indirilen"
+msgstr "Paskutinis atsisiuntimas"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Paskutinis atsisiųstas failas. Spustelėk sąrašui."
+
+msgid "Pencere sayısı"
+msgstr "Langų skaičius"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Atidarytų langų skaičius. Spustelėk langų perjungikliui."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Atidaro Failų naršyklę."
+
+msgid "İndirilenler"
+msgstr "Atsisiuntimai"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Atidaro Atsisiuntimų aplanką."
+
+msgid "Belgeler"
+msgstr "Dokumentai"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Atidaro Dokumentų aplanką."
+
+msgid "Resimler"
+msgstr "Paveikslėliai"
+
+msgid "Resimler klasörünü açar."
+msgstr "Atidaro Paveikslėlių aplanką."
+
+msgid "Ekran görüntüleri"
+msgstr "Ekrano kopijos"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Atidaro Ekrano kopijų aplanką."
+
+msgid "Çöp kutusu"
+msgstr "Šiukšlinė"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Failų skaičius joje. Spustelėjimas ją atidaro, bet neištuština."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Sumažina visus langus, spustelėk dar kartą, kad sugrąžintum."
+
+msgid "Görev görünümü"
+msgstr "Užduočių rodinys"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Atidaro Windows užduočių rodinį."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Atidaro Užduočių tvarkytuvą."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Slink ratuku garsui, spustelėk nutildyti."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Spustelėk, kad nutildytum arba įjungtum mikrofoną."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Slink ratuku ekrano ryškumui."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Perjungia Windows tamsią ir šviesią išvaizdą."
+
+msgid "Çalan parça"
+msgstr "Dabar groja"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Dabartinio kūrinio viršelis ir pavadinimas. Spustelėk, kad pristabdytum."
+
+msgid "Müzik düğmeleri"
+msgstr "Muzikos mygtukai"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Ankstesnis, pristabdyti, kitas."
+
+msgid "Windows ayarlarını açar."
+msgstr "Atidaro Windows parametrus."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Užrakina kompiuterį."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Nufotografuoja pasirinktą sritį."
+
+msgid "Hesap makinesi"
+msgstr "Skaičiuotuvas"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Greitas skaičiuotuvas, atidaromas juostoje."
+
+msgid "Pano geçmişi"
+msgstr "Mainų srities istorija"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Atidaro nukopijuotų elementų sąrašą."
+
+msgid "Şifre üret"
+msgstr "Generuoti slaptažodį"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Įdeda atsitiktinį 16 simbolių slaptažodį į mainų sritį."
+
+msgid "Zar"
+msgstr "Kauliukas"
+
+msgid "Tıklayınca zar atar."
+msgstr "Spustelėk, kad mestum kauliuką."
+
+msgid "Tıklayınca para atar."
+msgstr "Spustelėk, kad mestum monetą."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Spustelėk, jei negali apsispręsti: taip ar ne?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Darbas, žaidimai, mokslas: kiekvienam atskira juosta. Slink ratuku, kad perjungtum, spustelėk sąrašui."
+
+msgid "Dosya rafı"
+msgstr "Failų lentyna"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Numesk failus ant juostos, ir jie lauks čia. Paskui nutempk, kur nori."
+
+msgid "Hazır metinler"
+msgstr "Iškarpos"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Tekstas, kurį dažnai rašai. Spustelėjimas jį įklijuoja ten, kur rašai."
+
+msgid "Renk seçici"
+msgstr "Spalvų parinkiklis"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Nukopijuoja bet kurios ekrano spalvos kodą."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Kopijuoti tekstą iš ekrano"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Nuskaito tekstą pasirinktoje srityje ir nukopijuoja. Vaizdas niekada nepalieka kompiuterio."
+
+msgid "Dünya saatleri"
+msgstr "Pasaulio laikrodžiai"
+
+msgid "Takvim"
+msgstr "Kalendorius"
+
+msgid "Güneş"
+msgstr "Saulė"
+
+msgid "Beş günlük hava"
+msgstr "Penkių dienų orai"
+
+msgid "Yapılacaklar"
+msgstr "Užduotys"
+
+msgid "Bellek kullananlar"
+msgstr "Atminties naudotojai"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Ausinės ir įrenginiai"
+
+msgid "Grafik"
+msgstr "Grafikas"
+
+msgid "Haberler"
+msgstr "Naujienos"
+
+msgid "Müzik"
+msgstr "Muzika"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Nepavyko nuskaityti tinklų. Gali tekti leisti vietos prieigą Windows nustatymuose."
+
+msgid "Ağlar aranamadı."
+msgstr "Nepavyko ieškoti tinklų."
+
+msgid "Parola yanlış."
+msgstr "Neteisingas slaptažodis."
+
+msgid "Bağlanılamadı."
+msgstr "Nepavyko prisijungti."
+
+msgid "Ağlar aranıyor…"
+msgstr "Ieškoma tinklų…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Jungiamasi prie {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Nutempk valdiklius čia."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Tuščia lenta. Spustelėk dešiniuoju mygtuku, kad redaguotum."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Įvesk miestą, paspausk Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Orai gaunami iš open-meteo.com. Siunčiamas tik tavo įvestas miestas."
+
+msgid "Yeniden dene"
+msgstr "Bandyti dar kartą"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Nauja užduotis, paspausk Enter"
+
+msgid "{} için görev"
+msgstr "Užduotis {}"
+
+msgid "Liste boş."
+msgstr "Sąrašas tuščias."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Rašyk, kas galvoje, viskas išsaugoma savaime."
+
+msgid "Bir bardak daha"
+msgstr "Dar viena stiklinė"
+
+msgid "Tutar"
+msgstr "Suma"
+
+msgid "Çalan bir şey yok"
+msgstr "Nieko negroja"
+
+msgid "Burası boş"
+msgstr "Čia tuščia"
+
+msgid "Sonuç yok"
+msgstr "Rezultatų nėra"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Nukopijuotas tekstas, paveikslėliai ir failai laukia čia. Jie laikomi tik atmintyje; prisegtieji išlieka ir po perkrovimo."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Ieškoti nukopijuotuose"
+
+msgid "Tut ve sürükle"
+msgstr "Laikyk ir tempk"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Spustelėk, kad nukopijuotum spalvą. Esc atšaukia."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Tempk per tekstą, kad pasirinktum. Esc atšaukia."
+
+msgid "Klasör adı"
+msgstr "Aplanko pavadinimas"
+
+msgid "Paneli düzenle"
+msgstr "Redaguoti skydelį"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Tempk korteles, naujas pasirink apačioje."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Skydelis tuščias. Pieštuku gali pridėti kortelių."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Pasirink, ką rodyti"
+
+msgid "Pil %{}"
+msgstr "Baterija {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Baterija {}%, kraunama"
+
+msgid "Ağ parolası"
+msgstr "Tinklo slaptažodis"
+
+msgid "Bağlan"
+msgstr "Prisijungti"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Dabar jokia programa neleidžia garso."
+
+msgid "Uygulama sesleri"
+msgstr "Programų garsumas"
+
+msgid "En çok kullandıkların"
+msgstr "Dažniausiai naudojamos"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Spustelėk, ką nori įdėti į „{}“"
+
+msgid "Klasörden çıkar"
+msgstr "Pašalinti iš aplanko"
+
+msgid "Klasöre ekle"
+msgstr "Pridėti į aplanką"
+
+msgid "Uygula"
+msgstr "Taikyti"
+
+msgid "Klasörünü göster"
+msgstr "Rodyti aplanke"
+
+msgid "Uygulama ara"
+msgstr "Ieškoti programų"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Ieškok programų, failų, nustatymų arba skaičiuok"
+
+msgid "Widget'lar"
+msgstr "Valdikliai"
+
+msgid "Görünüm"
+msgstr "Išvaizda"
+
+msgid "Widget ara"
+msgstr "Ieškoti valdiklių"
+
+msgid "Bu adda bir widget yok"
+msgstr "Valdiklio tokiu pavadinimu nėra"
+
+msgid "Vurgu rengi"
+msgstr "Paryškinimo spalva"
+
+msgid "Köşeler"
+msgstr "Kampai"
+
+msgid "Bar düzeni"
+msgstr "Juostos stilius"
+
+msgid "Doluluk"
+msgstr "Nepermatomumas"
+
+msgid "Kalınlık"
+msgstr "Storis"
+
+msgid "{} piksel"
+msgstr "{} pikselių"
+
+msgid "Dil"
+msgstr "Kalba"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Atnaujinimai gaunami iš Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Naujų versijų ieškoma tik paspaudus. Jokia informacija nesiunčiama."
+
+msgid "Güncelle"
+msgstr "Atnaujinti"
+
+msgid "Denetle"
+msgstr "Tikrinti"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Nutempk į juostą arba spustelėk. Norėdamas pašalinti, nutempk nuo juostos."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Klasikinis stilius saugo savo valdiklius atskirai; grįžus atgal, senieji sugrįžta tokie patys."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Pasirinkimas pritaikomas iš karto."
+
+msgid "Ayar dosyasını aç"
+msgstr "Atidaryti nustatymų failą"
+
+msgid "Ara"
+msgstr "Ieškoti"
+
+msgid "Pil yok"
+msgstr "Nėra baterijos"
+
+msgid "Müzik yok"
+msgstr "Nėra muzikos"
+
+msgid "Açık pencere yok"
+msgstr "Nėra atidarytų langų"
+
+msgid "Önceki"
+msgstr "Ankstesnis"
+
+msgid "Sonraki"
+msgstr "Kitas"
+
+msgid "Oynat"
+msgstr "Leisti"
+
+msgid "Sil"
+msgstr "Ištrinti"
+
+msgid "Hepsini sil"
+msgstr "Ištrinti viską"
+
+msgid "Geri"
+msgstr "Atgal"
+
+msgid "Geri al"
+msgstr "Anuliuoti"
+
+msgid "İleri al"
+msgstr "Grąžinti"
+
+msgid "Uyut"
+msgstr "Užmigdyti"
+
+msgid "Yeniden başlat"
+msgstr "Paleisti iš naujo"
+
+msgid "Bilgisayarı kapat"
+msgstr "Išjungti"
+
+msgid "Resim"
+msgstr "Paveikslėlis"
+
+msgid "UV endeksi"
+msgstr "UV indeksas"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "savaitė"
+
+msgid "nem"
+msgstr "drėgmė"
+
+msgid "bardak"
+msgstr "stiklinės"
+
+msgid "kurulu"
+msgstr "nustatyta"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "laikmatis"
+
+msgid "Alarm"
+msgstr "Žadintuvas"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Įdiegta, paleidžiama iš naujo"
+
+msgid "Ekran görüntüsü"
+msgstr "Ekrano kopija"
+
+msgid "Dikkat istiyor"
+msgstr "Reikia dėmesio"
+
+msgid "Etkin"
+msgstr "Aktyvus"
+
+msgid "Simge durumunda"
+msgstr "Sumažintas"
+
+msgid "Açık değil"
+msgstr "Neatidarytas"
+
+msgid "{} ile aç"
+msgstr "Atidaryti su {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Ši programa negalėjo atidaryti failo"
+
+msgid "Hizalama"
+msgstr "Lygiavimas"
+
+msgid "Solda"
+msgstr "Kairėje"
+
+msgid "Ortada"
+msgstr "Centre"
+
+msgid "Sağda"
+msgstr "Dešinėje"
+
+msgid "Üstte"
+msgstr "Viršuje"
+
+msgid "Altta"
+msgstr "Apačioje"
+
+msgid "Sabitle"
+msgstr "Prisegti"
+
+msgid "Sabitlenemedi"
+msgstr "Nepavyko prisegti"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Prisegtiems įrašams nebeliko vietos"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Išvalyti viską, išskyrus prisegtus"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Į slaptažodį panašus tekstas diske neišsaugomas"
+
+msgid "Açılamadı"
+msgstr "Nepavyko atidaryti"
+
+msgid "Solis'e hoş geldin"
+msgstr "Sveiki atvykę į Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Kurias Windows užduotis turėtų perimti Solis?"
+
+msgid "Önce dene"
+msgstr "Pirma išbandyti"
+
+msgid "Başla"
+msgstr "Pradėti"
+
+msgid "Dosya Gezgini"
+msgstr "Failų naršyklė"
+
+msgid "Renk"
+msgstr "Spalva"
+
+msgid "Kendi rengi"
+msgstr "Sava spalva"
+
+msgid "Bedava oyun"
+msgstr "Nemokamas žaidimas"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Šiuo metu Epic Games nemokamas žaidimas ir likęs laikas."
+
+msgid "Steam indirimleri"
+msgstr "Steam nuolaidos"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Pagrindinės Steam nuolaidos. Slink ratuku, spustelėk sąrašui."
+
+msgid "Uygulama süreleri"
+msgstr "Programų laikas"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Kiek laiko praleidai kiekvienoje programoje. Niekada nepalieka kompiuterio."
+
+msgid "Bedava oyunlar"
+msgstr "Nemokami žaidimai"
+
+msgid "Yılbaşı efekti"
+msgstr "Naujųjų metų efektas"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Parduotuvė nepasiekiama"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Nepavyko pasiekti parduotuvės, netrukus bus bandoma dar kartą."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Šiuo metu nemokamų žaidimų nėra"
+
+msgid "Şu an indirim yok"
+msgstr "Šiuo metu nuolaidų nėra"
+
+msgid "Saymaya başladı"
+msgstr "Pradėta skaičiuoti"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Pradėta skaičiuoti. Programa čia atsiras po minutės naudojimo."
+
+msgid "Bedava"
+msgstr "Nemokamai"
+
+msgid "Sırada"
+msgstr "Toliau"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% nuolaida, buvo {}"
+
+msgid "Son 7 gün"
+msgstr "Pastarosios 7 dienos"
+
+msgid "{} kaldı"
+msgstr "Liko {}"
+
+msgid "{} sonra"
+msgstr "po {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Daugiau programų"
+
+msgid "Saniyeyi göster"
+msgstr "Rodyti sekundes"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Ši programa neleidžia garso"
+
+msgid "Yeni not"
+msgstr "Naujas užrašas"
+
+msgid "{} harf"
+msgstr "{} simbolių"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Ši diena tuščia. Rašyk apačioje: rytoj 15:00 odontologas"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Nauja užduotis: rytoj 15:00 odontologas"
+
+msgid "Henüz not yok"
+msgstr "Užrašų dar nėra"
+
+msgid "Bulunamadı"
+msgstr "Nerasta"
+
+msgid "Not rengi {}"
+msgstr "Užrašo spalva {}"
+
+msgid "Üstte tut"
+msgstr "Laikyti viršuje"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Tavo užrašų knygutė. Spustelėk, kad atidarytum užrašus jų spalvomis."
+
+msgid "Notlar"
+msgstr "Užrašai"
+
+msgid "Tuşlar"
+msgstr "Klavišai"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Paspausk pieštuką ir pasirink norimus klavišus."
+
+msgid "Hızlı ayarlar"
+msgstr "Greitieji nustatymai"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Mokslas, žaidimai, darbas: sudėk programas į jų vietas ekrane. Vienas spustelėjimas jas atidaro ir išdėsto."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Mokslas, žaidimai, darbas: vienas spustelėjimas atidaro programas ir sudeda jas į vietas."
+
+msgid "Yeni düzen"
+msgstr "Naujas išdėstymas"
+
+msgid "Diğerlerini küçült"
+msgstr "Sumažinti kitas"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Arba išsaugok dabartinius langus pagal pavadinimą"
+
+msgid "Bölünüş {}"
+msgstr "Padalijimas {}"
+
+msgid "Uygulama seç"
+msgstr "Pasirink programą"
+
+msgid "Düzenin adı"
+msgstr "Išdėstymo pavadinimas"
+
+msgid "Ders"
+msgstr "Mokslas"
+
+msgid "Oyun"
+msgstr "Žaidimai"
+
+msgid "İş"
+msgstr "Darbas"
+
+msgid "Kaydet"
+msgstr "Išsaugoti"
+
+msgid "Aranıyor"
+msgstr "Ieškoma"
+
+msgid "GIF indirilemedi"
+msgstr "Nepavyko atsisiųsti GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Jaustukų grupė {}"
+
+msgid "Ten rengi"
+msgstr "Odos atspalvis"
+
+msgid "Emoji"
+msgstr "Jaustukai"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Simboliai"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Ieškok jaustukų, dešiniuoju mygtuku rink"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Leidimas skaityti Windows pranešimus išjungtas"
+
+msgid "{} bildirim"
+msgstr "{} pranešimų"
+
+msgid "Gönderildi"
+msgstr "Išsiųsta"
+
+msgid "Gönderiliyor"
+msgstr "Siunčiama"
+
+msgid "Sunucu bulunamadı"
+msgstr "Serveris nerastas"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Adresas arba programos slaptažodis nepriimtas"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Serveris nutraukė ryšį"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Gavėjo adresas neatrodo teisingas"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Įvesk programos slaptažodį dar kartą"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Įvesk savo adresą ir programos slaptažodį"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook ir Hotmail išjungė programų slaptažodžius, šios paskyros negali prisijungti"
+
+msgid "Bağlanıyor"
+msgstr "Jungiamasi"
+
+msgid "Bu postada yazı yok"
+msgstr "Šiame laiške teksto nėra"
+
+msgid "Konu yok"
+msgstr "Be temos"
+
+msgid "{} yeni posta"
+msgstr "{} naujų laiškų"
+
+msgid "Ekler: {}"
+msgstr "Priedai: {}"
+
+msgid "Gönder"
+msgstr "Siųsti"
+
+msgid "Postanı bağla"
+msgstr "Prijungti paštą"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Tavo kompiuteris jungiasi tiesiogiai prie pašto serverio. Slaptažodis lieka Windows saugykloje, tavo pašto niekas kitas nemato."
+
+msgid "Posta adresin"
+msgstr "Tavo el. pašto adresas"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Programos slaptažodis (ne įprastas)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Kur jį gauti?"
+
+msgid "Sunucular"
+msgstr "Serveriai"
+
+msgid "Yeni posta"
+msgstr "Naujas laiškas"
+
+msgid "Tarayıcıda aç"
+msgstr "Atidaryti naršyklėje"
+
+msgid "Hesaptan çık"
+msgstr "Atsijungti"
+
+msgid "Gelen kutusu boş"
+msgstr "Gautieji tušti"
+
+msgid "Okumak için bir posta seç"
+msgstr "Pasirink laišką skaitymui"
+
+msgid "Kime: {}"
+msgstr "Kam: {}"
+
+msgid "Kime"
+msgstr "Kam"
+
+msgid "Konu"
+msgstr "Tema"
+
+msgid "Cevapla"
+msgstr "Atsakyti"
+
+msgid "Yazını buraya yaz"
+msgstr "Rašyk žinutę čia"
+
+msgid "Her şeye baktın"
+msgstr "Viskas peržiūrėta"
+
+msgid "Bildirim ayarları"
+msgstr "Pranešimų nustatymai"
+
+msgid "Rahatsız etme"
+msgstr "Netrukdyti"
+
+msgid "Hepsini temizle"
+msgstr "Išvalyti viską"
+
+msgid "Bildirim yok"
+msgstr "Pranešimų nėra"
+
+msgid "İzin sayfasını aç"
+msgstr "Atidaryti leidimų puslapį"
+
+msgid "Bildirimi kaldır"
+msgstr "Atmesti pranešimą"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Kompiuterio ir pašto pranešimai vienoje vietoje."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Tavo gautieji: skaityk, atsakyk, rašyk naujus laiškus."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Atidaro jaustukų, GIF ir simbolių langą."
+
+msgid "Posta"
+msgstr "Paštas"
+
+msgid "Bilgisayar"
+msgstr "Kompiuteris"
+
+msgid "Bu deftere ad ver"
+msgstr "Pavadink šią užrašų knygutę"
+
+msgid "Defter {}, {} not"
+msgstr "Užrašų knygutė {}, {} užrašų"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Pridėk punktą, paspausk Enter"
+
+msgid "Liste"
+msgstr "Sąrašas"
+
+msgid "Hatırlat"
+msgstr "Priminti"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Kada? Pavyzdžiui, rytoj 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "Šiuo metu GIF nepasiekiami"
+
+msgid "Güneş arkadaş"
+msgstr "Saulėtas draugas"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solis saulutė gyvena juostoje: šokinėja, mirksi, šoka pagal muziką, naktį miega. Spustelėk ją dėl džiaugsmo pliūpsnio."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Solis rodymas garso klavišams"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Nėra Windows garso langelio, lygis rodomas saloje"
+
+msgid "Sabitlenenler"
+msgstr "Prisegtos"
+
+msgid "Tümü"
+msgstr "Visos"
+
+msgid "Başlat'a sabitle"
+msgstr "Prisegti prie Pradžios"
+
+msgid "Başlat'tan kaldır"
+msgstr "Atsegti nuo Pradžios"
+
+msgid "5 dk sonra"
+msgstr "Po 5 min."
+
+msgid "Petrol"
+msgstr "Benzinas"
+
+msgid "Zeytin"
+msgstr "Alyvuogė"
+
+msgid "Kehribar"
+msgstr "Gintaras"
+
+msgid "Çelik"
+msgstr "Plienas"
+
+msgid "Kum"
+msgstr "Smėlis"
+
+msgid "Gökyüzü"
+msgstr "Dangus"
+
+msgid "Limon"
+msgstr "Citrina"
+
+msgid "Kutup ışığı"
+msgstr "Šiaurės pašvaistė"
+
+msgid "Lagün"
+msgstr "Lagūna"
+
+msgid "Neon"
+msgstr "Neonas"
+
+msgid "Böğürtlen"
+msgstr "Uoga"
+
+msgid "Pamuk şeker"
+msgstr "Cukraus vata"
+
+msgid "Limonata"
+msgstr "Limonadas"
+
+msgid "Damla"
+msgstr "Lašelis"
+
+msgid "Buğu"
+msgstr "Migla"
+
+msgid "Billur"
+msgstr "Kvarcas"
+
+msgid "Sis"
+msgstr "Rūkas"
+
+msgid "Göl"
+msgstr "Ežeras"
+
+msgid "Hava"
+msgstr "Oras"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Pakabina spalvotas lemputes palei juostą"
+
+msgid "Yan uygulamalar"
+msgstr "Šoninės programos"
+
+msgid "Yan uygulamalar 2"
+msgstr "Šoninės programos 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Šoninės programos 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Programos, kurias čia nutempei."
+
+msgid "Kaldır"
+msgstr "Pašalinti"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Pašalinti {}?"
+
+msgid "Evet, kaldır"
+msgstr "Taip, pašalinti"
+
+msgid "Başa taşı"
+msgstr "Perkelti į priekį"
+
+msgid "Uygulama ayarları"
+msgstr "Programos nustatymai"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows nepašalino šios programos"
+
+msgid "Enerji tasarrufu"
+msgstr "Energijos taupymas"
+
+msgid "Yapay zekâ limitleri"
+msgstr "DI limitai"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Kiek išnaudota Claude Code, Codex ir Antigravity limitų. Slink ratuku programai, spustelėk visiems."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex arba Antigravity (agy) šiame kompiuteryje nerasta."
+
+msgid "Soruluyor…"
+msgstr "Klausiama…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Atsinaujina po {}"
+
+msgid "{} saatlik limit"
+msgstr "{} val. limitas"
+
+msgid "{} günlük limit"
+msgstr "{} d. limitas"
+
+msgid "Haftalık limit"
+msgstr "Savaitės limitas"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Neprisijungta, spustelėk, kad prisijungtum"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Šiuo metu neatsako"
+
+msgid "Hafif mod"
+msgstr "Ramus režimas"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Papuošimai nejuda, ir kai įjungtas energijos taupymas"
+
+msgid "Uygulamayı kapat"
+msgstr "Uždaryti programą"
+
+msgid "Bar"
+msgstr "Juosta"
+
+msgid "Kısayollar"
+msgstr "Spartieji klavišai"
+
+msgid "Genel"
+msgstr "Bendra"
+
+msgid "Tuş ata"
+msgstr "Nustatyti klavišus"
+
+msgid "Tuşlara bas"
+msgstr "Paspausk klavišus"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Spustelėk mygtuką dešinėje, tada kartu paspausk norimus klavišus."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Baigti redagavimą"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Nutildyti arba įjungti mikrofoną"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Leisti arba pristabdyti muziką"
+
+msgid "Sonraki parça"
+msgstr "Kitas takelis"
+
+msgid "Önceki parça"
+msgstr "Ankstesnis takelis"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Kartu laikyk nuspaudęs Ctrl, Alt arba Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Šių klavišų reikia kiekvienai programai"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Šie klavišai įveda {}, pasirink kitą klavišą"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Šiuos klavišus naudoja Windows arba kita programa"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Kol bandai, Windows užduočių juosta ir klavišai lieka tokie patys. Visa tai vėliau galėsi pakeisti nustatymuose."
+
+msgid "Oku"
+msgstr "Skaityti"
+
+msgid "Barın yanında"
+msgstr "Šalia juostos"
+
+msgid "Sol üst köşede"
+msgstr "Viršutiniame kairiajame kampe"
+
+msgid "Üst ortada"
+msgstr "Viršuje per vidurį"
+
+msgid "Sağ üst köşede"
+msgstr "Viršutiniame dešiniajame kampe"
+
+msgid "Sol alt köşede"
+msgstr "Apatiniame kairiajame kampe"
+
+msgid "Alt ortada"
+msgstr "Apačioje per vidurį"
+
+msgid "Sağ alt köşede"
+msgstr "Apatiniame dešiniajame kampe"
+
+msgid "Bildirimlerin yeri"
+msgstr "Pranešimų vieta"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Čia pasirodo ir ekrano kopijos. Kur rodyti savo langelį, nusprendžia Windows."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Rodyti padarytas ekrano kopijas"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Rodyti gaunamus pranešimus"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Kelias sekundes matoma žemiau pasirinktoje vietoje"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Pranešimų skaičius ant piktogramų"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Išnyksta, kai pažiūri į programą"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc – atšaukti, Backspace – išvalyti"
+
+msgid "Kendi kısayolların"
+msgstr "Tavo spartieji klavišai"
+
+msgid "°C, km/sa"
+msgstr "°C, km/val."
+
+msgid "°F, mil/sa"
+msgstr "°F, myl./val."
+
+msgid "{} mil/sa {}"
+msgstr "{} myl./val. {}"
+
+msgid "mil/sa {}"
+msgstr "myl./val. {}"
+
+msgid "Hava durumu birimi"
+msgstr "Orų vienetai"
+
+msgid "Bu ekranda gizle"
+msgstr "Slėpti šiame ekrane"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Paslėpta šiame ekrane"
+
+msgid "Klavye dili"
+msgstr "Klaviatūros kalba"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Eiti į kalbos ir klaviatūros nustatymus"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Kalba, kuria rašai. Spustelėk arba pasuk ratuką, kad perjungtum kitą klaviatūrą."
+
+msgid "Windows'un rengi"
+msgstr "Windows spalva"
+
+msgid "GIF ara"
+msgstr "Ieškok GIF"
+
+msgid "İfade ara"
+msgstr "Ieškok kaomoji"
+
+msgid "Sembol ara"
+msgstr "Ieškok simbolių"
+
+msgid "Kendi renk geçişin"
+msgstr "Tavo spalvų perėjimas"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Spustelk tuščią vietą: naujas taškas. Tempk žemyn: ištrinama."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Pats sudaryk juostos spalvas iš taškų"
+
+msgid "Renk noktası {}"
+msgstr "Spalvos taškas {}"
+
+msgid "Renk tonu"
+msgstr "Atspalvis"
+
+msgid "Noktayı sil"
+msgstr "Ištrinti tašką"
+
+msgid "Ters çevir"
+msgstr "Apversti"
+
+msgid "Rastgele"
+msgstr "Atsitiktinai"
+
+msgid "Sadece logolar"
+msgstr "Tik piktogramos"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Juostoje matomos tik programos; valdikliai išsaugomi ir grįžta pakeitus stilių."
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nothing installs until you click. No information is sent."
+
+msgid "Barda hiç gösterme"
+msgstr "Never show on taskbar"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Hidden apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Always auto-hide"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Move the mouse to the screen edge to show it"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Show your most used"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "The frequent apps section in Start"
+
+msgid "Düğme resmi"
+msgstr "Button image"
+
+msgid "Windows logosu"
+msgstr "Windows logo"
+
+msgid "Klasörden ekle…"
+msgstr "Add from a folder…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No button images in this folder"
+
+msgid "Resim seç…"
+msgstr "Choose a picture…"
+
+msgid "Windows resmini kullan"
+msgstr "Use Windows picture"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "File location not found"
+
+msgid "Açık hava"
+msgstr "Clear"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "24-hour weather times"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Check for a new version weekly"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "A dot appears on quick settings when there is one"
+
+msgid "Önceki sürüme dön"
+msgstr "Go back a version"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Could not go back to the previous version"

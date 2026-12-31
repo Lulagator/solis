@@ -1,4 +1,4 @@
-import { Bezel, Theme, Motion, Icon, IconButton, Slider, Field, Chip, Toggle, Trail, Glass, Photo } from "theme.slint";
+import { Bezel, Theme, Motion, Icon, IconButton, Slider, Field, Chip, Snug, Toggle, Trail, Glass, Photo } from "theme.slint";
 import { Data } from "data.slint";
 
 export struct QuickTile {
@@ -358,7 +358,7 @@ export component Quick inherits Window {
                             spacing: 7px;
                             property <color> ink: root.side == i ? Theme.on-accent : leaf.has-hover ? Theme.text : Theme.muted;
                             Icon { text: i == 0 ? "\u{E9E9}" : "\u{F0E2}"; font-size: 14px; color: parent.ink; }
-                            Text { text: name; color: parent.ink; font-size: 12px; font-weight: 600; vertical-alignment: center; }
+                            Snug { width: min(self.wanted, leaf.width - 46px); text: name; ink: parent.ink; }
                         }
                     }
                 }

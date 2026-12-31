@@ -8,6 +8,7 @@ use std::collections::HashMap;
 use std::error::Error;
 use std::path::{Path, PathBuf};
 use std::rc::Rc;
+use std::sync::atomic::{AtomicU32, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
@@ -15,7 +16,7 @@ use slint::{ComponentHandle, Image, Model, ModelRc, Timer, TimerMode, VecModel};
 use windows::Win32::Foundation::HWND;
 
 use crate::lang::tr;
-use crate::clipboard::{self, Copied};
+use crate::clipboard::{self, Copied, Dress};
 use crate::gifs::{self, Gif};
 use crate::matching::fold;
 use crate::shot::Shot;
@@ -53,10 +54,10 @@ impl History {
     /// Yeniden kopyalanan başa geçer, iki kez durmaz. `late`: ondan sonra
     /// kopyalanan daha önce geldi, onun arkasına girer.
     fn add(&mut self, new: Copied, late: bool) {
-        if self.items.iter().any(|old| old.pin.is_some() && same(&old.item, &new)) {
+        if self.items.iter().any(|old| old.pin.is_some() && twin(&old.item, &new)) {
             return;
         }
-        self.items.retain(|old| !same(&old.item, &new));
+        self.items.retain(|old| old.pin.is_some() || !same(&old.item, &new));
         self.put(new, late as usize);
         self.items.truncate(self.pinned() + MOST);
         let mut room = ROOM;
@@ -85,34 +86,43 @@ impl History {
     /// Diskten gelenleri ekler. Onlar okunurken kopyalanan ya da sabitlenen iki kez durmaz.
     fn restore(&mut self, pins: Vec<(u64, Copied)>) {
         for (id, item) in pins {
-            if self.items.iter().any(|old| old.pin.is_some() && same(&old.item, &item)) {
+            if self.items.iter().any(|old| old.pin.is_some() && twin(&old.item, &item)) {
                 continue;
             }
-            self.items.retain(|old| !same(&old.item, &item));
+            self.items.retain(|old| old.pin.is_some() || !same(&old.item, &item));
             self.items.insert(self.pinned(), Entry { item, pin: Some(id) });
         }
     }
 }
 
-/// Resmin bellekte tuttuğu yer. Ötekiler sayılmaz.
+/// Resmin ve yazının biçiminin bellekte tuttuğu yer. Ötekiler sayılmaz.
 fn weight(item: &Copied) -> usize {
-    if let Copied::Picture(shot) = item { shot.weight() } else { 0 }
+    match item {
+        Copied::Picture(shot) => shot.weight(),
+        Copied::Text(_, dress) => dress.weight(),
+        Copied::Files(_) => 0,
+    }
 }
 
 fn same(a: &Copied, b: &Copied) -> bool {
     match (a, b) {
-        (Copied::Text(a), Copied::Text(b)) => a == b,
+        (Copied::Text(a, _), Copied::Text(b, _)) => a == b,
         (Copied::Picture(a), Copied::Picture(b)) => a.print == b.print,
         (Copied::Files(a), Copied::Files(b)) => a == b,
         _ => false,
     }
 }
 
+/// Biçimi de aynı mı? Sade hali sabitlenmiş yazının biçimlisi ayrıca durur.
+fn twin(a: &Copied, b: &Copied) -> bool {
+    same(a, b) && !matches!((a, b), (Copied::Text(_, a), Copied::Text(_, b)) if a != b)
+}
+
 /// Satırda görünen yazı ve altındaki açıklama. Parolaya benzeyen gizlenir.
 fn describe(item: &Copied) -> (String, String) {
     match item {
-        Copied::Text(text) if clipboard::looks_secret(text) => ("••••••••".into(), tr("Parola olabilir, gizlendi").into()),
-        Copied::Text(text) => {
+        Copied::Text(text, _) if clipboard::looks_secret(text) => ("••••••••".into(), tr("Parola olabilir, gizlendi").into()),
+        Copied::Text(text, _) => {
             let line: String = crate::matching::one_line(&text).chars().take(160).collect();
             let count = text.lines().filter(|l| !l.trim().is_empty()).count();
             let more = if count > 1 { trf!("{} satır", count) } else { String::new() };
@@ -142,16 +152,32 @@ impl Tab {
     fn of(index: i32) -> Self {
         [Self::Copies, Self::Emoji, Self::Gifs, Self::Faces, Self::Symbols].get(index as usize).copied().unwrap_or_default()
     }
+
+    fn kind(self) -> Option<emoji::Kind> {
+        match self {
+            Self::Emoji => Some(emoji::Kind::Emoji),
+            Self::Faces => Some(emoji::Kind::Faces),
+            Self::Symbols => Some(emoji::Kind::Symbols),
+            Self::Copies | Self::Gifs => None,
+        }
+    }
 }
 
 /// Izgaranın kullanabildiği en.
 const WIDE: f32 = 388.0;
+/// Görünenin bu kadar altı önceden dizilir.
+const AHEAD: f32 = 420.0;
+/// GIF'lerin sütun sayısı.
+const GIFS: usize = 3;
 
 /// Emoji, GIF ve sembollerin dizildiği yer.
 #[derive(Default)]
 struct Picks {
     tab: Cell<Tab>,
     group: Cell<usize>,
+    /// Bulunanların hepsi ve ekrana dizilmiş kadarı: binlerce sembol ya da GIF
+    /// birden dizilmez, aşağı kaydırıldıkça sıradakiler gelir.
+    all: RefCell<Vec<PickItem>>,
     cells: Rc<VecModel<PickItem>>,
     /// Hücrelerin yazacağı.
     texts: RefCell<Vec<String>>,
@@ -162,12 +188,43 @@ struct Picks {
     gifs: RefCell<Vec<Gif>>,
     /// İnen önizlemeler, fare üstüne gelince oynatmak için.
     bytes: RefCell<HashMap<usize, Arc<Vec<u8>>>>,
+    /// Hiçbiri inmediyse internet yoktur.
+    arrived: Cell<bool>,
+    failed: Cell<usize>,
     /// Kaçıncı gösterim; geç gelen cevaplar sonrakine karışmasın.
     turn: Cell<u32>,
     wait: Timer,
     film: RefCell<Vec<(Image, Duration)>>,
     frame: Cell<usize>,
     playing: Timer,
+    hover: Timer,
+}
+
+/// Son gösterim; arka plandaki işler kendi sıraları geçtiyse bırakır.
+static NOW: AtomicU32 = AtomicU32::new(0);
+
+fn is_now(turn: u32) -> bool {
+    NOW.load(Ordering::Relaxed) == turn
+}
+
+/// Saklanan önizlemelerin toplamı en çok bu kadar bayt.
+const KEPT: usize = 48 << 20;
+
+impl Picks {
+    fn next_turn(&self) -> u32 {
+        let turn = self.turn.get() + 1;
+        self.turn.set(turn);
+        NOW.store(turn, Ordering::Relaxed);
+        turn
+    }
+
+    fn keep(&self, at: usize, bytes: Arc<Vec<u8>>) {
+        let mut kept = self.bytes.borrow_mut();
+        if kept.values().map(|b| b.len()).sum::<usize>() + bytes.len() > KEPT {
+            kept.clear();
+        }
+        kept.insert(at, bytes);
+    }
 }
 
 /// Sabitlenenler diskten geldi mi?
@@ -234,11 +291,11 @@ impl ClipsBox {
         });
         ui.on_picked(|cell, more| crate::on_app(move |app| app.clips.picked(app, cell as usize, more)));
         ui.on_pointed(|cell| _ = with_app(|app| app.clips.play(cell)));
-        ui.set_gifs(gifs::key().is_some());
-        ui.set_groups(crate::cards::list(emoji::GROUPS.iter().map(|g| (*g).into()).collect()));
+        ui.on_scrolled(|bottom| _ = with_app(|app| app.clips.reach(bottom)));
         let picks = Picks::default();
         ui.set_cells(ModelRc::from(picks.cells.clone()));
-        ui.on_chosen(|row| crate::on_app(move |app| app.clips.chosen(app, row as usize)));
+        ui.on_chosen(|row| crate::on_app(move |app| app.clips.chosen(app, row as usize, false)));
+        ui.on_chosen_plain(|row| crate::on_app(move |app| app.clips.chosen(app, row as usize, true)));
         ui.on_removed(|row| _ = with_app(|app| app.clips.remove(row as usize)));
         ui.on_pin(|row| with_app(|app| app.clips.pin(app, row as usize)).unwrap_or(row));
         ui.on_cleared(|| {
@@ -335,7 +392,11 @@ impl ClipsBox {
 
     fn show_tab(&self, tab: Tab) {
         self.picks.tab.set(tab);
+        self.picks.group.set(0);
         self.ui.set_tab(tab as i32);
+        if let Some(kind) = tab.kind() {
+            self.ui.set_groups(crate::cards::list(emoji::shelf(kind).groups.iter().map(|g| (*g).into()).collect()));
+        }
         self.ui.invoke_rewind();
         if tab == Tab::Copies {
             self.leave_picks();
@@ -348,9 +409,10 @@ impl ClipsBox {
     /// Çizilenler ve inen resimler bellekte kalmasın.
     fn leave_picks(&self) {
         let picks = &self.picks;
-        picks.turn.set(picks.turn.get() + 1);
+        picks.next_turn();
         picks.wait.stop();
         self.play(-1);
+        picks.all.take();
         picks.cells.set_vec(Vec::new());
         picks.texts.take();
         picks.drawn.take();
@@ -361,54 +423,71 @@ impl ClipsBox {
     /// Açık bölümün hücrelerini dizer.
     fn show_picks(&self) {
         let picks = &self.picks;
-        let turn = picks.turn.get() + 1;
-        picks.turn.set(turn);
+        let turn = picks.next_turn();
+        // Bekleyen GIF araması açılan başka bölümü baştan dizmesin.
+        picks.wait.stop();
         self.play(-1);
         self.ui.invoke_rewind();
-        let query = fold(self.ui.get_query().trim());
-        let words: Vec<&str> = query.split_whitespace().collect();
         self.ui.set_status("".into());
         self.ui.set_group(picks.group.get() as i32);
         self.ui.set_tone(self.book.tone() as i32);
         let tab = picks.tab.get();
-        let (columns, height): (usize, f32) = match tab {
+        let (columns, height) = match tab {
             Tab::Faces => (3, 42.0),
+            Tab::Gifs => (GIFS, 0.0),
             _ => (8, 46.0),
         };
-        self.ui.set_columns(if tab == Tab::Gifs { 2 } else { columns as i32 });
-        let found: Vec<(String, &str)> = match tab {
-            Tab::Emoji => self.book.find(&query, picks.group.get()),
-            Tab::Faces => emoji::FACES.iter().map(|f| ((*f).to_owned(), "")).collect(),
-            // Sembollerin adı yok; yazılan sembolün kendisi aranır.
-            Tab::Symbols => emoji::SYMBOLS.split(' ').filter(|s| words.is_empty() || fold(s).contains(&query)).map(|s| (s.to_owned(), "")).collect(),
-            Tab::Gifs => return self.show_gifs(turn),
-            Tab::Copies => return,
+        self.ui.set_columns(columns as i32);
+        picks.cells.set_vec(Vec::new());
+        let Some(kind) = tab.kind() else {
+            return if tab == Tab::Gifs { self.show_gifs(turn) };
         };
+        let found = self.book.find(kind, &fold(self.ui.get_query().trim()), picks.group.get());
         let wide = WIDE / columns as f32;
-        let drawn = picks.drawn.borrow();
-        let cells: Vec<PickItem> = found
-            .iter()
-            .enumerate()
-            .map(|(i, (text, name))| PickItem {
-                x: (i % columns) as f32 * wide,
-                y: (i / columns) as f32 * height,
-                width: wide,
-                height,
-                picture: drawn.get(text).cloned().unwrap_or_default(),
-                name: if name.is_empty() { text.into() } else { (*name).into() },
-            })
-            .collect();
+        let cell = |(i, (text, name)): (usize, &(String, &str))| PickItem {
+            x: (i % columns) as f32 * wide,
+            y: (i / columns) as f32 * height,
+            width: wide,
+            height,
+            name: if name.is_empty() { text.into() } else { (*name).into() },
+            ..Default::default()
+        };
+        picks.all.replace(found.iter().enumerate().map(cell).collect());
         self.ui.set_cells_full(found.len().div_ceil(columns) as f32 * height);
-        let missing: Vec<String> = found.iter().map(|(t, _)| t.clone()).filter(|t| !drawn.contains_key(t)).collect();
-        drop(drawn);
-        picks.cells.set_vec(cells);
         picks.texts.replace(found.into_iter().map(|(text, _)| text).collect());
-        if missing.is_empty() {
+        self.reach(0.0);
+    }
+
+    /// Görünen yerin sonu `bottom`: ona ve biraz aşağısına kadar olanlar dizilir.
+    fn reach(&self, bottom: f32) {
+        let picks = &self.picks;
+        let from = picks.cells.row_count();
+        let mut fresh: Vec<PickItem> = picks.all.borrow().iter().skip(from).take_while(|cell| cell.y < bottom.max(AHEAD) + AHEAD).cloned().collect();
+        if fresh.is_empty() {
             return;
         }
-        let scale = self.ui.window().scale_factor();
+        let new = from..from + fresh.len();
+        if picks.tab.get() == Tab::Gifs {
+            picks.cells.extend(fresh);
+            return self.download(new);
+        }
+        let texts = picks.texts.borrow()[new].to_vec();
+        let drawn = picks.drawn.borrow();
+        for (cell, text) in fresh.iter_mut().zip(&texts) {
+            cell.picture = drawn.get(text).cloned().unwrap_or_default();
+        }
+        let missing: Vec<String> = texts.into_iter().filter(|text| !drawn.contains_key(text)).collect();
+        drop(drawn);
+        picks.cells.extend(fresh);
+        if !missing.is_empty() {
+            self.draw(missing);
+        }
+    }
+
+    fn draw(&self, missing: Vec<String>) {
+        let (turn, scale) = (self.picks.turn.get(), self.ui.window().scale_factor());
         let size = |length: f32| (length * scale).round() as u32;
-        let (wide, side, share) = match tab {
+        let (wide, side, share) = match self.picks.tab.get() {
             Tab::Faces => (size(120.0), size(30.0), 0.44),
             Tab::Symbols => (size(40.0), size(40.0), 0.48),
             _ => (size(30.0), size(30.0), 0.74),
@@ -416,6 +495,9 @@ impl ClipsBox {
         catalog::worker(move || {
             // İlk ekran beklemesin, çizilen parça parça gelir.
             for part in missing.chunks(48) {
+                if !is_now(turn) {
+                    return;
+                }
                 match emoji::draw(part, wide, side, share) {
                     Ok(pictures) => {
                         let done: Vec<_> = part.iter().cloned().zip(pictures).collect();
@@ -447,61 +529,77 @@ impl ClipsBox {
 
     fn show_gifs(&self, turn: u32) {
         let picks = &self.picks;
-        picks.cells.set_vec(Vec::new());
+        picks.all.take();
         picks.texts.take();
         picks.bytes.take();
         picks.gifs.take();
+        picks.arrived.set(false);
+        picks.failed.set(0);
         self.ui.set_cells_full(0.0);
-        let Some(key) = gifs::key() else { return };
         self.ui.set_status(tr("Aranıyor").into());
         let query = self.ui.get_query().trim().to_owned();
         catalog::worker(move || {
-            let found = gifs::find(&key, &query);
+            let found = gifs::find(&query);
             crate::on_app(move |app| app.clips.gifs_found(turn, found));
         });
     }
 
-    fn gifs_found(&self, turn: u32, found: Result<Vec<Gif>, String>) {
+    fn gifs_found(&self, turn: u32, gifs: Vec<Gif>) {
         let picks = &self.picks;
         if picks.turn.get() != turn {
             return;
         }
-        let gifs = match found {
-            Ok(gifs) if gifs.is_empty() => return self.ui.set_status(tr("Sonuç yok").into()),
-            Ok(gifs) => gifs,
-            Err(why) => return self.ui.set_status(why.into()),
+        if gifs.is_empty() {
+            return self.ui.set_status(tr("Sonuç yok").into());
+        }
+        // Sıradaki, en kısa kalan sütuna girer.
+        let wide = WIDE / GIFS as f32;
+        let mut ends = [0.0f32; GIFS];
+        let place = |gif: &Gif| {
+            let column = (0..GIFS).min_by(|a, b| ends[*a].total_cmp(&ends[*b])).unwrap_or(0);
+            let y = ends[column];
+            ends[column] += (wide - 6.0) * gif.ratio + 6.0;
+            PickItem { x: column as f32 * wide, y, width: wide, height: ends[column] - y, name: gif.name.as_str().into(), ..Default::default() }
         };
-        // İki sütun; sıradaki, kısa kalan sütuna girer.
-        let wide = WIDE / 2.0;
-        let mut ends = [0.0f32; 2];
-        let cells = gifs
-            .iter()
-            .map(|gif| {
-                let column = usize::from(ends[1] < ends[0]);
-                let y = ends[column];
-                ends[column] += (wide - 6.0) * gif.ratio + 6.0;
-                PickItem { x: column as f32 * wide, y, width: wide, height: ends[column] - y, name: gif.name.as_str().into(), ..Default::default() }
-            })
-            .collect::<Vec<_>>();
-        self.ui.set_cells_full(ends[0].max(ends[1]));
+        picks.all.replace(gifs.iter().map(place).collect());
+        self.ui.set_cells_full(ends.into_iter().fold(0.0, f32::max));
         self.ui.set_status("".into());
-        picks.cells.set_vec(cells);
-        let jobs = Arc::new(Mutex::new(gifs.iter().map(|g| g.small.clone()).enumerate().rev().collect::<Vec<_>>()));
         picks.gifs.replace(gifs);
+        self.reach(0.0);
+    }
+
+    /// Dizilenlerin duran halleri, dördü birden iner.
+    fn download(&self, new: std::ops::Range<usize>) {
+        let turn = self.picks.turn.get();
+        let gifs = self.picks.gifs.borrow();
+        // Duranı oynayanla aynıysa bir daha inmesin diye saklanır.
+        let jobs: Vec<_> = new.rev().filter_map(|at| gifs.get(at).map(|gif| (at, gif.still.clone(), gif.still == gif.small))).collect();
+        let jobs = Arc::new(Mutex::new(jobs));
         for _ in 0..4 {
             let jobs = jobs.clone();
             catalog::worker(move || {
                 loop {
-                    let Some((at, url)) = jobs.lock().ok().and_then(|mut jobs| jobs.pop()) else { return };
-                    let Ok(bytes) = gifs::fetch(&url, false) else { continue };
-                    let Some((first, _)) = gifs::frames(&bytes, 1).pop() else { continue };
+                    let Some((at, url, keep)) = jobs.lock().ok().and_then(|mut jobs| jobs.pop()).filter(|_| is_now(turn)) else { return };
+                    // Hızlı kaydırınca siteler kısa süre "yavaşla" diyebilir; bir kez daha denenir.
+                    let first = [0, 1500].into_iter().find_map(|pause| {
+                        std::thread::sleep(Duration::from_millis(pause));
+                        let bytes = gifs::fetch(&url, gifs::PREVIEW).ok()?;
+                        Some((gifs::frames(&bytes, 1).pop()?.0, bytes))
+                    });
+                    let Some((first, bytes)) = first else {
+                        crate::on_app(move |app| app.clips.gif_missing(turn));
+                        continue;
+                    };
                     crate::on_app(move |app| {
                         let picks = &app.clips.picks;
                         if picks.turn.get() == turn
                             && let Some(cell) = picks.cells.row_data(at)
                         {
+                            picks.arrived.set(true);
                             picks.cells.set_row_data(at, PickItem { picture: Image::from_rgba8(first), ..cell });
-                            picks.bytes.borrow_mut().insert(at, Arc::new(bytes));
+                            if keep {
+                                picks.keep(at, Arc::new(bytes));
+                            }
                         }
                     });
                 }
@@ -509,26 +607,54 @@ impl ClipsBox {
         }
     }
 
+    /// Hiçbiri inmemişken birkaçı da inmediyse boş kutular yerine nedeni yazar.
+    fn gif_missing(&self, turn: u32) {
+        let picks = &self.picks;
+        if picks.turn.get() != turn || picks.arrived.get() {
+            return;
+        }
+        picks.failed.set(picks.failed.get() + 1);
+        if picks.failed.get() >= picks.cells.row_count().min(4) {
+            picks.next_turn();
+            picks.all.take();
+            picks.cells.set_vec(Vec::new());
+            self.ui.set_cells_full(0.0);
+            self.ui.set_status(tr("GIF'lere şu an ulaşılamıyor").into());
+        }
+    }
+
     /// Fare üstündeki GIF oynar, ötekiler durur. -1: hiçbiri.
     fn play(&self, cell: i32) {
         let picks = &self.picks;
         picks.playing.stop();
+        picks.hover.stop();
         picks.film.take();
         self.ui.set_playing(-1);
-        let Some(bytes) = picks.bytes.borrow().get(&(cell as usize)).cloned().filter(|_| cell >= 0) else { return };
-        let turn = picks.turn.get();
         self.ui.set_playing_next(cell);
-        catalog::worker(move || {
-            let frames = gifs::frames(&bytes, usize::MAX);
-            crate::on_app(move |app| {
-                let clips = &app.clips;
-                if clips.picks.turn.get() != turn || clips.ui.get_playing_next() != cell || frames.len() < 2 {
-                    return;
-                }
-                clips.picks.film.replace(frames.into_iter().map(|(pixels, delay)| (Image::from_rgba8(pixels), delay)).collect());
-                clips.picks.frame.set(0);
-                clips.ui.set_playing(cell);
-                clips.next_frame();
+        let at = cell as usize;
+        let Some(url) = picks.gifs.borrow().get(at).map(|gif| gif.small.clone()).filter(|_| cell >= 0) else { return };
+        let (turn, kept) = (picks.turn.get(), picks.bytes.borrow().get(&at).cloned());
+        // Üstünden geçilen her çizim inmesin, fare biraz dursun.
+        let pause = Duration::from_millis(if kept.is_some() { 0 } else { 120 });
+        picks.hover.start(TimerMode::SingleShot, pause, move || {
+            let (url, kept) = (url.clone(), kept.clone());
+            catalog::worker(move || {
+                let Some(bytes) = kept.or_else(|| gifs::fetch(&url, gifs::PREVIEW).ok().map(Arc::new)) else { return };
+                let frames = gifs::frames(&bytes, usize::MAX);
+                crate::on_app(move |app| {
+                    let clips = &app.clips;
+                    if clips.picks.turn.get() != turn {
+                        return;
+                    }
+                    clips.picks.keep(at, bytes);
+                    if clips.ui.get_playing_next() != cell || frames.len() < 2 {
+                        return;
+                    }
+                    clips.picks.film.replace(frames.into_iter().map(|(pixels, delay)| (Image::from_rgba8(pixels), delay)).collect());
+                    clips.picks.frame.set(0);
+                    clips.next_frame();
+                    clips.ui.set_playing(cell);
+                });
             });
         });
     }
@@ -547,11 +673,14 @@ impl ClipsBox {
     fn picked(&self, app: &App, cell: usize, more: bool) {
         let target = self.before.get();
         if self.picks.tab.get() == Tab::Gifs {
-            let Some(url) = self.picks.gifs.borrow().get(cell).map(|g| g.full.clone()) else { return };
+            let Some((url, kept)) = self.picks.gifs.borrow().get(cell).map(|g| (g.full.clone(), g.full == g.small)) else { return };
+            // Oynarken inmişse bir daha beklenmez.
+            let kept = self.picks.bytes.borrow().get(&cell).filter(|_| kept).cloned();
             self.close(true);
             let target = target.0 as isize;
             return catalog::worker(move || {
-                let file = gifs::fetch(&url, true).and_then(|bytes| gifs::keep(&bytes).map_err(|e| e.to_string()));
+                let bytes = kept.map_or_else(|| gifs::fetch(&url, gifs::WHOLE), |bytes| Ok(bytes.to_vec()));
+                let file = bytes.and_then(gifs::pasteable).and_then(|bytes| gifs::keep(&bytes).map_err(|e| e.to_string()));
                 crate::on_app(move |app| match file {
                     Ok(path) => app.clips.paste(app, shelf::copy(&[path.to_string_lossy().into_owned()]), HWND(target as *mut _)),
                     Err(why) => crate::cards::tell(app, tr("GIF indirilemedi"), why),
@@ -559,8 +688,8 @@ impl ClipsBox {
             });
         }
         let Some(text) = self.picks.texts.borrow().get(cell).cloned() else { return };
-        if self.picks.tab.get() == Tab::Emoji {
-            self.book.used(&text);
+        if let Some(kind) = self.picks.tab.get().kind() {
+            self.book.used(kind, &text);
         }
         self.picks.pending.borrow_mut().push_str(&text);
         self.ui.set_pending(self.picks.pending.borrow().as_str().into());
@@ -624,7 +753,7 @@ impl ClipsBox {
                 _ => (Image::default(), LINE),
             };
             let glyph = match item {
-                Copied::Text(_) => "\u{E8C8}",
+                Copied::Text(..) => "\u{E8C8}",
                 Copied::Picture(_) => "\u{E8B9}",
                 Copied::Files(_) => "\u{E8A5}",
             };
@@ -679,7 +808,7 @@ impl ClipsBox {
                 crate::cards::tell(app, tr("Sabitlenemedi"), why);
                 row as i32
             };
-            if matches!(&item, Copied::Text(text) if clipboard::looks_secret(text)) {
+            if matches!(&item, Copied::Text(text, _) if clipboard::looks_secret(text)) {
                 return refused(tr("Parolaya benzeyen yazılar diske kaydedilmez").into());
             }
             if !self.history.borrow().can_pin(&item) {
@@ -700,12 +829,14 @@ impl ClipsBox {
         self.shown.borrow().iter().position(|at| *at == to).unwrap_or(row) as i32
     }
 
-    fn chosen(&self, app: &App, row: usize) {
+    /// `plain`: yazı biçimi olmadan yapıştırılır.
+    fn chosen(&self, app: &App, row: usize, plain: bool) {
         let Some(item) = self.shown.borrow().get(row).and_then(|at| self.history.borrow().items.get(*at).map(|entry| entry.item.clone())) else { return };
         let target = self.before.get();
         self.close(true);
+        let none = Dress::default();
         let put = match &item {
-            Copied::Text(text) => clipboard::set_as_is(text),
+            Copied::Text(text, dress) => clipboard::set_as_is(text, if plain { &none } else { dress }),
             Copied::Picture(shot) => return self.put_picture(shot.clone(), target),
             Copied::Files(files) => shelf::copy(files),
         };
@@ -734,7 +865,7 @@ mod tests {
     use super::*;
 
     fn text(text: &str) -> Copied {
-        Copied::Text(text.into())
+        Copied::Text(text.into(), Dress::default())
     }
 
     fn picture(seed: u8, size: usize) -> Copied {
@@ -785,6 +916,19 @@ mod tests {
         assert!(history.can_pin(&text("c")) && !history.can_pin(&picture(3, ROOM)));
         history.restore((10..10 + MOST_PINS as u64).map(|i| (i, text(&format!("p{i}")))).collect());
         assert!(!history.can_pin(&text("c")));
+    }
+
+    #[test]
+    fn a_pinned_plain_text_does_not_swallow_its_formatted_copy() {
+        let rich = || Copied::Text("a".into(), clipboard::Dress { html: Arc::new(b"<b>a</b>".to_vec()), ..Default::default() });
+        let mut history = History::default();
+        history.restore(vec![(1, text("a"))]);
+        history.add(text("a"), false);
+        assert_eq!(history.items.len(), 1);
+        history.add(rich(), false);
+        history.add(rich(), false);
+        assert_eq!(history.items.iter().map(|entry| entry.pin).collect::<Vec<_>>(), [Some(1), None]);
+        assert!(twin(&history.items[1].item, &rich()));
     }
 
     #[test]

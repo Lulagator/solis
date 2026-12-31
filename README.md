@@ -53,8 +53,8 @@ The window you pick glides to the middle and grows, its neighbors step back. The
 
 You never have to visit a website for a new version. Solis checks, downloads and installs it where you are:
 
-1. Right-click the bar and choose **Look & behavior**.
-2. Open **Behavior** and press **Check** at the bottom.
+1. Right-click the bar and choose **General**.
+2. Press **Check** at the bottom.
 3. If there is a new version, press **Update**. Solis downloads it, installs it and restarts by itself.
 
 <img src="docs/img/guncelle-en.webp" alt="Updates, right from the bar" width="100%">
@@ -73,7 +73,7 @@ Your music plays on a little spinning record and the island takes on a dark shad
 
 ### 🌞 The sunny friend
 
-A small sun can live on your bar. It is off until you add it from **Edit the bar**.
+A small sun can live on your bar. It is off until you add it from **Widgets**.
 
 <img src="docs/img/gunes-en.webp" alt="The sunny friend" width="100%">
 
@@ -88,6 +88,8 @@ Pinned apps, the ones you use most and the full list, the way you know it from W
 
 It opens with the Win key. If you like the Windows one better, a single switch gives the key back.
 
+The dynamic island sits at the top of Start with your music and the date, and you can gather apps in folders there.
+
 <img src="docs/img/baslat-en.webp" alt="Start and search" width="100%">
 
 ### 📋 Clipboard history
@@ -95,6 +97,8 @@ It opens with the Win key. If you like the Windows one better, a single switch g
 Text, images and files with Win+V, next to emoji and symbols. Kept in memory only; pinned items are stored encrypted.
 
 There is a search for emoji and GIFs, a page of kaomoji and symbols, and your favorites stay at hand. Text that looks like a password is never saved to disk.
+
+GIFs need no key and no sign-up: the words you search are matched on your PC. There are 1,923 emoji, 5,194 symbols and 539 kaomoji. Pasting keeps the formatting; **Shift+Enter** pastes plain text.
 
 <img src="docs/img/pano-en.webp" alt="Clipboard history" width="100%">
 
@@ -136,7 +140,9 @@ The numbers come from the programs already on your PC. Solis asks for no key and
 
 32 themes, seven of them in two colors, and ready-made bar styles: Droplet, Mist, Quartz, Fog, Lake, Air and Classic. Every widget can have its own color. Bottom, top, left or right, on every screen.
 
-Together with Solis's own look that makes eight, and you change between them with one click.
+Together with Solis's own look that makes nine, and you change between them with one click.
+
+**Icons only** hides everything except the icons of your apps: no widgets, no islands, no dark strip. Or mix your own gradient: click to add a color, drag to move it, pull it down to remove it.
 
 <img src="docs/img/stiller-en.webp" alt="Your look" width="100%">
 
@@ -148,9 +154,19 @@ Save the apps you use for study, games or work together with their places on the
 
 <img src="docs/img/duzen-en.webp" alt="Window layouts and profiles" width="100%">
 
+### ⌨️ Fits your habits
+
+- Badges show unread counts on your apps.
+- Choose the corner where notifications appear.
+- Set your own keys for Start, search, clipboard, Alt+Tab and more in **Shortcuts**.
+- Solis can follow the accent color of Windows.
+- A widget shows your keyboard layout; click it to change the layout.
+- °C or °F, km/h or mph.
+- Hide a widget on one screen only, and turn the night light on for each screen by itself.
+
 ### 🎄 New Year lights
 
-A string of small lights glows along the bar, one after another. It is off by default; the switch is **New Year effect** in **Behavior**.
+A string of small lights glows along the bar, one after another. It is off by default; the switch is **New Year effect** in **Look**.
 
 <img src="docs/img/isik-en.webp" alt="New Year lights" width="100%">
 
@@ -163,16 +179,16 @@ A string of small lights glows along the bar, one after another. It is off by de
 </tr>
 <tr>
 <td width="50%" valign="top"><b>🧰 Handy tools</b><br>Copy text from any spot on the screen, pick a color, keep files on a shelf, and see the battery of your headphones and how long you used each app. All of it stays on your PC.</td>
-<td width="50%" valign="top"><b>🌍 11 languages</b><br>The app follows your Windows language, or pick one yourself.</td>
+<td width="50%" valign="top"><b>🌍 54 languages</b><br>The app follows your Windows language, or pick one yourself.</td>
 </tr>
 </table>
 
 ## Install
 
-1. Download **solis.exe** from the [latest release](https://github.com/canraenn9/solis/releases/latest). There is no installer and no account.
+1. Download **solis.exe** from the [latest release](https://github.com/canraenn9/solis/releases/latest). There is no installer and no account. On a PC with an ARM processor, download **solis-arm64.exe** instead.
 2. Open the file. It is not code-signed yet, so Windows may show a blue SmartScreen warning: choose **More info > Run anyway**. If you would rather not trust a download, build it yourself (below).
 3. On the welcome screen choose what Solis should take over, then press **Start**. Not sure yet? **Try it first** opens Solis next to the Windows taskbar and takes over no keys.
-4. Right-click the bar and choose **Edit the bar** to make it yours.
+4. Right-click the bar and choose **Widgets** to make it yours.
 
 Made for Windows 11 (64-bit).
 
@@ -188,7 +204,7 @@ It needs no administrator rights and installs no driver or service. Windows sett
 
 ## Uninstall
 
-1. If you use mail, sign out on the mail card. Then right-click the bar, choose **Edit the bar**, open **Behavior** and turn off **Start with the computer**. This removes the task and the startup entry.
+1. If you use mail, sign out on the mail card. Then right-click the bar, choose **General** and turn off **Start with the computer**. This removes the task and the startup entry.
 2. Right-click the bar and choose **Quit Solis**. The Windows taskbar comes back.
 3. Delete the `%USERPROFILE%\.solis` folder (paste the path into File Explorer). Your Solis settings go with it.
 4. Delete the downloaded **solis.exe** and, if it exists, the `%TEMP%\Solis` folder.
@@ -207,7 +223,7 @@ Solis has no server, no account and no telemetry. It collects nothing. Widgets t
 | Game deals | epicgames.com, steampowered.com | your country and language |
 | Latency | 1.1.1.1 | a ping |
 | Mail | your own mail provider | your address and app password, over an encrypted connection |
-| GIFs in Win+V | api.klipy.com, only when you open the GIF tab | the words you search and your language |
+| GIFs in Win+V | Google, Imgflip, OtakuGIFs, TheCatAPI and TheDogAPI, only when you open the GIF tab | nothing about you; your words stay on your PC and only the matching pictures are requested. In builds with a KLIPY key, KLIPY also gets the words you search and your language |
 | AI limits | the Claude Code, Codex or Antigravity program on your PC, which asks its own service | nothing by Solis; it never reads your sign-in |
 | Updates | github.com | only when you press Check |
 

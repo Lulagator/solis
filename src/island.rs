@@ -239,6 +239,7 @@ impl Island {
         }
         with_app(|app| app.twins.each(|twin| set(&Data::get(&twin.ui))));
         set(&Data::get(&self.panel));
+        with_app(|app| set(&Data::get(app.search.ui())));
     }
 
     fn connect(&self, bar: &Bar) {
@@ -555,6 +556,10 @@ impl Island {
         let [x, y, width, height] = [x, y, width, height].map(|v| (v * scale).round() as i32);
         popup::clip(self.hwnd, x, y, width, height);
         self.surface.set(Rect { left: left + x, top: top + y, right: left + x + width, bottom: top + y + height });
+    }
+
+    pub fn skip_music(&self, forward: bool) {
+        if forward { self.media.next() } else { self.media.previous() }
     }
 
     pub fn toggle_music(&self) {
@@ -958,7 +963,7 @@ impl Island {
             return format!("{time} {}", todo.text);
         }
         match (left.len(), forecast) {
-            (0, Some(f)) => format!("{}° {}", f.temperature, f.text),
+            (0, Some(f)) => format!("{} {}", weather::degrees(f.temperature), f.text),
             (0, None) => String::new(),
             (n, _) => trf!("{} iş seni bekliyor", n),
         }
@@ -1005,11 +1010,31 @@ impl Island {
             .map(|h| Hour {
                 name: hour_name(&h.time, day24).into(),
                 sky: h.sky as i32,
-                degrees: format!("{}°", h.degrees).into(),
+                degrees: weather::degrees(h.degrees).into(),
                 rain: if h.rain >= 10 { trf!("%{}", h.rain) } else { String::new() }.into(),
             })
             .collect();
         self.each(|data| data.set_hours(ModelRc::new(VecModel::from(hours.clone()))));
+        if let Some(f) = forecast.as_ref() {
+            let days: Vec<ForecastDay> = f
+                .days
+                .iter()
+                .skip(1)
+                .take(4)
+                .map(|day| ForecastDay {
+                    name: day.date.format("dddd").into(),
+                    sky: day.sky as i32,
+                    high: weather::degrees(day.high).into(),
+                    low: weather::degrees(day.low).into(),
+                })
+                .collect();
+            let data = PanelData::get(&self.panel);
+            data.set_weather_sky(f.sky as i32);
+            data.set_weather_text(f.text.into());
+            data.set_weather_feels(trf!("Hissedilen {}", weather::degrees(f.feels_like)).into());
+            data.set_weather_temperature(weather::degrees(f.temperature).into());
+            data.set_weather_days(ModelRc::new(VecModel::from(days)));
+        }
         let missing = match (self.place.borrow().is_some(), self.unreachable.get()) {
             (false, _) => tr("Şehir seç"),
             (true, false) => tr("Yükleniyor…"),
@@ -1018,6 +1043,11 @@ impl Island {
         app.tiles.weather_changed(forecast.as_ref(), missing);
         drop(forecast);
         app.cards.refresh_only(app, &[Card::Sun, Card::Hourly, Card::Air]);
+    }
+
+    pub fn units_changed(&self, app: &App) {
+        self.update_sky();
+        self.show_weather(app);
     }
 
     fn search_place(&self, name: &str) {
@@ -1103,24 +1133,7 @@ impl Island {
         };
         self.fetched.set(Some(Instant::now()));
         self.unreachable.set(false);
-        let days: Vec<ForecastDay> = forecast
-            .days
-            .iter()
-            .skip(1)
-            .take(4)
-            .map(|day| ForecastDay {
-                name: day.date.format("dddd").into(),
-                sky: day.sky as i32,
-                high: format!("{}°", day.high).into(),
-                low: format!("{}°", day.low).into(),
-            })
-            .collect();
         data.set_weather_status("".into());
-        data.set_weather_sky(forecast.sky as i32);
-        data.set_weather_text(forecast.text.into());
-        data.set_weather_feels(trf!("Hissedilen {}°", forecast.feels_like).into());
-        data.set_weather_temperature(format!("{}°", forecast.temperature).into());
-        data.set_weather_days(ModelRc::new(VecModel::from(days)));
         self.forecast.replace(Some(forecast));
         self.update_sky();
         with_app(|app| self.show_weather(app));
