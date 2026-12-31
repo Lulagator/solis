@@ -259,7 +259,9 @@ macro_rules! copied {
 
 copied! {
     get_flash set_flash,
-    get_clock_on_bar set_clock_on_bar,
+    get_island_note set_island_note,
+    get_island_sky set_island_sky,
+    get_start_is_open set_start_is_open,
     get_start_custom set_start_custom,
     get_start_normal set_start_normal,
     get_start_hover set_start_hover,

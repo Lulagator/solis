@@ -1,6 +1,6 @@
 import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath, Photo } from "theme.slint";
 import { Data, Flash, AppItem, Tile, Hour, Equalizer } from "data.slint";
-import { SkyIcon } from "sky.slint";
+import { SkyIcon, LiveSky } from "sky.slint";
 import { SunnyFace } from "festive.slint";
 
 export enum WidgetStyle {
@@ -185,7 +185,7 @@ component ButtonWidget inherits Cell {
 component StartImage inherits Image {
     in property <bool> hovered;
     in property <bool> held;
-    source: self.held ? Data.start-open : self.hovered ? Data.start-hover : Data.start-normal;
+    source: self.held || Data.start-is-open ? Data.start-open : self.hovered ? Data.start-hover : Data.start-normal;
     image-fit: contain;
 }
 
@@ -1084,12 +1084,16 @@ component IslandWidget inherits Rectangle {
                 color: Mood.ink;
                 text: Data.timer-text;
             }
-            if !Data.timer-over && !Data.media-active && !Data.timer-active && !(root.limit > 0px && root.limit < 116px): VerticalLayout {
+            if !Data.timer-over && !Data.media-active && !Data.timer-active && Data.island-sky >= 0 && !(root.limit > 0px && root.limit < 116px): VerticalLayout {
+                alignment: center;
+                LiveSky { sky: Data.island-sky; playing: root.hovered && !Data.asleep; }
+            }
+            if !Data.timer-over && !Data.media-active && !Data.timer-active && Data.island-sky < 0 && !(root.limit > 0px && root.limit < 116px): VerticalLayout {
                 alignment: center;
                 DayPath { width: 26px; horizon: 14px; body: 8px; stroke: 1.5px; sun: Data.sun; night: Data.night; }
             }
             if !Data.timer-over && !Data.media-active && !Data.timer-active: Label {
-                text: Data.clock-on-bar && Data.day-note != "" ? Data.day-note : Data.time;
+                text: Data.island-note != "" ? Data.island-note : Data.time;
                 max-width: root.limit > 0px ? max(48px, root.limit - 68px) : 220px;
                 overflow: elide;
             }

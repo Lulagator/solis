@@ -306,12 +306,12 @@ impl Cards {
                     let now = almanac::minute_of_day();
                     let length = down.saturating_sub(up);
                     let mut lines = vec![
-                        Line { value: clock(up).into(), ..line("\u{ED39}", tr("Gün doğumu")) },
-                        Line { value: clock(down).into(), ..line("\u{ED3A}", tr("Gün batımı")) },
+                        Line { value: sun_time(&clock(up)).into(), ..line("\u{ED39}", tr("Gün doğumu")) },
+                        Line { value: sun_time(&clock(down)).into(), ..line("\u{ED3A}", tr("Gün batımı")) },
                         Line { value: trf!("{} sa {} dk", length / 60, length % 60).into(), ..line("\u{E706}", tr("Gün uzunluğu")) },
                     ];
                     lines.push(Line { value: format!("{} {}", finance::number(f.uv as f64, 1), uv_name(f.uv)).into(), ..line("\u{E7B3}", tr("En yüksek UV")) });
-                    (CardState { big: next_sun(&f.sun, now).1.into(), ..none }, lines)
+                    (CardState { big: sun_time(&next_sun(&f.sun, now).1).into(), ..none }, lines)
                 }
                 None => (CardState { note: no_weather(app).into(), ..none }, vec![]),
             }),
@@ -1140,6 +1140,20 @@ pub fn arrow(change: f64) -> &'static str {
     if change >= 0.0 { "\u{E70E}" } else { "\u{E70D}" }
 }
 
+/// `19:04`, ayar 12 saatlikse `7:04 PM`.
+pub fn sun_time(time: &str) -> String {
+    let day24 = crate::with_app(|app| app.bar.config().weather_24h).unwrap_or(true);
+    twelve(time, day24)
+}
+
+fn twelve(time: &str, day24: bool) -> String {
+    let split = time.split_once(':').and_then(|(h, m)| Some((h.parse::<u32>().ok()?, m)));
+    match split {
+        Some((hour, minute)) if !day24 => format!("{}:{minute} {}", (hour + 11) % 12 + 1, if hour < 12 { "AM" } else { "PM" }),
+        _ => time.to_owned(),
+    }
+}
+
 pub fn clock(minutes: u32) -> String {
     format!("{:02}:{:02}", minutes / 60 % 24, minutes % 60)
 }
@@ -1211,6 +1225,12 @@ pub fn connect(panel: &crate::Panel, cards: &Cards) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn sun_times_are_written_both_ways() {
+        assert_eq!((super::twelve("07:09", false), super::twelve("19:04", false), super::twelve("00:30", false)), ("7:09 AM".into(), "7:04 PM".into(), "12:30 AM".into()));
+        assert_eq!(super::twelve("19:04", true), "19:04");
+    }
 
     #[test]
     fn next_sun_event_follows_the_clock() {

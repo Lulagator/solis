@@ -434,6 +434,7 @@ impl SearchBox {
         self.before.set(popup::take_keyboard(self.hwnd));
         self.ui.invoke_reset();
         self.ui.set_open(true);
+        app.each_data(|data| data.set_start_is_open(start));
         self.load_programs();
         catalog::worker(|| {
             let files = recent::opened(RECENTS);
@@ -573,6 +574,7 @@ impl SearchBox {
             return;
         }
         self.ui.set_open(false);
+        crate::with_app(|app| app.each_data(|data| data.set_start_is_open(false)));
         if give_back {
             popup::return_keyboard(self.hwnd, self.before.get());
         }

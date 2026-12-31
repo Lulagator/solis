@@ -132,7 +132,7 @@ component Label inherits Text {
 export component Studio inherits Window {
     // Pencerenin boyu; küçük ekranda daha azı verilir.
     in property <length> space-width: 960px;
-    in property <length> space-height: 570px;
+    in property <length> space-height: 610px;
     in-out property <int> page;
     in property <[PaletteItem]> items;
     in property <int> found;
@@ -158,6 +158,9 @@ export component Studio inherits Window {
     in property <[string]> edges;
     in property <int> edge;
     callback pick-edge(int);
+    in property <[string]> speeds;
+    in property <int> speed;
+    callback pick-speed(int);
     in property <[string]> aligns;
     in property <int> align;
     callback pick-align(int);
@@ -506,7 +509,7 @@ export component Studio inherits Window {
             height: root.height - 108px;
             interactive: false;
             content-width: self.width;
-            content-height: max(self.height, 460px);
+            content-height: max(self.height, 500px);
             for card[i] in root.switches: Rectangle {
                 accessible-role: switch;
                 accessible-label: card.name;
@@ -549,6 +552,23 @@ export component Studio inherits Window {
                     picked(i) => { root.pick-edge(i); }
                 }
             }
+            // Çekilme hızı, düğmelerin altında.
+            Rectangle {
+                y: 11 * 38px;
+                width: parent.width;
+                height: 35px;
+                border-radius: 13px;
+                background: Theme.pill;
+                Badge { x: 8px; size: 26px; glyph: "\u{E916}"; }
+                Text { x: 44px; width: 200px; horizontal-alignment: left; overflow: elide; text: @tr("Gizlenme hızı"); color: Theme.text; font-size: 12px; font-weight: 600; }
+                Segments {
+                    x: parent.width - self.width - 4px;
+                    width: min(420px, parent.width - 260px);
+                    names: root.speeds;
+                    selected: root.speed;
+                    picked(i) => { root.pick-speed(i); }
+                }
+            }
             // Dil, barın yerinin yanında.
             Rectangle {
                 x: (parent.width + 8px) / 2;
@@ -567,7 +587,7 @@ export component Studio inherits Window {
                 }
             }
             Rectangle {
-                y: 11 * 38px;
+                y: 12 * 38px;
                 width: parent.width;
                 height: 40px;
                 border-radius: 13px;

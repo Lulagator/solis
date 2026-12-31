@@ -3277,3 +3277,21 @@ msgstr "24-hour weather times"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "When off, shown like 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Fast"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Slow"
+
+msgid "Gizlenme hızı"
+msgstr "Auto-hide speed"
+
+msgid "Adada hava görünsün"
+msgstr "Weather on the island"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "When off, the island shows the time"

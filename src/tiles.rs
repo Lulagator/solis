@@ -1039,7 +1039,7 @@ impl Tiles {
         if !f.sun.is_empty() {
             let (rising, time) = cards::next_sun(&f.sun, almanac::minute_of_day());
             let (glyph, sub) = if rising { ("\u{ED39}", tr("doğuş")) } else { ("\u{ED3A}", tr("batış")) };
-            self.set(Kind::Sun, Tile { sub: sub.into(), ..tile(glyph, time) });
+            self.set(Kind::Sun, Tile { sub: sub.into(), ..tile(glyph, cards::sun_time(&time)) });
         }
     }
 

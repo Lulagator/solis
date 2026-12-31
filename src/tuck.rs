@@ -17,17 +17,25 @@ use windows::Win32::UI::WindowsAndMessaging::*;
 use windows::core::{PCWSTR, w};
 
 use crate::appbar::AppBar;
-use crate::config::Edge;
+use crate::config::{Edge, HideSpeed};
 use crate::geometry::{self, Rect};
 use crate::{App, apps, on_ui, with_app};
 
 /// Fare bardan ayrılınca çekilmeden önceki bekleme.
-const LINGER: Duration = Duration::from_millis(450);
 /// Dikkat isteyen uygulama için barın görünür kaldığı süre.
 const CALL: Duration = Duration::from_secs(4);
 const FRAME: Duration = Duration::from_millis(15);
 /// Kayarak gelip gitme bu kadar karede biter.
-const STEPS: i32 = 6;
+const STEPS: i32 = 24;
+
+/// Fare ayrılınca beklenen süre ve her karede alınan adım.
+fn pace(speed: HideSpeed) -> (Duration, i32) {
+    match speed {
+        HideSpeed::Fast => (Duration::from_millis(450), 4),
+        HideSpeed::Normal => (Duration::from_millis(900), 2),
+        HideSpeed::Slow => (Duration::from_millis(1600), 1),
+    }
+}
 /// Kenardaki pencerenin kalınlığı, fiziksel piksel.
 const THIN: i32 = 2;
 const CLASS: PCWSTR = w!("SolisEdge");
@@ -146,7 +154,7 @@ pub fn reveal(app: &App, bar: &'static AppBar) {
 }
 
 fn watch(bar: &'static AppBar) {
-    bar.hiding.timer.start(TimerMode::Repeated, LINGER, move || {
+    bar.hiding.timer.start(TimerMode::Repeated, pace(bar.config().hide_speed).0, move || {
         with_app(|app| {
             if bar.hiding.until.get().is_some_and(|until| Instant::now() < until) || in_use(app, bar) {
                 return;
@@ -195,7 +203,8 @@ fn settle(app: &App, bar: &'static AppBar, hide: bool) {
 fn frame(app: &App, bar: &AppBar) {
     let hiding = &bar.hiding;
     let goal = if bar.is_tucked() { STEPS } else { 0 };
-    let step = hiding.step.get() + (goal - hiding.step.get()).signum();
+    let stride = pace(bar.config().hide_speed).1;
+    let step = hiding.step.get() + (goal - hiding.step.get()).clamp(-stride, stride);
     hiding.step.set(step);
     if step == goal {
         hiding.slide.stop();
@@ -331,7 +340,7 @@ mod tests {
     #[test]
     fn the_slide_starts_in_place_and_ends_outside() {
         assert_eq!((eased(0, 44), eased(STEPS, 44)), (0, 44));
-        assert!((0..STEPS).all(|s| eased(s, 44) < eased(s + 1, 44)));
+        assert!((0..STEPS).all(|s| eased(s, 44) <= eased(s + 1, 44)));
     }
 
     #[test]

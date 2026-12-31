@@ -7,15 +7,11 @@ use std::path::{Path, PathBuf};
 
 use serde::{Deserialize, Serialize};
 use slint::{Image, Rgba8Pixel, SharedPixelBuffer};
-use windows::Win32::Foundation::{CloseHandle, HANDLE, HLOCAL, LocalFree};
-use windows::Win32::Security::Authorization::ConvertSidToStringSidW;
-use windows::Win32::Security::{GetTokenInformation, TOKEN_QUERY, TOKEN_USER, TokenUser};
 use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance};
-use windows::Win32::System::Registry::HKEY_LOCAL_MACHINE;
-use windows::Win32::System::Threading::{GetCurrentProcess, OpenProcessToken};
+use windows::Win32::System::LibraryLoader::{GetProcAddress, LoadLibraryW};
 use windows::Win32::UI::Shell::Common::COMDLG_FILTERSPEC;
 use windows::Win32::UI::Shell::{FOS_PICKFOLDERS, FileOpenDialog, IFileOpenDialog, SIGDN_FILESYSPATH};
-use windows::core::{PWSTR, w};
+use windows::core::{HRESULT, PCSTR, PCWSTR, w};
 
 use crate::store::Store;
 
@@ -149,32 +145,19 @@ fn square(file: &Path) -> Option<Image> {
     Some(buffer(&picture.resize_to_fill(96, 96, image::imageops::FilterType::Triangle).to_rgba8()))
 }
 
-fn sid() -> Option<String> {
-    unsafe {
-        let mut token = HANDLE::default();
-        OpenProcessToken(GetCurrentProcess(), TOKEN_QUERY, &mut token).ok()?;
-        // `TOKEN_USER` hizalı dursun diye `u64` dizisi.
-        let mut room = [0u64; 32];
-        let mut used = 0;
-        let read = GetTokenInformation(token, TokenUser, Some(room.as_mut_ptr().cast()), size_of_val(&room) as u32, &mut used);
-        let _ = CloseHandle(token);
-        read.ok()?;
-        let mut text = PWSTR::null();
-        ConvertSidToStringSidW((*room.as_ptr().cast::<TOKEN_USER>()).User.Sid, &mut text).ok()?;
-        let sid = text.to_string().ok();
-        LocalFree(Some(HLOCAL(text.0.cast())));
-        sid
-    }
-}
-
-/// Windows hesabında seçilmiş resim; seçilmediyse yoktur.
+/// Windows hesabının resmi. Üreticinin koyduğu hazır resim kayıt defterinde
+/// durmaz; bu yüzden kabuğun kendisine sorulur (`shell32`, sıra no 261).
 fn windows_picture() -> Option<PathBuf> {
-    let key = format!("SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AccountPicture\\Users\\{}", sid()?);
-    ["Image192", "Image240", "Image448", "Image96"]
-        .iter()
-        .filter_map(|name| crate::registry::text_of(HKEY_LOCAL_MACHINE, &key, name))
-        .map(PathBuf::from)
-        .find(|file| file.is_file())
+    type Ask = unsafe extern "system" fn(PCWSTR, u32, *mut u16, i32) -> HRESULT;
+    let mut path = [0u16; 520];
+    unsafe {
+        let shell = LoadLibraryW(w!("shell32.dll")).ok()?;
+        let ask: Ask = std::mem::transmute(GetProcAddress(shell, PCSTR(261 as *const u8))?);
+        ask(PCWSTR::null(), 0x8000_0000, path.as_mut_ptr(), path.len() as i32).ok().ok()?;
+    }
+    let end = path.iter().position(|c| *c == 0)?;
+    let file = PathBuf::from(String::from_utf16_lossy(&path[..end]));
+    file.is_file().then_some(file)
 }
 
 /// Windows'un seçme penceresi. COM'u kurulu bir iş parçacığında çağrılır.
@@ -195,6 +178,12 @@ pub fn choose(folder: bool) -> Option<PathBuf> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    #[ignore = "bu bilgisayarın hesabını okur"]
+    fn this_account_has_a_picture() {
+        assert!(windows_picture().is_some_and(|file| square(&file).is_some()));
+    }
 
     #[test]
     fn button_strips_are_told_from_other_pictures() {

@@ -135,6 +135,10 @@ fn replace(bytes: &[u8]) -> io::Result<()> {
     let current = std::env::current_exe()?;
     let fresh = current.with_extension("indi");
     fs::write(&fresh, bytes)?;
+    // Yeni sürüm açılmazsa dönülecek kopya.
+    if let Err(e) = fs::copy(&current, current.with_file_name("solis-previous.exe")) {
+        crate::log(&format!("eski sürüm saklanamadı: {e}"));
+    }
     let result = autostart::put_in_place(&fresh, &current);
     let _ = fs::remove_file(&fresh);
     result

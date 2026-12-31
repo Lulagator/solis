@@ -11,3 +11,106 @@ export component SkyIcon inherits Image {
         : sky == 7 ? @image-url("icons/storm.svg")
         : @image-url("icons/cloudy.svg");
 }
+
+// Güneşin diski ve çevresinde dönen ışınları; `turn` 0 ile 1 arası.
+component Sun inherits Rectangle {
+    in property <float> turn;
+    Rectangle { width: parent.width * 0.44; height: self.width; border-radius: self.width / 2; background: #ffc94d; }
+    for i in 8: Rectangle {
+        property <angle> at: (i + root.turn) * 45deg;
+        width: parent.width * 0.12;
+        height: self.width;
+        border-radius: self.width / 2;
+        x: parent.width / 2 - self.width / 2 + parent.width * 0.40 * cos(self.at);
+        y: parent.height / 2 - self.height / 2 + parent.width * 0.40 * sin(self.at);
+        background: #ffc94d;
+    }
+}
+
+// Üstünde durulunca kıpırdayan gökyüzü simgesi; dururken düz resimdir.
+export component LiveSky inherits Rectangle {
+    in property <int> sky;
+    in property <bool> playing;
+    // Bir turun neresindeyiz, 0 ile 1 arası.
+    property <float> t;
+    property <length> s: self.width;
+    property <float> sway: sin(root.t * 360deg);
+    width: 24px;
+    height: 24px;
+    Timer { interval: 50ms; running: root.playing; triggered => { root.t = mod(root.t + 0.04, 1); } }
+
+    if !root.playing: SkyIcon { width: 100%; height: 100%; sky: root.sky; }
+    if root.playing && root.sky == 0: Sun { width: 100%; height: 100%; turn: root.t; }
+    if root.playing && root.sky == 1: Rectangle {
+        SkyIcon { width: 100%; height: 100%; sky: 1; }
+        for star[i] in [{ x: 0.06, y: 0.16 }, { x: 0.24, y: 0.62 }, { x: 0.82, y: 0.08 }]: Rectangle {
+            x: star.x * root.s;
+            y: star.y * root.s;
+            width: 2px;
+            height: 2px;
+            border-radius: 1px;
+            background: #ffffff;
+            opacity: abs(sin((root.t + i / 3) * 360deg));
+        }
+    }
+    if root.playing && root.sky == 2: Rectangle {
+        Sun { x: 0px; y: 0px; width: root.s * 0.7; height: self.width; turn: root.t; }
+        Image { x: root.s * (0.22 + 0.08 * root.sway); y: root.s * 0.40; width: root.s * 0.74; height: self.width * 2 / 3; source: @image-url("icons/cloud.svg"); }
+    }
+    if root.playing && (root.sky == 3 || root.sky > 7): Rectangle {
+        Image { x: root.s * (0.28 - 0.10 * root.sway); y: root.s * 0.12; width: root.s * 0.66; height: self.width * 2 / 3; source: @image-url("icons/cloud-dim.svg"); }
+        Image { x: root.s * (0.06 + 0.10 * root.sway); y: root.s * 0.34; width: root.s * 0.82; height: self.width * 2 / 3; source: @image-url("icons/cloud.svg"); }
+    }
+    if root.playing && root.sky == 4: Rectangle {
+        for i in 4: Rectangle {
+            x: root.s * (0.16 + 0.12 * sin((root.t + i / 4) * 360deg));
+            y: root.s * (0.22 + i * 0.18);
+            width: root.s * 0.68;
+            height: 2px;
+            border-radius: 1px;
+            background: #c3cada;
+        }
+    }
+    if root.playing && (root.sky == 5 || root.sky == 6 || root.sky == 7): Image {
+        x: root.s * 0.08;
+        y: root.s * 0.04;
+        width: root.s * 0.84;
+        height: self.width * 2 / 3;
+        source: root.sky == 7 ? @image-url("icons/cloud-dim.svg") : @image-url("icons/cloud.svg");
+    }
+    // Yağmur damlaları.
+    if root.playing && root.sky == 5: Rectangle {
+        for i in 3: Rectangle {
+            property <float> fall: mod(root.t * 2 + i * 0.37, 1);
+            x: root.s * (0.26 + i * 0.22 - 0.06 * self.fall);
+            y: root.s * (0.60 + 0.30 * self.fall);
+            width: 2px;
+            height: root.s * 0.16;
+            border-radius: 1px;
+            background: #5fb0ff;
+            opacity: 1 - self.fall * 0.7;
+        }
+    }
+    // Kar taneleri, düşerken salınır.
+    if root.playing && root.sky == 6: Rectangle {
+        for i in 4: Rectangle {
+            property <float> fall: mod(root.t + i * 0.27, 1);
+            x: root.s * (0.20 + i * 0.19 + 0.05 * sin((self.fall + i / 4) * 360deg));
+            y: root.s * (0.60 + 0.34 * self.fall);
+            width: 3px;
+            height: 3px;
+            border-radius: 1.5px;
+            background: #ffffff;
+            opacity: 1 - self.fall * 0.6;
+        }
+    }
+    // Şimşek iki kez çakar.
+    if root.playing && root.sky == 7: Image {
+        x: root.s * 0.36;
+        y: root.s * 0.50;
+        width: root.s * 0.34;
+        height: root.s * 0.48;
+        source: @image-url("icons/bolt.svg");
+        opacity: root.t < 0.12 || (root.t > 0.22 && root.t < 0.34) ? 1 : 0.15;
+    }
+}

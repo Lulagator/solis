@@ -26,6 +26,8 @@ jobs:
           grep -q "^version = \"$version\"" Cargo.toml
           grep -q "^### New in $version" .github/release.md
       - uses: ./.github/actions/build
+      - name: Run tests
+        run: cargo test --locked
       - name: Yayınla
         env:
           GH_TOKEN: ${{ github.token }}

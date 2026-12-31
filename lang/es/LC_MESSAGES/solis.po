@@ -3277,3 +3277,21 @@ msgstr "Horas del tiempo en formato 24 h"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "Desactivado: se muestra como 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Rápida"
+
+msgid "Orta hız"
+msgstr "Normal"
+
+msgid "Yavaş gizlenme"
+msgstr "Lenta"
+
+msgid "Gizlenme hızı"
+msgstr "Velocidad al ocultar"
+
+msgid "Adada hava görünsün"
+msgstr "Tiempo en la isla"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "Desactivado: la isla muestra la hora"

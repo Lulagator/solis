@@ -3277,3 +3277,21 @@ msgstr "天气时间使用 24 小时制"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "关闭时显示为 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "快"
+
+msgid "Orta hız"
+msgstr "正常"
+
+msgid "Yavaş gizlenme"
+msgstr "慢"
+
+msgid "Gizlenme hızı"
+msgstr "自动隐藏速度"
+
+msgid "Adada hava görünsün"
+msgstr "灵动岛显示天气"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "关闭时显示时间"

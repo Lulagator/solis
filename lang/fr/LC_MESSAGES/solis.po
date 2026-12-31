@@ -3277,3 +3277,21 @@ msgstr "Heures météo sur 24 h"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "Désactivé : affichées comme 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Rapide"
+
+msgid "Orta hız"
+msgstr "Normale"
+
+msgid "Yavaş gizlenme"
+msgstr "Lente"
+
+msgid "Gizlenme hızı"
+msgstr "Vitesse de masquage"
+
+msgid "Adada hava görünsün"
+msgstr "Météo sur l’îlot"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "Désactivé : l’îlot affiche l’heure"

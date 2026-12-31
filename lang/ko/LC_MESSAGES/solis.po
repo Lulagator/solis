@@ -3277,3 +3277,21 @@ msgstr "날씨 시간을 24시간제로"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "끄면 9 PM처럼 표시됩니다"
+
+msgid "Hızlı gizlenme"
+msgstr "빠르게"
+
+msgid "Orta hız"
+msgstr "보통"
+
+msgid "Yavaş gizlenme"
+msgstr "느리게"
+
+msgid "Gizlenme hızı"
+msgstr "자동 숨김 속도"
+
+msgid "Adada hava görünsün"
+msgstr "아일랜드에 날씨 표시"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "끄면 시간을 표시합니다"

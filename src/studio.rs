@@ -9,20 +9,20 @@ use windows::Win32::Foundation::HWND;
 
 use crate::lang::tr;
 use crate::cards::list;
-use crate::config::{Align, Config, Edge, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID};
+use crate::config::{Align, Config, Edge, HideSpeed, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID};
 use crate::layout::Layout;
 use crate::themes::{Accent, Shape, Style, Surface, Theme};
 use crate::widgets::{GROUPS, Kind};
 use crate::{App, Bead, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
 
-const SIZE: (f32, f32) = (960.0, 570.0);
+const SIZE: (f32, f32) = (960.0, 610.0);
 /// Geri alınabilen adım sayısı.
 const STEPS: usize = 60;
 
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config));
 
-pub const SWITCHES: [Switch; 19] = [
+pub const SWITCHES: [Switch; 20] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }),
@@ -46,6 +46,7 @@ pub const SWITCHES: [Switch; 19] = [
     ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always),
     ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent),
     ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h),
+    ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather),
 ];
 
 #[derive(Clone, PartialEq)]
@@ -137,6 +138,8 @@ pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: boo
     ui.set_size((config.height - MIN_HEIGHT) as f32 / (MAX_HEIGHT - MIN_HEIGHT) as f32);
     ui.set_edges(names(Edge::ALL, Edge::title));
     ui.set_edge(place(Edge::ALL, config.edge));
+    ui.set_speeds(names(HideSpeed::ALL, HideSpeed::title));
+    ui.set_speed(place(HideSpeed::ALL, config.hide_speed));
     ui.set_aligns(names(Align::ALL, |align| align.title(config.edge.is_upright())));
     ui.set_align(place(Align::ALL, config.align));
     ui.set_languages(names(Language::ALL, Language::title));
@@ -176,6 +179,7 @@ impl StudioBox {
         ui.on_set_size(|to| pick(move |c| c.height = between(to, MIN_HEIGHT, MAX_HEIGHT)));
         ui.on_flip(|i| pick(SWITCHES[i as usize].4));
         ui.on_pick_edge(|i| pick(move |c| c.edge = Edge::ALL[i as usize]));
+        ui.on_pick_speed(|i| pick(move |c| c.hide_speed = HideSpeed::ALL[i as usize]));
         ui.on_pick_align(|i| pick(move |c| c.align = Align::ALL[i as usize]));
         ui.on_pick_language(|i| pick(move |c| c.language = Language::ALL[i as usize]));
         ui.on_update(|| _ = with_app(|app| app.updater.press(app)));

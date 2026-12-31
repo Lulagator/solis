@@ -3277,3 +3277,21 @@ msgstr "أوقات الطقس بنظام 24 ساعة"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "عند الإيقاف تظهر مثل 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "سريع"
+
+msgid "Orta hız"
+msgstr "عادي"
+
+msgid "Yavaş gizlenme"
+msgstr "بطيء"
+
+msgid "Gizlenme hızı"
+msgstr "سرعة الإخفاء"
+
+msgid "Adada hava görünsün"
+msgstr "الطقس على الجزيرة"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "عند الإيقاف تعرض الجزيرة الوقت"

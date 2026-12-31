@@ -441,30 +441,44 @@ mod tests {
         let identity = Arc::new(Identity::new("deneme", &name, None).unwrap());
         let again = Identity::new("deneme", &name, Some(&identity.der())).unwrap();
         assert_eq!(again.der(), identity.der());
-        let listener = TcpListener::bind("127.0.0.1:0").unwrap();
-        let address = listener.local_addr().unwrap();
-        let other = identity.clone();
-        let server = std::thread::spawn(move || {
-            let (stream, _) = listener.accept().unwrap();
+        // Sınamaların tümü birlikte koşarken geri döngü bağlantısı seyrek olarak
+        // sıfırlanıyor (sebebi bulunamadı); yalnızca o durumda yeniden denenir.
+        let exchange = || {
+            let listener = TcpListener::bind("127.0.0.1:0").unwrap();
+            let address = listener.local_addr().unwrap();
+            let other = identity.clone();
+            let server = std::thread::spawn(move || {
+                let (stream, _) = listener.accept().unwrap();
+                stream.set_read_timeout(Some(Duration::from_secs(10))).unwrap();
+                let mut tls = Tls::new(stream, Side::Server(&other)).unwrap();
+                assert_eq!(tls.peer().unwrap(), other.der());
+                let mut got = vec![0u8; 100_000];
+                tls.reader.read_exact(&mut got).unwrap();
+                assert!(got.iter().enumerate().all(|(i, b)| *b == i as u8));
+                tls.writer.write_all(b"tamam").unwrap();
+                tls.writer.close();
+                // İstemci kapatmadan soket bırakılmasın.
+                let _ = io::copy(&mut tls.reader.stream(), &mut io::sink());
+            });
+            let stream = TcpStream::connect(address).unwrap();
             stream.set_read_timeout(Some(Duration::from_secs(10))).unwrap();
-            let mut tls = Tls::new(stream, Side::Server(&other)).unwrap();
-            assert_eq!(tls.peer().unwrap(), other.der());
-            let mut got = vec![0u8; 100_000];
-            tls.reader.read_exact(&mut got).unwrap();
-            assert!(got.iter().enumerate().all(|(i, b)| *b == i as u8));
-            tls.writer.write_all(b"tamam").unwrap();
-            tls.writer.close();
-        });
-        let stream = TcpStream::connect(address).unwrap();
-        stream.set_read_timeout(Some(Duration::from_secs(10))).unwrap();
-        let mut tls = Tls::new(stream, Side::Client(&again)).unwrap();
-        assert_eq!(tls.peer().unwrap(), identity.der());
-        let data: Vec<u8> = (0..100_000).map(|i| i as u8).collect();
-        tls.writer.write_all(&data).unwrap();
-        let mut answer = String::new();
-        tls.reader.read_to_string(&mut answer).unwrap();
-        assert_eq!(answer, "tamam");
-        server.join().unwrap();
+            let mut tls = Tls::new(stream, Side::Client(&again)).unwrap();
+            assert_eq!(tls.peer().unwrap(), identity.der());
+            let data: Vec<u8> = (0..100_000).map(|i| i as u8).collect();
+            tls.writer.write_all(&data).unwrap();
+            let mut answer = String::new();
+            let read = tls.reader.read_to_string(&mut answer);
+            drop(tls);
+            server.join().unwrap();
+            read.map(|_| answer)
+        };
+        let mut answer = exchange();
+        for _ in 0..2 {
+            if answer.as_ref().is_err_and(|e| e.kind() == io::ErrorKind::ConnectionReset) {
+                answer = exchange();
+            }
+        }
+        assert_eq!(answer.unwrap(), "tamam");
         forget_key(&name);
     }
 

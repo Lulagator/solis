@@ -2,6 +2,15 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.4.2
+
+- **Island:** choose weather or time, with an animated weather icon when you point at it
+- **Auto-hide speed:** fast, normal or slow
+- **One clock format:** sunrise and sunset follow the 12 or 24 hour switch
+- Your button's third state stays lit while Start is open
+- The previous version is kept as `solis-previous.exe` when you update
+- Fixed: the Windows account picture was missed when the PC maker had set it
+
 ### New in 1.4.1
 
 - **Weather timeline** in 12 or 24 hour, a switch in *Behavior*

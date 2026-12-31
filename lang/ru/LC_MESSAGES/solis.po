@@ -3277,3 +3277,21 @@ msgstr "Время погоды в 24-часовом формате"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "Если выключено, в виде 9 PM"
+
+msgid "Hızlı gizlenme"
+msgstr "Быстро"
+
+msgid "Orta hız"
+msgstr "Обычно"
+
+msgid "Yavaş gizlenme"
+msgstr "Медленно"
+
+msgid "Gizlenme hızı"
+msgstr "Скорость скрытия"
+
+msgid "Adada hava görünsün"
+msgstr "Погода на острове"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "Если выключено, остров показывает время"

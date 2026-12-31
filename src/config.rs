@@ -19,6 +19,36 @@ const UPRIGHT: u32 = 64;
 /// Zeminin en saydam hali, yüzde.
 pub const MIN_SOLID: u32 = 20;
 
+/// Barın çekilme hızı.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
+#[serde(rename_all = "lowercase")]
+pub enum HideSpeed {
+    Fast,
+    #[default]
+    Normal,
+    Slow,
+}
+
+impl HideSpeed {
+    pub const ALL: &[Self] = &[Self::Fast, Self::Normal, Self::Slow];
+
+    pub fn id(self) -> &'static str {
+        match self {
+            Self::Fast => "fast",
+            Self::Normal => "normal",
+            Self::Slow => "slow",
+        }
+    }
+
+    pub fn title(self) -> &'static str {
+        match self {
+            Self::Fast => tr("Hızlı gizlenme"),
+            Self::Normal => tr("Orta hız"),
+            Self::Slow => tr("Yavaş gizlenme"),
+        }
+    }
+}
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
 #[serde(rename_all = "lowercase")]
 pub enum Edge {
@@ -208,6 +238,9 @@ pub struct Config {
     pub show_frequent: bool,
     /// Saat saat havada 24 saatlik yazım.
     pub weather_24h: bool,
+    /// Ada saat yerine havayı göstersin mi?
+    pub island_weather: bool,
+    pub hide_speed: HideSpeed,
     /// Ölçü widget'ları fare barın üstünde değilken de birkaç saniyede bir yenilensin mi?
     pub live_gauges: bool,
     pub start_with_windows: bool,
@@ -254,6 +287,8 @@ impl Default for Config {
             hide_always: false,
             show_frequent: true,
             weather_24h: false,
+            island_weather: true,
+            hide_speed: HideSpeed::default(),
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
@@ -345,6 +380,10 @@ impl Config {
              show_frequent = {}\n\n\
              # Saat saat hava 24 saatlik mi yazılsın (21:00), yoksa 12 saatlik mi (9 PM)\n\
              weather_24h = {}\n\n\
+             # Ada saat yerine havayı göstersin mi\n\
+             island_weather = {}\n\n\
+             # Barın çekilme hızı: fast (hızlı), normal veya slow (yavaş)\n\
+             hide_speed = \"{}\"\n\n\
              # İşlemci, bellek gibi göstergeler sürekli yenilensin mi. Kapalıyken fare barın\n\
              # üstündeyken canlıdır, diğer zamanlarda dakikada bir yenilenir\n\
              live_gauges = {}\n\n\
@@ -389,6 +428,8 @@ impl Config {
             self.hide_always,
             self.show_frequent,
             self.weather_24h,
+            self.island_weather,
+            self.hide_speed.id(),
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
@@ -616,6 +657,8 @@ mod tests {
                 hide_always: top,
                 show_frequent: !top,
                 weather_24h: top,
+                island_weather: !top,
+                hide_speed: if top { HideSpeed::Slow } else { HideSpeed::Fast },
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,

@@ -236,8 +236,11 @@ export global Data {
     in property <string> greeting;
     // Selamın altındaki satır: günün işi ya da havası.
     in property <string> day-note;
-    // Barda saat widget'ı varsa ada saati yinelemez.
-    in property <bool> clock-on-bar;
+    // Adanın dinlenirken yazdığı; boşsa saat. `island-sky` hava simgesi, -1 ise yok.
+    in property <string> island-note;
+    in property <int> island-sky: -1;
+    // Başlat açık: düğme resmi üçüncü halini gösterir.
+    in property <bool> start-is-open;
     // Seçilen Başlat düğmesi resmi ve üç hali.
     in property <bool> start-custom;
     in property <image> start-normal;

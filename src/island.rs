@@ -925,12 +925,28 @@ impl Island {
         let sun = forecast.as_ref().and_then(|f| f.sun.first().copied()).unwrap_or((420, 1140));
         let (at, night) = almanac::sky(now, sun);
         let note = self.day_note(now, forecast.as_ref());
+        // Ada: sırası gelen iş, yoksa hava; hava kapalıysa ya da bilinmiyorsa saat.
+        let weather = with_app(|app| app.bar.config().island_weather).unwrap_or(true);
+        let (island, icon) = match forecast.as_ref().filter(|_| weather) {
+            Some(_) if self.next_todo(now).is_some() => (note.clone(), -1),
+            Some(f) => (format!("{}° {}", f.temperature, f.text), f.sky as i32),
+            None => (String::new(), -1),
+        };
         self.each(|data| {
             data.set_sun(at);
             data.set_night(night);
             data.set_greeting(almanac::greeting(now / 60).into());
             data.set_day_note(note.as_str().into());
+            data.set_island_note(island.as_str().into());
+            data.set_island_sky(icon);
         });
+    }
+
+    /// Bugünün saati henüz geçmemiş ilk işi.
+    fn next_todo(&self, now: u32) -> Option<String> {
+        let today = Date::today();
+        let todos = self.todos.borrow();
+        todos.of_day(today, today).into_iter().map(|i| &todos.items()[i]).filter(|t| !t.done && t.date() == Some(today) && t.minute() >= Some(now)).find_map(|t| Some(format!("{} {}", t.time.as_deref()?, t.text)))
     }
 
     /// Önce sıradaki saatli iş, yoksa kalan işler, o da yoksa hava.

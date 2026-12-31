@@ -900,7 +900,9 @@ mod tests {
         let address = listener.local_addr().unwrap();
         let own = identity.clone();
         let talk = std::thread::spawn(move || {
-            let mut tls = Tls::new(listener.accept().unwrap().0, Side::Server(&own)).unwrap();
+            let stream = listener.accept().unwrap().0;
+            stream.set_read_timeout(Some(Duration::from_secs(2))).unwrap();
+            let mut tls = Tls::new(stream, Side::Server(&own)).unwrap();
             let mut reader = BufReader::new(tls.reader);
             let mut heard = Vec::new();
             for (expected, answer) in script {
@@ -916,6 +918,9 @@ mod tests {
                 let tag = line.split(' ').next().unwrap_or_default();
                 tls.writer.write_all(answer.replace("TAG", tag).as_bytes()).unwrap();
             }
+            // Okunmamış bayt varken kapatmak karşıya "bağlantı sıfırlandı" dedirtir.
+            let mut rest = String::new();
+            while reader.read_line(&mut rest).is_ok_and(|n| n > 0) {}
             heard
         });
         let stream = TcpStream::connect(address).unwrap();

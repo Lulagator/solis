@@ -3277,3 +3277,21 @@ msgstr "ساعت‌های هوا به صورت ۲۴ ساعته"
 
 msgid "Kapalıyken 9 PM gibi yazılır"
 msgstr "وقتی خاموش است مثل 9 PM نشان داده می‌شود"
+
+msgid "Hızlı gizlenme"
+msgstr "تند"
+
+msgid "Orta hız"
+msgstr "معمولی"
+
+msgid "Yavaş gizlenme"
+msgstr "کند"
+
+msgid "Gizlenme hızı"
+msgstr "سرعت پنهان شدن"
+
+msgid "Adada hava görünsün"
+msgstr "هوا روی جزیره"
+
+msgid "Kapalıyken ada saati gösterir"
+msgstr "وقتی خاموش است جزیره ساعت را نشان می‌دهد"
