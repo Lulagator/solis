@@ -97,6 +97,7 @@ mod tests {
 
     /// Bu bilgisayarın dizinine gerçekten sorar.
     #[test]
+    #[ignore = "Windows arama dizini ister"]
     fn index_answers() {
         unsafe { CoInitializeEx(None, COINIT_APARTMENTTHREADED) }.unwrap();
         for word in ["solis", "oyun", "epic", "resim"] {
