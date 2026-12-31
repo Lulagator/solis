@@ -53,8 +53,8 @@ Seçtiğin pencere ortaya kayıp büyür, yanındakiler geriye çekilir. Gördü
 
 Yeni sürüm için hiçbir siteye girmen gerekmez. Solis bakar, indirir ve kurar; hepsi bulunduğun yerde olur:
 
-1. Bara sağ tıkla, **Görünüm ve davranış** de.
-2. **Davranış** sekmesini aç, en alttaki **Denetle** düğmesine bas.
+1. Bara sağ tıkla, **Genel** de.
+2. En alttaki **Denetle** düğmesine bas.
 3. Yeni sürüm varsa **Güncelle** düğmesine bas. Solis indirir, kurar ve kendi kendine yeniden başlar.
 
 <img src="../../docs/img/guncelle-tr.webp" alt="Güncellemeler barın üstünde" width="100%">
@@ -73,7 +73,7 @@ Müziğin küçük, dönen bir plakta çalar; ada da albümün renginin koyu bir
 
 ### 🌞 Güneş arkadaş
 
-Barında küçük bir güneş yaşayabilir. Sen **Barı düzenle** ekranından ekleyene kadar kapalıdır.
+Barında küçük bir güneş yaşayabilir. Sen **Widget'lar** ekranından ekleyene kadar kapalıdır.
 
 <img src="../../docs/img/gunes-tr.webp" alt="Güneş arkadaş" width="100%">
 
@@ -88,6 +88,8 @@ Sabitlediklerin, en çok kullandıkların ve bütün uygulamalar, Windows'tan al
 
 Win tuşuyla açılır. Windows'unkini tercih edersen tek düğmeyle tuşu geri verirsin.
 
+Başlat’ın tepesinde müziğin ve tarihle birlikte dinamik ada durur; uygulamalarını orada klasörlerde toplayabilirsin.
+
 <img src="../../docs/img/baslat-tr.webp" alt="Başlat ve arama" width="100%">
 
 ### 📋 Kopyalama geçmişi
@@ -95,6 +97,8 @@ Win tuşuyla açılır. Windows'unkini tercih edersen tek düğmeyle tuşu geri 
 Win+V ile yazı, resim ve dosyalar, yanında emoji ve semboller. Yalnızca bellekte durur; sabitlediklerin şifreli saklanır.
 
 Emoji ve GIF araması, yazıyla yapılan ifadeler ve semboller de burada; sevdiklerin hep elinin altında durur. Parolaya benzeyen yazılar diske hiç kaydedilmez.
+
+GIF için anahtar da kayıt da gerekmez: aradığın kelimeler bilgisayarında eşleştirilir. 1.923 emoji, 5.194 sembol ve 539 ifade var. Yapıştırırken yazının biçimi korunur; **Shift+Enter** düz yazı olarak yapıştırır.
 
 <img src="../../docs/img/pano-tr.webp" alt="Kopyalama geçmişi" width="100%">
 
@@ -136,7 +140,9 @@ Sayılar bilgisayarında zaten yüklü olan programlardan gelir. Solis anahtar i
 
 Yedisi iki renkli 32 tema ve hazır bar stilleri: Damla, Buğu, Billur, Sis, Göl, Hava ve Klasik. Her widget'ın kendi rengi olabilir. Altta, üstte, solda ya da sağda, her ekranda.
 
-Solis'in kendi görünümüyle birlikte sekiz seçenek eder, tek tıkla birinden ötekine geçersin.
+Solis'in kendi görünümüyle birlikte dokuz seçenek eder, tek tıkla birinden ötekine geçersin.
+
+**Sadece logolar** stili, uygulamalarının logoları dışında her şeyi gizler: widget yok, adacık yok, koyu şerit yok. İstersen kendi renk geçişini karıştır: tıkla renk ekle, sürükle yerini değiştir, aşağı çek sil.
 
 <img src="../../docs/img/stiller-tr.webp" alt="Senin görünümün" width="100%">
 
@@ -148,9 +154,19 @@ Ders, oyun ya da iş için kullandığın uygulamaları ekrandaki yerleriyle kay
 
 <img src="../../docs/img/duzen-tr.webp" alt="Pencere düzenleri ve profiller" width="100%">
 
+### ⌨️ Alışkanlıklarına uyar
+
+- Rozetler, uygulamalarında kaç okunmamış şey olduğunu gösterir.
+- Bildirimlerin hangi köşede çıkacağını sen seçersin.
+- Başlat, arama, pano, Alt+Tab ve dahası için kendi tuşlarını **Kısayollar** sayfasında belirlersin.
+- Solis, Windows’un vurgu rengine uyabilir.
+- Klavye düzenini gösteren bir widget var; tıklayınca düzen değişir.
+- °C ya da °F, km/sa ya da mil/sa.
+- Bir widget’ı yalnızca bir ekranda gizleyebilir, gece ışığını her ekranda ayrı açabilirsin.
+
 ### 🎄 Yılbaşı ışıkları
 
-Barın üstünde küçük ışıklar sırayla yanıp söner. Normalde kapalıdır; canın isteyince **Davranış** sekmesindeki **Yılbaşı efekti** ile aç.
+Barın üstünde küçük ışıklar sırayla yanıp söner. Normalde kapalıdır; canın isteyince **Görünüm** sekmesindeki **Yılbaşı efekti** ile aç.
 
 <img src="../../docs/img/isik-tr.webp" alt="Yılbaşı ışıkları" width="100%">
 
@@ -163,16 +179,16 @@ Barın üstünde küçük ışıklar sırayla yanıp söner. Normalde kapalıdı
 </tr>
 <tr>
 <td width="50%" valign="top"><b>🧰 İşe yarayan araçlar</b><br>Ekranın herhangi bir yerindeki yazıyı kopyala, renk seç, dosyaları rafta beklet; kulaklığının pilini ve hangi uygulamada ne kadar kaldığını gör. Hepsi bilgisayarında kalır.</td>
-<td width="50%" valign="top"><b>🌍 11 dil</b><br>Uygulama Windows'un dilini izler, istersen kendin seçersin.</td>
+<td width="50%" valign="top"><b>🌍 54 dil</b><br>Uygulama Windows'un dilini izler, istersen kendin seçersin.</td>
 </tr>
 </table>
 
 ## Kurulum
 
-1. [Son sürümden](https://github.com/canraenn9/solis/releases/latest) **solis.exe** dosyasını indir. Kurulum programı da hesap da yok.
+1. [Son sürümden](https://github.com/canraenn9/solis/releases/latest) **solis.exe** dosyasını indir. Kurulum programı da hesap da yok. ARM işlemcili bilgisayarda bunun yerine **solis-arm64.exe** dosyasını indir.
 2. Dosyayı aç. Henüz dijital olarak imzalı olmadığı için Windows mavi bir SmartScreen uyarısı gösterebilir: **Ek bilgi > Yine de çalıştır** de. İndirilen dosyaya güvenmek istemezsen kendin derleyebilirsin (aşağıda).
 3. Karşılama ekranında Solis'in neleri üstleneceğini seç, sonra **Başla** düğmesine bas. Emin değilsen **Önce dene**: Solis, Windows'un görev çubuğunun yanında açılır ve hiçbir tuşu devralmaz.
-4. Bara sağ tıkla, **Barı düzenle** ile kendine göre kur.
+4. Bara sağ tıkla, **Widget'lar** ile kendine göre kur.
 
 Windows 11 (64 bit) için yapıldı.
 
@@ -188,7 +204,7 @@ Yönetici izni istemez, sürücü ya da hizmet kurmaz. Ses, Wi-Fi, koyu mod gibi
 
 ## Kaldırma
 
-1. Posta kullanıyorsan önce posta kartından çıkış yap. Sonra bara sağ tıkla, **Barı düzenle** de, **Davranış** sekmesinde **Bilgisayarla birlikte açılsın** seçeneğini kapat. Bu, görevi ve başlangıç kaydını siler.
+1. Posta kullanıyorsan önce posta kartından çıkış yap. Sonra bara sağ tıkla, **Genel** de, **Bilgisayarla birlikte açılsın** seçeneğini kapat. Bu, görevi ve başlangıç kaydını siler.
 2. Bara sağ tıkla, **Solis'i kapat** de. Windows'un görev çubuğu geri gelir.
 3. `%USERPROFILE%\.solis` klasörünü sil (yolu Dosya Gezgini'ne yapıştırabilirsin). Solis ayarların da onunla gider.
 4. İndirdiğin **solis.exe** dosyasını ve varsa `%TEMP%\Solis` klasörünü sil.
@@ -207,7 +223,7 @@ Solis'in sunucusu, hesabı ve izleme kodu yoktur; hiçbir bilgi toplamaz. Widget
 | Oyun fırsatları | epicgames.com, steampowered.com | ülken ve dilin |
 | Gecikme | 1.1.1.1 | bir ping |
 | Posta | kendi posta sağlayıcın | adresin ve uygulama parolan, şifreli bağlantıyla |
-| Win+V'deki GIF'ler | api.klipy.com, yalnızca GIF bölümünü açınca | aradığın kelimeler ve dilin |
+| Win+V'deki GIF'ler | Google, Imgflip, OtakuGIFs, TheCatAPI ve TheDogAPI, yalnızca GIF bölümünü açınca | seninle ilgili hiçbir şey; aradığın kelimeler bilgisayarında kalır, yalnızca uyan resimler istenir. KLIPY anahtarıyla derlenen sürümde aradığın kelimeler ve dilin KLIPY’ye de gider |
 | Yapay zekâ limitleri | bilgisayarındaki Claude Code, Codex ya da Antigravity programı; kendi servisine o sorar | Solis hiçbir şey göndermez, giriş bilgilerini okumaz |
 | Güncelleme | github.com | yalnızca Denetle'ye basınca |
 

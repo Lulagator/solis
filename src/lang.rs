@@ -1,12 +1,16 @@
-//! Arayüzün dili. Kaynaktaki yazılar Türkçedir; öteki diller, Slint'in de
-//! kullandığı `lang/<kod>/LC_MESSAGES/solis.po` dosyalarında durur.
+//! Arayüzün dili. Kaynaktaki yazılar Türkçedir; öteki diller
+//! `lang/<kod>/LC_MESSAGES/solis.po` dosyalarında durur. Exe'ye sıkıştırılmış
+//! girerler; seçilen dil açılır ve Slint de yazılarını buradan alır.
 
+use std::borrow::Cow;
 use std::collections::HashMap;
 use std::fmt::{Display, Write};
 use std::sync::OnceLock;
 
+use i_slint_core::SlintContext;
+use i_slint_core::translations::Translator;
 use windows::Win32::Foundation::SYSTEMTIME;
-use windows::Win32::Globalization::{DATE_USE_ALT_CALENDAR, GetDateFormatEx, GetUserDefaultLocaleName};
+use windows::Win32::Globalization::{DATE_USE_ALT_CALENDAR, ENUM_DATE_FORMATS_FLAGS, GetDateFormatEx, GetLocaleInfoEx, GetUserDefaultLocaleName, LOCALE_NOUSEROVERRIDE, LOCALE_SDECIMAL, LOCALE_STHOUSAND};
 use windows::core::{HSTRING, PCWSTR};
 
 use crate::config::Language;
@@ -16,11 +20,10 @@ type Words = HashMap<&'static str, &'static str>;
 static WORDS: OnceLock<Option<Words>> = OnceLock::new();
 static CURRENT: OnceLock<Language> = OnceLock::new();
 
-/// Kaynak dilin dışındakiler: iki harfli kodu, Windows'taki adı ve sözlüğü.
+/// Kaynak dilin dışındakiler: `lang` klasöründeki kodu, Windows'taki adı ve sözlüğü.
 macro_rules! tongues {
     ($($language:ident $code:literal $locale:literal;)*) => {
-        const TONGUES: &[(Language, &str, &str, &str)] =
-            &[$((Language::$language, $code, $locale, include_str!(concat!("../lang/", $code, "/LC_MESSAGES/solis.po"))),)*];
+        const TONGUES: &[(Language, &str, &str, &[u8])] = &[$((Language::$language, $code, $locale, packed!($code)),)*];
     };
 }
 
@@ -36,22 +39,77 @@ tongues! {
     Persian "fa" "fa-IR";
     Chinese "zh" "zh-CN";
     Korean "ko" "ko-KR";
+    Italian "it" "it-IT";
+    Dutch "nl" "nl-NL";
+    Polish "pl" "pl-PL";
+    Ukrainian "uk" "uk-UA";
+    Czech "cs" "cs-CZ";
+    Slovak "sk" "sk-SK";
+    Hungarian "hu" "hu-HU";
+    Romanian "ro" "ro-RO";
+    Bulgarian "bg" "bg-BG";
+    Greek "el" "el-GR";
+    Swedish "sv" "sv-SE";
+    Danish "da" "da-DK";
+    Norwegian "nb" "nb-NO";
+    Finnish "fi" "fi-FI";
+    Estonian "et" "et-EE";
+    Latvian "lv" "lv-LV";
+    Lithuanian "lt" "lt-LT";
+    Croatian "hr" "hr-HR";
+    Serbian "sr" "sr-Latn-RS";
+    Bosnian "bs" "bs-Latn-BA";
+    Slovenian "sl" "sl-SI";
+    Macedonian "mk" "mk-MK";
+    Albanian "sq" "sq-AL";
+    Japanese "ja" "ja-JP";
+    TraditionalChinese "zh-TW" "zh-TW";
+    Vietnamese "vi" "vi-VN";
+    Thai "th" "th-TH";
+    Indonesian "id" "id-ID";
+    Malay "ms" "ms-MY";
+    Filipino "fil" "fil-PH";
+    Hindi "hi" "hi-IN";
+    Bengali "bn" "bn-BD";
+    Urdu "ur" "ur-PK";
+    Hebrew "he" "he-IL";
+    Azerbaijani "az" "az-Latn-AZ";
+    Kazakh "kk" "kk-KZ";
+    Uzbek "uz" "uz-Latn-UZ";
+    Georgian "ka" "ka-GE";
+    Armenian "hy" "hy-AM";
+    Catalan "ca" "ca-ES";
+    Galician "gl" "gl-ES";
+    Basque "eu" "eu-ES";
+    Afrikaans "af" "af-ZA";
 }
 
-fn tongue(language: Language) -> Option<&'static (Language, &'static str, &'static str, &'static str)> {
+fn tongue(language: Language) -> Option<&'static (Language, &'static str, &'static str, &'static [u8])> {
     TONGUES.iter().find(|(l, ..)| *l == language)
 }
 
 /// İlk pencere kurulduktan sonra, yazılar konmadan önce bir kez çağrılır.
 pub fn start(language: Language) {
-    let language = settle(language, &windows_language());
+    let language = settle(language, known(&windows_locale()));
     let _ = CURRENT.set(language);
-    let tongue = tongue(language);
-    let _ = WORDS.set(tongue.map(|(.., po)| read(po)));
-    if let Some((_, code, ..)) = tongue
-        && let Err(e) = slint::select_bundled_translation(code)
-    {
-        crate::log(&format!("arayüz dili seçilemedi: {e}"));
+    let _ = WORDS.set(tongue(language).map(|(.., packed)| read(packed)));
+    let Some(slint) = SlintContext::current() else { return crate::log("arayüz dili seçilemedi") };
+    slint.set_locale(locale());
+    if language != Language::Turkish {
+        slint.set_external_translator(Some(Box::new(Shown)));
+    }
+}
+
+/// Slint'in `@tr` yazıları da aynı sözlükten gelir.
+struct Shown;
+
+impl Translator for Shown {
+    fn translate<'a>(&'a self, text: &'a str, _: Option<&'a str>) -> Cow<'a, str> {
+        find(text).unwrap_or(text).into()
+    }
+
+    fn ntranslate<'a>(&'a self, _: u64, text: &'a str, _: &'a str, context: Option<&'a str>) -> Cow<'a, str> {
+        self.translate(text, context)
     }
 }
 
@@ -66,7 +124,7 @@ fn settle(language: Language, windows: &str) -> Language {
 
 /// Ayar değişti ve başka bir dil gerekiyor.
 pub fn differs(language: Language) -> bool {
-    settle(language, &windows_language()) != current()
+    settle(language, known(&windows_locale())) != current()
 }
 
 /// Ekrandaki dil; hiçbir zaman `System` değildir.
@@ -74,15 +132,29 @@ pub fn current() -> Language {
     CURRENT.get().copied().unwrap_or(Language::Turkish)
 }
 
-/// Dilin iki harfli kodu.
+/// Dilin kodu: "it", "zh-TW".
 pub fn code() -> &'static str {
     tongue(current()).map_or("tr", |(_, code, ..)| code)
 }
 
-fn windows_language() -> String {
+/// Dilin Windows'taki adı: "it-IT".
+pub fn locale() -> &'static str {
+    tongue(current()).map_or("tr-TR", |(_, _, locale, _)| locale)
+}
+
+/// Windows'un dil adı hangi çevirimize denk gelir?
+fn known(locale: &str) -> &str {
+    match locale.split('-').next().unwrap_or_default() {
+        "zh" if ["Hant", "TW", "HK", "MO"].iter().any(|part| locale.split('-').any(|p| p == *part)) => "zh-TW",
+        "no" | "nn" => "nb",
+        code => code,
+    }
+}
+
+fn windows_locale() -> String {
     let mut name = [0u16; 85];
     let len = unsafe { GetUserDefaultLocaleName(&mut name) }.max(1) as usize - 1;
-    String::from_utf16_lossy(&name[..len]).split('-').next().unwrap_or_default().to_owned()
+    String::from_utf16_lossy(&name[..len])
 }
 
 /// Tarih Windows'un bu dildeki adlarıyla yazılır. `pattern` Türkçe sıradadır.
@@ -92,14 +164,19 @@ pub fn date(time: &SYSTEMTIME, pattern: &str) -> String {
         // Takvim sayfası miladi; ay adları da öyle olsun.
         Language::Persian => ("fa-IR", DATE_USE_ALT_CALENDAR),
         Language::Arabic => ("ar-EG", Default::default()),
-        // Boş ad: kullanıcının Windows'taki bölge ayarı.
-        _ if windows_language() == code() => ("", Default::default()),
-        _ => (tongue(language).map_or("tr-TR", |(_, _, locale, _)| locale), Default::default()),
+        // Boş ad: kullanıcının Windows'taki bölge ayarı. Kiril alfabeli bölgede
+        // Latin yazan dilin tarihi de Latin kalır.
+        _ if known(&windows_locale()) == code() && !windows_locale().contains("Cyrl") => ("", Default::default()),
+        _ => (self::locale(), Default::default()),
     };
+    written(time, locale, flags, arranged(language, pattern))
+}
+
+fn written(time: &SYSTEMTIME, locale: &str, flags: ENUM_DATE_FORMATS_FLAGS, pattern: &str) -> String {
     let locale = HSTRING::from(locale);
     let locale = if locale.is_empty() { PCWSTR::null() } else { PCWSTR(locale.as_ptr()) };
     let mut buffer = [0u16; 96];
-    let pattern = HSTRING::from(arranged(language, pattern));
+    let pattern = HSTRING::from(pattern);
     let len = unsafe { GetDateFormatEx(locale, flags, Some(time), &pattern, Some(&mut buffer), PCWSTR::null()) };
     String::from_utf16_lossy(&buffer[..(len.max(1) - 1) as usize])
 }
@@ -115,30 +192,66 @@ pub fn weekday(day: crate::calendar::Date) -> String {
     }
 }
 
+/// Sıra sayısını noktayla yazan diller: "30. Dezember".
+pub fn dots(language: Language) -> bool {
+    use Language::*;
+    matches!(language, German | Czech | Slovak | Danish | Norwegian | Finnish | Estonian | Latvian | Croatian | Serbian | Bosnian | Slovenian)
+}
+
 /// Gün, ay ve gün adının o dildeki sırası.
 fn arranged(language: Language, pattern: &str) -> &str {
     use Language::*;
     match (pattern, language) {
         (_, Turkish) => pattern,
         ("d MMMM dddd", French) => "dddd d MMMM",
-        ("d MMMM dddd", German) => "dddd, d. MMMM",
-        ("d MMMM dddd", Spanish | Portuguese) => "dddd, d 'de' MMMM",
-        ("d MMMM dddd", Arabic | Persian) => "dddd، d MMMM",
-        ("d MMMM dddd", Chinese) => "M月d日 dddd",
+        ("d MMMM dddd", Italian | Dutch | Swedish | Thai | Afrikaans) => "dddd d MMMM",
+        ("d MMMM dddd", Czech | Slovak | Danish | Norwegian | Finnish) => "dddd d. MMMM",
+        ("d MMMM dddd", language) if dots(language) => "dddd, d. MMMM",
+        ("d MMMM dddd", Hungarian) => "MMMM d., dddd",
+        ("d MMMM dddd", Lithuanian) => "MMMM d 'd.', dddd",
+        ("d MMMM dddd", Basque) => "MMMM d, dddd",
+        ("d MMMM dddd", Azerbaijani | Kazakh | Armenian) => "d MMMM, dddd",
+        ("d MMMM dddd", Uzbek) => "dddd, d-MMMM",
+        ("d MMMM dddd", Hebrew) => "dddd, d 'ב'MMMM",
+        ("d MMMM dddd", Spanish | Portuguese | Galician) => "dddd, d 'de' MMMM",
+        ("d MMMM dddd", Arabic | Persian | Urdu) => "dddd، d MMMM",
+        ("d MMMM dddd", Chinese | TraditionalChinese | Japanese) => "M月d日 dddd",
         ("d MMMM dddd", Korean) => "M월 d일 dddd",
         ("d MMMM dddd", _) => "dddd, d MMMM",
-        ("d MMM ddd", French | Arabic | Persian) => "ddd d MMM",
-        ("d MMM ddd", German) => "ddd, d. MMM",
-        ("d MMM ddd", Chinese) => "M月d日 ddd",
+        ("d MMM ddd", French | Arabic | Persian | Urdu | Italian | Dutch | Swedish | Thai | Afrikaans) => "ddd d MMM",
+        ("d MMM ddd", Czech | Slovak | Danish | Norwegian | Finnish) => "ddd d. MMM",
+        ("d MMM ddd", language) if dots(language) => "ddd, d. MMM",
+        ("d MMM ddd", Hungarian) => "MMM d., ddd",
+        ("d MMM ddd", Lithuanian | Basque) => "MMM d, ddd",
+        ("d MMM ddd", Azerbaijani | Kazakh | Armenian) => "d MMM, ddd",
+        ("d MMM ddd", Uzbek) => "ddd, d-MMM",
+        ("d MMM ddd", Hebrew) => "ddd, d 'ב'MMM",
+        ("d MMM ddd", Japanese) => "M月d日(ddd)",
+        ("d MMM ddd", Chinese | TraditionalChinese) => "M月d日 ddd",
         ("d MMM ddd", Korean) => "M월 d일 (ddd)",
         ("d MMM ddd", _) => "ddd, d MMM",
-        ("d MMMM", German) => "d. MMMM",
-        ("d MMMM", Spanish | Portuguese) => "d 'de' MMMM",
-        ("d MMM", German) => "d. MMM",
-        ("d MMMM" | "d MMM", Chinese) => "M月d日",
+        ("d MMMM", language) if dots(language) => "d. MMMM",
+        ("d MMMM", Hungarian) => "MMMM d.",
+        ("d MMMM", Lithuanian) => "MMMM d 'd.'",
+        ("d MMMM", Basque) => "MMMM d",
+        ("d MMMM", Uzbek) => "d-MMMM",
+        ("d MMMM", Hebrew) => "d 'ב'MMMM",
+        ("d MMMM", Spanish | Portuguese | Galician) => "d 'de' MMMM",
+        ("d MMM", language) if dots(language) => "d. MMM",
+        ("d MMM", Hungarian) => "MMM d.",
+        ("d MMM", Lithuanian | Basque) => "MMM d",
+        ("d MMM", Uzbek) => "d-MMM",
+        ("d MMM", Hebrew) => "d 'ב'MMM",
+        ("d MMMM" | "d MMM", Chinese | TraditionalChinese | Japanese) => "M月d日",
         ("d MMMM" | "d MMM", Korean) => "M월 d일",
-        ("MMMM yyyy", Spanish | Portuguese) => "MMMM 'de' yyyy",
-        ("MMMM yyyy", Chinese) => "yyyy年M月",
+        ("MMMM yyyy", Croatian | Serbian | Bosnian) => "MMMM yyyy.",
+        ("MMMM yyyy", Hungarian) => "yyyy. MMMM",
+        ("MMMM yyyy", Latvian) => "yyyy. 'gada' MMMM",
+        ("MMMM yyyy", Lithuanian) => "yyyy 'm.' MMMM",
+        ("MMMM yyyy", Kazakh) => "yyyy 'ж.' MMMM",
+        ("MMMM yyyy", Basque) => "yyyy MMMM",
+        ("MMMM yyyy", Spanish | Portuguese | Galician | Catalan) => "MMMM 'de' yyyy",
+        ("MMMM yyyy", Chinese | TraditionalChinese | Japanese) => "yyyy年M月",
         ("MMMM yyyy", Korean) => "yyyy년 M월",
         _ => pattern,
     }
@@ -150,16 +263,34 @@ pub fn separators() -> (char, char) {
         Language::English | Language::Chinese | Language::Korean | Language::Arabic | Language::Persian => (',', '.'),
         // Satır sonunda bölünmeyen dar boşluk.
         Language::French | Language::Russian => ('\u{202f}', ','),
-        _ => ('.', ','),
+        Language::Turkish | Language::German | Language::Spanish | Language::Portuguese => ('.', ','),
+        // Ötekilerinki Windows'tan öğrenilir.
+        _ => {
+            static FOUND: OnceLock<(char, char)> = OnceLock::new();
+            *FOUND.get_or_init(|| separators_of(locale()))
+        }
     }
+}
+
+fn separators_of(locale: &str) -> (char, char) {
+    let read = |what: u32, otherwise| {
+        let mut sign = [0u16; 8];
+        let length = unsafe { GetLocaleInfoEx(&HSTRING::from(locale), what | LOCALE_NOUSEROVERRIDE, Some(&mut sign)) };
+        let sign = String::from_utf16_lossy(&sign[..(length.max(1) - 1) as usize]).chars().next().unwrap_or(otherwise);
+        if sign.is_whitespace() { '\u{202f}' } else { sign }
+    };
+    let (group, point) = (read(LOCALE_STHOUSAND, '.'), read(LOCALE_SDECIMAL, ','));
+    // Ondalığı ne virgül ne nokta olan dil yok sayılır.
+    if point == '.' { (group, '.') } else { (group, ',') }
 }
 
 /// Yazının seçili dildeki hali.
 pub fn tr(text: &'static str) -> &'static str {
-    match WORDS.get() {
-        Some(Some(words)) => words.get(text).copied().unwrap_or(text),
-        _ => text,
-    }
+    find(text).unwrap_or(text)
+}
+
+fn find(text: &str) -> Option<&'static str> {
+    WORDS.get()?.as_ref()?.get(text).copied()
 }
 
 /// `format!` gibi, ama kalıbı önce çevirir. Kalıpta yalnızca `{}` ve `{0}` olur.
@@ -194,26 +325,10 @@ pub fn decimal(text: String) -> String {
     text.replace('.', separators().1.encode_utf8(&mut [0; 4]))
 }
 
-fn read(po: &'static str) -> Words {
-    let quoted = |line: &'static str, name| line.strip_prefix(name)?.trim().strip_prefix('"')?.strip_suffix('"');
-    let mut words = Words::new();
-    let mut from = "";
-    for line in po.lines() {
-        if let Some(text) = quoted(line, "msgid ") {
-            from = text;
-        } else if let Some(text) = quoted(line, "msgstr ").filter(|text| !from.is_empty() && !text.is_empty()) {
-            words.insert(plain(from), plain(text));
-        }
-    }
-    words
-}
-
-/// Kaçışlı yazılar azdır ve program boyunca gerekir.
-fn plain(text: &'static str) -> &'static str {
-    if !text.contains('\\') {
-        return text;
-    }
-    text.replace("\\n", "\n").replace("\\\"", "\"").leak()
+/// Yazılar program boyunca gerekir.
+fn read(language: &[u8]) -> Words {
+    let open = |packed| crate::packed::text(packed).leak().split('\0');
+    open(packed!("keys")).zip(open(language)).filter(|(_, text)| !text.is_empty()).collect()
 }
 
 #[cfg(test)]
@@ -254,8 +369,8 @@ mod tests {
         wanted.extend(crate::widgets::GROUPS.iter().map(|g| (*g).to_owned()));
         wanted.extend(crate::studio::SWITCHES.iter().flat_map(|s| [s.1.to_owned(), s.2.to_owned()]));
         wanted.extend(["hafta", "nem", "bardak", "kurulu"].map(str::to_owned));
-        for (language, .., po) in TONGUES {
-            let words = read(po);
+        for (language, .., packed) in TONGUES {
+            let words = read(packed);
             // Adı her dilde aynı olanlar listede durmaz.
             let missing: Vec<&String> =
                 wanted.iter().filter(|w| !words.contains_key(w.as_str()) && w.chars().any(|c| "çğıöşüÇĞİÖŞÜ ".contains(c))).collect();
@@ -265,7 +380,7 @@ mod tests {
 
     #[test]
     fn translations_keep_every_value() {
-        for (from, to) in TONGUES.iter().flat_map(|(.., po)| read(po)) {
+        for (from, to) in TONGUES.iter().flat_map(|(.., packed)| read(packed)) {
             let places = |text: &str| {
                 let mut places: Vec<&str> = text.split('{').skip(1).filter_map(|p| p.split_once('}')).map(|(p, _)| p).filter(|p| *p != "s").collect();
                 places.sort_unstable();
@@ -279,10 +394,38 @@ mod tests {
     fn windows_language_is_followed_when_it_is_known() {
         assert_eq!(settle(Language::System, "tr"), Language::Turkish);
         assert_eq!(settle(Language::System, "fa"), Language::Persian);
-        assert_eq!(settle(Language::System, "ja"), Language::English);
+        assert_eq!(settle(Language::System, "ja"), Language::Japanese);
+        assert_eq!(settle(Language::System, "cy"), Language::English);
+        for (locale, language) in [
+            ("zh-CN", Language::Chinese),
+            ("zh-Hans-SG", Language::Chinese),
+            ("zh-TW", Language::TraditionalChinese),
+            ("zh-Hant-HK", Language::TraditionalChinese),
+            ("nn-NO", Language::Norwegian),
+            ("fil-PH", Language::Filipino),
+            ("sr-Cyrl-RS", Language::Serbian),
+            ("it", Language::Italian),
+        ] {
+            assert_eq!(settle(Language::System, known(locale)), language, "{locale}");
+        }
         assert_eq!(settle(Language::German, "tr"), Language::German);
         for language in &Language::ALL[2..] {
             assert!(tongue(*language).is_some(), "{language:?}");
+        }
+    }
+
+    #[test]
+    fn every_language_writes_its_numbers_and_dates() {
+        assert_eq!((separators_of("it-IT"), separators_of("ja-JP"), separators_of("pl-PL")), (('.', ','), (',', '.'), ('\u{202f}', ',')));
+        let day = SYSTEMTIME { wYear: 2026, wMonth: 12, wDay: 30, wDayOfWeek: 3, ..Default::default() };
+        for (language, _, locale, _) in TONGUES {
+            for pattern in ["d MMMM dddd", "d MMM ddd", "d MMMM", "d MMM", "MMMM yyyy", "ddd", "dddd"] {
+                let text = written(&day, locale, Default::default(), arranged(*language, pattern));
+                assert!(!text.is_empty() && !text.contains('\''), "{language:?} {pattern}: {text}");
+                if std::env::var_os("SOLIS_TARIH").is_some() {
+                    println!("{language:?} | {pattern} | {text}");
+                }
+            }
         }
     }
 

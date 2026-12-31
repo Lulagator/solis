@@ -30,13 +30,14 @@ use crate::finance::{self, Asset, Range};
 use crate::lens::Job;
 use crate::matching::one_line;
 use crate::meters;
-use crate::weather::Forecast;
+use crate::weather::{self, Forecast};
 use crate::widgets::{Card, Kind};
 use crate::trayhost::Click;
-use crate::{App, Data, Tile, clipboard, icon, keys, launch, menu, quick, recent, system, tray, trayhost, with_app};
+use crate::{App, Data, Tile, clipboard, icon, keyboard, keys, launch, menu, quick, recent, system, tray, trayhost, with_app};
 
 const HISTORY: usize = 24;
 const FLASH: Duration = Duration::from_secs(2);
+const KEYBOARD_SETTLES: Duration = Duration::from_millis(250);
 const MINUTE: Duration = Duration::from_secs(60);
 /// Klavye ve fareye bu kadar dakika dokunulmazsa ara verilmiş sayılır.
 const AWAY: u32 = 5;
@@ -196,6 +197,7 @@ pub struct Tiles {
     busy: Cell<u32>,
     last_minute: Cell<i64>,
     second_timer: Timer,
+    keyboard_timer: Timer,
     flash_timer: Timer,
 }
 
@@ -282,6 +284,7 @@ impl Tiles {
             busy: Cell::default(),
             last_minute: Cell::default(),
             second_timer: Timer::default(),
+            keyboard_timer: Timer::default(),
             flash_timer: Timer::default(),
         };
         tiles.set(Kind::Dice, tile("\u{F158}", tr("Zar at")));
@@ -377,6 +380,7 @@ impl Tiles {
             self.show_profile(app);
             self.show_shelf(app);
             self.show_mail(app);
+            self.show_keyboard(app);
             self.load_icons(app);
             app.inbox.sync(app);
             app.island.show_weather(app);
@@ -403,8 +407,8 @@ impl Tiles {
         let today = Date::today();
         self.show_clock(app, &now);
         self.set(Kind::Date, Tile { sub: today.format("ddd").to_uppercase().into(), ..tile("", today.day.to_string()) });
-        // "52." yalnızca Türkçe ve Almancada sıra sayısı demektir.
-        let dot = if matches!(crate::lang::current(), crate::config::Language::Turkish | crate::config::Language::German) { "." } else { "" };
+        // "52." her dilde sıra sayısı demek değildir.
+        let dot = if crate::lang::current() == crate::config::Language::Turkish || crate::lang::dots(crate::lang::current()) { "." } else { "" };
         let week = format!("{}{dot}", almanac::week(today));
         self.set(Kind::Week, Tile { sub: tr("hafta").into(), ..tile("", week) });
         let passed = (now.wHour as f32 * 60.0 + now.wMinute as f32) / 1440.0;
@@ -779,7 +783,7 @@ impl Tiles {
                 name: time,
                 detail: tr("Alarm").into(),
                 hue: 25.0,
-                action: Some((tr("Kapat"), |app| app.island.stop_ringing())),
+                action: Some((tr("Kapat"), Box::new(|app| app.island.stop_ringing()))),
                 stay: true,
                 ..Default::default()
             });
@@ -803,7 +807,7 @@ impl Tiles {
             detail: hm(*minute),
             name: due.iter().map(|(text, _)| text.as_str()).collect::<Vec<_>>().join(", "),
             hue: 12.0,
-            action: Some((tr("Tamam"), |_| {})),
+            action: Some((tr("Tamam"), Box::new(|_| {}))),
             stay: true,
             ..Default::default()
         });
@@ -935,6 +939,30 @@ impl Tiles {
         self.set(Kind::DarkMode, Tile { on: quick::is_dark(), ..tile("\u{E708}", "") });
     }
 
+    /// Yazılan pencerenin klavye dili.
+    pub fn show_keyboard(&self, app: &App) {
+        if !self.shows(app, &[Kind::Keyboard]) {
+            return;
+        }
+        let all = keyboard::all();
+        // Klavyesi okunamayan pencerede son bilinen kalır; tek klavye varsa zaten odur.
+        let now = keyboard::current().or((all.len() == 1).then(|| all[0].id));
+        if let Some(now) = all.into_iter().find(|k| Some(k.id) == now) {
+            self.set(Kind::Keyboard, Tile { chars: 2, ..tile("\u{E765}", now.short) });
+        }
+    }
+
+    /// Pencere yeni dile geçince Windows haber verir; veremeyenler için az sonra bir kez bakılır.
+    pub fn choose_keyboard(&self, id: usize) {
+        keyboard::choose(id);
+        self.keyboard_timer.start(TimerMode::SingleShot, KEYBOARD_SETTLES, || _ = with_app(|app| app.tiles.show_keyboard(app)));
+    }
+
+    fn step_keyboard(&self, by: i32) -> bool {
+        let next = keyboard::step(&keyboard::all(), keyboard::current(), by);
+        next.inspect(|id| self.choose_keyboard(*id)).is_some()
+    }
+
     pub fn network_changed(&self, app: &App) {
         let status = app.quick.status();
         let name = if status.name.is_empty() { tr("Bağlantı yok").to_owned() } else { status.name.clone() };
@@ -1019,13 +1047,15 @@ impl Tiles {
         let sky = |sky: i32, degrees: String, text: &str| Tile {
             on: true, value: sky as f32, text: degrees.into(), sub: text.into(), ..Default::default()
         };
-        self.set(Kind::Weather, sky(f.sky as i32, format!("{}°", f.temperature), f.text));
+        self.set(Kind::Weather, sky(f.sky as i32, weather::degrees(f.temperature), f.text));
         if let Some(day) = f.days.get(1) {
-            self.set(Kind::Tomorrow, sky(day.sky as i32, format!("{}° / {}°", day.high, day.low), tr("yarın")));
+            self.set(Kind::Tomorrow, sky(day.sky as i32, format!("{} / {}", weather::degrees(day.high), weather::degrees(day.low)), tr("yarın")));
         }
         let rain = f.hours.iter().map(|h| h.rain).max().unwrap_or(0);
         self.set(Kind::Rain, Tile { sub: tr("yağış").into(), ..ring(rain as f32 / 100.0, trf!("%{}", rain)) });
-        self.set(Kind::Wind, Tile { sub: trf!("km/sa {}", f.wind_from).into(), ..tile("\u{EBE6}", f.wind.to_string()) });
+        let (speed, miles) = weather::wind(f.wind);
+        let from = if miles { trf!("mil/sa {}", f.wind_from) } else { trf!("km/sa {}", f.wind_from) };
+        self.set(Kind::Wind, Tile { sub: from.into(), ..tile("\u{EBE6}", speed.to_string()) });
         self.set(Kind::Humidity, Tile { sub: tr("nem").into(), ..ring(f.humidity as f32 / 100.0, trf!("%{}", f.humidity)) });
         self.set(Kind::Uv, Tile { sub: cards::uv_name(f.uv).into(), ..tile("\u{E706}", format!("UV {:.0}", f.uv)) });
         self.update_sun(f);
@@ -1274,7 +1304,7 @@ impl Tiles {
             // tepside duran uygulamalar buna kendi penceresini açarak cevap verir.
             Some(tray::Row::Known(entry)) => match crate::apps::window_of(&entry.path) {
                 Some(hwnd) => crate::popup::focus(hwnd),
-                None if tray::is_host(&entry.path) => app.peek_taskbar(),
+                None if tray::is_host(&entry.path) || tray::is_part_of_windows(&entry.path) => app.peek_taskbar(),
                 None => launch(&entry.path),
             },
             None => {}
@@ -1339,6 +1369,11 @@ impl Tiles {
             Kind::Battery => launch("ms-settings:powersleep"),
             Kind::Volume => app.quick.toggle_mute(Device::Speaker),
             Kind::Mic => app.quick.toggle_mute(Device::Microphone),
+            Kind::Keyboard => {
+                if !self.step_keyboard(1) {
+                    launch("ms-settings:regionlanguage");
+                }
+            }
             Kind::DarkMode => {
                 quick::toggle_dark();
                 self.levels_changed(app);
@@ -1346,7 +1381,10 @@ impl Tiles {
             Kind::Music => app.island.toggle_music(),
             Kind::Desktop | Kind::TaskView => {
                 app.make_way();
-                keys::shortcut(&[VK_LWIN, if kind == Kind::Desktop { VK_D } else { VK_TAB }]);
+                match kind {
+                    Kind::Desktop => keys::show_desktop(),
+                    _ => keys::shortcut(&[VK_LWIN, VK_TAB]),
+                }
             }
             // İkisi de seçileni klavyenin olduğu pencereye yazar.
             Kind::Clipboard | Kind::Copied => {
@@ -1456,6 +1494,7 @@ impl Tiles {
         match kind {
             Kind::Volume | Kind::QuickPanel => app.quick.change_volume(app, Device::Speaker, by as f32 * 0.02),
             Kind::Profiles => app.profiles.step(app, -by),
+            Kind::Keyboard => _ = self.step_keyboard(-by),
             Kind::Mic => app.quick.change_volume(app, Device::Microphone, by as f32 * 0.02),
             Kind::Brightness => {
                 if let Some(level) = app.quick.screen() {

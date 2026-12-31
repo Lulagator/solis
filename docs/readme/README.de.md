@@ -53,8 +53,8 @@ Das gewählte Fenster gleitet in die Mitte und wird größer, seine Nachbarn tre
 
 Für eine neue Version musst du keine Website besuchen. Solis prüft, lädt und installiert sie dort, wo du gerade bist:
 
-1. Klicke mit rechts auf die Leiste und wähle **Aussehen und Verhalten**.
-2. Öffne **Verhalten** und drücke unten auf **Prüfen**.
+1. Klicke mit rechts auf die Leiste und wähle **Allgemein**.
+2. Drücke ganz unten auf **Prüfen**.
 3. Gibt es eine neue Version, drücke **Aktualisieren**. Solis lädt sie, installiert sie und startet von selbst neu.
 
 <img src="../../docs/img/guncelle-en.webp" alt="Updates direkt auf der Leiste" width="100%">
@@ -73,7 +73,7 @@ Deine Musik läuft auf einer kleinen, sich drehenden Schallplatte, und die Insel
 
 ### 🌞 Der Sonnenfreund
 
-Auf deiner Leiste kann eine kleine Sonne wohnen. Sie ist aus, bis du sie über **Leiste bearbeiten** hinzufügst.
+Auf deiner Leiste kann eine kleine Sonne wohnen. Sie ist aus, bis du sie über **Widgets** hinzufügst.
 
 <img src="../../docs/img/gunes-en.webp" alt="Der Sonnenfreund" width="100%">
 
@@ -88,6 +88,8 @@ Angeheftete Apps, deine meistgenutzten und die ganze Liste, so wie du es von Win
 
 Es öffnet sich mit der Win-Taste. Magst du das von Windows lieber, gibt ein Schalter die Taste zurück.
 
+Oben im Startmenü sitzt die dynamische Insel mit Musik und Datum, und Apps lassen sich dort in Ordnern sammeln.
+
 <img src="../../docs/img/baslat-en.webp" alt="Start und Suche" width="100%">
 
 ### 📋 Zwischenablageverlauf
@@ -95,6 +97,8 @@ Es öffnet sich mit der Win-Taste. Magst du das von Windows lieber, gibt ein Sch
 Text, Bilder und Dateien mit Win+V, daneben Emojis und Symbole. Nur im Arbeitsspeicher; Angeheftetes wird verschlüsselt gespeichert.
 
 Dazu kommen eine Suche für Emojis und GIFs, eine Seite mit Kaomoji und Symbolen sowie deine Favoriten. Text, der wie ein Passwort aussieht, wird nie auf die Festplatte geschrieben.
+
+GIFs brauchen weder Schlüssel noch Anmeldung: Deine Suchwörter werden auf deinem PC abgeglichen. Es gibt 1.923 Emojis, 5.194 Symbole und 539 Kaomoji. Beim Einfügen bleibt die Formatierung erhalten; **Umschalt+Eingabe** fügt reinen Text ein.
 
 <img src="../../docs/img/pano-en.webp" alt="Zwischenablageverlauf" width="100%">
 
@@ -136,7 +140,9 @@ Die Zahlen kommen von den Programmen, die schon auf deinem PC sind. Solis verlan
 
 32 Designs, sieben davon zweifarbig, und fertige Leistenstile: Tropfen, Dunst, Quarz, Nebel, See, Luft und Klassisch. Jedes Widget kann seine eigene Farbe haben. Unten, oben, links oder rechts, auf jedem Bildschirm.
 
-Mit dem eigenen Aussehen von Solis sind das acht, und ein Klick wechselt zwischen ihnen.
+Mit dem eigenen Aussehen von Solis sind das neun, und ein Klick wechselt zwischen ihnen.
+
+**Nur Symbole** blendet alles außer den Symbolen deiner Apps aus: keine Widgets, keine Inseln, kein dunkler Streifen. Oder mische deinen eigenen Farbverlauf: klicken fügt eine Farbe hinzu, ziehen verschiebt sie, nach unten ziehen entfernt sie.
 
 <img src="../../docs/img/stiller-en.webp" alt="Dein Aussehen" width="100%">
 
@@ -148,9 +154,19 @@ Speichere die Apps für Lernen, Spiele oder Arbeit samt ihrem Platz auf dem Bild
 
 <img src="../../docs/img/duzen-en.webp" alt="Fensterlayouts und Profile" width="100%">
 
+### ⌨️ Passt zu deinen Gewohnheiten
+
+- Abzeichen zeigen Ungelesenes an deinen Apps.
+- Wähle die Ecke, in der Benachrichtigungen erscheinen.
+- Lege unter **Tastenkürzel** eigene Tasten für Start, Suche, Zwischenablage, Alt+Tab und mehr fest.
+- Solis kann der Akzentfarbe von Windows folgen.
+- Ein Widget zeigt dein Tastaturlayout; ein Klick wechselt es.
+- °C oder °F, km/h oder mph.
+- Blende ein Widget nur auf einem Bildschirm aus und schalte das Nachtlicht für jeden Bildschirm einzeln ein.
+
 ### 🎄 Neujahrslichter
 
-Eine Kette kleiner Lichter leuchtet nacheinander an der Leiste auf. Standardmäßig ist sie aus; der Schalter heißt **Neujahrseffekt** unter **Verhalten**.
+Eine Kette kleiner Lichter leuchtet nacheinander an der Leiste auf. Standardmäßig ist sie aus; der Schalter heißt **Neujahrseffekt** unter **Aussehen**.
 
 <img src="../../docs/img/isik-en.webp" alt="Neujahrslichter" width="100%">
 
@@ -163,16 +179,16 @@ Eine Kette kleiner Lichter leuchtet nacheinander an der Leiste auf. Standardmä�
 </tr>
 <tr>
 <td width="50%" valign="top"><b>🧰 Praktische Werkzeuge</b><br>Kopiere Text von jeder Stelle des Bildschirms, nimm Farben auf, lege Dateien ab, sieh den Akku deiner Kopfhörer und wie lange du jede App benutzt hast. Alles bleibt auf deinem PC.</td>
-<td width="50%" valign="top"><b>🌍 11 Sprachen</b><br>Die App folgt der Windows-Sprache, oder du wählst selbst.</td>
+<td width="50%" valign="top"><b>🌍 54 Sprachen</b><br>Die App folgt der Windows-Sprache, oder du wählst selbst.</td>
 </tr>
 </table>
 
 ## Installation
 
-1. Lade **solis.exe** aus der [neuesten Version](https://github.com/canraenn9/solis/releases/latest) herunter. Es gibt kein Installationsprogramm und kein Konto.
+1. Lade **solis.exe** aus der [neuesten Version](https://github.com/canraenn9/solis/releases/latest) herunter. Es gibt kein Installationsprogramm und kein Konto. Auf einem PC mit ARM-Prozessor lade stattdessen **solis-arm64.exe** herunter.
 2. Öffne die Datei. Sie ist noch nicht signiert, daher zeigt Windows eventuell eine blaue SmartScreen-Warnung: Wähle **Weitere Informationen > Trotzdem ausführen**. Wenn du dem Download nicht vertrauen möchtest, baue Solis selbst (siehe unten).
 3. Wähle auf dem Willkommensbildschirm, was Solis übernehmen soll, und klicke auf **Los geht's**. Noch unsicher? **Erst testen** öffnet Solis neben der Windows-Taskleiste und übernimmt keine Tasten.
-4. Rechtsklick auf die Leiste, dann **Leiste bearbeiten**.
+4. Rechtsklick auf die Leiste, dann **Widgets**.
 
 Für Windows 11 (64 Bit).
 
@@ -188,7 +204,7 @@ Solis braucht keine Administratorrechte und installiert weder Treiber noch Diens
 
 ## Deinstallation
 
-1. Rechtsklick auf die Leiste, **Leiste bearbeiten** wählen und unter **Verhalten** die Option **Mit dem Computer starten** ausschalten. Das entfernt die Aufgabe und den Autostart-Eintrag.
+1. Rechtsklick auf die Leiste, **Allgemein** wählen und die Option **Mit dem Computer starten** ausschalten. Das entfernt die Aufgabe und den Autostart-Eintrag.
 2. Rechtsklick auf die Leiste und **Solis beenden** wählen. Die Windows-Taskleiste kommt zurück.
 3. Lösche den Ordner `%USERPROFILE%\.solis` (Pfad in den Explorer einfügen). Deine Solis-Einstellungen werden mitgelöscht.
 4. Lösche die heruntergeladene **solis.exe** und, falls vorhanden, den Ordner `%TEMP%\Solis`.
@@ -207,7 +223,7 @@ Solis hat keinen Server, kein Konto und keine Telemetrie und sammelt nichts. Wid
 | Spieleangebote | epicgames.com, steampowered.com | dein Land und deine Sprache |
 | Latenz | 1.1.1.1 | ein Ping |
 | Mail | dein eigener Mailanbieter | deine Adresse und dein App-Passwort, verschlüsselt übertragen |
-| GIFs in Win+V | api.klipy.com, nur wenn du den GIF-Tab öffnest | deine Suchwörter und deine Sprache |
+| GIFs in Win+V | Google, Imgflip, OtakuGIFs, TheCatAPI und TheDogAPI, nur wenn du den GIF-Tab öffnest | nichts über dich; deine Suchwörter bleiben auf dem PC, nur passende Bilder werden angefragt. In Versionen mit KLIPY-Schlüssel erhält auch KLIPY deine Suchwörter und deine Sprache |
 | KI-Limits | das Programm Claude Code, Codex oder Antigravity auf deinem PC, das seinen eigenen Dienst fragt | nichts durch Solis; deine Anmeldedaten werden nie gelesen |
 | Updates | github.com | nur beim Klick auf Prüfen |
 

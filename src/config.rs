@@ -10,12 +10,14 @@ use std::{fs, io};
 use serde::{Deserialize, Serialize};
 
 use crate::lang::tr;
+use crate::palette::{Colors, Tone};
+use crate::ramp::Ramp;
 use crate::themes::{Accent, Shape, Style, Surface, Theme};
 
 pub const MIN_HEIGHT: u32 = 28;
 pub const MAX_HEIGHT: u32 = 96;
 /// Dik bar bundan dar olmaz: saat ve yüzdeler sığsın.
-const UPRIGHT: u32 = 64;
+const UPRIGHT: u32 = 56;
 /// Zeminin en saydam hali, yüzde.
 pub const MIN_SOLID: u32 = 20;
 
@@ -70,75 +72,93 @@ impl Edge {
     }
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
-#[serde(rename_all = "lowercase")]
-pub enum Language {
-    /// Windows'un dili; çevirisi yoksa İngilizce.
-    #[default]
-    System,
-    Turkish,
-    English,
-    German,
-    Spanish,
-    French,
-    Portuguese,
-    Russian,
-    Arabic,
-    Persian,
-    Chinese,
-    Korean,
+/// Diller: ayar dosyasındaki adı ve kendi dilindeki adı, seçildiği sırayla.
+macro_rules! languages {
+    ($($kind:ident $id:literal $title:literal;)*) => {
+        #[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
+        pub enum Language {
+            /// Windows'un dili; çevirisi yoksa İngilizce.
+            #[default]
+            #[serde(rename = "system")]
+            System,
+            $(#[serde(rename = $id)] $kind,)*
+        }
+
+        impl Language {
+            pub const ALL: &[Self] = &[Self::System, $(Self::$kind),*];
+
+            pub fn id(self) -> &'static str {
+                match self {
+                    Self::System => "system",
+                    $(Self::$kind => $id,)*
+                }
+            }
+
+            pub fn title(self) -> &'static str {
+                match self {
+                    Self::System => crate::lang::tr("Otomatik"),
+                    $(Self::$kind => $title,)*
+                }
+            }
+        }
+    };
 }
 
-impl Language {
-    pub const ALL: &[Self] = &[
-        Self::System,
-        Self::Turkish,
-        Self::English,
-        Self::German,
-        Self::Spanish,
-        Self::French,
-        Self::Portuguese,
-        Self::Russian,
-        Self::Arabic,
-        Self::Persian,
-        Self::Chinese,
-        Self::Korean,
-    ];
-
-    pub fn id(self) -> &'static str {
-        match self {
-            Self::System => "system",
-            Self::Turkish => "turkish",
-            Self::English => "english",
-            Self::German => "german",
-            Self::Spanish => "spanish",
-            Self::French => "french",
-            Self::Portuguese => "portuguese",
-            Self::Russian => "russian",
-            Self::Arabic => "arabic",
-            Self::Persian => "persian",
-            Self::Chinese => "chinese",
-            Self::Korean => "korean",
-        }
-    }
-
-    /// Dilin kendi dilindeki adı.
-    pub fn title(self) -> &'static str {
-        match self {
-            Self::System => crate::lang::tr("Otomatik"),
-            Self::Turkish => "Türkçe",
-            Self::English => "English",
-            Self::German => "Deutsch",
-            Self::Spanish => "Español",
-            Self::French => "Français",
-            Self::Portuguese => "Português",
-            Self::Russian => "Русский",
-            Self::Arabic => "العربية",
-            Self::Persian => "فارسی",
-            Self::Chinese => "中文",
-            Self::Korean => "한국어",
-        }
-    }
+languages! {
+    Turkish "turkish" "Türkçe";
+    English "english" "English";
+    Afrikaans "afrikaans" "Afrikaans";
+    Azerbaijani "azerbaijani" "Azərbaycanca";
+    Malay "malay" "Bahasa Melayu";
+    Indonesian "indonesian" "Bahasa Indonesia";
+    Bosnian "bosnian" "Bosanski";
+    Catalan "catalan" "Català";
+    Czech "czech" "Čeština";
+    Danish "danish" "Dansk";
+    German "german" "Deutsch";
+    Estonian "estonian" "Eesti";
+    Spanish "spanish" "Español";
+    Basque "basque" "Euskara";
+    Filipino "filipino" "Filipino";
+    French "french" "Français";
+    Galician "galician" "Galego";
+    Croatian "croatian" "Hrvatski";
+    Italian "italian" "Italiano";
+    Latvian "latvian" "Latviešu";
+    Lithuanian "lithuanian" "Lietuvių";
+    Hungarian "hungarian" "Magyar";
+    Dutch "dutch" "Nederlands";
+    Norwegian "norwegian" "Norsk";
+    Uzbek "uzbek" "Oʻzbekcha";
+    Polish "polish" "Polski";
+    Portuguese "portuguese" "Português";
+    Romanian "romanian" "Română";
+    Albanian "albanian" "Shqip";
+    Slovak "slovak" "Slovenčina";
+    Slovenian "slovenian" "Slovenščina";
+    Serbian "serbian" "Srpski";
+    Finnish "finnish" "Suomi";
+    Swedish "swedish" "Svenska";
+    Vietnamese "vietnamese" "Tiếng Việt";
+    Greek "greek" "Ελληνικά";
+    Bulgarian "bulgarian" "Български";
+    Kazakh "kazakh" "Қазақша";
+    Macedonian "macedonian" "Македонски";
+    Russian "russian" "Русский";
+    Ukrainian "ukrainian" "Українська";
+    Georgian "georgian" "ქართული";
+    Armenian "armenian" "Հայերեն";
+    Hebrew "hebrew" "עברית";
+    Arabic "arabic" "العربية";
+    Urdu "urdu" "اردو";
+    Persian "persian" "فارسی";
+    Hindi "hindi" "हिन्दी";
+    Bengali "bengali" "বাংলা";
+    Thai "thai" "ไทย";
+    Chinese "chinese" "中文";
+    TraditionalChinese "traditionalchinese" "繁體中文";
+    Japanese "japanese" "日本語";
+    Korean "korean" "한국어";
 }
 
 /// Orta bölgenin bar boyunca yeri. Uygulamalar baştan oradadır.
@@ -175,6 +195,93 @@ impl Align {
     }
 }
 
+/// Hava durumunun birimleri.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
+#[serde(rename_all = "lowercase")]
+pub enum Units {
+    /// Windows'un bölge ayarındaki ölçü sistemi.
+    #[default]
+    System,
+    Metric,
+    Imperial,
+}
+
+impl Units {
+    pub const ALL: &[Self] = &[Self::System, Self::Metric, Self::Imperial];
+
+    pub fn id(self) -> &'static str {
+        match self {
+            Self::System => "system",
+            Self::Metric => "metric",
+            Self::Imperial => "imperial",
+        }
+    }
+
+    pub fn title(self) -> &'static str {
+        match self {
+            Self::System => tr("Otomatik"),
+            Self::Metric => tr("°C, km/sa"),
+            Self::Imperial => tr("°F, mil/sa"),
+        }
+    }
+}
+
+/// Solis'in haberlerinin, gelen bildirimlerin ve ekran görüntülerinin yeri.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
+#[serde(rename_all = "kebab-case")]
+pub enum NewsPlace {
+    /// Adada ya da hemen yanında.
+    #[default]
+    Bar,
+    TopLeft,
+    Top,
+    TopRight,
+    BottomLeft,
+    Bottom,
+    BottomRight,
+}
+
+impl NewsPlace {
+    pub const ALL: &[Self] = &[Self::Bar, Self::TopLeft, Self::Top, Self::TopRight, Self::BottomLeft, Self::Bottom, Self::BottomRight];
+
+    pub fn id(self) -> &'static str {
+        match self {
+            Self::Bar => "bar",
+            Self::TopLeft => "top-left",
+            Self::Top => "top",
+            Self::TopRight => "top-right",
+            Self::BottomLeft => "bottom-left",
+            Self::Bottom => "bottom",
+            Self::BottomRight => "bottom-right",
+        }
+    }
+
+    pub fn title(self) -> &'static str {
+        match self {
+            Self::Bar => tr("Barın yanında"),
+            Self::TopLeft => tr("Sol üst köşede"),
+            Self::Top => tr("Üst ortada"),
+            Self::TopRight => tr("Sağ üst köşede"),
+            Self::BottomLeft => tr("Sol alt köşede"),
+            Self::Bottom => tr("Alt ortada"),
+            Self::BottomRight => tr("Sağ alt köşede"),
+        }
+    }
+
+    /// Yatay yeri (-1 sol, 0 orta, 1 sağ) ve üstte mi olduğu; barın yanındaysa yok.
+    pub fn corner(self) -> Option<(i32, bool)> {
+        match self {
+            Self::Bar => None,
+            Self::TopLeft => Some((-1, true)),
+            Self::Top => Some((0, true)),
+            Self::TopRight => Some((1, true)),
+            Self::BottomLeft => Some((-1, false)),
+            Self::Bottom => Some((0, false)),
+            Self::BottomRight => Some((1, false)),
+        }
+    }
+}
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize)]
 #[serde(default)]
 pub struct Config {
@@ -190,6 +297,8 @@ pub struct Config {
     /// Zamanlayıcı bitince ses çalsın mı?
     pub timer_sound: bool,
     pub theme: Theme,
+    /// `Theme::Custom` seçiliyken barın ve pencerelerin renkleri.
+    pub gradient: Ramp,
     pub accent: Accent,
     pub shape: Shape,
     pub surface: Surface,
@@ -215,12 +324,16 @@ pub struct Config {
     pub replace_volume: bool,
     /// Gelen bildirim adada bir an görünsün.
     pub show_news: bool,
+    pub news_place: NewsPlace,
+    /// Uygulamanın simgesinde okunmamış bildirimlerinin sayısı dursun.
+    pub show_badges: bool,
     /// Saat widget'ı saniyeyi de göstersin. Dik bara sığmaz.
     pub clock_seconds: bool,
     /// Yılbaşı süsü: barda renkli ışıklar.
     pub snow: bool,
     /// Hafif mod: süsler kıpırdamaz.
     pub calm: bool,
+    pub units: Units,
     pub language: Language,
     /// Karşılamada "Önce dene" seçildi: sonraki açılışta yeniden sorulur.
     pub trial: bool,
@@ -237,6 +350,7 @@ impl Default for Config {
             replace_alt_tab: true,
             timer_sound: true,
             theme: Theme::default(),
+            gradient: Ramp::default(),
             accent: Accent::default(),
             shape: Shape::default(),
             surface: Surface::default(),
@@ -252,9 +366,12 @@ impl Default for Config {
             show_captures: true,
             replace_volume: true,
             show_news: true,
+            news_place: NewsPlace::Bar,
+            show_badges: true,
             clock_seconds: true,
             snow: false,
             calm: false,
+            units: Units::System,
             language: Language::System,
             trial: false,
         }
@@ -262,6 +379,16 @@ impl Default for Config {
 }
 
 impl Config {
+    /// Seçilen tema ve vurgunun renkleri.
+    pub fn colors(&self, tone: Tone, system_light: bool) -> Colors {
+        self.accent.apply(self.own_colors(self.theme, tone, system_light))
+    }
+
+    /// Bir temanın vurgu uygulanmamış renkleri.
+    pub fn own_colors(&self, theme: Theme, tone: Tone, system_light: bool) -> Colors {
+        if theme == Theme::Custom { self.gradient.colors() } else { theme.colors(tone, system_light) }
+    }
+
     /// Süsler dursun mu? Windows enerji tasarrufundayken de durur.
     pub fn is_still(&self) -> bool {
         self.calm || crate::screen::is_saving()
@@ -305,6 +432,8 @@ impl Config {
              timer_sound = {}\n\n\
              # Tema: {}\n\
              theme = \"{}\"\n\n\
+             # Kendi renk geçişin (theme = \"custom\"): renkler ve soldan yüzde kaçta durdukları\n\
+             gradient = {}\n\n\
              # Vurgu rengi: {}\n\
              accent = \"{}\"\n\n\
              # Köşeler: {}\n\
@@ -314,7 +443,7 @@ impl Config {
              surface = \"{}\"\n\n\
              # Barın hazır görünüşü: own (temanınki), liquid (sıvı cam), frosted (buzlu cam),\n\
              # crystal (kristal), flat (buzlu şerit), mirror (yansıma), clear (tam saydam),\n\
-             # windows (Windows 11)\n\
+             # windows (Windows 11), logos (yalnızca uygulama logoları)\n\
              style = \"{}\"\n\n\
              # Zeminin doluluğu, {MIN_SOLID} (saydam) ile 100 arası\n\
              solid = {}\n\n\
@@ -341,12 +470,19 @@ impl Config {
              replace_volume = {}\n\n\
              # Gelen bildirim dinamik adada bir an görünsün mü\n\
              show_news = {}\n\n\
+             # Bildirimlerin ve ekran görüntülerinin yeri: {}\n\
+             news_place = \"{}\"\n\n\
+             # Uygulama simgelerinde okunmamış bildirim sayısı dursun mu\n\
+             show_badges = {}\n\n\
              # Saat saniyeyi de göstersin mi\n\
              clock_seconds = {}\n\n\
              # Yılbaşı efekti: bara renkli ışıklar asılsın mı\n\
              snow = {}\n\n\
              # Hafif mod: güneş, ışıklar ve müzik çubukları kıpırdamasın mı\n\
              calm = {}\n\n\
+             # Hava durumunun birimleri: system (Windows'un bölge ayarındaki), metric (°C, km/sa),\n\
+             # imperial (°F, mil/sa)\n\
+             units = \"{}\"\n\n\
              # Dil: {}\n\
              language = \"{}\"\n{}",
             self.height,
@@ -356,6 +492,7 @@ impl Config {
             self.timer_sound,
             names(Theme::ALL, Theme::id),
             self.theme.id(),
+            self.gradient.to_toml(),
             names(Accent::ALL, Accent::id),
             self.accent.id(),
             names(Shape::ALL, Shape::id),
@@ -373,9 +510,13 @@ impl Config {
             self.show_captures,
             self.replace_volume,
             self.show_news,
+            names(NewsPlace::ALL, NewsPlace::id),
+            self.news_place.id(),
+            self.show_badges,
             self.clock_seconds,
             self.snow,
             self.calm,
+            self.units.id(),
             names(Language::ALL, Language::id),
             self.language.id(),
             if self.trial { "\n# \"Önce dene\" seçildi; Solis açılınca yeniden sorar\ntrial = true\n" } else { "" }
@@ -401,6 +542,7 @@ impl Config {
             show_captures: false,
             replace_volume: false,
             show_news: false,
+            show_badges: false,
             start_with_windows: false,
             ..Self::default()
         }
@@ -581,7 +723,8 @@ mod tests {
                 replace_start: !top,
                 replace_alt_tab: top,
                 timer_sound: !top,
-                theme: if top { Theme::Paper } else { Theme::WallpaperLight },
+                theme: if top { Theme::Custom } else { Theme::WallpaperLight },
+                gradient: if top { Ramp::random(5) } else { Ramp::default() },
                 accent: if top { Accent::Violet } else { Accent::Auto },
                 shape: if top { Shape::Round } else { Shape::Sharp },
                 surface: if top { Surface::Classic } else { Surface::Bare },
@@ -597,9 +740,12 @@ mod tests {
                 show_captures: top,
                 replace_volume: !top,
                 show_news: top,
+                news_place: if top { NewsPlace::TopRight } else { NewsPlace::Bar },
+                show_badges: !top,
                 clock_seconds: !top,
                 snow: true,
                 calm: top,
+                units: if top { Units::Imperial } else { Units::Metric },
                 language: if top { Language::English } else { Language::Turkish },
                 trial: top,
             };

@@ -17,6 +17,8 @@ macro_rules! fit {
 }
 
 #[macro_use]
+mod packed;
+#[macro_use]
 mod lang;
 mod almanac;
 mod appbar;
@@ -47,6 +49,7 @@ mod countdown;
 mod facts;
 mod feeds;
 mod files;
+mod film;
 mod finance;
 mod folders;
 #[cfg(test)]
@@ -62,6 +65,7 @@ mod http;
 mod icon;
 mod island;
 mod jumps;
+mod keyboard;
 mod keys;
 mod layout;
 mod lens;
@@ -88,17 +92,20 @@ mod preview;
 mod privilege;
 mod profiles;
 mod quick;
+mod ramp;
 mod reader;
 mod recent;
 mod registry;
 mod scenes;
 mod screen;
+mod screens;
 mod search;
 mod shelf;
 mod shot;
 mod snippets;
 mod spoken;
 mod store;
+mod shortcuts;
 mod studio;
 mod switcher;
 mod system;
@@ -130,7 +137,6 @@ use std::time::Duration;
 use slint::{ComponentHandle, Global, Timer, TimerMode};
 use windows::Win32::Foundation::{ERROR_ALREADY_EXISTS, GetLastError, HWND};
 use windows::Win32::System::Threading::CreateMutexW;
-use windows::Win32::UI::Input::KeyboardAndMouse::{VK_D, VK_LWIN};
 use windows::core::w;
 
 use appbar::{AppBar, Event};
@@ -220,6 +226,7 @@ struct App {
     last_copy: Cell<u32>,
     lens: LensBox,
     profiles: Profiles,
+    shortcuts: shortcuts::Shortcuts,
     scenes: Scenes,
     shelf: Shelf,
     snippets: Snippets,
@@ -369,6 +376,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
     let ui = Bar::new()?;
     ui.global::<crate::Resize>().on_at(crate::icon::sized);
     lang::start(config.language);
+    weather::set_units(config.units);
     show_edge(&ui, config.edge);
     ui.window().on_close_requested(|| {
         let _ = slint::quit_event_loop();
@@ -454,6 +462,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         last_copy: Cell::default(),
         lens,
         profiles: Profiles::new(&dir),
+        shortcuts: shortcuts::Shortcuts::new(&dir),
         scenes: Scenes::new(&dir),
         shelf: Shelf::new(&dir),
         snippets: Snippets::new(&dir),
@@ -479,6 +488,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         app.update_clock();
         app.update_battery();
         app.sync_keys();
+        app.shortcuts.sync(app);
         app.sync_corner();
         app.sync_autostart();
         app.tiles.devices_changed(app);
@@ -514,8 +524,10 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
 /// simgeleri ve widget'ların yeri bellidir, değerleri birazdan gelir.
 fn first_look(ui: &Bar, bar: &AppBar, board: &Board) -> Result<(), slint::PlatformError> {
     let config = bar.config();
-    let colors = config.accent.apply(config.theme.colors(Tone::default(), !quick::is_dark()));
+    let colors = config.colors(Tone::default(), !quick::is_dark());
     paint(Theme::get(ui), &config, colors);
+    dress(Theme::get(ui), &config, colors);
+    board.dress(&config);
     Theme::get(ui).set_plain(config.surface.is_classic());
     let data = Data::get(ui);
     show_clock(&data, &system::clock().time, &long_date());
@@ -530,8 +542,11 @@ fn first_look(ui: &Bar, bar: &AppBar, board: &Board) -> Result<(), slint::Platfo
     Ok(())
 }
 
+/// Köşede duran haberin ekranın kenarına uzaklığı.
+const NEWS_MARGIN: f32 = 10.0;
+
 fn corner_width(config: &Config) -> f32 {
-    if config.show_desktop { CORNER } else { 0.0 }
+    if config.show_desktop && !config.style.is_logos() { CORNER } else { 0.0 }
 }
 
 fn long_date() -> slint::SharedString {
@@ -597,6 +612,7 @@ fn connect(data: &Data) {
     data.on_app_moved(|from, to| {
         with_app(|app| app.apps.move_slot(from as usize, to as usize));
     });
+    data.on_app_place(|apps, x, button, more| apps::place_at(&apps, x, button, more));
     data.on_app_over(|row, at| {
         with_app(|app| app.board.mark(app, app.apps.program_at(row as usize).as_deref().filter(|_| at >= 0.0), at));
     });
@@ -614,7 +630,7 @@ fn connect(data: &Data) {
     });
     data.on_show_desktop(|| {
         with_app(|app| app.hide_tooltip());
-        keys::shortcut(&[VK_LWIN, VK_D]);
+        keys::show_desktop();
     });
     data.on_desktop_hovered(|on| {
         with_app(|app| app.desktop_hovered(on));
@@ -625,12 +641,14 @@ fn connect(data: &Data) {
 fn show_edge(ui: &Bar, edge: Edge) {
     ui.set_at_top(edge.is_near());
     Data::get(ui).set_upright(edge.is_upright());
+    Data::get(ui).set_near(edge.is_near());
 }
 
 impl App {
     fn files_changed(&self, config: Option<Config>) {
         if let Some(config) = config.filter(|config| *config != self.bar.config()) {
             let start = self.bar.config().start_with_windows != config.start_with_windows;
+            let units = self.bar.config().units != config.units;
             // Dosyada elle yapılan değişiklik de geri alınabilsin, geri alırken ezilmesin.
             self.board.dress(&config);
             self.studio.config_changed(config, self.board.layout());
@@ -648,8 +666,12 @@ impl App {
                 self.sync_autostart();
             }
             self.update_colors();
+            if units {
+                weather::set_units(config.units);
+                self.island.units_changed(self);
+            }
             if lang::differs(config.language) {
-                update::restart();
+                let _ = update::restart();
             }
         }
         self.board.reload();
@@ -658,6 +680,9 @@ impl App {
         self.tiles.update_note();
         self.cards.refresh_only(self, &[widgets::Card::Notes]);
         self.island.reload_todos();
+        if self.shortcuts.reload() {
+            self.shortcuts.sync(self);
+        }
         if self.profiles.reload() | self.scenes.reload() | self.shelf.reload() | self.snippets.reload() {
             self.tiles.show_profile(self);
             self.tiles.show_shelf(self);
@@ -847,6 +872,7 @@ impl App {
         self.each_bar(|ui| set(&Data::get(ui)));
         set(&Data::get(self.island.panel()));
         set(&self.quick.data());
+        set(&Data::get(self.search.ui()));
     }
 
     fn appearance_changed(&self) {
@@ -917,7 +943,7 @@ impl App {
 
     fn apply_colors(&self) {
         let config = self.bar.config();
-        let colors = config.accent.apply(config.theme.colors(self.tone.get(), !quick::is_dark()));
+        let colors = config.colors(self.tone.get(), !quick::is_dark());
         for theme in [
             Theme::get(&self.ui),
             Theme::get(&self.tooltip),
@@ -946,6 +972,20 @@ impl App {
         self.each_bar(|ui| Theme::get(ui).set_plain(config.surface.is_classic()));
         glass::set(config.theme.is_glass().then_some(colors.light));
         self.studio.sync(self);
+    }
+
+    /// Geçişin noktaları sürüklenirken barlar kaydedilmeden o renkleri giyer.
+    fn try_ramp(&self, gradient: ramp::Ramp) {
+        let config = Config { gradient, ..self.bar.config() };
+        if config.theme != themes::Theme::Custom {
+            return;
+        }
+        let colors = config.colors(self.tone.get(), !quick::is_dark());
+        self.each_bar(|ui| {
+            paint(Theme::get(ui), &config, colors);
+            dress(Theme::get(ui), &config, colors);
+            Theme::get(ui).set_plain(config.surface.is_classic());
+        });
     }
 
     /// Windows'un görev çubuğunu, dolayısıyla asıl tepsiyi kısa süre gösterir.
@@ -1127,6 +1167,13 @@ impl App {
         self.place_beside(center, size, gap, gap, None)
     }
 
+    /// Haberler için kullanıcının seçtiği köşe; barın yanı seçiliyse yok.
+    fn news_corner(&self, (width, height): (f32, f32)) -> Option<Spot> {
+        let (side, top) = self.bar.config().news_place.corner()?;
+        let px = |v: f32| (v * self.scale()) as i32;
+        Some(geometry::corner(self.here().monitor()?.work, side, top, (px(width), px(height)), px(NEWS_MARGIN)))
+    }
+
     fn place_beside(&self, center: f32, (width, height): (f32, f32), gap: f32, margin: f32, reach: Option<f32>) -> Spot {
         let px = |v: f32| (v * self.scale()) as i32;
         let (bar, edge) = (self.here(), self.here().config().edge);
@@ -1147,6 +1194,7 @@ impl App {
         self.twins.sit(self, None);
         self.bar.editing.set(editing);
         self.ui.set_editing(editing);
+        self.board.refresh();
         self.tiles.editing_changed(editing);
         self.close_popups();
         if !editing {
@@ -1242,6 +1290,12 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_second(color(second));
     theme.set_twin(color(twin));
     theme.set_colorful(config.widget_colors);
+    let custom = config.theme == themes::Theme::Custom;
+    theme.set_custom(custom);
+    if custom {
+        theme.set_ramp(config.gradient.panel());
+        theme.set_flow(config.gradient.bar(config.solid as f32 / 100.0, config.edge.is_upright()));
+    }
     // Widget'lar bardan 4'er nokta içeride durur.
     theme.set_corner(config.shape.radius(config.thickness() as f32 - 8.0));
     theme.set_solid(config.solid as f32 / 100.0);
@@ -1258,12 +1312,21 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
 fn dress(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     use themes::Style;
     let style = config.style;
-    let clear = matches!(style, Style::Mirror | Style::Clear);
+    let clear = matches!(style, Style::Mirror | Style::Clear | Style::Logos);
+    theme.set_logos(style.is_logos());
     theme.set_mirror(style == Style::Mirror);
     theme.set_floating(style == Style::Windows);
     if style == Style::Own {
+        if config.theme == themes::Theme::Custom {
+            // Barda renkler canlıdır; üstlerinde yalnızca yazı rengi her yerde okunur.
+            let [ink, on_ink] = config.gradient.inks().map(|[r, g, b]| slint::Color::from_rgb_u8(r, g, b));
+            theme.set_accent(ink);
+            theme.set_twin(ink);
+            theme.set_on_accent(on_ink);
+        }
         return;
     }
+    theme.set_custom(false);
     theme.set_strip(matches!(style, Style::Flat | Style::Windows));
     theme.set_bare(clear);
     theme.set_glass(!matches!(style, Style::Windows));
@@ -1302,6 +1365,7 @@ fn on_key(action: keys::Action) {
             tuck::reveal(app, app.here());
             app.clips.toggle_emoji(app);
         }
+        keys::Action::Recorded(combo) => app.shortcuts.recorded(app, combo),
         keys::Action::Volume(0) => app.quick.mute_by_key(app),
         keys::Action::Volume(by) => app.quick.change_volume(app, audio::Device::Speaker, by as f32 * 0.02),
         keys::Action::App(row) => match app.apps.folder(row) {
@@ -1385,7 +1449,11 @@ fn on_event(event: Event) {
             }
             app.facts.pointer_moved(app);
         }
-        Event::Screens => app.twins.sync(app),
+        Event::Screens => {
+            app.twins.sync(app);
+            app.board.name_screens();
+            app.board.refresh();
+        }
         Event::TimeOrPower => {
             app.update_clock();
             app.update_battery();

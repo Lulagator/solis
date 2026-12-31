@@ -1,0 +1,3372 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: fil\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "Ibinalik ng {} ang {}"
+
+msgid "Yeni ay"
+msgstr "Bagong buwan"
+
+msgid "Hilal"
+msgstr "Kresyente"
+
+msgid "İlk dördün"
+msgstr "Unang kuwarto"
+
+msgid "Şişkin ay"
+msgstr "Papalaki"
+
+msgid "Dolunay"
+msgstr "Kabilugan ng buwan"
+
+msgid "Son dördün"
+msgstr "Huling kuwarto"
+
+msgid "Günaydın"
+msgstr "Magandang umaga"
+
+msgid "İyi günler"
+msgstr "Magandang araw"
+
+msgid "İyi akşamlar"
+msgstr "Magandang gabi"
+
+msgid "İyi geceler"
+msgstr "Magandang gabi"
+
+msgid "Londra"
+msgstr "London"
+
+msgid "Seul"
+msgstr "Seoul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} oras {} min"
+
+msgid "{} g {} sa"
+msgstr "{} araw {} oras"
+
+msgid "Klasör"
+msgstr "Folder"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Gumagamit ito ng USB receiver. I-on gamit ang sarili nitong button."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "I-on lang ang device na ito, kusa itong kokonekta."
+
+msgid "ayrılıyor…"
+msgstr "nagdidiskonekta…"
+
+msgid "bağlanıyor…"
+msgstr "kumokonekta…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Ilagay sa pairing mode ang device. Naghahanap…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Nagpapares…"
+
+msgid "Bağlandı"
+msgstr "Nakakonekta"
+
+msgid "Bağlantı kesildi"
+msgstr "Nadiskonekta"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Hindi makakonekta. Tiyaking naka-on at malapit ang device."
+
+msgid "Eşleştirildi."
+msgstr "Naipares na."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Hindi maipares. Kung humihingi ng code ang device, gamitin ang settings ng Windows mula sa gear sa itaas sa kanan."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Screenshot {}.png"
+
+msgid "Gün doğumu"
+msgstr "Pagsikat ng araw"
+
+msgid "Gün batımı"
+msgstr "Paglubog ng araw"
+
+msgid "Gün uzunluğu"
+msgstr "Haba ng araw"
+
+msgid "En yüksek UV"
+msgstr "Pinakamataas na UV"
+
+msgid "Bugün"
+msgstr "Ngayon"
+
+msgid "{}, {} gün"
+msgstr "{}, {} araw"
+
+msgid "Aydınlık"
+msgstr "Maliwanag"
+
+msgid "{} gün kaldı"
+msgstr "{} araw na lang"
+
+msgid "Hissedilen {}"
+msgstr "Parang {}"
+
+msgid "Nem %{}"
+msgstr "Halumigmig {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Pinong alikabok (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "Alikabok (PM10)"
+
+msgid "Ozon"
+msgstr "Ozone"
+
+msgid "Süre"
+msgstr "Tagal"
+
+msgid "Bitti"
+msgstr "Tapos na"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "I-pause"
+
+msgid "Sürdür"
+msgstr "Ituloy"
+
+msgid "Bitir"
+msgstr "Tapusin"
+
+msgid "Başlat"
+msgstr "Simulan"
+
+msgid "Mola"
+msgstr "Pahinga"
+
+msgid "Çalışma"
+msgstr "Trabaho"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Kusa nang magpatuloy"
+
+msgid "Sıfırla"
+msgstr "I-reset"
+
+msgid "Durdur"
+msgstr "Ihinto"
+
+msgid "Kurulu"
+msgstr "Nakatakda"
+
+msgid "Kapalı"
+msgstr "Naka-off"
+
+msgid "{} sonra çalacak"
+msgstr "Tutunog sa {}"
+
+msgid "Saat"
+msgstr "Oras"
+
+msgid "Dakika"
+msgstr "Minuto"
+
+msgid "Her gün çalsın"
+msgstr "Tumunog araw-araw"
+
+msgid "Alarmı kapat"
+msgstr "I-off ang alarm"
+
+msgid "Alarmı kur"
+msgstr "Itakda ang alarm"
+
+msgid "sonra mesai bitiyor"
+msgstr "bago matapos ang trabaho"
+
+msgid "Bugünkü mesai"
+msgstr "Trabaho ngayon"
+
+msgid "Çıkış saati"
+msgstr "Oras ng uwi"
+
+msgid "Bugün {}"
+msgstr "Ngayon {}"
+
+msgid "Haber ver"
+msgstr "Abisuhan ako"
+
+msgid "Ara verdim"
+msgstr "Nagpahinga na ako"
+
+msgid "Adım"
+msgstr "Hakbang"
+
+msgid "Artır"
+msgstr "Dagdagan"
+
+msgid "Azalt"
+msgstr "Bawasan"
+
+msgid "Bugün başla"
+msgstr "Simulan ngayon"
+
+msgid "{} günlük seri"
+msgstr "{} araw na streak"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Bagong ugali, pindutin ang Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Magbasa, mag-ehersisyo… Lagyan ng tsek araw-araw para humaba ang streak."
+
+msgid "/ {} bardak"
+msgstr "/ {} baso"
+
+msgid "Günlük hedef"
+msgstr "Araw-araw na layunin"
+
+msgid "{} açık"
+msgstr "Bukas nang {}"
+
+msgid "İşlemci"
+msgstr "Processor"
+
+msgid "Bellek"
+msgstr "Memory"
+
+msgid "Ekran kartı"
+msgstr "Graphics card"
+
+msgid "Disk"
+msgstr "Disk"
+
+msgid "{} işlem"
+msgstr "{} proseso"
+
+msgid "Yerel disk"
+msgstr "Lokal na disk"
+
+msgid "{} toplam"
+msgstr "{} kabuuan"
+
+msgid "{} boş"
+msgstr "{} libre"
+
+msgid "Bağlantı yok"
+msgstr "Walang koneksyon"
+
+msgid "Bağlı"
+msgstr "Nakakonekta"
+
+msgid "Bağlı değil"
+msgstr "Hindi nakakonekta"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Nakakonekta, hindi ipinapakita ang baterya"
+
+msgid "%{} şarj"
+msgstr "{}% baterya"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Walang Bluetooth ang computer na ito."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Walang nakapares na device. Maaari kang magdagdag mula sa arrow sa Bluetooth tile sa quick panel."
+
+msgid "Gecikmeli"
+msgstr "Naantala"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Maaaring naantala ang presyo"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Hindi makuha ang presyo. Susubukan ulit maya-maya."
+
+msgid "Yükleniyor…"
+msgstr "Naglo-load…"
+
+msgid "Okunuyor…"
+msgstr "Binabasa…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Ginto"
+
+msgid "ALTIN"
+msgstr "GINTO"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "I-click ang row para kopyahin ang resulta."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Hindi makuha ang balita. Susubukan ulit maya-maya."
+
+msgid "Son indirilenler"
+msgstr "Kamakailang na-download"
+
+msgid "Son dosyalar"
+msgstr "Kamakailang file"
+
+msgid "Henüz dosya yok"
+msgstr "Wala pang file"
+
+msgid "Aç"
+msgstr "Buksan"
+
+msgid "Hepsi bitti"
+msgstr "Tapos na lahat"
+
+msgid "{} iş kaldı"
+msgstr "{} gawain na lang"
+
+msgid "Yerel IP"
+msgstr "Lokal na IP"
+
+msgid "Ağ geçidi"
+msgstr "Gateway"
+
+msgid "Bağlantı hızı"
+msgstr "Bilis ng link"
+
+msgid "Gecikme"
+msgstr "Latency"
+
+msgid "Cevap yok"
+msgstr "Walang sagot"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Naghihintay ng lagay ng panahon…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Ilagay muna ang iyong lungsod sa \"Limang araw na panahon\" na kart."
+
+msgid "düşük"
+msgstr "mababa"
+
+msgid "orta"
+msgstr "katamtaman"
+
+msgid "yüksek"
+msgstr "mataas"
+
+msgid "çok yüksek"
+msgstr "napakataas"
+
+msgid "aşırı"
+msgstr "matindi"
+
+msgid "Aynı saat"
+msgstr "Parehong oras"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} oras{} {}"
+
+msgid "ileri"
+msgstr "nauuna"
+
+msgid "geri"
+msgstr "nahuhuli"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Mga Setting"
+
+msgid "settings windows"
+msgstr "settings windows"
+
+msgid "Ekran"
+msgstr "Display"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "resolusyon scale monitor refresh rate display screen"
+
+msgid "Gece ışığı"
+msgstr "Night light"
+
+msgid "mavi ışık night light"
+msgstr "asul na ilaw night light"
+
+msgid "Ses"
+msgstr "Tunog"
+
+msgid "hoparlör mikrofon sound"
+msgstr "speaker mikropono tunog sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Volume mixer"
+
+msgid "uygulama sesi mixer"
+msgstr "volume ng app mixer"
+
+msgid "Bildirimler"
+msgstr "Mga Abiso"
+
+msgid "rahatsız etme notifications"
+msgstr "huwag istorbohin notifications abiso"
+
+msgid "Güç ve pil"
+msgstr "Power at baterya"
+
+msgid "uyku ekran kapanma power"
+msgstr "sleep patay screen power baterya"
+
+msgid "Depolama"
+msgstr "Storage"
+
+msgid "disk alanı temizlik storage"
+msgstr "espasyo sa disk linis storage"
+
+msgid "Çoklu görev"
+msgstr "Multitasking"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "snap windows virtual desktop multitasking"
+
+msgid "Pano"
+msgstr "Clipboard"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "kopya kasaysayan clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Tungkol sa"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "pangalan ng computer bersyon processor about sistema"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth at mga device"
+
+msgid "kulaklık eşleştir"
+msgstr "headset ipares bluetooth headphones"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Mga printer at scanner"
+
+msgid "Fare"
+msgstr "Mouse"
+
+msgid "imleç hızı mouse"
+msgstr "bilis ng cursor mouse pointer"
+
+msgid "Dokunmatik yüzey"
+msgstr "Touchpad"
+
+msgid "Klavye ve yazma"
+msgstr "Pag-type"
+
+msgid "typing keyboard"
+msgstr "keyboard pag-type typing"
+
+msgid "Ağ ve internet"
+msgstr "Network at internet"
+
+msgid "network bağlantı"
+msgstr "network koneksyon"
+
+msgid "kablosuz wifi internet"
+msgstr "wireless wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "wired ip dns kablado"
+
+msgid "Mobil etkin nokta"
+msgstr "Mobile hotspot"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot ibahagi ang internet"
+
+msgid "Kişiselleştirme"
+msgstr "Pag-personalize"
+
+msgid "tema personalization"
+msgstr "tema personalization"
+
+msgid "Arka plan"
+msgstr "Background"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "wallpaper background"
+
+msgid "Renkler"
+msgstr "Mga Kulay"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "madilim maliwanag mode accent kulay"
+
+msgid "Kilit ekranı"
+msgstr "Lock screen"
+
+msgid "Yazı tipleri"
+msgstr "Mga Font"
+
+msgid "Yüklü uygulamalar"
+msgstr "Mga naka-install na app"
+
+msgid "kaldır sil program ekle apps"
+msgstr "i-uninstall alisin magdagdag program apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Mga default na app"
+
+msgid "tarayıcı default apps"
+msgstr "browser default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Mga startup app"
+
+msgid "açılışta startup"
+msgstr "sa pagbukas startup"
+
+msgid "Hesap bilgileri"
+msgstr "Iyong impormasyon"
+
+msgid "account kullanıcı"
+msgstr "account user impormasyon"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Mga opsyon sa pag-sign in"
+
+msgid "parola pin parmak izi"
+msgstr "password pin fingerprint"
+
+msgid "Tarih ve saat"
+msgstr "Petsa at oras"
+
+msgid "saat dilimi time"
+msgstr "time zone orasan oras petsa"
+
+msgid "Dil ve bölge"
+msgstr "Wika at rehiyon"
+
+msgid "language klavye düzeni"
+msgstr "wika layout ng keyboard language"
+
+msgid "Oyun modu"
+msgstr "Game mode"
+
+msgid "Erişilebilirlik"
+msgstr "Accessibility"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "magnifier laki ng teksto accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Privacy at seguridad"
+
+msgid "izinler privacy"
+msgstr "mga pahintulot privacy seguridad"
+
+msgid "Windows Güvenliği"
+msgstr "Windows Security"
+
+msgid "virüs defender antivirüs security"
+msgstr "virus defender antivirus security seguridad"
+
+msgid "güncelleme güncelle"
+msgstr "mga update update"
+
+msgid "Kurtarma"
+msgstr "Recovery"
+
+msgid "sıfırla format recovery"
+msgstr "i-reset format recovery"
+
+msgid "Kopyala"
+msgstr "Kopyahin"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Nakatago, maaaring password ito"
+
+msgid "{} satır"
+msgstr "{} linya"
+
+msgid "{} dosya"
+msgstr "{} file"
+
+msgid "Dosya"
+msgstr "File"
+
+msgid "Yapıştırılamadı"
+msgstr "Hindi mai-paste"
+
+msgid "Dolar"
+msgstr "Dolyar"
+
+msgid "Sterlin"
+msgstr "Pound"
+
+msgid "Gram altın"
+msgstr "Gramo ng ginto"
+
+msgid "Gün"
+msgstr "Araw"
+
+msgid "Hafta"
+msgstr "Linggo"
+
+msgid "Ay"
+msgstr "Buwan"
+
+msgid "Yıl"
+msgstr "Taon"
+
+msgid "fiyat bulunamadı"
+msgstr "hindi nahanap ang presyo"
+
+msgid "Klasör dolu"
+msgstr "Puno na ang folder"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Hanggang {} app lang ang kasya"
+
+msgid "Ekle"
+msgstr "Idagdag"
+
+msgid "Klasörden bara taşı"
+msgstr "Ilipat mula folder papunta sa bar"
+
+msgid "Klasörden sil"
+msgstr "Alisin sa folder"
+
+msgid "Aç ve adını değiştir"
+msgstr "Buksan at palitan ang pangalan"
+
+msgid "Uygulama ekle"
+msgstr "Magdagdag ng app"
+
+msgid "Klasörü dağıt"
+msgstr "I-ungroup ang folder"
+
+msgid "Hangi klasöre?"
+msgstr "Saang folder?"
+
+msgid "Yeni klasör"
+msgstr "Bagong folder"
+
+msgid "Cevap çok büyük"
+msgstr "Masyadong malaki ang sagot"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} gawain ang naghihintay"
+
+msgid "Şehir seç"
+msgstr "Pumili ng lungsod"
+
+msgid "Ulaşılamadı"
+msgstr "Hindi available"
+
+msgid "Aranıyor…"
+msgstr "Naghahanap…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Walang nahanap na lugar na may ganitong pangalan."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Hindi maabot ang serbisyo ng panahon."
+
+msgid "Hava durumu alınamadı."
+msgstr "Hindi makuha ang lagay ng panahon."
+
+msgid "Dün"
+msgstr "Kahapon"
+
+msgid "Yarın"
+msgstr "Bukas"
+
+msgid "Renk kopyalanamadı"
+msgstr "Hindi makopya ang kulay"
+
+msgid "Renk kopyalandı"
+msgstr "Nakopya ang kulay"
+
+msgid "Yazı bulunamadı"
+msgstr "Walang nahanap na teksto"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Subukang pumili ng mas malaking lugar"
+
+msgid "Yazı kopyalandı"
+msgstr "Nakopya ang teksto"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Hindi makopya ang teksto"
+
+msgid "Yazı okunamadı"
+msgstr "Hindi mabasa ang teksto"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Walang naka-install na wika ng text recognition sa Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Masyadong malaki ang napiling lugar"
+
+msgid "Şarj oluyor"
+msgstr "Nagcha-charge"
+
+msgid "Pille çalışıyor"
+msgstr "Naka-baterya"
+
+msgid "Pil"
+msgstr "Baterya"
+
+msgid "Masaüstünü göster"
+msgstr "Ipakita ang desktop"
+
+msgid "Hepsi"
+msgstr "Lahat"
+
+msgid "En çok 3 simge"
+msgstr "Hanggang 3 icon"
+
+msgid "En çok 5 simge"
+msgstr "Hanggang 5 icon"
+
+msgid "En çok 8 simge"
+msgstr "Hanggang 8 icon"
+
+msgid "En çok 12 simge"
+msgstr "Hanggang 12 icon"
+
+msgid "Yalnızca kapak"
+msgstr "Cover lang"
+
+msgid "Kısa"
+msgstr "Maikli"
+
+msgid "Orta"
+msgstr "Katamtaman"
+
+msgid "Uzun"
+msgstr "Mahaba"
+
+msgid "Dar"
+msgstr "Makitid"
+
+msgid "Geniş"
+msgstr "Malapad"
+
+msgid "Çok geniş"
+msgstr "Napakalapad"
+
+msgid "Bir saat"
+msgstr "Isang oras"
+
+msgid "İki saat"
+msgstr "Dalawang oras"
+
+msgid "Üç saat"
+msgstr "Tatlong oras"
+
+msgid "Yalnızca sayı"
+msgstr "Numero lang"
+
+msgid "Yalnızca grafik"
+msgstr "Graph lang"
+
+msgid "Yazısız"
+msgstr "Walang teksto"
+
+msgid "Yalnızca simge"
+msgstr "Icon lang"
+
+msgid "Kendiliğinden"
+msgstr "Awtomatiko"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Hilahin ang gilid para baguhin ang laki"
+
+msgid "Kartını aç"
+msgstr "Buksan ang kart nito"
+
+msgid "Paneli aç"
+msgstr "Buksan ang panel"
+
+msgid "Windows tepsisini göster"
+msgstr "Ipakita ang Windows tray"
+
+msgid "Baştan başlat"
+msgstr "Magsimula ulit"
+
+msgid "Bir bardak azalt"
+msgstr "Bawasan ng isang baso"
+
+msgid "Hisse listesini düzenle"
+msgstr "I-edit ang listahan ng stock"
+
+msgid "Genişlik"
+msgstr "Lapad"
+
+msgid "Bardan kaldır"
+msgstr "Alisin sa bar"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Mga setting ng petsa at oras"
+
+msgid "Ses ayarlarına git"
+msgstr "Mga setting ng tunog"
+
+msgid "Ekran ayarlarına git"
+msgstr "Mga setting ng display"
+
+msgid "Renk ayarlarına git"
+msgstr "Mga setting ng kulay"
+
+msgid "Ağ ayarlarına git"
+msgstr "Mga setting ng network"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Mga setting ng Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Mga setting ng power"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Mga setting ng abiso"
+
+msgid "Pano ayarlarına git"
+msgstr "Mga setting ng clipboard"
+
+msgid "Depolama ayarlarına git"
+msgstr "Mga setting ng storage"
+
+msgid "Ayarlara git"
+msgstr "Buksan ang mga setting"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Buksan ang Task Manager"
+
+msgid "Profiller"
+msgstr "Mga Profile"
+
+msgid "Profil ekle veya sil"
+msgstr "Magdagdag o magbura ng profile"
+
+msgid "Pencere düzenleri"
+msgstr "Mga layout ng window"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Mag-save o magbura ng layout"
+
+msgid "Barı düzenle"
+msgstr "I-edit ang bar"
+
+msgid "Görev Yöneticisi"
+msgstr "Task Manager"
+
+msgid "Solis'i kapat"
+msgstr "Isara ang Solis"
+
+msgid "Yeni pencere"
+msgstr "Bagong window"
+
+msgid "Yönetici olarak aç"
+msgstr "Patakbuhin bilang administrator"
+
+msgid "Dosya konumunu aç"
+msgstr "Buksan ang lokasyon ng file"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "I-unpin"
+
+msgid "Bara sabitle"
+msgstr "I-pin sa bar"
+
+msgid "Klasöre koy"
+msgstr "Ilagay sa folder"
+
+msgid "Geri getir"
+msgstr "Ibalik"
+
+msgid "Küçült"
+msgstr "I-minimize"
+
+msgid "Önceki boyuta getir"
+msgstr "Ibalik sa dati"
+
+msgid "Ekranı kapla"
+msgstr "I-maximize"
+
+msgid "Pencereyi kapat"
+msgstr "Isara ang window"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Isara lahat ng {} window"
+
+msgid "Kapanmaya zorla"
+msgstr "Sapilitang isara"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Mawawala ang hindi na-save na gawain"
+
+msgid "Evet, zorla kapat"
+msgstr "Oo, sapilitang isara"
+
+msgid "Vazgeç"
+msgstr "Kanselahin"
+
+msgid "Arka planda çalışan yok"
+msgstr "Walang tumatakbo sa background"
+
+msgid "Sistem sesleri"
+msgstr "Mga tunog ng system"
+
+msgid "Gündem"
+msgstr "Mga nangungunang balita"
+
+msgid "Dünya"
+msgstr "Mundo"
+
+msgid "Ekonomi"
+msgstr "Negosyo"
+
+msgid "Spor"
+msgstr "Palakasan"
+
+msgid "Bilim ve teknoloji"
+msgstr "Agham at teknolohiya"
+
+msgid "Sağlık"
+msgstr "Kalusugan"
+
+msgid "Kültür ve sanat"
+msgstr "Kultura at sining"
+
+msgid "Profil eklenemedi"
+msgstr "Hindi maidagdag ang profile"
+
+msgid "En çok {} profil olabilir"
+msgstr "Hanggang {} profile lang ang maaari"
+
+msgid "Açık"
+msgstr "Naka-on"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "I-save ang bar sa bagong pangalan, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Ang kasalukuyang bar ang magiging unang profile mo. Magdagdag ng pangalawa at baguhin ang bar; tandaan ng bawat profile ang sarili nitong ayos."
+
+msgid "Ağ"
+msgstr "Network"
+
+msgid "Ses çıkışı"
+msgstr "Audio output"
+
+msgid "Güç modu"
+msgstr "Power mode"
+
+msgid "Koyu mod"
+msgstr "Dark mode"
+
+msgid "Uyanık tut"
+msgstr "Panatilihing gising"
+
+msgid "Mikrofon"
+msgstr "Mikropono"
+
+msgid "Ekran alıntısı"
+msgstr "Screen snip"
+
+msgid "Yansıt"
+msgstr "I-project"
+
+msgid "Odaklan"
+msgstr "Focus"
+
+msgid "Simgeler"
+msgstr "Mga Icon"
+
+msgid "Ekranı kapat"
+msgstr "I-off ang screen"
+
+msgid "Masaüstü"
+msgstr "Desktop"
+
+msgid "Kilitle"
+msgstr "I-lock"
+
+msgid "Dosyalar"
+msgstr "Mga File"
+
+msgid "Kopyalandı."
+msgstr "Nakopya."
+
+msgid "Kopyalandı"
+msgstr "Nakopya"
+
+msgid "Yeni cihaz ekle"
+msgstr "Magdagdag ng bagong device"
+
+msgid "Ağları yeniden ara"
+msgstr "Maghanap ulit ng mga network"
+
+msgid "Wi-Fi kapalı"
+msgstr "Naka-off ang Wi-Fi"
+
+msgid "Alıcı yok"
+msgstr "Walang adapter"
+
+msgid "Cihaz yok"
+msgstr "Walang device"
+
+msgid "Verimli"
+msgstr "Matipid"
+
+msgid "Dengeli"
+msgstr "Balanse"
+
+msgid "Performans"
+msgstr "Perpormans"
+
+msgid "Bilinmiyor"
+msgstr "Hindi alam"
+
+msgid "Uyumayacak"
+msgstr "Hindi matutulog"
+
+msgid "Takılı değil"
+msgstr "Hindi nakasaksak"
+
+msgid "{} dakika"
+msgstr "{} minuto"
+
+msgid "Görünüyor"
+msgstr "Nakikita"
+
+msgid "Gizli"
+msgstr "Nakatago"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Nakakonekta, i-click para idiskonekta"
+
+msgid "Parolalı"
+msgstr "May password"
+
+msgid "Parolasız"
+msgstr "Bukas"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Nakakonekta sa kable, may internet"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Nakakonekta sa kable, walang internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "Naka-off ang Wi-Fi."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Walang koneksyon sa network."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "I-click ang address para kopyahin ito."
+
+msgid "{}, şarj %{}"
+msgstr "{}, baterya {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Walang nahanap na Bluetooth adapter sa computer na ito."
+
+msgid "Bluetooth kapalı."
+msgstr "Naka-off ang Bluetooth."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Walang nakapares na device."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "I-click para ipares"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Walang nakasaksak na audio output."
+
+msgid "Güç planı"
+msgstr "Power plan"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Walang ikalawang display na nakakonekta."
+
+msgid "Yeni cihaz"
+msgstr "Bagong device"
+
+msgid "Güç"
+msgstr "Power"
+
+msgid "Az önce"
+msgstr "Ngayon lang"
+
+msgid "{} dk önce"
+msgstr "{} min ang nakalipas"
+
+msgid "{} sa önce"
+msgstr "{} oras ang nakalipas"
+
+msgid "{} gün önce"
+msgstr "{} araw ang nakalipas"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Hindi mai-save ang layout"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Hanggang {} layout lang ang maaari"
+
+msgid "Açılıyor"
+msgstr "Nagbubukas"
+
+msgid "Yerleşti"
+msgstr "Nasa puwesto na"
+
+msgid "{} pencere"
+msgstr "{} window"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Pangalanan ang layout, pindutin ang Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "PC screen lang"
+
+msgid "Yinele"
+msgstr "Ulitin"
+
+msgid "Genişlet"
+msgstr "Palawakin"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Pangalawang screen lang"
+
+msgid "En iyi güç verimliliği"
+msgstr "Pinakamahusay na tipid sa power"
+
+msgid "En iyi performans"
+msgstr "Pinakamahusay na perpormans"
+
+msgid "Sesi kapat veya aç"
+msgstr "I-mute o i-unmute"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "tahimik tunog mute volume isara buksan"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "I-toggle ang dark mode"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "madilim dark light tema mode"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "I-toggle ang night light"
+
+msgid "gece ışığı mavi göz"
+msgstr "night light asul na ilaw mata"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Panatilihing gising ang computer"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "gising huwag matulog sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "screen patayin monitor display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "I-lock ang computer"
+
+msgid "kilitle kilit lock"
+msgstr "i-lock lock kandado"
+
+msgid "masaüstü küçült hepsini"
+msgstr "desktop i-minimize lahat ng window"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Simulan o i-pause ang Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro focus trabaho timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Resulta ng {}. Kinokopya ng Enter."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Timer: {}"
+
+msgid "Enter başlatır"
+msgstr "Sinisimulan ng Enter"
+
+msgid "Parlaklık"
+msgstr "Liwanag"
+
+msgid "Enter uygular"
+msgstr "Inilalapat ng Enter"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Kinokopya ng Enter."
+
+msgid "Kurlar alınıyor…"
+msgstr "Kinukuha ang palitan ng pera…"
+
+msgid "Birazdan burada görünür"
+msgstr "Lalabas ito rito maya-maya"
+
+msgid "Komut"
+msgstr "Utos"
+
+msgid "Uygulama"
+msgstr "App"
+
+msgid "Windows ayarı"
+msgstr "Setting ng Windows"
+
+msgid "Web'de ara: {}"
+msgstr "Maghanap sa web: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Magbubukas sa default mong browser"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Idagdag sa mga gagawin: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Sa listahan ng dynamic island"
+
+msgid "Bugün boş"
+msgstr "Walang laman ngayon"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "I-drag at i-drop ang mga file sa bar at dito sila maghihintay. Pagkatapos ay i-drag sila kung saan mo gusto."
+
+msgid "Boşalt"
+msgstr "Alisin lahat"
+
+msgid "Yapıştırıldı"
+msgstr "Nai-paste"
+
+msgid "Eklenemedi"
+msgstr "Hindi maidagdag"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Walang magagamit na teksto sa clipboard"
+
+msgid "Eklenmedi"
+msgstr "Hindi naidagdag"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Maaaring password ito. Kung hindi, i-paste ito sa kahon sa kart."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Masyadong mahaba ang teksto sa clipboard"
+
+msgid "Metin kopyalanamadı"
+msgstr "Hindi makopya ang teksto"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Bagong teksto, pindutin ang Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Idagdag ang madalas mong i-type: address, pirma, handang sagot. Isang click at mai-paste ito kung saan ka nagta-type."
+
+msgid "Panodakini ekle"
+msgstr "Idagdag mula sa clipboard"
+
+msgid "Alt"
+msgstr "Ibaba"
+
+msgid "Üst"
+msgstr "Itaas"
+
+msgid "Sol"
+msgstr "Kaliwa"
+
+msgid "Sağ"
+msgstr "Kanan"
+
+msgid "Barın yeri"
+msgstr "Posisyon ng bar"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Itago ang taskbar ng Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Babalik ito kapag isinara ang Solis"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Itago kapag naka-maximize ang window"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Igalaw ang mouse sa gilid ng screen para ibalik ito"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Binubuksan ng Win key ang Mga App"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Kapag naka-off, ang Start menu ng Windows ang magbubukas"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Ipinapakita ng Solis ang Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "May mga button sa paghahanap at pagsasara"
+
+msgid "Her widget kendi renginde"
+msgstr "Bawat widget ay may sariling kulay"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Kapag naka-off, lahat ay gagamit ng accent color"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Panatilihing live ang mga gauge"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Kapag naka-off, mag-a-update lang kapag nasa bar ang mouse"
+
+msgid "Masaüstü düğmesi"
+msgstr "Button ng desktop"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Ang manipis na strip sa dulo ng bar"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Tunog para sa mga alarm at timer"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Maikling tunog kapag tapos na ang oras"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Magsimula kasabay ng computer"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Handa na ang bar pag-sign in mo"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Bar sa lahat ng display"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Sa bawat isa kapag maraming nakakonekta"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Binubuksan ng Solis ang Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Mananatili sa memory ang kinopya, itinatago ang naka-pin"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "I-drag sila mula roon kahit saan"
+
+msgid "Otomatik"
+msgstr "Awtomatiko"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Walang ganitong window o app"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Hindi nakabukas, bitawan para buksan"
+
+msgid "Duvar kağıdı"
+msgstr "Wallpaper"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Wallpaper, maliwanag"
+
+msgid "Windows'a uyan"
+msgstr "Sundan ang Windows"
+
+msgid "Cam"
+msgstr "Salamin"
+
+msgid "Cam, açık"
+msgstr "Salamin, maliwanag"
+
+msgid "Grafit"
+msgstr "Graphite"
+
+msgid "Tam siyah"
+msgstr "Purong itim"
+
+msgid "Gece mavisi"
+msgstr "Hatinggabi"
+
+msgid "Orman"
+msgstr "Gubat"
+
+msgid "Mürdüm"
+msgstr "Mürdüm"
+
+msgid "Kahve"
+msgstr "Kape"
+
+msgid "Vişne"
+msgstr "Seresa"
+
+msgid "Kâğıt"
+msgstr "Papel"
+
+msgid "Bulut"
+msgstr "Ulap"
+
+msgid "Nane"
+msgstr "Mint"
+
+msgid "Lavanta"
+msgstr "Lavanda"
+
+msgid "Şeftali"
+msgstr "Milokoton"
+
+msgid "Gül"
+msgstr "Rosas"
+
+msgid "Temanınki"
+msgstr "Mula sa tema"
+
+msgid "Mavi"
+msgstr "Asul"
+
+msgid "Turkuaz"
+msgstr "Turkesa"
+
+msgid "Yeşil"
+msgstr "Berde"
+
+msgid "Sarı"
+msgstr "Dilaw"
+
+msgid "Turuncu"
+msgstr "Kahel"
+
+msgid "Kırmızı"
+msgstr "Pula"
+
+msgid "Pembe"
+msgstr "Rosas"
+
+msgid "Mor"
+msgstr "Lila"
+
+msgid "Renksiz"
+msgstr "Walang kulay"
+
+msgid "Yumuşak"
+msgstr "Malambot"
+
+msgid "Yuvarlak"
+msgstr "Bilog"
+
+msgid "Köşeli"
+msgstr "Matalim"
+
+msgid "Adacıklar"
+msgstr "Mga isla"
+
+msgid "Tek şerit"
+msgstr "Isang strip"
+
+msgid "Zeminsiz"
+msgstr "Transparent"
+
+msgid "Klasik"
+msgstr "Klasiko"
+
+msgid "Zar at"
+msgstr "Maghagis ng dice"
+
+msgid "Yazı tura"
+msgstr "Toss coin"
+
+msgid "Karar ver"
+msgstr "Magpasya"
+
+msgid "gün"
+msgstr "araw"
+
+msgid "yılbaşına"
+msgstr "bago mag-Bagong Taon"
+
+msgid "{} gün"
+msgstr "{} araw"
+
+msgid "Mola zamanı"
+msgstr "Oras na ng pahinga"
+
+msgid "Pomodoro bitti"
+msgstr "Tapos na ang Pomodoro"
+
+msgid "Çalışma zamanı"
+msgstr "Oras na ng trabaho"
+
+msgid "Mola bitti"
+msgstr "Tapos na ang pahinga"
+
+msgid "çalış"
+msgstr "trabaho"
+
+msgid "mola"
+msgstr "pahinga"
+
+msgid "DİSK"
+msgstr "DISK"
+
+msgid "işlem"
+msgstr "proseso"
+
+msgid "boş"
+msgstr "libre"
+
+msgid "{} disk"
+msgstr "{} disk"
+
+msgid "Dosya yok"
+msgstr "Walang file"
+
+msgid "Habere ulaşılamadı"
+msgstr "Walang balita"
+
+msgid "Yazı yok"
+msgstr "Walang teksto"
+
+msgid "Gizli yazı"
+msgstr "Nakatagong teksto"
+
+msgid "Biraz ara ver"
+msgstr "Magpahinga sandali"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Tuloy-tuloy ka nang nagtatrabaho sa loob ng {} minuto"
+
+msgid "Kapat"
+msgstr "Isara"
+
+msgid "Yok"
+msgstr "Wala"
+
+msgid "Sessiz"
+msgstr "Naka-mute"
+
+msgid "İş yok"
+msgstr "Walang gawain"
+
+msgid "bugün"
+msgstr "ngayon"
+
+msgid "yarın"
+msgstr "bukas"
+
+msgid "gecikti"
+msgstr "huli na"
+
+msgid "Tarihli iş yok"
+msgstr "Walang gawaing may petsa"
+
+msgid "{}, {} sonra"
+msgstr "{}, sa {}"
+
+msgid "yağış"
+msgstr "ulan"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Walang sukat"
+
+msgid "doğuş"
+msgstr "pagsikat"
+
+msgid "batış"
+msgstr "paglubog"
+
+msgid "Süre doldu"
+msgstr "Tapos na ang oras"
+
+msgid "Not ekle"
+msgstr "Magdagdag ng tala"
+
+msgid "kapalı"
+msgstr "naka-off"
+
+msgid "{} çıkış"
+msgstr "{} tapos"
+
+msgid "Mesai bitti"
+msgstr "Tapos na ang trabaho"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Magdagdag ng ugali"
+
+msgid "Yazı"
+msgstr "Tao"
+
+msgid "Tura"
+msgstr "Agila"
+
+msgid "Evet"
+msgstr "Oo"
+
+msgid "Hayır"
+msgstr "Hindi"
+
+msgid "Bir bardak ekle"
+msgstr "Magdagdag ng baso"
+
+msgid "Bakılıyor…"
+msgstr "Sinusuri…"
+
+msgid "İndiriliyor…"
+msgstr "Dina-download…"
+
+msgid "{} hazır"
+msgstr "Handa na ang {}"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Ginagamit mo ang pinakabagong bersyon"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Hindi mabasa ang nailathalang bersyon"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Wala pang nailathalang bersyon"
+
+msgid "GitHub {} döndürdü"
+msgstr "Ibinalik ng GitHub ang {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Sira ang na-download na file, hindi na-install"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Hindi mailagay sa puwesto ang bagong bersyon"
+
+msgid "İyi"
+msgstr "Maganda"
+
+msgid "Makul"
+msgstr "Katamtaman"
+
+msgid "Kötü"
+msgstr "Mahina"
+
+msgid "Çok kötü"
+msgstr "Napakahina"
+
+msgid "Tehlikeli"
+msgstr "Mapanganib"
+
+msgid "Güneşli"
+msgstr "Maaraw"
+
+msgid "Parçalı bulutlu"
+msgstr "Bahagyang maulap"
+
+msgid "Az bulutlu"
+msgstr "Maaliwalas"
+
+msgid "Bulutlu"
+msgstr "Maulap"
+
+msgid "Sisli"
+msgstr "Mahamog"
+
+msgid "Çisenti"
+msgstr "Ambon"
+
+msgid "Yağmurlu"
+msgstr "Maulan"
+
+msgid "Karlı"
+msgstr "Maniyebe"
+
+msgid "Sağanak yağışlı"
+msgstr "Malakas na ulan"
+
+msgid "Fırtınalı"
+msgstr "Mabagyo"
+
+msgid "Temel"
+msgstr "Pangunahin"
+
+msgid "Saatler"
+msgstr "Mga Orasan"
+
+msgid "Hava durumu"
+msgstr "Lagay ng panahon"
+
+msgid "Üretkenlik"
+msgstr "Produktibidad"
+
+msgid "Sistem"
+msgstr "Sistema"
+
+msgid "Finans"
+msgstr "Pananalapi"
+
+msgid "Haber"
+msgstr "Balita"
+
+msgid "Uygulama ve dosya"
+msgstr "Mga app at file"
+
+msgid "Ses ve ekran"
+msgstr "Tunog at display"
+
+msgid "Araçlar"
+msgstr "Mga Tool"
+
+msgid "Açık pencereler"
+msgstr "Mga bukas na window"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Mga icon ng bukas mong window."
+
+msgid "Uygulamalar"
+msgstr "Mga App"
+
+msgid "Dinamik ada"
+msgstr "Dynamic island"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Orasan, musika at timer. I-click para buksan ang panel."
+
+msgid "Uygulama aramasını açar."
+msgstr "Binubuksan ang paghahanap ng app."
+
+msgid "Arama kutusu"
+msgstr "Kahon ng paghahanap"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Naghahanap ng app, file at setting."
+
+msgid "Hızlı panel"
+msgstr "Quick panel"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Network, Bluetooth, tunog at liwanag. Mag-scroll para baguhin ang volume."
+
+msgid "Tepsi"
+msgstr "Tray"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Mga app na tumatakbo sa background."
+
+msgid "Düzenle"
+msgstr "I-edit"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Binubuksan ang editor ng bar."
+
+msgid "Ayraç"
+msgstr "Panghati"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Manipis na linya sa pagitan ng dalawang widget."
+
+msgid "Ayraç 2"
+msgstr "Panghati 2"
+
+msgid "Ayraç 3"
+msgstr "Panghati 3"
+
+msgid "Boşluk"
+msgstr "Espasyo"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Bakanteng lugar sa pagitan ng dalawang widget."
+
+msgid "Boşluk 2"
+msgstr "Espasyo 2"
+
+msgid "Saat ve tarih"
+msgstr "Oras at petsa"
+
+msgid "Saat ve tarih."
+msgstr "Oras at petsa."
+
+msgid "Saniyeli saat"
+msgstr "Orasang may segundo"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Oras na may kasamang segundo."
+
+msgid "Akrepli saat"
+msgstr "Analog na orasan"
+
+msgid "Küçük akrepli saat."
+msgstr "Maliit na orasang may kamay."
+
+msgid "Yaprak saat"
+msgstr "Flip clock"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Ang umiikot na orasan sa lumang istasyon ng tren."
+
+msgid "Yazıyla saat"
+msgstr "Oras sa salita"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Isinusulat ang oras sa salita."
+
+msgid "İkili saat"
+msgstr "Binary na orasan"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Oras at minuto bilang ilaw imbes na numero."
+
+msgid "Dünya saati"
+msgstr "Oras ng mundo"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Oras sa ibang lungsod. Mag-scroll para palitan, i-click para makita lahat."
+
+msgid "Dünya ortak saati."
+msgstr "Coordinated universal time."
+
+msgid "Takvim yaprağı"
+msgstr "Pahina ng kalendaryo"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Araw at petsa ngayon."
+
+msgid "Hafta numarası"
+msgstr "Numero ng linggo"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Pang-ilang linggo ng taon."
+
+msgid "Günün ilerleyişi"
+msgstr "Progreso ng araw"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Ilang porsyento na ng araw ang lumipas."
+
+msgid "Yılın ilerleyişi"
+msgstr "Progreso ng taon"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Ilang porsyento na ng taon ang lumipas."
+
+msgid "Yılbaşına kalan"
+msgstr "Countdown sa Bagong Taon"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Ilang araw na lang bago mag-Bagong Taon."
+
+msgid "Ay evresi"
+msgstr "Yugto ng buwan"
+
+msgid "Ayın bu geceki hali."
+msgstr "Itsura ng buwan ngayong gabi."
+
+msgid "Kronometre"
+msgstr "Stopwatch"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "I-click para buksan, middle click para simulan o ihinto."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "I-click para piliin ang oras, middle click para i-on o i-off."
+
+msgid "Mesai bitimi"
+msgstr "Katapusan ng trabaho"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Natitirang oras bago matapos ang trabaho. I-click para itakda ang oras."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Kasalukuyang temperatura at oras-oras na taya ng panahon."
+
+msgid "Yarının havası"
+msgstr "Panahon bukas"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Pinakamataas at pinakamababang temperatura bukas."
+
+msgid "Saatlik hava"
+msgstr "Oras-oras na panahon"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Panahon sa susunod na apat na oras."
+
+msgid "Yağış ihtimali"
+msgstr "Tsansa ng ulan"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Pinakamataas na tsansa ng ulan sa mga susunod na oras."
+
+msgid "Rüzgar"
+msgstr "Hangin"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Bilis at direksyon ng hangin."
+
+msgid "Nem"
+msgstr "Halumigmig"
+
+msgid "Havadaki nem oranı."
+msgstr "Halumigmig ng hangin."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Pinakamataas na UV index ngayong araw."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Pagsikat at paglubog ng araw"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Susunod na pagsikat o paglubog ng araw."
+
+msgid "Hava kalitesi"
+msgstr "Kalidad ng hangin"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "European air quality index. Mas mababa, mas maganda."
+
+msgid "Ajanda"
+msgstr "Agenda"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Kalendaryo at mga gagawin sa iisang lugar: susunod na gawain at iskedyul ngayon."
+
+msgid "Sıradaki iş"
+msgstr "Susunod na gawain"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Unang item sa iyong listahan ng gagawin."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Progreso ng gawain"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Ilan na ang natapos sa mga gagawin."
+
+msgid "Bugünün işleri"
+msgstr "Mga gawain ngayon"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Bilang ng mga gawain para ngayon."
+
+msgid "Yaklaşan gün"
+msgstr "Papalapit na petsa"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Pinakamalapit na gawaing may petsa at natitirang araw."
+
+msgid "Zamanlayıcı"
+msgstr "Timer"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "I-click para itakda ang oras, middle click para simulan o i-pause."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Timer sa trabaho at pahinga. I-click para i-setup, middle click para simulan."
+
+msgid "Alışkanlıklar"
+msgstr "Mga nakagawian"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Mga nakagawiang natapos mo ngayon."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Tagal ng tuloy-tuloy mong trabaho. Mag-aabiso kapag tapos na ang oras. I-click para itakda."
+
+msgid "Ekran süresi"
+msgstr "Oras sa screen"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Oras na ginugol sa computer ngayon."
+
+msgid "Son kopyalanan"
+msgstr "Huling kinopya"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Text sa clipboard. Nasa memory lang nakalagay, i-click para sa history."
+
+msgid "Not"
+msgstr "Tala"
+
+msgid "Su"
+msgstr "Tubig"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Mga basong nainom mo. Middle click para magdagdag, i-click para itakda ang goal."
+
+msgid "Sayaç"
+msgstr "Counter"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Magbilang gamit ang wheel o middle click, i-click para i-setup."
+
+msgid "Selamlama"
+msgstr "Pagbati"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Maikling pagbati ayon sa oras ng araw."
+
+msgid "Bellek kullanımı."
+msgstr "Gamit sa memory."
+
+msgid "İşlemci kullanımı."
+msgstr "Gamit sa processor."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Gamit sa graphics card."
+
+msgid "İşlemci grafiği"
+msgstr "Graph ng processor"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Mga kamakailang gamit sa processor."
+
+msgid "Sistem çubukları"
+msgstr "Mga bar ng system"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Processor, memory, graphics card at disk na magkakasama."
+
+msgid "En çok bellek"
+msgstr "Pinakamalakas sa memory"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "App na pinakamalakas gumamit ng memory."
+
+msgid "İşlem sayısı"
+msgstr "Bilang ng proseso"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Bilang ng mga tumatakbong proseso."
+
+msgid "Windows diskinde boş yer."
+msgstr "Libreng espasyo sa Windows disk."
+
+msgid "Diskler"
+msgstr "Mga disk"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Kabuuang libreng espasyo sa lahat ng disk."
+
+msgid "Ağ hızı"
+msgstr "Bilis ng network"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Kasalukuyang bilis ng download at upload."
+
+msgid "Bağlantı"
+msgstr "Koneksyon"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Pangalan ng iyong network."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Oras ng pagpunta at balik ng koneksyon sa internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Network address ng computer na ito. I-click para sa mga detalye."
+
+msgid "Kulaklık şarjı"
+msgstr "Baterya ng headphone"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Baterya ng iyong wireless o Bluetooth headphones."
+
+msgid "Pil yüzdesi."
+msgstr "Porsyento ng baterya."
+
+msgid "Açık kalma süresi"
+msgstr "Oras na nakabukas"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Gaano katagal nang nakabukas ang computer."
+
+msgid "Piyasalar"
+msgstr "Mga merkado"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Palitan ng pera, ginto, crypto at stocks sa iisang lugar."
+
+msgid "Dolar kaç lira."
+msgstr "Halaga ng dolyar sa lira."
+
+msgid "Euro kaç lira."
+msgstr "Halaga ng euro sa lira."
+
+msgid "Sterlin kaç lira."
+msgstr "Halaga ng pound sa lira."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Isang gramo ng ginto, kinuwenta mula sa presyo bawat onsa."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Halaga ng Bitcoin sa dolyar."
+
+msgid "Ethereum kaç dolar."
+msgstr "Halaga ng Ethereum sa dolyar."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Index ng Borsa Istanbul."
+
+msgid "Hisse"
+msgstr "Stock"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Isang stock. Mag-scroll para palitan."
+
+msgid "Döviz çevirici"
+msgstr "Currency converter"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Ilagay ang halaga at tingnan ito sa ibang pera."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Pinakabagong balita. Mag-scroll para magbasa, i-click para sa listahan."
+
+msgid "Dünya haberleri"
+msgstr "Balitang pandaigdig"
+
+msgid "Dünyadan son haberler."
+msgstr "Pinakabagong balita mula sa buong mundo."
+
+msgid "Ekonomi haberleri"
+msgstr "Balita sa negosyo"
+
+msgid "Ekonomiden son haberler."
+msgstr "Pinakabagong balita sa negosyo at ekonomiya."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Pinakabagong balita sa agham at teknolohiya."
+
+msgid "Spor haberleri"
+msgstr "Balita sa palakasan"
+
+msgid "Spordan son haberler."
+msgstr "Pinakabagong balita sa palakasan."
+
+msgid "Sağlık haberleri"
+msgstr "Balita sa kalusugan"
+
+msgid "Sağlıktan son haberler."
+msgstr "Pinakabagong balita sa kalusugan."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Pinakabagong balita sa kultura at sining."
+
+msgid "Sık açtıkların"
+msgstr "Mga paborito mo"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Mga app na pinakamadalas mong buksan."
+
+msgid "Son dosya"
+msgstr "Huling file"
+
+msgid "En son açtığın dosya."
+msgstr "Huling file na binuksan mo."
+
+msgid "Son indirilen"
+msgstr "Huling na-download"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Huling na-download na file. I-click para sa listahan."
+
+msgid "Pencere sayısı"
+msgstr "Bilang ng window"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Bilang ng mga bukas na window. I-click para sa window switcher."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Binubuksan ang File Explorer."
+
+msgid "İndirilenler"
+msgstr "Mga Download"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Binubuksan ang folder na Downloads."
+
+msgid "Belgeler"
+msgstr "Mga Dokumento"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Binubuksan ang folder na Documents."
+
+msgid "Resimler"
+msgstr "Mga Larawan"
+
+msgid "Resimler klasörünü açar."
+msgstr "Binubuksan ang folder na Pictures."
+
+msgid "Ekran görüntüleri"
+msgstr "Mga Screenshot"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Binubuksan ang folder na Screenshots."
+
+msgid "Çöp kutusu"
+msgstr "Recycle Bin"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Bilang ng mga file sa loob. Binubuksan kapag na-click at hindi nililinis."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Mini-minimize ang lahat ng window, i-click ulit para ibalik."
+
+msgid "Görev görünümü"
+msgstr "Task view"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Binubuksan ang task view ng Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Binubuksan ang Task Manager."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Mag-scroll para sa volume, i-click para i-mute."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "I-click para i-mute o i-unmute ang mikropono."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Mag-scroll para sa liwanag ng screen."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Nagpapalit sa pagitan ng dark at light mode sa Windows."
+
+msgid "Çalan parça"
+msgstr "Nagpe-play ngayon"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Cover at pamagat ng kasalukuyang kanta. I-click para i-pause."
+
+msgid "Müzik düğmeleri"
+msgstr "Mga button ng musika"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Nakaraan, i-pause, susunod."
+
+msgid "Windows ayarlarını açar."
+msgstr "Binubuksan ang mga setting ng Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Nila-lock ang computer."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Kinukunan ng screenshot ang pipiliin mong bahagi."
+
+msgid "Hesap makinesi"
+msgstr "Calculator"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Mabilis na calculator na bumubukas sa bar."
+
+msgid "Pano geçmişi"
+msgstr "History ng clipboard"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Binubuksan ang listahan ng mga kinopya mo."
+
+msgid "Şifre üret"
+msgstr "Gumawa ng password"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Naglalagay ng random na 16-character na password sa clipboard."
+
+msgid "Zar"
+msgstr "Dice"
+
+msgid "Tıklayınca zar atar."
+msgstr "I-click para mag-roll ng dice."
+
+msgid "Tıklayınca para atar."
+msgstr "I-click para maghagis ng barya."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "I-click kapag hindi ka makapagdesisyon: oo o hindi?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Trabaho, laro, eskwela: tig-iisang bar bawat isa. Mag-scroll para lumipat, i-click para sa listahan."
+
+msgid "Dosya rafı"
+msgstr "Istante ng file"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Mag-drop ng mga file sa bar at dito sila maghihintay. Tapos i-drag kung saan mo gusto."
+
+msgid "Hazır metinler"
+msgstr "Mga handang text"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Text na madalas mong i-type. Isang click lang ay naididikit na sa tina-type mo."
+
+msgid "Renk seçici"
+msgstr "Tagapili ng kulay"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Kinokopya ang code ng anumang kulay sa screen."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Kopyahin ang text sa screen"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Binabasa ang text sa pipiliin mong bahagi at kinokopya ito. Hindi umaalis sa computer ang larawan."
+
+msgid "Dünya saatleri"
+msgstr "Mga orasan sa mundo"
+
+msgid "Takvim"
+msgstr "Kalendaryo"
+
+msgid "Güneş"
+msgstr "Araw"
+
+msgid "Beş günlük hava"
+msgstr "Limang araw na taya ng panahon"
+
+msgid "Yapılacaklar"
+msgstr "Mga gagawin"
+
+msgid "Bellek kullananlar"
+msgstr "Gumagamit ng memory"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Mga headphone at device"
+
+msgid "Grafik"
+msgstr "Tsart"
+
+msgid "Haberler"
+msgstr "Balita"
+
+msgid "Müzik"
+msgstr "Musika"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Hindi mabasa ang mga network. Baka kailangan mong payagan ang location access sa Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Hindi mahanap ang mga network."
+
+msgid "Parola yanlış."
+msgstr "Maling password."
+
+msgid "Bağlanılamadı."
+msgstr "Hindi makakonekta."
+
+msgid "Ağlar aranıyor…"
+msgstr "Naghahanap ng mga network…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Kumokonekta sa {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "I-drag ang mga widget dito."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Bakanteng board. Mag-right click para mag-edit."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Mag-type ng lungsod, pindutin ang Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Galing ang panahon sa open-meteo.com. Ang lungsod lang na tina-type mo ang ipinapadala."
+
+msgid "Yeniden dene"
+msgstr "Subukan ulit"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Bagong gawain, pindutin ang Enter"
+
+msgid "{} için görev"
+msgstr "Gawain para sa {}"
+
+msgid "Liste boş."
+msgstr "Walang laman ang listahan."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Isulat ang nasa isip mo, kusa itong mase-save."
+
+msgid "Bir bardak daha"
+msgstr "Isang baso pa"
+
+msgid "Tutar"
+msgstr "Halaga"
+
+msgid "Çalan bir şey yok"
+msgstr "Walang nagpe-play"
+
+msgid "Burası boş"
+msgstr "Walang laman dito"
+
+msgid "Sonuç yok"
+msgstr "Walang resulta"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Dito naghihintay ang mga kinopya mong text, larawan at file. Nasa memory lang sila; ang mga naka-pin ay nananatili kahit mag-restart."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Hanapin sa mga kinopya mo"
+
+msgid "Tut ve sürükle"
+msgstr "Hawakan at i-drag"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "I-click para kopyahin ang kulay. Esc para kanselahin."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "I-drag sa text para piliin ito. Esc para kanselahin."
+
+msgid "Klasör adı"
+msgstr "Pangalan ng folder"
+
+msgid "Paneli düzenle"
+msgstr "I-edit ang panel"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "I-drag ang mga card, pumili ng bago sa ibaba."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Walang laman ang panel. Gamitin ang lapis para magdagdag ng mga card."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Piliin ang ipapakita"
+
+msgid "Pil %{}"
+msgstr "Baterya {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Baterya {}%, nagcha-charge"
+
+msgid "Ağ parolası"
+msgstr "Password ng network"
+
+msgid "Bağlan"
+msgstr "Kumonekta"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Walang app na nagpapatugtog ngayon."
+
+msgid "Uygulama sesleri"
+msgstr "Volume ng mga app"
+
+msgid "En çok kullandıkların"
+msgstr "Pinakamadalas mong gamitin"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "I-click ang gusto mong ilagay sa “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Alisin sa folder"
+
+msgid "Klasöre ekle"
+msgstr "Idagdag sa folder"
+
+msgid "Uygula"
+msgstr "Ilapat"
+
+msgid "Klasörünü göster"
+msgstr "Ipakita sa folder"
+
+msgid "Uygulama ara"
+msgstr "Maghanap ng app"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Maghanap ng app, file, setting o mag-calculate"
+
+msgid "Widget'lar"
+msgstr "Mga Widget"
+
+msgid "Görünüm"
+msgstr "Hitsura"
+
+msgid "Widget ara"
+msgstr "Maghanap ng widget"
+
+msgid "Bu adda bir widget yok"
+msgstr "Walang widget na may ganyang pangalan"
+
+msgid "Vurgu rengi"
+msgstr "Kulay ng accent"
+
+msgid "Köşeler"
+msgstr "Mga sulok"
+
+msgid "Bar düzeni"
+msgstr "Estilo ng bar"
+
+msgid "Doluluk"
+msgstr "Opacity"
+
+msgid "Kalınlık"
+msgstr "Kapal"
+
+msgid "{} piksel"
+msgstr "{} pixels"
+
+msgid "Dil"
+msgstr "Wika"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Galing sa Microsoft Store ang mga update."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Tsine-check lang ang bagong bersyon kapag nag-click ka. Walang impormasyong ipinapadala."
+
+msgid "Güncelle"
+msgstr "I-update"
+
+msgid "Denetle"
+msgstr "Suriin"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "I-drag sa bar o i-click. Hilahin palabas ng bar para alisin."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Hiwalay na itinatabi ng klasikong estilo ang sarili nitong mga widget. Babalik ang dati kapag lumipat ka pabalik."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Agad na mailalapat ang napili mo."
+
+msgid "Ayar dosyasını aç"
+msgstr "Buksan ang settings file"
+
+msgid "Ara"
+msgstr "Maghanap"
+
+msgid "Pil yok"
+msgstr "Walang baterya"
+
+msgid "Müzik yok"
+msgstr "Walang musika"
+
+msgid "Açık pencere yok"
+msgstr "Walang bukas na window"
+
+msgid "Önceki"
+msgstr "Nakaraan"
+
+msgid "Sonraki"
+msgstr "Susunod"
+
+msgid "Oynat"
+msgstr "I-play"
+
+msgid "Sil"
+msgstr "Tanggalin"
+
+msgid "Hepsini sil"
+msgstr "Tanggalin lahat"
+
+msgid "Geri"
+msgstr "Bumalik"
+
+msgid "Geri al"
+msgstr "I-undo"
+
+msgid "İleri al"
+msgstr "I-redo"
+
+msgid "Uyut"
+msgstr "Sleep"
+
+msgid "Yeniden başlat"
+msgstr "I-restart"
+
+msgid "Bilgisayarı kapat"
+msgstr "I-shut down"
+
+msgid "Resim"
+msgstr "Larawan"
+
+msgid "UV endeksi"
+msgstr "UV index"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "linggo"
+
+msgid "nem"
+msgstr "halumigmig"
+
+msgid "bardak"
+msgstr "baso"
+
+msgid "kurulu"
+msgstr "nakatakda"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "timer"
+
+msgid "Alarm"
+msgstr "Alarm"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Na-install na, nagre-restart"
+
+msgid "Ekran görüntüsü"
+msgstr "Screenshot"
+
+msgid "Dikkat istiyor"
+msgstr "Kailangan ng pansin"
+
+msgid "Etkin"
+msgstr "Aktibo"
+
+msgid "Simge durumunda"
+msgstr "Naka-minimize"
+
+msgid "Açık değil"
+msgstr "Hindi nakabukas"
+
+msgid "{} ile aç"
+msgstr "Buksan gamit ang {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Hindi mabuksan ng app na ito ang file"
+
+msgid "Hizalama"
+msgstr "Pagkahanay"
+
+msgid "Solda"
+msgstr "Kaliwa"
+
+msgid "Ortada"
+msgstr "Gitna"
+
+msgid "Sağda"
+msgstr "Kanan"
+
+msgid "Üstte"
+msgstr "Itaas"
+
+msgid "Altta"
+msgstr "Ibaba"
+
+msgid "Sabitle"
+msgstr "I-pin"
+
+msgid "Sabitlenemedi"
+msgstr "Hindi ma-pin"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Puno na ang espasyo para sa mga naka-pin na kopya"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Linisin lahat maliban sa naka-pin"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Hindi sine-save sa disk ang text na mukhang password"
+
+msgid "Açılamadı"
+msgstr "Hindi mabuksan"
+
+msgid "Solis'e hoş geldin"
+msgstr "Maligayang pagdating sa Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Aling mga gawain ng Windows ang gusto mong kunin ng Solis?"
+
+msgid "Önce dene"
+msgstr "Subukan muna"
+
+msgid "Başla"
+msgstr "Simulan"
+
+msgid "Dosya Gezgini"
+msgstr "File Explorer"
+
+msgid "Renk"
+msgstr "Kulay"
+
+msgid "Kendi rengi"
+msgstr "Sariling kulay"
+
+msgid "Bedava oyun"
+msgstr "Libreng laro"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Ang larong libre ngayon sa Epic Games at ang natitirang oras."
+
+msgid "Steam indirimleri"
+msgstr "Mga diskwento sa Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Mga tampok na diskwento sa Steam. Mag-scroll para magtingin, i-click para sa listahan."
+
+msgid "Uygulama süreleri"
+msgstr "Oras sa app"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Gaano katagal ka sa bawat app. Hindi umaalis sa PC mo."
+
+msgid "Bedava oyunlar"
+msgstr "Mga libreng laro"
+
+msgid "Yılbaşı efekti"
+msgstr "Effect ng Bagong Taon"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Hindi maabot ang store"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Hindi maabot ang store, susubukan ulit maya-maya."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Walang libreng laro ngayon"
+
+msgid "Şu an indirim yok"
+msgstr "Walang diskwento ngayon"
+
+msgid "Saymaya başladı"
+msgstr "Nagsimula nang magbilang"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Nagsimula nang magbilang. Lilitaw ang isang app dito pagkatapos ng isang minutong paggamit."
+
+msgid "Bedava"
+msgstr "Libre"
+
+msgid "Sırada"
+msgstr "Susunod"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% diskwento, dati {}"
+
+msgid "Son 7 gün"
+msgstr "Huling 7 araw"
+
+msgid "{} kaldı"
+msgstr "{} ang natitira"
+
+msgid "{} sonra"
+msgstr "sa {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Iba pang app"
+
+msgid "Saniyeyi göster"
+msgstr "Ipakita ang segundo"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Hindi nagpapatugtog ang app na ito"
+
+msgid "Yeni not"
+msgstr "Bagong tala"
+
+msgid "{} harf"
+msgstr "{} character"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Walang laman ang araw na ito. Mag-type sa ibaba: bukas 15:00 dentista"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Bagong gawain: bukas 15:00 dentista"
+
+msgid "Henüz not yok"
+msgstr "Wala pang tala"
+
+msgid "Bulunamadı"
+msgstr "Hindi nahanap"
+
+msgid "Not rengi {}"
+msgstr "Kulay ng tala {}"
+
+msgid "Üstte tut"
+msgstr "Panatilihin sa itaas"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Ang notebook mo. I-click para buksan ang mga tala sa kani-kanilang kulay."
+
+msgid "Notlar"
+msgstr "Mga tala"
+
+msgid "Tuşlar"
+msgstr "Mga key"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Pindutin ang lapis at piliin ang mga key na gusto mo."
+
+msgid "Hızlı ayarlar"
+msgstr "Mabilis na setting"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Aral, laro, trabaho: ilagay ang mga app mo sa pwesto sa screen para sa bawat isa. Isang click lang at bubukas at maaayos sila."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Aral, laro, trabaho: isang click lang para mabuksan at maayos ang mga app mo."
+
+msgid "Yeni düzen"
+msgstr "Bagong layout"
+
+msgid "Diğerlerini küçült"
+msgstr "I-minimize ang iba"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "O i-save ang mga kasalukuyang window sa isang pangalan"
+
+msgid "Bölünüş {}"
+msgstr "Hati {}"
+
+msgid "Uygulama seç"
+msgstr "Pumili ng app"
+
+msgid "Düzenin adı"
+msgstr "Pangalan ng layout"
+
+msgid "Ders"
+msgstr "Aral"
+
+msgid "Oyun"
+msgstr "Laro"
+
+msgid "İş"
+msgstr "Trabaho"
+
+msgid "Kaydet"
+msgstr "I-save"
+
+msgid "Aranıyor"
+msgstr "Naghahanap"
+
+msgid "GIF indirilemedi"
+msgstr "Hindi ma-download ang GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Grupo ng emoji {}"
+
+msgid "Ten rengi"
+msgstr "Kulay ng balat"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Mga simbolo"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Maghanap ng emoji, mag-right click para kolektahin"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Naka-off ang pahintulot na basahin ang mga notification ng Windows"
+
+msgid "{} bildirim"
+msgstr "{} notification"
+
+msgid "Gönderildi"
+msgstr "Naipadala"
+
+msgid "Gönderiliyor"
+msgstr "Ipinapadala"
+
+msgid "Sunucu bulunamadı"
+msgstr "Hindi nahanap ang server"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Hindi tinanggap ang address o app password"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Pinutol ng server ang koneksyon"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Mukhang mali ang address ng tatanggap"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Ilagay ulit ang app password"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Ilagay ang iyong address at app password"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Pinatay ng Outlook at Hotmail ang mga app password, hindi makakonekta ang mga account na ito"
+
+msgid "Bağlanıyor"
+msgstr "Kumokonekta"
+
+msgid "Bu postada yazı yok"
+msgstr "Walang text ang mail na ito"
+
+msgid "Konu yok"
+msgstr "Walang paksa"
+
+msgid "{} yeni posta"
+msgstr "{} bagong mail"
+
+msgid "Ekler: {}"
+msgstr "Mga attachment: {}"
+
+msgid "Gönder"
+msgstr "Ipadala"
+
+msgid "Postanı bağla"
+msgstr "Ikonekta ang mail mo"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Direktang kumokonekta ang PC mo sa mail server. Nananatili ang password sa Windows vault, walang ibang nakakakita ng mail mo."
+
+msgid "Posta adresin"
+msgstr "Iyong mail address"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "App password (hindi ang karaniwan mong password)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Saan ko ito makukuha?"
+
+msgid "Sunucular"
+msgstr "Mga server"
+
+msgid "Yeni posta"
+msgstr "Bagong mail"
+
+msgid "Tarayıcıda aç"
+msgstr "Buksan sa browser"
+
+msgid "Hesaptan çık"
+msgstr "Mag-sign out"
+
+msgid "Gelen kutusu boş"
+msgstr "Walang laman ang inbox"
+
+msgid "Okumak için bir posta seç"
+msgstr "Pumili ng mail na babasahin"
+
+msgid "Kime: {}"
+msgstr "Para kay: {}"
+
+msgid "Kime"
+msgstr "Para kay"
+
+msgid "Konu"
+msgstr "Paksa"
+
+msgid "Cevapla"
+msgstr "Sumagot"
+
+msgid "Yazını buraya yaz"
+msgstr "Isulat dito ang mensahe mo"
+
+msgid "Her şeye baktın"
+msgstr "Nabasa mo na lahat"
+
+msgid "Bildirim ayarları"
+msgstr "Mga setting ng notification"
+
+msgid "Rahatsız etme"
+msgstr "Huwag istorbohin"
+
+msgid "Hepsini temizle"
+msgstr "Linisin lahat"
+
+msgid "Bildirim yok"
+msgstr "Walang notification"
+
+msgid "İzin sayfasını aç"
+msgstr "Buksan ang pahina ng pahintulot"
+
+msgid "Bildirimi kaldır"
+msgstr "I-dismiss ang notification"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Mga notification mula sa PC at mail mo sa iisang lugar."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Ang inbox mo: magbasa, sumagot, magsulat ng bagong mail."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Binubuksan ang window ng emoji, GIF at simbolo."
+
+msgid "Posta"
+msgstr "Mail"
+
+msgid "Bilgisayar"
+msgstr "PC"
+
+msgid "Bu deftere ad ver"
+msgstr "Pangalanan ang notebook na ito"
+
+msgid "Defter {}, {} not"
+msgstr "Notebook {}, {} tala"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Magdagdag ng item, pindutin ang Enter"
+
+msgid "Liste"
+msgstr "Checklist"
+
+msgid "Hatırlat"
+msgstr "Ipaalala"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Kailan? Halimbawa bukas 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "Hindi maabot ang mga GIF ngayon"
+
+msgid "Güneş arkadaş"
+msgstr "Masiglang kaibigan"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Nakatira ang araw ng Solis sa bar: tumatalon, kumikindat, sumasayaw sa musika, natutulog sa gabi. I-click para matuwa."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Display ng Solis para sa mga volume key"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Walang volume box ng Windows, lalabas ang level sa island"
+
+msgid "Sabitlenenler"
+msgstr "Naka-pin"
+
+msgid "Tümü"
+msgstr "Lahat"
+
+msgid "Başlat'a sabitle"
+msgstr "I-pin sa Start"
+
+msgid "Başlat'tan kaldır"
+msgstr "I-unpin sa Start"
+
+msgid "5 dk sonra"
+msgstr "Sa 5 min"
+
+msgid "Petrol"
+msgstr "Petrol"
+
+msgid "Zeytin"
+msgstr "Oliba"
+
+msgid "Kehribar"
+msgstr "Amber"
+
+msgid "Çelik"
+msgstr "Bakal"
+
+msgid "Kum"
+msgstr "Buhangin"
+
+msgid "Gökyüzü"
+msgstr "Langit"
+
+msgid "Limon"
+msgstr "Lemon"
+
+msgid "Kutup ışığı"
+msgstr "Aurora"
+
+msgid "Lagün"
+msgstr "Lagoon"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Berry"
+
+msgid "Pamuk şeker"
+msgstr "Cotton candy"
+
+msgid "Limonata"
+msgstr "Lemonade"
+
+msgid "Damla"
+msgstr "Patak"
+
+msgid "Buğu"
+msgstr "Ulap"
+
+msgid "Billur"
+msgstr "Quartz"
+
+msgid "Sis"
+msgstr "Hamog"
+
+msgid "Göl"
+msgstr "Lawa"
+
+msgid "Hava"
+msgstr "Hangin"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Nagsasabit ng makukulay na ilaw sa bar"
+
+msgid "Yan uygulamalar"
+msgstr "Mga app sa gilid"
+
+msgid "Yan uygulamalar 2"
+msgstr "Mga app sa gilid 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Mga app sa gilid 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Mga app na i-drinag mo dito."
+
+msgid "Kaldır"
+msgstr "I-uninstall"
+
+msgid "{} kaldırılsın mı?"
+msgstr "I-uninstall ang {}?"
+
+msgid "Evet, kaldır"
+msgstr "Oo, i-uninstall"
+
+msgid "Başa taşı"
+msgstr "Ilipat sa unahan"
+
+msgid "Uygulama ayarları"
+msgstr "Mga setting ng app"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Hindi na-uninstall ng Windows ang app na ito"
+
+msgid "Enerji tasarrufu"
+msgstr "Pagtitipid ng kuryente"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Mga limitasyon ng AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Gaano na karami ang nagamit sa mga limitasyon ng Claude Code, Codex at Antigravity. Mag-scroll para pumili, i-click para makita lahat."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Hindi nahanap sa PC na ito ang Claude Code, Codex o Antigravity (agy)."
+
+msgid "Soruluyor…"
+msgstr "Nagtatanong…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Nagre-reset sa {}"
+
+msgid "{} saatlik limit"
+msgstr "Limitasyon sa {} oras"
+
+msgid "{} günlük limit"
+msgstr "Limitasyon sa {} araw"
+
+msgid "Haftalık limit"
+msgstr "Lingguhang limitasyon"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Hindi naka-sign in, i-click para mag-sign in"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Hindi sumasagot ngayon"
+
+msgid "Hafif mod"
+msgstr "Tahimik na mode"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Hindi gumagalaw ang mga dekorasyon, pati na rin kapag naka-on ang energy saver"
+
+msgid "Uygulamayı kapat"
+msgstr "Isara ang app"
+
+msgid "Bar"
+msgstr "Bar"
+
+msgid "Kısayollar"
+msgstr "Mga shortcut"
+
+msgid "Genel"
+msgstr "Pangkalahatan"
+
+msgid "Tuş ata"
+msgstr "Itakda ang mga key"
+
+msgid "Tuşlara bas"
+msgstr "Pindutin ang mga key"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "I-click ang isang button sa kanan, pagkatapos ay sabay na pindutin ang mga key na gusto mo."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Tapusin ang pag-edit"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "I-mute o i-unmute ang mikropono"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "I-play o i-pause ang musika"
+
+msgid "Sonraki parça"
+msgstr "Susunod na track"
+
+msgid "Önceki parça"
+msgstr "Nakaraang track"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Pindutin din ang Ctrl, Alt o Win kasabay nito"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Kailangan ng bawat program ang mga key na ito"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Nagta-type ng {} ang mga key na ito, pumili ng ibang key"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Ginagamit ng Windows o ibang program ang mga key na ito"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Habang sinusubukan mo ito, mananatili ang taskbar at mga key ng Windows. Maaari mong baguhin ang lahat ng ito mamaya sa Settings."
+
+msgid "Oku"
+msgstr "Basahin"
+
+msgid "Barın yanında"
+msgstr "Sa tabi ng bar"
+
+msgid "Sol üst köşede"
+msgstr "Kaliwang itaas na sulok"
+
+msgid "Üst ortada"
+msgstr "Gitna sa itaas"
+
+msgid "Sağ üst köşede"
+msgstr "Kanang itaas na sulok"
+
+msgid "Sol alt köşede"
+msgstr "Kaliwang ibaba na sulok"
+
+msgid "Alt ortada"
+msgstr "Gitna sa ibaba"
+
+msgid "Sağ alt köşede"
+msgstr "Kanang ibaba na sulok"
+
+msgid "Bildirimlerin yeri"
+msgstr "Kung saan lalabas ang mga notification"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Dito rin lalabas ang mga screenshot. Ang Windows ang pipili kung saan ilalagay ang sarili nitong kahon."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Ipakita ang mga screenshot na kinukuha ko"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Ipakita ang mga paparating na notification"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Sa loob ng ilang segundo, sa lugar na pipiliin mo sa ibaba"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Bilang ng notification sa mga icon"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Mawawala kapag tiningnan mo ang app"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc para kanselahin, Backspace para burahin"
+
+msgid "Kendi kısayolların"
+msgstr "Sarili mong mga shortcut"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Mga unit ng panahon"
+
+msgid "Bu ekranda gizle"
+msgstr "Itago sa display na ito"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Nakatago sa display na ito"
+
+msgid "Klavye dili"
+msgstr "Wika ng keyboard"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Pumunta sa mga setting ng wika at keyboard"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Ang wikang ginagamit mo sa pag-type. I-click o i-scroll para lumipat sa kabilang keyboard."
+
+msgid "Windows'un rengi"
+msgstr "Kulay ng Windows"
+
+msgid "GIF ara"
+msgstr "Maghanap ng GIF"
+
+msgid "İfade ara"
+msgstr "Maghanap ng kaomoji"
+
+msgid "Sembol ara"
+msgstr "Maghanap ng simbolo"
+
+msgid "Kendi renk geçişin"
+msgstr "Sarili mong gradient"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "I-click ang bakante: bagong tuldok. Hilahin pababa: mabubura."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Ikaw ang magtimpla ng kulay ng bar gamit ang mga tuldok"
+
+msgid "Renk noktası {}"
+msgstr "Tuldok ng kulay {}"
+
+msgid "Renk tonu"
+msgstr "Hue"
+
+msgid "Noktayı sil"
+msgstr "Burahin ang tuldok"
+
+msgid "Ters çevir"
+msgstr "Baligtarin"
+
+msgid "Rastgele"
+msgstr "Random"
+
+msgid "Sadece logolar"
+msgstr "Mga icon lang"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Mga app lang ang makikita sa bar; nakatago ang mga widget mo at babalik sa ibang estilo."

@@ -2,11 +2,12 @@
 
 use std::cell::RefCell;
 use std::collections::HashMap;
+use std::sync::LazyLock;
 
 use slint::Image;
 
 /// Her satırda simge numarası ve 24'lük ızgarada beyaz çizimi.
-const DRAWN: &str = include_str!("logos.txt");
+static DRAWN: LazyLock<String> = LazyLock::new(|| crate::packed::text(packed!("logos")));
 
 /// `glyph` için çizilmiş logo; yoksa boş görüntü döner, yazı tipindeki simge kalır.
 pub fn of(glyph: &str) -> Image {

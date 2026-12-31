@@ -53,7 +53,7 @@ pub fn start(id: String, name: String) {
 }
 
 fn tell(app: &App, name: String) {
-    let action: crate::notice::Action = |_| crate::launch(INSTALLED_APPS);
+    let action: crate::notice::Action = Box::new(|_| crate::launch(INSTALLED_APPS));
     app.notice.show(app, crate::notice::News { glyph: "\u{E74D}", name, detail: tr("Windows bu uygulamayı kaldırmadı").into(), action: Some((tr("Ayarlar"), action)), ..Default::default() });
 }
 

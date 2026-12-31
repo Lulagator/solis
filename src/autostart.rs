@@ -107,8 +107,11 @@ pub fn put_in_place(from: &Path, to: &Path) -> io::Result<()> {
         !old.exists()
     });
     let old = old.ok_or_else(|| io::Error::other("eski sürümler hâlâ çalışıyor"))?;
-    if to.exists() {
-        fs::rename(to, &old)?;
+    if to.exists()
+        && let Err(e) = fs::rename(to, &old)
+    {
+        let _ = fs::remove_file(&fresh);
+        return Err(e);
     }
     if let Err(e) = fs::rename(&fresh, to) {
         let _ = fs::rename(&old, to);

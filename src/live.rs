@@ -6,6 +6,7 @@ use std::time::Duration;
 
 use slint::{Image, Timer, TimerMode};
 
+use crate::config::NewsPlace;
 use crate::widgets::Kind;
 use crate::{App, Flash, catalog, with_app};
 
@@ -51,7 +52,8 @@ impl Live {
 
     /// `program` verilirse simgesi işaretin yerine geçer.
     pub fn news(&self, app: &App, mut flash: Flash, program: Option<String>, action: Option<Action>) -> bool {
-        if !(app.bar.config().show_news && Self::has_room(app)) {
+        let config = app.bar.config();
+        if !(config.show_news && config.news_place == NewsPlace::Bar && Self::has_room(app)) {
             return false;
         }
         if flash.title.is_empty() {

@@ -16,7 +16,7 @@ use crate::geometry::Spot;
 use crate::jumps::{Jump, Jumps};
 use crate::themes::Accent;
 use crate::widgets::{Card, Kind};
-use crate::{App, Menu, MenuRow, apps, launch, popup, search, with_app};
+use crate::{App, Menu, MenuRow, apps, keyboard, launch, popup, search, with_app};
 
 const WIDTH: f32 = 268.0;
 const HEIGHT: f32 = 640.0;
@@ -55,6 +55,28 @@ pub fn header(icon: Image, glyph: &str, text: impl Into<slint::SharedString>) ->
     Item { row: MenuRow { icon, glyph: glyph.into(), text: text.into(), header: true, ..Default::default() }, action: None, other: None, keeps_open: false }
 }
 
+/// Üçü yan yana duran büyük düğme.
+fn tile((glyph, text): (&str, &str), action: impl Fn(&App) + 'static) -> Item {
+    let mut tile = item(glyph, text, action);
+    tile.row.tile = true;
+    tile
+}
+
+/// Satırların yerlerini alt alta dizer; toplam boyu döner.
+pub fn stack(rows: &mut [MenuRow]) -> f32 {
+    let (mut y, mut column) = (0.0, 0);
+    for at in 0..rows.len() {
+        let next = rows.get(at + 1).is_some_and(|row| row.tile);
+        let row = &mut rows[at];
+        (row.y, row.share) = (y, column as f32 / 3.0);
+        column = if row.tile && next && column < 2 { column + 1 } else { 0 };
+        if column == 0 {
+            y += if row.tile { 68.0 } else if row.separator { 9.0 } else if row.header { 38.0 } else { 34.0 };
+        }
+    }
+    y
+}
+
 pub fn separator() -> Item {
     Item { row: MenuRow { separator: true, ..Default::default() }, action: None, other: None, keeps_open: false }
 }
@@ -77,7 +99,7 @@ impl Item {
     }
 }
 
-type Page = fn(&App) -> Vec<Item>;
+type Sheet = fn(&App) -> Vec<Item>;
 
 pub struct MenuBox {
     pub ui: Menu,
@@ -87,7 +109,7 @@ pub struct MenuBox {
     /// Pencerenin ekrandaki sol üst köşesi.
     corner: Cell<(i32, i32)>,
     /// Alt sayfadan geri dönünce gösterilecek menü.
-    parent: Cell<Option<Page>>,
+    parent: Cell<Option<Sheet>>,
     /// Genişliği ya da rengi seçilen widget.
     page_of: Cell<Kind>,
     /// Açık olan uygulama klasörü.
@@ -257,7 +279,8 @@ impl MenuBox {
 
     fn fill(&self, items: Vec<Item>) {
         self.turn.set(self.turn.get().wrapping_add(1));
-        let rows: Vec<MenuRow> = items.iter().map(|item| item.row.clone()).collect();
+        let mut rows: Vec<MenuRow> = items.iter().map(|item| item.row.clone()).collect();
+        self.ui.set_tall(stack(&mut rows));
         self.items.replace(items);
         self.rows.set_vec(rows);
         self.ui.invoke_reset();
@@ -548,7 +571,7 @@ fn color_items(app: &App, kind: Kind) -> Vec<Item> {
     let (now, light) = (app.board.color(kind), crate::Theme::get(&app.menu.ui).get_light());
     let mut items = vec![header(Image::default(), info.glyph, info.title)];
     items.push(item("\u{E790}", tr("Kendi rengi"), move |app| app.board.set_color(kind, Accent::Auto)).check(now == Accent::Auto));
-    for &color in &Accent::ALL[1..] {
+    for &color in Accent::ALL.iter().filter(|color| color.hue().is_some()) {
         let mut choice = item("", color.title(), move |app| app.board.set_color(kind, color)).check(now == color);
         choice.row.icon = dot(color, light);
         items.push(choice);
@@ -571,6 +594,10 @@ fn widget_items(app: &App, kind: Kind) -> Vec<Item> {
         Kind::Clock if !app.bar.config().edge.is_upright() => {
             let on = app.bar.config().clock_seconds;
             items.push(item("\u{E916}", tr("Saniyeyi göster"), move |app| crate::change_config(app, |c| c.clock_seconds = !on)).check(on));
+        }
+        Kind::Keyboard => {
+            let now = keyboard::current();
+            items.extend(keyboard::all().into_iter().map(|k| item("\u{E765}", format!("{}  {}", k.short, k.name), move |app| app.tiles.choose_keyboard(k.id)).check(now == Some(k.id))));
         }
         Kind::Pomodoro => items.push(item("\u{E72C}", tr("Baştan başlat"), |app| app.tiles.reset_pomodoro(app))),
         Kind::Stopwatch => items.push(item("\u{E72C}", tr("Sıfırla"), |app| app.tiles.reset_stopwatch(app))),
@@ -603,7 +630,20 @@ fn widget_items(app: &App, kind: Kind) -> Vec<Item> {
             app.menu.show_page(Some(|app| pointer_items(app, Some(app.menu.page_of.get()))), color_items(app, kind));
         }).page());
     }
-    items.push(item("\u{E711}", tr("Bardan kaldır"), move |app| app.board.remove(kind)));
+    if app.board.has_others() {
+        items.push(item("\u{ED1A}", tr("Bu ekranda gizle"), move |app| app.board.hide_here(kind, true)));
+    }
+    // Yalnızca logoların göründüğü barda uygulamalar zaten hep durur.
+    if !app.here().config().style.is_logos() {
+        items.push(item("\u{E711}", tr("Bardan kaldır"), move |app| app.board.remove(kind)));
+    }
+    items
+}
+
+/// Yalnızca bu ekranda gizlenmiş widget'lar; seçilen geri gelir.
+fn hidden_items(app: &App) -> Vec<Item> {
+    let mut items = vec![header(Image::default(), "\u{ED1A}", tr("Bu ekranda gizlenenler"))];
+    items.extend(app.board.hidden_here().into_iter().map(|kind| item(kind.info().glyph, kind.info().title, move |app| app.board.hide_here(kind, false))));
     items
 }
 
@@ -612,6 +652,7 @@ fn settings_of(kind: Kind) -> Option<(&'static str, &'static str)> {
     Some(match kind {
         Clock | Seconds | Analog | Flip | Words | Binary | World | Utc | Date | Week => (tr("Tarih ve saat ayarlarına git"), "ms-settings:dateandtime"),
         Volume | Mic => (tr("Ses ayarlarına git"), "ms-settings:sound"),
+        Keyboard => (tr("Dil ve klavye ayarlarına git"), "ms-settings:regionlanguage"),
         Brightness => (tr("Ekran ayarlarına git"), "ms-settings:display"),
         DarkMode => (tr("Renk ayarlarına git"), "ms-settings:colors"),
         Connection | Net | LocalIp | Ping => (tr("Ağ ayarlarına git"), "ms-settings:network"),
@@ -652,15 +693,15 @@ fn scene_items(app: &App) -> Vec<Item> {
 
 /// Barın kendi menüsü.
 fn general_items(app: &App) -> Vec<Item> {
-    vec![
-        item("\u{E70F}", tr("Barı düzenle"), |app| {
-            app.studio.ui.set_page(0);
-            app.set_editing(!app.bar.editing.get());
-        }).check(app.bar.editing.get()),
-        item("\u{E713}", tr("Görünüm ve davranış"), |app| {
-            app.studio.ui.set_page(1);
-            app.set_editing(true);
-        }),
+    let mut items: Vec<Item> = crate::studio::Page::ALL.iter().map(|page| tile(page.face(), |app| app.studio.open(app, *page))).collect();
+    items.push(separator());
+    if app.bar.editing.get() {
+        items.push(item("\u{E73E}", tr("Düzenlemeyi bitir"), |app| app.set_editing(false)));
+    }
+    if !app.board.hidden_here().is_empty() {
+        items.push(item("\u{ED1A}", tr("Bu ekranda gizlenenler"), |app| app.menu.show_page(Some(general_items), hidden_items(app))).page());
+    }
+    items.extend([
         item("\u{E8B7}", tr("Yeni klasör"), crate::folders::create),
         item("\u{E748}", tr("Profiller"), |app| app.menu.show_page(Some(general_items), profile_items(app))).page(),
         item("\u{E90D}", tr("Pencere düzenleri"), |app| app.menu.show_page(Some(general_items), scene_items(app))).page(),
@@ -669,7 +710,8 @@ fn general_items(app: &App) -> Vec<Item> {
         item("\u{E7E8}", tr("Solis'i kapat"), |_| {
             let _ = slint::quit_event_loop();
         }),
-    ]
+    ]);
+    items
 }
 
 fn app_items(app: &App, row: usize, program: &str) -> Vec<Item> {
@@ -808,10 +850,14 @@ pub fn empty_tray() -> Vec<Item> {
 pub fn tray_items(app: &App, name: &str, icon: Image, path: String) -> Vec<Item> {
     let mut items = vec![header(icon, "\u{E70E}", name)];
     let window = apps::window_of(&path);
-    items.extend(program_items(app, &path, window));
-    items.push(separator());
+    // Windows'un parçası olan yeniden açılamaz, kapatılması da istenmez.
+    let own = window.is_none() && crate::tray::is_part_of_windows(&path);
+    if !own {
+        items.extend(program_items(app, &path, window));
+        items.push(separator());
+    }
     // Penceresi olanda "Kapanmaya zorla" zaten var.
-    if window.is_none() && !crate::tray::is_host(&path) {
+    if !own && window.is_none() && !crate::tray::is_host(&path) {
         items.push(
             item("\u{E8BB}", tr("Uygulamayı kapat"), move |app| {
                 let path = path.clone();

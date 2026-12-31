@@ -18,11 +18,13 @@ const SHOWN: Duration = Duration::from_secs(5);
 const STAY: Duration = Duration::from_secs(60);
 const FADE: Duration = Duration::from_millis(250);
 
-pub type Action = fn(&App);
+pub type Action = Box<dyn FnOnce(&App)>;
 
 #[derive(Default)]
 pub struct News {
     pub glyph: &'static str,
+    /// Simgesi işaretin yerine geçecek program.
+    pub program: Option<String>,
     pub name: String,
     pub detail: String,
     pub hue: f32,
@@ -39,6 +41,8 @@ pub struct NoticeBox {
     timer: Timer,
     /// Kullanıcının kapatmasını bekleyen haber ekranda.
     staying: Cell<bool>,
+    /// Kaçıncı haber; geç gelen simge başkasının üstüne konmasın.
+    turn: Cell<u32>,
     /// Beklerken gelen haber, o kapanınca gösterilir.
     next: RefCell<Option<News>>,
 }
@@ -58,7 +62,7 @@ impl NoticeBox {
                 app.notice.close();
             });
         });
-        Ok(Self { ui, hwnd, action: Cell::default(), timer: Timer::default(), staying: Cell::default(), next: RefCell::default() })
+        Ok(Self { ui, hwnd, action: Cell::default(), timer: Timer::default(), staying: Cell::default(), turn: Cell::default(), next: RefCell::default() })
     }
 
     pub fn show(&self, app: &App, news: News) {
@@ -81,15 +85,28 @@ impl NoticeBox {
         }
         self.staying.set(news.stay);
         self.ui.set_glyph(news.glyph.into());
+        self.ui.set_face(slint::Image::default());
+        let turn = self.turn.get().wrapping_add(1);
+        self.turn.set(turn);
+        if let Some(program) = news.program {
+            crate::catalog::icons(vec![program], move |_, pixels| {
+                let Some(pixels) = pixels else { return };
+                crate::on_app(move |app| {
+                    if app.notice.turn.get() == turn {
+                        app.notice.ui.set_face(slint::Image::from_rgba8_premultiplied(pixels));
+                    }
+                });
+            });
+        }
         self.ui.set_name(news.name.into());
         self.ui.set_detail(news.detail.into());
         self.ui.set_hue(news.hue);
         self.ui.set_share(news.share.unwrap_or(-1.0));
-        self.ui.set_action(news.action.map_or("", |(name, _)| name).into());
+        self.ui.set_action(news.action.as_ref().map_or("", |(name, _)| *name).into());
         self.action.set(news.action.map(|(_, action)| action));
 
         let center = app.board.center_of(Kind::Island).unwrap_or(app.bar_length() / 2.0);
-        let spot = app.beside_middle(center, (WIDTH, HEIGHT), GAP);
+        let spot = app.news_corner((WIDTH, HEIGHT)).unwrap_or_else(|| app.beside_middle(center, (WIDTH, HEIGHT), GAP));
         self.ui.set_at_top(spot.from_top);
         popup::place(self.hwnd, spot.x, spot.y);
         popup::show_quietly(self.hwnd);

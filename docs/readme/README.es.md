@@ -53,8 +53,8 @@ La ventana que eliges se desliza al centro y crece, y sus vecinas se apartan. So
 
 No tienes que visitar ninguna web para tener la última versión. Solis la busca, la descarga y la instala allí donde estás:
 
-1. Haz clic derecho en la barra y elige **Aspecto y comportamiento**.
-2. Abre **Comportamiento** y pulsa **Comprobar** abajo del todo.
+1. Haz clic derecho en la barra y elige **General**.
+2. Pulsa **Comprobar** abajo del todo.
 3. Si hay una versión nueva, pulsa **Actualizar**. Solis la descarga, la instala y se reinicia solo.
 
 <img src="../../docs/img/guncelle-en.webp" alt="Actualizaciones desde la barra" width="100%">
@@ -73,7 +73,7 @@ Tu música suena en un pequeño disco que gira y la isla toma un tono oscuro del
 
 ### 🌞 El amigo sol
 
-Un pequeño sol puede vivir en tu barra. Está desactivado hasta que lo añadas desde **Editar la barra**.
+Un pequeño sol puede vivir en tu barra. Está desactivado hasta que lo añadas desde **Widgets**.
 
 <img src="../../docs/img/gunes-en.webp" alt="El amigo sol" width="100%">
 
@@ -88,6 +88,8 @@ Las aplicaciones ancladas, las que más usas y la lista completa, como ya las co
 
 Se abre con la tecla Win. Si prefieres el de Windows, un solo interruptor le devuelve la tecla.
 
+La isla dinámica está arriba en Inicio, con tu música y la fecha, y allí puedes reunir aplicaciones en carpetas.
+
 <img src="../../docs/img/baslat-en.webp" alt="Inicio y búsqueda" width="100%">
 
 ### 📋 Historial del portapapeles
@@ -95,6 +97,8 @@ Se abre con la tecla Win. Si prefieres el de Windows, un solo interruptor le dev
 Texto, imágenes y archivos con Win+V, junto a emojis y símbolos. Solo en memoria; lo anclado se guarda cifrado.
 
 También hay búsqueda de emojis y GIF, una página de kaomojis y símbolos, y tus favoritos siempre a mano. El texto que parece una contraseña nunca se guarda en el disco.
+
+Los GIF no piden clave ni registro: las palabras que buscas se comparan en tu PC. Hay 1923 emojis, 5194 símbolos y 539 kaomojis. Al pegar se conserva el formato; **Mayús+Intro** pega solo el texto.
 
 <img src="../../docs/img/pano-en.webp" alt="Historial del portapapeles" width="100%">
 
@@ -136,7 +140,9 @@ Los números vienen de los programas que ya tienes en tu PC. Solis no pide ningu
 
 32 temas, siete de ellos en dos colores, y estilos de barra ya preparados: Gota, Vaho, Cuarzo, Niebla, Lago, Aire y Clásico. Cada widget puede tener su propio color. Abajo, arriba, a la izquierda o a la derecha, en cada pantalla.
 
-Con el aspecto propio de Solis suman ocho, y cambias de uno a otro con un clic.
+Con el aspecto propio de Solis suman nueve, y cambias de uno a otro con un clic.
+
+**Solo iconos** oculta todo salvo los iconos de tus aplicaciones: sin widgets, sin islas, sin franja oscura. O mezcla tu propio degradado: haz clic para añadir un color, arrastra para moverlo, tira hacia abajo para quitarlo.
 
 <img src="../../docs/img/stiller-en.webp" alt="Tu estilo" width="100%">
 
@@ -148,9 +154,19 @@ Guarda las aplicaciones que usas para estudiar, jugar o trabajar junto con su lu
 
 <img src="../../docs/img/duzen-en.webp" alt="Diseños de ventanas y perfiles" width="100%">
 
+### ⌨️ Se adapta a tus costumbres
+
+- Los distintivos muestran lo que tienes sin leer en tus aplicaciones.
+- Elige la esquina donde aparecen las notificaciones.
+- Pon tus propias teclas para Inicio, búsqueda, portapapeles, Alt+Tab y más en **Atajos**.
+- Solis puede seguir el color de énfasis de Windows.
+- Un widget muestra la distribución del teclado; haz clic para cambiarla.
+- °C o °F, km/h o mph.
+- Oculta un widget solo en una pantalla y activa la luz nocturna en cada pantalla por separado.
+
 ### 🎄 Luces de Año Nuevo
 
-Una tira de lucecitas brilla a lo largo de la barra, una tras otra. Viene desactivada; el interruptor es **Efecto de Año Nuevo**, en **Comportamiento**.
+Una tira de lucecitas brilla a lo largo de la barra, una tras otra. Viene desactivada; el interruptor es **Efecto de Año Nuevo**, en **Aspecto**.
 
 <img src="../../docs/img/isik-en.webp" alt="Luces de Año Nuevo" width="100%">
 
@@ -163,16 +179,16 @@ Una tira de lucecitas brilla a lo largo de la barra, una tras otra. Viene desact
 </tr>
 <tr>
 <td width="50%" valign="top"><b>🧰 Herramientas útiles</b><br>Copia texto de cualquier punto de la pantalla, toma un color, deja archivos en un estante y mira la batería de tus auriculares y cuánto usaste cada aplicación. Todo se queda en tu PC.</td>
-<td width="50%" valign="top"><b>🌍 11 idiomas</b><br>La aplicación sigue el idioma de Windows, o eliges tú.</td>
+<td width="50%" valign="top"><b>🌍 54 idiomas</b><br>La aplicación sigue el idioma de Windows, o eliges tú.</td>
 </tr>
 </table>
 
 ## Instalación
 
-1. Descarga **solis.exe** de la [última versión](https://github.com/canraenn9/solis/releases/latest). No hay instalador ni cuenta.
+1. Descarga **solis.exe** de la [última versión](https://github.com/canraenn9/solis/releases/latest). No hay instalador ni cuenta. En un PC con procesador ARM, descarga **solis-arm64.exe**.
 2. Abre el archivo. Aún no está firmado, así que Windows puede mostrar un aviso azul de SmartScreen: elige **Más información > Ejecutar de todas formas**. Si prefieres no fiarte de una descarga, compílalo tú (más abajo).
 3. En la pantalla de bienvenida elige de qué debe encargarse Solis y pulsa **Empezar**. ¿No lo tienes claro? **Probar primero** abre Solis junto a la barra de Windows sin quedarse con ninguna tecla.
-4. Haz clic derecho en la barra y elige **Editar la barra**.
+4. Haz clic derecho en la barra y elige **Widgets**.
 
 Hecho para Windows 11 (64 bits).
 
@@ -188,7 +204,7 @@ No necesita permisos de administrador ni instala controladores o servicios. Los 
 
 ## Desinstalación
 
-1. Haz clic derecho en la barra, elige **Editar la barra**, abre **Comportamiento** y desactiva **Iniciar con el equipo**. Esto elimina la tarea y la entrada de inicio.
+1. Haz clic derecho en la barra, elige **General** y desactiva **Iniciar con el equipo**. Esto elimina la tarea y la entrada de inicio.
 2. Haz clic derecho en la barra y elige **Cerrar Solis**. La barra de tareas de Windows vuelve.
 3. Borra la carpeta `%USERPROFILE%\.solis` (pega la ruta en el Explorador de archivos). Tus ajustes de Solis se borran con ella.
 4. Borra el **solis.exe** descargado y, si existe, la carpeta `%TEMP%\Solis`.
@@ -207,7 +223,7 @@ Solis no tiene servidor, cuenta ni telemetría, y no recopila nada. Los widgets 
 | Ofertas de juegos | epicgames.com, steampowered.com | tu país e idioma |
 | Latencia | 1.1.1.1 | un ping |
 | Correo | tu propio proveedor de correo | tu dirección y tu contraseña de aplicación, por conexión cifrada |
-| GIF en Win+V | api.klipy.com, solo al abrir la pestaña GIF | las palabras que buscas y tu idioma |
+| GIF en Win+V | Google, Imgflip, OtakuGIFs, TheCatAPI y TheDogAPI, solo al abrir la pestaña GIF | nada sobre ti; tus palabras se quedan en tu PC y solo se piden las imágenes que coinciden. En las versiones con clave de KLIPY, KLIPY también recibe las palabras que buscas y tu idioma |
 | Límites de IA | el programa Claude Code, Codex o Antigravity de tu PC, que consulta su propio servicio | nada por parte de Solis; nunca lee tu inicio de sesión |
 | Actualizaciones | github.com | solo al pulsar Comprobar |
 

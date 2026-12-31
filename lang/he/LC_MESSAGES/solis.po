@@ -1,0 +1,3372 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: he\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "‏{} החזיר {}"
+
+msgid "Yeni ay"
+msgstr "מולד הירח"
+
+msgid "Hilal"
+msgstr "סהר"
+
+msgid "İlk dördün"
+msgstr "רבע ראשון"
+
+msgid "Şişkin ay"
+msgstr "גיבנוני"
+
+msgid "Dolunay"
+msgstr "ירח מלא"
+
+msgid "Son dördün"
+msgstr "רבע אחרון"
+
+msgid "Günaydın"
+msgstr "בוקר טוב"
+
+msgid "İyi günler"
+msgstr "יום טוב"
+
+msgid "İyi akşamlar"
+msgstr "ערב טוב"
+
+msgid "İyi geceler"
+msgstr "לילה טוב"
+
+msgid "Londra"
+msgstr "לונדון"
+
+msgid "Seul"
+msgstr "סיאול"
+
+msgid "Sidney"
+msgstr "סידני"
+
+msgid "Bakü"
+msgstr "באקו"
+
+msgid "{} dk"
+msgstr "‏{} דק׳"
+
+msgid "{} sa {} dk"
+msgstr "‏{} שע׳ {} דק׳"
+
+msgid "{} g {} sa"
+msgstr "‏{} ימים {} שע׳"
+
+msgid "Klasör"
+msgstr "תיקייה"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "אוזניות אלה פועלות עם מקלט USB. יש להדליק אותן באמצעות הכפתור שלהן."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "מספיק להדליק את המכשיר, הוא מתחבר בעצמו."
+
+msgid "ayrılıyor…"
+msgstr "מתנתק…"
+
+msgid "bağlanıyor…"
+msgstr "מתחבר…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "יש להעביר את המכשיר למצב התאמה. מחפש…"
+
+msgid "Eşleştiriliyor…"
+msgstr "מתאם…"
+
+msgid "Bağlandı"
+msgstr "מחובר"
+
+msgid "Bağlantı kesildi"
+msgstr "מנותק"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "לא ניתן להתחבר. יש לוודא שהמכשיר דולק וקרוב."
+
+msgid "Eşleştirildi."
+msgstr "הותאם."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "ההתאמה נכשלה. אם המכשיר מבקש קוד, יש להשתמש בהגדרות Windows מגלגל השיניים בפינה הימנית העליונה."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "צילום מסך {}.png"
+
+msgid "Gün doğumu"
+msgstr "זריחה"
+
+msgid "Gün batımı"
+msgstr "שקיעה"
+
+msgid "Gün uzunluğu"
+msgstr "אורך היום"
+
+msgid "En yüksek UV"
+msgstr "קרינת UV מרבית"
+
+msgid "Bugün"
+msgstr "היום"
+
+msgid "{}, {} gün"
+msgstr "‏{}, {} ימים"
+
+msgid "Aydınlık"
+msgstr "מואר"
+
+msgid "{} gün kaldı"
+msgstr "‏נותרו {} ימים"
+
+msgid "Hissedilen {}"
+msgstr "מרגיש כמו {}"
+
+msgid "Nem %{}"
+msgstr "לחות {}%"
+
+msgid "{} km/sa {}"
+msgstr "‏{} קמ״ש {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "אבק דק (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "אבק (PM10)"
+
+msgid "Ozon"
+msgstr "אוזון"
+
+msgid "Süre"
+msgstr "משך"
+
+msgid "Bitti"
+msgstr "הושלם"
+
+msgid "Tamam"
+msgstr "אישור"
+
+msgid "Duraklat"
+msgstr "השהה"
+
+msgid "Sürdür"
+msgstr "המשך"
+
+msgid "Bitir"
+msgstr "סיים"
+
+msgid "Başlat"
+msgstr "התחל"
+
+msgid "Mola"
+msgstr "הפסקה"
+
+msgid "Çalışma"
+msgstr "עבודה"
+
+msgid "Kendiliğinden sürsün"
+msgstr "המשך אוטומטי"
+
+msgid "Sıfırla"
+msgstr "איפוס"
+
+msgid "Durdur"
+msgstr "עצור"
+
+msgid "Kurulu"
+msgstr "מוגדר"
+
+msgid "Kapalı"
+msgstr "כבוי"
+
+msgid "{} sonra çalacak"
+msgstr "‏יצלצל בעוד {}"
+
+msgid "Saat"
+msgstr "שעה"
+
+msgid "Dakika"
+msgstr "דקה"
+
+msgid "Her gün çalsın"
+msgstr "צלצול כל יום"
+
+msgid "Alarmı kapat"
+msgstr "כיבוי שעון מעורר"
+
+msgid "Alarmı kur"
+msgstr "הגדרת שעון מעורר"
+
+msgid "sonra mesai bitiyor"
+msgstr "עד סיום העבודה"
+
+msgid "Bugünkü mesai"
+msgstr "העבודה היום"
+
+msgid "Çıkış saati"
+msgstr "שעת סיום"
+
+msgid "Bugün {}"
+msgstr "היום {}"
+
+msgid "Haber ver"
+msgstr "עדכן אותי"
+
+msgid "Ara verdim"
+msgstr "לקחתי הפסקה"
+
+msgid "Adım"
+msgstr "שלב"
+
+msgid "Artır"
+msgstr "הגדל"
+
+msgid "Azalt"
+msgstr "הקטן"
+
+msgid "Bugün başla"
+msgstr "התחלה היום"
+
+msgid "{} günlük seri"
+msgstr "‏רצף של {} ימים"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "הרגל חדש, יש ללחוץ Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "לקרוא ספר, להתאמן… מסמנים כל יום והרצף מתארך."
+
+msgid "/ {} bardak"
+msgstr "/ {} כוסות"
+
+msgid "Günlük hedef"
+msgstr "יעד יומי"
+
+msgid "{} açık"
+msgstr "‏פעיל {}"
+
+msgid "İşlemci"
+msgstr "מעבד"
+
+msgid "Bellek"
+msgstr "זיכרון"
+
+msgid "Ekran kartı"
+msgstr "כרטיס מסך"
+
+msgid "Disk"
+msgstr "דיסק"
+
+msgid "{} işlem"
+msgstr "‏{} תהליכים"
+
+msgid "Yerel disk"
+msgstr "דיסק מקומי"
+
+msgid "{} toplam"
+msgstr "‏{} סה״כ"
+
+msgid "{} boş"
+msgstr "‏{} פנוי"
+
+msgid "Bağlantı yok"
+msgstr "אין חיבור"
+
+msgid "Bağlı"
+msgstr "מחובר"
+
+msgid "Bağlı değil"
+msgstr "לא מחובר"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "מחובר, לא מדווח על סוללה"
+
+msgid "%{} şarj"
+msgstr "{}% סוללה"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "אין Bluetooth במחשב זה."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "אין מכשירים מותאמים. ניתן להוסיף מכשיר מהחץ באריח ה-Bluetooth בלוח המהיר."
+
+msgid "Gecikmeli"
+msgstr "מושהה"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "המחיר עשוי להיות מושהה"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "לא ניתן לקבל את המחיר, יתבצע ניסיון חוזר בקרוב."
+
+msgid "Yükleniyor…"
+msgstr "טוען…"
+
+msgid "Okunuyor…"
+msgstr "קורא…"
+
+msgid "{} gr"
+msgstr "‏{} גר׳"
+
+msgid "Altın"
+msgstr "זהב"
+
+msgid "ALTIN"
+msgstr "זהב"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "לחיצה על שורה מעתיקה את התוצאה."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "לא ניתן לקבל את החדשות, יתבצע ניסיון חוזר בקרוב."
+
+msgid "Son indirilenler"
+msgstr "הורדות אחרונות"
+
+msgid "Son dosyalar"
+msgstr "קבצים אחרונים"
+
+msgid "Henüz dosya yok"
+msgstr "אין קבצים עדיין"
+
+msgid "Aç"
+msgstr "פתח"
+
+msgid "Hepsi bitti"
+msgstr "הכל הושלם"
+
+msgid "{} iş kaldı"
+msgstr "‏נותרו {} משימות"
+
+msgid "Yerel IP"
+msgstr "‏IP מקומי"
+
+msgid "Ağ geçidi"
+msgstr "שער ברירת מחדל"
+
+msgid "Bağlantı hızı"
+msgstr "מהירות חיבור"
+
+msgid "Gecikme"
+msgstr "השהיה"
+
+msgid "Cevap yok"
+msgstr "אין תגובה"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "ממתין לנתוני מזג אוויר…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "יש להזין קודם את העיר בכרטיס \"תחזית לחמישה ימים\"."
+
+msgid "düşük"
+msgstr "נמוך"
+
+msgid "orta"
+msgstr "בינוני"
+
+msgid "yüksek"
+msgstr "גבוה"
+
+msgid "çok yüksek"
+msgstr "גבוה מאוד"
+
+msgid "aşırı"
+msgstr "קיצוני"
+
+msgid "Aynı saat"
+msgstr "אותה שעה"
+
+msgid " {} dk"
+msgstr " {} דק׳"
+
+msgid "{} sa{} {}"
+msgstr "‏{} שע׳{} {}"
+
+msgid "ileri"
+msgstr "קדימה"
+
+msgid "geri"
+msgstr "אחורה"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 דק׳"
+
+msgid "Ayarlar"
+msgstr "הגדרות"
+
+msgid "settings windows"
+msgstr "הגדרות settings windows"
+
+msgid "Ekran"
+msgstr "תצוגה"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "רזולוציה קנה מידה מסך קצב רענון display screen"
+
+msgid "Gece ışığı"
+msgstr "תאורת לילה"
+
+msgid "mavi ışık night light"
+msgstr "אור כחול night light"
+
+msgid "Ses"
+msgstr "צליל"
+
+msgid "hoparlör mikrofon sound"
+msgstr "רמקול מיקרופון שמע sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "מערבל עוצמה"
+
+msgid "uygulama sesi mixer"
+msgstr "עוצמת אפליקציה מערבל mixer"
+
+msgid "Bildirimler"
+msgstr "התראות"
+
+msgid "rahatsız etme notifications"
+msgstr "נא לא להפריע התראות notifications"
+
+msgid "Güç ve pil"
+msgstr "הפעלה וסוללה"
+
+msgid "uyku ekran kapanma power"
+msgstr "שינה כיבוי מסך צריכת חשמל power battery"
+
+msgid "Depolama"
+msgstr "אחסון"
+
+msgid "disk alanı temizlik storage"
+msgstr "שטח דיסק ניקוי אחסון storage"
+
+msgid "Çoklu görev"
+msgstr "ריבוי משימות"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "הצמדת חלונות שולחן עבודה וירטואלי multitasking"
+
+msgid "Pano"
+msgstr "לוח"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "העתקה היסטוריית לוח clipboard"
+
+msgid "Sistem hakkında"
+msgstr "אודות"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "שם מחשב גרסה מעבד מערכת about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "‏Bluetooth ומכשירים"
+
+msgid "kulaklık eşleştir"
+msgstr "אוזניות התאמה bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "מדפסות וסורקים"
+
+msgid "Fare"
+msgstr "עכבר"
+
+msgid "imleç hızı mouse"
+msgstr "מהירות סמן מצביע mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "לוח מגע"
+
+msgid "Klavye ve yazma"
+msgstr "הקלדה"
+
+msgid "typing keyboard"
+msgstr "מקלדת הקלדה keyboard typing"
+
+msgid "Ağ ve internet"
+msgstr "רשת ואינטרנט"
+
+msgid "network bağlantı"
+msgstr "רשת חיבור network"
+
+msgid "kablosuz wifi internet"
+msgstr "אלחוטי wifi אינטרנט"
+
+msgid "kablolu ip dns"
+msgstr "קווי ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "נקודה חמה ניידת"
+
+msgid "hotspot internet paylaş"
+msgstr "שיתוף אינטרנט hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "התאמה אישית"
+
+msgid "tema personalization"
+msgstr "ערכת נושא עיצוב personalization"
+
+msgid "Arka plan"
+msgstr "רקע"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "טפט רקע wallpaper"
+
+msgid "Renkler"
+msgstr "צבעים"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "מצב כהה בהיר צבע דגש colors"
+
+msgid "Kilit ekranı"
+msgstr "מסך נעילה"
+
+msgid "Yazı tipleri"
+msgstr "גופנים"
+
+msgid "Yüklü uygulamalar"
+msgstr "אפליקציות מותקנות"
+
+msgid "kaldır sil program ekle apps"
+msgstr "הסר התקנה מחק הוסף תוכניות apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "אפליקציות ברירת מחדל"
+
+msgid "tarayıcı default apps"
+msgstr "דפדפן ברירת מחדל default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "אפליקציות אתחול"
+
+msgid "açılışta startup"
+msgstr "הפעלה בכניסה אתחול startup"
+
+msgid "Hesap bilgileri"
+msgstr "הפרטים שלך"
+
+msgid "account kullanıcı"
+msgstr "חשבון משתמש account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "אפשרויות כניסה"
+
+msgid "parola pin parmak izi"
+msgstr "סיסמה קוד pin טביעת אצבע"
+
+msgid "Tarih ve saat"
+msgstr "תאריך ושעה"
+
+msgid "saat dilimi time"
+msgstr "אזור זמן שעון time"
+
+msgid "Dil ve bölge"
+msgstr "שפה ואזור"
+
+msgid "language klavye düzeni"
+msgstr "שפה פריסת מקלדת keyboard layout"
+
+msgid "Oyun modu"
+msgstr "מצב משחק"
+
+msgid "Erişilebilirlik"
+msgstr "נגישות"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "זכוכית מגדלת גודל טקסט נגישות accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "פרטיות ואבטחה"
+
+msgid "izinler privacy"
+msgstr "הרשאות פרטיות privacy"
+
+msgid "Windows Güvenliği"
+msgstr "אבטחת Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "וירוס אנטי וירוס defender security"
+
+msgid "güncelleme güncelle"
+msgstr "עדכונים עדכון updates"
+
+msgid "Kurtarma"
+msgstr "שחזור"
+
+msgid "sıfırla format recovery"
+msgstr "איפוס פורמט שחזור recovery"
+
+msgid "Kopyala"
+msgstr "העתק"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "מוסתר, ייתכן שזו סיסמה"
+
+msgid "{} satır"
+msgstr "‏{} שורות"
+
+msgid "{} dosya"
+msgstr "‏{} קבצים"
+
+msgid "Dosya"
+msgstr "קובץ"
+
+msgid "Yapıştırılamadı"
+msgstr "לא ניתן להדביק"
+
+msgid "Dolar"
+msgstr "דולר"
+
+msgid "Sterlin"
+msgstr "לירה שטרלינג"
+
+msgid "Gram altın"
+msgstr "גרם זהב"
+
+msgid "Gün"
+msgstr "יום"
+
+msgid "Hafta"
+msgstr "שבוע"
+
+msgid "Ay"
+msgstr "חודש"
+
+msgid "Yıl"
+msgstr "שנה"
+
+msgid "fiyat bulunamadı"
+msgstr "לא נמצא מחיר"
+
+msgid "Klasör dolu"
+msgstr "התיקייה מלאה"
+
+msgid "En çok {} uygulama sığar"
+msgstr "ניתן להכניס עד {} אפליקציות"
+
+msgid "Ekle"
+msgstr "הוסף"
+
+msgid "Klasörden bara taşı"
+msgstr "העבר מהתיקייה לסרגל"
+
+msgid "Klasörden sil"
+msgstr "הסר מהתיקייה"
+
+msgid "Aç ve adını değiştir"
+msgstr "פתח ושנה שם"
+
+msgid "Uygulama ekle"
+msgstr "הוסף אפליקציות"
+
+msgid "Klasörü dağıt"
+msgstr "פרק תיקייה"
+
+msgid "Hangi klasöre?"
+msgstr "לאיזו תיקייה?"
+
+msgid "Yeni klasör"
+msgstr "תיקייה חדשה"
+
+msgid "Cevap çok büyük"
+msgstr "התשובה גדולה מדי"
+
+msgid "{} iş seni bekliyor"
+msgstr "‏{} משימות מחכות לך"
+
+msgid "Şehir seç"
+msgstr "בחר עיר"
+
+msgid "Ulaşılamadı"
+msgstr "לא זמין"
+
+msgid "Aranıyor…"
+msgstr "מחפש…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "לא נמצא מקום בשם זה."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "לא ניתן להתחבר לשירות מזג האוויר."
+
+msgid "Hava durumu alınamadı."
+msgstr "לא ניתן לקבל את מזג האוויר."
+
+msgid "Dün"
+msgstr "אתמול"
+
+msgid "Yarın"
+msgstr "מחר"
+
+msgid "Renk kopyalanamadı"
+msgstr "לא ניתן להעתיק את הצבע"
+
+msgid "Renk kopyalandı"
+msgstr "הצבע הועתק"
+
+msgid "Yazı bulunamadı"
+msgstr "לא נמצא טקסט"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "נסה לבחור אזור מעט גדול יותר"
+
+msgid "Yazı kopyalandı"
+msgstr "הטקסט הועתק"
+
+msgid "Yazı kopyalanamadı"
+msgstr "לא ניתן להעתיק את הטקסט"
+
+msgid "Yazı okunamadı"
+msgstr "לא ניתן לקרוא את הטקסט"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "לא מותקנת שפת זיהוי טקסט ב-Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "האזור שנבחר גדול מדי"
+
+msgid "Şarj oluyor"
+msgstr "בטעינה"
+
+msgid "Pille çalışıyor"
+msgstr "עובד על סוללה"
+
+msgid "Pil"
+msgstr "סוללה"
+
+msgid "Masaüstünü göster"
+msgstr "הצג שולחן עבודה"
+
+msgid "Hepsi"
+msgstr "הכל"
+
+msgid "En çok 3 simge"
+msgstr "עד 3 סמלים"
+
+msgid "En çok 5 simge"
+msgstr "עד 5 סמלים"
+
+msgid "En çok 8 simge"
+msgstr "עד 8 סמלים"
+
+msgid "En çok 12 simge"
+msgstr "עד 12 סמלים"
+
+msgid "Yalnızca kapak"
+msgstr "עטיפה בלבד"
+
+msgid "Kısa"
+msgstr "קצר"
+
+msgid "Orta"
+msgstr "בינוני"
+
+msgid "Uzun"
+msgstr "ארוך"
+
+msgid "Dar"
+msgstr "צר"
+
+msgid "Geniş"
+msgstr "רחב"
+
+msgid "Çok geniş"
+msgstr "רחב מאוד"
+
+msgid "Bir saat"
+msgstr "שעה אחת"
+
+msgid "İki saat"
+msgstr "שעתיים"
+
+msgid "Üç saat"
+msgstr "שלוש שעות"
+
+msgid "Yalnızca sayı"
+msgstr "מספר בלבד"
+
+msgid "Yalnızca grafik"
+msgstr "גרף בלבד"
+
+msgid "Yazısız"
+msgstr "ללא טקסט"
+
+msgid "Yalnızca simge"
+msgstr "סמל בלבד"
+
+msgid "Kendiliğinden"
+msgstr "אוטומטי"
+
+msgid "Kenarından tutup ayarla"
+msgstr "גרירת הקצה לשינוי גודל"
+
+msgid "Kartını aç"
+msgstr "פתח את הכרטיס"
+
+msgid "Paneli aç"
+msgstr "פתח את הלוח"
+
+msgid "Windows tepsisini göster"
+msgstr "הצג את מגש המערכת של Windows"
+
+msgid "Baştan başlat"
+msgstr "התחל מחדש"
+
+msgid "Bir bardak azalt"
+msgstr "הפחת כוס אחת"
+
+msgid "Hisse listesini düzenle"
+msgstr "ערוך את רשימת המניות"
+
+msgid "Genişlik"
+msgstr "רוחב"
+
+msgid "Bardan kaldır"
+msgstr "הסר מהסרגל"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "הגדרות תאריך ושעה"
+
+msgid "Ses ayarlarına git"
+msgstr "הגדרות צליל"
+
+msgid "Ekran ayarlarına git"
+msgstr "הגדרות תצוגה"
+
+msgid "Renk ayarlarına git"
+msgstr "הגדרות צבעים"
+
+msgid "Ağ ayarlarına git"
+msgstr "הגדרות רשת"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "הגדרות Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "הגדרות הפעלה"
+
+msgid "Bildirim ayarlarına git"
+msgstr "הגדרות התראות"
+
+msgid "Pano ayarlarına git"
+msgstr "הגדרות לוח"
+
+msgid "Depolama ayarlarına git"
+msgstr "הגדרות אחסון"
+
+msgid "Ayarlara git"
+msgstr "פתח הגדרות"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "פתח את מנהל המשימות"
+
+msgid "Profiller"
+msgstr "פרופילים"
+
+msgid "Profil ekle veya sil"
+msgstr "הוספה או מחיקה של פרופילים"
+
+msgid "Pencere düzenleri"
+msgstr "פריסות חלונות"
+
+msgid "Düzen kaydet veya sil"
+msgstr "שמירה או מחיקה של פריסות"
+
+msgid "Barı düzenle"
+msgstr "ערוך סרגל"
+
+msgid "Görev Yöneticisi"
+msgstr "מנהל המשימות"
+
+msgid "Solis'i kapat"
+msgstr "יציאה מ-Solis"
+
+msgid "Yeni pencere"
+msgstr "חלון חדש"
+
+msgid "Yönetici olarak aç"
+msgstr "הפעל כמנהל"
+
+msgid "Dosya konumunu aç"
+msgstr "פתח מיקום קובץ"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "בטל הצמדה"
+
+msgid "Bara sabitle"
+msgstr "הצמד לסרגל"
+
+msgid "Klasöre koy"
+msgstr "העבר לתיקייה"
+
+msgid "Geri getir"
+msgstr "שחזר"
+
+msgid "Küçült"
+msgstr "מזער"
+
+msgid "Önceki boyuta getir"
+msgstr "שחזר לגודל קודם"
+
+msgid "Ekranı kapla"
+msgstr "הגדל"
+
+msgid "Pencereyi kapat"
+msgstr "סגור חלון"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "סגור את כל {} החלונות"
+
+msgid "Kapanmaya zorla"
+msgstr "כפה סגירה"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "עבודה שלא נשמרה תאבד"
+
+msgid "Evet, zorla kapat"
+msgstr "כן, כפה סגירה"
+
+msgid "Vazgeç"
+msgstr "ביטול"
+
+msgid "Arka planda çalışan yok"
+msgstr "אין תהליכים הפועלים ברקע"
+
+msgid "Sistem sesleri"
+msgstr "צלילי מערכת"
+
+msgid "Gündem"
+msgstr "כותרות ראשיות"
+
+msgid "Dünya"
+msgstr "עולם"
+
+msgid "Ekonomi"
+msgstr "כלכלה"
+
+msgid "Spor"
+msgstr "ספורט"
+
+msgid "Bilim ve teknoloji"
+msgstr "מדע וטכנולוגיה"
+
+msgid "Sağlık"
+msgstr "בריאות"
+
+msgid "Kültür ve sanat"
+msgstr "תרבות ואמנות"
+
+msgid "Profil eklenemedi"
+msgstr "לא ניתן להוסיף את הפרופיל"
+
+msgid "En çok {} profil olabilir"
+msgstr "ניתן ליצור עד {} פרופילים"
+
+msgid "Açık"
+msgstr "פעיל"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "שמור את הסרגל בשם חדש, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "מצבו הנוכחי של הסרגל הופך לפרופיל הראשון שלך. לאחר מכן הוסף פרופיל שני ושנה את הסרגל; כל פרופיל זוכר את ההגדרות שלו."
+
+msgid "Ağ"
+msgstr "רשת"
+
+msgid "Ses çıkışı"
+msgstr "פלט שמע"
+
+msgid "Güç modu"
+msgstr "מצב הפעלה"
+
+msgid "Koyu mod"
+msgstr "מצב כהה"
+
+msgid "Uyanık tut"
+msgstr "שמור ערנות"
+
+msgid "Mikrofon"
+msgstr "מיקרופון"
+
+msgid "Ekran alıntısı"
+msgstr "צילום חלקי"
+
+msgid "Yansıt"
+msgstr "הקרן"
+
+msgid "Odaklan"
+msgstr "התמקד"
+
+msgid "Simgeler"
+msgstr "סמלים"
+
+msgid "Ekranı kapat"
+msgstr "כיבוי מסך"
+
+msgid "Masaüstü"
+msgstr "שולחן עבודה"
+
+msgid "Kilitle"
+msgstr "נעל"
+
+msgid "Dosyalar"
+msgstr "קבצים"
+
+msgid "Kopyalandı."
+msgstr "הועתק."
+
+msgid "Kopyalandı"
+msgstr "הועתק"
+
+msgid "Yeni cihaz ekle"
+msgstr "הוסף מכשיר חדש"
+
+msgid "Ağları yeniden ara"
+msgstr "חפש רשתות שוב"
+
+msgid "Wi-Fi kapalı"
+msgstr "‏Wi-Fi כבוי"
+
+msgid "Alıcı yok"
+msgstr "אין מתאם"
+
+msgid "Cihaz yok"
+msgstr "אין מכשיר"
+
+msgid "Verimli"
+msgstr "יעיל"
+
+msgid "Dengeli"
+msgstr "מאוזן"
+
+msgid "Performans"
+msgstr "ביצועים"
+
+msgid "Bilinmiyor"
+msgstr "לא ידוע"
+
+msgid "Uyumayacak"
+msgstr "לא יעבור לשינה"
+
+msgid "Takılı değil"
+msgstr "לא מחובר לחשמל"
+
+msgid "{} dakika"
+msgstr "‏{} דקות"
+
+msgid "Görünüyor"
+msgstr "גלוי"
+
+msgid "Gizli"
+msgstr "מוסתר"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "מחובר, לחיצה לניתוק"
+
+msgid "Parolalı"
+msgstr "מאובטחת"
+
+msgid "Parolasız"
+msgstr "פתוחה"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "מחובר בכבל, יש אינטרנט"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "מחובר בכבל, אין אינטרנט"
+
+msgid "Wi-Fi kapalı."
+msgstr "‏Wi-Fi כבוי."
+
+msgid "Ağ bağlantısı yok."
+msgstr "אין חיבור רשת."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "לחיצה על כתובת מעתיקה אותה."
+
+msgid "{}, şarj %{}"
+msgstr "‏{}, סוללה {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "לא נמצא מתאם Bluetooth במחשב זה."
+
+msgid "Bluetooth kapalı."
+msgstr "‏Bluetooth כבוי."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "אין מכשירים מותאמים."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "לחיצה להתאמה"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "לא מחובר פלט שמע."
+
+msgid "Güç planı"
+msgstr "תוכנית צריכת חשמל"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "לא מחובר מסך נוסף."
+
+msgid "Yeni cihaz"
+msgstr "מכשיר חדש"
+
+msgid "Güç"
+msgstr "הפעלה"
+
+msgid "Az önce"
+msgstr "הרגע"
+
+msgid "{} dk önce"
+msgstr "‏לפני {} דק׳"
+
+msgid "{} sa önce"
+msgstr "‏לפני {} שע׳"
+
+msgid "{} gün önce"
+msgstr "‏לפני {} ימים"
+
+msgid "Düzen kaydedilemedi"
+msgstr "לא ניתן לשמור את הפריסה"
+
+msgid "En çok {} düzen olabilir"
+msgstr "ניתן לשמור עד {} פריסות"
+
+msgid "Açılıyor"
+msgstr "נפתח"
+
+msgid "Yerleşti"
+msgstr "במקום"
+
+msgid "{} pencere"
+msgstr "‏{} חלונות"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "תן שם לפריסה ולחץ Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "מסך מחשב בלבד"
+
+msgid "Yinele"
+msgstr "שכפל"
+
+msgid "Genişlet"
+msgstr "הרחב"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "מסך שני בלבד"
+
+msgid "En iyi güç verimliliği"
+msgstr "יעילות צריכת חשמל מיטבית"
+
+msgid "En iyi performans"
+msgstr "הביצועים הטובים ביותר"
+
+msgid "Sesi kapat veya aç"
+msgstr "השתק או בטל השתקה"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "שקט צליל השתק בטל השתקה mute sound volume"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "הפעל או כבה מצב כהה"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "כהה מצב כהה בהיר dark light theme"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "הפעל או כבה תאורת לילה"
+
+msgid "gece ışığı mavi göz"
+msgstr "תאורת לילה אור כחול עיניים blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "שמור שהמחשב יישאר ער"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "ער אל תישן שינה sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "כיבוי מסך צג monitor display"
+
+msgid "Bilgisayarı kilitle"
+msgstr "נעל את המחשב"
+
+msgid "kilitle kilit lock"
+msgstr "נעל נעילה lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "שולחן עבודה מזער את כל החלונות"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "התחל או השהה פומודורו"
+
+msgid "pomodoro odaklan çalış"
+msgstr "פומודורו ריכוז עבודה טיימר focus timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "תוצאת {}. Enter מעתיק."
+
+msgid "Zamanlayıcı: {}"
+msgstr "טיימר: {}"
+
+msgid "Enter başlatır"
+msgstr "‏Enter מתחיל"
+
+msgid "Parlaklık"
+msgstr "בהירות"
+
+msgid "Enter uygular"
+msgstr "‏Enter מחיל"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "‏{} {}. Enter מעתיק."
+
+msgid "Kurlar alınıyor…"
+msgstr "מקבל שערי חליפין…"
+
+msgid "Birazdan burada görünür"
+msgstr "יופיע כאן בקרוב"
+
+msgid "Komut"
+msgstr "פקודה"
+
+msgid "Uygulama"
+msgstr "אפליקציה"
+
+msgid "Windows ayarı"
+msgstr "הגדרת Windows"
+
+msgid "Web'de ara: {}"
+msgstr "חפש באינטרנט: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "נפתח בדפדפן ברירת המחדל"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "הוסף למשימות: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "לרשימה באי הדינמי"
+
+msgid "Bugün boş"
+msgstr "אין משימות להיום"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "גרור קבצים לסרגל והם יחכו כאן. אחר כך גרור אותם לאן שתרצה."
+
+msgid "Boşalt"
+msgstr "רוקן"
+
+msgid "Yapıştırıldı"
+msgstr "הודבק"
+
+msgid "Eklenemedi"
+msgstr "לא ניתן להוסיף"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "אין בלוח טקסט שמיש"
+
+msgid "Eklenmedi"
+msgstr "לא נוסף"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "ייתכן שזו סיסמה. אם לא, הדבק בתיבה שבכרטיס."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "הטקסט בלוח ארוך מדי"
+
+msgid "Metin kopyalanamadı"
+msgstr "לא ניתן להעתיק את הטקסט"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "קטע טקסט חדש, לחץ Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "הוסף דברים שאתה מקליד לעתים קרובות: כתובת, חתימה, תשובה מוכנה. לחיצה מדביקה במקום שבו אתה מקליד."
+
+msgid "Panodakini ekle"
+msgstr "הוסף מהלוח"
+
+msgid "Alt"
+msgstr "למטה"
+
+msgid "Üst"
+msgstr "למעלה"
+
+msgid "Sol"
+msgstr "שמאל"
+
+msgid "Sağ"
+msgstr "ימין"
+
+msgid "Barın yeri"
+msgstr "מיקום הסרגל"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "הסתר את שורת המשימות של Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "היא חוזרת אוטומטית כש-Solis נסגר"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "הסתר כשחלון מוגדל למסך מלא"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "הזזת העכבר לקצה המסך מחזירה אותו"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "מקש Win פותח אפליקציות"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "כשכבוי, נפתח תפריט ההתחלה של Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "‏Solis מציג את Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "עם חיפוש וכפתורי סגירת חלון"
+
+msgid "Her widget kendi renginde"
+msgstr "כל וידג׳ט בצבע שלו"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "כשכבוי, כולם בצבע הדגש"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "שמור על מדדים חיים"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "כשכבוי, הם מתעדכנים כשהעכבר על הסרגל"
+
+msgid "Masaüstü düğmesi"
+msgstr "כפתור שולחן עבודה"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "הפס הדק בקצה הסרגל"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "צליל להתרעות וטיימרים"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "צליל קצר כשהזמן נגמר"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "הפעל עם הפעלת המחשב"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "הסרגל מוכן כשאתה נכנס"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "סרגל בכל המסכים"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "בכל מסך כשמחוברים כמה מסכים"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "‏Solis פותח את Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "ההעתקות נשמרות בזיכרון, המוצמדות נשמרות"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "ניתן לגרור אותם משם לכל מקום"
+
+msgid "Otomatik"
+msgstr "אוטומטי"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "אין חלון או אפליקציה כזו"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "לא פתוח, שחרר כדי לפתוח"
+
+msgid "Duvar kağıdı"
+msgstr "טפט"
+
+msgid "Duvar kağıdı, açık"
+msgstr "טפט, בהיר"
+
+msgid "Windows'a uyan"
+msgstr "לפי Windows"
+
+msgid "Cam"
+msgstr "זכוכית"
+
+msgid "Cam, açık"
+msgstr "זכוכית, בהיר"
+
+msgid "Grafit"
+msgstr "גרפיט"
+
+msgid "Tam siyah"
+msgstr "שחור מלא"
+
+msgid "Gece mavisi"
+msgstr "כחול לילה"
+
+msgid "Orman"
+msgstr "יער"
+
+msgid "Mürdüm"
+msgstr "שזיף"
+
+msgid "Kahve"
+msgstr "קפה"
+
+msgid "Vişne"
+msgstr "דובדבן"
+
+msgid "Kâğıt"
+msgstr "נייר"
+
+msgid "Bulut"
+msgstr "ענן"
+
+msgid "Nane"
+msgstr "מנטה"
+
+msgid "Lavanta"
+msgstr "לבנדר"
+
+msgid "Şeftali"
+msgstr "אפרסק"
+
+msgid "Gül"
+msgstr "ורד"
+
+msgid "Temanınki"
+msgstr "של ערכת הנושא"
+
+msgid "Mavi"
+msgstr "כחול"
+
+msgid "Turkuaz"
+msgstr "טורקיז"
+
+msgid "Yeşil"
+msgstr "ירוק"
+
+msgid "Sarı"
+msgstr "צהוב"
+
+msgid "Turuncu"
+msgstr "כתום"
+
+msgid "Kırmızı"
+msgstr "אדום"
+
+msgid "Pembe"
+msgstr "ורוד"
+
+msgid "Mor"
+msgstr "סגול"
+
+msgid "Renksiz"
+msgstr "ללא צבע"
+
+msgid "Yumuşak"
+msgstr "רך"
+
+msgid "Yuvarlak"
+msgstr "מעוגל"
+
+msgid "Köşeli"
+msgstr "חד"
+
+msgid "Adacıklar"
+msgstr "איים"
+
+msgid "Tek şerit"
+msgstr "פס אחיד"
+
+msgid "Zeminsiz"
+msgstr "ללא רקע"
+
+msgid "Klasik"
+msgstr "קלאסי"
+
+msgid "Zar at"
+msgstr "הטל קובייה"
+
+msgid "Yazı tura"
+msgstr "הטל מטבע"
+
+msgid "Karar ver"
+msgstr "החלט"
+
+msgid "gün"
+msgstr "יום"
+
+msgid "yılbaşına"
+msgstr "לשנה החדשה"
+
+msgid "{} gün"
+msgstr "‏{} ימים"
+
+msgid "Mola zamanı"
+msgstr "זמן להפסקה"
+
+msgid "Pomodoro bitti"
+msgstr "הפומודורו הסתיים"
+
+msgid "Çalışma zamanı"
+msgstr "זמן לעבוד"
+
+msgid "Mola bitti"
+msgstr "ההפסקה הסתיימה"
+
+msgid "çalış"
+msgstr "עבודה"
+
+msgid "mola"
+msgstr "הפסקה"
+
+msgid "DİSK"
+msgstr "דיסק"
+
+msgid "işlem"
+msgstr "תהליכים"
+
+msgid "boş"
+msgstr "פנוי"
+
+msgid "{} disk"
+msgstr "‏{} דיסקים"
+
+msgid "Dosya yok"
+msgstr "אין קבצים"
+
+msgid "Habere ulaşılamadı"
+msgstr "החדשות אינן זמינות"
+
+msgid "Yazı yok"
+msgstr "אין טקסט"
+
+msgid "Gizli yazı"
+msgstr "טקסט מוסתר"
+
+msgid "Biraz ara ver"
+msgstr "קח הפסקה קצרה"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "‏אתה עובד כבר {} דקות ברציפות"
+
+msgid "Kapat"
+msgstr "סגור"
+
+msgid "Yok"
+msgstr "אין"
+
+msgid "Sessiz"
+msgstr "מושתק"
+
+msgid "İş yok"
+msgstr "אין משימות"
+
+msgid "bugün"
+msgstr "היום"
+
+msgid "yarın"
+msgstr "מחר"
+
+msgid "gecikti"
+msgstr "באיחור"
+
+msgid "Tarihli iş yok"
+msgstr "אין משימות מתוזמנות"
+
+msgid "{}, {} sonra"
+msgstr "‏{}, בעוד {}"
+
+msgid "yağış"
+msgstr "גשם"
+
+msgid "HKİ {}"
+msgstr "מדד אוויר {}"
+
+msgid "Ölçüm yok"
+msgstr "אין קריאה"
+
+msgid "doğuş"
+msgstr "זריחה"
+
+msgid "batış"
+msgstr "שקיעה"
+
+msgid "Süre doldu"
+msgstr "הזמן נגמר"
+
+msgid "Not ekle"
+msgstr "הוסף פתק"
+
+msgid "kapalı"
+msgstr "כבוי"
+
+msgid "{} çıkış"
+msgstr "סיום {}"
+
+msgid "Mesai bitti"
+msgstr "העבודה הסתיימה"
+
+msgid "{}/{} dk"
+msgstr "‏{}/{} דק׳"
+
+msgid "Alışkanlık ekle"
+msgstr "הוסף הרגל"
+
+msgid "Yazı"
+msgstr "עץ"
+
+msgid "Tura"
+msgstr "פלי"
+
+msgid "Evet"
+msgstr "כן"
+
+msgid "Hayır"
+msgstr "לא"
+
+msgid "Bir bardak ekle"
+msgstr "הוסף כוס"
+
+msgid "Bakılıyor…"
+msgstr "בודק…"
+
+msgid "İndiriliyor…"
+msgstr "מוריד…"
+
+msgid "{} hazır"
+msgstr "‏{} מוכן"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "יש לך את הגרסה העדכנית ביותר"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "לא ניתן לקרוא את הגרסה שפורסמה"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "עדיין לא פורסמה גרסה"
+
+msgid "GitHub {} döndürdü"
+msgstr "‏GitHub החזיר {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "הקובץ שהורד פגום, לא הותקן"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "לא ניתן להחליף לגרסה החדשה"
+
+msgid "İyi"
+msgstr "טוב"
+
+msgid "Makul"
+msgstr "סביר"
+
+msgid "Kötü"
+msgstr "ירוד"
+
+msgid "Çok kötü"
+msgstr "ירוד מאוד"
+
+msgid "Tehlikeli"
+msgstr "מסוכן"
+
+msgid "Güneşli"
+msgstr "שמשי"
+
+msgid "Parçalı bulutlu"
+msgstr "מעונן חלקית"
+
+msgid "Az bulutlu"
+msgstr "בהיר בעיקר"
+
+msgid "Bulutlu"
+msgstr "מעונן"
+
+msgid "Sisli"
+msgstr "ערפילי"
+
+msgid "Çisenti"
+msgstr "טפטוף"
+
+msgid "Yağmurlu"
+msgstr "גשום"
+
+msgid "Karlı"
+msgstr "מושלג"
+
+msgid "Sağanak yağışlı"
+msgstr "ממטרים"
+
+msgid "Fırtınalı"
+msgstr "סוער"
+
+msgid "Temel"
+msgstr "בסיסי"
+
+msgid "Saatler"
+msgstr "שעונים"
+
+msgid "Hava durumu"
+msgstr "מזג אוויר"
+
+msgid "Üretkenlik"
+msgstr "פרודוקטיביות"
+
+msgid "Sistem"
+msgstr "מערכת"
+
+msgid "Finans"
+msgstr "פיננסים"
+
+msgid "Haber"
+msgstr "חדשות"
+
+msgid "Uygulama ve dosya"
+msgstr "אפליקציות וקבצים"
+
+msgid "Ses ve ekran"
+msgstr "שמע ותצוגה"
+
+msgid "Araçlar"
+msgstr "כלים"
+
+msgid "Açık pencereler"
+msgstr "חלונות פתוחים"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "סמלים של החלונות הפתוחים."
+
+msgid "Uygulamalar"
+msgstr "אפליקציות"
+
+msgid "Dinamik ada"
+msgstr "אי דינמי"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "שעון, מוזיקה וטיימר. לחיצה פותחת את הלוח."
+
+msgid "Uygulama aramasını açar."
+msgstr "פותח את חיפוש האפליקציות."
+
+msgid "Arama kutusu"
+msgstr "תיבת חיפוש"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "מחפש אפליקציות, קבצים והגדרות."
+
+msgid "Hızlı panel"
+msgstr "לוח מהיר"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "רשת, Bluetooth, שמע ובהירות. גלילה משנה את העוצמה."
+
+msgid "Tepsi"
+msgstr "מגש"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "אפליקציות הפועלות ברקע."
+
+msgid "Düzenle"
+msgstr "ערוך"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "פותח את עורך הסרגל."
+
+msgid "Ayraç"
+msgstr "מפריד"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "קו דק בין שני וידג׳טים."
+
+msgid "Ayraç 2"
+msgstr "מפריד 2"
+
+msgid "Ayraç 3"
+msgstr "מפריד 3"
+
+msgid "Boşluk"
+msgstr "רווח"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "מרווח ריק בין שני וידג׳טים."
+
+msgid "Boşluk 2"
+msgstr "רווח 2"
+
+msgid "Saat ve tarih"
+msgstr "שעון ותאריך"
+
+msgid "Saat ve tarih."
+msgstr "שעה ותאריך."
+
+msgid "Saniyeli saat"
+msgstr "שעון עם שניות"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "השעה כולל שניות."
+
+msgid "Akrepli saat"
+msgstr "שעון אנלוגי"
+
+msgid "Küçük akrepli saat."
+msgstr "שעון קטן עם מחוגים."
+
+msgid "Yaprak saat"
+msgstr "שעון לוחות"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "שעון הלוחות המתהפכים של תחנות הרכבת הישנות."
+
+msgid "Yazıyla saat"
+msgstr "שעון במילים"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "כותב את השעה במילים."
+
+msgid "İkili saat"
+msgstr "שעון בינארי"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "שעות ודקות כנורות במקום ספרות."
+
+msgid "Dünya saati"
+msgstr "שעון עולמי"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "השעה בעיר אחרת. גלול כדי לשנות, לחץ כדי לראות הכל."
+
+msgid "Dünya ortak saati."
+msgstr "זמן אוניברסלי מתואם."
+
+msgid "Takvim yaprağı"
+msgstr "דף לוח שנה"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "היום בשבוע והתאריך של היום."
+
+msgid "Hafta numarası"
+msgstr "מספר שבוע"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "מספר השבוע בשנה."
+
+msgid "Günün ilerleyişi"
+msgstr "התקדמות היום"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "כמה אחוזים מהיום עברו."
+
+msgid "Yılın ilerleyişi"
+msgstr "התקדמות השנה"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "כמה אחוזים מהשנה עברו."
+
+msgid "Yılbaşına kalan"
+msgstr "ספירה לאחור לשנה החדשה"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "ימים שנותרו עד השנה החדשה."
+
+msgid "Ay evresi"
+msgstr "מופע הירח"
+
+msgid "Ayın bu geceki hali."
+msgstr "מצב הירח הלילה."
+
+msgid "Kronometre"
+msgstr "שעון עצר"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "לחיצה לפתיחה, לחיצה אמצעית להתחלה או עצירה."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "לחיצה לבחירת השעה, לחיצה אמצעית להפעלה או כיבוי."
+
+msgid "Mesai bitimi"
+msgstr "סוף יום העבודה"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "הזמן שנותר עד סוף העבודה. לחיצה להגדרת השעה."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "הטמפרטורה הנוכחית ותחזית שעתית."
+
+msgid "Yarının havası"
+msgstr "מזג האוויר מחר"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "הטמפרטורה הגבוהה והנמוכה מחר."
+
+msgid "Saatlik hava"
+msgstr "מזג אוויר שעתי"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "מזג האוויר לארבע השעות הבאות."
+
+msgid "Yağış ihtimali"
+msgstr "סיכוי לגשם"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "הסיכוי הגבוה ביותר לגשם בשעות הקרובות."
+
+msgid "Rüzgar"
+msgstr "רוח"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "מהירות וכיוון הרוח."
+
+msgid "Nem"
+msgstr "לחות"
+
+msgid "Havadaki nem oranı."
+msgstr "אחוז הלחות באוויר."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "מדד ה-UV הגבוה ביותר היום."
+
+msgid "Gün doğumu ve batımı"
+msgstr "זריחה ושקיעה"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "הזריחה או השקיעה הבאה."
+
+msgid "Hava kalitesi"
+msgstr "איכות אוויר"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "מדד איכות האוויר האירופי. ערך נמוך יותר הוא טוב יותר."
+
+msgid "Ajanda"
+msgstr "סדר יום"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "לוח שנה ומשימות יחד: המשימה הבאה וציר הזמן של היום."
+
+msgid "Sıradaki iş"
+msgstr "המשימה הבאה"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "הפריט הראשון ברשימת המשימות שלך."
+
+msgid "İşlerin ilerleyişi"
+msgstr "התקדמות המשימות"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "כמה מהמשימות הושלמו."
+
+msgid "Bugünün işleri"
+msgstr "משימות היום"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "מספר המשימות שכתבת להיום."
+
+msgid "Yaklaşan gün"
+msgstr "תאריך מתקרב"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "המשימה המתוארכת הקרובה ביותר והימים שנותרו."
+
+msgid "Zamanlayıcı"
+msgstr "טיימר"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "לחיצה להגדרת הזמן, לחיצה אמצעית להתחלה או השהיה."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "טיימר לעבודה ולהפסקה. לחיצה להגדרה, לחיצה אמצעית להתחלה."
+
+msgid "Alışkanlıklar"
+msgstr "הרגלים"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "ההרגלים שהשלמת היום."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "משך העבודה הרצוף שלך, מתריע כשהזמן נגמר. לחיצה להגדרה."
+
+msgid "Ekran süresi"
+msgstr "זמן מסך"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "הזמן מול המחשב היום."
+
+msgid "Son kopyalanan"
+msgstr "הועתק לאחרונה"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "הטקסט בלוח ההעתקה. נשמר בזיכרון בלבד, לחיצה פותחת את ההיסטוריה."
+
+msgid "Not"
+msgstr "פתק"
+
+msgid "Su"
+msgstr "מים"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "כוסות ששתית. לחיצה אמצעית להוספה, לחיצה להגדרת היעד."
+
+msgid "Sayaç"
+msgstr "מונה"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "ספירה בגלגלת או בלחיצה אמצעית, לחיצה להגדרה."
+
+msgid "Selamlama"
+msgstr "ברכה"
+
+msgid "Saate göre kısa bir selam."
+msgstr "ברכה קצרה בהתאם לשעה ביום."
+
+msgid "Bellek kullanımı."
+msgstr "שימוש בזיכרון."
+
+msgid "İşlemci kullanımı."
+msgstr "שימוש במעבד."
+
+msgid "Ekran kartı kullanımı."
+msgstr "שימוש בכרטיס מסך."
+
+msgid "İşlemci grafiği"
+msgstr "גרף מעבד"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "מדידות אחרונות של שימוש במעבד."
+
+msgid "Sistem çubukları"
+msgstr "עמודות מערכת"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "מעבד, זיכרון, כרטיס מסך ודיסק יחד."
+
+msgid "En çok bellek"
+msgstr "הכי הרבה זיכרון"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "האפליקציה שמשתמשת בהכי הרבה זיכרון."
+
+msgid "İşlem sayısı"
+msgstr "מספר תהליכים"
+
+msgid "Çalışan işlem sayısı."
+msgstr "מספר התהליכים הפועלים."
+
+msgid "Windows diskinde boş yer."
+msgstr "מקום פנוי בדיסק של Windows."
+
+msgid "Diskler"
+msgstr "דיסקים"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "סך המקום הפנוי בכל הדיסקים."
+
+msgid "Ağ hızı"
+msgstr "מהירות רשת"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "מהירות ההורדה וההעלאה הנוכחית."
+
+msgid "Bağlantı"
+msgstr "חיבור"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "שם הרשת שאליה המחשב מחובר."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "זמן תגובה לאינטרנט."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "כתובת הרשת של המחשב. לחיצה לפרטים."
+
+msgid "Kulaklık şarjı"
+msgstr "סוללת אוזניות"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "מצב הסוללה של האוזניות האלחוטיות או הבלוטות'."
+
+msgid "Pil yüzdesi."
+msgstr "אחוז סוללה."
+
+msgid "Açık kalma süresi"
+msgstr "זמן פעילות"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "כמה זמן המחשב פועל."
+
+msgid "Piyasalar"
+msgstr "שווקים"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "מט\"ח, זהב, קריפטו ומניות יחד."
+
+msgid "Dolar kaç lira."
+msgstr "שער הדולר בלירה."
+
+msgid "Euro kaç lira."
+msgstr "שער האירו בלירה."
+
+msgid "Sterlin kaç lira."
+msgstr "שער הליש\"ט בלירה."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "מחיר גרם זהב המחושב ממחיר האונקיה."
+
+msgid "Bitcoin kaç dolar."
+msgstr "מחיר ביטקוין בדולר."
+
+msgid "Ethereum kaç dolar."
+msgstr "מחיר אתריום בדולר."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "מדד בורסת איסטנבול."
+
+msgid "Hisse"
+msgstr "מניה"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "מניה בודדת. גלול כדי להחליף מניה."
+
+msgid "Döviz çevirici"
+msgstr "ממיר מטבעות"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "הקלדת סכום והצגה במטבעות אחרים."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "חדשות אחרונות. גלול לדפדוף, לחץ לרשימה."
+
+msgid "Dünya haberleri"
+msgstr "חדשות העולם"
+
+msgid "Dünyadan son haberler."
+msgstr "החדשות האחרונות מהעולם."
+
+msgid "Ekonomi haberleri"
+msgstr "חדשות כלכלה"
+
+msgid "Ekonomiden son haberler."
+msgstr "החדשות האחרונות מכלכלה ועסקים."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "החדשות האחרונות במדע וטכנולוגיה."
+
+msgid "Spor haberleri"
+msgstr "חדשות ספורט"
+
+msgid "Spordan son haberler."
+msgstr "החדשות האחרונות בספורט."
+
+msgid "Sağlık haberleri"
+msgstr "חדשות בריאות"
+
+msgid "Sağlıktan son haberler."
+msgstr "החדשות האחרונות בבריאות."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "החדשות האחרונות בתרבות ואמנות."
+
+msgid "Sık açtıkların"
+msgstr "מועדפים"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "האפליקציות שנפתחות הכי הרבה."
+
+msgid "Son dosya"
+msgstr "קובץ אחרון"
+
+msgid "En son açtığın dosya."
+msgstr "הקובץ שנפתח לאחרונה."
+
+msgid "Son indirilen"
+msgstr "הורדה אחרונה"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "הקובץ האחרון שהורד. לחיצה לרשימה."
+
+msgid "Pencere sayısı"
+msgstr "מספר חלונות"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "מספר החלונות הפתוחים. לחיצה למעבר בין חלונות."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "פתיחת סייר הקבצים."
+
+msgid "İndirilenler"
+msgstr "הורדות"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "פתיחת תיקיית ההורדות."
+
+msgid "Belgeler"
+msgstr "מסמכים"
+
+msgid "Belgeler klasörünü açar."
+msgstr "פתיחת תיקיית המסמכים."
+
+msgid "Resimler"
+msgstr "תמונות"
+
+msgid "Resimler klasörünü açar."
+msgstr "פתיחת תיקיית התמונות."
+
+msgid "Ekran görüntüleri"
+msgstr "צילומי מסך"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "פתיחת תיקיית צילומי המסך."
+
+msgid "Çöp kutusu"
+msgstr "סל המיחזור"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "מספר הקבצים בתוכו. לחיצה פותחת אותו ואינה מרוקנת."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "מזעור כל החלונות, לחיצה נוספת משחזרת אותם."
+
+msgid "Görev görünümü"
+msgstr "תצוגת משימות"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "פתיחת תצוגת המשימות של Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "פתיחת מנהל המשימות."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "גלגלת לעוצמת השמע, לחיצה להשתקה."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "לחיצה להשתקה או ביטול השתקה של המיקרופון."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "גלגלת לבהירות המסך."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "מעבר בין מצב כהה לבהיר ב-Windows."
+
+msgid "Çalan parça"
+msgstr "מתנגן כעת"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "עטיפה ושם השיר הנוכחי. לחיצה להשהיה."
+
+msgid "Müzik düğmeleri"
+msgstr "כפתורי מוזיקה"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "הקודם, השהיה, הבא."
+
+msgid "Windows ayarlarını açar."
+msgstr "פתיחת הגדרות Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "נעילת המחשב."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "צילום האזור שבחרת."
+
+msgid "Hesap makinesi"
+msgstr "מחשבון"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "מחשבון מהיר הנפתח מעל הסרגל."
+
+msgid "Pano geçmişi"
+msgstr "היסטוריית הלוח"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "פתיחת רשימת ההעתקות שלך."
+
+msgid "Şifre üret"
+msgstr "יצירת סיסמה"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "מעתיק ללוח סיסמה אקראית בת 16 תווים."
+
+msgid "Zar"
+msgstr "קובייה"
+
+msgid "Tıklayınca zar atar."
+msgstr "לחיצה להטלת קובייה."
+
+msgid "Tıklayınca para atar."
+msgstr "לחיצה להטלת מטבע."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "מתלבט? לחיצה לתשובה: כן או לא?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "עבודה, משחקים, לימודים: סרגל נפרד לכל מצב. גלול למעבר, לחץ לרשימה."
+
+msgid "Dosya rafı"
+msgstr "מדף קבצים"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "גרירת קבצים לסרגל לשמירה כאן. לאחר מכן ניתן לגרור לכל מקום."
+
+msgid "Hazır metinler"
+msgstr "קטעי טקסט"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "טקסטים שנכתבים לעיתים קרובות. לחיצה מדביקה במקום שבו כותבים."
+
+msgid "Renk seçici"
+msgstr "דוגם צבעים"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "העתקת קוד הצבע מכל נקודה במסך."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "העתקת טקסט מהמסך"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "קורא את הטקסט באזור שנבחר ומעתיק ללוח. התמונה לא יוצאת מהמחשב."
+
+msgid "Dünya saatleri"
+msgstr "שעונים עולמיים"
+
+msgid "Takvim"
+msgstr "לוח שנה"
+
+msgid "Güneş"
+msgstr "שמש"
+
+msgid "Beş günlük hava"
+msgstr "תחזית לחמישה ימים"
+
+msgid "Yapılacaklar"
+msgstr "משימות"
+
+msgid "Bellek kullananlar"
+msgstr "צרכני זיכרון"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "אוזניות והתקנים"
+
+msgid "Grafik"
+msgstr "גרף"
+
+msgid "Haberler"
+msgstr "חדשות"
+
+msgid "Müzik"
+msgstr "מוזיקה"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "לא ניתן לקרוא את הרשתות. ייתכן שצריך לאפשר גישה למיקום ב-Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "לא ניתן לחפש רשתות."
+
+msgid "Parola yanlış."
+msgstr "סיסמה שגויה."
+
+msgid "Bağlanılamadı."
+msgstr "לא ניתן להתחבר."
+
+msgid "Ağlar aranıyor…"
+msgstr "מחפש רשתות…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "מתחבר אל {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "גרירת ווידג'טים לכאן."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "לוח ריק. לחיצה ימנית לעריכה."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "הקלדת עיר ולחיצה על Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "נתוני מזג האוויר מגיעים מ-open-meteo.com. רק שם העיר שנכתב נשלח."
+
+msgid "Yeniden dene"
+msgstr "ניסיון חוזר"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "משימה חדשה, לחיצה על Enter"
+
+msgid "{} için görev"
+msgstr "משימה עבור {}"
+
+msgid "Liste boş."
+msgstr "הרשימה ריקה."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "כתיבה חופשית, נשמר אוטומטית."
+
+msgid "Bir bardak daha"
+msgstr "עוד כוס אחת"
+
+msgid "Tutar"
+msgstr "סכום"
+
+msgid "Çalan bir şey yok"
+msgstr "שום דבר לא מתנגן"
+
+msgid "Burası boş"
+msgstr "אין כאן כלום"
+
+msgid "Sonuç yok"
+msgstr "אין תוצאות"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "הטקסטים, התמונות והקבצים שהועתקו ממתינים כאן. הם נשמרים בזיכרון בלבד; פריטים שהוצמדו נשמרים גם לאחר הפעלה מחדש."
+
+msgid "Kopyaladıklarında ara"
+msgstr "חיפוש בהיסטוריית ההעתקות"
+
+msgid "Tut ve sürükle"
+msgstr "החזקה וגרירה"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "לחיצה להעתקת הצבע. Esc לביטול."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "גרירה מעל הטקסט לבחירתו. Esc לביטול."
+
+msgid "Klasör adı"
+msgstr "שם התיקייה"
+
+msgid "Paneli düzenle"
+msgstr "עריכת הפאנל"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "גרירת הכרטיסים, בחירת חדשים למטה."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "הפאנל ריק. ניתן להוסיף כרטיסים בעזרת העיפרון."
+
+msgid "Göstermek istediklerini seç"
+msgstr "בחירת הפריטים להצגה"
+
+msgid "Pil %{}"
+msgstr "סוללה {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "סוללה {}%, בטעינה"
+
+msgid "Ağ parolası"
+msgstr "סיסמת רשת"
+
+msgid "Bağlan"
+msgstr "התחברות"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "אין אפליקציה שמנגנת צליל כרגע."
+
+msgid "Uygulama sesleri"
+msgstr "עוצמת שמע לאפליקציות"
+
+msgid "En çok kullandıkların"
+msgstr "הכי בשימוש"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "לחיצה על מה שרוצים להוסיף אל “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "הסרה מהתיקייה"
+
+msgid "Klasöre ekle"
+msgstr "הוספה לתיקייה"
+
+msgid "Uygula"
+msgstr "החלה"
+
+msgid "Klasörünü göster"
+msgstr "הצגה בתיקייה"
+
+msgid "Uygulama ara"
+msgstr "חיפוש אפליקציות"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "חיפוש אפליקציות, קבצים, הגדרות או חישוב"
+
+msgid "Widget'lar"
+msgstr "ווידג'טים"
+
+msgid "Görünüm"
+msgstr "מראה"
+
+msgid "Widget ara"
+msgstr "חיפוש ווידג'טים"
+
+msgid "Bu adda bir widget yok"
+msgstr "אין ווידג'ט בשם זה"
+
+msgid "Vurgu rengi"
+msgstr "צבע הדגשה"
+
+msgid "Köşeler"
+msgstr "פינות"
+
+msgid "Bar düzeni"
+msgstr "סגנון סרגל"
+
+msgid "Doluluk"
+msgstr "אטימות"
+
+msgid "Kalınlık"
+msgstr "עובי"
+
+msgid "{} piksel"
+msgstr "‏{} פיקסלים"
+
+msgid "Dil"
+msgstr "שפה"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "עדכונים מגיעים מ-Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "בדיקת גרסה חדשה מתבצעת רק בלחיצה. שום מידע לא נשלח."
+
+msgid "Güncelle"
+msgstr "עדכון"
+
+msgid "Denetle"
+msgstr "בדיקה"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "גרירה לסרגל או לחיצה. להסרה יש לגרור אל מחוץ לסרגל."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "הסגנון הקלאסי שומר על הווידג'טים שלו בנפרד; בחזרה אליו הישנים יופיעו כפי שהיו."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "הבחירה חלה מיד."
+
+msgid "Ayar dosyasını aç"
+msgstr "פתיחת קובץ ההגדרות"
+
+msgid "Ara"
+msgstr "חיפוש"
+
+msgid "Pil yok"
+msgstr "אין סוללה"
+
+msgid "Müzik yok"
+msgstr "אין מוזיקה"
+
+msgid "Açık pencere yok"
+msgstr "אין חלונות פתוחים"
+
+msgid "Önceki"
+msgstr "הקודם"
+
+msgid "Sonraki"
+msgstr "הבא"
+
+msgid "Oynat"
+msgstr "הפעלה"
+
+msgid "Sil"
+msgstr "מחיקה"
+
+msgid "Hepsini sil"
+msgstr "מחיקת הכל"
+
+msgid "Geri"
+msgstr "חזרה"
+
+msgid "Geri al"
+msgstr "ביטול"
+
+msgid "İleri al"
+msgstr "ביצוע חוזר"
+
+msgid "Uyut"
+msgstr "שינה"
+
+msgid "Yeniden başlat"
+msgstr "הפעלה מחדש"
+
+msgid "Bilgisayarı kapat"
+msgstr "כיבוי המחשב"
+
+msgid "Resim"
+msgstr "תמונה"
+
+msgid "UV endeksi"
+msgstr "מדד UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "שבוע"
+
+msgid "nem"
+msgstr "לחות"
+
+msgid "bardak"
+msgstr "כוסות"
+
+msgid "kurulu"
+msgstr "מוגדר"
+
+msgid "km/sa {}"
+msgstr "קמ\"ש {}"
+
+msgid "zamanlayıcı"
+msgstr "טיימר"
+
+msgid "Alarm"
+msgstr "שעון מעורר"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "הותקן, מופעל מחדש"
+
+msgid "Ekran görüntüsü"
+msgstr "צילום מסך"
+
+msgid "Dikkat istiyor"
+msgstr "דורש תשומת לב"
+
+msgid "Etkin"
+msgstr "פעיל"
+
+msgid "Simge durumunda"
+msgstr "ממוזער"
+
+msgid "Açık değil"
+msgstr "לא פתוח"
+
+msgid "{} ile aç"
+msgstr "פתיחה באמצעות {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "האפליקציה לא הצליחה לפתוח את הקובץ"
+
+msgid "Hizalama"
+msgstr "יישור"
+
+msgid "Solda"
+msgstr "שמאל"
+
+msgid "Ortada"
+msgstr "מרכז"
+
+msgid "Sağda"
+msgstr "ימין"
+
+msgid "Üstte"
+msgstr "למעלה"
+
+msgid "Altta"
+msgstr "למטה"
+
+msgid "Sabitle"
+msgstr "הצמדה"
+
+msgid "Sabitlenemedi"
+msgstr "לא ניתן להצמיד"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "אין מקום נוסף להעתקות מוצמדות"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "מחיקת הכל מלבד מוצמדים"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "טקסט שנראה כמו סיסמה לא נשמר בדיסק"
+
+msgid "Açılamadı"
+msgstr "לא ניתן לפתוח"
+
+msgid "Solis'e hoş geldin"
+msgstr "ברוכים הבאים ל-Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "‏אילו פעולות של Windows ברצונך להעביר ל-Solis?"
+
+msgid "Önce dene"
+msgstr "ניסיון תחילה"
+
+msgid "Başla"
+msgstr "התחלה"
+
+msgid "Dosya Gezgini"
+msgstr "סייר הקבצים"
+
+msgid "Renk"
+msgstr "צבע"
+
+msgid "Kendi rengi"
+msgstr "צבע מקורי"
+
+msgid "Bedava oyun"
+msgstr "משחק חינם"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "המשחק החינמי ב-Epic Games כרגע והזמן שנותר."
+
+msgid "Steam indirimleri"
+msgstr "מבצעי Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "המבצעים הבולטים ב-Steam. גלול לדפדוף, לחץ לרשימה."
+
+msgid "Uygulama süreleri"
+msgstr "זמן אפליקציות"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "כמה זמן הושקע בכל אפליקציה. המידע לא יוצא מהמחשב."
+
+msgid "Bedava oyunlar"
+msgstr "משחקים חינם"
+
+msgid "Yılbaşı efekti"
+msgstr "אפקט שנה חדשה"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "החנות אינה זמינה"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "לא ניתן להגיע לחנות, ננסה שוב בקרוב."
+
+msgid "Şu an bedava oyun yok"
+msgstr "אין משחק חינם כרגע"
+
+msgid "Şu an indirim yok"
+msgstr "אין מבצעים כרגע"
+
+msgid "Saymaya başladı"
+msgstr "הספירה החלה"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "הספירה החלה. אפליקציה תופיע כאן לאחר דקה של שימוש."
+
+msgid "Bedava"
+msgstr "חינם"
+
+msgid "Sırada"
+msgstr "הבא בתור"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% הנחה, במקום {}"
+
+msgid "Son 7 gün"
+msgstr "7 הימים האחרונים"
+
+msgid "{} kaldı"
+msgstr "נותרו {}"
+
+msgid "{} sonra"
+msgstr "בעוד {}"
+
+msgid "Diğer uygulamalar"
+msgstr "אפליקציות נוספות"
+
+msgid "Saniyeyi göster"
+msgstr "הצגת שניות"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "האפליקציה הזו לא משמיעה צליל"
+
+msgid "Yeni not"
+msgstr "פתק חדש"
+
+msgid "{} harf"
+msgstr "{} תווים"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "יום זה ריק. אפשר לכתוב למטה: מחר 15:00 רופא שיניים"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "משימה חדשה: מחר 15:00 רופא שיניים"
+
+msgid "Henüz not yok"
+msgstr "אין פתקים עדיין"
+
+msgid "Bulunamadı"
+msgstr "לא נמצא"
+
+msgid "Not rengi {}"
+msgstr "צבע הפתק {}"
+
+msgid "Üstte tut"
+msgstr "השארה למעלה"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "המחברת שלך. לחיצה פותחת את הפתקים בצבעיהם."
+
+msgid "Notlar"
+msgstr "פתקים"
+
+msgid "Tuşlar"
+msgstr "מקשים"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "לחיצה על העיפרון ובחירת המקשים הרצויים."
+
+msgid "Hızlı ayarlar"
+msgstr "הגדרות מהירות"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "לימודים, משחקים, עבודה: מיקום האפליקציות על המסך לכל מצב. לחיצה אחת פותחת ומסדרת אותן."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "לימודים, משחקים, עבודה: לחיצה אחת פותחת ומסדרת את האפליקציות."
+
+msgid "Yeni düzen"
+msgstr "פריסה חדשה"
+
+msgid "Diğerlerini küçült"
+msgstr "מזעור השאר"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "או שמירת החלונות הנוכחיים תחת שם"
+
+msgid "Bölünüş {}"
+msgstr "חלוקה {}"
+
+msgid "Uygulama seç"
+msgstr "בחירת אפליקציה"
+
+msgid "Düzenin adı"
+msgstr "שם הפריסה"
+
+msgid "Ders"
+msgstr "לימודים"
+
+msgid "Oyun"
+msgstr "משחקים"
+
+msgid "İş"
+msgstr "עבודה"
+
+msgid "Kaydet"
+msgstr "שמירה"
+
+msgid "Aranıyor"
+msgstr "מחפש"
+
+msgid "GIF indirilemedi"
+msgstr "‏לא ניתן להוריד את ה-GIF"
+
+msgid "Emoji grubu {}"
+msgstr "קבוצת אימוג'י {}"
+
+msgid "Ten rengi"
+msgstr "גוון עור"
+
+msgid "Emoji"
+msgstr "אימוג'י"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "קאומג'י"
+
+msgid "Semboller"
+msgstr "סמלים"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "חיפוש אימוג'י, לחיצה ימנית לשמירה"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "ההרשאה לקריאת התראות Windows כבויה"
+
+msgid "{} bildirim"
+msgstr "{} התראות"
+
+msgid "Gönderildi"
+msgstr "נשלח"
+
+msgid "Gönderiliyor"
+msgstr "שולח"
+
+msgid "Sunucu bulunamadı"
+msgstr "השרת לא נמצא"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "הכתובת או סיסמת האפליקציה לא התקבלו"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "השרת ניתק את החיבור"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "כתובת הנמען לא נראית תקינה"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "יש להזין שוב את סיסמת האפליקציה"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "יש להזין כתובת וסיסמת אפליקציה"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "‏Outlook ו-Hotmail ביטלו סיסמאות אפליקציה, לא ניתן לחבר חשבונות אלה"
+
+msgid "Bağlanıyor"
+msgstr "מתחבר"
+
+msgid "Bu postada yazı yok"
+msgstr "אין טקסט בדואר זה"
+
+msgid "Konu yok"
+msgstr "ללא נושא"
+
+msgid "{} yeni posta"
+msgstr "{} הודעות חדשות"
+
+msgid "Ekler: {}"
+msgstr "קבצים מצורפים: {}"
+
+msgid "Gönder"
+msgstr "שליחה"
+
+msgid "Postanı bağla"
+msgstr "חיבור הדואר שלך"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "המחשב מתחבר ישירות לשרת הדואר. הסיסמה נשמרת בכספת של Windows, אף אחד אחר לא רואה את הדואר שלך."
+
+msgid "Posta adresin"
+msgstr "כתובת הדואר שלך"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "סיסמת אפליקציה (לא הסיסמה הרגילה)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "מאיפה משיגים אותה?"
+
+msgid "Sunucular"
+msgstr "שרתים"
+
+msgid "Yeni posta"
+msgstr "דואר חדש"
+
+msgid "Tarayıcıda aç"
+msgstr "פתיחה בדפדפן"
+
+msgid "Hesaptan çık"
+msgstr "התנתקות"
+
+msgid "Gelen kutusu boş"
+msgstr "תיבת הדואר הנכנס ריקה"
+
+msgid "Okumak için bir posta seç"
+msgstr "בחירת הודעה לקריאה"
+
+msgid "Kime: {}"
+msgstr "אל: {}"
+
+msgid "Kime"
+msgstr "אל"
+
+msgid "Konu"
+msgstr "נושא"
+
+msgid "Cevapla"
+msgstr "מענה"
+
+msgid "Yazını buraya yaz"
+msgstr "כתיבת ההודעה כאן"
+
+msgid "Her şeye baktın"
+msgstr "הכל מעודכן"
+
+msgid "Bildirim ayarları"
+msgstr "הגדרות התראות"
+
+msgid "Rahatsız etme"
+msgstr "נא לא להפריע"
+
+msgid "Hepsini temizle"
+msgstr "ניקוי הכל"
+
+msgid "Bildirim yok"
+msgstr "אין התראות"
+
+msgid "İzin sayfasını aç"
+msgstr "פתיחת דף ההרשאות"
+
+msgid "Bildirimi kaldır"
+msgstr "דחיית ההתראה"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "ההתראות מהמחשב ומהדואר במקום אחד."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "תיבת הדואר הנכנס שלך: קריאה, מענה וכתיבת הודעות חדשות."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "פתיחת חלון אימוג'י, GIF וסמלים."
+
+msgid "Posta"
+msgstr "דואר"
+
+msgid "Bilgisayar"
+msgstr "מחשב"
+
+msgid "Bu deftere ad ver"
+msgstr "שם למחברת זו"
+
+msgid "Defter {}, {} not"
+msgstr "מחברת {}, {} פתקים"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "הוספת פריט, לחיצה על Enter"
+
+msgid "Liste"
+msgstr "רשימת סימון"
+
+msgid "Hatırlat"
+msgstr "תזכורת"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "מתי? לדוגמה מחר 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "לא ניתן להגיע ל-GIF כרגע"
+
+msgid "Güneş arkadaş"
+msgstr "חבר שמש"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "השמש של Solis חיה על הסרגל: קופצת, קורצת, רוקדת למוזיקה וישנה בלילה. לחיצה עליה משמחת אותה."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "תצוגת Solis למקשי עוצמת השמע"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "תיבת עוצמת השמע של Windows לא תופיע, הרמה תוצג באי"
+
+msgid "Sabitlenenler"
+msgstr "מוצמדים"
+
+msgid "Tümü"
+msgstr "הכל"
+
+msgid "Başlat'a sabitle"
+msgstr "הצמד ל\"התחל\""
+
+msgid "Başlat'tan kaldır"
+msgstr "בטל הצמדה מ\"התחל\""
+
+msgid "5 dk sonra"
+msgstr "בעוד 5 דק'"
+
+msgid "Petrol"
+msgstr "פטרול"
+
+msgid "Zeytin"
+msgstr "זית"
+
+msgid "Kehribar"
+msgstr "ענבר"
+
+msgid "Çelik"
+msgstr "פלדה"
+
+msgid "Kum"
+msgstr "חול"
+
+msgid "Gökyüzü"
+msgstr "שמיים"
+
+msgid "Limon"
+msgstr "לימון"
+
+msgid "Kutup ışığı"
+msgstr "זוהר הקוטב"
+
+msgid "Lagün"
+msgstr "לגונה"
+
+msgid "Neon"
+msgstr "ניאון"
+
+msgid "Böğürtlen"
+msgstr "פירות יער"
+
+msgid "Pamuk şeker"
+msgstr "צמר גפן מתוק"
+
+msgid "Limonata"
+msgstr "לימונדה"
+
+msgid "Damla"
+msgstr "טיפה"
+
+msgid "Buğu"
+msgstr "ערפל"
+
+msgid "Billur"
+msgstr "קוורץ"
+
+msgid "Sis"
+msgstr "ערפילית"
+
+msgid "Göl"
+msgstr "אגם"
+
+msgid "Hava"
+msgstr "אוויר"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "תולה אורות צבעוניים לאורך הסרגל"
+
+msgid "Yan uygulamalar"
+msgstr "אפליקציות צד"
+
+msgid "Yan uygulamalar 2"
+msgstr "אפליקציות צד 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "אפליקציות צד 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "אפליקציות שנגררו לכאן."
+
+msgid "Kaldır"
+msgstr "הסרה"
+
+msgid "{} kaldırılsın mı?"
+msgstr "להסיר את {}?"
+
+msgid "Evet, kaldır"
+msgstr "כן, להסיר"
+
+msgid "Başa taşı"
+msgstr "העברה להתחלה"
+
+msgid "Uygulama ayarları"
+msgstr "הגדרות אפליקציה"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "‏Windows לא הסיר אפליקציה זו"
+
+msgid "Enerji tasarrufu"
+msgstr "חיסכון באנרגיה"
+
+msgid "Yapay zekâ limitleri"
+msgstr "מגבלות בינה מלאכותית"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "כמה ממגבלות Claude Code, Codex ו-Antigravity נוצלו. גלול לבחירת תוכנית, לחץ כדי לראות הכל."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "‏Claude Code, Codex או Antigravity (agy) לא נמצאו במחשב זה."
+
+msgid "Soruluyor…"
+msgstr "בודק…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "מתאפס בעוד {}"
+
+msgid "{} saatlik limit"
+msgstr "מגבלה של {} שעות"
+
+msgid "{} günlük limit"
+msgstr "מגבלה של {} ימים"
+
+msgid "Haftalık limit"
+msgstr "מגבלה שבועית"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "לא מחובר, לחיצה להתחברות"
+
+msgid "Şu an cevap vermiyor"
+msgstr "לא מגיב כרגע"
+
+msgid "Hafif mod"
+msgstr "מצב רגוע"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "הקישוטים נשארים ללא תנועה, גם כשחיסכון באנרגיה פעיל"
+
+msgid "Uygulamayı kapat"
+msgstr "סגירת האפליקציה"
+
+msgid "Bar"
+msgstr "סרגל"
+
+msgid "Kısayollar"
+msgstr "קיצורי דרך"
+
+msgid "Genel"
+msgstr "כללי"
+
+msgid "Tuş ata"
+msgstr "הגדרת מקשים"
+
+msgid "Tuşlara bas"
+msgstr "לחיצה על המקשים"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "לחץ על לחצן מימין ולאחר מכן הקש יחד על המקשים הרצויים."
+
+msgid "Düzenlemeyi bitir"
+msgstr "סיום עריכה"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "השתקה או ביטול השתקה של המיקרופון"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "השמעה או השהיה של מוזיקה"
+
+msgid "Sonraki parça"
+msgstr "הרצועה הבאה"
+
+msgid "Önceki parça"
+msgstr "הרצועה הקודמת"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "החזק Ctrl, Alt או Win יחד איתו"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "כל תוכנית צריכה את המקשים האלה"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "המקשים האלה מקלידים {}, בחר מקש אחר"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "‏Windows או תוכנית אחרת משתמשים במקשים האלה"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "בזמן ההתנסות, שורת המשימות והמקשים של Windows נשארים כפי שהם. אפשר לשנות הכל מאוחר יותר בהגדרות."
+
+msgid "Oku"
+msgstr "קריאה"
+
+msgid "Barın yanında"
+msgstr "ליד הסרגל"
+
+msgid "Sol üst köşede"
+msgstr "בפינה השמאלית העליונה"
+
+msgid "Üst ortada"
+msgstr "למעלה במרכז"
+
+msgid "Sağ üst köşede"
+msgstr "בפינה הימנית העליונה"
+
+msgid "Sol alt köşede"
+msgstr "בפינה השמאלית התחתונה"
+
+msgid "Alt ortada"
+msgstr "למטה במרכז"
+
+msgid "Sağ alt köşede"
+msgstr "בפינה הימנית התחתונה"
+
+msgid "Bildirimlerin yeri"
+msgstr "מיקום ההתראות"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "גם צילומי מסך מופיעים כאן. Windows קובע היכן מופיעה התיבה שלו."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "הצגת צילומי מסך שנלקחו"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "הצגת התראות נכנסות"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "לכמה שניות, במקום שבחרת למטה"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "מספר התראות על סמלים"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "נעלם כשפותחים את האפליקציה"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "‏Esc לביטול, Backspace לניקוי"
+
+msgid "Kendi kısayolların"
+msgstr "קיצורי הדרך שלך"
+
+msgid "°C, km/sa"
+msgstr "‏°C, קמ\"ש"
+
+msgid "°F, mil/sa"
+msgstr "‏°F, מייל/שעה"
+
+msgid "{} mil/sa {}"
+msgstr "{} מייל/שעה {}"
+
+msgid "mil/sa {}"
+msgstr "מייל/שעה {}"
+
+msgid "Hava durumu birimi"
+msgstr "יחידות מזג אוויר"
+
+msgid "Bu ekranda gizle"
+msgstr "הסתרה בצג זה"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "מוסתרים בצג זה"
+
+msgid "Klavye dili"
+msgstr "שפת מקלדת"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "מעבר להגדרות שפה ומקלדת"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "השפה שבה מקלידים. לחץ או גלול כדי לעבור למקלדת האחרת."
+
+msgid "Windows'un rengi"
+msgstr "צבע Windows"
+
+msgid "GIF ara"
+msgstr "חיפוש GIF"
+
+msgid "İfade ara"
+msgstr "חיפוש קאומג'י"
+
+msgid "Sembol ara"
+msgstr "חיפוש סמלים"
+
+msgid "Kendi renk geçişin"
+msgstr "מעבר צבעים משלך"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "לחיצה על מקום ריק: נקודה חדשה. גרירה למטה: מחיקה."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "הרכבת צבעי הסרגל בעזרת נקודות"
+
+msgid "Renk noktası {}"
+msgstr "נקודת צבע {}"
+
+msgid "Renk tonu"
+msgstr "גוון"
+
+msgid "Noktayı sil"
+msgstr "מחיקת הנקודה"
+
+msgid "Ters çevir"
+msgstr "היפוך"
+
+msgid "Rastgele"
+msgstr "אקראי"
+
+msgid "Sadece logolar"
+msgstr "סמלים בלבד"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "הסרגל מציג רק אפליקציות; הווידג'טים שלך נשמרים וחוזרים עם סגנון אחר."

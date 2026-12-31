@@ -2,6 +2,7 @@
 //! Windows'unkiler kendi bildirim listesinden okunur, yalnızca bellekte durur.
 
 use std::cell::{Cell, RefCell};
+use std::collections::BTreeMap;
 
 use slint::{Image, ModelRc, VecModel};
 use windows::UI::Notifications::Management::{UserNotificationListener, UserNotificationListenerAccessStatus};
@@ -10,16 +11,20 @@ use windows::Win32::System::Com::{CLSCTX_LOCAL_SERVER, CoCreateInstance, CoTaskM
 use windows::core::{GUID, HRESULT, IUnknown, PCWSTR, PWSTR, Result, interface, w};
 
 use crate::calendar::Date;
+use crate::config::NewsPlace;
 use crate::lang::tr;
+use crate::notice::News;
 use crate::widgets::{Card, Kind};
 use crate::{App, CardState, Flash, NoticeRow, catalog, on_app};
 
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, Default, PartialEq)]
 struct Toast {
     id: u32,
     app: String,
     /// Uygulamayı açan ad.
     aumid: String,
+    /// Bardaki simgesini bulmaya yarayan ad (`catalog::program_of`).
+    program: String,
     title: String,
     text: String,
     time: i64,
@@ -57,6 +62,10 @@ pub struct Inbox {
     watching: Cell<bool>,
     refused: Cell<bool>,
     quiet: Cell<bool>,
+    /// Dinlemeye başlanan an; öncekiler simgelerde sayılmaz.
+    since: Cell<i64>,
+    /// Kullanıcının programa en son baktığı an.
+    seen: RefCell<Vec<(String, i64)>>,
 }
 
 /// 1601'den beri 100 ns → 1970'ten beri saniye.
@@ -69,14 +78,29 @@ fn toast(of: &UserNotification) -> Result<Toast> {
     let mut texts = texts.into_iter().filter_map(|t| t.Text().ok()).map(|t| t.to_string_lossy()).filter(|t| !t.trim().is_empty());
     let title = texts.next().unwrap_or_default();
     let info = of.AppInfo()?;
+    let aumid = info.AppUserModelId().map(|a| a.to_string_lossy()).unwrap_or_default();
     Ok(Toast {
         id: of.Id()?,
         app: info.DisplayInfo()?.DisplayName()?.to_string_lossy(),
-        aumid: info.AppUserModelId().map(|a| a.to_string_lossy()).unwrap_or_default(),
+        program: program(&aumid),
+        aumid,
         title,
         text: texts.collect::<Vec<_>>().join(" "),
         time: seconds(of.CreationTime()?.universal_time),
     })
+}
+
+/// Her okumada kabuğa yeniden sorulmaz.
+fn program(aumid: &str) -> String {
+    static KNOWN: std::sync::Mutex<BTreeMap<String, String>> = std::sync::Mutex::new(BTreeMap::new());
+    if aumid.is_empty() {
+        return String::new();
+    }
+    KNOWN.lock().unwrap_or_else(|e| e.into_inner()).entry(aumid.to_owned()).or_insert_with(|| catalog::program_of(aumid)).clone()
+}
+
+fn now() -> i64 {
+    std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |t| t.as_secs() as i64)
 }
 
 /// `None`: Windows izin vermiyor.
@@ -110,6 +134,7 @@ fn refresh() {
             let found = found.unwrap_or_default();
             if *inbox.toasts.borrow() != found {
                 inbox.toasts.replace(found);
+                app.apps.publish();
             }
             inbox.show(app);
         }),
@@ -149,9 +174,13 @@ impl Inbox {
     /// Widget ya da ada bardayken veya kart açıkken dinler. Bir kez başlayınca sürer;
     /// Windows yalnızca liste değişince haber verir.
     pub fn sync(&self, app: &App) {
-        let told = app.board.shows(Kind::Island) && app.bar.config().show_news;
+        let config = app.bar.config();
+        let told = config.show_badges || config.show_news && (config.news_place != NewsPlace::Bar || app.board.shows(Kind::Island));
         if !(told || app.board.shows(Kind::Notifications) || app.island.visible_cards(app).contains(&Card::Inbox)) {
             return;
+        }
+        if self.since.get() == 0 {
+            self.since.set(now());
         }
         if !self.watching.replace(true)
             && let Some(dir) = std::env::var_os("LOCALAPPDATA").map(|d| std::path::PathBuf::from(d).join("Microsoft\\Windows\\Notifications"))
@@ -176,13 +205,37 @@ impl Inbox {
         let flash = Flash { glyph: "\u{E7F4}".into(), title: crate::matching::one_line(title).into(), text: crate::matching::one_line(text).into(), hue: hue(&toast.app), ..Default::default() };
         let (id, program) = (toast.id, (!toast.aumid.is_empty()).then(|| format!("shell:AppsFolder\\{}", toast.aumid)));
         let opens = program.clone();
-        app.live.news(app, flash, program, Some(Box::new(move |app| {
-            app.inbox.remove(vec![id]);
-            app.inbox.show(app);
-            if let Some(program) = opens {
-                crate::search::open(&program, false);
-            }
-        })));
+        if app.bar.config().news_place != NewsPlace::Bar {
+            // Üstte kimden geldiği, altında yazısı.
+            let (name, detail) = if flash.text.is_empty() { (flash.title, String::new()) } else { (flash.text, flash.title.into()) };
+            let open: crate::notice::Action = Box::new(move |app| app.inbox.open(app, id, opens));
+            let news = News { glyph: "\u{E7F4}", program, name: name.into(), detail, hue: flash.hue, action: Some((tr("Aç"), open)), ..Default::default() };
+            return app.notice.show(app, news);
+        }
+        app.live.news(app, flash, program, Some(Box::new(move |app| app.inbox.open(app, id, opens))));
+    }
+
+    fn open(&self, app: &App, id: u32, program: Option<String>) {
+        self.remove(vec![id]);
+        self.show(app);
+        if let Some(program) = program {
+            crate::search::open(&program, false);
+        }
+    }
+
+    /// Kullanıcı bu programa şu an bakıyor.
+    pub fn looked(&self, program: &str) {
+        let mut seen = self.seen.borrow_mut();
+        match seen.iter_mut().find(|(p, _)| crate::apps::same(p, program)) {
+            Some((_, at)) => *at = now(),
+            None => seen.push((program.to_owned(), now())),
+        }
+    }
+
+    /// Programın bakılmamış bildirimleri. `name`: Başlat'taki adı.
+    pub fn count(&self, program: &str, name: &str) -> i32 {
+        let since = self.seen.borrow().iter().find(|(p, _)| crate::apps::same(p, program)).map_or(self.since.get(), |(_, at)| *at);
+        waiting(&self.toasts.borrow(), program, name, since)
     }
 
     fn items(&self, app: &App) -> Vec<Item> {
@@ -320,6 +373,11 @@ impl Inbox {
     }
 }
 
+fn waiting(toasts: &[Toast], program: &str, name: &str, since: i64) -> i32 {
+    let its = |t: &&Toast| t.time > since && (!program.is_empty() && crate::apps::same(&t.program, program) || !name.is_empty() && t.app.eq_ignore_ascii_case(name));
+    toasts.iter().filter(its).count() as i32
+}
+
 /// Son görülenden sonra gelenlerin en yenisi.
 fn fresh(before: Option<(i64, u32)>, found: &[Toast]) -> Option<&Toast> {
     let before = before?;
@@ -343,8 +401,19 @@ mod tests {
     }
 
     #[test]
+    fn a_program_counts_only_its_own_unseen_notifications() {
+        let toast = |app: &str, program: &str, time| Toast { app: app.into(), program: program.into(), time, ..Default::default() };
+        let all = [toast("Discord", r"C:\D\app-1.0.1\Discord.exe", 5), toast("Discord", r"C:\D\app-1.0.1\Discord.exe", 9), toast("Posta", "", 9)];
+        assert_eq!(waiting(&all, r"C:\D\app-1.0.2\Discord.exe", "", 0), 2);
+        assert_eq!(waiting(&all, r"C:\D\app-1.0.2\Discord.exe", "", 5), 1);
+        assert_eq!(waiting(&all, "shell:AppsFolder\\mail", "Posta", 0), 1);
+        // Adı bilinmeyen pencere, programı bilinmeyen bildirimi üstlenmez.
+        assert_eq!(waiting(&all, "", "", 0), 0);
+    }
+
+    #[test]
     fn only_what_arrives_later_is_told() {
-        let toast = |id, time| Toast { id, time, app: String::new(), aumid: String::new(), title: String::new(), text: String::new() };
+        let toast = |id, time| Toast { id, time, ..Default::default() };
         let all = [toast(3, 30), toast(2, 20), toast(1, 10)];
         assert_eq!(fresh(None, &all), None);
         assert_eq!(fresh(Some((30, 3)), &all), None);

@@ -1,0 +1,3372 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: ms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} mengembalikan {}"
+
+msgid "Yeni ay"
+msgstr "Anak bulan"
+
+msgid "Hilal"
+msgstr "Bulan sabit"
+
+msgid "İlk dördün"
+msgstr "Suku pertama"
+
+msgid "Şişkin ay"
+msgstr "Bulan cembung"
+
+msgid "Dolunay"
+msgstr "Bulan purnama"
+
+msgid "Son dördün"
+msgstr "Suku akhir"
+
+msgid "Günaydın"
+msgstr "Selamat pagi"
+
+msgid "İyi günler"
+msgstr "Selamat tengah hari"
+
+msgid "İyi akşamlar"
+msgstr "Selamat petang"
+
+msgid "İyi geceler"
+msgstr "Selamat malam"
+
+msgid "Londra"
+msgstr "London"
+
+msgid "Seul"
+msgstr "Seoul"
+
+msgid "Sidney"
+msgstr "Sydney"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} j {} min"
+
+msgid "{} g {} sa"
+msgstr "{} h {} j"
+
+msgid "Klasör"
+msgstr "Folder"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Set kepala ini menggunakan penerima USB. Hidupkannya dengan butang sendiri."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Hidupkan sahaja peranti ini, ia akan bersambung sendiri."
+
+msgid "ayrılıyor…"
+msgstr "memutuskan sambungan…"
+
+msgid "bağlanıyor…"
+msgstr "menyambung…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Letakkan peranti anda dalam mod gandingan. Sedang mencari…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Menggandingkan…"
+
+msgid "Bağlandı"
+msgstr "Disambungkan"
+
+msgid "Bağlantı kesildi"
+msgstr "Terputus sambungan"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Tidak dapat menyambung. Pastikan peranti dihidupkan dan berdekatan."
+
+msgid "Eşleştirildi."
+msgstr "Digandingkan."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Tidak dapat menggandingkan. Jika peranti meminta kod, gunakan tetapan Windows daripada ikon gear di bahagian atas kanan."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Tangkapan skrin {}.png"
+
+msgid "Gün doğumu"
+msgstr "Matahari terbit"
+
+msgid "Gün batımı"
+msgstr "Matahari terbenam"
+
+msgid "Gün uzunluğu"
+msgstr "Tempoh siang"
+
+msgid "En yüksek UV"
+msgstr "UV tertinggi"
+
+msgid "Bugün"
+msgstr "Hari ini"
+
+msgid "{}, {} gün"
+msgstr "{}, {} hari"
+
+msgid "Aydınlık"
+msgstr "Bercahaya"
+
+msgid "{} gün kaldı"
+msgstr "{} hari lagi"
+
+msgid "Hissedilen {}"
+msgstr "Rasa seperti {}"
+
+msgid "Nem %{}"
+msgstr "Kelembapan {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/j {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Habuk halus (PM2.5)"
+
+msgid "Toz (PM10)"
+msgstr "Habuk (PM10)"
+
+msgid "Ozon"
+msgstr "Ozon"
+
+msgid "Süre"
+msgstr "Tempoh"
+
+msgid "Bitti"
+msgstr "Selesai"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Jeda"
+
+msgid "Sürdür"
+msgstr "Sambung"
+
+msgid "Bitir"
+msgstr "Tamat"
+
+msgid "Başlat"
+msgstr "Mula"
+
+msgid "Mola"
+msgstr "Rehat"
+
+msgid "Çalışma"
+msgstr "Kerja"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Teruskan secara automatik"
+
+msgid "Sıfırla"
+msgstr "Set semula"
+
+msgid "Durdur"
+msgstr "Henti"
+
+msgid "Kurulu"
+msgstr "Ditetapkan"
+
+msgid "Kapalı"
+msgstr "Mati"
+
+msgid "{} sonra çalacak"
+msgstr "Berdering dalam {}"
+
+msgid "Saat"
+msgstr "Jam"
+
+msgid "Dakika"
+msgstr "Minit"
+
+msgid "Her gün çalsın"
+msgstr "Berdering setiap hari"
+
+msgid "Alarmı kapat"
+msgstr "Matikan penggera"
+
+msgid "Alarmı kur"
+msgstr "Tetapkan penggera"
+
+msgid "sonra mesai bitiyor"
+msgstr "sehingga waktu kerja tamat"
+
+msgid "Bugünkü mesai"
+msgstr "Kerja hari ini"
+
+msgid "Çıkış saati"
+msgstr "Waktu pulang"
+
+msgid "Bugün {}"
+msgstr "Hari ini {}"
+
+msgid "Haber ver"
+msgstr "Beritahu saya"
+
+msgid "Ara verdim"
+msgstr "Saya sudah berehat"
+
+msgid "Adım"
+msgstr "Langkah"
+
+msgid "Artır"
+msgstr "Tambah"
+
+msgid "Azalt"
+msgstr "Kurang"
+
+msgid "Bugün başla"
+msgstr "Mula hari ini"
+
+msgid "{} günlük seri"
+msgstr "Rangkaian {} hari"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Tabiat baharu, tekan Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Baca buku, bersenam… Tandakan setiap hari untuk memanjangkan rangkaian."
+
+msgid "/ {} bardak"
+msgstr "/ {} gelas"
+
+msgid "Günlük hedef"
+msgstr "Sasaran harian"
+
+msgid "{} açık"
+msgstr "Aktif {}"
+
+msgid "İşlemci"
+msgstr "Pemproses"
+
+msgid "Bellek"
+msgstr "Ingatan"
+
+msgid "Ekran kartı"
+msgstr "Kad grafik"
+
+msgid "Disk"
+msgstr "Cakera"
+
+msgid "{} işlem"
+msgstr "{} proses"
+
+msgid "Yerel disk"
+msgstr "Cakera tempatan"
+
+msgid "{} toplam"
+msgstr "{} jumlah"
+
+msgid "{} boş"
+msgstr "{} kosong"
+
+msgid "Bağlantı yok"
+msgstr "Tiada sambungan"
+
+msgid "Bağlı"
+msgstr "Disambungkan"
+
+msgid "Bağlı değil"
+msgstr "Tidak disambungkan"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Disambungkan, tidak melaporkan bateri"
+
+msgid "%{} şarj"
+msgstr "Bateri {}%"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Komputer ini tiada Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Tiada peranti digandingkan. Anda boleh menambahnya daripada anak panah pada jubin Bluetooth dalam panel pantas."
+
+msgid "Gecikmeli"
+msgstr "Lewat"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Harga mungkin lewat"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Tidak dapat mendapatkan harga. Akan dicuba semula sebentar lagi."
+
+msgid "Yükleniyor…"
+msgstr "Memuatkan…"
+
+msgid "Okunuyor…"
+msgstr "Membaca…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Emas"
+
+msgid "ALTIN"
+msgstr "EMAS"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Klik baris untuk menyalin hasil."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Tidak dapat mendapatkan berita. Akan dicuba semula sebentar lagi."
+
+msgid "Son indirilenler"
+msgstr "Muat turun terkini"
+
+msgid "Son dosyalar"
+msgstr "Fail terkini"
+
+msgid "Henüz dosya yok"
+msgstr "Belum ada fail"
+
+msgid "Aç"
+msgstr "Buka"
+
+msgid "Hepsi bitti"
+msgstr "Semua selesai"
+
+msgid "{} iş kaldı"
+msgstr "{} tugas lagi"
+
+msgid "Yerel IP"
+msgstr "IP tempatan"
+
+msgid "Ağ geçidi"
+msgstr "Get laluan"
+
+msgid "Bağlantı hızı"
+msgstr "Kelajuan pautan"
+
+msgid "Gecikme"
+msgstr "Kependaman"
+
+msgid "Cevap yok"
+msgstr "Tiada jawapan"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Menunggu maklumat cuaca…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Mula-mula masukkan bandar anda pada kad \"Ramalan lima hari\"."
+
+msgid "düşük"
+msgstr "rendah"
+
+msgid "orta"
+msgstr "sederhana"
+
+msgid "yüksek"
+msgstr "tinggi"
+
+msgid "çok yüksek"
+msgstr "sangat tinggi"
+
+msgid "aşırı"
+msgstr "melampau"
+
+msgid "Aynı saat"
+msgstr "Waktu sama"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} j{} {}"
+
+msgid "ileri"
+msgstr "ke hadapan"
+
+msgid "geri"
+msgstr "ke belakang"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Tetapan"
+
+msgid "settings windows"
+msgstr "tetapan settings windows"
+
+msgid "Ekran"
+msgstr "Paparan"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "resolusi skala monitor kadar segar semula skrin display"
+
+msgid "Gece ışığı"
+msgstr "Cahaya malam"
+
+msgid "mavi ışık night light"
+msgstr "cahaya biru night light"
+
+msgid "Ses"
+msgstr "Bunyi"
+
+msgid "hoparlör mikrofon sound"
+msgstr "pembesar suara mikrofon audio sound"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Pengadun kelantangan"
+
+msgid "uygulama sesi mixer"
+msgstr "kelantangan aplikasi mixer"
+
+msgid "Bildirimler"
+msgstr "Pemberitahuan"
+
+msgid "rahatsız etme notifications"
+msgstr "jangan ganggu pemberitahuan notifications"
+
+msgid "Güç ve pil"
+msgstr "Kuasa & bateri"
+
+msgid "uyku ekran kapanma power"
+msgstr "tidur skrin padam kuasa power"
+
+msgid "Depolama"
+msgstr "Storan"
+
+msgid "disk alanı temizlik storage"
+msgstr "ruang cakera pembersihan storan storage"
+
+msgid "Çoklu görev"
+msgstr "Berbilang tugas"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "lekat tetingkap desktop maya multitasking"
+
+msgid "Pano"
+msgstr "Papan keratan"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "salin sejarah papan keratan clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Perihal"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "nama komputer versi pemproses sistem about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth & peranti"
+
+msgid "kulaklık eşleştir"
+msgstr "fon kepala ganding pair"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Pencetak & pengimbas"
+
+msgid "Fare"
+msgstr "Tetikus"
+
+msgid "imleç hızı mouse"
+msgstr "kelajuan kursor penuding tetikus mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Pad sentuh"
+
+msgid "Klavye ve yazma"
+msgstr "Penaipan"
+
+msgid "typing keyboard"
+msgstr "menaip papan kekunci keyboard typing"
+
+msgid "Ağ ve internet"
+msgstr "Rangkaian & internet"
+
+msgid "network bağlantı"
+msgstr "rangkaian sambungan network"
+
+msgid "kablosuz wifi internet"
+msgstr "wayarles wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "berwayar ip dns"
+
+msgid "Mobil etkin nokta"
+msgstr "Tempat liputan mudah alih"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot kongsi internet"
+
+msgid "Kişiselleştirme"
+msgstr "Pemperibadian"
+
+msgid "tema personalization"
+msgstr "tema pemperibadian personalization"
+
+msgid "Arka plan"
+msgstr "Latar belakang"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "kertas dinding wallpaper"
+
+msgid "Renkler"
+msgstr "Warna"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "mod gelap cerah aksen warna colors"
+
+msgid "Kilit ekranı"
+msgstr "Skrin kunci"
+
+msgid "Yazı tipleri"
+msgstr "Fon"
+
+msgid "Yüklü uygulamalar"
+msgstr "Aplikasi dipasang"
+
+msgid "kaldır sil program ekle apps"
+msgstr "nyahpasang padam tambah program aplikasi apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Aplikasi lalai"
+
+msgid "tarayıcı default apps"
+msgstr "pelayar aplikasi lalai default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Aplikasi permulaan"
+
+msgid "açılışta startup"
+msgstr "lancar semasa log masuk startup"
+
+msgid "Hesap bilgileri"
+msgstr "Maklumat anda"
+
+msgid "account kullanıcı"
+msgstr "akaun pengguna account"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Pilihan log masuk"
+
+msgid "parola pin parmak izi"
+msgstr "kata laluan pin cap jari"
+
+msgid "Tarih ve saat"
+msgstr "Tarikh & masa"
+
+msgid "saat dilimi time"
+msgstr "zon masa jam time"
+
+msgid "Dil ve bölge"
+msgstr "Bahasa & rantau"
+
+msgid "language klavye düzeni"
+msgstr "bahasa susun atur papan kekunci language"
+
+msgid "Oyun modu"
+msgstr "Mod permainan"
+
+msgid "Erişilebilirlik"
+msgstr "Kebolehcapaian"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "pembesar saiz teks kebolehcapaian accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Privasi & keselamatan"
+
+msgid "izinler privacy"
+msgstr "kebenaran privasi privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Keselamatan Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "virus defender antivirus keselamatan security"
+
+msgid "güncelleme güncelle"
+msgstr "kemas kini updates"
+
+msgid "Kurtarma"
+msgstr "Pemulihan"
+
+msgid "sıfırla format recovery"
+msgstr "set semula format pemulihan recovery"
+
+msgid "Kopyala"
+msgstr "Salin"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Disembunyikan, mungkin kata laluan"
+
+msgid "{} satır"
+msgstr "{} baris"
+
+msgid "{} dosya"
+msgstr "{} fail"
+
+msgid "Dosya"
+msgstr "Fail"
+
+msgid "Yapıştırılamadı"
+msgstr "Tidak dapat menampal"
+
+msgid "Dolar"
+msgstr "Dolar"
+
+msgid "Sterlin"
+msgstr "Paun"
+
+msgid "Gram altın"
+msgstr "Gram emas"
+
+msgid "Gün"
+msgstr "Hari"
+
+msgid "Hafta"
+msgstr "Minggu"
+
+msgid "Ay"
+msgstr "Bulan"
+
+msgid "Yıl"
+msgstr "Tahun"
+
+msgid "fiyat bulunamadı"
+msgstr "harga tidak ditemui"
+
+msgid "Klasör dolu"
+msgstr "Folder penuh"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Ia memuatkan paling banyak {} aplikasi"
+
+msgid "Ekle"
+msgstr "Tambah"
+
+msgid "Klasörden bara taşı"
+msgstr "Alih dari folder ke bar"
+
+msgid "Klasörden sil"
+msgstr "Alih keluar dari folder"
+
+msgid "Aç ve adını değiştir"
+msgstr "Buka dan namakan semula"
+
+msgid "Uygulama ekle"
+msgstr "Tambah aplikasi"
+
+msgid "Klasörü dağıt"
+msgstr "Leraikan folder"
+
+msgid "Hangi klasöre?"
+msgstr "Ke folder mana?"
+
+msgid "Yeni klasör"
+msgstr "Folder baharu"
+
+msgid "Cevap çok büyük"
+msgstr "Jawapan terlalu besar"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} tugas sedang menunggu"
+
+msgid "Şehir seç"
+msgstr "Pilih bandar"
+
+msgid "Ulaşılamadı"
+msgstr "Tidak tersedia"
+
+msgid "Aranıyor…"
+msgstr "Sedang mencari…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Tiada tempat ditemui dengan nama ini."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Tidak dapat menghubungi perkhidmatan cuaca."
+
+msgid "Hava durumu alınamadı."
+msgstr "Tidak dapat mendapatkan cuaca."
+
+msgid "Dün"
+msgstr "Semalam"
+
+msgid "Yarın"
+msgstr "Esok"
+
+msgid "Renk kopyalanamadı"
+msgstr "Tidak dapat menyalin warna"
+
+msgid "Renk kopyalandı"
+msgstr "Warna disalin"
+
+msgid "Yazı bulunamadı"
+msgstr "Tiada teks ditemui"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Cuba pilih kawasan yang lebih besar sedikit"
+
+msgid "Yazı kopyalandı"
+msgstr "Teks disalin"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Tidak dapat menyalin teks"
+
+msgid "Yazı okunamadı"
+msgstr "Tidak dapat membaca teks"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Tiada bahasa pengecaman teks dipasang dalam Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Kawasan yang dipilih terlalu besar"
+
+msgid "Şarj oluyor"
+msgstr "Sedang mengecas"
+
+msgid "Pille çalışıyor"
+msgstr "Menggunakan bateri"
+
+msgid "Pil"
+msgstr "Bateri"
+
+msgid "Masaüstünü göster"
+msgstr "Tunjukkan desktop"
+
+msgid "Hepsi"
+msgstr "Semua"
+
+msgid "En çok 3 simge"
+msgstr "Sehingga 3 ikon"
+
+msgid "En çok 5 simge"
+msgstr "Sehingga 5 ikon"
+
+msgid "En çok 8 simge"
+msgstr "Sehingga 8 ikon"
+
+msgid "En çok 12 simge"
+msgstr "Sehingga 12 ikon"
+
+msgid "Yalnızca kapak"
+msgstr "Kulit sahaja"
+
+msgid "Kısa"
+msgstr "Pendek"
+
+msgid "Orta"
+msgstr "Sederhana"
+
+msgid "Uzun"
+msgstr "Panjang"
+
+msgid "Dar"
+msgstr "Sempit"
+
+msgid "Geniş"
+msgstr "Lebar"
+
+msgid "Çok geniş"
+msgstr "Sangat lebar"
+
+msgid "Bir saat"
+msgstr "Satu jam"
+
+msgid "İki saat"
+msgstr "Dua jam"
+
+msgid "Üç saat"
+msgstr "Tiga jam"
+
+msgid "Yalnızca sayı"
+msgstr "Nombor sahaja"
+
+msgid "Yalnızca grafik"
+msgstr "Graf sahaja"
+
+msgid "Yazısız"
+msgstr "Tanpa teks"
+
+msgid "Yalnızca simge"
+msgstr "Ikon sahaja"
+
+msgid "Kendiliğinden"
+msgstr "Automatik"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Seret tepinya untuk ubah saiz"
+
+msgid "Kartını aç"
+msgstr "Buka kadnya"
+
+msgid "Paneli aç"
+msgstr "Buka panel"
+
+msgid "Windows tepsisini göster"
+msgstr "Tunjukkan dulang Windows"
+
+msgid "Baştan başlat"
+msgstr "Mula semula"
+
+msgid "Bir bardak azalt"
+msgstr "Kurangkan satu gelas"
+
+msgid "Hisse listesini düzenle"
+msgstr "Edit senarai saham"
+
+msgid "Genişlik"
+msgstr "Lebar"
+
+msgid "Bardan kaldır"
+msgstr "Alih keluar dari bar"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Tetapan tarikh & masa"
+
+msgid "Ses ayarlarına git"
+msgstr "Tetapan bunyi"
+
+msgid "Ekran ayarlarına git"
+msgstr "Tetapan paparan"
+
+msgid "Renk ayarlarına git"
+msgstr "Tetapan warna"
+
+msgid "Ağ ayarlarına git"
+msgstr "Tetapan rangkaian"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Tetapan Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Tetapan kuasa"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Tetapan pemberitahuan"
+
+msgid "Pano ayarlarına git"
+msgstr "Tetapan papan keratan"
+
+msgid "Depolama ayarlarına git"
+msgstr "Tetapan storan"
+
+msgid "Ayarlara git"
+msgstr "Buka tetapan"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Buka Pengurus Tugas"
+
+msgid "Profiller"
+msgstr "Profil"
+
+msgid "Profil ekle veya sil"
+msgstr "Tambah atau padam profil"
+
+msgid "Pencere düzenleri"
+msgstr "Susun atur tetingkap"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Simpan atau padam susun atur"
+
+msgid "Barı düzenle"
+msgstr "Edit bar"
+
+msgid "Görev Yöneticisi"
+msgstr "Pengurus Tugas"
+
+msgid "Solis'i kapat"
+msgstr "Tutup Solis"
+
+msgid "Yeni pencere"
+msgstr "Tetingkap baharu"
+
+msgid "Yönetici olarak aç"
+msgstr "Jalankan sebagai pentadbir"
+
+msgid "Dosya konumunu aç"
+msgstr "Buka lokasi fail"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Nyahpin"
+
+msgid "Bara sabitle"
+msgstr "Pin ke bar"
+
+msgid "Klasöre koy"
+msgstr "Letak dalam folder"
+
+msgid "Geri getir"
+msgstr "Pulihkan"
+
+msgid "Küçült"
+msgstr "Kecilkan"
+
+msgid "Önceki boyuta getir"
+msgstr "Pulih ke bawah"
+
+msgid "Ekranı kapla"
+msgstr "Besarkan"
+
+msgid "Pencereyi kapat"
+msgstr "Tutup tetingkap"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Tutup semua {} tetingkap"
+
+msgid "Kapanmaya zorla"
+msgstr "Paksa keluar"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Kerja yang belum disimpan akan hilang"
+
+msgid "Evet, zorla kapat"
+msgstr "Ya, paksa keluar"
+
+msgid "Vazgeç"
+msgstr "Batal"
+
+msgid "Arka planda çalışan yok"
+msgstr "Tiada yang berjalan di latar belakang"
+
+msgid "Sistem sesleri"
+msgstr "Bunyi sistem"
+
+msgid "Gündem"
+msgstr "Berita utama"
+
+msgid "Dünya"
+msgstr "Dunia"
+
+msgid "Ekonomi"
+msgstr "Perniagaan"
+
+msgid "Spor"
+msgstr "Sukan"
+
+msgid "Bilim ve teknoloji"
+msgstr "Sains & teknologi"
+
+msgid "Sağlık"
+msgstr "Kesihatan"
+
+msgid "Kültür ve sanat"
+msgstr "Budaya & seni"
+
+msgid "Profil eklenemedi"
+msgstr "Tidak dapat menambah profil"
+
+msgid "En çok {} profil olabilir"
+msgstr "Anda boleh mempunyai sehingga {} profil"
+
+msgid "Açık"
+msgstr "Hidup"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Simpan bar dengan nama baharu, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Bar seperti sekarang akan menjadi profil pertama anda. Kemudian tambah profil kedua dan ubah bar. Setiap profil mengingati tetapannya sendiri."
+
+msgid "Ağ"
+msgstr "Rangkaian"
+
+msgid "Ses çıkışı"
+msgstr "Output audio"
+
+msgid "Güç modu"
+msgstr "Mod kuasa"
+
+msgid "Koyu mod"
+msgstr "Mod gelap"
+
+msgid "Uyanık tut"
+msgstr "Kekal aktif"
+
+msgid "Mikrofon"
+msgstr "Mikrofon"
+
+msgid "Ekran alıntısı"
+msgstr "Potongan skrin"
+
+msgid "Yansıt"
+msgstr "Unjur"
+
+msgid "Odaklan"
+msgstr "Fokus"
+
+msgid "Simgeler"
+msgstr "Ikon"
+
+msgid "Ekranı kapat"
+msgstr "Matikan skrin"
+
+msgid "Masaüstü"
+msgstr "Desktop"
+
+msgid "Kilitle"
+msgstr "Kunci"
+
+msgid "Dosyalar"
+msgstr "Fail"
+
+msgid "Kopyalandı."
+msgstr "Disalin."
+
+msgid "Kopyalandı"
+msgstr "Disalin"
+
+msgid "Yeni cihaz ekle"
+msgstr "Tambah peranti baharu"
+
+msgid "Ağları yeniden ara"
+msgstr "Cari rangkaian semula"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi dimatikan"
+
+msgid "Alıcı yok"
+msgstr "Tiada penyesuai"
+
+msgid "Cihaz yok"
+msgstr "Tiada peranti"
+
+msgid "Verimli"
+msgstr "Cekap"
+
+msgid "Dengeli"
+msgstr "Seimbang"
+
+msgid "Performans"
+msgstr "Prestasi"
+
+msgid "Bilinmiyor"
+msgstr "Tidak diketahui"
+
+msgid "Uyumayacak"
+msgstr "Tidak akan tidur"
+
+msgid "Takılı değil"
+msgstr "Tidak disambungkan ke kuasa"
+
+msgid "{} dakika"
+msgstr "{} minit"
+
+msgid "Görünüyor"
+msgstr "Kelihatan"
+
+msgid "Gizli"
+msgstr "Tersembunyi"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Disambungkan, klik untuk putuskan"
+
+msgid "Parolalı"
+msgstr "Dilindungi"
+
+msgid "Parolasız"
+msgstr "Terbuka"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Berwayar, internet tersedia"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Berwayar, tiada internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi dimatikan."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Tiada sambungan rangkaian."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Klik alamat untuk menyalinnya."
+
+msgid "{}, şarj %{}"
+msgstr "{}, bateri {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Tiada penyesuai Bluetooth ditemui pada komputer ini."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth dimatikan."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Tiada peranti digandingkan."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Klik untuk menggandingkan"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Tiada output audio dipasang."
+
+msgid "Güç planı"
+msgstr "Pelan kuasa"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Tiada paparan kedua disambungkan."
+
+msgid "Yeni cihaz"
+msgstr "Peranti baharu"
+
+msgid "Güç"
+msgstr "Kuasa"
+
+msgid "Az önce"
+msgstr "Baru sahaja"
+
+msgid "{} dk önce"
+msgstr "{} min lalu"
+
+msgid "{} sa önce"
+msgstr "{} j lalu"
+
+msgid "{} gün önce"
+msgstr "{} hari lalu"
+
+msgid "Düzen kaydedilemedi"
+msgstr "Tidak dapat menyimpan susun atur"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Anda boleh mempunyai sehingga {} susun atur"
+
+msgid "Açılıyor"
+msgstr "Membuka"
+
+msgid "Yerleşti"
+msgstr "Di tempatnya"
+
+msgid "{} pencere"
+msgstr "{} tetingkap"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Namakan susun atur, tekan Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Skrin PC sahaja"
+
+msgid "Yinele"
+msgstr "Pendua"
+
+msgid "Genişlet"
+msgstr "Lanjutkan"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Skrin kedua sahaja"
+
+msgid "En iyi güç verimliliği"
+msgstr "Kecekapan kuasa terbaik"
+
+msgid "En iyi performans"
+msgstr "Prestasi terbaik"
+
+msgid "Sesi kapat veya aç"
+msgstr "Redam atau nyahredam"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "bunyi kelantangan senyap redam mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Togol mod gelap"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "tema cerah gelap mod dark"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Togol cahaya malam"
+
+msgid "gece ışığı mavi göz"
+msgstr "cahaya biru mata malam night light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Kekalkan komputer aktif"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "tidur kekal aktif caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "paparan monitor skrin padam"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Kunci komputer"
+
+msgid "kilitle kilit lock"
+msgstr "kunci lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "kecilkan semua tetingkap desktop"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Mula atau jeda Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "fokus kerja pemasa pomodoro timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Hasil bagi {}. Enter untuk menyalin."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Pemasa: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter untuk mula"
+
+msgid "Parlaklık"
+msgstr "Kecerahan"
+
+msgid "Enter uygular"
+msgstr "Enter untuk guna"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter untuk menyalin."
+
+msgid "Kurlar alınıyor…"
+msgstr "Mendapatkan kadar pertukaran…"
+
+msgid "Birazdan burada görünür"
+msgstr "Akan muncul di sini sebentar lagi"
+
+msgid "Komut"
+msgstr "Perintah"
+
+msgid "Uygulama"
+msgstr "Aplikasi"
+
+msgid "Windows ayarı"
+msgstr "Tetapan Windows"
+
+msgid "Web'de ara: {}"
+msgstr "Cari di web: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Dibuka dalam pelayar lalai anda"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Tambah ke tugasan: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Ke senarai dalam pulau dinamik"
+
+msgid "Bugün boş"
+msgstr "Tiada apa-apa hari ini"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Lepaskan fail pada bar dan ia akan menunggu di sini. Kemudian seret ke mana sahaja anda mahu."
+
+msgid "Boşalt"
+msgstr "Kosongkan"
+
+msgid "Yapıştırıldı"
+msgstr "Ditampal"
+
+msgid "Eklenemedi"
+msgstr "Tidak dapat menambah"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Tiada teks yang boleh digunakan pada papan keratan"
+
+msgid "Eklenmedi"
+msgstr "Tidak ditambah"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Mungkin kata laluan. Jika bukan, tampalkannya ke dalam kotak pada kad."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Teks pada papan keratan terlalu panjang"
+
+msgid "Metin kopyalanamadı"
+msgstr "Tidak dapat menyalin teks"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Cebisan baharu, tekan Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Tambah apa yang sering anda taip: alamat, tandatangan, jawapan siap. Satu klik menampalnya di tempat anda menaip."
+
+msgid "Panodakini ekle"
+msgstr "Tambah dari papan keratan"
+
+msgid "Alt"
+msgstr "Bawah"
+
+msgid "Üst"
+msgstr "Atas"
+
+msgid "Sol"
+msgstr "Kiri"
+
+msgid "Sağ"
+msgstr "Kanan"
+
+msgid "Barın yeri"
+msgstr "Kedudukan bar"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Sembunyikan bar tugas Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Ia akan kembali apabila Solis ditutup"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Sembunyikan apabila tetingkap dibesarkan"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Alihkan tetikus ke tepi skrin untuk memaparkannya semula"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Kekunci Win membuka Aplikasi"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Apabila dimatikan, ia membuka menu Mula Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis memaparkan Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Dengan butang carian dan tutup"
+
+msgid "Her widget kendi renginde"
+msgstr "Setiap widget dalam warna sendiri"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Apabila dimatikan, semua menggunakan warna aksen"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Pastikan tolok sentiasa aktif"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Apabila dimatikan, ia dikemas kini semasa tetikus berada di atas bar"
+
+msgid "Masaüstü düğmesi"
+msgstr "Butang desktop"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Jalur nipis di hujung bar"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Bunyi untuk penggera dan pemasa"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Bunyi pendek apabila masa tamat"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Mula bersama komputer"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Bar sedia apabila anda log masuk"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Bar pada setiap paparan"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Pada setiap satu apabila beberapa paparan disambungkan"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis membuka Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Salinan kekal dalam ingatan, yang dipin akan disimpan"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Seret dari situ ke mana sahaja"
+
+msgid "Otomatik"
+msgstr "Automatik"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Tiada tetingkap atau aplikasi sedemikian"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Belum dibuka, lepaskan untuk membukanya"
+
+msgid "Duvar kağıdı"
+msgstr "Kertas dinding"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Kertas dinding, cerah"
+
+msgid "Windows'a uyan"
+msgstr "Ikut Windows"
+
+msgid "Cam"
+msgstr "Kaca"
+
+msgid "Cam, açık"
+msgstr "Kaca, cerah"
+
+msgid "Grafit"
+msgstr "Grafit"
+
+msgid "Tam siyah"
+msgstr "Hitam tulen"
+
+msgid "Gece mavisi"
+msgstr "Tengah malam"
+
+msgid "Orman"
+msgstr "Hutan"
+
+msgid "Mürdüm"
+msgstr "Plum"
+
+msgid "Kahve"
+msgstr "Kopi"
+
+msgid "Vişne"
+msgstr "Ceri"
+
+msgid "Kâğıt"
+msgstr "Kertas"
+
+msgid "Bulut"
+msgstr "Awan"
+
+msgid "Nane"
+msgstr "Pudina"
+
+msgid "Lavanta"
+msgstr "Lavender"
+
+msgid "Şeftali"
+msgstr "Pic"
+
+msgid "Gül"
+msgstr "Mawar"
+
+msgid "Temanınki"
+msgstr "Dari tema"
+
+msgid "Mavi"
+msgstr "Biru"
+
+msgid "Turkuaz"
+msgstr "Hijau kebiruan"
+
+msgid "Yeşil"
+msgstr "Hijau"
+
+msgid "Sarı"
+msgstr "Kuning"
+
+msgid "Turuncu"
+msgstr "Jingga"
+
+msgid "Kırmızı"
+msgstr "Merah"
+
+msgid "Pembe"
+msgstr "Merah jambu"
+
+msgid "Mor"
+msgstr "Ungu"
+
+msgid "Renksiz"
+msgstr "Polos"
+
+msgid "Yumuşak"
+msgstr "Lembut"
+
+msgid "Yuvarlak"
+msgstr "Bulat"
+
+msgid "Köşeli"
+msgstr "Tajam"
+
+msgid "Adacıklar"
+msgstr "Pulau-pulau"
+
+msgid "Tek şerit"
+msgstr "Jalur"
+
+msgid "Zeminsiz"
+msgstr "Kosong"
+
+msgid "Klasik"
+msgstr "Klasik"
+
+msgid "Zar at"
+msgstr "Baling dadu"
+
+msgid "Yazı tura"
+msgstr "Lontar syiling"
+
+msgid "Karar ver"
+msgstr "Buat keputusan"
+
+msgid "gün"
+msgstr "hari"
+
+msgid "yılbaşına"
+msgstr "ke tahun baharu"
+
+msgid "{} gün"
+msgstr "{} hari"
+
+msgid "Mola zamanı"
+msgstr "Masa untuk berehat"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro tamat"
+
+msgid "Çalışma zamanı"
+msgstr "Masa untuk bekerja"
+
+msgid "Mola bitti"
+msgstr "Rehat tamat"
+
+msgid "çalış"
+msgstr "kerja"
+
+msgid "mola"
+msgstr "rehat"
+
+msgid "DİSK"
+msgstr "CAKERA"
+
+msgid "işlem"
+msgstr "proses"
+
+msgid "boş"
+msgstr "kosong"
+
+msgid "{} disk"
+msgstr "{} cakera"
+
+msgid "Dosya yok"
+msgstr "Tiada fail"
+
+msgid "Habere ulaşılamadı"
+msgstr "Berita tidak tersedia"
+
+msgid "Yazı yok"
+msgstr "Tiada teks"
+
+msgid "Gizli yazı"
+msgstr "Teks tersembunyi"
+
+msgid "Biraz ara ver"
+msgstr "Rehat sekejap"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Anda telah bekerja selama {} minit berterusan"
+
+msgid "Kapat"
+msgstr "Tutup"
+
+msgid "Yok"
+msgstr "Tiada"
+
+msgid "Sessiz"
+msgstr "Diredam"
+
+msgid "İş yok"
+msgstr "Tiada tugas"
+
+msgid "bugün"
+msgstr "hari ini"
+
+msgid "yarın"
+msgstr "esok"
+
+msgid "gecikti"
+msgstr "terlewat"
+
+msgid "Tarihli iş yok"
+msgstr "Tiada tugas bertarikh"
+
+msgid "{}, {} sonra"
+msgstr "{}, dalam {}"
+
+msgid "yağış"
+msgstr "hujan"
+
+msgid "HKİ {}"
+msgstr "IKU {}"
+
+msgid "Ölçüm yok"
+msgstr "Tiada bacaan"
+
+msgid "doğuş"
+msgstr "terbit"
+
+msgid "batış"
+msgstr "terbenam"
+
+msgid "Süre doldu"
+msgstr "Masa tamat"
+
+msgid "Not ekle"
+msgstr "Tambah nota"
+
+msgid "kapalı"
+msgstr "mati"
+
+msgid "{} çıkış"
+msgstr "{} tamat"
+
+msgid "Mesai bitti"
+msgstr "Waktu kerja tamat"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Tambah tabiat"
+
+msgid "Yazı"
+msgstr "Kepala"
+
+msgid "Tura"
+msgstr "Bunga"
+
+msgid "Evet"
+msgstr "Ya"
+
+msgid "Hayır"
+msgstr "Tidak"
+
+msgid "Bir bardak ekle"
+msgstr "Tambah satu gelas"
+
+msgid "Bakılıyor…"
+msgstr "Menyemak…"
+
+msgid "İndiriliyor…"
+msgstr "Memuat turun…"
+
+msgid "{} hazır"
+msgstr "{} sedia"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Anda menggunakan versi terkini"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Tidak dapat membaca versi yang diterbitkan"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Belum ada versi diterbitkan"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub mengembalikan {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Fail yang dimuat turun rosak, ia tidak dipasang"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Tidak dapat meletakkan versi baharu di tempatnya"
+
+msgid "İyi"
+msgstr "Baik"
+
+msgid "Makul"
+msgstr "Sederhana"
+
+msgid "Kötü"
+msgstr "Kurang baik"
+
+msgid "Çok kötü"
+msgstr "Sangat tidak baik"
+
+msgid "Tehlikeli"
+msgstr "Berbahaya"
+
+msgid "Güneşli"
+msgstr "Cerah"
+
+msgid "Parçalı bulutlu"
+msgstr "Sebahagiannya mendung"
+
+msgid "Az bulutlu"
+msgstr "Kebanyakannya cerah"
+
+msgid "Bulutlu"
+msgstr "Mendung"
+
+msgid "Sisli"
+msgstr "Berkabus"
+
+msgid "Çisenti"
+msgstr "Gerimis"
+
+msgid "Yağmurlu"
+msgstr "Hujan"
+
+msgid "Karlı"
+msgstr "Bersalji"
+
+msgid "Sağanak yağışlı"
+msgstr "Hujan lebat"
+
+msgid "Fırtınalı"
+msgstr "Ribut"
+
+msgid "Temel"
+msgstr "Asas"
+
+msgid "Saatler"
+msgstr "Jam"
+
+msgid "Hava durumu"
+msgstr "Cuaca"
+
+msgid "Üretkenlik"
+msgstr "Produktiviti"
+
+msgid "Sistem"
+msgstr "Sistem"
+
+msgid "Finans"
+msgstr "Kewangan"
+
+msgid "Haber"
+msgstr "Berita"
+
+msgid "Uygulama ve dosya"
+msgstr "Aplikasi & fail"
+
+msgid "Ses ve ekran"
+msgstr "Bunyi & paparan"
+
+msgid "Araçlar"
+msgstr "Alatan"
+
+msgid "Açık pencereler"
+msgstr "Tetingkap terbuka"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Ikon tetingkap terbuka anda."
+
+msgid "Uygulamalar"
+msgstr "Aplikasi"
+
+msgid "Dinamik ada"
+msgstr "Pulau dinamik"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Jam, muzik dan pemasa. Klik untuk membuka panel."
+
+msgid "Uygulama aramasını açar."
+msgstr "Membuka carian aplikasi."
+
+msgid "Arama kutusu"
+msgstr "Kotak carian"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Mencari aplikasi, fail dan tetapan."
+
+msgid "Hızlı panel"
+msgstr "Panel pantas"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Rangkaian, Bluetooth, bunyi dan kecerahan. Tatal untuk menukar kelantangan."
+
+msgid "Tepsi"
+msgstr "Dulang"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Aplikasi yang berjalan di latar belakang."
+
+msgid "Düzenle"
+msgstr "Edit"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Membuka editor bar."
+
+msgid "Ayraç"
+msgstr "Pembahagi"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Garis nipis antara dua widget."
+
+msgid "Ayraç 2"
+msgstr "Pembahagi 2"
+
+msgid "Ayraç 3"
+msgstr "Pembahagi 3"
+
+msgid "Boşluk"
+msgstr "Ruang"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Ruang kosong antara dua widget."
+
+msgid "Boşluk 2"
+msgstr "Ruang 2"
+
+msgid "Saat ve tarih"
+msgstr "Jam & tarikh"
+
+msgid "Saat ve tarih."
+msgstr "Masa dan tarikh."
+
+msgid "Saniyeli saat"
+msgstr "Jam bersaat"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Masa bersama saat."
+
+msgid "Akrepli saat"
+msgstr "Jam analog"
+
+msgid "Küçük akrepli saat."
+msgstr "Jam kecil berjarum."
+
+msgid "Yaprak saat"
+msgstr "Jam selak"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Jam selak seperti di stesen kereta api lama."
+
+msgid "Yazıyla saat"
+msgstr "Jam dalam perkataan"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Menulis masa dalam perkataan."
+
+msgid "İkili saat"
+msgstr "Jam perduaan"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Jam dan minit menggunakan lampu, bukan digit."
+
+msgid "Dünya saati"
+msgstr "Jam dunia"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Masa di bandar lain. Tatal untuk tukar, klik untuk lihat semua."
+
+msgid "Dünya ortak saati."
+msgstr "Masa universal terkoordinat."
+
+msgid "Takvim yaprağı"
+msgstr "Helaian kalendar"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Hari dan tarikh hari ini."
+
+msgid "Hafta numarası"
+msgstr "Nombor minggu"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Minggu ke berapa dalam setahun."
+
+msgid "Günün ilerleyişi"
+msgstr "Kemajuan hari"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Berapa peratus hari ini telah berlalu."
+
+msgid "Yılın ilerleyişi"
+msgstr "Kemajuan tahun"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Berapa peratus tahun ini telah berlalu."
+
+msgid "Yılbaşına kalan"
+msgstr "Kira detik tahun baharu"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Bilangan hari lagi hingga tahun baharu."
+
+msgid "Ay evresi"
+msgstr "Fasa bulan"
+
+msgid "Ayın bu geceki hali."
+msgstr "Keadaan bulan malam ini."
+
+msgid "Kronometre"
+msgstr "Jam randik"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Klik untuk buka, klik tengah untuk mula atau henti."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Klik untuk pilih masa, klik tengah untuk hidupkan atau matikan."
+
+msgid "Mesai bitimi"
+msgstr "Tamat waktu kerja"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Masa yang tinggal hingga waktu kerja tamat. Klik untuk tetapkan jam."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Suhu semasa dan ramalan setiap jam."
+
+msgid "Yarının havası"
+msgstr "Cuaca esok"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Suhu tertinggi dan terendah esok."
+
+msgid "Saatlik hava"
+msgstr "Cuaca setiap jam"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Cuaca untuk empat jam berikutnya."
+
+msgid "Yağış ihtimali"
+msgstr "Kebarangkalian hujan"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Kebarangkalian hujan tertinggi dalam beberapa jam akan datang."
+
+msgid "Rüzgar"
+msgstr "Angin"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Kelajuan dan arah angin."
+
+msgid "Nem"
+msgstr "Kelembapan"
+
+msgid "Havadaki nem oranı."
+msgstr "Kadar kelembapan udara."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Indeks UV tertinggi hari ini."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Matahari terbit & terbenam"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Matahari terbit atau terbenam yang seterusnya."
+
+msgid "Hava kalitesi"
+msgstr "Kualiti udara"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Indeks kualiti udara Eropah. Nilai rendah lebih baik."
+
+msgid "Ajanda"
+msgstr "Agenda"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Kalendar dan tugasan sekali gus: tugasan seterusnya dan garis masa hari ini."
+
+msgid "Sıradaki iş"
+msgstr "Tugasan seterusnya"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Item pertama dalam senarai tugasan anda."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Kemajuan tugasan"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Berapa banyak tugasan yang telah selesai."
+
+msgid "Bugünün işleri"
+msgstr "Tugasan hari ini"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Bilangan tugasan untuk hari ini."
+
+msgid "Yaklaşan gün"
+msgstr "Tarikh akan datang"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Tugasan bertarikh terdekat dan baki hari."
+
+msgid "Zamanlayıcı"
+msgstr "Pemasa"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Klik untuk tetapkan masa, klik tengah untuk mula atau jeda."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Pemasa kerja dan rehat. Klik untuk tetapkan, klik tengah untuk mula."
+
+msgid "Alışkanlıklar"
+msgstr "Tabiat"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Tabiat yang telah anda selesaikan hari ini."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Berapa lama anda telah bekerja tanpa rehat. Ia akan memberitahu apabila masa tamat. Klik untuk tetapkan."
+
+msgid "Ekran süresi"
+msgstr "Masa skrin"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Masa yang dihabiskan di komputer hari ini."
+
+msgid "Son kopyalanan"
+msgstr "Terakhir disalin"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Teks pada papan keratan. Disimpan dalam memori sahaja, klik untuk sejarah."
+
+msgid "Not"
+msgstr "Nota"
+
+msgid "Su"
+msgstr "Air"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Gelas yang telah anda minum. Klik tengah untuk tambah, klik untuk tetapkan sasaran."
+
+msgid "Sayaç"
+msgstr "Pembilang"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Kira dengan roda tetikus atau klik tengah, klik untuk tetapkan."
+
+msgid "Selamlama"
+msgstr "Ucapan"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Ucapan ringkas mengikut waktu."
+
+msgid "Bellek kullanımı."
+msgstr "Penggunaan memori."
+
+msgid "İşlemci kullanımı."
+msgstr "Penggunaan pemproses."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Penggunaan kad grafik."
+
+msgid "İşlemci grafiği"
+msgstr "Graf pemproses"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Penggunaan pemproses terkini."
+
+msgid "Sistem çubukları"
+msgstr "Bar sistem"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Pemproses, memori, kad grafik dan cakera sekali gus."
+
+msgid "En çok bellek"
+msgstr "Memori tertinggi"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Aplikasi yang menggunakan memori paling banyak."
+
+msgid "İşlem sayısı"
+msgstr "Bilangan proses"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Bilangan proses yang sedang berjalan."
+
+msgid "Windows diskinde boş yer."
+msgstr "Ruang kosong pada cakera Windows."
+
+msgid "Diskler"
+msgstr "Cakera"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Jumlah ruang kosong pada semua cakera."
+
+msgid "Ağ hızı"
+msgstr "Kelajuan rangkaian"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Kelajuan muat turun dan muat naik semasa."
+
+msgid "Bağlantı"
+msgstr "Sambungan"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Nama rangkaian yang anda sambungkan."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Masa pergi balik ke internet."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Alamat rangkaian komputer ini. Klik untuk butiran."
+
+msgid "Kulaklık şarjı"
+msgstr "Bateri fon kepala"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Bateri fon kepala wayarles atau Bluetooth anda."
+
+msgid "Pil yüzdesi."
+msgstr "Peratusan bateri."
+
+msgid "Açık kalma süresi"
+msgstr "Masa beroperasi"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Berapa lama komputer telah dihidupkan."
+
+msgid "Piyasalar"
+msgstr "Pasaran"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Mata wang, emas, kripto dan saham sekali gus."
+
+msgid "Dolar kaç lira."
+msgstr "Dolar dalam lira."
+
+msgid "Euro kaç lira."
+msgstr "Euro dalam lira."
+
+msgid "Sterlin kaç lira."
+msgstr "Paun dalam lira."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Emas segram, dikira daripada harga auns."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin dalam dolar."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum dalam dolar."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Indeks Borsa Istanbul."
+
+msgid "Hisse"
+msgstr "Saham"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Satu saham tunggal. Tatal untuk tukar."
+
+msgid "Döviz çevirici"
+msgstr "Penukar mata wang"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Masukkan jumlah dan lihat dalam mata wang lain."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Berita terkini. Tatal untuk lihat, klik untuk senarai."
+
+msgid "Dünya haberleri"
+msgstr "Berita dunia"
+
+msgid "Dünyadan son haberler."
+msgstr "Berita terkini dari seluruh dunia."
+
+msgid "Ekonomi haberleri"
+msgstr "Berita perniagaan"
+
+msgid "Ekonomiden son haberler."
+msgstr "Berita perniagaan terkini."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Berita sains dan teknologi terkini."
+
+msgid "Spor haberleri"
+msgstr "Berita sukan"
+
+msgid "Spordan son haberler."
+msgstr "Berita sukan terkini."
+
+msgid "Sağlık haberleri"
+msgstr "Berita kesihatan"
+
+msgid "Sağlıktan son haberler."
+msgstr "Berita kesihatan terkini."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Berita budaya dan seni terkini."
+
+msgid "Sık açtıkların"
+msgstr "Kegemaran anda"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Aplikasi yang paling kerap anda buka."
+
+msgid "Son dosya"
+msgstr "Fail terakhir"
+
+msgid "En son açtığın dosya."
+msgstr "Fail yang terakhir anda buka."
+
+msgid "Son indirilen"
+msgstr "Muat turun terakhir"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Fail terakhir yang dimuat turun. Klik untuk senarai."
+
+msgid "Pencere sayısı"
+msgstr "Bilangan tetingkap"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Bilangan tetingkap terbuka. Klik untuk penukar tetingkap."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Membuka Penjelajah Fail."
+
+msgid "İndirilenler"
+msgstr "Muat Turun"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Membuka folder Muat Turun."
+
+msgid "Belgeler"
+msgstr "Dokumen"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Membuka folder Dokumen."
+
+msgid "Resimler"
+msgstr "Gambar"
+
+msgid "Resimler klasörünü açar."
+msgstr "Membuka folder Gambar."
+
+msgid "Ekran görüntüleri"
+msgstr "Tangkapan skrin"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Membuka folder Tangkapan Skrin."
+
+msgid "Çöp kutusu"
+msgstr "Tong Kitar Semula"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Bilangan fail di dalamnya. Klik akan membukanya dan tidak pernah mengosongkannya."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Meminimumkan semua tetingkap, klik sekali lagi untuk mengembalikannya."
+
+msgid "Görev görünümü"
+msgstr "Paparan tugas"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Membuka paparan tugas Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Membuka Pengurus Tugas."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Tatal untuk kelantangan, klik untuk senyap."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Klik untuk senyapkan atau nyahsenyapkan mikrofon."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Tatal untuk kecerahan skrin."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Menukar Windows antara mod gelap dan cerah."
+
+msgid "Çalan parça"
+msgstr "Sedang dimainkan"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Kulit dan tajuk lagu semasa. Klik untuk jeda."
+
+msgid "Müzik düğmeleri"
+msgstr "Butang muzik"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Sebelumnya, jeda, seterusnya."
+
+msgid "Windows ayarlarını açar."
+msgstr "Membuka tetapan Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Mengunci komputer."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Merakam kawasan yang anda pilih."
+
+msgid "Hesap makinesi"
+msgstr "Kalkulator"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Kalkulator pantas yang dibuka di atas bar."
+
+msgid "Pano geçmişi"
+msgstr "Sejarah papan keratan"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Membuka senarai perkara yang anda salin."
+
+msgid "Şifre üret"
+msgstr "Jana kata laluan"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Meletakkan kata laluan rawak 16 aksara pada papan keratan."
+
+msgid "Zar"
+msgstr "Dadu"
+
+msgid "Tıklayınca zar atar."
+msgstr "Klik untuk membaling dadu."
+
+msgid "Tıklayınca para atar."
+msgstr "Klik untuk melambung syiling."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Klik jika tidak dapat membuat keputusan: ya atau tidak?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Kerja, permainan, sekolah: satu bar untuk setiap satu. Tatal untuk tukar, klik untuk senarai."
+
+msgid "Dosya rafı"
+msgstr "Rak fail"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Lepaskan fail pada bar dan ia akan menunggu di sini. Kemudian seret ke mana-mana sahaja."
+
+msgid "Hazır metinler"
+msgstr "Cebisan teks"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Teks yang kerap anda taip. Klik akan menampalnya di tempat anda menaip."
+
+msgid "Renk seçici"
+msgstr "Pemilih warna"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Menyalin kod mana-mana warna pada skrin."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Salin teks dari skrin"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Membaca teks di kawasan yang anda pilih dan menyalinnya. Imej tidak pernah meninggalkan komputer anda."
+
+msgid "Dünya saatleri"
+msgstr "Jam dunia"
+
+msgid "Takvim"
+msgstr "Kalendar"
+
+msgid "Güneş"
+msgstr "Matahari"
+
+msgid "Beş günlük hava"
+msgstr "Ramalan lima hari"
+
+msgid "Yapılacaklar"
+msgstr "Tugasan"
+
+msgid "Bellek kullananlar"
+msgstr "Pengguna memori"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Fon kepala & peranti"
+
+msgid "Grafik"
+msgstr "Carta"
+
+msgid "Haberler"
+msgstr "Berita"
+
+msgid "Müzik"
+msgstr "Muzik"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Tidak dapat membaca rangkaian. Anda mungkin perlu membenarkan akses lokasi dalam Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Tidak dapat mencari rangkaian."
+
+msgid "Parola yanlış."
+msgstr "Kata laluan salah."
+
+msgid "Bağlanılamadı."
+msgstr "Tidak dapat bersambung."
+
+msgid "Ağlar aranıyor…"
+msgstr "Mencari rangkaian…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Menyambung ke {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Seret widget ke sini."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Papan kosong. Klik kanan untuk sunting."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Taip bandar, tekan Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Cuaca datang daripada open-meteo.com. Hanya bandar yang anda taip akan dihantar."
+
+msgid "Yeniden dene"
+msgstr "Cuba lagi"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Tugasan baharu, tekan Enter"
+
+msgid "{} için görev"
+msgstr "Tugasan untuk {}"
+
+msgid "Liste boş."
+msgstr "Senarai kosong."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Tulis apa yang ada di fikiran anda, ia disimpan sendiri."
+
+msgid "Bir bardak daha"
+msgstr "Satu gelas lagi"
+
+msgid "Tutar"
+msgstr "Jumlah"
+
+msgid "Çalan bir şey yok"
+msgstr "Tiada apa yang sedang dimainkan"
+
+msgid "Burası boş"
+msgstr "Tiada apa di sini"
+
+msgid "Sonuç yok"
+msgstr "Tiada hasil"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Teks, gambar dan fail yang anda salin menunggu di sini. Ia disimpan dalam memori sahaja; yang anda sematkan akan kekal walaupun selepas komputer dimulakan semula."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Cari perkara yang anda salin"
+
+msgid "Tut ve sürükle"
+msgstr "Tahan dan seret"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Klik untuk menyalin warna. Esc membatalkan."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Seret pada teks untuk memilihnya. Esc membatalkan."
+
+msgid "Klasör adı"
+msgstr "Nama folder"
+
+msgid "Paneli düzenle"
+msgstr "Sunting panel"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Seret kad, pilih yang baharu di bawah."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Panel kosong. Gunakan pensel untuk menambah kad."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Pilih apa yang hendak dipaparkan"
+
+msgid "Pil %{}"
+msgstr "Bateri {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Bateri {}%, sedang mengecas"
+
+msgid "Ağ parolası"
+msgstr "Kata laluan rangkaian"
+
+msgid "Bağlan"
+msgstr "Sambung"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Tiada aplikasi yang memainkan bunyi sekarang."
+
+msgid "Uygulama sesleri"
+msgstr "Kelantangan aplikasi"
+
+msgid "En çok kullandıkların"
+msgstr "Paling kerap digunakan"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Klik perkara yang ingin anda masukkan ke dalam “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Keluarkan dari folder"
+
+msgid "Klasöre ekle"
+msgstr "Tambah ke folder"
+
+msgid "Uygula"
+msgstr "Gunakan"
+
+msgid "Klasörünü göster"
+msgstr "Tunjuk dalam folder"
+
+msgid "Uygulama ara"
+msgstr "Cari aplikasi"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Cari aplikasi, fail, tetapan atau kira"
+
+msgid "Widget'lar"
+msgstr "Widget"
+
+msgid "Görünüm"
+msgstr "Penampilan"
+
+msgid "Widget ara"
+msgstr "Cari widget"
+
+msgid "Bu adda bir widget yok"
+msgstr "Tiada widget dengan nama ini"
+
+msgid "Vurgu rengi"
+msgstr "Warna aksen"
+
+msgid "Köşeler"
+msgstr "Bucu"
+
+msgid "Bar düzeni"
+msgstr "Gaya bar"
+
+msgid "Doluluk"
+msgstr "Kelegapan"
+
+msgid "Kalınlık"
+msgstr "Ketebalan"
+
+msgid "{} piksel"
+msgstr "{} piksel"
+
+msgid "Dil"
+msgstr "Bahasa"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Kemas kini datang daripada Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Versi baharu hanya disemak apabila anda klik. Tiada maklumat dihantar."
+
+msgid "Güncelle"
+msgstr "Kemas kini"
+
+msgid "Denetle"
+msgstr "Semak"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Seret ke bar atau klik. Tarik keluar dari bar untuk membuangnya."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Gaya klasik menyimpan widgetnya sendiri. Yang lama akan kembali seperti sedia ada apabila anda bertukar semula."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Pilihan anda digunakan serta-merta."
+
+msgid "Ayar dosyasını aç"
+msgstr "Buka fail tetapan"
+
+msgid "Ara"
+msgstr "Cari"
+
+msgid "Pil yok"
+msgstr "Tiada bateri"
+
+msgid "Müzik yok"
+msgstr "Tiada muzik"
+
+msgid "Açık pencere yok"
+msgstr "Tiada tetingkap terbuka"
+
+msgid "Önceki"
+msgstr "Sebelumnya"
+
+msgid "Sonraki"
+msgstr "Seterusnya"
+
+msgid "Oynat"
+msgstr "Main"
+
+msgid "Sil"
+msgstr "Padam"
+
+msgid "Hepsini sil"
+msgstr "Padam semua"
+
+msgid "Geri"
+msgstr "Kembali"
+
+msgid "Geri al"
+msgstr "Buat asal"
+
+msgid "İleri al"
+msgstr "Buat semula"
+
+msgid "Uyut"
+msgstr "Tidur"
+
+msgid "Yeniden başlat"
+msgstr "Mula semula"
+
+msgid "Bilgisayarı kapat"
+msgstr "Tutup komputer"
+
+msgid "Resim"
+msgstr "Gambar"
+
+msgid "UV endeksi"
+msgstr "Indeks UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "minggu"
+
+msgid "nem"
+msgstr "kelembapan"
+
+msgid "bardak"
+msgstr "gelas"
+
+msgid "kurulu"
+msgstr "ditetapkan"
+
+msgid "km/sa {}"
+msgstr "km/j {}"
+
+msgid "zamanlayıcı"
+msgstr "pemasa"
+
+msgid "Alarm"
+msgstr "Penggera"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Dipasang, memulakan semula"
+
+msgid "Ekran görüntüsü"
+msgstr "Tangkapan skrin"
+
+msgid "Dikkat istiyor"
+msgstr "Perlukan perhatian"
+
+msgid "Etkin"
+msgstr "Aktif"
+
+msgid "Simge durumunda"
+msgstr "Diminimumkan"
+
+msgid "Açık değil"
+msgstr "Tidak dibuka"
+
+msgid "{} ile aç"
+msgstr "Buka dengan {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Aplikasi ini tidak dapat membuka fail tersebut"
+
+msgid "Hizalama"
+msgstr "Penjajaran"
+
+msgid "Solda"
+msgstr "Kiri"
+
+msgid "Ortada"
+msgstr "Tengah"
+
+msgid "Sağda"
+msgstr "Kanan"
+
+msgid "Üstte"
+msgstr "Atas"
+
+msgid "Altta"
+msgstr "Bawah"
+
+msgid "Sabitle"
+msgstr "Semat"
+
+msgid "Sabitlenemedi"
+msgstr "Tidak dapat disematkan"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Tiada ruang lagi untuk salinan yang disematkan"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Kosongkan semua kecuali yang disematkan"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Teks yang kelihatan seperti kata laluan tidak disimpan ke cakera"
+
+msgid "Açılamadı"
+msgstr "Tidak dapat dibuka"
+
+msgid "Solis'e hoş geldin"
+msgstr "Selamat datang ke Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Tugas Windows mana yang patut diambil alih oleh Solis?"
+
+msgid "Önce dene"
+msgstr "Cuba dahulu"
+
+msgid "Başla"
+msgstr "Mula"
+
+msgid "Dosya Gezgini"
+msgstr "Penjelajah Fail"
+
+msgid "Renk"
+msgstr "Warna"
+
+msgid "Kendi rengi"
+msgstr "Warna sendiri"
+
+msgid "Bedava oyun"
+msgstr "Permainan percuma"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Permainan yang percuma di Epic Games sekarang dan baki masanya."
+
+msgid "Steam indirimleri"
+msgstr "Tawaran Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Tawaran pilihan Steam. Tatal untuk melayari, klik untuk senarai."
+
+msgid "Uygulama süreleri"
+msgstr "Masa aplikasi"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Berapa lama anda berada dalam setiap aplikasi. Tidak pernah meninggalkan PC anda."
+
+msgid "Bedava oyunlar"
+msgstr "Permainan percuma"
+
+msgid "Yılbaşı efekti"
+msgstr "Kesan Tahun Baharu"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Kedai tidak dapat dicapai"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Tidak dapat mencapai kedai, mencuba lagi sebentar lagi."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Tiada permainan percuma sekarang"
+
+msgid "Şu an indirim yok"
+msgstr "Tiada tawaran sekarang"
+
+msgid "Saymaya başladı"
+msgstr "Mula mengira"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Mula mengira. Aplikasi akan muncul di sini selepas seminit digunakan."
+
+msgid "Bedava"
+msgstr "Percuma"
+
+msgid "Sırada"
+msgstr "Seterusnya"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "Diskaun {}%, asalnya {}"
+
+msgid "Son 7 gün"
+msgstr "7 hari terakhir"
+
+msgid "{} kaldı"
+msgstr "{} lagi"
+
+msgid "{} sonra"
+msgstr "dalam {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Lebih banyak aplikasi"
+
+msgid "Saniyeyi göster"
+msgstr "Tunjuk saat"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Aplikasi ini tidak memainkan bunyi"
+
+msgid "Yeni not"
+msgstr "Nota baharu"
+
+msgid "{} harf"
+msgstr "{} aksara"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Tiada apa pada hari ini. Taip di bawah: esok 15:00 doktor gigi"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Tugasan baharu: esok 15:00 doktor gigi"
+
+msgid "Henüz not yok"
+msgstr "Belum ada nota"
+
+msgid "Bulunamadı"
+msgstr "Tidak ditemui"
+
+msgid "Not rengi {}"
+msgstr "Warna nota {}"
+
+msgid "Üstte tut"
+msgstr "Kekalkan di atas"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Buku nota anda. Klik untuk membuka nota anda dalam warnanya."
+
+msgid "Notlar"
+msgstr "Nota"
+
+msgid "Tuşlar"
+msgstr "Kekunci"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Tekan pensel dan pilih kekunci yang anda mahu."
+
+msgid "Hızlı ayarlar"
+msgstr "Tetapan pantas"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Belajar, permainan, kerja: letakkan aplikasi anda di tempatnya pada skrin. Satu klik akan membuka dan menyusunnya."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Belajar, permainan, kerja: satu klik membuka aplikasi anda dan menyusunnya."
+
+msgid "Yeni düzen"
+msgstr "Susun atur baharu"
+
+msgid "Diğerlerini küçült"
+msgstr "Minimumkan yang lain"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Atau simpan tetingkap semasa di bawah satu nama"
+
+msgid "Bölünüş {}"
+msgstr "Pembahagian {}"
+
+msgid "Uygulama seç"
+msgstr "Pilih aplikasi"
+
+msgid "Düzenin adı"
+msgstr "Nama susun atur"
+
+msgid "Ders"
+msgstr "Belajar"
+
+msgid "Oyun"
+msgstr "Permainan"
+
+msgid "İş"
+msgstr "Kerja"
+
+msgid "Kaydet"
+msgstr "Simpan"
+
+msgid "Aranıyor"
+msgstr "Mencari"
+
+msgid "GIF indirilemedi"
+msgstr "Tidak dapat memuat turun GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Kumpulan emoji {}"
+
+msgid "Ten rengi"
+msgstr "Tona kulit"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Simbol"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Cari emoji, klik kanan untuk kumpul"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Kebenaran membaca pemberitahuan Windows dimatikan"
+
+msgid "{} bildirim"
+msgstr "{} pemberitahuan"
+
+msgid "Gönderildi"
+msgstr "Dihantar"
+
+msgid "Gönderiliyor"
+msgstr "Menghantar"
+
+msgid "Sunucu bulunamadı"
+msgstr "Pelayan tidak ditemui"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Alamat atau kata laluan aplikasi tidak diterima"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Pelayan memutuskan sambungan"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Alamat penerima kelihatan tidak betul"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Masukkan semula kata laluan aplikasi"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Masukkan alamat dan kata laluan aplikasi anda"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook dan Hotmail telah mematikan kata laluan aplikasi, akaun ini tidak dapat disambungkan"
+
+msgid "Bağlanıyor"
+msgstr "Menyambung"
+
+msgid "Bu postada yazı yok"
+msgstr "Tiada teks dalam e-mel ini"
+
+msgid "Konu yok"
+msgstr "Tiada subjek"
+
+msgid "{} yeni posta"
+msgstr "{} e-mel baharu"
+
+msgid "Ekler: {}"
+msgstr "Lampiran: {}"
+
+msgid "Gönder"
+msgstr "Hantar"
+
+msgid "Postanı bağla"
+msgstr "Sambungkan e-mel anda"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "PC anda bersambung terus ke pelayan e-mel anda. Kata laluan kekal dalam peti besi Windows, tiada siapa lagi yang melihat e-mel anda."
+
+msgid "Posta adresin"
+msgstr "Alamat e-mel anda"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Kata laluan aplikasi (bukan kata laluan biasa)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Di mana saya boleh mendapatkannya?"
+
+msgid "Sunucular"
+msgstr "Pelayan"
+
+msgid "Yeni posta"
+msgstr "E-mel baharu"
+
+msgid "Tarayıcıda aç"
+msgstr "Buka dalam pelayar"
+
+msgid "Hesaptan çık"
+msgstr "Log keluar"
+
+msgid "Gelen kutusu boş"
+msgstr "Peti masuk kosong"
+
+msgid "Okumak için bir posta seç"
+msgstr "Pilih e-mel untuk dibaca"
+
+msgid "Kime: {}"
+msgstr "Kepada: {}"
+
+msgid "Kime"
+msgstr "Kepada"
+
+msgid "Konu"
+msgstr "Subjek"
+
+msgid "Cevapla"
+msgstr "Balas"
+
+msgid "Yazını buraya yaz"
+msgstr "Tulis mesej anda di sini"
+
+msgid "Her şeye baktın"
+msgstr "Anda sudah membaca semuanya"
+
+msgid "Bildirim ayarları"
+msgstr "Tetapan pemberitahuan"
+
+msgid "Rahatsız etme"
+msgstr "Jangan ganggu"
+
+msgid "Hepsini temizle"
+msgstr "Kosongkan semua"
+
+msgid "Bildirim yok"
+msgstr "Tiada pemberitahuan"
+
+msgid "İzin sayfasını aç"
+msgstr "Buka halaman kebenaran"
+
+msgid "Bildirimi kaldır"
+msgstr "Tutup pemberitahuan"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Pemberitahuan dari PC dan e-mel anda di satu tempat."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Peti masuk anda: baca, balas, tulis e-mel baharu."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Membuka tetingkap emoji, GIF dan simbol."
+
+msgid "Posta"
+msgstr "E-mel"
+
+msgid "Bilgisayar"
+msgstr "PC"
+
+msgid "Bu deftere ad ver"
+msgstr "Namakan buku nota ini"
+
+msgid "Defter {}, {} not"
+msgstr "Buku nota {}, {} nota"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Tambah item, tekan Enter"
+
+msgid "Liste"
+msgstr "Senarai semak"
+
+msgid "Hatırlat"
+msgstr "Peringatkan"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Bila? Contohnya esok 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIF tidak dapat dicapai sekarang"
+
+msgid "Güneş arkadaş"
+msgstr "Kawan ceria"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Matahari Solis tinggal di atas bar: melompat, mengenyit mata, menari ikut muzik, tidur waktu malam. Klik untuk menceriakannya."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Paparan Solis untuk kekunci kelantangan"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Tiada kotak kelantangan Windows, tahap bunyi dipaparkan di pulau"
+
+msgid "Sabitlenenler"
+msgstr "Disematkan"
+
+msgid "Tümü"
+msgstr "Semua"
+
+msgid "Başlat'a sabitle"
+msgstr "Semat pada Mula"
+
+msgid "Başlat'tan kaldır"
+msgstr "Nyahsemat dari Mula"
+
+msgid "5 dk sonra"
+msgstr "Dalam 5 minit"
+
+msgid "Petrol"
+msgstr "Petrol"
+
+msgid "Zeytin"
+msgstr "Zaitun"
+
+msgid "Kehribar"
+msgstr "Ambar"
+
+msgid "Çelik"
+msgstr "Keluli"
+
+msgid "Kum"
+msgstr "Pasir"
+
+msgid "Gökyüzü"
+msgstr "Langit"
+
+msgid "Limon"
+msgstr "Lemon"
+
+msgid "Kutup ışığı"
+msgstr "Aurora"
+
+msgid "Lagün"
+msgstr "Lagun"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Böğürtlen"
+msgstr "Beri"
+
+msgid "Pamuk şeker"
+msgstr "Gula-gula kapas"
+
+msgid "Limonata"
+msgstr "Limau nipis"
+
+msgid "Damla"
+msgstr "Titisan"
+
+msgid "Buğu"
+msgstr "Kabus nipis"
+
+msgid "Billur"
+msgstr "Kuarza"
+
+msgid "Sis"
+msgstr "Kabus"
+
+msgid "Göl"
+msgstr "Tasik"
+
+msgid "Hava"
+msgstr "Udara"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Menggantung lampu berwarna-warni di sepanjang bar"
+
+msgid "Yan uygulamalar"
+msgstr "Aplikasi sisi"
+
+msgid "Yan uygulamalar 2"
+msgstr "Aplikasi sisi 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Aplikasi sisi 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Aplikasi yang anda seret ke sini."
+
+msgid "Kaldır"
+msgstr "Nyahpasang"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Nyahpasang {}?"
+
+msgid "Evet, kaldır"
+msgstr "Ya, nyahpasang"
+
+msgid "Başa taşı"
+msgstr "Alih ke hadapan"
+
+msgid "Uygulama ayarları"
+msgstr "Tetapan aplikasi"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows tidak menyahpasang aplikasi ini"
+
+msgid "Enerji tasarrufu"
+msgstr "Penjimat tenaga"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Had AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Berapa banyak had Claude Code, Codex dan Antigravity anda telah digunakan. Tatal untuk pilih program, klik untuk lihat semua."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex atau Antigravity (agy) tidak ditemui pada PC ini."
+
+msgid "Soruluyor…"
+msgstr "Bertanya…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Ditetapkan semula dalam {}"
+
+msgid "{} saatlik limit"
+msgstr "Had {}-jam"
+
+msgid "{} günlük limit"
+msgstr "Had {}-hari"
+
+msgid "Haftalık limit"
+msgstr "Had mingguan"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Belum log masuk, klik untuk log masuk"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Tidak menjawab sekarang"
+
+msgid "Hafif mod"
+msgstr "Mod tenang"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Hiasan tidak bergerak, termasuk semasa penjimat tenaga dihidupkan"
+
+msgid "Uygulamayı kapat"
+msgstr "Tutup aplikasi"
+
+msgid "Bar"
+msgstr "Bar"
+
+msgid "Kısayollar"
+msgstr "Pintasan"
+
+msgid "Genel"
+msgstr "Umum"
+
+msgid "Tuş ata"
+msgstr "Tetapkan kekunci"
+
+msgid "Tuşlara bas"
+msgstr "Tekan kekunci"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Klik butang di sebelah kanan, kemudian tekan kekunci yang anda mahu serentak."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Selesai mengedit"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Redam atau nyahredam mikrofon"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Main atau jeda muzik"
+
+msgid "Sonraki parça"
+msgstr "Trek seterusnya"
+
+msgid "Önceki parça"
+msgstr "Trek sebelumnya"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Tahan Ctrl, Alt atau Win bersama"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Setiap program memerlukan kekunci ini"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Kekunci ini menaip {}, pilih kekunci lain"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows atau program lain menggunakan kekunci ini"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Semasa anda mencubanya, bar tugas dan kekunci Windows kekal seperti biasa. Anda boleh menukar semua ini kemudian dalam Tetapan."
+
+msgid "Oku"
+msgstr "Baca"
+
+msgid "Barın yanında"
+msgstr "Di sebelah bar"
+
+msgid "Sol üst köşede"
+msgstr "Penjuru kiri atas"
+
+msgid "Üst ortada"
+msgstr "Tengah atas"
+
+msgid "Sağ üst köşede"
+msgstr "Penjuru kanan atas"
+
+msgid "Sol alt köşede"
+msgstr "Penjuru kiri bawah"
+
+msgid "Alt ortada"
+msgstr "Tengah bawah"
+
+msgid "Sağ alt köşede"
+msgstr "Penjuru kanan bawah"
+
+msgid "Bildirimlerin yeri"
+msgstr "Lokasi pemberitahuan"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Tangkapan skrin turut muncul di sini. Windows menentukan lokasi kotaknya sendiri."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Tunjuk tangkapan skrin yang saya ambil"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Tunjuk pemberitahuan masuk"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Selama beberapa saat, di tempat yang anda pilih di bawah"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Bilangan pemberitahuan pada ikon"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Hilang apabila anda melihat aplikasi"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc untuk batal, Backspace untuk kosongkan"
+
+msgid "Kendi kısayolların"
+msgstr "Pintasan anda sendiri"
+
+msgid "°C, km/sa"
+msgstr "°C, km/j"
+
+msgid "°F, mil/sa"
+msgstr "°F, bsj"
+
+msgid "{} mil/sa {}"
+msgstr "{} bsj {}"
+
+msgid "mil/sa {}"
+msgstr "bsj {}"
+
+msgid "Hava durumu birimi"
+msgstr "Unit cuaca"
+
+msgid "Bu ekranda gizle"
+msgstr "Sembunyikan pada paparan ini"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Disembunyikan pada paparan ini"
+
+msgid "Klavye dili"
+msgstr "Bahasa papan kekunci"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Pergi ke tetapan bahasa dan papan kekunci"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Bahasa yang anda taip. Klik atau tatal untuk beralih ke papan kekunci lain."
+
+msgid "Windows'un rengi"
+msgstr "Warna Windows"
+
+msgid "GIF ara"
+msgstr "Cari GIF"
+
+msgid "İfade ara"
+msgstr "Cari kaomoji"
+
+msgid "Sembol ara"
+msgstr "Cari simbol"
+
+msgid "Kendi renk geçişin"
+msgstr "Kecerunan warna anda"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Klik ruang kosong: titik baharu. Seret ke bawah: dipadam."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Adun sendiri warna bar dengan titik"
+
+msgid "Renk noktası {}"
+msgstr "Titik warna {}"
+
+msgid "Renk tonu"
+msgstr "Rona"
+
+msgid "Noktayı sil"
+msgstr "Padam titik"
+
+msgid "Ters çevir"
+msgstr "Songsangkan"
+
+msgid "Rastgele"
+msgstr "Rawak"
+
+msgid "Sadece logolar"
+msgstr "Ikon sahaja"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Bar hanya memaparkan aplikasi; widget anda disimpan dan kembali dengan gaya lain."

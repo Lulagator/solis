@@ -1,0 +1,3372 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: el\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} επέστρεψε {}"
+
+msgid "Yeni ay"
+msgstr "Νέα σελήνη"
+
+msgid "Hilal"
+msgstr "Μηνίσκος"
+
+msgid "İlk dördün"
+msgstr "Πρώτο τέταρτο"
+
+msgid "Şişkin ay"
+msgstr "Αμφίκυρτη"
+
+msgid "Dolunay"
+msgstr "Πανσέληνος"
+
+msgid "Son dördün"
+msgstr "Τελευταίο τέταρτο"
+
+msgid "Günaydın"
+msgstr "Καλημέρα"
+
+msgid "İyi günler"
+msgstr "Καλή μέρα"
+
+msgid "İyi akşamlar"
+msgstr "Καλησπέρα"
+
+msgid "İyi geceler"
+msgstr "Καληνύχτα"
+
+msgid "Londra"
+msgstr "Λονδίνο"
+
+msgid "Seul"
+msgstr "Σεούλ"
+
+msgid "Sidney"
+msgstr "Σίδνεϊ"
+
+msgid "Bakü"
+msgstr "Μπακού"
+
+msgid "{} dk"
+msgstr "{} λεπ"
+
+msgid "{} sa {} dk"
+msgstr "{} ώρ {} λεπ"
+
+msgid "{} g {} sa"
+msgstr "{} ημ {} ώρ"
+
+msgid "Klasör"
+msgstr "Φάκελος"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Αυτά τα ακουστικά λειτουργούν με δέκτη USB. Άνοιξέ τα από το δικό τους κουμπί."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Αρκεί να ανοίξεις αυτή τη συσκευή, συνδέεται μόνη της."
+
+msgid "ayrılıyor…"
+msgstr "αποσύνδεση…"
+
+msgid "bağlanıyor…"
+msgstr "σύνδεση…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Βάλε τη συσκευή σε λειτουργία σύζευξης. Αναζήτηση…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Σύζευξη…"
+
+msgid "Bağlandı"
+msgstr "Συνδέθηκε"
+
+msgid "Bağlantı kesildi"
+msgstr "Αποσυνδέθηκε"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Δεν ήταν δυνατή η σύνδεση. Βεβαιώσου ότι η συσκευή είναι ανοιχτή και κοντά."
+
+msgid "Eşleştirildi."
+msgstr "Έγινε σύζευξη."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Δεν ήταν δυνατή η σύζευξη. Αν η συσκευή ζητά κωδικό, χρησιμοποίησε τις ρυθμίσεις Windows από το γρανάζι πάνω δεξιά."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Στιγμιότυπο οθόνης {}.png"
+
+msgid "Gün doğumu"
+msgstr "Ανατολή"
+
+msgid "Gün batımı"
+msgstr "Δύση"
+
+msgid "Gün uzunluğu"
+msgstr "Διάρκεια ημέρας"
+
+msgid "En yüksek UV"
+msgstr "Μέγιστος UV"
+
+msgid "Bugün"
+msgstr "Σήμερα"
+
+msgid "{}, {} gün"
+msgstr "{}, {} ημ."
+
+msgid "Aydınlık"
+msgstr "Φωτισμός"
+
+msgid "{} gün kaldı"
+msgstr "Απομένουν {} ημ."
+
+msgid "Hissedilen {}"
+msgstr "Αίσθηση {}"
+
+msgid "Nem %{}"
+msgstr "Υγρασία {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Λεπτή σκόνη (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Σκόνη (PM10)"
+
+msgid "Ozon"
+msgstr "Όζον"
+
+msgid "Süre"
+msgstr "Διάρκεια"
+
+msgid "Bitti"
+msgstr "Τέλος"
+
+msgid "Tamam"
+msgstr "OK"
+
+msgid "Duraklat"
+msgstr "Παύση"
+
+msgid "Sürdür"
+msgstr "Συνέχιση"
+
+msgid "Bitir"
+msgstr "Τέλος"
+
+msgid "Başlat"
+msgstr "Έναρξη"
+
+msgid "Mola"
+msgstr "Διάλειμμα"
+
+msgid "Çalışma"
+msgstr "Εργασία"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Αυτόματη συνέχεια"
+
+msgid "Sıfırla"
+msgstr "Επαναφορά"
+
+msgid "Durdur"
+msgstr "Διακοπή"
+
+msgid "Kurulu"
+msgstr "Ρυθμίστηκε"
+
+msgid "Kapalı"
+msgstr "Ανενεργό"
+
+msgid "{} sonra çalacak"
+msgstr "Χτυπά σε {}"
+
+msgid "Saat"
+msgstr "Ώρα"
+
+msgid "Dakika"
+msgstr "Λεπτό"
+
+msgid "Her gün çalsın"
+msgstr "Να χτυπά κάθε μέρα"
+
+msgid "Alarmı kapat"
+msgstr "Απενεργοποίηση ξυπνητηριού"
+
+msgid "Alarmı kur"
+msgstr "Ρύθμιση ξυπνητηριού"
+
+msgid "sonra mesai bitiyor"
+msgstr "μέχρι το τέλος της εργασίας"
+
+msgid "Bugünkü mesai"
+msgstr "Σημερινή εργασία"
+
+msgid "Çıkış saati"
+msgstr "Ώρα αποχώρησης"
+
+msgid "Bugün {}"
+msgstr "Σήμερα {}"
+
+msgid "Haber ver"
+msgstr "Ειδοποίησέ με"
+
+msgid "Ara verdim"
+msgstr "Έκανα διάλειμμα"
+
+msgid "Adım"
+msgstr "Βήμα"
+
+msgid "Artır"
+msgstr "Αύξηση"
+
+msgid "Azalt"
+msgstr "Μείωση"
+
+msgid "Bugün başla"
+msgstr "Ξεκίνα σήμερα"
+
+msgid "{} günlük seri"
+msgstr "Σερί {} ημ."
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Νέα συνήθεια, πάτα Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Διάβασε, γυμνάσου… Σημείωνέ το κάθε μέρα για να μεγαλώνει το σερί."
+
+msgid "/ {} bardak"
+msgstr "/ {} ποτήρια"
+
+msgid "Günlük hedef"
+msgstr "Ημερήσιος στόχος"
+
+msgid "{} açık"
+msgstr "Σε λειτουργία {}"
+
+msgid "İşlemci"
+msgstr "Επεξεργαστής"
+
+msgid "Bellek"
+msgstr "Μνήμη"
+
+msgid "Ekran kartı"
+msgstr "Κάρτα γραφικών"
+
+msgid "Disk"
+msgstr "Δίσκος"
+
+msgid "{} işlem"
+msgstr "{} διεργασίες"
+
+msgid "Yerel disk"
+msgstr "Τοπικός δίσκος"
+
+msgid "{} toplam"
+msgstr "{} σύνολο"
+
+msgid "{} boş"
+msgstr "{} ελεύθερα"
+
+msgid "Bağlantı yok"
+msgstr "Χωρίς σύνδεση"
+
+msgid "Bağlı"
+msgstr "Συνδεδεμένο"
+
+msgid "Bağlı değil"
+msgstr "Μη συνδεδεμένο"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Συνδεδεμένο, δεν αναφέρει μπαταρία"
+
+msgid "%{} şarj"
+msgstr "{}% μπαταρία"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Αυτός ο υπολογιστής δεν έχει Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Δεν υπάρχουν συζευγμένες συσκευές. Μπορείς να προσθέσεις μία από το βέλος στο πλακίδιο Bluetooth του γρήγορου πίνακα."
+
+msgid "Gecikmeli"
+msgstr "Με καθυστέρηση"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Η τιμή μπορεί να έχει καθυστέρηση"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Δεν βρέθηκε η τιμή, θα γίνει νέα προσπάθεια σύντομα."
+
+msgid "Yükleniyor…"
+msgstr "Φόρτωση…"
+
+msgid "Okunuyor…"
+msgstr "Ανάγνωση…"
+
+msgid "{} gr"
+msgstr "{} γρ."
+
+msgid "Altın"
+msgstr "Χρυσός"
+
+msgid "ALTIN"
+msgstr "ΧΡΥΣΟΣ"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Κάνε κλικ σε μια γραμμή για να αντιγράψεις το αποτέλεσμα."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Δεν ήταν δυνατή η λήψη ειδήσεων, θα γίνει νέα προσπάθεια σύντομα."
+
+msgid "Son indirilenler"
+msgstr "Πρόσφατες λήψεις"
+
+msgid "Son dosyalar"
+msgstr "Πρόσφατα αρχεία"
+
+msgid "Henüz dosya yok"
+msgstr "Δεν υπάρχουν ακόμη αρχεία"
+
+msgid "Aç"
+msgstr "Άνοιγμα"
+
+msgid "Hepsi bitti"
+msgstr "Όλα έτοιμα"
+
+msgid "{} iş kaldı"
+msgstr "Απομένουν {} εργασίες"
+
+msgid "Yerel IP"
+msgstr "Τοπική IP"
+
+msgid "Ağ geçidi"
+msgstr "Πύλη"
+
+msgid "Bağlantı hızı"
+msgstr "Ταχύτητα σύνδεσης"
+
+msgid "Gecikme"
+msgstr "Καθυστέρηση"
+
+msgid "Cevap yok"
+msgstr "Χωρίς απόκριση"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Αναμονή για τον καιρό…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Γράψε πρώτα την πόλη σου στην κάρτα \"Πρόγνωση πέντε ημερών\"."
+
+msgid "düşük"
+msgstr "χαμηλός"
+
+msgid "orta"
+msgstr "μέτριος"
+
+msgid "yüksek"
+msgstr "υψηλός"
+
+msgid "çok yüksek"
+msgstr "πολύ υψηλός"
+
+msgid "aşırı"
+msgstr "ακραίος"
+
+msgid "Aynı saat"
+msgstr "Ίδια ώρα"
+
+msgid " {} dk"
+msgstr " {} λεπ"
+
+msgid "{} sa{} {}"
+msgstr "{} ώρ{} {}"
+
+msgid "ileri"
+msgstr "μπροστά"
+
+msgid "geri"
+msgstr "πίσω"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 λεπ"
+
+msgid "Ayarlar"
+msgstr "Ρυθμίσεις"
+
+msgid "settings windows"
+msgstr "ρυθμισεις settings windows"
+
+msgid "Ekran"
+msgstr "Οθόνη"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "αναλυση κλιμακα οθονη ρυθμος ανανεωσης display resolution"
+
+msgid "Gece ışığı"
+msgstr "Νυχτερινός φωτισμός"
+
+msgid "mavi ışık night light"
+msgstr "μπλε φως νυχτερινος φωτισμος night light"
+
+msgid "Ses"
+msgstr "Ήχος"
+
+msgid "hoparlör mikrofon sound"
+msgstr "ηχειο μικροφωνο ηχος sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Μείκτης έντασης ήχου"
+
+msgid "uygulama sesi mixer"
+msgstr "ενταση εφαρμογης μεικτης mixer"
+
+msgid "Bildirimler"
+msgstr "Ειδοποιήσεις"
+
+msgid "rahatsız etme notifications"
+msgstr "μην ενοχλειτε ειδοποιησεις notifications"
+
+msgid "Güç ve pil"
+msgstr "Ενέργεια και μπαταρία"
+
+msgid "uyku ekran kapanma power"
+msgstr "αναστολη σβησιμο οθονης ενεργεια μπαταρια power"
+
+msgid "Depolama"
+msgstr "Χώρος αποθήκευσης"
+
+msgid "disk alanı temizlik storage"
+msgstr "χωρος δισκου εκκαθαριση αποθηκευση storage"
+
+msgid "Çoklu görev"
+msgstr "Πολυδιεργασία"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "παραθυρα κουμπωμα εικονικη επιφανεια εργασιας multitasking"
+
+msgid "Pano"
+msgstr "Πρόχειρο"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "αντιγραφη ιστορικο προχειρο clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Πληροφορίες"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "ονομα υπολογιστη εκδοση επεξεργαστης συστημα about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth και συσκευές"
+
+msgid "kulaklık eşleştir"
+msgstr "ακουστικα συζευξη bluetooth"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Εκτυπωτές και σαρωτές"
+
+msgid "Fare"
+msgstr "Ποντίκι"
+
+msgid "imleç hızı mouse"
+msgstr "ταχυτητα δρομεα δεικτης ποντικι mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Επιφάνεια αφής"
+
+msgid "Klavye ve yazma"
+msgstr "Πληκτρολόγηση"
+
+msgid "typing keyboard"
+msgstr "πληκτρολογηση πληκτρολογιο typing keyboard"
+
+msgid "Ağ ve internet"
+msgstr "Δίκτυο και internet"
+
+msgid "network bağlantı"
+msgstr "δικτυο συνδεση network"
+
+msgid "kablosuz wifi internet"
+msgstr "ασυρματο wifi internet"
+
+msgid "kablolu ip dns"
+msgstr "ενσυρματο ip dns ethernet"
+
+msgid "Mobil etkin nokta"
+msgstr "Φορητό σημείο πρόσβασης"
+
+msgid "hotspot internet paylaş"
+msgstr "hotspot διαμοιρασμος internet"
+
+msgid "Kişiselleştirme"
+msgstr "Εξατομίκευση"
+
+msgid "tema personalization"
+msgstr "θεμα εξατομικευση personalization"
+
+msgid "Arka plan"
+msgstr "Φόντο"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "ταπετσαρια φοντο wallpaper"
+
+msgid "Renkler"
+msgstr "Χρώματα"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "σκουρο ανοιχτο θεμα εμφαση χρωματα colors"
+
+msgid "Kilit ekranı"
+msgstr "Οθόνη κλειδώματος"
+
+msgid "Yazı tipleri"
+msgstr "Γραμματοσειρές"
+
+msgid "Yüklü uygulamalar"
+msgstr "Εγκατεστημένες εφαρμογές"
+
+msgid "kaldır sil program ekle apps"
+msgstr "απεγκατασταση διαγραφη προσθηκη προγραμματων apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Προεπιλεγμένες εφαρμογές"
+
+msgid "tarayıcı default apps"
+msgstr "προγραμμα περιηγησης browser default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Εφαρμογές εκκίνησης"
+
+msgid "açılışta startup"
+msgstr "εκκινηση startup"
+
+msgid "Hesap bilgileri"
+msgstr "Οι πληροφορίες σας"
+
+msgid "account kullanıcı"
+msgstr "λογαριασμος χρηστης account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Επιλογές εισόδου"
+
+msgid "parola pin parmak izi"
+msgstr "κωδικος pin δακτυλικο αποτυπωμα password"
+
+msgid "Tarih ve saat"
+msgstr "Ημερομηνία και ώρα"
+
+msgid "saat dilimi time"
+msgstr "ζωνη ωρας ωρα ρολοι time"
+
+msgid "Dil ve bölge"
+msgstr "Γλώσσα και περιοχή"
+
+msgid "language klavye düzeni"
+msgstr "γλωσσα διαταξη πληκτρολογιου language keyboard layout"
+
+msgid "Oyun modu"
+msgstr "Λειτουργία παιχνιδιού"
+
+msgid "Erişilebilirlik"
+msgstr "Προσβασιμότητα"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "μεγεθυντικος φακος μεγεθος κειμενου accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Απόρρητο και ασφάλεια"
+
+msgid "izinler privacy"
+msgstr "δικαιωματα απορρητο privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Ασφάλεια των Windows"
+
+msgid "virüs defender antivirüs security"
+msgstr "ιος defender antivirus ασφαλεια security"
+
+msgid "güncelleme güncelle"
+msgstr "ενημερωσεις ενημερωση updates"
+
+msgid "Kurtarma"
+msgstr "Αποκατάσταση"
+
+msgid "sıfırla format recovery"
+msgstr "επαναφορα μορφοποιηση reset recovery"
+
+msgid "Kopyala"
+msgstr "Αντιγραφή"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Κρύφτηκε, μπορεί να είναι κωδικός πρόσβασης"
+
+msgid "{} satır"
+msgstr "{} γραμμές"
+
+msgid "{} dosya"
+msgstr "{} αρχεία"
+
+msgid "Dosya"
+msgstr "Αρχείο"
+
+msgid "Yapıştırılamadı"
+msgstr "Δεν ήταν δυνατή η επικόλληση"
+
+msgid "Dolar"
+msgstr "Δολάριο"
+
+msgid "Sterlin"
+msgstr "Λίρα"
+
+msgid "Gram altın"
+msgstr "Γραμμάριο χρυσού"
+
+msgid "Gün"
+msgstr "Ημέρα"
+
+msgid "Hafta"
+msgstr "Εβδομάδα"
+
+msgid "Ay"
+msgstr "Μήνας"
+
+msgid "Yıl"
+msgstr "Έτος"
+
+msgid "fiyat bulunamadı"
+msgstr "η τιμή δεν βρέθηκε"
+
+msgid "Klasör dolu"
+msgstr "Ο φάκελος είναι γεμάτος"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Χωράει έως {} εφαρμογές"
+
+msgid "Ekle"
+msgstr "Προσθήκη"
+
+msgid "Klasörden bara taşı"
+msgstr "Μετακίνηση από φάκελο στη μπάρα"
+
+msgid "Klasörden sil"
+msgstr "Αφαίρεση από φάκελο"
+
+msgid "Aç ve adını değiştir"
+msgstr "Άνοιγμα και μετονομασία"
+
+msgid "Uygulama ekle"
+msgstr "Προσθήκη εφαρμογών"
+
+msgid "Klasörü dağıt"
+msgstr "Διάλυση φακέλου"
+
+msgid "Hangi klasöre?"
+msgstr "Σε ποιον φάκελο;"
+
+msgid "Yeni klasör"
+msgstr "Νέος φάκελος"
+
+msgid "Cevap çok büyük"
+msgstr "Η απάντηση είναι πολύ μεγάλη"
+
+msgid "{} iş seni bekliyor"
+msgstr "{} εργασίες σε περιμένουν"
+
+msgid "Şehir seç"
+msgstr "Επίλεξε πόλη"
+
+msgid "Ulaşılamadı"
+msgstr "Μη διαθέσιμο"
+
+msgid "Aranıyor…"
+msgstr "Αναζήτηση…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Δεν βρέθηκε μέρος με αυτό το όνομα."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Δεν ήταν δυνατή η σύνδεση με την υπηρεσία καιρού."
+
+msgid "Hava durumu alınamadı."
+msgstr "Δεν ήταν δυνατή η λήψη του καιρού."
+
+msgid "Dün"
+msgstr "Χθες"
+
+msgid "Yarın"
+msgstr "Αύριο"
+
+msgid "Renk kopyalanamadı"
+msgstr "Δεν ήταν δυνατή η αντιγραφή του χρώματος"
+
+msgid "Renk kopyalandı"
+msgstr "Το χρώμα αντιγράφηκε"
+
+msgid "Yazı bulunamadı"
+msgstr "Δεν βρέθηκε κείμενο"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Δοκίμασε να επιλέξεις λίγο μεγαλύτερη περιοχή"
+
+msgid "Yazı kopyalandı"
+msgstr "Το κείμενο αντιγράφηκε"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Δεν ήταν δυνατή η αντιγραφή του κειμένου"
+
+msgid "Yazı okunamadı"
+msgstr "Δεν ήταν δυνατή η ανάγνωση του κειμένου"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Δεν έχει εγκατασταθεί γλώσσα αναγνώρισης κειμένου στα Windows"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Η επιλεγμένη περιοχή είναι πολύ μεγάλη"
+
+msgid "Şarj oluyor"
+msgstr "Φορτίζει"
+
+msgid "Pille çalışıyor"
+msgstr "Με μπαταρία"
+
+msgid "Pil"
+msgstr "Μπαταρία"
+
+msgid "Masaüstünü göster"
+msgstr "Εμφάνιση επιφάνειας εργασίας"
+
+msgid "Hepsi"
+msgstr "Όλα"
+
+msgid "En çok 3 simge"
+msgstr "Έως 3 εικονίδια"
+
+msgid "En çok 5 simge"
+msgstr "Έως 5 εικονίδια"
+
+msgid "En çok 8 simge"
+msgstr "Έως 8 εικονίδια"
+
+msgid "En çok 12 simge"
+msgstr "Έως 12 εικονίδια"
+
+msgid "Yalnızca kapak"
+msgstr "Μόνο εξώφυλλο"
+
+msgid "Kısa"
+msgstr "Κοντό"
+
+msgid "Orta"
+msgstr "Μεσαίο"
+
+msgid "Uzun"
+msgstr "Μακρύ"
+
+msgid "Dar"
+msgstr "Στενό"
+
+msgid "Geniş"
+msgstr "Φαρδύ"
+
+msgid "Çok geniş"
+msgstr "Πολύ φαρδύ"
+
+msgid "Bir saat"
+msgstr "Μία ώρα"
+
+msgid "İki saat"
+msgstr "Δύο ώρες"
+
+msgid "Üç saat"
+msgstr "Τρεις ώρες"
+
+msgid "Yalnızca sayı"
+msgstr "Μόνο αριθμός"
+
+msgid "Yalnızca grafik"
+msgstr "Μόνο γράφημα"
+
+msgid "Yazısız"
+msgstr "Χωρίς κείμενο"
+
+msgid "Yalnızca simge"
+msgstr "Μόνο εικονίδιο"
+
+msgid "Kendiliğinden"
+msgstr "Αυτόματα"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Σύρε την άκρη του για αλλαγή μεγέθους"
+
+msgid "Kartını aç"
+msgstr "Άνοιγμα κάρτας"
+
+msgid "Paneli aç"
+msgstr "Άνοιγμα πίνακα"
+
+msgid "Windows tepsisini göster"
+msgstr "Εμφάνιση περιοχής ειδοποιήσεων Windows"
+
+msgid "Baştan başlat"
+msgstr "Ξεκίνα από την αρχή"
+
+msgid "Bir bardak azalt"
+msgstr "Ένα ποτήρι λιγότερο"
+
+msgid "Hisse listesini düzenle"
+msgstr "Επεξεργασία λίστας μετοχών"
+
+msgid "Genişlik"
+msgstr "Πλάτος"
+
+msgid "Bardan kaldır"
+msgstr "Αφαίρεση από τη μπάρα"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Ρυθμίσεις ημερομηνίας & ώρας"
+
+msgid "Ses ayarlarına git"
+msgstr "Ρυθμίσεις ήχου"
+
+msgid "Ekran ayarlarına git"
+msgstr "Ρυθμίσεις οθόνης"
+
+msgid "Renk ayarlarına git"
+msgstr "Ρυθμίσεις χρωμάτων"
+
+msgid "Ağ ayarlarına git"
+msgstr "Ρυθμίσεις δικτύου"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Ρυθμίσεις Bluetooth"
+
+msgid "Güç ayarlarına git"
+msgstr "Ρυθμίσεις ενέργειας"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Ρυθμίσεις ειδοποιήσεων"
+
+msgid "Pano ayarlarına git"
+msgstr "Ρυθμίσεις πρόχειρου"
+
+msgid "Depolama ayarlarına git"
+msgstr "Ρυθμίσεις αποθήκευσης"
+
+msgid "Ayarlara git"
+msgstr "Άνοιγμα ρυθμίσεων"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Άνοιγμα Διαχείρισης Εργασιών"
+
+msgid "Profiller"
+msgstr "Προφίλ"
+
+msgid "Profil ekle veya sil"
+msgstr "Προσθήκη ή διαγραφή προφίλ"
+
+msgid "Pencere düzenleri"
+msgstr "Διατάξεις παραθύρων"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Αποθήκευση ή διαγραφή διατάξεων"
+
+msgid "Barı düzenle"
+msgstr "Επεξεργασία μπάρας"
+
+msgid "Görev Yöneticisi"
+msgstr "Διαχείριση Εργασιών"
+
+msgid "Solis'i kapat"
+msgstr "Έξοδος από το Solis"
+
+msgid "Yeni pencere"
+msgstr "Νέο παράθυρο"
+
+msgid "Yönetici olarak aç"
+msgstr "Εκτέλεση ως διαχειριστής"
+
+msgid "Dosya konumunu aç"
+msgstr "Άνοιγμα θέσης αρχείου"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Ξεκαρφίτσωμα"
+
+msgid "Bara sabitle"
+msgstr "Καρφίτσωμα στη μπάρα"
+
+msgid "Klasöre koy"
+msgstr "Βάλε σε φάκελο"
+
+msgid "Geri getir"
+msgstr "Επαναφορά"
+
+msgid "Küçült"
+msgstr "Ελαχιστοποίηση"
+
+msgid "Önceki boyuta getir"
+msgstr "Επαναφορά μεγέθους"
+
+msgid "Ekranı kapla"
+msgstr "Μεγιστοποίηση"
+
+msgid "Pencereyi kapat"
+msgstr "Κλείσιμο παραθύρου"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Κλείσιμο όλων των {} παραθύρων"
+
+msgid "Kapanmaya zorla"
+msgstr "Αναγκαστικό κλείσιμο"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Η μη αποθηκευμένη εργασία θα χαθεί"
+
+msgid "Evet, zorla kapat"
+msgstr "Ναι, αναγκαστικό κλείσιμο"
+
+msgid "Vazgeç"
+msgstr "Ακύρωση"
+
+msgid "Arka planda çalışan yok"
+msgstr "Τίποτα δεν εκτελείται στο παρασκήνιο"
+
+msgid "Sistem sesleri"
+msgstr "Ήχοι συστήματος"
+
+msgid "Gündem"
+msgstr "Κορυφαίες ειδήσεις"
+
+msgid "Dünya"
+msgstr "Κόσμος"
+
+msgid "Ekonomi"
+msgstr "Οικονομία"
+
+msgid "Spor"
+msgstr "Αθλητικά"
+
+msgid "Bilim ve teknoloji"
+msgstr "Επιστήμη & τεχνολογία"
+
+msgid "Sağlık"
+msgstr "Υγεία"
+
+msgid "Kültür ve sanat"
+msgstr "Πολιτισμός & τέχνες"
+
+msgid "Profil eklenemedi"
+msgstr "Δεν ήταν δυνατή η προσθήκη προφίλ"
+
+msgid "En çok {} profil olabilir"
+msgstr "Μπορείς να έχεις έως {} προφίλ"
+
+msgid "Açık"
+msgstr "Ενεργό"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Αποθήκευση μπάρας με νέο όνομα, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Η μπάρα όπως είναι τώρα γίνεται το πρώτο σου προφίλ. Μετά πρόσθεσε ένα δεύτερο και άλλαξέ τη. Κάθε προφίλ θυμάται τις δικές του ρυθμίσεις."
+
+msgid "Ağ"
+msgstr "Δίκτυο"
+
+msgid "Ses çıkışı"
+msgstr "Έξοδος ήχου"
+
+msgid "Güç modu"
+msgstr "Λειτουργία ενέργειας"
+
+msgid "Koyu mod"
+msgstr "Σκούρα λειτουργία"
+
+msgid "Uyanık tut"
+msgstr "Να μένει ξύπνιος"
+
+msgid "Mikrofon"
+msgstr "Μικρόφωνο"
+
+msgid "Ekran alıntısı"
+msgstr "Αποκοπή οθόνης"
+
+msgid "Yansıt"
+msgstr "Προβολή"
+
+msgid "Odaklan"
+msgstr "Εστίαση"
+
+msgid "Simgeler"
+msgstr "Εικονίδια"
+
+msgid "Ekranı kapat"
+msgstr "Σβήσιμο οθόνης"
+
+msgid "Masaüstü"
+msgstr "Επιφάνεια εργασίας"
+
+msgid "Kilitle"
+msgstr "Κλείδωμα"
+
+msgid "Dosyalar"
+msgstr "Αρχεία"
+
+msgid "Kopyalandı."
+msgstr "Αντιγράφηκε."
+
+msgid "Kopyalandı"
+msgstr "Αντιγράφηκε"
+
+msgid "Yeni cihaz ekle"
+msgstr "Προσθήκη νέας συσκευής"
+
+msgid "Ağları yeniden ara"
+msgstr "Νέα αναζήτηση δικτύων"
+
+msgid "Wi-Fi kapalı"
+msgstr "Το Wi-Fi είναι κλειστό"
+
+msgid "Alıcı yok"
+msgstr "Χωρίς προσαρμογέα"
+
+msgid "Cihaz yok"
+msgstr "Χωρίς συσκευή"
+
+msgid "Verimli"
+msgstr "Αποδοτικό"
+
+msgid "Dengeli"
+msgstr "Ισορροπημένο"
+
+msgid "Performans"
+msgstr "Επιδόσεις"
+
+msgid "Bilinmiyor"
+msgstr "Άγνωστο"
+
+msgid "Uyumayacak"
+msgstr "Δεν θα κοιμηθεί"
+
+msgid "Takılı değil"
+msgstr "Δεν είναι συνδεδεμένο"
+
+msgid "{} dakika"
+msgstr "{} λεπτά"
+
+msgid "Görünüyor"
+msgstr "Ορατό"
+
+msgid "Gizli"
+msgstr "Κρυφό"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Συνδεδεμένο, κλικ για αποσύνδεση"
+
+msgid "Parolalı"
+msgstr "Ασφαλές"
+
+msgid "Parolasız"
+msgstr "Ανοιχτό"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Ενσύρματο, με internet"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Ενσύρματο, χωρίς internet"
+
+msgid "Wi-Fi kapalı."
+msgstr "Το Wi-Fi είναι κλειστό."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Δεν υπάρχει σύνδεση δικτύου."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Κάνε κλικ σε μια διεύθυνση για αντιγραφή."
+
+msgid "{}, şarj %{}"
+msgstr "{}, μπαταρία {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Δεν βρέθηκε προσαρμογέας Bluetooth σε αυτόν τον υπολογιστή."
+
+msgid "Bluetooth kapalı."
+msgstr "Το Bluetooth είναι κλειστό."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Δεν υπάρχουν συζευγμένες συσκευές."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Κάνε κλικ για σύζευξη"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Δεν έχει συνδεθεί έξοδος ήχου."
+
+msgid "Güç planı"
+msgstr "Σχέδιο παροχής ενέργειας"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Δεν είναι συνδεδεμένη δεύτερη οθόνη."
+
+msgid "Yeni cihaz"
+msgstr "Νέα συσκευή"
+
+msgid "Güç"
+msgstr "Ενέργεια"
+
+msgid "Az önce"
+msgstr "Μόλις τώρα"
+
+msgid "{} dk önce"
+msgstr "πριν {} λεπ"
+
+msgid "{} sa önce"
+msgstr "πριν {} ώρ"
+
+msgid "{} gün önce"
+msgstr "πριν {} ημ."
+
+msgid "Düzen kaydedilemedi"
+msgstr "Δεν ήταν δυνατή η αποθήκευση της διάταξης"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Μπορείς να έχεις έως {} διατάξεις"
+
+msgid "Açılıyor"
+msgstr "Άνοιγμα"
+
+msgid "Yerleşti"
+msgstr "Στη θέση του"
+
+msgid "{} pencere"
+msgstr "{} παράθυρα"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Δώσε όνομα στη διάταξη, πάτα Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Μόνο οθόνη υπολογιστή"
+
+msgid "Yinele"
+msgstr "Διπλότυπο"
+
+msgid "Genişlet"
+msgstr "Επέκταση"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Μόνο δεύτερη οθόνη"
+
+msgid "En iyi güç verimliliği"
+msgstr "Καλύτερη απόδοση ενέργειας"
+
+msgid "En iyi performans"
+msgstr "Καλύτερες επιδόσεις"
+
+msgid "Sesi kapat veya aç"
+msgstr "Σίγαση ή κατάργηση σίγασης"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "σιγαση ηχος ενταση κλεισιμο mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Εναλλαγή σκούρας λειτουργίας"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "σκουρο σκοτεινο ανοιχτο θεμα dark light"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Εναλλαγή νυχτερινού φωτισμού"
+
+msgid "gece ışığı mavi göz"
+msgstr "νυχτερινος φωτισμος μπλε φως ματια"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Να μένει ξύπνιος ο υπολογιστής"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "ξυπνιος υπνος αναστολη caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "σβησιμο οθονης οθονη display monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Κλείδωμα υπολογιστή"
+
+msgid "kilitle kilit lock"
+msgstr "κλειδωμα κλειδαρια lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "επιφανεια εργασιας ελαχιστοποιηση ολων"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Έναρξη ή παύση Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro εστιαση εργασια χρονομετρο"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "Αποτέλεσμα του {}. Το Enter το αντιγράφει."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Χρονόμετρο: {}"
+
+msgid "Enter başlatır"
+msgstr "Το Enter το ξεκινά"
+
+msgid "Parlaklık"
+msgstr "Φωτεινότητα"
+
+msgid "Enter uygular"
+msgstr "Το Enter το εφαρμόζει"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Το Enter το αντιγράφει."
+
+msgid "Kurlar alınıyor…"
+msgstr "Λήψη συναλλαγματικών ισοτιμιών…"
+
+msgid "Birazdan burada görünür"
+msgstr "Θα εμφανιστεί εδώ σε λίγο"
+
+msgid "Komut"
+msgstr "Εντολή"
+
+msgid "Uygulama"
+msgstr "Εφαρμογή"
+
+msgid "Windows ayarı"
+msgstr "Ρύθμιση Windows"
+
+msgid "Web'de ara: {}"
+msgstr "Αναζήτηση στον ιστό: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Ανοίγει στο προεπιλεγμένο πρόγραμμα περιήγησης"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Προσθήκη στις εργασίες: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Στη λίστα του δυναμικού νησιού"
+
+msgid "Bugün boş"
+msgstr "Τίποτα σήμερα"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Άφησε αρχεία στη μπάρα και θα περιμένουν εδώ. Μετά σύρε τα όπου θέλεις."
+
+msgid "Boşalt"
+msgstr "Άδειασμα"
+
+msgid "Yapıştırıldı"
+msgstr "Επικολλήθηκε"
+
+msgid "Eklenemedi"
+msgstr "Δεν ήταν δυνατή η προσθήκη"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Δεν υπάρχει χρήσιμο κείμενο στο πρόχειρο"
+
+msgid "Eklenmedi"
+msgstr "Δεν προστέθηκε"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Μπορεί να είναι κωδικός πρόσβασης. Αν όχι, επικόλλησέ το στο πλαίσιο της κάρτας."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Το κείμενο στο πρόχειρο είναι πολύ μεγάλο"
+
+msgid "Metin kopyalanamadı"
+msgstr "Δεν ήταν δυνατή η αντιγραφή του κειμένου"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Νέο απόσπασμα, πάτα Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Πρόσθεσε ό,τι γράφεις συχνά: διεύθυνση, υπογραφή, έτοιμη απάντηση. Με ένα κλικ επικολλάται εκεί που γράφεις."
+
+msgid "Panodakini ekle"
+msgstr "Προσθήκη από το πρόχειρο"
+
+msgid "Alt"
+msgstr "Κάτω"
+
+msgid "Üst"
+msgstr "Πάνω"
+
+msgid "Sol"
+msgstr "Αριστερά"
+
+msgid "Sağ"
+msgstr "Δεξιά"
+
+msgid "Barın yeri"
+msgstr "Θέση μπάρας"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Απόκρυψη γραμμής εργασιών Windows"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Επανέρχεται όταν κλείσει το Solis"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Απόκρυψη όταν μεγιστοποιείται ένα παράθυρο"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Πήγαινε το ποντίκι στην άκρη της οθόνης για να επανέλθει"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Το πλήκτρο Win ανοίγει τις Εφαρμογές"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Όταν είναι κλειστό, ανοίγει το μενού Έναρξη των Windows"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Το Solis εμφανίζει το Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Με κουμπιά αναζήτησης και κλεισίματος"
+
+msgid "Her widget kendi renginde"
+msgstr "Κάθε widget με το δικό του χρώμα"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Όταν είναι κλειστό, όλα έχουν το χρώμα έμφασης"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Οι δείκτες να μένουν πάντα ζωντανοί"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Όταν είναι κλειστό, ενημερώνονται όταν το ποντίκι είναι στη μπάρα"
+
+msgid "Masaüstü düğmesi"
+msgstr "Κουμπί επιφάνειας εργασίας"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Η λεπτή λωρίδα στο τέλος της μπάρας"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Ήχος για ξυπνητήρια και χρονόμετρα"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Ένας σύντομος ήχος όταν τελειώσει ο χρόνος"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Εκκίνηση με τον υπολογιστή"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Η μπάρα είναι έτοιμη όταν συνδέεσαι"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Μπάρα σε κάθε οθόνη"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Σε κάθε μία όταν είναι συνδεδεμένες πολλές"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Το Solis ανοίγει το Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Οι αντιγραφές μένουν στη μνήμη, οι καρφιτσωμένες διατηρούνται"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "Σύρε τα από εκεί οπουδήποτε"
+
+msgid "Otomatik"
+msgstr "Αυτόματο"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Δεν υπάρχει τέτοιο παράθυρο ή εφαρμογή"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Δεν είναι ανοιχτό, άφησέ το για να ανοίξει"
+
+msgid "Duvar kağıdı"
+msgstr "Ταπετσαρία"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Ταπετσαρία, ανοιχτό"
+
+msgid "Windows'a uyan"
+msgstr "Ακολουθεί τα Windows"
+
+msgid "Cam"
+msgstr "Γυαλί"
+
+msgid "Cam, açık"
+msgstr "Γυαλί, ανοιχτό"
+
+msgid "Grafit"
+msgstr "Γραφίτης"
+
+msgid "Tam siyah"
+msgstr "Απόλυτο μαύρο"
+
+msgid "Gece mavisi"
+msgstr "Μεσάνυχτα"
+
+msgid "Orman"
+msgstr "Δάσος"
+
+msgid "Mürdüm"
+msgstr "Δαμάσκηνο"
+
+msgid "Kahve"
+msgstr "Καφές"
+
+msgid "Vişne"
+msgstr "Κεράσι"
+
+msgid "Kâğıt"
+msgstr "Χαρτί"
+
+msgid "Bulut"
+msgstr "Σύννεφο"
+
+msgid "Nane"
+msgstr "Μέντα"
+
+msgid "Lavanta"
+msgstr "Λεβάντα"
+
+msgid "Şeftali"
+msgstr "Ροδάκινο"
+
+msgid "Gül"
+msgstr "Τριαντάφυλλο"
+
+msgid "Temanınki"
+msgstr "Από το θέμα"
+
+msgid "Mavi"
+msgstr "Μπλε"
+
+msgid "Turkuaz"
+msgstr "Γαλαζοπράσινο"
+
+msgid "Yeşil"
+msgstr "Πράσινο"
+
+msgid "Sarı"
+msgstr "Κίτρινο"
+
+msgid "Turuncu"
+msgstr "Πορτοκαλί"
+
+msgid "Kırmızı"
+msgstr "Κόκκινο"
+
+msgid "Pembe"
+msgstr "Ροζ"
+
+msgid "Mor"
+msgstr "Μωβ"
+
+msgid "Renksiz"
+msgstr "Χωρίς χρώμα"
+
+msgid "Yumuşak"
+msgstr "Απαλό"
+
+msgid "Yuvarlak"
+msgstr "Στρογγυλό"
+
+msgid "Köşeli"
+msgstr "Αιχμηρό"
+
+msgid "Adacıklar"
+msgstr "Νησάκια"
+
+msgid "Tek şerit"
+msgstr "Λωρίδα"
+
+msgid "Zeminsiz"
+msgstr "Χωρίς φόντο"
+
+msgid "Klasik"
+msgstr "Κλασικό"
+
+msgid "Zar at"
+msgstr "Ρίξε ζάρι"
+
+msgid "Yazı tura"
+msgstr "Κορώνα ή γράμματα"
+
+msgid "Karar ver"
+msgstr "Αποφάσισε"
+
+msgid "gün"
+msgstr "ημέρα"
+
+msgid "yılbaşına"
+msgstr "μέχρι την πρωτοχρονιά"
+
+msgid "{} gün"
+msgstr "{} ημ."
+
+msgid "Mola zamanı"
+msgstr "Ώρα για διάλειμμα"
+
+msgid "Pomodoro bitti"
+msgstr "Το Pomodoro τελείωσε"
+
+msgid "Çalışma zamanı"
+msgstr "Ώρα για εργασία"
+
+msgid "Mola bitti"
+msgstr "Το διάλειμμα τελείωσε"
+
+msgid "çalış"
+msgstr "εργασία"
+
+msgid "mola"
+msgstr "διάλειμμα"
+
+msgid "DİSK"
+msgstr "ΔΙΣΚΟΣ"
+
+msgid "işlem"
+msgstr "διεργασίες"
+
+msgid "boş"
+msgstr "ελεύθερα"
+
+msgid "{} disk"
+msgstr "{} δίσκοι"
+
+msgid "Dosya yok"
+msgstr "Χωρίς αρχεία"
+
+msgid "Habere ulaşılamadı"
+msgstr "Ειδήσεις μη διαθέσιμες"
+
+msgid "Yazı yok"
+msgstr "Χωρίς κείμενο"
+
+msgid "Gizli yazı"
+msgstr "Κρυφό κείμενο"
+
+msgid "Biraz ara ver"
+msgstr "Κάνε ένα μικρό διάλειμμα"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Εργάζεσαι {} λεπτά συνεχόμενα"
+
+msgid "Kapat"
+msgstr "Απόρριψη"
+
+msgid "Yok"
+msgstr "Κανένα"
+
+msgid "Sessiz"
+msgstr "Σε σίγαση"
+
+msgid "İş yok"
+msgstr "Χωρίς εργασίες"
+
+msgid "bugün"
+msgstr "σήμερα"
+
+msgid "yarın"
+msgstr "αύριο"
+
+msgid "gecikti"
+msgstr "εκπρόθεσμο"
+
+msgid "Tarihli iş yok"
+msgstr "Χωρίς εργασίες με ημερομηνία"
+
+msgid "{}, {} sonra"
+msgstr "{}, σε {}"
+
+msgid "yağış"
+msgstr "βροχή"
+
+msgid "HKİ {}"
+msgstr "AQI {}"
+
+msgid "Ölçüm yok"
+msgstr "Χωρίς μέτρηση"
+
+msgid "doğuş"
+msgstr "ανατολή"
+
+msgid "batış"
+msgstr "δύση"
+
+msgid "Süre doldu"
+msgstr "Ο χρόνος τελείωσε"
+
+msgid "Not ekle"
+msgstr "Προσθήκη σημείωσης"
+
+msgid "kapalı"
+msgstr "κλειστό"
+
+msgid "{} çıkış"
+msgstr "{} τέλος"
+
+msgid "Mesai bitti"
+msgstr "Η εργασία τελείωσε"
+
+msgid "{}/{} dk"
+msgstr "{}/{} λεπ"
+
+msgid "Alışkanlık ekle"
+msgstr "Προσθήκη συνήθειας"
+
+msgid "Yazı"
+msgstr "Κορώνα"
+
+msgid "Tura"
+msgstr "Γράμματα"
+
+msgid "Evet"
+msgstr "Ναι"
+
+msgid "Hayır"
+msgstr "Όχι"
+
+msgid "Bir bardak ekle"
+msgstr "Πρόσθεσε ένα ποτήρι"
+
+msgid "Bakılıyor…"
+msgstr "Έλεγχος…"
+
+msgid "İndiriliyor…"
+msgstr "Λήψη…"
+
+msgid "{} hazır"
+msgstr "Το {} είναι έτοιμο"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Έχεις την τελευταία έκδοση"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Δεν ήταν δυνατή η ανάγνωση της δημοσιευμένης έκδοσης"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Δεν έχει δημοσιευτεί ακόμη καμία έκδοση"
+
+msgid "GitHub {} döndürdü"
+msgstr "Το GitHub επέστρεψε {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Το αρχείο που κατέβηκε είναι κατεστραμμένο και δεν εγκαταστάθηκε"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Δεν ήταν δυνατή η τοποθέτηση της νέας έκδοσης"
+
+msgid "İyi"
+msgstr "Καλός"
+
+msgid "Makul"
+msgstr "Μέτριος"
+
+msgid "Kötü"
+msgstr "Κακός"
+
+msgid "Çok kötü"
+msgstr "Πολύ κακός"
+
+msgid "Tehlikeli"
+msgstr "Επικίνδυνος"
+
+msgid "Güneşli"
+msgstr "Ηλιόλουστος"
+
+msgid "Parçalı bulutlu"
+msgstr "Μερικώς συννεφιασμένος"
+
+msgid "Az bulutlu"
+msgstr "Αίθριος"
+
+msgid "Bulutlu"
+msgstr "Συννεφιασμένος"
+
+msgid "Sisli"
+msgstr "Ομίχλη"
+
+msgid "Çisenti"
+msgstr "Ψιλόβροχο"
+
+msgid "Yağmurlu"
+msgstr "Βροχερός"
+
+msgid "Karlı"
+msgstr "Χιόνι"
+
+msgid "Sağanak yağışlı"
+msgstr "Μπόρες"
+
+msgid "Fırtınalı"
+msgstr "Καταιγίδα"
+
+msgid "Temel"
+msgstr "Βασικά"
+
+msgid "Saatler"
+msgstr "Ρολόγια"
+
+msgid "Hava durumu"
+msgstr "Καιρός"
+
+msgid "Üretkenlik"
+msgstr "Παραγωγικότητα"
+
+msgid "Sistem"
+msgstr "Σύστημα"
+
+msgid "Finans"
+msgstr "Οικονομικά"
+
+msgid "Haber"
+msgstr "Ειδήσεις"
+
+msgid "Uygulama ve dosya"
+msgstr "Εφαρμογές & αρχεία"
+
+msgid "Ses ve ekran"
+msgstr "Ήχος & οθόνη"
+
+msgid "Araçlar"
+msgstr "Εργαλεία"
+
+msgid "Açık pencereler"
+msgstr "Ανοιχτά παράθυρα"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Εικονίδια των ανοιχτών παραθύρων σου."
+
+msgid "Uygulamalar"
+msgstr "Εφαρμογές"
+
+msgid "Dinamik ada"
+msgstr "Δυναμικό νησί"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Ρολόι, μουσική και χρονόμετρο. Κάνε κλικ για άνοιγμα του πίνακα."
+
+msgid "Uygulama aramasını açar."
+msgstr "Ανοίγει την αναζήτηση εφαρμογών."
+
+msgid "Arama kutusu"
+msgstr "Πλαίσιο αναζήτησης"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Βρίσκει εφαρμογές, αρχεία και ρυθμίσεις."
+
+msgid "Hızlı panel"
+msgstr "Γρήγορος πίνακας"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Δίκτυο, Bluetooth, ήχος και φωτεινότητα. Κύλιση για αλλαγή έντασης."
+
+msgid "Tepsi"
+msgstr "Περιοχή ειδοποιήσεων"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Εφαρμογές που εκτελούνται στο παρασκήνιο."
+
+msgid "Düzenle"
+msgstr "Επεξεργασία"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Ανοίγει την επεξεργασία της μπάρας."
+
+msgid "Ayraç"
+msgstr "Διαχωριστικό"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Μια λεπτή γραμμή ανάμεσα σε δύο widgets."
+
+msgid "Ayraç 2"
+msgstr "Διαχωριστικό 2"
+
+msgid "Ayraç 3"
+msgstr "Διαχωριστικό 3"
+
+msgid "Boşluk"
+msgstr "Κενό"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Κενός χώρος ανάμεσα σε δύο widgets."
+
+msgid "Boşluk 2"
+msgstr "Κενό 2"
+
+msgid "Saat ve tarih"
+msgstr "Ρολόι & ημερομηνία"
+
+msgid "Saat ve tarih."
+msgstr "Ώρα και ημερομηνία."
+
+msgid "Saniyeli saat"
+msgstr "Ρολόι με δευτερόλεπτα"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Η ώρα με δευτερόλεπτα."
+
+msgid "Akrepli saat"
+msgstr "Αναλογικό ρολόι"
+
+msgid "Küçük akrepli saat."
+msgstr "Ένα μικρό ρολόι με δείκτες."
+
+msgid "Yaprak saat"
+msgstr "Ρολόι με καρτέλες"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Το αναδιπλούμενο ρολόι των παλιών σταθμών τρένου."
+
+msgid "Yazıyla saat"
+msgstr "Ρολόι με λόγια"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Γράφει την ώρα με λόγια."
+
+msgid "İkili saat"
+msgstr "Δυαδικό ρολόι"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Ώρες και λεπτά με φώτα αντί για ψηφία."
+
+msgid "Dünya saati"
+msgstr "Παγκόσμιο ρολόι"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Η ώρα σε άλλη πόλη. Κύλισε για να την αλλάξεις, κάνε κλικ για να τις δεις όλες."
+
+msgid "Dünya ortak saati."
+msgstr "Συντονισμένη παγκόσμια ώρα."
+
+msgid "Takvim yaprağı"
+msgstr "Σελίδα ημερολογίου"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Η σημερινή ημέρα και ημερομηνία."
+
+msgid "Hafta numarası"
+msgstr "Αριθμός εβδομάδας"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Η εβδομάδα του έτους."
+
+msgid "Günün ilerleyişi"
+msgstr "Πρόοδος ημέρας"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Πόσο πέρασε από τη μέρα."
+
+msgid "Yılın ilerleyişi"
+msgstr "Πρόοδος έτους"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Πόσο πέρασε από το έτος."
+
+msgid "Yılbaşına kalan"
+msgstr "Μέχρι την Πρωτοχρονιά"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Πόσες μέρες μένουν ως την Πρωτοχρονιά."
+
+msgid "Ay evresi"
+msgstr "Φάση σελήνης"
+
+msgid "Ayın bu geceki hali."
+msgstr "Η όψη του φεγγαριού απόψε."
+
+msgid "Kronometre"
+msgstr "Χρονόμετρο"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Κάνε κλικ για άνοιγμα, μεσαίο κλικ για έναρξη ή διακοπή."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Κάνε κλικ για να διαλέξεις ώρα, μεσαίο κλικ για ενεργοποίηση ή απενεργοποίηση."
+
+msgid "Mesai bitimi"
+msgstr "Λήξη ωραρίου"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Ο χρόνος που μένει ως το τέλος της δουλειάς. Κάνε κλικ για να ορίσεις την ώρα."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Τρέχουσα θερμοκρασία και ωριαία πρόγνωση."
+
+msgid "Yarının havası"
+msgstr "Αυριανός καιρός"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Μέγιστη και ελάχιστη θερμοκρασία αύριο."
+
+msgid "Saatlik hava"
+msgstr "Ωριαίος καιρός"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Ο καιρός για τις επόμενες τέσσερις ώρες."
+
+msgid "Yağış ihtimali"
+msgstr "Πιθανότητα βροχής"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Η μεγαλύτερη πιθανότητα βροχής τις επόμενες ώρες."
+
+msgid "Rüzgar"
+msgstr "Άνεμος"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Ταχύτητα και κατεύθυνση ανέμου."
+
+msgid "Nem"
+msgstr "Υγρασία"
+
+msgid "Havadaki nem oranı."
+msgstr "Η υγρασία του αέρα."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Ο υψηλότερος δείκτης UV σήμερα."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Ανατολή και δύση"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Η επόμενη ανατολή ή δύση ηλίου."
+
+msgid "Hava kalitesi"
+msgstr "Ποιότητα αέρα"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Ευρωπαϊκός δείκτης ποιότητας αέρα. Όσο μικρότερος τόσο καλύτερα."
+
+msgid "Ajanda"
+msgstr "Ατζέντα"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Ημερολόγιο και εργασίες μαζί: η επόμενη εργασία και το πρόγραμμα της ημέρας."
+
+msgid "Sıradaki iş"
+msgstr "Επόμενη εργασία"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Το πρώτο στοιχείο στη λίστα εργασιών σου."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Πρόοδος εργασιών"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Πόσες εργασίες ολοκληρώθηκαν."
+
+msgid "Bugünün işleri"
+msgstr "Σημερινές εργασίες"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Ο αριθμός των εργασιών για σήμερα."
+
+msgid "Yaklaşan gün"
+msgstr "Επερχόμενη ημερομηνία"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Η πιο κοντινή προγραμματισμένη εργασία και οι μέρες που μένουν."
+
+msgid "Zamanlayıcı"
+msgstr "Χρονοδιακόπτης"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Κάνε κλικ για να ορίσεις χρόνο, μεσαίο κλικ για έναρξη ή παύση."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Χρονόμετρο εργασίας και διαλείμματος. Κάνε κλικ για ρύθμιση, μεσαίο κλικ για έναρξη."
+
+msgid "Alışkanlıklar"
+msgstr "Συνήθειες"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Οι συνήθειες που ολοκλήρωσες σήμερα."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Πόση ώρα δουλεύεις χωρίς διάλειμμα. Σε ειδοποιεί όταν τελειώσει ο χρόνος. Κάνε κλικ για ρύθμιση."
+
+msgid "Ekran süresi"
+msgstr "Χρόνος οθόνης"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Ο χρόνος που πέρασες στον υπολογιστή σήμερα."
+
+msgid "Son kopyalanan"
+msgstr "Τελευταία αντιγραφή"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Το κείμενο στο πρόχειρο. Κρατιέται μόνο στη μνήμη, κάνε κλικ για το ιστορικό."
+
+msgid "Not"
+msgstr "Σημείωση"
+
+msgid "Su"
+msgstr "Νερό"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Ποτήρια που ήπιες. Μεσαίο κλικ για προσθήκη, κλικ για να ορίσεις στόχο."
+
+msgid "Sayaç"
+msgstr "Μετρητής"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Μέτρησε με τη ροδέλα ή μεσαίο κλικ, κλικ για ρύθμιση."
+
+msgid "Selamlama"
+msgstr "Χαιρετισμός"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Ένας σύντομος χαιρετισμός ανάλογα με την ώρα."
+
+msgid "Bellek kullanımı."
+msgstr "Χρήση μνήμης."
+
+msgid "İşlemci kullanımı."
+msgstr "Χρήση επεξεργαστή."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Χρήση κάρτας γραφικών."
+
+msgid "İşlemci grafiği"
+msgstr "Γράφημα επεξεργαστή"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Πρόσφατη χρήση επεξεργαστή."
+
+msgid "Sistem çubukları"
+msgstr "Μπάρες συστήματος"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Επεξεργαστής, μνήμη, κάρτα γραφικών και δίσκος μαζί."
+
+msgid "En çok bellek"
+msgstr "Περισσότερη μνήμη"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Η εφαρμογή που χρησιμοποιεί την περισσότερη μνήμη."
+
+msgid "İşlem sayısı"
+msgstr "Αριθμός διεργασιών"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Ο αριθμός των διεργασιών που εκτελούνται."
+
+msgid "Windows diskinde boş yer."
+msgstr "Ελεύθερος χώρος στον δίσκο των Windows."
+
+msgid "Diskler"
+msgstr "Δίσκοι"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Συνολικός ελεύθερος χώρος σε όλους τους δίσκους."
+
+msgid "Ağ hızı"
+msgstr "Ταχύτητα δικτύου"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Τρέχουσα ταχύτητα λήψης και αποστολής."
+
+msgid "Bağlantı"
+msgstr "Σύνδεση"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Το όνομα του δικτύου σου."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Χρόνος απόκρισης στο διαδίκτυο."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Η διεύθυνση αυτού του υπολογιστή στο δίκτυο. Κάνε κλικ για λεπτομέρειες."
+
+msgid "Kulaklık şarjı"
+msgstr "Μπαταρία ακουστικών"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Η μπαταρία των ασύρματων ή Bluetooth ακουστικών σου."
+
+msgid "Pil yüzdesi."
+msgstr "Ποσοστό μπαταρίας."
+
+msgid "Açık kalma süresi"
+msgstr "Χρόνος λειτουργίας"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Πόση ώρα είναι ανοιχτός ο υπολογιστής."
+
+msgid "Piyasalar"
+msgstr "Αγορές"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Νομίσματα, χρυσός, κρυπτονομίσματα και μετοχές μαζί."
+
+msgid "Dolar kaç lira."
+msgstr "Το δολάριο σε λίρες."
+
+msgid "Euro kaç lira."
+msgstr "Το ευρώ σε λίρες."
+
+msgid "Sterlin kaç lira."
+msgstr "Η λίρα Αγγλίας σε τουρκικές λίρες."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Ένα γραμμάριο χρυσού, υπολογισμένο από την τιμή της ουγγιάς."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Το Bitcoin σε δολάρια."
+
+msgid "Ethereum kaç dolar."
+msgstr "Το Ethereum σε δολάρια."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Ο δείκτης Borsa Istanbul."
+
+msgid "Hisse"
+msgstr "Μετοχή"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Μία μετοχή. Κύλισε για να την αλλάξεις."
+
+msgid "Döviz çevirici"
+msgstr "Μετατροπέας νομισμάτων"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Γράψε ένα ποσό για να το δεις σε άλλα νομίσματα."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Τελευταίες ειδήσεις. Κύλισε για περιήγηση, κλικ για τη λίστα."
+
+msgid "Dünya haberleri"
+msgstr "Διεθνείς ειδήσεις"
+
+msgid "Dünyadan son haberler."
+msgstr "Τα τελευταία νέα από τον κόσμο."
+
+msgid "Ekonomi haberleri"
+msgstr "Οικονομικές ειδήσεις"
+
+msgid "Ekonomiden son haberler."
+msgstr "Τα τελευταία νέα της οικονομίας."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Τα τελευταία νέα από την επιστήμη και την τεχνολογία."
+
+msgid "Spor haberleri"
+msgstr "Αθλητικές ειδήσεις"
+
+msgid "Spordan son haberler."
+msgstr "Τα τελευταία αθλητικά νέα."
+
+msgid "Sağlık haberleri"
+msgstr "Ειδήσεις υγείας"
+
+msgid "Sağlıktan son haberler."
+msgstr "Τα τελευταία νέα για την υγεία."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Τα τελευταία νέα για τον πολιτισμό και τις τέχνες."
+
+msgid "Sık açtıkların"
+msgstr "Αγαπημένα σου"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Οι εφαρμογές που ανοίγεις πιο συχνά."
+
+msgid "Son dosya"
+msgstr "Τελευταίο αρχείο"
+
+msgid "En son açtığın dosya."
+msgstr "Το τελευταίο αρχείο που άνοιξες."
+
+msgid "Son indirilen"
+msgstr "Τελευταία λήψη"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Το τελευταίο αρχείο που κατέβηκε. Κάνε κλικ για τη λίστα."
+
+msgid "Pencere sayısı"
+msgstr "Αριθμός παραθύρων"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Ο αριθμός των ανοιχτών παραθύρων. Κάνε κλικ για εναλλαγή παραθύρων."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Ανοίγει την Εξερεύνηση αρχείων."
+
+msgid "İndirilenler"
+msgstr "Λήψεις"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Ανοίγει τον φάκελο Λήψεις."
+
+msgid "Belgeler"
+msgstr "Έγγραφα"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Ανοίγει τον φάκελο Έγγραφα."
+
+msgid "Resimler"
+msgstr "Εικόνες"
+
+msgid "Resimler klasörünü açar."
+msgstr "Ανοίγει τον φάκελο Εικόνες."
+
+msgid "Ekran görüntüleri"
+msgstr "Στιγμιότυπα οθόνης"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Ανοίγει τον φάκελο Στιγμιότυπα οθόνης."
+
+msgid "Çöp kutusu"
+msgstr "Κάδος Ανακύκλωσης"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Ο αριθμός των αρχείων μέσα. Με κλικ ανοίγει, δεν αδειάζει."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Ελαχιστοποιεί όλα τα παράθυρα, ξανακάνε κλικ για να τα επαναφέρεις."
+
+msgid "Görev görünümü"
+msgstr "Προβολή εργασιών"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Ανοίγει την προβολή εργασιών των Windows."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Ανοίγει τη Διαχείριση Εργασιών."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Κύλισε για ένταση ήχου, κλικ για σίγαση."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Κάνε κλικ για σίγαση ή επαναφορά μικροφώνου."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Κύλισε για φωτεινότητα οθόνης."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Εναλλάσσει τα Windows ανάμεσα σε σκούρο και ανοιχτό θέμα."
+
+msgid "Çalan parça"
+msgstr "Τώρα παίζει"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Εξώφυλλο και τίτλος του κομματιού. Κάνε κλικ για παύση."
+
+msgid "Müzik düğmeleri"
+msgstr "Κουμπιά μουσικής"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Προηγούμενο, παύση, επόμενο."
+
+msgid "Windows ayarlarını açar."
+msgstr "Ανοίγει τις ρυθμίσεις των Windows."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Κλειδώνει τον υπολογιστή."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Αποθηκεύει την περιοχή που επιλέγεις."
+
+msgid "Hesap makinesi"
+msgstr "Αριθμομηχανή"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Γρήγορη αριθμομηχανή που ανοίγει πάνω στη γραμμή."
+
+msgid "Pano geçmişi"
+msgstr "Ιστορικό προχείρου"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Ανοίγει τη λίστα με όσα αντέγραψες."
+
+msgid "Şifre üret"
+msgstr "Δημιουργία κωδικού"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Βάζει έναν τυχαίο κωδικό 16 χαρακτήρων στο πρόχειρο."
+
+msgid "Zar"
+msgstr "Ζάρι"
+
+msgid "Tıklayınca zar atar."
+msgstr "Κάνε κλικ για να ρίξεις ζάρι."
+
+msgid "Tıklayınca para atar."
+msgstr "Κάνε κλικ για να ρίξεις κέρμα."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Αν δεν μπορείς να αποφασίσεις, κάνε κλικ: ναι ή όχι;"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Δουλειά, παιχνίδια, σχολή: μια γραμμή για το καθένα. Κύλισε για αλλαγή, κλικ για τη λίστα."
+
+msgid "Dosya rafı"
+msgstr "Ράφι αρχείων"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Άφησε αρχεία στη γραμμή και θα περιμένουν εδώ. Μετά σύρε τα όπου θέλεις."
+
+msgid "Hazır metinler"
+msgstr "Έτοιμα κείμενα"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Κείμενα που γράφεις συχνά. Με ένα κλικ επικολλώνται εκεί που γράφεις."
+
+msgid "Renk seçici"
+msgstr "Επιλογέας χρώματος"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Αντιγράφει τον κωδικό οποιουδήποτε χρώματος στην οθόνη."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Αντιγραφή κειμένου από οθόνη"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Διαβάζει το κείμενο στην περιοχή που επιλέγεις και το αντιγράφει. Η εικόνα δεν φεύγει από τον υπολογιστή."
+
+msgid "Dünya saatleri"
+msgstr "Παγκόσμια ρολόγια"
+
+msgid "Takvim"
+msgstr "Ημερολόγιο"
+
+msgid "Güneş"
+msgstr "Ήλιος"
+
+msgid "Beş günlük hava"
+msgstr "Πρόγνωση πέντε ημερών"
+
+msgid "Yapılacaklar"
+msgstr "Εργασίες"
+
+msgid "Bellek kullananlar"
+msgstr "Χρήση μνήμης"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Ακουστικά και συσκευές"
+
+msgid "Grafik"
+msgstr "Γράφημα"
+
+msgid "Haberler"
+msgstr "Ειδήσεις"
+
+msgid "Müzik"
+msgstr "Μουσική"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Δεν ήταν δυνατή η ανάγνωση δικτύων. Ίσως χρειαστεί να επιτρέψεις την πρόσβαση τοποθεσίας στα Windows."
+
+msgid "Ağlar aranamadı."
+msgstr "Δεν ήταν δυνατή η αναζήτηση δικτύων."
+
+msgid "Parola yanlış."
+msgstr "Λάθος κωδικός πρόσβασης."
+
+msgid "Bağlanılamadı."
+msgstr "Αποτυχία σύνδεσης."
+
+msgid "Ağlar aranıyor…"
+msgstr "Αναζήτηση δικτύων…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Σύνδεση σε {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Σύρε γραφικά στοιχεία εδώ."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Κενός πίνακας. Κάνε δεξί κλικ για επεξεργασία."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Γράψε μια πόλη, πάτα Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Ο καιρός έρχεται από το open-meteo.com. Στέλνεται μόνο η πόλη που γράφεις."
+
+msgid "Yeniden dene"
+msgstr "Δοκίμασε ξανά"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Νέα εργασία, πάτα Enter"
+
+msgid "{} için görev"
+msgstr "Εργασία για {}"
+
+msgid "Liste boş."
+msgstr "Η λίστα είναι άδεια."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Γράψε ό,τι σκέφτεσαι, αποθηκεύεται μόνο του."
+
+msgid "Bir bardak daha"
+msgstr "Ένα ακόμα ποτήρι"
+
+msgid "Tutar"
+msgstr "Ποσό"
+
+msgid "Çalan bir şey yok"
+msgstr "Δεν παίζει τίποτα"
+
+msgid "Burası boş"
+msgstr "Εδώ είναι άδειο"
+
+msgid "Sonuç yok"
+msgstr "Κανένα αποτέλεσμα"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Το κείμενο, οι εικόνες και τα αρχεία που αντιγράφεις περιμένουν εδώ. Μένουν μόνο στη μνήμη· όσα καρφιτσώνεις κρατιούνται και μετά την επανεκκίνηση."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Αναζήτηση σε όσα αντέγραψες"
+
+msgid "Tut ve sürükle"
+msgstr "Κράτα και σύρε"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Κάνε κλικ για αντιγραφή του χρώματος. Το Esc ακυρώνει."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Σύρε πάνω στο κείμενο για να το επιλέξεις. Το Esc ακυρώνει."
+
+msgid "Klasör adı"
+msgstr "Όνομα φακέλου"
+
+msgid "Paneli düzenle"
+msgstr "Επεξεργασία πίνακα"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Σύρε τις κάρτες, διάλεξε νέες από κάτω."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Ο πίνακας είναι άδειος. Χρησιμοποίησε το μολύβι για να προσθέσεις κάρτες."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Διάλεξε τι θα φαίνεται"
+
+msgid "Pil %{}"
+msgstr "Μπαταρία {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Μπαταρία {}%, φορτίζει"
+
+msgid "Ağ parolası"
+msgstr "Κωδικός δικτύου"
+
+msgid "Bağlan"
+msgstr "Σύνδεση"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Καμία εφαρμογή δεν παίζει ήχο τώρα."
+
+msgid "Uygulama sesleri"
+msgstr "Ένταση εφαρμογών"
+
+msgid "En çok kullandıkların"
+msgstr "Πιο συχνές εφαρμογές"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Κάνε κλικ σε όσα θέλεις να μπουν στο “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Αφαίρεση από φάκελο"
+
+msgid "Klasöre ekle"
+msgstr "Προσθήκη σε φάκελο"
+
+msgid "Uygula"
+msgstr "Εφαρμογή"
+
+msgid "Klasörünü göster"
+msgstr "Εμφάνιση στον φάκελο"
+
+msgid "Uygulama ara"
+msgstr "Αναζήτηση εφαρμογών"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Αναζήτηση εφαρμογών, αρχείων, ρυθμίσεων ή υπολογισμός"
+
+msgid "Widget'lar"
+msgstr "Widget"
+
+msgid "Görünüm"
+msgstr "Εμφάνιση"
+
+msgid "Widget ara"
+msgstr "Αναζήτηση γραφικών στοιχείων"
+
+msgid "Bu adda bir widget yok"
+msgstr "Δεν υπάρχει γραφικό στοιχείο με αυτό το όνομα"
+
+msgid "Vurgu rengi"
+msgstr "Χρώμα έμφασης"
+
+msgid "Köşeler"
+msgstr "Γωνίες"
+
+msgid "Bar düzeni"
+msgstr "Στυλ γραμμής"
+
+msgid "Doluluk"
+msgstr "Αδιαφάνεια"
+
+msgid "Kalınlık"
+msgstr "Πάχος"
+
+msgid "{} piksel"
+msgstr "{} pixel"
+
+msgid "Dil"
+msgstr "Γλώσσα"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Οι ενημερώσεις έρχονται από το Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Έλεγχος για νέες εκδόσεις γίνεται μόνο όταν πατάς το κουμπί. Δεν στέλνονται πληροφορίες."
+
+msgid "Güncelle"
+msgstr "Ενημέρωση"
+
+msgid "Denetle"
+msgstr "Έλεγχος"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Σύρε στη γραμμή ή κάνε κλικ. Τράβηξέ το έξω από τη γραμμή για αφαίρεση."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Το κλασικό στυλ κρατάει τα δικά του γραφικά στοιχεία. Όταν γυρίσεις πίσω, επιστρέφουν όπως ήταν."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Η επιλογή σου εφαρμόζεται αμέσως."
+
+msgid "Ayar dosyasını aç"
+msgstr "Άνοιγμα αρχείου ρυθμίσεων"
+
+msgid "Ara"
+msgstr "Αναζήτηση"
+
+msgid "Pil yok"
+msgstr "Χωρίς μπαταρία"
+
+msgid "Müzik yok"
+msgstr "Χωρίς μουσική"
+
+msgid "Açık pencere yok"
+msgstr "Κανένα ανοιχτό παράθυρο"
+
+msgid "Önceki"
+msgstr "Προηγούμενο"
+
+msgid "Sonraki"
+msgstr "Επόμενο"
+
+msgid "Oynat"
+msgstr "Αναπαραγωγή"
+
+msgid "Sil"
+msgstr "Διαγραφή"
+
+msgid "Hepsini sil"
+msgstr "Διαγραφή όλων"
+
+msgid "Geri"
+msgstr "Πίσω"
+
+msgid "Geri al"
+msgstr "Αναίρεση"
+
+msgid "İleri al"
+msgstr "Επανάληψη"
+
+msgid "Uyut"
+msgstr "Αναστολή λειτουργίας"
+
+msgid "Yeniden başlat"
+msgstr "Επανεκκίνηση"
+
+msgid "Bilgisayarı kapat"
+msgstr "Τερματισμός λειτουργίας"
+
+msgid "Resim"
+msgstr "Εικόνα"
+
+msgid "UV endeksi"
+msgstr "Δείκτης UV"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "εβδομάδα"
+
+msgid "nem"
+msgstr "υγρασία"
+
+msgid "bardak"
+msgstr "ποτήρια"
+
+msgid "kurulu"
+msgstr "ρυθμισμένο"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "χρονοδιακόπτης"
+
+msgid "Alarm"
+msgstr "Ξυπνητήρι"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Εγκαταστάθηκε, επανεκκίνηση"
+
+msgid "Ekran görüntüsü"
+msgstr "Στιγμιότυπο οθόνης"
+
+msgid "Dikkat istiyor"
+msgstr "Χρειάζεται προσοχή"
+
+msgid "Etkin"
+msgstr "Ενεργό"
+
+msgid "Simge durumunda"
+msgstr "Ελαχιστοποιημένο"
+
+msgid "Açık değil"
+msgstr "Κλειστό"
+
+msgid "{} ile aç"
+msgstr "Άνοιγμα με {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Αυτή η εφαρμογή δεν μπόρεσε να ανοίξει το αρχείο"
+
+msgid "Hizalama"
+msgstr "Στοίχιση"
+
+msgid "Solda"
+msgstr "Αριστερά"
+
+msgid "Ortada"
+msgstr "Κέντρο"
+
+msgid "Sağda"
+msgstr "Δεξιά"
+
+msgid "Üstte"
+msgstr "Πάνω"
+
+msgid "Altta"
+msgstr "Κάτω"
+
+msgid "Sabitle"
+msgstr "Καρφίτσωμα"
+
+msgid "Sabitlenemedi"
+msgstr "Αποτυχία καρφιτσώματος"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Δεν υπάρχει χώρος για άλλα καρφιτσωμένα"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Καθαρισμός εκτός των καρφιτσωμένων"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Κείμενο που μοιάζει με κωδικό δεν αποθηκεύεται στον δίσκο"
+
+msgid "Açılamadı"
+msgstr "Αδυναμία ανοίγματος"
+
+msgid "Solis'e hoş geldin"
+msgstr "Καλώς ήρθες στο Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Ποιες εργασίες των Windows να αναλάβει το Solis;"
+
+msgid "Önce dene"
+msgstr "Δοκίμασέ το πρώτα"
+
+msgid "Başla"
+msgstr "Έναρξη"
+
+msgid "Dosya Gezgini"
+msgstr "Εξερεύνηση αρχείων"
+
+msgid "Renk"
+msgstr "Χρώμα"
+
+msgid "Kendi rengi"
+msgstr "Δικό του χρώμα"
+
+msgid "Bedava oyun"
+msgstr "Δωρεάν παιχνίδι"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Το παιχνίδι που είναι δωρεάν τώρα στο Epic Games και ο χρόνος που μένει."
+
+msgid "Steam indirimleri"
+msgstr "Προσφορές Steam"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Οι καλύτερες προσφορές του Steam. Κύλισε για περιήγηση, κλικ για τη λίστα."
+
+msgid "Uygulama süreleri"
+msgstr "Χρόνος εφαρμογών"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Πόσο χρόνο έμεινες σε κάθε εφαρμογή. Δεν φεύγει από τον υπολογιστή σου."
+
+msgid "Bedava oyunlar"
+msgstr "Δωρεάν παιχνίδια"
+
+msgid "Yılbaşı efekti"
+msgstr "Εφέ Πρωτοχρονιάς"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Το κατάστημα δεν αποκρίνεται"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Το κατάστημα δεν αποκρίνεται, νέα προσπάθεια σε λίγο."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Κανένα δωρεάν παιχνίδι τώρα"
+
+msgid "Şu an indirim yok"
+msgstr "Καμία προσφορά τώρα"
+
+msgid "Saymaya başladı"
+msgstr "Ξεκίνησε η μέτρηση"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Ξεκίνησε η μέτρηση. Μια εφαρμογή εμφανίζεται εδώ μετά από ένα λεπτό χρήσης."
+
+msgid "Bedava"
+msgstr "Δωρεάν"
+
+msgid "Sırada"
+msgstr "Επόμενο"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% έκπτωση, από {}"
+
+msgid "Son 7 gün"
+msgstr "Τελευταίες 7 ημέρες"
+
+msgid "{} kaldı"
+msgstr "{} απομένουν"
+
+msgid "{} sonra"
+msgstr "σε {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Περισσότερες εφαρμογές"
+
+msgid "Saniyeyi göster"
+msgstr "Εμφάνιση δευτερολέπτων"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Αυτή η εφαρμογή δεν παίζει ήχο"
+
+msgid "Yeni not"
+msgstr "Νέα σημείωση"
+
+msgid "{} harf"
+msgstr "{} χαρακτήρες"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Αυτή η μέρα είναι άδεια. Γράψε κάτω: αύριο 15.00 οδοντίατρος"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Νέα εργασία: αύριο 15.00 οδοντίατρος"
+
+msgid "Henüz not yok"
+msgstr "Δεν υπάρχουν σημειώσεις ακόμα"
+
+msgid "Bulunamadı"
+msgstr "Δεν βρέθηκε"
+
+msgid "Not rengi {}"
+msgstr "Χρώμα σημείωσης {}"
+
+msgid "Üstte tut"
+msgstr "Πάντα στην κορυφή"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Το σημειωματάριό σου. Κάνε κλικ για να ανοίξεις τις σημειώσεις στα χρώματά τους."
+
+msgid "Notlar"
+msgstr "Σημειώσεις"
+
+msgid "Tuşlar"
+msgstr "Πλήκτρα"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Πάτα το μολύβι και διάλεξε τα πλήκτρα που θέλεις."
+
+msgid "Hızlı ayarlar"
+msgstr "Γρήγορες ρυθμίσεις"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Διάβασμα, παιχνίδια, δουλειά: βάλε τις εφαρμογές σου στη θέση τους για το καθένα. Με ένα κλικ ανοίγουν και τακτοποιούνται."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Διάβασμα, παιχνίδια, δουλειά: με ένα κλικ οι εφαρμογές σου ανοίγουν και μπαίνουν στη θέση τους."
+
+msgid "Yeni düzen"
+msgstr "Νέα διάταξη"
+
+msgid "Diğerlerini küçült"
+msgstr "Ελαχιστοποίηση άλλων"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Ή αποθήκευσε τα τρέχοντα παράθυρα με ένα όνομα"
+
+msgid "Bölünüş {}"
+msgstr "Διαχωρισμός {}"
+
+msgid "Uygulama seç"
+msgstr "Επιλογή εφαρμογής"
+
+msgid "Düzenin adı"
+msgstr "Όνομα διάταξης"
+
+msgid "Ders"
+msgstr "Διάβασμα"
+
+msgid "Oyun"
+msgstr "Παιχνίδια"
+
+msgid "İş"
+msgstr "Δουλειά"
+
+msgid "Kaydet"
+msgstr "Αποθήκευση"
+
+msgid "Aranıyor"
+msgstr "Αναζήτηση"
+
+msgid "GIF indirilemedi"
+msgstr "Δεν ήταν δυνατή η λήψη του GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Ομάδα emoji {}"
+
+msgid "Ten rengi"
+msgstr "Τόνος δέρματος"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Σύμβολα"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Αναζήτηση emoji, δεξί κλικ για συλλογή"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Η άδεια ανάγνωσης ειδοποιήσεων των Windows είναι απενεργοποιημένη"
+
+msgid "{} bildirim"
+msgstr "{} ειδοποιήσεις"
+
+msgid "Gönderildi"
+msgstr "Στάλθηκε"
+
+msgid "Gönderiliyor"
+msgstr "Αποστολή"
+
+msgid "Sunucu bulunamadı"
+msgstr "Ο διακομιστής δεν βρέθηκε"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Η διεύθυνση ή ο κωδικός εφαρμογής δεν έγινε δεκτός"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Ο διακομιστής διέκοψε τη σύνδεση"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Η διεύθυνση του παραλήπτη δεν φαίνεται σωστή"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Ξαναγράψε τον κωδικό εφαρμογής"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Γράψε τη διεύθυνση και τον κωδικό εφαρμογής"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Το Outlook και το Hotmail απενεργοποίησαν τους κωδικούς εφαρμογής, αυτοί οι λογαριασμοί δεν μπορούν να συνδεθούν"
+
+msgid "Bağlanıyor"
+msgstr "Σύνδεση"
+
+msgid "Bu postada yazı yok"
+msgstr "Αυτό το μήνυμα δεν έχει κείμενο"
+
+msgid "Konu yok"
+msgstr "Χωρίς θέμα"
+
+msgid "{} yeni posta"
+msgstr "{} νέα μηνύματα"
+
+msgid "Ekler: {}"
+msgstr "Συνημμένα: {}"
+
+msgid "Gönder"
+msgstr "Αποστολή"
+
+msgid "Postanı bağla"
+msgstr "Σύνδεση email"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Ο υπολογιστής συνδέεται απευθείας στον διακομιστή σου. Ο κωδικός μένει στο θησαυροφυλάκιο των Windows, κανείς άλλος δεν βλέπει τα email σου."
+
+msgid "Posta adresin"
+msgstr "Η διεύθυνση email σου"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Κωδικός εφαρμογής (όχι ο κανονικός σου)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Πού θα τον βρω;"
+
+msgid "Sunucular"
+msgstr "Διακομιστές"
+
+msgid "Yeni posta"
+msgstr "Νέο email"
+
+msgid "Tarayıcıda aç"
+msgstr "Άνοιγμα στον περιηγητή"
+
+msgid "Hesaptan çık"
+msgstr "Αποσύνδεση"
+
+msgid "Gelen kutusu boş"
+msgstr "Τα εισερχόμενα είναι άδεια"
+
+msgid "Okumak için bir posta seç"
+msgstr "Διάλεξε ένα email για ανάγνωση"
+
+msgid "Kime: {}"
+msgstr "Προς: {}"
+
+msgid "Kime"
+msgstr "Προς"
+
+msgid "Konu"
+msgstr "Θέμα"
+
+msgid "Cevapla"
+msgstr "Απάντηση"
+
+msgid "Yazını buraya yaz"
+msgstr "Γράψε το μήνυμά σου εδώ"
+
+msgid "Her şeye baktın"
+msgstr "Τα είδες όλα"
+
+msgid "Bildirim ayarları"
+msgstr "Ρυθμίσεις ειδοποιήσεων"
+
+msgid "Rahatsız etme"
+msgstr "Μην ενοχλείτε"
+
+msgid "Hepsini temizle"
+msgstr "Εκκαθάριση όλων"
+
+msgid "Bildirim yok"
+msgstr "Καμία ειδοποίηση"
+
+msgid "İzin sayfasını aç"
+msgstr "Άνοιγμα σελίδας αδειών"
+
+msgid "Bildirimi kaldır"
+msgstr "Απόρριψη ειδοποίησης"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Ειδοποιήσεις από τον υπολογιστή και το email σε ένα μέρος."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Τα εισερχόμενά σου: διάβασε, απάντησε, γράψε νέο email."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Ανοίγει το παράθυρο emoji, GIF και συμβόλων."
+
+msgid "Posta"
+msgstr "Email"
+
+msgid "Bilgisayar"
+msgstr "Υπολογιστής"
+
+msgid "Bu deftere ad ver"
+msgstr "Δώσε όνομα σε αυτό το σημειωματάριο"
+
+msgid "Defter {}, {} not"
+msgstr "Σημειωματάριο {}, {} σημειώσεις"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Πρόσθεσε στοιχείο, πάτα Enter"
+
+msgid "Liste"
+msgstr "Λίστα ελέγχου"
+
+msgid "Hatırlat"
+msgstr "Υπενθύμιση"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Πότε; Για παράδειγμα αύριο 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "Δεν υπάρχει πρόσβαση στα GIF αυτή τη στιγμή"
+
+msgid "Güneş arkadaş"
+msgstr "Ηλιόλουστος φίλος"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Ο ήλιος του Solis ζει στη γραμμή: χοροπηδά, κλείνει το μάτι, χορεύει με τη μουσική, κοιμάται τη νύχτα. Κάνε κλικ για να χαρεί."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Ένδειξη Solis για τα πλήκτρα έντασης"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Δεν βγαίνει το πλαίσιο έντασης των Windows, το επίπεδο φαίνεται στη νησίδα"
+
+msgid "Sabitlenenler"
+msgstr "Καρφιτσωμένα"
+
+msgid "Tümü"
+msgstr "Όλα"
+
+msgid "Başlat'a sabitle"
+msgstr "Καρφίτσωμα στην Έναρξη"
+
+msgid "Başlat'tan kaldır"
+msgstr "Ξεκαρφίτσωμα από την Έναρξη"
+
+msgid "5 dk sonra"
+msgstr "Σε 5 λεπτά"
+
+msgid "Petrol"
+msgstr "Πετρόλ"
+
+msgid "Zeytin"
+msgstr "Λαδί"
+
+msgid "Kehribar"
+msgstr "Κεχριμπάρι"
+
+msgid "Çelik"
+msgstr "Ατσάλι"
+
+msgid "Kum"
+msgstr "Άμμος"
+
+msgid "Gökyüzü"
+msgstr "Ουρανός"
+
+msgid "Limon"
+msgstr "Λεμόνι"
+
+msgid "Kutup ışığı"
+msgstr "Σέλας"
+
+msgid "Lagün"
+msgstr "Λιμνοθάλασσα"
+
+msgid "Neon"
+msgstr "Νέον"
+
+msgid "Böğürtlen"
+msgstr "Μούρο"
+
+msgid "Pamuk şeker"
+msgstr "Μαλλί της γριάς"
+
+msgid "Limonata"
+msgstr "Λεμονάδα"
+
+msgid "Damla"
+msgstr "Σταγόνα"
+
+msgid "Buğu"
+msgstr "Ομίχλη"
+
+msgid "Billur"
+msgstr "Χαλαζίας"
+
+msgid "Sis"
+msgstr "Καταχνιά"
+
+msgid "Göl"
+msgstr "Λίμνη"
+
+msgid "Hava"
+msgstr "Αέρας"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Κρεμάει πολύχρωμα φώτα κατά μήκος της γραμμής"
+
+msgid "Yan uygulamalar"
+msgstr "Πλαϊνές εφαρμογές"
+
+msgid "Yan uygulamalar 2"
+msgstr "Πλαϊνές εφαρμογές 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Πλαϊνές εφαρμογές 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Εφαρμογές που έσυρες εδώ."
+
+msgid "Kaldır"
+msgstr "Αφαίρεση"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Απεγκατάσταση του {};"
+
+msgid "Evet, kaldır"
+msgstr "Ναι, κατάργηση"
+
+msgid "Başa taşı"
+msgstr "Μετακίνηση στην αρχή"
+
+msgid "Uygulama ayarları"
+msgstr "Ρυθμίσεις εφαρμογής"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Τα Windows δεν κατάργησαν αυτή την εφαρμογή"
+
+msgid "Enerji tasarrufu"
+msgstr "Εξοικονόμηση ενέργειας"
+
+msgid "Yapay zekâ limitleri"
+msgstr "Όρια AI"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Πόσο από τα όρια των Claude Code, Codex και Antigravity χρησιμοποιήθηκε. Κύλισε για επιλογή, κλικ για να τα δεις όλα."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Το Claude Code, το Codex ή το Antigravity (agy) δεν βρέθηκαν σε αυτόν τον υπολογιστή."
+
+msgid "Soruluyor…"
+msgstr "Ερώτηση…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Μηδενίζεται σε {}"
+
+msgid "{} saatlik limit"
+msgstr "Όριο {} ωρών"
+
+msgid "{} günlük limit"
+msgstr "Όριο {} ημερών"
+
+msgid "Haftalık limit"
+msgstr "Εβδομαδιαίο όριο"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Δεν έχεις συνδεθεί, κάνε κλικ για σύνδεση"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Δεν απαντάει τώρα"
+
+msgid "Hafif mod"
+msgstr "Ήρεμη λειτουργία"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Τα διακοσμητικά μένουν ακίνητα, όπως και στην εξοικονόμηση ενέργειας"
+
+msgid "Uygulamayı kapat"
+msgstr "Κλείσιμο εφαρμογής"
+
+msgid "Bar"
+msgstr "Γραμμή"
+
+msgid "Kısayollar"
+msgstr "Συντομεύσεις"
+
+msgid "Genel"
+msgstr "Γενικά"
+
+msgid "Tuş ata"
+msgstr "Ορισμός πλήκτρων"
+
+msgid "Tuşlara bas"
+msgstr "Πάτα τα πλήκτρα"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Κάνε κλικ σε ένα κουμπί δεξιά και μετά πάτησε μαζί τα πλήκτρα που θέλεις."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Τέλος επεξεργασίας"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Σίγαση ή ενεργοποίηση μικροφώνου"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Αναπαραγωγή ή παύση μουσικής"
+
+msgid "Sonraki parça"
+msgstr "Επόμενο κομμάτι"
+
+msgid "Önceki parça"
+msgstr "Προηγούμενο κομμάτι"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Κράτα πατημένο και το Ctrl, Alt ή Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Αυτά τα πλήκτρα χρειάζονται σε κάθε πρόγραμμα"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Αυτά τα πλήκτρα πληκτρολογούν {}, διάλεξε άλλο πλήκτρο"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Αυτά τα πλήκτρα χρησιμοποιούνται από τα Windows ή άλλο πρόγραμμα"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Όσο δοκιμάζεις, η γραμμή εργασιών και τα πλήκτρα των Windows μένουν όπως είναι. Μπορείς να τα αλλάξεις όλα αργότερα στις Ρυθμίσεις."
+
+msgid "Oku"
+msgstr "Ανάγνωση"
+
+msgid "Barın yanında"
+msgstr "Δίπλα στη γραμμή"
+
+msgid "Sol üst köşede"
+msgstr "Επάνω αριστερά"
+
+msgid "Üst ortada"
+msgstr "Επάνω στο κέντρο"
+
+msgid "Sağ üst köşede"
+msgstr "Επάνω δεξιά"
+
+msgid "Sol alt köşede"
+msgstr "Κάτω αριστερά"
+
+msgid "Alt ortada"
+msgstr "Κάτω στο κέντρο"
+
+msgid "Sağ alt köşede"
+msgstr "Κάτω δεξιά"
+
+msgid "Bildirimlerin yeri"
+msgstr "Θέση ειδοποιήσεων"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Τα στιγμιότυπα οθόνης εμφανίζονται κι εδώ. Τα Windows επιλέγουν πού θα εμφανιστεί το δικό τους πλαίσιο."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Εμφάνιση στιγμιότυπων οθόνης"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Εμφάνιση εισερχόμενων ειδοποιήσεων"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Για λίγα δευτερόλεπτα, στη θέση που επιλέγεις παρακάτω"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Αριθμός ειδοποιήσεων στα εικονίδια"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Εξαφανίζεται όταν ανοίγεις την εφαρμογή"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc για ακύρωση, Backspace για εκκαθάριση"
+
+msgid "Kendi kısayolların"
+msgstr "Οι δικές σου συντομεύσεις"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Μονάδες καιρού"
+
+msgid "Bu ekranda gizle"
+msgstr "Απόκρυψη σε αυτή την οθόνη"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Κρυφά σε αυτή την οθόνη"
+
+msgid "Klavye dili"
+msgstr "Γλώσσα πληκτρολογίου"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Μετάβαση στις ρυθμίσεις γλώσσας και πληκτρολογίου"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Η γλώσσα που πληκτρολογείς. Κάνε κλικ ή κύλησε για αλλαγή στο άλλο πληκτρολόγιο."
+
+msgid "Windows'un rengi"
+msgstr "Χρώμα των Windows"
+
+msgid "GIF ara"
+msgstr "Αναζήτηση GIF"
+
+msgid "İfade ara"
+msgstr "Αναζήτηση kaomoji"
+
+msgid "Sembol ara"
+msgstr "Αναζήτηση συμβόλων"
+
+msgid "Kendi renk geçişin"
+msgstr "Η δική σου διαβάθμιση"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Κλικ σε κενό: νέο σημείο. Σύρε κάτω: διαγράφεται."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Φτιάξε τα χρώματα της μπάρας με σημεία"
+
+msgid "Renk noktası {}"
+msgstr "Σημείο χρώματος {}"
+
+msgid "Renk tonu"
+msgstr "Απόχρωση"
+
+msgid "Noktayı sil"
+msgstr "Διαγραφή σημείου"
+
+msgid "Ters çevir"
+msgstr "Αντιστροφή"
+
+msgid "Rastgele"
+msgstr "Τυχαία"
+
+msgid "Sadece logolar"
+msgstr "Μόνο εικονίδια"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Η γραμμή δείχνει μόνο εφαρμογές· τα widget σου φυλάσσονται και επιστρέφουν με άλλο στιλ."

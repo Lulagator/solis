@@ -7,38 +7,53 @@ use std::{fs, io};
 
 use windows::Win32::Devices::Display::*;
 use windows::Win32::Foundation::{HLOCAL, HWND, LPARAM, LocalFree, WPARAM};
-use windows::Win32::Graphics::Gdi::{GetDC, ReleaseDC};
+use windows::Win32::Graphics::Gdi::{CreateDCW, DeleteDC, HDC};
 use windows::Win32::System::Power::*;
 use windows::Win32::UI::ColorSystem::{GetDeviceGammaRamp, SetDeviceGammaRamp};
 use windows::Win32::UI::WindowsAndMessaging::*;
-use windows::core::{GUID, PCWSTR, w};
+use windows::core::{GUID, HSTRING, PCWSTR, w};
+
+use crate::monitors;
 
 /// Kırmızı, yeşil ve mavi için 256'şar değer.
 type Ramp = [[u16; 256]; 3];
 
-/// Gece ışığı açılmadan önceki renk ayarı burada durur. Bar çökerse bekçi
-/// ekranı buradan eski haline getirir.
+/// Bir ekranın kimliği ve gece ışığı açılmadan önceki renkleri. Adı değil, çünkü
+/// `DISPLAY2` gibi adlar takıp çıkarınca başka ekrana geçebilir.
+type Saved = (String, Ramp);
+
+/// Gece ışığı açılmadan önceki renk ayarları burada durur. Bar çökerse bekçi
+/// ekranları buradan eski haline getirir.
 fn ramp_file() -> io::Result<PathBuf> {
     Ok(crate::config::dir()?.join("screen.state"))
 }
 
-fn write_ramp(ramp: &Ramp) -> bool {
+/// Takılı ekranların kimlikleri ve adları.
+fn plugged() -> Vec<(String, String)> {
+    monitors::all().into_iter().map(|m| (monitors::identity(&m.name), m.name)).collect()
+}
+
+/// Her ekranın rengi ayrıdır; hepsini birden anlatan `GetDC(None)` iki ekranda cevap vermez.
+fn on_screen<T>(name: &str, action: impl FnOnce(HDC) -> Option<T>) -> Option<T> {
     unsafe {
-        let dc = GetDC(None);
-        let done = SetDeviceGammaRamp(dc, ramp.as_ptr().cast()).as_bool();
-        ReleaseDC(None, dc);
-        done
+        let dc = CreateDCW(PCWSTR::null(), &HSTRING::from(name), PCWSTR::null(), None);
+        if dc.is_invalid() {
+            return None;
+        }
+        let result = action(dc);
+        let _ = DeleteDC(dc);
+        result
     }
 }
 
-fn read_ramp() -> Option<Ramp> {
+fn write_ramp(name: &str, ramp: &Ramp) -> bool {
+    on_screen(name, |dc| unsafe { SetDeviceGammaRamp(dc, ramp.as_ptr().cast()) }.as_bool().then_some(())).is_some()
+}
+
+fn read_ramp(name: &str) -> Option<Ramp> {
     let mut ramp: Ramp = [[0; 256]; 3];
-    unsafe {
-        let dc = GetDC(None);
-        let done = GetDeviceGammaRamp(dc, ramp.as_mut_ptr().cast()).as_bool();
-        ReleaseDC(None, dc);
-        done.then_some(ramp)
-    }
+    on_screen(name, |dc| unsafe { GetDeviceGammaRamp(dc, ramp.as_mut_ptr().cast()) }.as_bool().then_some(()))?;
+    Some(ramp)
 }
 
 /// Mavi ve biraz yeşil kısılır.
@@ -61,12 +76,20 @@ pub fn toggle_warm() {
         return restore();
     }
     let result = ramp_file().and_then(|file| {
-        let ramp = read_ramp().ok_or_else(|| io::Error::other("ekranın rengi okunamadı"))?;
-        let bytes: Vec<u8> = ramp.iter().flatten().flat_map(|v| v.to_le_bytes()).collect();
-        fs::write(&file, bytes)?;
-        if !write_ramp(&warm(&ramp)) {
+        let plugged = plugged();
+        let before: Vec<Saved> = plugged.iter().filter_map(|(id, name)| Some((id.clone(), read_ramp(name)?))).collect();
+        if before.is_empty() {
+            return Err(io::Error::other("ekranın rengi okunamadı"));
+        }
+        // Yarım kalan dosya ekranı sararmış bırakırdı.
+        crate::config::write_bytes(&file, &pack(&before))?;
+        let done = paint(&plugged, &before, warm);
+        if done == 0 {
             fs::remove_file(&file)?;
             return Err(io::Error::other("ekran renk değişikliğini kabul etmedi"));
+        }
+        if done < before.len() {
+            crate::log(&format!("gece ışığı {} ekrandan {done} tanesinde açıldı", before.len()));
         }
         Ok(())
     });
@@ -75,29 +98,84 @@ pub fn toggle_warm() {
     }
 }
 
-/// Gece ışığı açıksa ekranı eski rengine döndürür.
+/// Takılı ekranlara saklanan renklerini `tone`dan geçirip verir; kaçının kabul ettiğini döndürür.
+fn paint(plugged: &[(String, String)], saved: &[Saved], tone: fn(&Ramp) -> Ramp) -> usize {
+    let ramp = |id: &str| saved.iter().find(|(of, _)| of == id).map(|(_, ramp)| tone(ramp));
+    plugged.iter().filter(|(id, name)| ramp(id).is_some_and(|ramp| write_ramp(name, &ramp))).count()
+}
+
+/// Gece ışığı açıksa ekranları eski rengine döndürür.
 pub fn restore() {
     let Ok(file) = ramp_file() else { return };
-    if let Some(ramp) = saved_ramp(&file) {
-        write_ramp(&ramp);
-    }
+    paint(&plugged(), &saved(&file), |ramp| *ramp);
     let _ = fs::remove_file(file);
 }
 
-/// Gece ışığı açılmadan önceki renkler.
-fn saved_ramp(file: &std::path::Path) -> Option<Ramp> {
-    let bytes = fs::read(file).ok().filter(|b| b.len() == size_of::<Ramp>())?;
-    let mut ramp: Ramp = [[0; 256]; 3];
-    for (value, pair) in ramp.iter_mut().flatten().zip(bytes.as_chunks::<2>().0) {
-        *value = u16::from_le_bytes(*pair);
+/// Her ekran için adının uzunluğu, adı ve renkleri.
+fn pack(screens: &[Saved]) -> Vec<u8> {
+    let mut bytes = Vec::new();
+    for (name, ramp) in screens {
+        bytes.push(name.len() as u8);
+        bytes.extend(name.as_bytes());
+        bytes.extend(ramp.iter().flatten().flat_map(|v| v.to_le_bytes()));
     }
-    Some(ramp)
+    bytes
 }
 
-/// Çözünürlük değişince veya uykudan uyanınca Windows rengi sıfırlar.
+/// Eski sürümün dosyasında yalnızca renkler vardır, ekranının adı boş kalır.
+fn unpack(mut bytes: &[u8]) -> Option<Vec<Saved>> {
+    let ramp_of = |bytes: &[u8]| {
+        let mut ramp: Ramp = [[0; 256]; 3];
+        for (value, pair) in ramp.iter_mut().flatten().zip(bytes.as_chunks::<2>().0) {
+            *value = u16::from_le_bytes(*pair);
+        }
+        ramp
+    };
+    if bytes.len() == size_of::<Ramp>() {
+        return Some(vec![(String::new(), ramp_of(bytes))]);
+    }
+    let mut screens = Vec::new();
+    while let Some((size, rest)) = bytes.split_first() {
+        let (name, rest) = rest.split_at_checked(*size as usize)?;
+        let (ramp, rest) = rest.split_at_checked(size_of::<Ramp>())?;
+        screens.push((String::from_utf8(name.to_vec()).ok()?, ramp_of(ramp)));
+        bytes = rest;
+    }
+    Some(screens)
+}
+
+/// Gece ışığı açılmadan önceki renkler; kapalıysa boş.
+fn saved(file: &std::path::Path) -> Vec<Saved> {
+    let mut screens = fs::read(file).ok().and_then(|bytes| unpack(&bytes)).unwrap_or_default();
+    for (name, _) in screens.iter_mut().filter(|(name, _)| name.is_empty()) {
+        *name = monitors::primary().map(|m| monitors::identity(&m.name)).unwrap_or_default();
+    }
+    screens
+}
+
+/// Çözünürlük değişince veya uykudan uyanınca Windows rengi sıfırlar. Sonradan
+/// takılan ekran da ısınır.
 pub fn refresh_warm() {
-    let Some(ramp) = ramp_file().ok().and_then(|file| saved_ramp(&file)) else { return };
-    write_ramp(&warm(&ramp));
+    let Ok(file) = ramp_file() else { return };
+    let mut screens = saved(&file);
+    if screens.is_empty() {
+        return;
+    }
+    let known = screens.len();
+    let plugged = plugged();
+    for (id, name) in &plugged {
+        if !screens.iter().any(|(of, _)| of == id)
+            && let Some(ramp) = read_ramp(name)
+        {
+            screens.push((id.clone(), ramp));
+        }
+    }
+    // Eski rengi saklanamayan ekrana dokunulmaz.
+    if screens.len() > known && let Err(e) = crate::config::write_bytes(&file, &pack(&screens)) {
+        crate::log(&format!("yeni ekranın rengi saklanamadı: {e}"));
+        screens.truncate(known);
+    }
+    paint(&plugged, &screens, warm);
 }
 
 /// Hep aynı iş parçacığından çağrılmalı; istek ona bağlıdır.
@@ -309,5 +387,17 @@ mod tests {
         assert!(out[1][255] < 60000 && out[2][255] < out[1][255]);
         // Windows, çok sapan ayarları reddeder: değerler yarının altına inmesin.
         assert!(out[2][255] > 32768);
+    }
+
+    #[test]
+    fn every_screen_keeps_its_own_colours() {
+        let screens = vec![("\\\\.\\DISPLAY1".to_owned(), [[7; 256]; 3]), ("\\\\.\\DISPLAY2".to_owned(), [[9; 256]; 3])];
+        let bytes = pack(&screens);
+        assert_eq!(unpack(&bytes), Some(screens));
+        assert_eq!(unpack(&bytes[..bytes.len() - 1]), None);
+        // Bir önceki sürüm gece ışığı açıkken güncellendiyse.
+        let old: Vec<u8> = [5u16; 768].iter().flat_map(|v| v.to_le_bytes()).collect();
+        assert_eq!(unpack(&old), Some(vec![(String::new(), [[5; 256]; 3])]));
+        assert_eq!(unpack(&[]), Some(vec![]));
     }
 }

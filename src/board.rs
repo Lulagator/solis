@@ -11,6 +11,7 @@ use slint::{ComponentHandle, Global, Image, Model, ModelRc, Timer, TimerMode, Ve
 use crate::config::Config;
 use crate::layout::{self, Accent, Align, Card, Kind, Layout, Switch, Zone};
 use crate::matching::fold;
+use crate::screens::Hidden;
 use crate::{App, Bar, CardItem, Data, PaletteItem, PillItem, WidgetItem};
 
 /// Bu kadar uzaklaşınca widget bardan çıkmış sayılır (mantıksal piksel).
@@ -68,6 +69,9 @@ pub struct Face {
     widths: Vec<Cell<f32>>,
     widgets: Rc<VecModel<WidgetItem>>,
     pills: Rc<VecModel<PillItem>>,
+    /// Ekranının kimliği ve orada gizlenenler.
+    screen: RefCell<String>,
+    hidden: RefCell<Vec<Kind>>,
 }
 
 impl Face {
@@ -78,6 +82,8 @@ impl Face {
             widths: vec![Cell::default(); Kind::ALL.len()],
             widgets: Rc::new(Kind::ALL.iter().copied().map(item).collect::<Vec<_>>().into()),
             pills: Rc::default(),
+            screen: RefCell::default(),
+            hidden: RefCell::default(),
         });
         let names: Vec<slint::SharedString> = Kind::ALL.iter().map(|k| k.info().title.into()).collect();
         ui.global::<crate::Data>().set_widget_names(names.as_slice().into());
@@ -100,6 +106,20 @@ impl Face {
 
     fn total(&self) -> f32 {
         self.ui.upgrade().map_or(0.0, |ui| size(&ui).0)
+    }
+
+    pub fn on_screen(&self, identity: String) {
+        self.screen.replace(identity);
+    }
+
+    fn without_hidden(&self, mut layout: Layout) -> Layout {
+        self.hidden.borrow().iter().for_each(|kind| layout.remove(*kind));
+        layout
+    }
+
+    /// Bu ekranda gösterilecekler: gizlenmemiş olan ve sığan widget'lar.
+    fn own(&self, layout: Layout, reserved: f32) -> Layout {
+        self.without_hidden(layout).fitted(self.total(), reserved, |k| self.width(k))
     }
 
     /// Widget'ları dizer; yerlerini döndürür. Bar daha açılmadıysa boş döner.
@@ -141,6 +161,8 @@ pub struct Board {
     ui: slint::Weak<Bar>,
     /// Ayarlardan gelir; yerleşim dosyasının ve geri almanın parçası değildir.
     align: Cell<Align>,
+    /// Barda yalnızca uygulamalar görünür; öteki widget'lar yerleşimde durur.
+    logos: Cell<bool>,
     /// Asıl barın görünüşü; düzenleme yalnızca onda yapılır.
     main: Rc<Face>,
     others: RefCell<Vec<Rc<Face>>>,
@@ -158,6 +180,7 @@ pub struct Board {
     reserved: Cell<f32>,
     /// Kart panelinde yan yana en çok kaç kart.
     columns: Cell<usize>,
+    hidden: RefCell<Hidden>,
 }
 
 /// Barın boyu ve kalınlığı, mantıksal piksel.
@@ -274,6 +297,7 @@ impl Board {
                 here: RefCell::default(),
                 dir: dir.into(),
                 align: Cell::new(config.align),
+                logos: Cell::new(config.style.is_logos()),
                 layout: RefCell::new(layout),
                 drag: RefCell::default(),
                 resize: RefCell::default(),
@@ -283,6 +307,7 @@ impl Board {
                 cards: Rc::new(Card::ALL.iter().copied().map(panel_card).collect::<Vec<_>>().into()),
                 reserved: Cell::default(),
                 columns: Cell::new(3),
+                hidden: RefCell::new(Hidden::open(dir)),
             }
         });
         let b = board.clone();
@@ -292,7 +317,7 @@ impl Board {
         let b = board.clone();
         ui.on_drag_ended(move || b.drag_ended());
         let b = board.clone();
-        ui.on_removed(move |row| b.change(|layout| layout.remove(Kind::ALL[row as usize])));
+        ui.on_removed(move |row| b.remove(Kind::ALL[row as usize]));
         let b = board.clone();
         ui.on_resize_started(move |row| b.resize_started(Kind::ALL[row as usize]));
         let b = board.clone();
@@ -301,6 +326,7 @@ impl Board {
         ui.on_resize_ended(move || b.resize_ended());
         let b = board.clone();
         ui.on_resize_reset(move |row| b.set_limit(Kind::ALL[row as usize], None));
+        board.name_screens();
         board.refresh();
         board
     }
@@ -328,6 +354,7 @@ impl Board {
         // Simge başına yer ve hiçbiri yokkenki yazı, `AppsWidget`taki gibi.
         let (each, none) = if upright { (38, 38) } else { (42, 132) };
         let pinned = crate::apps::pinned() as u32;
+        let layout = if self.logos.get() { layout.only_apps() } else { layout };
         Layout { align: self.align.get(), settled: if pinned == 0 { none } else { pinned * each }, ..layout }
     }
 
@@ -355,7 +382,8 @@ impl Board {
             self.resize.take();
             self.layout.replace(open(&self.dir, classic));
         }
-        if self.align.replace(config.align) != config.align || turned {
+        let logos = config.style.is_logos();
+        if (self.align.replace(config.align) != config.align) | (self.logos.replace(logos) != logos) | turned {
             self.refresh();
         }
     }
@@ -422,6 +450,10 @@ impl Board {
     }
 
     pub fn remove(&self, kind: Kind) {
+        if self.hidden.borrow_mut().forget(kind) {
+            self.hidden.borrow().save(&self.dir);
+            self.name_screens();
+        }
         self.change(|layout| layout.remove(kind));
     }
 
@@ -440,8 +472,49 @@ impl Board {
         self.here.replace(face);
     }
 
+    /// Birincil ekran değişmiş olabilir.
+    pub fn name_screens(&self) {
+        let name = crate::monitors::primary().map(|m| m.name).unwrap_or_default();
+        self.main.screen.replace(crate::monitors::identity(&name));
+        for face in self.others.borrow().iter().chain([&self.main]) {
+            face.hidden.replace(self.hidden.borrow().on(&face.screen.borrow()));
+        }
+    }
+
+    /// Kullanıcının başında olduğu ekranda gizlenenler; bardan bütünüyle kaldırılmışlar sayılmaz.
+    pub fn hidden_here(&self) -> Vec<Kind> {
+        self.here().hidden.borrow().iter().copied().filter(|kind| self.shows(*kind)).collect()
+    }
+
+    /// Widget'ı yalnızca bu ekranda gizler ya da geri getirir.
+    pub fn hide_here(&self, kind: Kind, hide: bool) {
+        self.hide_on(&self.here(), kind, hide);
+    }
+
+    fn hide_on(&self, face: &Face, kind: Kind, hide: bool) {
+        self.hidden.borrow_mut().set(&face.screen.borrow(), kind, hide);
+        self.hidden.borrow().save(&self.dir);
+        self.name_screens();
+        self.refresh();
+    }
+
+    pub fn has_others(&self) -> bool {
+        !self.others.borrow().is_empty()
+    }
+
+    /// Başında olunan barın dizilişi. Düzenlenirken sığmayanlar da görünür ki yerleri değişebilsin.
+    fn laid_here(&self) -> Layout {
+        let here = self.here();
+        if Rc::ptr_eq(&here, &self.main) && self.is_changing() { here.without_hidden(self.laid()) } else { here.own(self.laid(), self.reserved.get()) }
+    }
+
+    fn is_changing(&self) -> bool {
+        self.drag.borrow().is_some() || self.resize.borrow().is_some() || self.ui.upgrade().is_some_and(|ui| ui.get_editing())
+    }
+
     pub fn set_faces(&self, faces: Vec<Rc<Face>>) {
         self.others.replace(faces);
+        self.name_screens();
         self.refresh();
     }
 
@@ -449,13 +522,13 @@ impl Board {
     pub fn under_pointer(&self) -> Option<Kind> {
         let x = crate::with_app(|app| app.here().along().map(|at| at as f32 / app.scale()))??;
         let face = self.here();
-        self.laid().at(x, face.total(), self.reserved.get(), |k| face.width(k))
+        self.laid_here().at(x, face.total(), self.reserved.get(), |k| face.width(k))
     }
 
     /// Widget'ın ortası, bara göre mantıksal piksel.
     pub fn center_of(&self, kind: Kind) -> Option<f32> {
         let face = self.here();
-        let placed = self.laid().positions(face.total(), self.reserved.get(), |k| face.width(k));
+        let placed = self.laid_here().positions(face.total(), self.reserved.get(), |k| face.width(k));
         placed.into_iter().find(|(k, _)| *k == kind).map(|(_, x)| x + face.width(kind) / 2.0)
     }
 
@@ -490,8 +563,9 @@ impl Board {
         self.change(|layout| layout.remove_card(Card::ALL[row]));
     }
 
+    /// Widget barda mı? Yalnızca logolar görünürken ötekiler yok sayılır.
     pub fn shows(&self, kind: Kind) -> bool {
-        self.layout.borrow().contains(kind)
+        if self.logos.get() { kind == Kind::Apps || kind.holds_apps() && self.layout.borrow().contains(kind) } else { self.layout.borrow().contains(kind) }
     }
 
     /// Dosya elle değiştirildiyse uygular. Sürüklerken dokunmaz.
@@ -585,7 +659,7 @@ impl Board {
     /// Bara basıldı. Düzenleme ekranı açılmadan da widget'lar basılı tutulup taşınabilir.
     pub fn press(&self, app: &crate::App) {
         self.release();
-        if app.bar.editing.get() {
+        if app.bar.editing.get() || self.logos.get() {
             return;
         }
         let (Some(kind), Some(at)) = (self.under_pointer(), self.pointer()) else { return };
@@ -658,6 +732,14 @@ impl Board {
     }
 
     pub fn drag_started(&self, kind: Kind, from_palette: bool) {
+        // Saklanan widget'lar görünmeden silinmesin ya da eklenmesin.
+        if self.logos.get() {
+            return;
+        }
+        // Bu ekranda gizlenen, listesinden seçilince önce geri gelir.
+        if from_palette && self.main.hidden.borrow().contains(&kind) {
+            return self.hide_on(&self.main, kind, false);
+        }
         if let Some(start) = self.pointer() {
             self.drag_from(kind, start, from_palette);
         }
@@ -696,9 +778,9 @@ impl Board {
             } else if drag.leaving {
                 layout.remove(drag.kind);
             } else {
-                let laid = self.lay(layout.clone());
+                let laid = self.main.without_hidden(self.lay(layout.clone()));
                 let (zone, at) = laid.target(drag.kind, x, total, self.reserved.get(), |k| self.width(k));
-                layout.put(drag.kind, zone, at);
+                layout.put_as_seen(drag.kind, zone, at, &laid);
             }
         }
         self.refresh();
@@ -713,6 +795,11 @@ impl Board {
             } else {
                 layout.put(drag.kind, Zone::Right, usize::MAX);
             }
+        }
+        let gone = drag.before.contains(drag.kind) && !self.layout.borrow().contains(drag.kind);
+        if gone && self.hidden.borrow_mut().forget(drag.kind) {
+            self.hidden.borrow().save(&self.dir);
+            self.name_screens();
         }
         if *self.layout.borrow() != drag.before {
             self.save();
@@ -741,23 +828,26 @@ impl Board {
 
     /// Bara, `x` noktasına bırakılan `program` nereye girer? Gösterilecek izin yeri ve eniyle.
     fn landing(&self, app: &App, program: &str, x: f32) -> (Landing, f32, f32) {
-        let (face, layout, reserved) = (self.here(), self.laid(), self.reserved.get());
+        let (face, layout, reserved) = (self.here(), self.laid_here(), self.reserved.get());
         let (total, alone) = (face.total(), app.apps.alone(program));
         let each = if app.here().config().edge.is_upright() { 38.0 } else { 42.0 };
         let group = |kind: Kind| (kind == Kind::Apps || kind.side() > 0) && Some(kind.side()) != alone;
         let placed = layout.positions(total, reserved, |k| face.width(k));
+        let edges = |kind: Kind| app.apps.edges(kind.side(), face.width(kind), app.here().config().edge.is_upright() || self.logos.get());
         // Bir grubun içi: iki simgenin arası.
         let join = |kind: Kind, at: usize| {
             let left = placed.iter().find(|(k, _)| *k == kind).map_or(0.0, |(_, left)| *left);
-            let step = face.width(kind) / app.apps.count(kind.side()).max(1) as f32;
-            (Landing::Group(kind.side(), at), left + at as f32 * step - 1.5, 3.0)
+            let edges = edges(kind);
+            (Landing::Group(kind.side(), at), left + edges[at.min(edges.len() - 1)] - 1.5, 3.0)
         };
         if let Some((kind, left)) = placed.iter().find(|(k, left)| group(*k) && (*left..left + face.width(*k)).contains(&x)) {
-            let count = app.apps.count(kind.side());
-            let at = (x - left) / face.width(*kind) * count as f32;
-            return join(*kind, (at.round() as usize).min(count));
+            // En yakın kenar: imlecin solunda kalan yarımlar kadar ileride.
+            let at = edges(*kind).windows(2).filter(|pair| x - left > (pair[0] + pair[1]) / 2.0).count();
+            return join(*kind, at);
         }
-        let free = alone.or_else(|| Kind::SIDES.iter().position(|k| !layout.contains(*k)).map(|at| at + 1));
+        // Bu ekranda görünmeyen grup boş sayılmaz, içindeki uygulamalar durur.
+        let all = self.laid();
+        let free = alone.or_else(|| Kind::SIDES.iter().position(|k| !all.contains(*k)).map(|at| at + 1));
         let Some(side) = free else {
             // Yan grupların hepsi dolu: en yakınına katılır.
             let middle = |(kind, left): &(Kind, f32)| (left + face.width(*kind) / 2.0 - x).abs();
@@ -800,12 +890,16 @@ impl Board {
         match landing {
             Landing::Group(side, at) => app.apps.settle(program, name, side, at),
             Landing::New(side, zone, at) => {
+                let (kind, seen) = (Kind::SIDES[side - 1], self.laid_here());
+                if self.here().hidden.borrow().contains(&kind) {
+                    self.hide_here(kind, false);
+                }
                 if app.apps.alone(program) != Some(side) {
                     app.apps.clear_side(side);
                     app.apps.settle(program, name, side, 0);
                 }
                 app.apps.hold(false);
-                self.change(|layout| layout.put(Kind::SIDES[side - 1], zone, at));
+                self.change(|layout| layout.put_as_seen(kind, zone, at, &seen));
             }
         }
     }
@@ -821,9 +915,10 @@ impl Board {
         if self.total() <= 0.0 {
             return;
         }
-        let placed = self.main.arrange(&layout, reserved, drag, resizing);
+        let own = if self.is_changing() { self.main.without_hidden(layout.clone()) } else { self.main.own(layout.clone(), reserved) };
+        let placed = self.main.arrange(&own, reserved, drag, resizing);
         for face in self.others.borrow().iter() {
-            face.arrange(&layout, reserved, None, None);
+            face.arrange(&face.own(layout.clone(), reserved), reserved, None, None);
         }
         let slot = drag.and_then(|drag| placed.iter().find(|(kind, _)| *kind == drag.kind));
         ui.set_slot_width(slot.map_or(0.0, |(kind, _)| self.width(*kind)));
@@ -833,7 +928,8 @@ impl Board {
 
         ui.set_dragged(drag.map_or(-1, |drag| index(drag.kind) as i32));
         for kind in Kind::ALL.iter().copied() {
-            let on_board = placed.iter().any(|(k, _)| *k == kind);
+            let kept = self.logos.get() && !self.main.hidden.borrow().contains(&kind) && self.layout.borrow().contains(kind);
+            let on_board = kept || placed.iter().any(|(k, _)| *k == kind);
             update(&self.palette, index(kind), |card| card.on_board = on_board);
         }
         let grid = layout::grid(&layout.panel, self.columns());

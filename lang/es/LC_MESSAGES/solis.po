@@ -122,8 +122,8 @@ msgstr "Iluminada"
 msgid "{} gün kaldı"
 msgstr "Quedan {} día{s}"
 
-msgid "Hissedilen {}°"
-msgstr "Sensación {}°"
+msgid "Hissedilen {}"
+msgstr "Sensación {}"
 
 msgid "Nem %{}"
 msgstr "Humedad {} %"
@@ -881,9 +881,6 @@ msgstr "Guardar o eliminar diseños"
 msgid "Barı düzenle"
 msgstr "Editar la barra"
 
-msgid "Görünüm ve davranış"
-msgstr "Aspecto y comportamiento"
-
 msgid "Görev Yöneticisi"
 msgstr "Administrador de tareas"
 
@@ -1378,9 +1375,6 @@ msgstr "Solis abre Win+V"
 
 msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
 msgstr "Lo copiado queda en memoria, lo anclado se conserva"
-
-msgid "Ekran görüntüsü dinamik adada belirsin"
-msgstr "Mostrar capturas en la isla dinámica"
 
 msgid "Oradan istediğin yere sürüklenir"
 msgstr "Arrástralas desde ahí a cualquier sitio"
@@ -2489,9 +2483,6 @@ msgstr "Las más usadas"
 msgid "“{}” içine koymak istediklerine tıkla"
 msgstr "Haz clic en lo que quieras poner en «{}»"
 
-msgid "Bütün uygulamalar"
-msgstr "Todas las aplicaciones"
-
 msgid "Klasörden çıkar"
 msgstr "Quitar de la carpeta"
 
@@ -2515,9 +2506,6 @@ msgstr "Widgets"
 
 msgid "Görünüm"
 msgstr "Aspecto"
-
-msgid "Davranış"
-msgstr "Comportamiento"
 
 msgid "Widget ara"
 msgstr "Buscar widgets"
@@ -2711,9 +2699,6 @@ msgstr "Te damos la bienvenida a Solis"
 msgid "Windows'un hangi işlerini Solis yapsın?"
 msgstr "¿De qué debe encargarse Solis en lugar de Windows?"
 
-msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
-msgstr "Mientras lo pruebas, la barra de tareas y las teclas de Windows siguen igual. Podrás cambiarlo todo después en Editar > Comportamiento."
-
 msgid "Önce dene"
 msgstr "Probar primero"
 
@@ -2900,9 +2885,6 @@ msgstr "Símbolos"
 msgid "Emoji ara, sağ tıkla biriktir"
 msgstr "Busca emojis, clic derecho para juntar"
 
-msgid "KLIPY'de ara"
-msgstr "Buscar en KLIPY"
-
 msgid "Windows bildirimlerini okuma izni kapalı"
 msgstr "El permiso para leer las notificaciones de Windows está desactivado"
 
@@ -3059,9 +3041,6 @@ msgstr "¿Cuándo? Por ejemplo mañana 9:00"
 msgid "GIF'lere şu an ulaşılamıyor"
 msgstr "Ahora no se puede acceder a los GIF"
 
-msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
-msgstr "Hay demasiadas búsquedas ahora, prueba en un rato"
-
 msgid "Güneş arkadaş"
 msgstr "Amigo sol"
 
@@ -3073,12 +3052,6 @@ msgstr "Indicador de Solis para las teclas de volumen"
 
 msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
 msgstr "Sin el cuadro de volumen de Windows, el nivel sale en la isla"
-
-msgid "Bildirimler adada belirsin"
-msgstr "Mostrar notificaciones en la isla"
-
-msgid "Gelen bildirim adada birkaç saniye görünür"
-msgstr "Cada notificación nueva sale unos segundos en la isla"
 
 msgid "Sabitlenenler"
 msgstr "Anclado"
@@ -3151,9 +3124,6 @@ msgstr "Lago"
 
 msgid "Hava"
 msgstr "Aire"
-
-msgid "Bar stili"
-msgstr "Estilo de la barra"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "Cuelga luces de colores en la barra"
@@ -3229,3 +3199,174 @@ msgstr "Los adornos no se mueven, tampoco con el ahorro de energía"
 
 msgid "Uygulamayı kapat"
 msgstr "Cerrar aplicación"
+
+msgid "Bar"
+msgstr "Barra"
+
+msgid "Kısayollar"
+msgstr "Atajos"
+
+msgid "Genel"
+msgstr "General"
+
+msgid "Tuş ata"
+msgstr "Asignar teclas"
+
+msgid "Tuşlara bas"
+msgstr "Pulsa las teclas"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Haz clic en un botón de la derecha y pulsa a la vez las teclas que quieras."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Terminar la edición"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Silenciar o activar el micrófono"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Reproducir o pausar la música"
+
+msgid "Sonraki parça"
+msgstr "Pista siguiente"
+
+msgid "Önceki parça"
+msgstr "Pista anterior"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Mantén también Ctrl, Alt o Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Todos los programas necesitan estas teclas"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Estas teclas escriben {}, elige otra"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows u otro programa usa estas teclas"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Mientras lo pruebas, la barra de tareas y las teclas de Windows siguen igual. Podrás cambiarlo todo después en Configuración."
+
+msgid "Oku"
+msgstr "Leer"
+
+msgid "Barın yanında"
+msgstr "Junto a la barra"
+
+msgid "Sol üst köşede"
+msgstr "Esquina superior izquierda"
+
+msgid "Üst ortada"
+msgstr "Arriba en el centro"
+
+msgid "Sağ üst köşede"
+msgstr "Esquina superior derecha"
+
+msgid "Sol alt köşede"
+msgstr "Esquina inferior izquierda"
+
+msgid "Alt ortada"
+msgstr "Abajo en el centro"
+
+msgid "Sağ alt köşede"
+msgstr "Esquina inferior derecha"
+
+msgid "Bildirimlerin yeri"
+msgstr "Dónde aparecen las notificaciones"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Las capturas también aparecen aquí. Windows decide dónde va su propio cuadro."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Mostrar las capturas que hago"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Mostrar las notificaciones que llegan"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Unos segundos, en el lugar elegido abajo"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Número de notificaciones en los iconos"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Desaparece cuando miras la aplicación"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc para cancelar, Retroceso para borrar"
+
+msgid "Kendi kısayolların"
+msgstr "Tus propios atajos"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Unidades del tiempo"
+
+msgid "Bu ekranda gizle"
+msgstr "Ocultar en esta pantalla"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Ocultos en esta pantalla"
+
+msgid "Klavye dili"
+msgstr "Idioma del teclado"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Ir a la configuración de idioma y teclado"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "El idioma en el que escribes. Haz clic o usa la rueda para cambiar de teclado."
+
+msgid "Windows'un rengi"
+msgstr "Color de Windows"
+
+msgid "GIF ara"
+msgstr "Buscar GIF"
+
+msgid "İfade ara"
+msgstr "Buscar kaomojis"
+
+msgid "Sembol ara"
+msgstr "Buscar símbolos"
+
+msgid "Kendi renk geçişin"
+msgstr "Tu propio degradado"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Clic en un hueco: punto nuevo. Arrástralo abajo: se borra."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Crea los colores de la barra con puntos"
+
+msgid "Renk noktası {}"
+msgstr "Punto de color {}"
+
+msgid "Renk tonu"
+msgstr "Tono"
+
+msgid "Noktayı sil"
+msgstr "Borrar punto"
+
+msgid "Ters çevir"
+msgstr "Invertir"
+
+msgid "Rastgele"
+msgstr "Aleatorio"
+
+msgid "Sadece logolar"
+msgstr "Solo iconos"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "La barra solo muestra apps; tus widgets se guardan y vuelven al cambiar de estilo."

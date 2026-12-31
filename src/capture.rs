@@ -83,7 +83,7 @@ impl CaptureBox {
         self.shot.replace(Some(shot));
         self.file.take();
         let center = app.board.center_of(Kind::Island).unwrap_or(app.bar_length() / 2.0);
-        let spot = app.beside(center, (WIDTH, HEIGHT), GAP);
+        let spot = app.news_corner((WIDTH, HEIGHT)).unwrap_or_else(|| app.beside(center, (WIDTH, HEIGHT), GAP));
         self.ui.set_at_top(spot.from_top);
         popup::place(self.hwnd, spot.x, spot.y);
         popup::show_quietly(self.hwnd);

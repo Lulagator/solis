@@ -11,6 +11,7 @@ use slint::{Image, Model, ModelRc, SharedString, Timer, TimerMode, VecModel};
 use windows::Win32::Foundation::{HWND, LPARAM, RECT, WPARAM};
 use windows::Win32::Graphics::Dwm::{DWMWA_CLOAKED, DwmGetWindowAttribute};
 use windows::Win32::UI::Accessibility::{HWINEVENTHOOK, SetWinEventHook};
+use windows::Win32::UI::Input::KeyboardAndMouse::IsWindowEnabled;
 use windows::Win32::UI::WindowsAndMessaging::*;
 use windows::core::{BOOL, PCWSTR, w};
 
@@ -25,6 +26,13 @@ const HSHELL_FLASH: u32 = HSHELL_REDRAW | 0x8000;
 /// Windows bir simgeyi veremediyse yeniden denemeden önceki bekleme.
 const FACE_RETRY: [u64; 6] = [4, 4, 4, 30, 120, 600];
 const LOOK_AGAIN: Duration = Duration::from_secs(60);
+
+/// Yatay barda bir simgenin yeri ve açık uygulamanın fazladan genişliği;
+/// `widgets.slint`teki `loose` ve `grow` ile aynı.
+const LOOSE: f32 = 42.0;
+const WIDER: f32 = 10.0;
+/// Yer daralınca simgenin inebileceği en dar yer.
+const TIGHT: f32 = 30.0;
 
 struct Window {
     hwnd: HWND,
@@ -334,6 +342,21 @@ impl Apps {
     /// Gruptaki simge sayısı.
     pub fn count(&self, side: usize) -> usize {
         side.checked_sub(1).map_or(self.model.row_count(), |at| self.side_models[at].row_count())
+    }
+
+    /// `width` genişliğindeki grupta simgelerin sol kenarları, sonda grubun sağ kenarı.
+    /// `even`: açık uygulamalar da ötekiler kadar yer kaplar.
+    pub fn edges(&self, side: usize, width: f32, even: bool) -> Vec<f32> {
+        let model = side.checked_sub(1).map_or(&self.model, |at| &self.side_models[at]);
+        let mut open: Vec<bool> = model.iter().map(|row| !row.closed).collect();
+        // Sığmayanlar sondaki düğmenin arkasındadır.
+        if open.len() > 1 && open.len() as f32 * TIGHT > width {
+            open.truncate(((width / TIGHT) as usize).saturating_sub(1));
+            return edges(&open, TIGHT, 0.0);
+        }
+        let wide = open.iter().filter(|open| **open).count() as f32;
+        let more = if even || wide == 0.0 { 0.0 } else { ((width - open.len() as f32 * LOOSE) / wide).clamp(0.0, WIDER) };
+        edges(&open, (width - wide * more) / open.len().max(1) as f32, more)
     }
 
     /// Simge kendi yan grubunda tek başınaysa o grup.
@@ -708,7 +731,7 @@ impl Apps {
     pub fn toggle_window(&self, hwnd: HWND) {
         unsafe {
             if !IsIconic(hwnd).as_bool() && foreground() == hwnd {
-                let _ = ShowWindowAsync(hwnd, SW_MINIMIZE);
+                show(hwnd, SW_MINIMIZE);
             } else {
                 popup::focus(hwnd);
             }
@@ -846,7 +869,17 @@ impl Apps {
     /// Öne gelen pencerenin beklediği dikkat verilmiş olur.
     fn arrived(&self) {
         let front = foreground();
-        self.active.set(front);
+        let left = self.active.replace(front);
+        // Bırakılan pencerede okunanlar da bakılmış sayılır.
+        let looked: Vec<String> = self.windows.borrow().iter().filter(|w| w.hwnd == front || w.hwnd == left).map(|w| w.program.clone()).collect();
+        let ours = process_of(front) == std::process::id();
+        crate::with_app(|app| {
+            looked.iter().for_each(|program| app.inbox.looked(program));
+            // Başka programa geçildi: kısayol için beklenen tuşlar artık onundur.
+            if !ours {
+                app.shortcuts.record(app, None);
+            }
+        });
         if let Some(mark) = self.marks.borrow_mut().get_mut(&(front.0 as isize)) {
             mark.calling = false;
         }
@@ -887,6 +920,11 @@ impl Apps {
         self.marks.borrow().get(&(hwnd.0 as isize)).copied().unwrap_or_default()
     }
 
+    /// Simgenin köşesindeki bildirim sayısı.
+    fn badge(&self, program: &str, name: &str) -> i32 {
+        crate::with_app(|app| if app.bar.config().show_badges { app.inbox.count(program, name) } else { 0 }).unwrap_or(0)
+    }
+
     /// Bir simgenin bardaki görünüşü.
     fn row(&self, slot: &Slot) -> Option<AppItem> {
         if !slot.hwnd.is_invalid() {
@@ -896,6 +934,7 @@ impl Apps {
                 progress: mark.value,
                 progress_state: mark.state as i32,
                 active: w.hwnd == self.active.get(),
+                badge: if w.hwnd == self.active.get() { 0 } else { self.badge(&w.program, w.menu_name.as_deref().unwrap_or_default()) },
                 minimized: unsafe { IsIconic(w.hwnd) }.as_bool(),
                 name: w.menu_name.clone().unwrap_or_else(|| file_name(&w.program)).into(),
                 ..item(w.face.clone())
@@ -903,7 +942,7 @@ impl Apps {
         }
         let pin = self.pins.borrow().iter().find(|p| p.program == slot.program).cloned()?;
         if !pin.is_folder() {
-            return Some(AppItem { closed: true, name: pin.name.into(), ..item(self.pin_face(&pin.program)) });
+            return Some(AppItem { closed: true, badge: self.badge(&pin.program, &pin.name), name: pin.name.into(), ..item(self.pin_face(&pin.program)) });
         }
         let open: Vec<HWND> = pin.apps.iter().flat_map(|app| self.windows_of(&app.program)).collect();
         let marks: Vec<Mark> = open.iter().map(|hwnd| self.mark(*hwnd)).collect();
@@ -914,13 +953,15 @@ impl Apps {
             progress_state: busy.state as i32,
             active: open.contains(&self.active.get()),
             closed: open.is_empty(),
+            // Şu an bakılan uygulamanınki sayılmaz.
+            badge: pin.apps.iter().filter(|app| !self.windows_of(&app.program).contains(&self.active.get())).map(|app| self.badge(&app.program, &app.name)).sum(),
             folder: true,
             name: pin.name.as_str().into(),
             ..item(self.folder_face(&pin))
         })
     }
 
-    fn publish(&self) {
+    pub fn publish(&self) {
         if self.held.get() {
             return;
         }
@@ -935,11 +976,14 @@ impl Apps {
         let start = |side: usize| slots.iter().position(|slot| self.side_of(&slot.program) >= side).unwrap_or(slots.len());
         for side in (1..=SIDES).rev() {
             let (first, model) = (start(side), &self.side_models[side - 1]);
-            crate::cards::sync_rows(model, rows.split_off(first));
+            let mut own = rows.split_off(first);
+            count_open(&mut own);
+            crate::cards::sync_rows(model, own);
             if self.sides.row_data(side - 1).is_some_and(|old| old.first != first as i32) {
                 self.sides.set_row_data(side - 1, SideApps { first: first as i32, items: model.clone().into() });
             }
         }
+        count_open(&mut rows);
         crate::cards::sync_rows(&self.model, rows);
         self.slots.replace(slots);
     }
@@ -959,8 +1003,12 @@ impl Apps {
                 crate::trayhost::raise();
                 crate::with_app(|app| {
                     app.usage.settle(app);
+                    app.tiles.show_keyboard(app);
                     app.bar.update_fullscreen();
                     app.twins.each(|twin| twin.bar.update_fullscreen());
+                    if desktop_in_front() {
+                        above_desktop(app);
+                    }
                     if listed {
                         app.tuck.sync(app);
                     }
@@ -973,7 +1021,13 @@ impl Apps {
                     }
                 });
             }
-            _ if listed || is_top_level(hwnd) => self.reload_soon(),
+            _ if listed || is_top_level(hwnd) => {
+                // Son pencere de küçülünce masaüstü öne gelir.
+                if event == EVENT_SYSTEM_MINIMIZESTART {
+                    crate::with_app(above_desktop);
+                }
+                self.reload_soon();
+            }
             _ => {}
         }
     }
@@ -1002,8 +1056,40 @@ pub fn shell_event(code: usize, hwnd: HWND) {
             apps.called(hwnd);
         }
         HSHELL_REDRAW => apps.renamed(hwnd),
+        HSHELL_LANGUAGE => _ = crate::with_app(|app| app.tiles.show_keyboard(app)),
         _ => {}
     });
+}
+
+/// Her simgeye, solunda kaç açık uygulama olduğunu yazar; yeri buna göre kayar.
+pub fn count_open(rows: &mut [AppItem]) {
+    let mut before = 0;
+    for row in rows {
+        row.before = before;
+        before += !row.closed as i32;
+    }
+}
+
+fn edges(open: &[bool], button: f32, more: f32) -> Vec<f32> {
+    let mut at = 0.0;
+    let mut edges = vec![0.0];
+    edges.extend(open.iter().map(|open| {
+        at += button + if *open { more } else { 0.0 };
+        at
+    }));
+    edges
+}
+
+/// `x` hangi simgenin yerinde? Tam ortasındaysa sırası, iki simgenin arasındaysa kesirlidir.
+pub fn place_at(apps: &ModelRc<AppItem>, x: f32, button: f32, more: f32) -> f32 {
+    let edges = edges(&apps.iter().map(|row| !row.closed).collect::<Vec<_>>(), button, more);
+    let middles: Vec<f32> = edges.windows(2).map(|pair| (pair[0] + pair[1]) / 2.0).collect();
+    let after = middles.iter().position(|middle| *middle > x).unwrap_or(middles.len());
+    match (after.checked_sub(1).map(|i| middles[i]), middles.get(after)) {
+        (Some(left), Some(right)) => (after - 1) as f32 + (x - left) / (right - left),
+        (Some(_), None) => (after - 1) as f32,
+        _ => 0.0,
+    }
 }
 
 /// Kapalıyken de barda duran simgelerin sayısı.
@@ -1221,8 +1307,23 @@ fn end(pid: u32) {
     }
 }
 
+/// Pencereyi küçültür, büyütür ya da geri getirir. Windows'un çubuğu gibi önce
+/// pencerenin kendi komutunu yollar: yönetici olarak açılmış pencere başka yolu
+/// kabul etmez. Kutusu açık olduğu için kapalı duran pencere ise komutu dinlemez.
 pub fn show(hwnd: HWND, how: SHOW_WINDOW_CMD) {
-    let _ = unsafe { ShowWindowAsync(hwnd, how) };
+    let command = match how {
+        SW_MINIMIZE => SC_MINIMIZE,
+        SW_MAXIMIZE => SC_MAXIMIZE,
+        _ => SC_RESTORE,
+    };
+    unsafe {
+        if IsWindowEnabled(hwnd).as_bool() && PostMessageW(Some(hwnd), WM_SYSCOMMAND, WPARAM(command as usize), LPARAM(0)).is_ok() {
+            return;
+        }
+        if !ShowWindowAsync(hwnd, how).as_bool() {
+            crate::log(&format!("pencere değiştirilemedi: {}", windows::core::Error::from_thread()));
+        }
+    }
 }
 
 fn is_top_level(hwnd: HWND) -> bool {
@@ -1236,6 +1337,24 @@ pub fn foreground() -> HWND {
 
 fn root_owner(hwnd: HWND) -> HWND {
     unsafe { GetAncestor(hwnd, GA_ROOTOWNER) }
+}
+
+/// Barlar masaüstünün altında kalmasın.
+pub fn above_desktop(app: &crate::App) {
+    app.bar.stay_above_desktop();
+    app.twins.each(|twin| twin.bar.stay_above_desktop());
+}
+
+/// Masaüstü bu pencerenin önünde mi?
+pub fn desktop_above(hwnd: HWND) -> bool {
+    let mut at = hwnd;
+    while let Ok(above) = unsafe { GetWindow(at, GW_HWNDPREV) } {
+        if unsafe { IsWindowVisible(above) }.as_bool() && matches!(class(above).as_str(), "Progman" | "WorkerW") {
+            return true;
+        }
+        at = above;
+    }
+    false
 }
 
 pub fn desktop_in_front() -> bool {
@@ -1314,6 +1433,21 @@ mod tests {
         let found = receive.recv_timeout(Duration::from_secs(20));
         std::fs::remove_dir_all(&dir).unwrap();
         assert_eq!(found, Ok(true));
+    }
+
+    #[test]
+    fn open_apps_are_wider_and_places_follow() {
+        let app = |closed| AppItem { closed, ..Default::default() };
+        let mut rows = [app(true), app(false), app(false), app(true)];
+        count_open(&mut rows);
+        assert_eq!(rows.each_ref().map(|r| r.before), [0, 0, 1, 2]);
+        assert_eq!(edges(&[false, true, true, false], 42.0, 10.0), [0.0, 42.0, 94.0, 146.0, 188.0]);
+        let rows = ModelRc::new(VecModel::from(rows.to_vec()));
+        // Ortalar 21, 68, 120, 167.
+        for (x, place) in [(-5.0, 0.0), (21.0, 0.0), (68.0, 1.0), (94.0, 1.5), (120.0, 2.0), (500.0, 3.0)] {
+            assert_eq!(place_at(&rows, x, 42.0, 10.0), place, "{x}");
+        }
+        assert_eq!(place_at(&ModelRc::default(), 9.0, 42.0, 10.0), 0.0);
     }
 
     #[test]

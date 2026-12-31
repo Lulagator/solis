@@ -1,0 +1,3372 @@
+# Solis arayüzünün İngilizcesi. Kaynak dil Türkçedir.
+msgid ""
+msgstr ""
+"Language: lv\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "{} {} döndürdü"
+msgstr "{} atgrieza {}"
+
+msgid "Yeni ay"
+msgstr "Jauns mēness"
+
+msgid "Hilal"
+msgstr "Mēness sirpis"
+
+msgid "İlk dördün"
+msgstr "Pirmais ceturksnis"
+
+msgid "Şişkin ay"
+msgstr "Pieaugošs mēness"
+
+msgid "Dolunay"
+msgstr "Pilnmēness"
+
+msgid "Son dördün"
+msgstr "Pēdējais ceturksnis"
+
+msgid "Günaydın"
+msgstr "Labrīt"
+
+msgid "İyi günler"
+msgstr "Labdien"
+
+msgid "İyi akşamlar"
+msgstr "Labvakar"
+
+msgid "İyi geceler"
+msgstr "Arlabunakti"
+
+msgid "Londra"
+msgstr "Londona"
+
+msgid "Seul"
+msgstr "Seula"
+
+msgid "Sidney"
+msgstr "Sidneja"
+
+msgid "Bakü"
+msgstr "Baku"
+
+msgid "{} dk"
+msgstr "{} min"
+
+msgid "{} sa {} dk"
+msgstr "{} st {} min"
+
+msgid "{} g {} sa"
+msgstr "{} d {} st"
+
+msgid "Klasör"
+msgstr "Mape"
+
+msgid "Bu kulaklık USB alıcısıyla çalışır, kendi düğmesinden açılır."
+msgstr "Šīs austiņas izmanto USB uztvērēju. Ieslēdz tās ar savu pogu."
+
+msgid "Bu cihazı açman yeter, bağlantıyı kendisi kurar."
+msgstr "Vienkārši ieslēdz šo ierīci, tā pieslēgsies pati."
+
+msgid "ayrılıyor…"
+msgstr "atvienojas…"
+
+msgid "bağlanıyor…"
+msgstr "pievienojas…"
+
+msgid "Cihazını eşleştirme moduna al. Aranıyor…"
+msgstr "Ieslēdz ierīcē pārošanas režīmu. Meklē…"
+
+msgid "Eşleştiriliyor…"
+msgstr "Savieno pārī…"
+
+msgid "Bağlandı"
+msgstr "Pievienots"
+
+msgid "Bağlantı kesildi"
+msgstr "Atvienots"
+
+msgid "Bağlanılamadı. Cihazın açık ve yakında olduğundan emin ol."
+msgstr "Neizdevās pievienot. Pārliecinies, ka ierīce ir ieslēgta un tuvumā."
+
+msgid "Eşleştirildi."
+msgstr "Savienots pārī."
+
+msgid "Eşleştirilemedi. Cihaz kod soruyorsa sağ üstteki dişliden Windows ayarını kullan."
+msgstr "Neizdevās savienot pārī. Ja ierīce prasa kodu, izmanto Windows iestatījumus no zobrata augšā pa labi."
+
+msgid "Ekran görüntüsü {}.png"
+msgstr "Ekrānuzņēmums {}.png"
+
+msgid "Gün doğumu"
+msgstr "Saullēkts"
+
+msgid "Gün batımı"
+msgstr "Saulriets"
+
+msgid "Gün uzunluğu"
+msgstr "Dienas garums"
+
+msgid "En yüksek UV"
+msgstr "Augstākais UV"
+
+msgid "Bugün"
+msgstr "Šodien"
+
+msgid "{}, {} gün"
+msgstr "{}, {} d."
+
+msgid "Aydınlık"
+msgstr "Apgaismots"
+
+msgid "{} gün kaldı"
+msgstr "Atlikušas {} d."
+
+msgid "Hissedilen {}"
+msgstr "Pēc sajūtas {}"
+
+msgid "Nem %{}"
+msgstr "Mitrums {}%"
+
+msgid "{} km/sa {}"
+msgstr "{} km/h {}"
+
+msgid "İnce toz (PM2,5)"
+msgstr "Smalkie putekļi (PM2,5)"
+
+msgid "Toz (PM10)"
+msgstr "Putekļi (PM10)"
+
+msgid "Ozon"
+msgstr "Ozons"
+
+msgid "Süre"
+msgstr "Ilgums"
+
+msgid "Bitti"
+msgstr "Gatavs"
+
+msgid "Tamam"
+msgstr "Labi"
+
+msgid "Duraklat"
+msgstr "Pauze"
+
+msgid "Sürdür"
+msgstr "Atsākt"
+
+msgid "Bitir"
+msgstr "Pabeigt"
+
+msgid "Başlat"
+msgstr "Sākt"
+
+msgid "Mola"
+msgstr "Pārtraukums"
+
+msgid "Çalışma"
+msgstr "Darbs"
+
+msgid "Kendiliğinden sürsün"
+msgstr "Turpināt automātiski"
+
+msgid "Sıfırla"
+msgstr "Atiestatīt"
+
+msgid "Durdur"
+msgstr "Apturēt"
+
+msgid "Kurulu"
+msgstr "Iestatīts"
+
+msgid "Kapalı"
+msgstr "Izslēgts"
+
+msgid "{} sonra çalacak"
+msgstr "Zvanīs pēc {}"
+
+msgid "Saat"
+msgstr "Stunda"
+
+msgid "Dakika"
+msgstr "Minūte"
+
+msgid "Her gün çalsın"
+msgstr "Zvanīt katru dienu"
+
+msgid "Alarmı kapat"
+msgstr "Izslēgt modinātāju"
+
+msgid "Alarmı kur"
+msgstr "Iestatīt modinātāju"
+
+msgid "sonra mesai bitiyor"
+msgstr "līdz darba beigām"
+
+msgid "Bugünkü mesai"
+msgstr "Šodienas darbs"
+
+msgid "Çıkış saati"
+msgstr "Beigu laiks"
+
+msgid "Bugün {}"
+msgstr "Šodien {}"
+
+msgid "Haber ver"
+msgstr "Paziņot man"
+
+msgid "Ara verdim"
+msgstr "Paņēmu pauzi"
+
+msgid "Adım"
+msgstr "Solis"
+
+msgid "Artır"
+msgstr "Palielināt"
+
+msgid "Azalt"
+msgstr "Samazināt"
+
+msgid "Bugün başla"
+msgstr "Sāc šodien"
+
+msgid "{} günlük seri"
+msgstr "{} dienu sērija"
+
+msgid "Yeni alışkanlık, Enter'a bas"
+msgstr "Jauns ieradums, nospied Enter"
+
+msgid "Kitap oku, spor yap… Her gün işaretle, seri uzasın."
+msgstr "Lasi grāmatu, sporto… Atzīmē katru dienu, lai sērija augtu."
+
+msgid "/ {} bardak"
+msgstr "/ {} glāzes"
+
+msgid "Günlük hedef"
+msgstr "Dienas mērķis"
+
+msgid "{} açık"
+msgstr "Darbojas {}"
+
+msgid "İşlemci"
+msgstr "Procesors"
+
+msgid "Bellek"
+msgstr "Atmiņa"
+
+msgid "Ekran kartı"
+msgstr "Videokarte"
+
+msgid "Disk"
+msgstr "Disks"
+
+msgid "{} işlem"
+msgstr "{} procesi"
+
+msgid "Yerel disk"
+msgstr "Vietējais disks"
+
+msgid "{} toplam"
+msgstr "{} kopā"
+
+msgid "{} boş"
+msgstr "{} brīvi"
+
+msgid "Bağlantı yok"
+msgstr "Nav savienojuma"
+
+msgid "Bağlı"
+msgstr "Pievienots"
+
+msgid "Bağlı değil"
+msgstr "Nav pievienots"
+
+msgid "Bağlı, şarjını bildirmiyor"
+msgstr "Pievienots, neziņo par akumulatoru"
+
+msgid "%{} şarj"
+msgstr "{}% akumulators"
+
+msgid "Bu bilgisayarda Bluetooth yok."
+msgstr "Šim datoram nav Bluetooth."
+
+msgid "Eşleşmiş cihaz yok. Hızlı paneldeki Bluetooth kutusunun okundan cihaz ekleyebilirsin."
+msgstr "Nav pārī savienotu ierīču. Ierīci vari pievienot ar bultiņu uz Bluetooth flīzes ātrajā panelī."
+
+msgid "Gecikmeli"
+msgstr "Aizkavēts"
+
+msgid "Fiyat gecikmeli olabilir"
+msgstr "Cena var būt aizkavēta"
+
+msgid "Fiyata ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Neizdevās iegūt cenu. Pēc brīža mēģinās vēlreiz."
+
+msgid "Yükleniyor…"
+msgstr "Ielādē…"
+
+msgid "Okunuyor…"
+msgstr "Lasa…"
+
+msgid "{} gr"
+msgstr "{} g"
+
+msgid "Altın"
+msgstr "Zelts"
+
+msgid "ALTIN"
+msgstr "ZELTS"
+
+msgid "Satıra tıklayınca sonuç kopyalanır."
+msgstr "Noklikšķini uz rindas, lai kopētu rezultātu."
+
+msgid "Haberlere ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Neizdevās iegūt ziņas. Pēc brīža mēģinās vēlreiz."
+
+msgid "Son indirilenler"
+msgstr "Nesen lejupielādētie"
+
+msgid "Son dosyalar"
+msgstr "Nesenie faili"
+
+msgid "Henüz dosya yok"
+msgstr "Vēl nav failu"
+
+msgid "Aç"
+msgstr "Atvērt"
+
+msgid "Hepsi bitti"
+msgstr "Viss pabeigts"
+
+msgid "{} iş kaldı"
+msgstr "Atlikuši {} uzdevumi"
+
+msgid "Yerel IP"
+msgstr "Vietējais IP"
+
+msgid "Ağ geçidi"
+msgstr "Vārteja"
+
+msgid "Bağlantı hızı"
+msgstr "Savienojuma ātrums"
+
+msgid "Gecikme"
+msgstr "Aizture"
+
+msgid "Cevap yok"
+msgstr "Nav atbildes"
+
+msgid "Hava bilgisi bekleniyor…"
+msgstr "Gaida laikapstākļus…"
+
+msgid "Önce \"Beş günlük hava\" kartından şehrini yaz."
+msgstr "Vispirms ieraksti savu pilsētu kartītē \"Piecu dienu prognoze\"."
+
+msgid "düşük"
+msgstr "zems"
+
+msgid "orta"
+msgstr "mērens"
+
+msgid "yüksek"
+msgstr "augsts"
+
+msgid "çok yüksek"
+msgstr "ļoti augsts"
+
+msgid "aşırı"
+msgstr "ārkārtējs"
+
+msgid "Aynı saat"
+msgstr "Tas pats laiks"
+
+msgid " {} dk"
+msgstr " {} min"
+
+msgid "{} sa{} {}"
+msgstr "{} st{} {}"
+
+msgid "ileri"
+msgstr "uz priekšu"
+
+msgid "geri"
+msgstr "atpakaļ"
+
+msgid "%{}"
+msgstr "{}%"
+
+msgid "+1 dk"
+msgstr "+1 min"
+
+msgid "Ayarlar"
+msgstr "Iestatījumi"
+
+msgid "settings windows"
+msgstr "iestatījumi settings windows"
+
+msgid "Ekran"
+msgstr "Displejs"
+
+msgid "çözünürlük ölçek monitör yenileme hızı display"
+msgstr "izšķirtspēja mērogs monitors atsvaidzes intensitāte displejs display screen"
+
+msgid "Gece ışığı"
+msgstr "Nakts gaisma"
+
+msgid "mavi ışık night light"
+msgstr "zilā gaisma nakts gaisma blue light"
+
+msgid "Ses"
+msgstr "Skaņa"
+
+msgid "hoparlör mikrofon sound"
+msgstr "skaļrunis mikrofons skaņa sound audio"
+
+msgid "Ses düzeyi karıştırıcısı"
+msgstr "Skaļuma mikseris"
+
+msgid "uygulama sesi mixer"
+msgstr "lietotnes skaļums mikseris mixer"
+
+msgid "Bildirimler"
+msgstr "Paziņojumi"
+
+msgid "rahatsız etme notifications"
+msgstr "netraucēt paziņojumi notifications"
+
+msgid "Güç ve pil"
+msgstr "Barošana un akumulators"
+
+msgid "uyku ekran kapanma power"
+msgstr "miega režīms ekrāna izslēgšana barošana power"
+
+msgid "Depolama"
+msgstr "Krātuve"
+
+msgid "disk alanı temizlik storage"
+msgstr "diska vieta tīrīšana krātuve storage"
+
+msgid "Çoklu görev"
+msgstr "Vairākuzdevumu režīms"
+
+msgid "yaslama pencere sanal masaüstü multitasking"
+msgstr "piestiprināt logus virtuālā darbvirsma multitasking"
+
+msgid "Pano"
+msgstr "Starpliktuve"
+
+msgid "kopyala geçmiş clipboard"
+msgstr "kopēt vēsture starpliktuve clipboard"
+
+msgid "Sistem hakkında"
+msgstr "Par"
+
+msgid "bilgisayar adı sürüm işlemci about"
+msgstr "datora nosaukums versija procesors sistēma about"
+
+msgid "Bluetooth ve cihazlar"
+msgstr "Bluetooth un ierīces"
+
+msgid "kulaklık eşleştir"
+msgstr "austiņas savienot pārī bluetooth headphones"
+
+msgid "Yazıcılar ve tarayıcılar"
+msgstr "Printeri un skeneri"
+
+msgid "Fare"
+msgstr "Pele"
+
+msgid "imleç hızı mouse"
+msgstr "kursora ātrums rādītājs pele mouse"
+
+msgid "Dokunmatik yüzey"
+msgstr "Skārienpaliktnis"
+
+msgid "Klavye ve yazma"
+msgstr "Rakstīšana"
+
+msgid "typing keyboard"
+msgstr "rakstīšana tastatūra keyboard typing"
+
+msgid "Ağ ve internet"
+msgstr "Tīkls un internets"
+
+msgid "network bağlantı"
+msgstr "tīkls savienojums network"
+
+msgid "kablosuz wifi internet"
+msgstr "bezvadu wifi internets wireless"
+
+msgid "kablolu ip dns"
+msgstr "vadu ip dns wired"
+
+msgid "Mobil etkin nokta"
+msgstr "Mobilais tīklājs"
+
+msgid "hotspot internet paylaş"
+msgstr "tīklājs koplietot internetu hotspot"
+
+msgid "Kişiselleştirme"
+msgstr "Personalizācija"
+
+msgid "tema personalization"
+msgstr "motīvs personalizācija theme personalization"
+
+msgid "Arka plan"
+msgstr "Fons"
+
+msgid "duvar kağıdı wallpaper"
+msgstr "fona attēls tapete wallpaper"
+
+msgid "Renkler"
+msgstr "Krāsas"
+
+msgid "koyu açık mod vurgu colors"
+msgstr "tumšais gaišais režīms akcents krāsas colors"
+
+msgid "Kilit ekranı"
+msgstr "Bloķēšanas ekrāns"
+
+msgid "Yazı tipleri"
+msgstr "Fonti"
+
+msgid "Yüklü uygulamalar"
+msgstr "Instalētās lietotnes"
+
+msgid "kaldır sil program ekle apps"
+msgstr "atinstalēt noņemt pievienot programmas apps"
+
+msgid "Varsayılan uygulamalar"
+msgstr "Noklusējuma lietotnes"
+
+msgid "tarayıcı default apps"
+msgstr "pārlūkprogramma noklusējuma lietotnes default apps"
+
+msgid "Başlangıç uygulamaları"
+msgstr "Startēšanas lietotnes"
+
+msgid "açılışta startup"
+msgstr "startēšana ielogošanās startup"
+
+msgid "Hesap bilgileri"
+msgstr "Tava informācija"
+
+msgid "account kullanıcı"
+msgstr "konts lietotājs account user"
+
+msgid "Oturum açma seçenekleri"
+msgstr "Pierakstīšanās opcijas"
+
+msgid "parola pin parmak izi"
+msgstr "parole pin pirksta nospiedums password"
+
+msgid "Tarih ve saat"
+msgstr "Datums un laiks"
+
+msgid "saat dilimi time"
+msgstr "laika josla pulkstenis time zone"
+
+msgid "Dil ve bölge"
+msgstr "Valoda un reģions"
+
+msgid "language klavye düzeni"
+msgstr "valoda tastatūras izkārtojums language keyboard"
+
+msgid "Oyun modu"
+msgstr "Spēļu režīms"
+
+msgid "Erişilebilirlik"
+msgstr "Pieejamība"
+
+msgid "büyüteç metin boyutu accessibility"
+msgstr "lupa teksta lielums pieejamība accessibility"
+
+msgid "Gizlilik ve güvenlik"
+msgstr "Konfidencialitāte un drošība"
+
+msgid "izinler privacy"
+msgstr "atļaujas konfidencialitāte privacy"
+
+msgid "Windows Güvenliği"
+msgstr "Windows drošība"
+
+msgid "virüs defender antivirüs security"
+msgstr "vīruss defender antivīruss drošība security"
+
+msgid "güncelleme güncelle"
+msgstr "atjauninājumi atjaunināt updates"
+
+msgid "Kurtarma"
+msgstr "Atkopšana"
+
+msgid "sıfırla format recovery"
+msgstr "atiestatīt formatēt atkopšana recovery"
+
+msgid "Kopyala"
+msgstr "Kopēt"
+
+msgid "Parola olabilir, gizlendi"
+msgstr "Paslēpts, tā var būt parole"
+
+msgid "{} satır"
+msgstr "{} rindas"
+
+msgid "{} dosya"
+msgstr "{} faili"
+
+msgid "Dosya"
+msgstr "Fails"
+
+msgid "Yapıştırılamadı"
+msgstr "Neizdevās ielīmēt"
+
+msgid "Dolar"
+msgstr "Dolārs"
+
+msgid "Sterlin"
+msgstr "Mārciņa"
+
+msgid "Gram altın"
+msgstr "Grams zelta"
+
+msgid "Gün"
+msgstr "Diena"
+
+msgid "Hafta"
+msgstr "Nedēļa"
+
+msgid "Ay"
+msgstr "Mēnesis"
+
+msgid "Yıl"
+msgstr "Gads"
+
+msgid "fiyat bulunamadı"
+msgstr "cena nav atrasta"
+
+msgid "Klasör dolu"
+msgstr "Mape ir pilna"
+
+msgid "En çok {} uygulama sığar"
+msgstr "Tajā var būt ne vairāk kā {} lietotnes"
+
+msgid "Ekle"
+msgstr "Pievienot"
+
+msgid "Klasörden bara taşı"
+msgstr "Pārvietot no mapes uz joslu"
+
+msgid "Klasörden sil"
+msgstr "Noņemt no mapes"
+
+msgid "Aç ve adını değiştir"
+msgstr "Atvērt un pārdēvēt"
+
+msgid "Uygulama ekle"
+msgstr "Pievienot lietotnes"
+
+msgid "Klasörü dağıt"
+msgstr "Atgrupēt mapi"
+
+msgid "Hangi klasöre?"
+msgstr "Kurā mapē?"
+
+msgid "Yeni klasör"
+msgstr "Jauna mape"
+
+msgid "Cevap çok büyük"
+msgstr "Atbilde ir pārāk liela"
+
+msgid "{} iş seni bekliyor"
+msgstr "Gaida {} uzdevumi"
+
+msgid "Şehir seç"
+msgstr "Izvēlies pilsētu"
+
+msgid "Ulaşılamadı"
+msgstr "Nav pieejams"
+
+msgid "Aranıyor…"
+msgstr "Meklē…"
+
+msgid "Bu adla bir yer bulunamadı."
+msgstr "Ar šādu nosaukumu vieta netika atrasta."
+
+msgid "Hava durumu servisine ulaşılamadı."
+msgstr "Neizdevās sazināties ar laikapstākļu servisu."
+
+msgid "Hava durumu alınamadı."
+msgstr "Neizdevās iegūt laikapstākļus."
+
+msgid "Dün"
+msgstr "Vakar"
+
+msgid "Yarın"
+msgstr "Rīt"
+
+msgid "Renk kopyalanamadı"
+msgstr "Neizdevās kopēt krāsu"
+
+msgid "Renk kopyalandı"
+msgstr "Krāsa nokopēta"
+
+msgid "Yazı bulunamadı"
+msgstr "Teksts nav atrasts"
+
+msgid "Biraz daha geniş bir alan seçmeyi dene"
+msgstr "Mēģini atlasīt nedaudz lielāku laukumu"
+
+msgid "Yazı kopyalandı"
+msgstr "Teksts nokopēts"
+
+msgid "Yazı kopyalanamadı"
+msgstr "Neizdevās kopēt tekstu"
+
+msgid "Yazı okunamadı"
+msgstr "Neizdevās nolasīt tekstu"
+
+msgid "Windows'ta yazı tanıma dili kurulu değil"
+msgstr "Windows nav instalēta teksta atpazīšanas valoda"
+
+msgid "Seçilen alan çok büyük"
+msgstr "Atlasītais laukums ir pārāk liels"
+
+msgid "Şarj oluyor"
+msgstr "Uzlādējas"
+
+msgid "Pille çalışıyor"
+msgstr "Darbojas ar akumulatoru"
+
+msgid "Pil"
+msgstr "Akumulators"
+
+msgid "Masaüstünü göster"
+msgstr "Rādīt darbvirsmu"
+
+msgid "Hepsi"
+msgstr "Viss"
+
+msgid "En çok 3 simge"
+msgstr "Līdz 3 ikonām"
+
+msgid "En çok 5 simge"
+msgstr "Līdz 5 ikonām"
+
+msgid "En çok 8 simge"
+msgstr "Līdz 8 ikonām"
+
+msgid "En çok 12 simge"
+msgstr "Līdz 12 ikonām"
+
+msgid "Yalnızca kapak"
+msgstr "Tikai vāks"
+
+msgid "Kısa"
+msgstr "Īss"
+
+msgid "Orta"
+msgstr "Vidējs"
+
+msgid "Uzun"
+msgstr "Garš"
+
+msgid "Dar"
+msgstr "Šaurs"
+
+msgid "Geniş"
+msgstr "Plats"
+
+msgid "Çok geniş"
+msgstr "Ļoti plats"
+
+msgid "Bir saat"
+msgstr "Viena stunda"
+
+msgid "İki saat"
+msgstr "Divas stundas"
+
+msgid "Üç saat"
+msgstr "Trīs stundas"
+
+msgid "Yalnızca sayı"
+msgstr "Tikai skaitlis"
+
+msgid "Yalnızca grafik"
+msgstr "Tikai grafiks"
+
+msgid "Yazısız"
+msgstr "Bez teksta"
+
+msgid "Yalnızca simge"
+msgstr "Tikai ikona"
+
+msgid "Kendiliğinden"
+msgstr "Automātiski"
+
+msgid "Kenarından tutup ayarla"
+msgstr "Velc malu, lai mainītu izmēru"
+
+msgid "Kartını aç"
+msgstr "Atvērt tā kartīti"
+
+msgid "Paneli aç"
+msgstr "Atvērt paneli"
+
+msgid "Windows tepsisini göster"
+msgstr "Rādīt Windows ikonu joslu"
+
+msgid "Baştan başlat"
+msgstr "Sākt no jauna"
+
+msgid "Bir bardak azalt"
+msgstr "Par vienu glāzi mazāk"
+
+msgid "Hisse listesini düzenle"
+msgstr "Rediģēt akciju sarakstu"
+
+msgid "Genişlik"
+msgstr "Platums"
+
+msgid "Bardan kaldır"
+msgstr "Noņemt no joslas"
+
+msgid "Tarih ve saat ayarlarına git"
+msgstr "Datuma un laika iestatījumi"
+
+msgid "Ses ayarlarına git"
+msgstr "Skaņas iestatījumi"
+
+msgid "Ekran ayarlarına git"
+msgstr "Displeja iestatījumi"
+
+msgid "Renk ayarlarına git"
+msgstr "Krāsu iestatījumi"
+
+msgid "Ağ ayarlarına git"
+msgstr "Tīkla iestatījumi"
+
+msgid "Bluetooth ayarlarına git"
+msgstr "Bluetooth iestatījumi"
+
+msgid "Güç ayarlarına git"
+msgstr "Barošanas iestatījumi"
+
+msgid "Bildirim ayarlarına git"
+msgstr "Paziņojumu iestatījumi"
+
+msgid "Pano ayarlarına git"
+msgstr "Starpliktuves iestatījumi"
+
+msgid "Depolama ayarlarına git"
+msgstr "Krātuves iestatījumi"
+
+msgid "Ayarlara git"
+msgstr "Atvērt iestatījumus"
+
+msgid "Görev Yöneticisi'ni aç"
+msgstr "Atvērt Uzdevumu pārvaldnieku"
+
+msgid "Profiller"
+msgstr "Profili"
+
+msgid "Profil ekle veya sil"
+msgstr "Pievienot vai dzēst profilus"
+
+msgid "Pencere düzenleri"
+msgstr "Logu izkārtojumi"
+
+msgid "Düzen kaydet veya sil"
+msgstr "Saglabāt vai dzēst izkārtojumus"
+
+msgid "Barı düzenle"
+msgstr "Rediģēt joslu"
+
+msgid "Görev Yöneticisi"
+msgstr "Uzdevumu pārvaldnieks"
+
+msgid "Solis'i kapat"
+msgstr "Aizvērt Solis"
+
+msgid "Yeni pencere"
+msgstr "Jauns logs"
+
+msgid "Yönetici olarak aç"
+msgstr "Palaist kā administratoram"
+
+msgid "Dosya konumunu aç"
+msgstr "Atvērt faila atrašanās vietu"
+
+msgid "Sabitlemeyi kaldır"
+msgstr "Atspraust"
+
+msgid "Bara sabitle"
+msgstr "Piespraust pie joslas"
+
+msgid "Klasöre koy"
+msgstr "Ielikt mapē"
+
+msgid "Geri getir"
+msgstr "Atjaunot"
+
+msgid "Küçült"
+msgstr "Minimizēt"
+
+msgid "Önceki boyuta getir"
+msgstr "Atjaunot izmēru"
+
+msgid "Ekranı kapla"
+msgstr "Maksimizēt"
+
+msgid "Pencereyi kapat"
+msgstr "Aizvērt logu"
+
+msgid "{} pencerenin hepsini kapat"
+msgstr "Aizvērt visus {} logus"
+
+msgid "Kapanmaya zorla"
+msgstr "Piespiedu aizvēršana"
+
+msgid "Kaydedilmemiş iş silinir"
+msgstr "Nesaglabātais darbs zudīs"
+
+msgid "Evet, zorla kapat"
+msgstr "Jā, piespiedu kārtā aizvērt"
+
+msgid "Vazgeç"
+msgstr "Atcelt"
+
+msgid "Arka planda çalışan yok"
+msgstr "Fonā nekas nedarbojas"
+
+msgid "Sistem sesleri"
+msgstr "Sistēmas skaņas"
+
+msgid "Gündem"
+msgstr "Galvenās ziņas"
+
+msgid "Dünya"
+msgstr "Pasaule"
+
+msgid "Ekonomi"
+msgstr "Bizness"
+
+msgid "Spor"
+msgstr "Sports"
+
+msgid "Bilim ve teknoloji"
+msgstr "Zinātne un tehnoloģijas"
+
+msgid "Sağlık"
+msgstr "Veselība"
+
+msgid "Kültür ve sanat"
+msgstr "Kultūra un māksla"
+
+msgid "Profil eklenemedi"
+msgstr "Neizdevās pievienot profilu"
+
+msgid "En çok {} profil olabilir"
+msgstr "Var būt līdz {} profiliem"
+
+msgid "Açık"
+msgstr "Ieslēgts"
+
+msgid "Barı yeni adla kaydet, Enter"
+msgstr "Saglabāt joslu ar jaunu nosaukumu, Enter"
+
+msgid "Barın şu anki hali ilk profilin olur. Sonra ikinciyi ekle, barı değiştir; her profil kendi halini hatırlar."
+msgstr "Pašreizējā josla kļūs par tavu pirmo profilu. Tad pievieno otru un maini joslu; katrs profils atceras savu iestatījumu."
+
+msgid "Ağ"
+msgstr "Tīkls"
+
+msgid "Ses çıkışı"
+msgstr "Skaņas izvade"
+
+msgid "Güç modu"
+msgstr "Barošanas režīms"
+
+msgid "Koyu mod"
+msgstr "Tumšais režīms"
+
+msgid "Uyanık tut"
+msgstr "Neļaut gulēt"
+
+msgid "Mikrofon"
+msgstr "Mikrofons"
+
+msgid "Ekran alıntısı"
+msgstr "Ekrāna izgriezums"
+
+msgid "Yansıt"
+msgstr "Projicēt"
+
+msgid "Odaklan"
+msgstr "Fokuss"
+
+msgid "Simgeler"
+msgstr "Ikonas"
+
+msgid "Ekranı kapat"
+msgstr "Izslēgt ekrānu"
+
+msgid "Masaüstü"
+msgstr "Darbvirsma"
+
+msgid "Kilitle"
+msgstr "Bloķēt"
+
+msgid "Dosyalar"
+msgstr "Faili"
+
+msgid "Kopyalandı."
+msgstr "Nokopēts."
+
+msgid "Kopyalandı"
+msgstr "Nokopēts"
+
+msgid "Yeni cihaz ekle"
+msgstr "Pievienot jaunu ierīci"
+
+msgid "Ağları yeniden ara"
+msgstr "Meklēt tīklus vēlreiz"
+
+msgid "Wi-Fi kapalı"
+msgstr "Wi-Fi izslēgts"
+
+msgid "Alıcı yok"
+msgstr "Nav adaptera"
+
+msgid "Cihaz yok"
+msgstr "Nav ierīces"
+
+msgid "Verimli"
+msgstr "Efektīvs"
+
+msgid "Dengeli"
+msgstr "Līdzsvarots"
+
+msgid "Performans"
+msgstr "Veiktspēja"
+
+msgid "Bilinmiyor"
+msgstr "Nezināms"
+
+msgid "Uyumayacak"
+msgstr "Neaizmigs"
+
+msgid "Takılı değil"
+msgstr "Nav pieslēgts"
+
+msgid "{} dakika"
+msgstr "{} minūtes"
+
+msgid "Görünüyor"
+msgstr "Redzams"
+
+msgid "Gizli"
+msgstr "Paslēpts"
+
+msgid "Bağlı, ayrılmak için tıkla"
+msgstr "Pievienots, noklikšķini, lai atvienotu"
+
+msgid "Parolalı"
+msgstr "Aizsargāts"
+
+msgid "Parolasız"
+msgstr "Atvērts"
+
+msgid "Kabloyla bağlı, internet var"
+msgstr "Ar vadu, ir internets"
+
+msgid "Kabloyla bağlı, internet yok"
+msgstr "Ar vadu, nav interneta"
+
+msgid "Wi-Fi kapalı."
+msgstr "Wi-Fi ir izslēgts."
+
+msgid "Ağ bağlantısı yok."
+msgstr "Nav tīkla savienojuma."
+
+msgid "Adreslere tıklayınca kopyalanır."
+msgstr "Noklikšķini uz adreses, lai to nokopētu."
+
+msgid "{}, şarj %{}"
+msgstr "{}, akumulators {}%"
+
+msgid "Bu bilgisayarda Bluetooth alıcısı bulunamadı."
+msgstr "Šajā datorā nav atrasts Bluetooth adapteris."
+
+msgid "Bluetooth kapalı."
+msgstr "Bluetooth ir izslēgts."
+
+msgid "Eşleşmiş cihaz yok."
+msgstr "Nav pārī savienotu ierīču."
+
+msgid "Eşleştirmek için tıkla"
+msgstr "Noklikšķini, lai savienotu pārī"
+
+msgid "Takılı ses çıkışı yok."
+msgstr "Nav pievienota neviena skaņas izvade."
+
+msgid "Güç planı"
+msgstr "Barošanas plāns"
+
+msgid "İkinci bir ekran bağlı değil."
+msgstr "Otrs displejs nav pievienots."
+
+msgid "Yeni cihaz"
+msgstr "Jauna ierīce"
+
+msgid "Güç"
+msgstr "Barošana"
+
+msgid "Az önce"
+msgstr "Tikko"
+
+msgid "{} dk önce"
+msgstr "pirms {} min"
+
+msgid "{} sa önce"
+msgstr "pirms {} st"
+
+msgid "{} gün önce"
+msgstr "pirms {} d."
+
+msgid "Düzen kaydedilemedi"
+msgstr "Neizdevās saglabāt izkārtojumu"
+
+msgid "En çok {} düzen olabilir"
+msgstr "Var būt līdz {} izkārtojumiem"
+
+msgid "Açılıyor"
+msgstr "Atveras"
+
+msgid "Yerleşti"
+msgstr "Vietā"
+
+msgid "{} pencere"
+msgstr "{} logi"
+
+msgid "Düzene ad ver, Enter'a bas"
+msgstr "Nosauc izkārtojumu, nospied Enter"
+
+msgid "Yalnızca bu ekran"
+msgstr "Tikai datora ekrāns"
+
+msgid "Yinele"
+msgstr "Dublēt"
+
+msgid "Genişlet"
+msgstr "Paplašināt"
+
+msgid "Yalnızca ikinci ekran"
+msgstr "Tikai otrs ekrāns"
+
+msgid "En iyi güç verimliliği"
+msgstr "Labākā barošanas efektivitāte"
+
+msgid "En iyi performans"
+msgstr "Labākā veiktspēja"
+
+msgid "Sesi kapat veya aç"
+msgstr "Izslēgt vai ieslēgt skaņu"
+
+msgid "sessiz ses kapat aç mute"
+msgstr "klusums skaņa izslēgt ieslēgt mute"
+
+msgid "Koyu modu aç veya kapat"
+msgstr "Pārslēgt tumšo režīmu"
+
+msgid "koyu karanlık mod açık dark"
+msgstr "tumšais gaišais režīms dark light theme"
+
+msgid "Gece ışığını aç veya kapat"
+msgstr "Pārslēgt nakts gaismu"
+
+msgid "gece ışığı mavi göz"
+msgstr "nakts gaisma zilā acis blue light"
+
+msgid "Bilgisayarı uyanık tut"
+msgstr "Neļaut datoram aizmigšanu"
+
+msgid "uyanık uyuma uykuya geçme"
+msgstr "nomodā neļaut gulēt sleep caffeine"
+
+msgid "ekran kapat monitör"
+msgstr "izslēgt ekrānu monitors display monitor"
+
+msgid "Bilgisayarı kilitle"
+msgstr "Bloķēt datoru"
+
+msgid "kilitle kilit lock"
+msgstr "bloķēt slēgt lock"
+
+msgid "masaüstü küçült hepsini"
+msgstr "darbvirsma minimizēt visus logus"
+
+msgid "Pomodoro başlat veya duraklat"
+msgstr "Sākt vai apturēt Pomodoro"
+
+msgid "pomodoro odaklan çalış"
+msgstr "pomodoro fokuss darbs taimeris focus timer"
+
+msgid "{} sonucu. Enter kopyalar."
+msgstr "{} rezultāts. Enter kopē."
+
+msgid "Zamanlayıcı: {}"
+msgstr "Taimeris: {}"
+
+msgid "Enter başlatır"
+msgstr "Enter palaiž"
+
+msgid "Parlaklık"
+msgstr "Spilgtums"
+
+msgid "Enter uygular"
+msgstr "Enter pielieto"
+
+msgid "{} {}. Enter kopyalar."
+msgstr "{} {}. Enter kopē."
+
+msgid "Kurlar alınıyor…"
+msgstr "Iegūst valūtas kursus…"
+
+msgid "Birazdan burada görünür"
+msgstr "Pēc brīža parādīsies šeit"
+
+msgid "Komut"
+msgstr "Komanda"
+
+msgid "Uygulama"
+msgstr "Lietotne"
+
+msgid "Windows ayarı"
+msgstr "Windows iestatījums"
+
+msgid "Web'de ara: {}"
+msgstr "Meklēt tīmeklī: {}"
+
+msgid "Varsayılan tarayıcıda açılır"
+msgstr "Atveras noklusējuma pārlūkprogrammā"
+
+msgid "Yapılacaklara ekle: {}"
+msgstr "Pievienot uzdevumiem: {}"
+
+msgid "Dinamik adanın listesine"
+msgstr "Dinamiskās salas sarakstam"
+
+msgid "Bugün boş"
+msgstr "Šodien tukšs"
+
+msgid "Dosyaları bara sürükleyip bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Nomet failus uz joslas, un tie gaidīs šeit. Tad velc tos, kur vēlies."
+
+msgid "Boşalt"
+msgstr "Iztukšot"
+
+msgid "Yapıştırıldı"
+msgstr "Ielīmēts"
+
+msgid "Eklenemedi"
+msgstr "Neizdevās pievienot"
+
+msgid "Panoda alınabilecek bir yazı yok"
+msgstr "Starpliktuvē nav izmantojama teksta"
+
+msgid "Eklenmedi"
+msgstr "Nav pievienots"
+
+msgid "Parola olabilir. Değilse karttaki kutuya yapıştır."
+msgstr "Tā var būt parole. Ja nē, ielīmē to kartītes lodziņā."
+
+msgid "Panodaki yazı çok uzun"
+msgstr "Teksts starpliktuvē ir pārāk garš"
+
+msgid "Metin kopyalanamadı"
+msgstr "Neizdevās nokopēt tekstu"
+
+msgid "Yeni metin, Enter'a bas"
+msgstr "Jauns fragments, nospied Enter"
+
+msgid "Sık yazdıklarını ekle: adres, imza, hazır cevap. Tıklayınca yazdığın yere yapışır."
+msgstr "Pievieno bieži rakstīto: adresi, parakstu, gatavu atbildi. Klikšķis to ielīmē tur, kur raksti."
+
+msgid "Panodakini ekle"
+msgstr "Pievienot no starpliktuves"
+
+msgid "Alt"
+msgstr "Apakšā"
+
+msgid "Üst"
+msgstr "Augšā"
+
+msgid "Sol"
+msgstr "Pa kreisi"
+
+msgid "Sağ"
+msgstr "Pa labi"
+
+msgid "Barın yeri"
+msgstr "Joslas atrašanās vieta"
+
+msgid "Windows görev çubuğunu gizle"
+msgstr "Paslēpt Windows uzdevumjoslu"
+
+msgid "Solis kapanınca kendiliğinden geri gelir"
+msgstr "Tā atgriežas, kad Solis aizveras"
+
+msgid "Pencere ekranı kaplayınca gizlensin"
+msgstr "Paslēpt, kad logs ir maksimizēts"
+
+msgid "Fareyi ekranın kenarına götürünce geri gelir"
+msgstr "Pārvieto peli pie ekrāna malas, lai to atgrieztu"
+
+msgid "Win tuşu Uygulamalar'ı açsın"
+msgstr "Win taustiņš atver Lietotnes"
+
+msgid "Kapalıyken Windows'un Başlat menüsü açılır"
+msgstr "Kad izslēgts, atveras Windows sākuma izvēlne"
+
+msgid "Alt+Tab'ı Solis göstersin"
+msgstr "Solis rāda Alt+Tab"
+
+msgid "Arama ve pencere kapatma düğmesiyle"
+msgstr "Ar meklēšanas un logu aizvēršanas pogām"
+
+msgid "Her widget kendi renginde"
+msgstr "Katrs logrīks savā krāsā"
+
+msgid "Kapalıyken hepsi vurgu renginde olur"
+msgstr "Kad izslēgts, visi izmanto akcenta krāsu"
+
+msgid "Göstergeler hep canlı kalsın"
+msgstr "Turēt rādītājus dzīvus"
+
+msgid "Kapalıyken fare barın üstündeyken canlanır"
+msgstr "Kad izslēgts, tie atjaunojas, kad pele ir uz joslas"
+
+msgid "Masaüstü düğmesi"
+msgstr "Darbvirsmas poga"
+
+msgid "Barın sonundaki ince şerit"
+msgstr "Plānā josla joslas galā"
+
+msgid "Alarm ve sayaç ses çıkarsın"
+msgstr "Skaņa modinātājiem un taimeriem"
+
+msgid "Süre bitince kısa bir ses"
+msgstr "Īsa skaņa, kad laiks beidzas"
+
+msgid "Bilgisayarla birlikte açılsın"
+msgstr "Startēt kopā ar datoru"
+
+msgid "Oturum açılınca bar hazır olur"
+msgstr "Josla ir gatava, kad pieraksties"
+
+msgid "Bar bütün ekranlarda dursun"
+msgstr "Josla katrā displejā"
+
+msgid "Birden çok ekran bağlıyken her birinde"
+msgstr "Uz katra, kad pievienoti vairāki"
+
+msgid "Win+V'yi Solis açsın"
+msgstr "Solis atver Win+V"
+
+msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
+msgstr "Kopijas paliek atmiņā, piespraustās tiek saglabātas"
+
+msgid "Oradan istediğin yere sürüklenir"
+msgstr "No turienes tos var vilkt jebkur"
+
+msgid "Otomatik"
+msgstr "Automātiski"
+
+msgid "Böyle bir pencere veya uygulama yok"
+msgstr "Šāda loga vai lietotnes nav"
+
+msgid "Açık değil, bırakınca açılır"
+msgstr "Nav atvērts, atlaid, lai atvērtu"
+
+msgid "Duvar kağıdı"
+msgstr "Fona attēls"
+
+msgid "Duvar kağıdı, açık"
+msgstr "Fona attēls, gaišs"
+
+msgid "Windows'a uyan"
+msgstr "Sekot Windows"
+
+msgid "Cam"
+msgstr "Stikls"
+
+msgid "Cam, açık"
+msgstr "Stikls, gaišs"
+
+msgid "Grafit"
+msgstr "Grafīts"
+
+msgid "Tam siyah"
+msgstr "Tīri melns"
+
+msgid "Gece mavisi"
+msgstr "Pusnakts"
+
+msgid "Orman"
+msgstr "Mežs"
+
+msgid "Mürdüm"
+msgstr "Plūme"
+
+msgid "Kahve"
+msgstr "Kafija"
+
+msgid "Vişne"
+msgstr "Ķirsis"
+
+msgid "Kâğıt"
+msgstr "Papīrs"
+
+msgid "Bulut"
+msgstr "Mākonis"
+
+msgid "Nane"
+msgstr "Piparmētra"
+
+msgid "Lavanta"
+msgstr "Lavanda"
+
+msgid "Şeftali"
+msgstr "Persiks"
+
+msgid "Gül"
+msgstr "Roze"
+
+msgid "Temanınki"
+msgstr "No motīva"
+
+msgid "Mavi"
+msgstr "Zils"
+
+msgid "Turkuaz"
+msgstr "Tirkīza"
+
+msgid "Yeşil"
+msgstr "Zaļš"
+
+msgid "Sarı"
+msgstr "Dzeltens"
+
+msgid "Turuncu"
+msgstr "Oranžs"
+
+msgid "Kırmızı"
+msgstr "Sarkans"
+
+msgid "Pembe"
+msgstr "Rozā"
+
+msgid "Mor"
+msgstr "Violets"
+
+msgid "Renksiz"
+msgstr "Bez krāsas"
+
+msgid "Yumuşak"
+msgstr "Mīksts"
+
+msgid "Yuvarlak"
+msgstr "Apaļš"
+
+msgid "Köşeli"
+msgstr "Ass"
+
+msgid "Adacıklar"
+msgstr "Salas"
+
+msgid "Tek şerit"
+msgstr "Josla"
+
+msgid "Zeminsiz"
+msgstr "Bez fona"
+
+msgid "Klasik"
+msgstr "Klasisks"
+
+msgid "Zar at"
+msgstr "Mest kauliņu"
+
+msgid "Yazı tura"
+msgstr "Mest monētu"
+
+msgid "Karar ver"
+msgstr "Izlemt"
+
+msgid "gün"
+msgstr "diena"
+
+msgid "yılbaşına"
+msgstr "līdz Jaunajam gadam"
+
+msgid "{} gün"
+msgstr "{} dienas"
+
+msgid "Mola zamanı"
+msgstr "Laiks pārtraukumam"
+
+msgid "Pomodoro bitti"
+msgstr "Pomodoro ir beidzies"
+
+msgid "Çalışma zamanı"
+msgstr "Laiks strādāt"
+
+msgid "Mola bitti"
+msgstr "Pārtraukums ir beidzies"
+
+msgid "çalış"
+msgstr "darbs"
+
+msgid "mola"
+msgstr "pārtraukums"
+
+msgid "DİSK"
+msgstr "DISKS"
+
+msgid "işlem"
+msgstr "procesi"
+
+msgid "boş"
+msgstr "brīvi"
+
+msgid "{} disk"
+msgstr "{} diski"
+
+msgid "Dosya yok"
+msgstr "Nav failu"
+
+msgid "Habere ulaşılamadı"
+msgstr "Ziņas nav pieejamas"
+
+msgid "Yazı yok"
+msgstr "Nav teksta"
+
+msgid "Gizli yazı"
+msgstr "Paslēpts teksts"
+
+msgid "Biraz ara ver"
+msgstr "Paņem īsu pauzi"
+
+msgid "{} dakikadır aralıksız çalışıyorsun"
+msgstr "Tu strādā jau {} minūtes bez pārtraukuma"
+
+msgid "Kapat"
+msgstr "Aizvērt"
+
+msgid "Yok"
+msgstr "Nav"
+
+msgid "Sessiz"
+msgstr "Klusināts"
+
+msgid "İş yok"
+msgstr "Nav uzdevumu"
+
+msgid "bugün"
+msgstr "šodien"
+
+msgid "yarın"
+msgstr "rīt"
+
+msgid "gecikti"
+msgstr "nokavēts"
+
+msgid "Tarihli iş yok"
+msgstr "Nav uzdevumu ar datumu"
+
+msgid "{}, {} sonra"
+msgstr "{}, pēc {}"
+
+msgid "yağış"
+msgstr "lietus"
+
+msgid "HKİ {}"
+msgstr "HKI {}"
+
+msgid "Ölçüm yok"
+msgstr "Nav mērījuma"
+
+msgid "doğuş"
+msgstr "saullēkts"
+
+msgid "batış"
+msgstr "saulriets"
+
+msgid "Süre doldu"
+msgstr "Laiks beidzās"
+
+msgid "Not ekle"
+msgstr "Pievienot piezīmi"
+
+msgid "kapalı"
+msgstr "izslēgts"
+
+msgid "{} çıkış"
+msgstr "{} beigas"
+
+msgid "Mesai bitti"
+msgstr "Darbs ir beidzies"
+
+msgid "{}/{} dk"
+msgstr "{}/{} min"
+
+msgid "Alışkanlık ekle"
+msgstr "Pievienot ieradumu"
+
+msgid "Yazı"
+msgstr "Cipars"
+
+msgid "Tura"
+msgstr "Ģerbonis"
+
+msgid "Evet"
+msgstr "Jā"
+
+msgid "Hayır"
+msgstr "Nē"
+
+msgid "Bir bardak ekle"
+msgstr "Pievienot glāzi"
+
+msgid "Bakılıyor…"
+msgstr "Pārbauda…"
+
+msgid "İndiriliyor…"
+msgstr "Lejupielādē…"
+
+msgid "{} hazır"
+msgstr "{} ir gatavs"
+
+msgid "En yeni sürümü kullanıyorsun"
+msgstr "Tev ir jaunākā versija"
+
+msgid "Yayınlanan sürüm okunamadı"
+msgstr "Neizdevās nolasīt publicēto versiju"
+
+msgid "Henüz yayınlanmış bir sürüm yok"
+msgstr "Vēl nav publicēta neviena versija"
+
+msgid "GitHub {} döndürdü"
+msgstr "GitHub atgrieza {}"
+
+msgid "İnen dosya bozuk, kurulmadı"
+msgstr "Lejupielādētais fails ir bojāts, tas netika instalēts"
+
+msgid "Yeni sürüm yerine konamadı"
+msgstr "Neizdevās novietot jauno versiju vietā"
+
+msgid "İyi"
+msgstr "Labs"
+
+msgid "Makul"
+msgstr "Pieņemams"
+
+msgid "Kötü"
+msgstr "Slikts"
+
+msgid "Çok kötü"
+msgstr "Ļoti slikts"
+
+msgid "Tehlikeli"
+msgstr "Bīstams"
+
+msgid "Güneşli"
+msgstr "Saulains"
+
+msgid "Parçalı bulutlu"
+msgstr "Daļēji mākoņains"
+
+msgid "Az bulutlu"
+msgstr "Pārsvarā skaidrs"
+
+msgid "Bulutlu"
+msgstr "Mākoņains"
+
+msgid "Sisli"
+msgstr "Miglains"
+
+msgid "Çisenti"
+msgstr "Smidzina"
+
+msgid "Yağmurlu"
+msgstr "Lietains"
+
+msgid "Karlı"
+msgstr "Sniegains"
+
+msgid "Sağanak yağışlı"
+msgstr "Lietusgāzes"
+
+msgid "Fırtınalı"
+msgstr "Vētrains"
+
+msgid "Temel"
+msgstr "Pamati"
+
+msgid "Saatler"
+msgstr "Pulksteņi"
+
+msgid "Hava durumu"
+msgstr "Laikapstākļi"
+
+msgid "Üretkenlik"
+msgstr "Produktivitāte"
+
+msgid "Sistem"
+msgstr "Sistēma"
+
+msgid "Finans"
+msgstr "Finanses"
+
+msgid "Haber"
+msgstr "Ziņas"
+
+msgid "Uygulama ve dosya"
+msgstr "Lietotnes un faili"
+
+msgid "Ses ve ekran"
+msgstr "Skaņa un displejs"
+
+msgid "Araçlar"
+msgstr "Rīki"
+
+msgid "Açık pencereler"
+msgstr "Atvērtie logi"
+
+msgid "Açık pencerelerin simgeleri."
+msgstr "Tavu atvērto logu ikonas."
+
+msgid "Uygulamalar"
+msgstr "Lietotnes"
+
+msgid "Dinamik ada"
+msgstr "Dinamiskā sala"
+
+msgid "Saat, müzik ve sayaç. Tıklayınca panel açılır."
+msgstr "Pulkstenis, mūzika un taimeris. Noklikšķini, lai atvērtu paneli."
+
+msgid "Uygulama aramasını açar."
+msgstr "Atver lietotņu meklēšanu."
+
+msgid "Arama kutusu"
+msgstr "Meklēšanas lodziņš"
+
+msgid "Uygulama, dosya ve ayar arar."
+msgstr "Meklē lietotnes, failus un iestatījumus."
+
+msgid "Hızlı panel"
+msgstr "Ātrais panelis"
+
+msgid "Ağ, Bluetooth, ses ve parlaklık. Tekerlekle sesi değiştirir."
+msgstr "Tīkls, Bluetooth, skaņa un spilgtums. Ritini, lai mainītu skaļumu."
+
+msgid "Tepsi"
+msgstr "Ikonu josla"
+
+msgid "Arka planda çalışan uygulamalar."
+msgstr "Fonā darbojošās lietotnes."
+
+msgid "Düzenle"
+msgstr "Rediģēt"
+
+msgid "Barı düzenlemeyi açar."
+msgstr "Atver joslas redaktoru."
+
+msgid "Ayraç"
+msgstr "Atdalītājs"
+
+msgid "İki widget'ın arasına ince çizgi."
+msgstr "Plāna līnija starp diviem logrīkiem."
+
+msgid "Ayraç 2"
+msgstr "Atdalītājs 2"
+
+msgid "Ayraç 3"
+msgstr "Atdalītājs 3"
+
+msgid "Boşluk"
+msgstr "Atstarpe"
+
+msgid "İki widget'ın arasına boş yer."
+msgstr "Tukša vieta starp diviem logrīkiem."
+
+msgid "Boşluk 2"
+msgstr "Atstarpe 2"
+
+msgid "Saat ve tarih"
+msgstr "Pulkstenis un datums"
+
+msgid "Saat ve tarih."
+msgstr "Laiks un datums."
+
+msgid "Saniyeli saat"
+msgstr "Pulkstenis ar sekundēm"
+
+msgid "Saniyesiyle birlikte saat."
+msgstr "Laiks ar sekundēm."
+
+msgid "Akrepli saat"
+msgstr "Analogais pulkstenis"
+
+msgid "Küçük akrepli saat."
+msgstr "Mazs pulkstenis ar rādītājiem."
+
+msgid "Yaprak saat"
+msgstr "Pāršķiramais pulkstenis"
+
+msgid "Eski garların çevrilen yapraklı saati."
+msgstr "Veco dzelzceļa staciju pāršķiramais pulkstenis."
+
+msgid "Yazıyla saat"
+msgstr "Pulkstenis vārdiem"
+
+msgid "Saati okunuşuyla yazar."
+msgstr "Raksta laiku vārdiem."
+
+msgid "İkili saat"
+msgstr "Binārais pulkstenis"
+
+msgid "Saat ve dakika rakam yerine ışıklarla."
+msgstr "Stundas un minūtes kā gaismiņas ciparu vietā."
+
+msgid "Dünya saati"
+msgstr "Pasaules pulkstenis"
+
+msgid "Başka şehirde saat. Tekerlekle şehir değiştir, tıkla hepsini gör."
+msgstr "Laiks citā pilsētā. Ritini, lai nomainītu, noklikšķini, lai redzētu visus."
+
+msgid "Dünya ortak saati."
+msgstr "Koordinētais universālais laiks."
+
+msgid "Takvim yaprağı"
+msgstr "Kalendāra lapa"
+
+msgid "Bugünün günü ve sayısı."
+msgstr "Šodienas nedēļas diena un datums."
+
+msgid "Hafta numarası"
+msgstr "Nedēļas numurs"
+
+msgid "Yılın kaçıncı haftası."
+msgstr "Gada nedēļas numurs."
+
+msgid "Günün ilerleyişi"
+msgstr "Dienas gaita"
+
+msgid "Günün yüzde kaçı geçti."
+msgstr "Cik procentu dienas pagājis."
+
+msgid "Yılın ilerleyişi"
+msgstr "Gada gaita"
+
+msgid "Yılın yüzde kaçı geçti."
+msgstr "Cik procentu gada pagājis."
+
+msgid "Yılbaşına kalan"
+msgstr "Līdz Jaunajam gadam"
+
+msgid "Yılbaşına kaç gün kaldı."
+msgstr "Cik dienu līdz Jaunajam gadam."
+
+msgid "Ay evresi"
+msgstr "Mēness fāze"
+
+msgid "Ayın bu geceki hali."
+msgstr "Mēness šonakt."
+
+msgid "Kronometre"
+msgstr "Hronometrs"
+
+msgid "Tıkla aç, orta tuşla başlat veya durdur."
+msgstr "Noklikšķini, lai atvērtu, vidējo klikšķi, lai sāktu vai apturētu."
+
+msgid "Tıkla saatini ayarla, orta tuşla kur veya kapat."
+msgstr "Noklikšķini, lai izvēlētos laiku, vidējo klikšķi, lai ieslēgtu vai izslēgtu."
+
+msgid "Mesai bitimi"
+msgstr "Darba dienas beigas"
+
+msgid "Mesainin bitmesine kalan süre. Tıkla saatini ayarla."
+msgstr "Laiks līdz darba beigām. Noklikšķini, lai iestatītu stundu."
+
+msgid "Şu anki sıcaklık ve saatlik tahmin."
+msgstr "Pašreizējā temperatūra un prognoze pa stundām."
+
+msgid "Yarının havası"
+msgstr "Rītdienas laikapstākļi"
+
+msgid "Yarının en yüksek ve en düşük sıcaklığı."
+msgstr "Rītdienas augstākā un zemākā temperatūra."
+
+msgid "Saatlik hava"
+msgstr "Laiks pa stundām"
+
+msgid "Sıradaki dört saatin havası."
+msgstr "Nākamo četru stundu laikapstākļi."
+
+msgid "Yağış ihtimali"
+msgstr "Nokrišņu varbūtība"
+
+msgid "Önümüzdeki saatlerde en yüksek yağış ihtimali."
+msgstr "Augstākā nokrišņu varbūtība tuvākajās stundās."
+
+msgid "Rüzgar"
+msgstr "Vējš"
+
+msgid "Rüzgarın hızı ve yönü."
+msgstr "Vēja ātrums un virziens."
+
+msgid "Nem"
+msgstr "Mitrums"
+
+msgid "Havadaki nem oranı."
+msgstr "Gaisa mitrums."
+
+msgid "Bugünün en yüksek UV değeri."
+msgstr "Šodienas augstākais UV indekss."
+
+msgid "Gün doğumu ve batımı"
+msgstr "Saullēkts un saulriets"
+
+msgid "Sıradaki gün doğumu veya batımı."
+msgstr "Nākamais saullēkts vai saulriets."
+
+msgid "Hava kalitesi"
+msgstr "Gaisa kvalitāte"
+
+msgid "Avrupa hava kalitesi endeksi. Küçük değer iyidir."
+msgstr "Eiropas gaisa kvalitātes indekss. Zemāks ir labāks."
+
+msgid "Ajanda"
+msgstr "Dienas kārtība"
+
+msgid "Takvim ve yapılacaklar bir arada: sıradaki iş ve günün çizelgesi."
+msgstr "Kalendārs un darāmais kopā: nākamais uzdevums un šodienas laika skala."
+
+msgid "Sıradaki iş"
+msgstr "Nākamais darbs"
+
+msgid "Yapılacaklar listesinin ilk maddesi."
+msgstr "Pirmais vienums tavā darāmo darbu sarakstā."
+
+msgid "İşlerin ilerleyişi"
+msgstr "Darbu gaita"
+
+msgid "Yapılacakların kaçı bitti."
+msgstr "Cik darāmo darbu paveikts."
+
+msgid "Bugünün işleri"
+msgstr "Šodienas darbi"
+
+msgid "Bugüne yazdığın işlerin sayısı."
+msgstr "Šodienai paredzēto darbu skaits."
+
+msgid "Yaklaşan gün"
+msgstr "Tuvākais datums"
+
+msgid "Tarihli işlerin en yakını ve kalan gün."
+msgstr "Tuvākais darbs ar datumu un atlikušās dienas."
+
+msgid "Zamanlayıcı"
+msgstr "Taimeris"
+
+msgid "Tıkla süreyi ayarla, orta tuşla başlat veya duraklat."
+msgstr "Noklikšķini, lai iestatītu laiku, vidējo klikšķi, lai sāktu vai pauzētu."
+
+msgid "Çalışma ve mola sayacı. Tıkla sürelerini ayarla, orta tuşla başlat."
+msgstr "Darba un pauzes taimeris. Noklikšķini, lai iestatītu, vidējo klikšķi, lai sāktu."
+
+msgid "Alışkanlıklar"
+msgstr "Paradumi"
+
+msgid "Bugün tamamladığın alışkanlıklar."
+msgstr "Šodien izpildītie paradumi."
+
+msgid "Aralıksız çalışma süren, dolunca haber verir. Tıkla süreyi ayarla."
+msgstr "Cik ilgi strādā bez pauzes. Kad laiks beidzas, paziņo. Noklikšķini, lai iestatītu."
+
+msgid "Ekran süresi"
+msgstr "Ekrāna laiks"
+
+msgid "Bugün bilgisayar başında geçen süre."
+msgstr "Šodien pie datora pavadītais laiks."
+
+msgid "Son kopyalanan"
+msgstr "Pēdējais kopētais"
+
+msgid "Panodaki yazı. Yalnızca bellekte tutulur, tıklayınca geçmiş açılır."
+msgstr "Teksts starpliktuvē. Glabājas tikai atmiņā, noklikšķini, lai redzētu vēsturi."
+
+msgid "Not"
+msgstr "Piezīme"
+
+msgid "Su"
+msgstr "Ūdens"
+
+msgid "İçtiğin bardaklar. Orta tuşla ekle, tıkla hedefini ayarla."
+msgstr "Izdzerto glāžu skaits. Vidējo klikšķi, lai pievienotu, noklikšķini, lai iestatītu mērķi."
+
+msgid "Sayaç"
+msgstr "Skaitītājs"
+
+msgid "Tekerlekle veya orta tuşla say, tıkla ayarla."
+msgstr "Skaiti ar ritenīti vai vidējo klikšķi, noklikšķini, lai iestatītu."
+
+msgid "Selamlama"
+msgstr "Sveiciens"
+
+msgid "Saate göre kısa bir selam."
+msgstr "Īss sveiciens atbilstoši diennakts laikam."
+
+msgid "Bellek kullanımı."
+msgstr "Atmiņas noslodze."
+
+msgid "İşlemci kullanımı."
+msgstr "Procesora noslodze."
+
+msgid "Ekran kartı kullanımı."
+msgstr "Videokartes noslodze."
+
+msgid "İşlemci grafiği"
+msgstr "Procesora grafiks"
+
+msgid "İşlemci kullanımının son ölçümleri."
+msgstr "Neseno procesora noslodzes mērījumu grafiks."
+
+msgid "Sistem çubukları"
+msgstr "Sistēmas joslas"
+
+msgid "İşlemci, bellek, ekran kartı ve disk bir arada."
+msgstr "Procesors, atmiņa, videokarte un disks kopā."
+
+msgid "En çok bellek"
+msgstr "Lielākā atmiņa"
+
+msgid "En çok bellek kullanan uygulama."
+msgstr "Lietotne, kas izmanto visvairāk atmiņas."
+
+msgid "İşlem sayısı"
+msgstr "Procesu skaits"
+
+msgid "Çalışan işlem sayısı."
+msgstr "Pašlaik strādājošo procesu skaits."
+
+msgid "Windows diskinde boş yer."
+msgstr "Brīvā vieta Windows diskā."
+
+msgid "Diskler"
+msgstr "Diski"
+
+msgid "Bütün disklerdeki toplam boş yer."
+msgstr "Kopējā brīvā vieta visos diskos."
+
+msgid "Ağ hızı"
+msgstr "Tīkla ātrums"
+
+msgid "Şu anki indirme ve yükleme hızı."
+msgstr "Pašreizējais lejupielādes un augšupielādes ātrums."
+
+msgid "Bağlantı"
+msgstr "Savienojums"
+
+msgid "Bağlı olduğun ağın adı."
+msgstr "Tīkla nosaukums, kuram esi pieslēdzies."
+
+msgid "İnternete gidiş dönüş süresi."
+msgstr "Aizture līdz internetam."
+
+msgid "Bilgisayarın ağdaki adresi. Tıklayınca ayrıntılar açılır."
+msgstr "Datora adrese tīklā. Noklikšķini, lai redzētu detaļas."
+
+msgid "Kulaklık şarjı"
+msgstr "Austiņu akumulators"
+
+msgid "Kablosuz veya Bluetooth kulaklığının şarjı."
+msgstr "Bezvadu vai Bluetooth austiņu uzlāde."
+
+msgid "Pil yüzdesi."
+msgstr "Akumulatora procents."
+
+msgid "Açık kalma süresi"
+msgstr "Darbības laiks"
+
+msgid "Bilgisayar ne kadar süredir açık."
+msgstr "Cik ilgi dators ir ieslēgts."
+
+msgid "Piyasalar"
+msgstr "Tirgi"
+
+msgid "Döviz, altın, kripto ve borsa bir arada."
+msgstr "Valūtas, zelts, kriptovalūtas un birža kopā."
+
+msgid "Dolar kaç lira."
+msgstr "Dolāra kurss lirās."
+
+msgid "Euro kaç lira."
+msgstr "Eiro kurss lirās."
+
+msgid "Sterlin kaç lira."
+msgstr "Mārciņas kurss lirās."
+
+msgid "Ons fiyatından hesaplanan gram altın."
+msgstr "Zelta grama cena, aprēķināta no unces cenas."
+
+msgid "Bitcoin kaç dolar."
+msgstr "Bitcoin cena dolāros."
+
+msgid "Ethereum kaç dolar."
+msgstr "Ethereum cena dolāros."
+
+msgid "Borsa İstanbul endeksi."
+msgstr "Stambulas biržas indekss."
+
+msgid "Hisse"
+msgstr "Akcija"
+
+msgid "Tek bir hisse. Tekerlekle hisseyi değiştir."
+msgstr "Viena akcija. Ritini, lai nomainītu."
+
+msgid "Döviz çevirici"
+msgstr "Valūtas kalkulators"
+
+msgid "Tutarı yaz, diğer para birimlerinde gör."
+msgstr "Ievadi summu un redzi to citās valūtās."
+
+msgid "Son haberler. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Jaunākās ziņas. Ritini, noklikšķini, lai atvērtu sarakstu."
+
+msgid "Dünya haberleri"
+msgstr "Pasaules ziņas"
+
+msgid "Dünyadan son haberler."
+msgstr "Jaunākās ziņas no pasaules."
+
+msgid "Ekonomi haberleri"
+msgstr "Ekonomikas ziņas"
+
+msgid "Ekonomiden son haberler."
+msgstr "Jaunākās ekonomikas ziņas."
+
+msgid "Bilim ve teknolojiden son haberler."
+msgstr "Jaunākās ziņas zinātnē un tehnoloģijās."
+
+msgid "Spor haberleri"
+msgstr "Sporta ziņas"
+
+msgid "Spordan son haberler."
+msgstr "Jaunākās sporta ziņas."
+
+msgid "Sağlık haberleri"
+msgstr "Veselības ziņas"
+
+msgid "Sağlıktan son haberler."
+msgstr "Jaunākās veselības ziņas."
+
+msgid "Kültür ve sanattan son haberler."
+msgstr "Jaunākās ziņas kultūrā un mākslā."
+
+msgid "Sık açtıkların"
+msgstr "Tavi iecienītie"
+
+msgid "En çok açtığın uygulamalar."
+msgstr "Visbiežāk atvērtās lietotnes."
+
+msgid "Son dosya"
+msgstr "Pēdējais fails"
+
+msgid "En son açtığın dosya."
+msgstr "Pēdējais atvērtais fails."
+
+msgid "Son indirilen"
+msgstr "Pēdējā lejupielāde"
+
+msgid "En son inen dosya. Tıklayınca listesi açılır."
+msgstr "Pēdējais lejupielādētais fails. Noklikšķini, lai redzētu sarakstu."
+
+msgid "Pencere sayısı"
+msgstr "Logu skaits"
+
+msgid "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır."
+msgstr "Atvērto logu skaits. Noklikšķini, lai pārslēgtos starp logiem."
+
+msgid "Dosya Gezgini'ni açar."
+msgstr "Atver Failu pārlūku."
+
+msgid "İndirilenler"
+msgstr "Lejupielādes"
+
+msgid "İndirilenler klasörünü açar."
+msgstr "Atver mapi Lejupielādes."
+
+msgid "Belgeler"
+msgstr "Dokumenti"
+
+msgid "Belgeler klasörünü açar."
+msgstr "Atver mapi Dokumenti."
+
+msgid "Resimler"
+msgstr "Attēli"
+
+msgid "Resimler klasörünü açar."
+msgstr "Atver mapi Attēli."
+
+msgid "Ekran görüntüleri"
+msgstr "Ekrānuzņēmumi"
+
+msgid "Ekran görüntüleri klasörünü açar."
+msgstr "Atver mapi Ekrānuzņēmumi."
+
+msgid "Çöp kutusu"
+msgstr "Atkritne"
+
+msgid "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz."
+msgstr "Failu skaits tajā. Klikšķis atver, bet nekad neiztukšo."
+
+msgid "Bütün pencereleri indirir, bir daha tıklayınca geri getirir."
+msgstr "Minimizē visus logus, noklikšķini vēlreiz, lai atgrieztu."
+
+msgid "Görev görünümü"
+msgstr "Uzdevumu skats"
+
+msgid "Windows'un görev görünümünü açar."
+msgstr "Atver Windows uzdevumu skatu."
+
+msgid "Görev Yöneticisi'ni açar."
+msgstr "Atver Uzdevumu pārvaldnieku."
+
+msgid "Tekerlekle ses ayarı, tıklayınca sessiz."
+msgstr "Ritini skaļumam, noklikšķini, lai izslēgtu skaņu."
+
+msgid "Tıklayınca mikrofonu kapatır veya açar."
+msgstr "Noklikšķini, lai izslēgtu vai ieslēgtu mikrofonu."
+
+msgid "Tekerlekle ekran parlaklığı."
+msgstr "Ritini ekrāna spilgtumam."
+
+msgid "Windows'un koyu ve açık görünümü arasında geçer."
+msgstr "Pārslēdz Windows starp tumšo un gaišo režīmu."
+
+msgid "Çalan parça"
+msgstr "Pašlaik skan"
+
+msgid "Çalan parçanın kapağı ve adı. Tıklayınca duraklatır."
+msgstr "Pašreizējās dziesmas vāks un nosaukums. Noklikšķini, lai pauzētu."
+
+msgid "Müzik düğmeleri"
+msgstr "Mūzikas pogas"
+
+msgid "Önceki, duraklat, sonraki."
+msgstr "Iepriekšējā, pauze, nākamā."
+
+msgid "Windows ayarlarını açar."
+msgstr "Atver Windows iestatījumus."
+
+msgid "Bilgisayarı kilitler."
+msgstr "Bloķē datoru."
+
+msgid "Seçtiğin alanın görüntüsünü alır."
+msgstr "Uzņem izvēlētās zonas ekrānuzņēmumu."
+
+msgid "Hesap makinesi"
+msgstr "Kalkulators"
+
+msgid "Barın üstünde açılan hızlı hesap makinesi."
+msgstr "Ātrs kalkulators, kas atveras uz joslas."
+
+msgid "Pano geçmişi"
+msgstr "Starpliktuves vēsture"
+
+msgid "Kopyaladıklarının listesini açar."
+msgstr "Atver kopētā sarakstu."
+
+msgid "Şifre üret"
+msgstr "Izveidot paroli"
+
+msgid "16 harfli rastgele bir şifreyi panoya koyar."
+msgstr "Ievieto starpliktuvē nejaušu 16 rakstzīmju paroli."
+
+msgid "Zar"
+msgstr "Kauliņš"
+
+msgid "Tıklayınca zar atar."
+msgstr "Noklikšķini, lai mestu kauliņu."
+
+msgid "Tıklayınca para atar."
+msgstr "Noklikšķini, lai mestu monētu."
+
+msgid "Kararsızsan tıkla: evet mi, hayır mı?"
+msgstr "Nezini, ko izvēlēties? Noklikšķini: jā vai nē?"
+
+msgid "İş, oyun, okul: her birine ayrı bar. Tekerlekle geç, tıkla listeyi aç."
+msgstr "Darbs, spēles, skola: katram sava josla. Ritini, lai pārslēgtos, noklikšķini sarakstam."
+
+msgid "Dosya rafı"
+msgstr "Failu plaukts"
+
+msgid "Dosyaları bara bırak, burada beklesinler. Sonra istediğin yere sürükle."
+msgstr "Nomet failus uz joslas, un tie te gaidīs. Pēc tam velc, kur vēlies."
+
+msgid "Hazır metinler"
+msgstr "Teksta fragmenti"
+
+msgid "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır."
+msgstr "Bieži rakstīti teksti. Klikšķis ielīmē tur, kur raksti."
+
+msgid "Renk seçici"
+msgstr "Krāsas pipete"
+
+msgid "Ekrandaki bir rengin kodunu kopyalar."
+msgstr "Nokopē jebkuras ekrāna krāsas kodu."
+
+msgid "Ekrandan yazı kopyala"
+msgstr "Kopēt tekstu no ekrāna"
+
+msgid "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz."
+msgstr "Nolasa tekstu izvēlētajā zonā un nokopē to. Attēls nekur nepamet tavu datoru."
+
+msgid "Dünya saatleri"
+msgstr "Pasaules pulksteņi"
+
+msgid "Takvim"
+msgstr "Kalendārs"
+
+msgid "Güneş"
+msgstr "Saule"
+
+msgid "Beş günlük hava"
+msgstr "Piecu dienu prognoze"
+
+msgid "Yapılacaklar"
+msgstr "Darāmie darbi"
+
+msgid "Bellek kullananlar"
+msgstr "Atmiņas lietotāji"
+
+msgid "Kulaklık ve cihazlar"
+msgstr "Austiņas un ierīces"
+
+msgid "Grafik"
+msgstr "Grafiks"
+
+msgid "Haberler"
+msgstr "Ziņas"
+
+msgid "Müzik"
+msgstr "Mūzika"
+
+msgid "Ağlar okunamadı. Windows'ta konum iznini açman gerekebilir."
+msgstr "Neizdevās nolasīt tīklus. Iespējams, Windows jāatļauj piekļuve atrašanās vietai."
+
+msgid "Ağlar aranamadı."
+msgstr "Neizdevās meklēt tīklus."
+
+msgid "Parola yanlış."
+msgstr "Nepareiza parole."
+
+msgid "Bağlanılamadı."
+msgstr "Neizdevās izveidot savienojumu."
+
+msgid "Ağlar aranıyor…"
+msgstr "Meklē tīklus…"
+
+msgid "{} ağına bağlanılıyor…"
+msgstr "Veido savienojumu ar {}…"
+
+msgid "{} Gb/sn"
+msgstr "{} Gb/s"
+
+msgid "{} Mb/sn"
+msgstr "{} Mb/s"
+
+msgid "Widget'ları buraya sürükle."
+msgstr "Velc logrīkus šurp."
+
+msgid "Boş tahta. Düzenlemek için sağ tıkla."
+msgstr "Tukša tāfele. Ar labo klikšķi rediģē."
+
+msgid "Şehir yaz, Enter'a bas"
+msgstr "Ieraksti pilsētu, nospied Enter"
+
+msgid "Hava durumu open-meteo.com'dan gelir. Yalnızca yazdığın şehir gönderilir."
+msgstr "Laikapstākļi nāk no open-meteo.com. Tiek nosūtīta tikai ierakstītā pilsēta."
+
+msgid "Yeniden dene"
+msgstr "Mēģināt vēlreiz"
+
+msgid "Yeni görev, Enter'a bas"
+msgstr "Jauns darbs, nospied Enter"
+
+msgid "{} için görev"
+msgstr "Darbs {}"
+
+msgid "Liste boş."
+msgstr "Saraksts ir tukšs."
+
+msgid "Aklındakini yaz, kendiliğinden kaydolur."
+msgstr "Raksti, kas prātā, tas saglabāsies pats."
+
+msgid "Bir bardak daha"
+msgstr "Vēl viena glāze"
+
+msgid "Tutar"
+msgstr "Summa"
+
+msgid "Çalan bir şey yok"
+msgstr "Nekas neskan"
+
+msgid "Burası boş"
+msgstr "Te nekā nav"
+
+msgid "Sonuç yok"
+msgstr "Nav rezultātu"
+
+msgid "Kopyaladığın yazı, resim ve dosyalar burada bekler. Yalnızca bellekte dururlar; sabitlediklerin bilgisayar kapanınca da kalır."
+msgstr "Kopētais teksts, attēli un faili gaida šeit. Tie glabājas tikai atmiņā; piespraustie paliek arī pēc pārstartēšanas."
+
+msgid "Kopyaladıklarında ara"
+msgstr "Meklēt kopētajā"
+
+msgid "Tut ve sürükle"
+msgstr "Turi un velc"
+
+msgid "Rengi kopyalamak için tıkla. Esc vazgeçer."
+msgstr "Noklikšķini, lai nokopētu krāsu. Esc atceļ."
+
+msgid "Yazının üstünü sürükleyerek seç. Esc vazgeçer."
+msgstr "Velc pāri tekstam, lai to atlasītu. Esc atceļ."
+
+msgid "Klasör adı"
+msgstr "Mapes nosaukums"
+
+msgid "Paneli düzenle"
+msgstr "Rediģēt paneli"
+
+msgid "Kartları sürükle, alttan yenisini seç."
+msgstr "Velc kartītes, apakšā izvēlies jaunas."
+
+msgid "Panel boş. Kalemle düzenleyip kart ekleyebilirsin."
+msgstr "Panelis ir tukšs. Ar zīmuli vari pievienot kartītes."
+
+msgid "Göstermek istediklerini seç"
+msgstr "Izvēlies, ko rādīt"
+
+msgid "Pil %{}"
+msgstr "Akumulators {}%"
+
+msgid "Pil %{}, şarj oluyor"
+msgstr "Akumulators {}%, uzlādējas"
+
+msgid "Ağ parolası"
+msgstr "Tīkla parole"
+
+msgid "Bağlan"
+msgstr "Pieslēgties"
+
+msgid "Şu an ses çıkaran uygulama yok."
+msgstr "Šobrīd neviena lietotne neatskaņo skaņu."
+
+msgid "Uygulama sesleri"
+msgstr "Lietotņu skaļumi"
+
+msgid "En çok kullandıkların"
+msgstr "Tavi visbiežāk lietotie"
+
+msgid "“{}” içine koymak istediklerine tıkla"
+msgstr "Noklikšķini, ko gribi ielikt mapē “{}”"
+
+msgid "Klasörden çıkar"
+msgstr "Izņemt no mapes"
+
+msgid "Klasöre ekle"
+msgstr "Pievienot mapei"
+
+msgid "Uygula"
+msgstr "Lietot"
+
+msgid "Klasörünü göster"
+msgstr "Rādīt mapē"
+
+msgid "Uygulama ara"
+msgstr "Meklēt lietotnes"
+
+msgid "Uygulama, dosya, ayar ara veya hesap yap"
+msgstr "Meklē lietotnes, failus, iestatījumus vai rēķini"
+
+msgid "Widget'lar"
+msgstr "Logrīki"
+
+msgid "Görünüm"
+msgstr "Izskats"
+
+msgid "Widget ara"
+msgstr "Meklēt logrīkus"
+
+msgid "Bu adda bir widget yok"
+msgstr "Nav logrīka ar tādu nosaukumu"
+
+msgid "Vurgu rengi"
+msgstr "Akcenta krāsa"
+
+msgid "Köşeler"
+msgstr "Stūri"
+
+msgid "Bar düzeni"
+msgstr "Joslas stils"
+
+msgid "Doluluk"
+msgstr "Necaurredzamība"
+
+msgid "Kalınlık"
+msgstr "Biezums"
+
+msgid "{} piksel"
+msgstr "{} pikseļi"
+
+msgid "Dil"
+msgstr "Valoda"
+
+msgid "Güncellemeler Microsoft Store'dan gelir."
+msgstr "Atjauninājumi nāk no Microsoft Store."
+
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "Jaunas versijas pārbauda tikai tad, kad nospied. Nekādi dati netiek sūtīti."
+
+msgid "Güncelle"
+msgstr "Atjaunināt"
+
+msgid "Denetle"
+msgstr "Pārbaudīt"
+
+msgid "Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek."
+msgstr "Velc uz joslu vai noklikšķini. Lai noņemtu, novelc no joslas."
+
+msgid "Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir."
+msgstr "Klasiskais stils glabā savus logrīkus atsevišķi; atgriežoties vecie būs vietā."
+
+msgid "Seçtiğin hemen uygulanır."
+msgstr "Izvēle stājas spēkā uzreiz."
+
+msgid "Ayar dosyasını aç"
+msgstr "Atvērt iestatījumu failu"
+
+msgid "Ara"
+msgstr "Meklēt"
+
+msgid "Pil yok"
+msgstr "Nav akumulatora"
+
+msgid "Müzik yok"
+msgstr "Nav mūzikas"
+
+msgid "Açık pencere yok"
+msgstr "Nav atvērtu logu"
+
+msgid "Önceki"
+msgstr "Iepriekšējais"
+
+msgid "Sonraki"
+msgstr "Nākamais"
+
+msgid "Oynat"
+msgstr "Atskaņot"
+
+msgid "Sil"
+msgstr "Dzēst"
+
+msgid "Hepsini sil"
+msgstr "Dzēst visu"
+
+msgid "Geri"
+msgstr "Atpakaļ"
+
+msgid "Geri al"
+msgstr "Atsaukt"
+
+msgid "İleri al"
+msgstr "Atcelt atsaukšanu"
+
+msgid "Uyut"
+msgstr "Miega režīms"
+
+msgid "Yeniden başlat"
+msgstr "Pārstartēt"
+
+msgid "Bilgisayarı kapat"
+msgstr "Izslēgt datoru"
+
+msgid "Resim"
+msgstr "Attēls"
+
+msgid "UV endeksi"
+msgstr "UV indekss"
+
+msgid "BIST 100"
+msgstr "BIST 100"
+
+msgid "hafta"
+msgstr "nedēļa"
+
+msgid "nem"
+msgstr "mitrums"
+
+msgid "bardak"
+msgstr "glāzes"
+
+msgid "kurulu"
+msgstr "iestatīts"
+
+msgid "km/sa {}"
+msgstr "km/h {}"
+
+msgid "zamanlayıcı"
+msgstr "taimeris"
+
+msgid "Alarm"
+msgstr "Modinātājs"
+
+msgid "Kuruldu, yeniden başlatılıyor"
+msgstr "Instalēts, pārstartējas"
+
+msgid "Ekran görüntüsü"
+msgstr "Ekrānuzņēmums"
+
+msgid "Dikkat istiyor"
+msgstr "Nepieciešama uzmanība"
+
+msgid "Etkin"
+msgstr "Aktīvs"
+
+msgid "Simge durumunda"
+msgstr "Minimizēts"
+
+msgid "Açık değil"
+msgstr "Nav atvērts"
+
+msgid "{} ile aç"
+msgstr "Atvērt ar {}"
+
+msgid "Bu uygulama dosyayı açamadı"
+msgstr "Šī lietotne nevarēja atvērt failu"
+
+msgid "Hizalama"
+msgstr "Izlīdzinājums"
+
+msgid "Solda"
+msgstr "Pa kreisi"
+
+msgid "Ortada"
+msgstr "Centrā"
+
+msgid "Sağda"
+msgstr "Pa labi"
+
+msgid "Üstte"
+msgstr "Augšā"
+
+msgid "Altta"
+msgstr "Apakšā"
+
+msgid "Sabitle"
+msgstr "Piespraust"
+
+msgid "Sabitlenemedi"
+msgstr "Neizdevās piespraust"
+
+msgid "Sabitlenenlere ayrılan yer doldu"
+msgstr "Piespraustajiem vairs nav vietas"
+
+msgid "Sabitlenenler dışındakileri sil"
+msgstr "Notīrīt visu, izņemot piespraustos"
+
+msgid "Parolaya benzeyen yazılar diske kaydedilmez"
+msgstr "Teksts, kas izskatās pēc paroles, netiek saglabāts diskā"
+
+msgid "Açılamadı"
+msgstr "Neizdevās atvērt"
+
+msgid "Solis'e hoş geldin"
+msgstr "Laipni lūdzam Solis"
+
+msgid "Windows'un hangi işlerini Solis yapsın?"
+msgstr "Kuras Windows funkcijas lai pārņem Solis?"
+
+msgid "Önce dene"
+msgstr "Vispirms izmēģināt"
+
+msgid "Başla"
+msgstr "Sākt"
+
+msgid "Dosya Gezgini"
+msgstr "Failu pārlūks"
+
+msgid "Renk"
+msgstr "Krāsa"
+
+msgid "Kendi rengi"
+msgstr "Sava krāsa"
+
+msgid "Bedava oyun"
+msgstr "Bezmaksas spēle"
+
+msgid "Epic Games'te şu an bedava olan oyun ve kalan süresi."
+msgstr "Spēle, kas šobrīd Epic Games ir bez maksas, un atlikušais laiks."
+
+msgid "Steam indirimleri"
+msgstr "Steam atlaides"
+
+msgid "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç."
+msgstr "Steam izceltās atlaides. Ritini, lai pārlūkotu, noklikšķini sarakstam."
+
+msgid "Uygulama süreleri"
+msgstr "Lietotņu laiks"
+
+msgid "Hangi uygulamada ne kadar kaldın. Bilgisayarından çıkmaz."
+msgstr "Cik ilgi pavadīji katrā lietotnē. Nepamet tavu datoru."
+
+msgid "Bedava oyunlar"
+msgstr "Bezmaksas spēles"
+
+msgid "Yılbaşı efekti"
+msgstr "Jaungada efekts"
+
+msgid "Mağazaya ulaşılamadı"
+msgstr "Veikals nav sasniedzams"
+
+msgid "Mağazaya ulaşılamadı, birazdan yeniden denenecek."
+msgstr "Neizdevās sasniegt veikalu, drīz mēģināsim vēlreiz."
+
+msgid "Şu an bedava oyun yok"
+msgstr "Šobrīd nav bezmaksas spēļu"
+
+msgid "Şu an indirim yok"
+msgstr "Šobrīd nav atlaižu"
+
+msgid "Saymaya başladı"
+msgstr "Sāka skaitīt"
+
+msgid "Saymaya başladı. Bir uygulamada bir dakika geçirince burada görünür."
+msgstr "Sāka skaitīt. Lietotne šeit parādīsies pēc minūtes lietošanas."
+
+msgid "Bedava"
+msgstr "Bezmaksas"
+
+msgid "Sırada"
+msgstr "Tālāk"
+
+msgid "%{} indirim, eskiden {}"
+msgstr "{}% atlaide, iepriekš {}"
+
+msgid "Son 7 gün"
+msgstr "Pēdējās 7 dienas"
+
+msgid "{} kaldı"
+msgstr "atlikušas {}"
+
+msgid "{} sonra"
+msgstr "pēc {}"
+
+msgid "Diğer uygulamalar"
+msgstr "Citas lietotnes"
+
+msgid "Saniyeyi göster"
+msgstr "Rādīt sekundes"
+
+msgid "Bu uygulama ses çıkarmıyor"
+msgstr "Šī lietotne neatskaņo skaņu"
+
+msgid "Yeni not"
+msgstr "Jauna piezīme"
+
+msgid "{} harf"
+msgstr "{} rakstzīmes"
+
+msgid "Bu gün boş. Aşağıya yaz: yarın 15.00 dişçi"
+msgstr "Šī diena ir tukša. Raksti apakšā: rīt 15:00 zobārsts"
+
+msgid "Yeni iş: yarın 15.00 dişçi"
+msgstr "Jauns darbs: rīt 15:00 zobārsts"
+
+msgid "Henüz not yok"
+msgstr "Vēl nav piezīmju"
+
+msgid "Bulunamadı"
+msgstr "Nav atrasts"
+
+msgid "Not rengi {}"
+msgstr "Piezīmes krāsa {}"
+
+msgid "Üstte tut"
+msgstr "Turēt virspusē"
+
+msgid "Not defterin. Tıkla, notların renkleriyle açılsın."
+msgstr "Tava piezīmju grāmatiņa. Noklikšķini, lai atvērtu piezīmes to krāsās."
+
+msgid "Notlar"
+msgstr "Piezīmes"
+
+msgid "Tuşlar"
+msgstr "Taustiņi"
+
+msgid "Kaleme bas, istediğin tuşları seç."
+msgstr "Nospied zīmuli un izvēlies vajadzīgos taustiņus."
+
+msgid "Hızlı ayarlar"
+msgstr "Ātrie iestatījumi"
+
+msgid "Ders, oyun, iş: her biri için uygulamalarını ekranda yerlerine koy. Tek tıkla açılıp dizilirler."
+msgstr "Mācības, spēles, darbs: katram sakārto lietotnes ekrānā. Viens klikšķis atver un saliek vietās."
+
+msgid "Ders, oyun, iş: uygulamaların tek tıkla açılıp yerlerine dizilsin."
+msgstr "Mācības, spēles, darbs: viens klikšķis atver lietotnes un saliek vietās."
+
+msgid "Yeni düzen"
+msgstr "Jauns izkārtojums"
+
+msgid "Diğerlerini küçült"
+msgstr "Minimizēt pārējos"
+
+msgid "Ya da şu anki pencereleri bir adla sakla"
+msgstr "Vai saglabā pašreizējos logus ar nosaukumu"
+
+msgid "Bölünüş {}"
+msgstr "Sadalījums {}"
+
+msgid "Uygulama seç"
+msgstr "Izvēlies lietotni"
+
+msgid "Düzenin adı"
+msgstr "Izkārtojuma nosaukums"
+
+msgid "Ders"
+msgstr "Mācības"
+
+msgid "Oyun"
+msgstr "Spēles"
+
+msgid "İş"
+msgstr "Darbs"
+
+msgid "Kaydet"
+msgstr "Saglabāt"
+
+msgid "Aranıyor"
+msgstr "Meklē"
+
+msgid "GIF indirilemedi"
+msgstr "Neizdevās lejupielādēt GIF"
+
+msgid "Emoji grubu {}"
+msgstr "Emocijzīmju grupa {}"
+
+msgid "Ten rengi"
+msgstr "Ādas tonis"
+
+msgid "Emoji"
+msgstr "Emocijzīmes"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "İfadeler"
+msgstr "Kaomoji"
+
+msgid "Semboller"
+msgstr "Simboli"
+
+msgid "Emoji ara, sağ tıkla biriktir"
+msgstr "Meklē emocijzīmes, labais klikšķis saglabā"
+
+msgid "Windows bildirimlerini okuma izni kapalı"
+msgstr "Atļauja lasīt Windows paziņojumus ir izslēgta"
+
+msgid "{} bildirim"
+msgstr "{} paziņojumi"
+
+msgid "Gönderildi"
+msgstr "Nosūtīts"
+
+msgid "Gönderiliyor"
+msgstr "Nosūta"
+
+msgid "Sunucu bulunamadı"
+msgstr "Serveris nav atrasts"
+
+msgid "Adres ya da uygulama şifresi kabul edilmedi"
+msgstr "Adrese vai lietotnes parole netika pieņemta"
+
+msgid "Sunucu bağlantıyı kesti"
+msgstr "Serveris pārtrauca savienojumu"
+
+msgid "Alıcının adresi doğru görünmüyor"
+msgstr "Saņēmēja adrese neizskatās pareiza"
+
+msgid "Uygulama şifresini yeniden yaz"
+msgstr "Ievadi lietotnes paroli vēlreiz"
+
+msgid "Adresini ve uygulama şifreni yaz"
+msgstr "Ievadi savu adresi un lietotnes paroli"
+
+msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
+msgstr "Outlook un Hotmail izslēdza lietotņu paroles, šos kontus nevar pieslēgt"
+
+msgid "Bağlanıyor"
+msgstr "Pieslēdzas"
+
+msgid "Bu postada yazı yok"
+msgstr "Šim e-pastam nav teksta"
+
+msgid "Konu yok"
+msgstr "Nav tēmas"
+
+msgid "{} yeni posta"
+msgstr "{} jauni e-pasti"
+
+msgid "Ekler: {}"
+msgstr "Pielikumi: {}"
+
+msgid "Gönder"
+msgstr "Nosūtīt"
+
+msgid "Postanı bağla"
+msgstr "Pieslēdz savu e-pastu"
+
+msgid "Bilgisayarın doğrudan posta sunucuna bağlanır. Şifre Windows'un kasasında durur, postanı kimse görmez."
+msgstr "Dators pieslēdzas tieši tavam pasta serverim. Parole glabājas Windows glabātuvē, neviens cits tavu pastu neredz."
+
+msgid "Posta adresin"
+msgstr "Tava e-pasta adrese"
+
+msgid "Uygulama şifresi (normal şifren değil)"
+msgstr "Lietotnes parole (ne parastā)"
+
+msgid "Şifreyi nereden alırım?"
+msgstr "Kur to dabūt?"
+
+msgid "Sunucular"
+msgstr "Serveri"
+
+msgid "Yeni posta"
+msgstr "Jauns e-pasts"
+
+msgid "Tarayıcıda aç"
+msgstr "Atvērt pārlūkprogrammā"
+
+msgid "Hesaptan çık"
+msgstr "Izrakstīties"
+
+msgid "Gelen kutusu boş"
+msgstr "Iesūtne ir tukša"
+
+msgid "Okumak için bir posta seç"
+msgstr "Izvēlies e-pastu, ko lasīt"
+
+msgid "Kime: {}"
+msgstr "Kam: {}"
+
+msgid "Kime"
+msgstr "Kam"
+
+msgid "Konu"
+msgstr "Tēma"
+
+msgid "Cevapla"
+msgstr "Atbildēt"
+
+msgid "Yazını buraya yaz"
+msgstr "Raksti ziņu šeit"
+
+msgid "Her şeye baktın"
+msgstr "Viss ir apskatīts"
+
+msgid "Bildirim ayarları"
+msgstr "Paziņojumu iestatījumi"
+
+msgid "Rahatsız etme"
+msgstr "Netraucēt"
+
+msgid "Hepsini temizle"
+msgstr "Notīrīt visu"
+
+msgid "Bildirim yok"
+msgstr "Nav paziņojumu"
+
+msgid "İzin sayfasını aç"
+msgstr "Atvērt atļauju lapu"
+
+msgid "Bildirimi kaldır"
+msgstr "Noraidīt paziņojumu"
+
+msgid "Bilgisayarın ve postanın bildirimleri tek yerde."
+msgstr "Datora un e-pasta paziņojumi vienuviet."
+
+msgid "Gelen kutun: oku, cevapla, yeni posta yaz."
+msgstr "Tava iesūtne: lasi, atbildi, raksti jaunu e-pastu."
+
+msgid "Emoji, GIF ve sembol penceresini açar."
+msgstr "Atver emocijzīmju, GIF un simbolu logu."
+
+msgid "Posta"
+msgstr "Pasts"
+
+msgid "Bilgisayar"
+msgstr "Dators"
+
+msgid "Bu deftere ad ver"
+msgstr "Dod šai burtnīcai nosaukumu"
+
+msgid "Defter {}, {} not"
+msgstr "Burtnīca {}, {} piezīmes"
+
+msgid "Madde ekle, Enter'a bas"
+msgstr "Pievieno vienumu, nospied Enter"
+
+msgid "Liste"
+msgstr "Saraksts"
+
+msgid "Hatırlat"
+msgstr "Atgādināt"
+
+msgid "Ne zaman? Örneğin yarın 9:00"
+msgstr "Kad? Piemēram, rīt 9:00"
+
+msgid "GIF'lere şu an ulaşılamıyor"
+msgstr "GIF šobrīd nav sasniedzami"
+
+msgid "Güneş arkadaş"
+msgstr "Saules draugs"
+
+msgid "Solis'in güneşi barda yaşar: zıplar, göz kırpar, müzikte dans eder, gece uyur. Tıklayınca coşar."
+msgstr "Solis saule dzīvo uz joslas: lec, mirkšķina, dejo pie mūzikas, naktī guļ. Noklikšķini, lai iepriecinātu."
+
+msgid "Ses tuşlarında Solis göstergesi"
+msgstr "Solis rādījums skaļuma taustiņiem"
+
+msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
+msgstr "Bez Windows skaļuma loga, līmenis parādās saliņā"
+
+msgid "Sabitlenenler"
+msgstr "Piespraustie"
+
+msgid "Tümü"
+msgstr "Visi"
+
+msgid "Başlat'a sabitle"
+msgstr "Piespraust pie Sākums"
+
+msgid "Başlat'tan kaldır"
+msgstr "Atspraust no Sākums"
+
+msgid "5 dk sonra"
+msgstr "Pēc 5 min"
+
+msgid "Petrol"
+msgstr "Benzīna"
+
+msgid "Zeytin"
+msgstr "Olīvu"
+
+msgid "Kehribar"
+msgstr "Dzintars"
+
+msgid "Çelik"
+msgstr "Tērauds"
+
+msgid "Kum"
+msgstr "Smiltis"
+
+msgid "Gökyüzü"
+msgstr "Debesis"
+
+msgid "Limon"
+msgstr "Citrons"
+
+msgid "Kutup ışığı"
+msgstr "Ziemeļblāzma"
+
+msgid "Lagün"
+msgstr "Lagūna"
+
+msgid "Neon"
+msgstr "Neons"
+
+msgid "Böğürtlen"
+msgstr "Ogas"
+
+msgid "Pamuk şeker"
+msgstr "Cukurvate"
+
+msgid "Limonata"
+msgstr "Limonāde"
+
+msgid "Damla"
+msgstr "Piliens"
+
+msgid "Buğu"
+msgstr "Dūmaka"
+
+msgid "Billur"
+msgstr "Kvarcs"
+
+msgid "Sis"
+msgstr "Migla"
+
+msgid "Göl"
+msgstr "Ezers"
+
+msgid "Hava"
+msgstr "Gaiss"
+
+msgid "Barın üstüne renkli ışıklar asılır"
+msgstr "Gar joslu karājas krāsainas lampiņas"
+
+msgid "Yan uygulamalar"
+msgstr "Sānu lietotnes"
+
+msgid "Yan uygulamalar 2"
+msgstr "Sānu lietotnes 2"
+
+msgid "Yan uygulamalar 3"
+msgstr "Sānu lietotnes 3"
+
+msgid "Buraya sürüklediğin uygulamalar."
+msgstr "Lietotnes, ko ievilki šeit."
+
+msgid "Kaldır"
+msgstr "Atinstalēt"
+
+msgid "{} kaldırılsın mı?"
+msgstr "Atinstalēt {}?"
+
+msgid "Evet, kaldır"
+msgstr "Jā, atinstalēt"
+
+msgid "Başa taşı"
+msgstr "Pārvietot uz sākumu"
+
+msgid "Uygulama ayarları"
+msgstr "Lietotnes iestatījumi"
+
+msgid "Windows bu uygulamayı kaldırmadı"
+msgstr "Windows neatinstalēja šo lietotni"
+
+msgid "Enerji tasarrufu"
+msgstr "Enerģijas taupīšana"
+
+msgid "Yapay zekâ limitleri"
+msgstr "MI limiti"
+
+msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlekle programı seç, tıkla hepsini gör."
+msgstr "Cik no Claude Code, Codex un Antigravity limitiem izmantots. Ritini, lai izvēlētos programmu, noklikšķini, lai redzētu visus."
+
+msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
+msgstr "Claude Code, Codex vai Antigravity (agy) šajā datorā nav atrasts."
+
+msgid "Soruluyor…"
+msgstr "Jautā…"
+
+msgid "{} sonra sıfırlanır"
+msgstr "Atiestatās pēc {}"
+
+msgid "{} saatlik limit"
+msgstr "{} stundu limits"
+
+msgid "{} günlük limit"
+msgstr "{} dienu limits"
+
+msgid "Haftalık limit"
+msgstr "Nedēļas limits"
+
+msgid "Giriş yapılmamış, yapmak için tıkla"
+msgstr "Nav pierakstījies, noklikšķini, lai pierakstītos"
+
+msgid "Şu an cevap vermiyor"
+msgstr "Šobrīd neatbild"
+
+msgid "Hafif mod"
+msgstr "Mierīgais režīms"
+
+msgid "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir"
+msgstr "Rotājumi nekustas, arī kamēr ieslēgta enerģijas taupīšana"
+
+msgid "Uygulamayı kapat"
+msgstr "Aizvērt lietotni"
+
+msgid "Bar"
+msgstr "Josla"
+
+msgid "Kısayollar"
+msgstr "Īsinājumtaustiņi"
+
+msgid "Genel"
+msgstr "Vispārīgi"
+
+msgid "Tuş ata"
+msgstr "Iestatīt taustiņus"
+
+msgid "Tuşlara bas"
+msgstr "Nospied taustiņus"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "Noklikšķini uz pogas labajā pusē, tad vienlaikus nospied vajadzīgos taustiņus."
+
+msgid "Düzenlemeyi bitir"
+msgstr "Pabeigt rediģēšanu"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "Izslēgt vai ieslēgt mikrofonu"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "Atskaņot vai apturēt mūziku"
+
+msgid "Sonraki parça"
+msgstr "Nākamais skaņdarbs"
+
+msgid "Önceki parça"
+msgstr "Iepriekšējais skaņdarbs"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "Kopā ar to turi nospiestu Ctrl, Alt vai Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "Šie taustiņi vajadzīgi katrai programmai"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "Šie taustiņi ievada {}, izvēlies citu taustiņu"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Šos taustiņus izmanto Windows vai cita programma"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "Kamēr izmēģini, Windows uzdevumjosla un taustiņi paliek nemainīti. Visu to vēlāk vari mainīt sadaļā Iestatījumi."
+
+msgid "Oku"
+msgstr "Lasīt"
+
+msgid "Barın yanında"
+msgstr "Pie joslas"
+
+msgid "Sol üst köşede"
+msgstr "Augšējā kreisajā stūrī"
+
+msgid "Üst ortada"
+msgstr "Augšā pa vidu"
+
+msgid "Sağ üst köşede"
+msgstr "Augšējā labajā stūrī"
+
+msgid "Sol alt köşede"
+msgstr "Apakšējā kreisajā stūrī"
+
+msgid "Alt ortada"
+msgstr "Apakšā pa vidu"
+
+msgid "Sağ alt köşede"
+msgstr "Apakšējā labajā stūrī"
+
+msgid "Bildirimlerin yeri"
+msgstr "Paziņojumu atrašanās vieta"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "Arī ekrānuzņēmumi parādās šeit. Savas kastītes vietu izvēlas Windows."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "Rādīt uzņemtos ekrānuzņēmumus"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "Rādīt ienākošos paziņojumus"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "Dažas sekundes parādās zemāk izvēlētajā vietā"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "Paziņojumu skaits uz ikonām"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "Pazūd, kad apskati lietotni"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc — atcelt, Backspace — notīrīt"
+
+msgid "Kendi kısayolların"
+msgstr "Tavi īsinājumtaustiņi"
+
+msgid "°C, km/sa"
+msgstr "°C, km/h"
+
+msgid "°F, mil/sa"
+msgstr "°F, mph"
+
+msgid "{} mil/sa {}"
+msgstr "{} mph {}"
+
+msgid "mil/sa {}"
+msgstr "mph {}"
+
+msgid "Hava durumu birimi"
+msgstr "Laikapstākļu mērvienības"
+
+msgid "Bu ekranda gizle"
+msgstr "Slēpt šajā ekrānā"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "Slēptie šajā ekrānā"
+
+msgid "Klavye dili"
+msgstr "Tastatūras valoda"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "Atvērt valodas un tastatūras iestatījumus"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "Valoda, kurā raksti. Noklikšķini vai ritini, lai pārslēgtos uz otru tastatūru."
+
+msgid "Windows'un rengi"
+msgstr "Windows krāsa"
+
+msgid "GIF ara"
+msgstr "Meklē GIF"
+
+msgid "İfade ara"
+msgstr "Meklē kaomoji"
+
+msgid "Sembol ara"
+msgstr "Meklē simbolus"
+
+msgid "Kendi renk geçişin"
+msgstr "Tava krāsu pāreja"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "Klikšķini tukšā vietā: jauns punkts. Velc lejup: izdzēš."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "Sajauc joslas krāsas pats ar punktiem"
+
+msgid "Renk noktası {}"
+msgstr "Krāsas punkts {}"
+
+msgid "Renk tonu"
+msgstr "Nokrāsa"
+
+msgid "Noktayı sil"
+msgstr "Dzēst punktu"
+
+msgid "Ters çevir"
+msgstr "Apgriezt"
+
+msgid "Rastgele"
+msgstr "Nejauši"
+
+msgid "Sadece logolar"
+msgstr "Tikai ikonas"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "Joslā redzamas tikai lietotnes; logrīki tiek saglabāti un atgriežas ar citu stilu."

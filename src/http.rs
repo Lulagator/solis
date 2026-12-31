@@ -54,7 +54,7 @@ pub struct Call<'a> {
     /// Yeni sürümü indirmek gibi uzun süren işler.
     pub patient: bool,
     /// Yeni sürümün dosyası gibi uzun cevaplar.
-    pub large: bool,
+    pub most: usize,
 }
 
 impl Call<'_> {
@@ -103,7 +103,7 @@ fn request(call: &Call) -> Result<(u32, Vec<u8>)> {
         )?;
         let mut body = Vec::new();
         let mut chunk = [0u8; 16 * 1024];
-        let limit = if call.large { LIMIT * 32 } else { LIMIT };
+        let limit = if call.most > 0 { call.most } else { LIMIT };
         loop {
             let mut read = 0;
             WinHttpReadData(request.0, chunk.as_mut_ptr().cast(), chunk.len() as u32, &mut read)?;

@@ -86,6 +86,11 @@ impl Kind {
         Self::SIDES.iter().position(|k| *k == self).map_or(0, |at| at + 1)
     }
 
+    /// Uygulamaların durduğu widget'lar: asıl liste ve yan gruplar.
+    pub fn holds_apps(self) -> bool {
+        self == Self::Apps || self.side() > 0
+    }
+
     /// Yalnızca yazıdan oluşan, simgeye indirilemeyen widget'lar.
     pub fn is_plain(self) -> bool {
         use Kind::*;
@@ -191,6 +196,7 @@ kinds! {
     Headset Tile 4 300 (Devices) "\u{E7F6}" "Kulaklık şarjı" "Kablosuz veya Bluetooth kulaklığının şarjı.";
     Battery Battery 4 145 () "\u{E83F}" "Pil" "Pil yüzdesi.";
     Uptime Tile 4 195 (System) "\u{E7E8}" "Açık kalma süresi" "Bilgisayar ne kadar süredir açık.";
+    Keyboard Tile 4 260 () "\u{E765}" "Klavye dili" "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç.";
 
     Markets Button 5 155 (Markets) "\u{E9D2}" "Piyasalar" "Döviz, altın, kripto ve borsa bir arada.";
     Dollar Quote 5 145 (Asset) "\u{E9D2}" "Dolar" "Dolar kaç lira.";

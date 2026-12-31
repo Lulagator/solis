@@ -1,4 +1,4 @@
-import { Bezel, Theme, Glass, WinLogo, Badge, Toggle, Chip, Trail } from "theme.slint";
+import { Bezel, Theme, Glass, WinLogo, Badge, Toggle, Chip, Snug, Trail } from "theme.slint";
 import { SwitchCard } from "studio.slint";
 
 // İlk açılışta bir kez sorulur: Windows'un hangi işleri Solis'e geçsin?
@@ -28,8 +28,8 @@ export component Welcome inherits Window {
         Glass { }
         Bezel { corner: parent.border-radius; }
         WinLogo { x: 24px; y: 24px; size: 44px; shown: true; }
-        Text { x: 82px; y: 24px; text: @tr("Solis'e hoş geldin"); color: Theme.text; font-size: 20px; font-weight: 700; }
-        Text { x: 82px; y: 51px; text: @tr("Windows'un hangi işlerini Solis yapsın?"); color: Theme.muted; font-size: 13px; }
+        Snug { x: 82px; y: 24px; width: parent.width - 102px; height: 27px; text: @tr("Solis'e hoş geldin"); size: 20px; weight: 700; align: left; }
+        Snug { x: 82px; y: 51px; width: parent.width - 102px; height: 18px; text: @tr("Windows'un hangi işlerini Solis yapsın?"); ink: Theme.muted; size: 13px; weight: 400; align: left; }
 
         Trail { x: parent.width - 11px; top: list.y; view: list.height; full: list.content-height; at: list.content-y; }
         list := Flickable {
@@ -70,7 +70,7 @@ export component Welcome inherits Window {
             y: parent.height - 112px;
             width: parent.width - 48px;
             height: 52px;
-            text: @tr("Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin.");
+            text: @tr("Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin.");
             color: Theme.muted;
             font-size: 12px;
             wrap: word-wrap;

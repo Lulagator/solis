@@ -8,7 +8,8 @@ use std::{fs, io};
 
 use serde_json::Value;
 use windows::Win32::Security::Cryptography::{BCRYPT_SHA256_ALG_HANDLE, BCryptHash};
-use windows::Win32::System::Threading::{OpenProcess, PROCESS_SYNCHRONIZE, WaitForSingleObject};
+use windows::Win32::System::SystemInformation::IMAGE_FILE_MACHINE_ARM64;
+use windows::Win32::System::Threading::{GetCurrentProcess, IsWow64Process2, OpenProcess, PROCESS_SYNCHRONIZE, WaitForSingleObject};
 
 use crate::lang::tr;
 use crate::http::Call;
@@ -17,7 +18,9 @@ use crate::{App, autostart, catalog, on_app};
 /// Kodun ve yayınların durduğu herkese açık depo.
 const RELEASES: &str = "/repos/canraenn9/solis/releases/latest";
 const DOWNLOADS: &str = "https://github.com/canraenn9/solis/releases/download/";
+/// Yayındaki dosyalar: ARM64 işlemcili bilgisayarlarınki ayrıdır.
 const FILE: &str = "solis.exe";
+const ARM: &str = "solis-arm64.exe";
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 /// Eski bar kapanırken görev çubuğunu geri verir; yenisi onu bekler.
 const AFTER: &str = "--after";
@@ -55,7 +58,9 @@ impl Updater {
             on_app(move |app| match result {
                 Ok(()) => {
                     app.updater.work(app, tr("Kuruldu, yeniden başlatılıyor"), false);
-                    restart();
+                    if let Err(e) = restart() {
+                        app.updater.work(app, &e.to_string(), false);
+                    }
                 }
                 Err(e) => {
                     crate::log(&format!("güncelleme kurulamadı: {e}"));
@@ -89,17 +94,26 @@ impl Updater {
 fn latest() -> Result<Release, String> {
     let (status, body) = Call { host: "api.github.com", path: RELEASES, ..Default::default() }.send()?;
     match status {
-        200 => read(&body).ok_or_else(|| tr("Yayınlanan sürüm okunamadı").into()),
+        200 => read(&body, on_arm()).ok_or_else(|| tr("Yayınlanan sürüm okunamadı").into()),
         404 => Err(tr("Henüz yayınlanmış bir sürüm yok").into()),
         _ => Err(trf!("GitHub {} döndürdü", status)),
     }
 }
 
-fn read(body: &str) -> Option<Release> {
+/// İşlemci ARM64 mü? Öykünmeyle çalışan x64 Solis de kendi işlemcisininkine geçer.
+fn on_arm() -> bool {
+    let (mut process, mut machine) = Default::default();
+    let known = unsafe { IsWow64Process2(GetCurrentProcess(), &mut process, Some(&mut machine)) };
+    known.is_ok() && machine == IMAGE_FILE_MACHINE_ARM64
+}
+
+fn read(body: &str, arm: bool) -> Option<Release> {
     let body: Value = serde_json::from_str(body).ok()?;
     let version = body["tag_name"].as_str()?.trim_start_matches('v').to_owned();
     numbers(&version)?;
-    let file = body["assets"].as_array()?.iter().find(|a| a["name"] == FILE)?;
+    let find = |name: &str| body["assets"].as_array()?.iter().find(|a| a["name"] == name);
+    // ARM64 dosyası olmayan yayında öykünmeyle çalışanı da olur.
+    let file = if arm { find(ARM).or_else(|| find(FILE)) } else { find(FILE) }?;
     let path = file["browser_download_url"].as_str().filter(|url| url.starts_with(DOWNLOADS))?.strip_prefix("https://github.com")?;
     let digest = file["digest"].as_str()?.strip_prefix("sha256:")?;
     (digest.len() == 64).then(|| Release { version, path: path.to_owned(), digest: digest.to_lowercase() })
@@ -117,7 +131,7 @@ fn is_newer(new: &str, old: &str) -> bool {
 }
 
 fn install(release: &Release) -> Result<(), String> {
-    let (status, bytes) = Call { host: "github.com", path: &release.path, large: true, patient: true, ..Default::default() }.bytes()?;
+    let (status, bytes) = Call { host: "github.com", path: &release.path, most: 128 << 20, patient: true, ..Default::default() }.bytes()?;
     if status != 200 {
         return Err(trf!("GitHub {} döndürdü", status));
     }
@@ -147,12 +161,16 @@ fn sha256(bytes: &[u8]) -> Option<String> {
 }
 
 /// Bar kapanır, aynı yerden yeniden açılır.
-pub fn restart() {
+pub fn restart() -> io::Result<()> {
     let started = std::env::current_exe().and_then(|exe| Command::new(exe).args([AFTER, &std::process::id().to_string()]).spawn());
     match started {
         Ok(_) => _ = slint::quit_event_loop(),
-        Err(e) => crate::log(&format!("yeniden başlatılamadı: {e}")),
+        Err(e) => {
+            crate::log(&format!("yeniden başlatılamadı: {e}"));
+            return Err(e);
+        }
     }
+    Ok(())
 }
 
 /// Yeniden başlatıldıysa eski kopyanın bitmesini bekler.
@@ -187,11 +205,21 @@ mod tests {
         };
         let digest = format!("sha256:{}", "AB".repeat(32));
         let ours = format!("{DOWNLOADS}v1.2.0/solis.exe");
-        let release = read(&body(&ours, &digest)).unwrap();
+        let release = read(&body(&ours, &digest), false).unwrap();
         assert_eq!(release, Release { version: "1.2.0".into(), path: ours["https://github.com".len()..].into(), digest: "ab".repeat(32) });
-        assert_eq!(read(&body("https://ornek.com/solis.exe", &digest)), None);
-        assert_eq!(read(&body("https://github.com/baska/depo/releases/download/v1.2.0/solis.exe", &digest)), None);
-        assert_eq!(read(&body(&ours, "")), None);
+        assert_eq!(read(&body("https://ornek.com/solis.exe", &digest), false), None);
+        assert_eq!(read(&body("https://github.com/baska/depo/releases/download/v1.2.0/solis.exe", &digest), false), None);
+        assert_eq!(read(&body(&ours, ""), false), None);
+    }
+
+    #[test]
+    fn each_processor_gets_its_own_file() {
+        let asset = |name: &str| format!(r#"{{"name":"{name}","browser_download_url":"{DOWNLOADS}v2.0.0/{name}","digest":"sha256:{}"}}"#, "ab".repeat(32));
+        let path = |assets: &[&str], arm| read(&format!(r#"{{"tag_name":"v2.0.0","assets":[{}]}}"#, assets.iter().map(|a| asset(a)).collect::<Vec<_>>().join(",")), arm).unwrap().path;
+        assert!(path(&[ARM, FILE], true).ends_with("/solis-arm64.exe") && path(&[ARM, FILE], false).ends_with("/solis.exe"));
+        // ARM64 dosyası olmayan yayın.
+        assert!(path(&[FILE], true).ends_with("/solis.exe"));
+        assert_eq!(on_arm(), cfg!(target_arch = "aarch64"));
     }
 
     #[test]

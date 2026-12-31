@@ -13,6 +13,8 @@ use windows::Win32::System::Threading::*;
 use windows::Win32::UI::Input::KeyboardAndMouse::*;
 use windows::Win32::UI::WindowsAndMessaging::*;
 
+use crate::shortcuts::{self, Combo};
+
 /// Kendi gönderdiğimiz tuşların işareti: "SOLI".
 const MARK: usize = 0x534F_4C49;
 /// Hiçbir işe atanmamış tuş. Win veya Alt'ın "tek başına basıldı" sayılmasını önler.
@@ -27,6 +29,8 @@ static START: AtomicBool = AtomicBool::new(false);
 static SWITCH: AtomicBool = AtomicBool::new(false);
 static CLIPS: AtomicBool = AtomicBool::new(false);
 static VOLUME: AtomicBool = AtomicBool::new(false);
+/// Kısayol için tuş bekleniyor: basılan her tuş oraya gider.
+static RECORD: AtomicBool = AtomicBool::new(false);
 /// Kancaya bekleyen istek: 1 pencere geçişini başlat, 2 bitir.
 static HOLD: AtomicU8 = AtomicU8::new(0);
 /// Fareyle açılan pencere geçişi klavyeyi kullanıyor.
@@ -60,6 +64,8 @@ pub enum Action {
     Emoji,
     /// Klavyenin ses tuşları: 1 aç, -1 kıs, 0 sessiz.
     Volume(i32),
+    /// Kısayol olarak seçilen tuşlar.
+    Recorded(Combo),
 }
 
 /// Devralınan tuşlar.
@@ -108,9 +114,38 @@ struct State {
     switching: bool,
     /// Pencere geçişi Alt'sız açıldı, tuş bırakılınca kapanmaz.
     sticky: bool,
+    /// Kısayol seçilirken basılı duran Ctrl, Alt, Shift ve Win. Windows bu
+    /// tuşları görmediği için burada tutulur.
+    held: u8,
+}
+
+/// Tuş bir değiştiriciyse hangisi olduğu.
+fn modifier(key: VIRTUAL_KEY) -> u8 {
+    match key {
+        VK_CONTROL | VK_LCONTROL | VK_RCONTROL => shortcuts::CTRL,
+        VK_MENU | VK_LMENU | VK_RMENU => shortcuts::ALT,
+        VK_SHIFT | VK_LSHIFT | VK_RSHIFT => shortcuts::SHIFT,
+        VK_LWIN | VK_RWIN => shortcuts::WIN,
+        _ => 0,
+    }
 }
 
 impl State {
+    /// Kısayol seçilirken: hiçbir tuş programlara gitmez.
+    fn record(&mut self, key: VIRTUAL_KEY, down: bool) -> (Verdict, Option<Action>) {
+        let bit = modifier(key);
+        if bit != 0 {
+            self.held = if down { self.held | bit } else { self.held & !bit };
+            // Bırakma yutulmaz: tuş, seçim başlamadan önce basılmış olabilir.
+            return (if down { Verdict::Swallow } else { Verdict::Pass }, None);
+        }
+        if !down {
+            return (Verdict::Pass, None);
+        }
+        self.digit = Some(key);
+        (Verdict::Swallow, Some(Action::Recorded(Combo { mods: std::mem::take(&mut self.held), key: key.0 })))
+    }
+
     fn handle(&mut self, press: Press, Taken { start, switch, clips, volume }: Taken) -> (Verdict, Option<Action>) {
         let Press { key, down, alt, shift, others, win, .. } = press;
         if volume && matches!(key, VK_VOLUME_UP | VK_VOLUME_DOWN | VK_VOLUME_MUTE) {
@@ -247,9 +282,15 @@ pub fn configure(start: bool, switch: bool, clips: bool, volume: bool) {
     sync();
 }
 
+/// Kısayol için tuş beklemeye başlar ya da bırakır.
+pub fn record(on: bool) {
+    RECORD.store(on, Ordering::Relaxed);
+    sync();
+}
+
 /// Kanca yalnızca gerekirken durur; her tuş ondan geçer.
 fn sync() {
-    let wanted = [&START, &SWITCH, &HELD, &CLIPS, &VOLUME].iter().any(|flag| flag.load(Ordering::Relaxed));
+    let wanted = [&START, &SWITCH, &HELD, &CLIPS, &VOLUME, &RECORD].iter().any(|flag| flag.load(Ordering::Relaxed));
     let running = THREAD.load(Ordering::Relaxed);
     if wanted && running == 0 {
         let (send, receive) = std::sync::mpsc::channel();
@@ -350,7 +391,18 @@ unsafe extern "system" fn hook(code: i32, wparam: WPARAM, lparam: LPARAM) -> LRE
     // Windows'un Başlat'ı veya araması açıksa Win onu kapatmalı.
     let start = START.load(Ordering::Relaxed) && !(press.down && start_is_open());
     let taken = Taken { start, switch: SWITCH.load(Ordering::Relaxed), clips: CLIPS.load(Ordering::Relaxed), volume: VOLUME.load(Ordering::Relaxed) };
-    let (verdict, action) = STATE.with(|state| state.borrow_mut().handle(press, taken));
+    let (verdict, action) = STATE.with(|state| {
+        let mut state = state.borrow_mut();
+        if RECORD.load(Ordering::Relaxed) {
+            return state.record(press.key, press.down);
+        }
+        state.held = 0;
+        state.handle(press, taken)
+    });
+    if matches!(action, Some(Action::Recorded(_))) {
+        // Haber arayüze ulaşana kadar basılan tuşlar ikinci bir seçim olmasın.
+        RECORD.store(false, Ordering::Relaxed);
+    }
     // Çok hızlı dokunuşta boş tuş henüz gitmemiş olabilir.
     let late = action == Some(Action::Start) && !MASKED.swap(true, Ordering::Relaxed);
     let verdict = if late { Verdict::Replay } else { verdict };
@@ -413,9 +465,27 @@ pub fn shortcut(keys: &[VIRTUAL_KEY]) {
     unsafe { SendInput(&inputs, size_of::<INPUT>() as i32) };
 }
 
+/// "Masaüstünü göster": Win+D.
+pub fn show_desktop() {
+    shortcut(&[VK_LWIN, VK_D]);
+    crate::with_app(crate::apps::above_desktop);
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn keys_chosen_for_a_shortcut_reach_nobody_else() {
+        let mut state = State::default();
+        assert_eq!(state.record(VK_LWIN, true), (Verdict::Swallow, None));
+        assert_eq!(state.record(VK_LCONTROL, true), (Verdict::Swallow, None));
+        assert_eq!(state.record(VK_LCONTROL, false), (Verdict::Pass, None));
+        assert_eq!(state.record(E, true), (Verdict::Swallow, Some(Action::Recorded(Combo { mods: shortcuts::WIN, key: E.0 }))));
+        // Seçimden sonra bırakılan tuş da yutulur, Win de Başlat'ı açmaz.
+        assert_eq!(state.handle(press(E, false), ALL), (Verdict::Swallow, None));
+        assert_eq!(state.handle(press(VK_LWIN, false), ALL), (Verdict::Pass, None));
+    }
 
     const E: VIRTUAL_KEY = VK_E;
     const ALL: Taken = Taken { start: true, switch: true, clips: true, volume: true };

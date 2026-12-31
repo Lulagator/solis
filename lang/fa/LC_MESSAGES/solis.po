@@ -122,8 +122,8 @@ msgstr "روشنایی"
 msgid "{} gün kaldı"
 msgstr "‏{} روز مانده"
 
-msgid "Hissedilen {}°"
-msgstr "دمای احساسی {}°"
+msgid "Hissedilen {}"
+msgstr "دمای احساسی {}"
 
 msgid "Nem %{}"
 msgstr "رطوبت {}٪"
@@ -144,7 +144,7 @@ msgid "Süre"
 msgstr "مدت"
 
 msgid "Bitti"
-msgstr "انجام شد"
+msgstr "تمام"
 
 msgid "Tamam"
 msgstr "تأیید"
@@ -881,9 +881,6 @@ msgstr "ذخیره یا حذف چیدمان"
 msgid "Barı düzenle"
 msgstr "ویرایش نوار"
 
-msgid "Görünüm ve davranış"
-msgstr "ظاهر و رفتار"
-
 msgid "Görev Yöneticisi"
 msgstr "مدیر وظیفه"
 
@@ -1378,9 +1375,6 @@ msgstr "‏Solis تاریخچه Win+V را باز کند"
 
 msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
 msgstr "رونوشت‌ها در حافظه می‌مانند، سنجاق‌شده‌ها حفظ می‌شوند"
-
-msgid "Ekran görüntüsü dinamik adada belirsin"
-msgstr "نمایش نماگرفت در جزیره پویا"
 
 msgid "Oradan istediğin yere sürüklenir"
 msgstr "از آنجا به هر جا بکشید"
@@ -2489,9 +2483,6 @@ msgstr "پرکاربردترین‌ها"
 msgid "“{}” içine koymak istediklerine tıkla"
 msgstr "روی آنچه می‌خواهید در «{}» بگذارید کلیک کنید"
 
-msgid "Bütün uygulamalar"
-msgstr "همه برنامه‌ها"
-
 msgid "Klasörden çıkar"
 msgstr "حذف از پوشه"
 
@@ -2515,9 +2506,6 @@ msgstr "ابزارک‌ها"
 
 msgid "Görünüm"
 msgstr "ظاهر"
-
-msgid "Davranış"
-msgstr "رفتار"
 
 msgid "Widget ara"
 msgstr "جستجوی ابزارک"
@@ -2711,9 +2699,6 @@ msgstr "به Solis خوش آمدید"
 msgid "Windows'un hangi işlerini Solis yapsın?"
 msgstr "‏Solis کدام کارهای ویندوز را بر عهده بگیرد؟"
 
-msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
-msgstr "هنگام امتحان، نوار وظیفه و کلیدهای ویندوز همان‌طور می‌مانند. همه را بعداً در ویرایش > رفتار می‌توانید تغییر دهید."
-
 msgid "Önce dene"
 msgstr "اول امتحان کن"
 
@@ -2877,7 +2862,7 @@ msgid "Aranıyor"
 msgstr "در حال جستجو"
 
 msgid "GIF indirilemedi"
-msgstr "GIF دانلود نشد"
+msgstr "‏GIF دانلود نشد"
 
 msgid "Emoji grubu {}"
 msgstr "گروه ایموجی {}"
@@ -2899,9 +2884,6 @@ msgstr "نمادها"
 
 msgid "Emoji ara, sağ tıkla biriktir"
 msgstr "جستجوی ایموجی، کلیک راست برای جمع‌کردن"
-
-msgid "KLIPY'de ara"
-msgstr "جستجو در KLIPY"
 
 msgid "Windows bildirimlerini okuma izni kapalı"
 msgstr "اجازهٔ خواندن اعلان‌های ویندوز خاموش است"
@@ -2934,7 +2916,7 @@ msgid "Adresini ve uygulama şifreni yaz"
 msgstr "نشانی و گذرواژهٔ برنامه را بنویس"
 
 msgid "Outlook ve Hotmail uygulama şifresini kapattı, bu hesaplar bağlanamıyor"
-msgstr "Outlook و Hotmail گذرواژهٔ برنامه را بسته‌اند، این حساب‌ها وصل نمی‌شوند"
+msgstr "‏Outlook و Hotmail گذرواژهٔ برنامه را بسته‌اند، این حساب‌ها وصل نمی‌شوند"
 
 msgid "Bağlanıyor"
 msgstr "در حال اتصال"
@@ -3059,9 +3041,6 @@ msgstr "کی؟ مثلاً فردا 9:00"
 msgid "GIF'lere şu an ulaşılamıyor"
 msgstr "اکنون دسترسی به GIFها ممکن نیست"
 
-msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
-msgstr "اکنون جستجوها زیاد است، کمی بعد دوباره امتحان کن"
-
 msgid "Güneş arkadaş"
 msgstr "دوست خورشیدی"
 
@@ -3073,12 +3052,6 @@ msgstr "نشانگر Solis برای کلیدهای صدا"
 
 msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
 msgstr "کادر صدای Windows نمی‌آید، میزان صدا در جزیره دیده می‌شود"
-
-msgid "Bildirimler adada belirsin"
-msgstr "نمایش اعلان‌ها در جزیره"
-
-msgid "Gelen bildirim adada birkaç saniye görünür"
-msgstr "اعلان تازه چند ثانیه در جزیره دیده می‌شود"
 
 msgid "Sabitlenenler"
 msgstr "سنجاق‌شده‌ها"
@@ -3152,9 +3125,6 @@ msgstr "دریاچه"
 msgid "Hava"
 msgstr "هوا"
 
-msgid "Bar stili"
-msgstr "سبک نوار"
-
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "چراغ‌های رنگی روی نوار می‌آویزد"
 
@@ -3198,7 +3168,7 @@ msgid "Claude Code, Codex ve Antigravity limitlerinin ne kadarı doldu. Tekerlek
 msgstr "چه مقدار از سقف Claude Code، Codex و Antigravity مصرف شده است. با چرخ ماوس برنامه را انتخاب کنید و برای دیدن همه کلیک کنید."
 
 msgid "Claude Code, Codex ya da Antigravity (agy) bu bilgisayarda bulunamadı."
-msgstr "Claude Code، Codex یا Antigravity (agy) در این رایانه پیدا نشد."
+msgstr "‏Claude Code، Codex یا Antigravity (agy) در این رایانه پیدا نشد."
 
 msgid "Soruluyor…"
 msgstr "در حال پرسیدن…"
@@ -3229,3 +3199,174 @@ msgstr "تزئینات حرکت نمی‌کنند، هنگام صرفه‌جوی
 
 msgid "Uygulamayı kapat"
 msgstr "بستن برنامه"
+
+msgid "Bar"
+msgstr "نوار"
+
+msgid "Kısayollar"
+msgstr "میانبرها"
+
+msgid "Genel"
+msgstr "عمومی"
+
+msgid "Tuş ata"
+msgstr "تعیین کلید"
+
+msgid "Tuşlara bas"
+msgstr "کلیدها را بزنید"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "روی یکی از دکمه‌های کناری کلیک کنید، سپس کلیدهای دلخواه را با هم بزنید."
+
+msgid "Düzenlemeyi bitir"
+msgstr "پایان ویرایش"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "قطع یا وصل میکروفون"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "پخش یا مکث موسیقی"
+
+msgid "Sonraki parça"
+msgstr "قطعهٔ بعدی"
+
+msgid "Önceki parça"
+msgstr "قطعهٔ قبلی"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "همراه آن Ctrl، Alt یا Win را هم نگه دارید"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "همهٔ برنامه‌ها به این کلیدها نیاز دارند"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "این کلیدها {} را می‌نویسند، کلید دیگری انتخاب کنید"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "‏Windows یا برنامهٔ دیگری از این کلیدها استفاده می‌کند"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "هنگام آزمایش، نوار وظیفه و کلیدهای Windows همان‌طور می‌مانند. همه را می‌توانید بعداً در تنظیمات تغییر دهید."
+
+msgid "Oku"
+msgstr "خواندن"
+
+msgid "Barın yanında"
+msgstr "کنار نوار"
+
+msgid "Sol üst köşede"
+msgstr "گوشهٔ بالا چپ"
+
+msgid "Üst ortada"
+msgstr "بالا وسط"
+
+msgid "Sağ üst köşede"
+msgstr "گوشهٔ بالا راست"
+
+msgid "Sol alt köşede"
+msgstr "گوشهٔ پایین چپ"
+
+msgid "Alt ortada"
+msgstr "پایین وسط"
+
+msgid "Sağ alt köşede"
+msgstr "گوشهٔ پایین راست"
+
+msgid "Bildirimlerin yeri"
+msgstr "جای اعلان‌ها"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "نماگرفت‌ها هم اینجا ظاهر می‌شوند. جای کادر خود Windows را Windows تعیین می‌کند."
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "نمایش نماگرفت‌های گرفته‌شده"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "نمایش اعلان‌های رسیده"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "چند ثانیه در جایی که پایین انتخاب می‌کنید"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "تعداد اعلان‌ها روی نمادها"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "با نگاه به برنامه ناپدید می‌شود"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "‏Esc برای لغو، Backspace برای پاک کردن"
+
+msgid "Kendi kısayolların"
+msgstr "میان‌برهای خودتان"
+
+msgid "°C, km/sa"
+msgstr "‏°C، کیلومتر/ساعت"
+
+msgid "°F, mil/sa"
+msgstr "‏°F، مایل/ساعت"
+
+msgid "{} mil/sa {}"
+msgstr "{} مایل/ساعت {}"
+
+msgid "mil/sa {}"
+msgstr "مایل/ساعت {}"
+
+msgid "Hava durumu birimi"
+msgstr "واحد آب‌وهوا"
+
+msgid "Bu ekranda gizle"
+msgstr "پنهان کردن در این نمایشگر"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "پنهان‌شده در این نمایشگر"
+
+msgid "Klavye dili"
+msgstr "زبان صفحه‌کلید"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "رفتن به تنظیمات زبان و صفحه‌کلید"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "زبانی که با آن می‌نویسی. کلیک کن یا چرخ ماوس را بچرخان تا صفحه‌کلید عوض شود."
+
+msgid "Windows'un rengi"
+msgstr "رنگ Windows"
+
+msgid "GIF ara"
+msgstr "جستجوی GIF"
+
+msgid "İfade ara"
+msgstr "جستجوی شکلک"
+
+msgid "Sembol ara"
+msgstr "جستجوی نماد"
+
+msgid "Kendi renk geçişin"
+msgstr "طیف رنگ خودت"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "روی جای خالی کلیک کن: نقطهٔ تازه. به پایین بکش: حذف می‌شود."
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "رنگ‌های نوار را خودت با نقطه‌ها بساز"
+
+msgid "Renk noktası {}"
+msgstr "نقطهٔ رنگ {}"
+
+msgid "Renk tonu"
+msgstr "ته‌رنگ"
+
+msgid "Noktayı sil"
+msgstr "حذف نقطه"
+
+msgid "Ters çevir"
+msgstr "وارونه"
+
+msgid "Rastgele"
+msgstr "تصادفی"
+
+msgid "Sadece logolar"
+msgstr "فقط نمادها"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "نوار فقط برنامه‌ها را نشان می‌دهد؛ ابزارک‌هایت می‌مانند و با سبک دیگر برمی‌گردند."

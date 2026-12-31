@@ -109,7 +109,7 @@ impl Snippets {
     /// Metin panoda da kalır; yapıştırılacak yer yoksa kullanıcı kendisi yapıştırır.
     pub fn paste(&self, app: &App, row: usize) {
         let Some(text) = self.store.get().texts.get(row).cloned() else { return };
-        if let Err(e) = clipboard::set_as_is(&text) {
+        if let Err(e) = clipboard::set_as_is(&text, &clipboard::Dress::default()) {
             return tell(app, tr("Metin kopyalanamadı"), e.message());
         }
         let target = app.island.typing_into();

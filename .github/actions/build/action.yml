@@ -1,6 +1,6 @@
 # Yayın da Store paketi de solis.exe'yi buradan derler.
 name: Solis'i derle
-description: w64devkit ve Rust'ı kurar, target/release/solis.exe'yi derler
+description: Derleme araçlarını kurar, target/release/solis.exe'yi derler
 runs:
   using: composite
   steps:
@@ -8,20 +8,25 @@ runs:
     - name: Derleme araçlarını kur
       shell: bash
       run: |
-        cd "$RUNNER_TEMP"
-        curl -fsSL --retry 3 -o w64devkit.exe https://github.com/skeeto/w64devkit/releases/download/v2.10.1/w64devkit-x64-2.10.1.7z.exe
-        echo "add1edf984ce4d473cfeb7c52e0ab38db73a855bba6c7f564d5e16648eb2896a  w64devkit.exe" | sha256sum -c -
-        7z x -y w64devkit.exe > /dev/null
-        test -f w64devkit/bin/dlltool.exe
-        # Rust libgcc_eh ister, w64devkit onu libgcc'nin içinde verir.
-        for lib in w64devkit/lib/gcc/*/*/libgcc.a; do cp "$lib" "${lib%.a}_eh.a"; done
-        cygpath -w "$PWD/w64devkit/bin" >> "$GITHUB_PATH"
-        export RUSTUP_TOOLCHAIN=1.99.1-x86_64-pc-windows-gnu
+        version=1.99.1
+        if [ "$RUNNER_ARCH" = ARM64 ]; then
+          # w64devkit'in ARM64'ü yok; bağlayıcı makinedeki Visual Studio'nunkidir.
+          export RUSTUP_TOOLCHAIN=$version-aarch64-pc-windows-msvc
+        else
+          export RUSTUP_TOOLCHAIN=$version-x86_64-pc-windows-gnu
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o w64devkit.exe https://github.com/skeeto/w64devkit/releases/download/v2.10.1/w64devkit-x64-2.10.1.7z.exe
+          echo "add1edf984ce4d473cfeb7c52e0ab38db73a855bba6c7f564d5e16648eb2896a  w64devkit.exe" | sha256sum -c -
+          7z x -y w64devkit.exe > /dev/null
+          test -f w64devkit/bin/dlltool.exe
+          # Rust libgcc_eh ister, w64devkit onu libgcc'nin içinde verir.
+          for lib in w64devkit/lib/gcc/*/*/libgcc.a; do cp "$lib" "${lib%.a}_eh.a"; done
+          cygpath -w "$PWD/w64devkit/bin" >> "$GITHUB_PATH"
+        fi
         echo "RUSTUP_TOOLCHAIN=$RUSTUP_TOOLCHAIN" >> "$GITHUB_ENV"
         rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --no-self-update
     - name: Derle
       shell: bash
       run: |
-        which gcc dlltool
         rustc -V
         cargo build --release --locked

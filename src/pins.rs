@@ -11,7 +11,7 @@ use windows::Win32::Foundation::{HLOCAL, LocalFree};
 use windows::Win32::Security::Cryptography::*;
 use windows::core::{PCWSTR, Result};
 
-use crate::clipboard::Copied;
+use crate::clipboard::{Copied, Dress};
 use crate::shot::Shot;
 
 const ENDING: &str = "sabit";
@@ -51,7 +51,9 @@ fn unlock(bytes: &[u8]) -> Result<Vec<u8>> {
 /// İlk bayt türü söyler, gerisi içeriktir.
 fn pack(item: &Copied) -> Vec<u8> {
     let (kind, body) = match item {
-        Copied::Text(text) => (b't', text.as_bytes().to_vec()),
+        Copied::Text(text, dress) if dress.is_empty() => (b't', text.as_bytes().to_vec()),
+        // Yazının ve biçimlerin önünde uzunlukları durur.
+        Copied::Text(text, dress) => (b'r', [text.as_bytes(), &dress.html, &dress.rtf].into_iter().flat_map(|part| [&(part.len() as u32).to_le_bytes()[..], part].concat()).collect()),
         Copied::Picture(shot) => (b'p', shot.png.clone()),
         Copied::Files(files) => (b'f', files.join("\n").into_bytes()),
     };
@@ -62,7 +64,18 @@ fn unpack(bytes: &[u8]) -> Option<Copied> {
     let (kind, body) = bytes.split_first()?;
     let text = || String::from_utf8(body.to_vec()).ok();
     match kind {
-        b't' => text().map(Copied::Text),
+        b't' => text().map(|text| Copied::Text(text, Dress::default())),
+        b'r' => {
+            let mut rest = body;
+            let mut part = || {
+                let (size, after) = rest.split_first_chunk::<4>()?;
+                let (part, after) = after.split_at_checked(u32::from_le_bytes(*size) as usize)?;
+                rest = after;
+                Some(part.to_vec())
+            };
+            let (text, html, rtf) = (part()?, part()?, part()?);
+            Some(Copied::Text(String::from_utf8(text).ok()?, Dress { html: Arc::new(html), rtf: Arc::new(rtf) }))
+        }
         b'p' => Shot::open(body).map(|shot| Copied::Picture(Arc::new(shot))),
         b'f' => text().map(|names| Copied::Files(names.lines().map(str::to_owned).collect())),
         _ => None,
@@ -110,21 +123,25 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("solis-sabit-{}", std::process::id()));
         let shot = Shot::of(&[7, 8, 9, 0].repeat(4), 2, 2).unwrap();
         let print = shot.print;
-        save(&dir, 1, &Copied::Text("çok\r\nözel yazı ".into())).unwrap();
+        save(&dir, 1, &Copied::Text("çok\r\nözel yazı ".into(), Dress::default())).unwrap();
         save(&dir, 3, &Copied::Picture(Arc::new(shot))).unwrap();
         save(&dir, 2, &Copied::Files(vec!["C:\\ğ\\a b.txt".into(), "D:\\c".into()])).unwrap();
+        let dress = Dress { html: Arc::new(b"<b>koyu</b>".to_vec()), rtf: Arc::default() };
+        save(&dir, 4, &Copied::Text("koyu".into(), dress.clone())).unwrap();
         fs::write(file(&dir, 9), b"bozuk").unwrap();
         assert!(!fs::read(file(&dir, 1)).unwrap().windows(5).any(|part| part == "yazı".as_bytes()));
 
         let pins = load(&dir);
-        assert_eq!(pins.iter().map(|(id, _)| *id).collect::<Vec<_>>(), [3, 2, 1]);
+        assert_eq!(pins.iter().map(|(id, _)| *id).collect::<Vec<_>>(), [4, 3, 2, 1]);
+        assert!(matches!(&pins[0].1, Copied::Text(text, kept) if text == "koyu" && *kept == dress));
+        let pins = &pins[1..];
         assert!(matches!(&pins[0].1, Copied::Picture(shot) if shot.print == print));
         assert!(matches!(&pins[1].1, Copied::Files(files) if files == &["C:\\ğ\\a b.txt", "D:\\c"]));
-        assert!(matches!(&pins[2].1, Copied::Text(text) if text == "çok\r\nözel yazı "));
+        assert!(matches!(&pins[2].1, Copied::Text(text, dress) if text == "çok\r\nözel yazı " && dress.is_empty()));
 
         remove(&dir, 3).unwrap();
         remove(&dir, 3).unwrap();
-        assert_eq!(load(&dir).len(), 2);
+        assert_eq!(load(&dir).len(), 3);
         assert!(file(&dir, 9).exists());
         fs::remove_dir_all(&dir).unwrap();
         assert!(load(&dir).is_empty());

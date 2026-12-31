@@ -62,6 +62,11 @@ pub fn gifts() -> Result<Vec<Gift>, String> {
         Language::Arabic => "ar",
         Language::Chinese => "zh-CN",
         Language::Korean => "ko",
+        Language::Italian => "it",
+        Language::Polish => "pl",
+        Language::Japanese => "ja",
+        Language::TraditionalChinese => "zh-Hant",
+        Language::Thai => "th",
         _ => "en-US",
     };
     let country = country();
@@ -80,6 +85,24 @@ pub fn deals() -> Result<Vec<Deal>, String> {
         Language::Arabic => "arabic",
         Language::Chinese => "schinese",
         Language::Korean => "koreana",
+        Language::TraditionalChinese => "tchinese",
+        Language::Italian
+        | Language::Polish
+        | Language::Ukrainian
+        | Language::Czech
+        | Language::Hungarian
+        | Language::Romanian
+        | Language::Bulgarian
+        | Language::Greek
+        | Language::Swedish
+        | Language::Danish
+        | Language::Norwegian
+        | Language::Finnish
+        | Language::Japanese
+        | Language::Vietnamese
+        | Language::Thai
+        | Language::Dutch
+        | Language::Indonesian => current().id(),
         _ => "english",
     };
     let country = country();

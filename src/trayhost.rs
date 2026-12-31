@@ -75,7 +75,7 @@ impl std::fmt::Debug for Picture {
 pub struct Live {
     owner: isize,
     id: u32,
-    guid: [u8; 16],
+    pub guid: [u8; 16],
     callback: u32,
     version: u32,
     pub hidden: bool,
@@ -450,7 +450,7 @@ fn update(icons: &mut Vec<Live>, note: Note) -> (bool, bool) {
             version: 0,
             hidden: false,
             name: String::new(),
-            path: icon::exe_path(HWND(note.owner as *mut _)).unwrap_or_default(),
+            path: crate::tray::path_of(crate::apps::process_of(HWND(note.owner as *mut _))),
             pixels: None,
         });
     }

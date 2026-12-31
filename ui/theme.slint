@@ -10,6 +10,13 @@ export global Theme {
     in-out property <bool> duo;
     in-out property <color> second;
     in-out property <color> twin;
+    // Kullanıcının kendi renk geçişi: pencerelerin zemini ve barın boydan boya zemini.
+    in-out property <bool> custom;
+    in-out property <brush> ramp;
+    in-out property <brush> flow;
+    // Barın penceresinin boyu.
+    in-out property <length> flow-width;
+    in-out property <length> flow-height;
     // Barın biçimi: köşeler, zeminin doluluğu, tek şerit ya da zeminsiz.
     in-out property <length> corner: 13px;
     out property <length> inner: max(4px, root.corner - 3px);
@@ -31,6 +38,8 @@ export global Theme {
     in-out property <bool> floating;
     // Simgelerin altında yansıması görünür.
     in-out property <bool> mirror;
+    // Barda uygulamaların logolarından başka bir şey çizilmez.
+    in-out property <bool> logos;
     // Simgenin çizilmiş logosu; yoksa boş görüntü.
     pure callback logo(string) -> image;
     // Yılbaşı süsü: barda renkli ışıklar.
@@ -54,7 +63,7 @@ export global Theme {
     out property <color> edge: root.glass ? transparent : root.line;
     out property <color> line: root.glass && !root.light ? #ffffff2e : root.light ? #0b0d1418 : #ffffff17;
     out property <color> text: root.light ? #1a1b20 : #f2f3f7;
-    out property <color> muted: root.glass ? (root.light ? #1a1b20d6 : #ffffffd0) : root.light ? #1a1b20a6 : #ffffff94;
+    out property <color> muted: root.glass || root.custom ? (root.light ? #1a1b20d6 : #ffffffd0) : root.light ? #1a1b20a6 : #ffffff94;
     out property <color> warning: root.light ? #b8451a : #ff9d7a;
     out property <color> good: root.light ? #1b7a45 : #7fe0a3;
     out property <color> bad: root.light ? #c0332f : #ff8f8f;
@@ -82,7 +91,7 @@ export global Theme {
     }
     // İki renkli temanın zemini.
     public pure function blend(solid: float) -> brush {
-        @linear-gradient(135deg, root.panel.with-alpha(solid) 0%, root.second.with-alpha(solid) 100%)
+        root.custom ? root.ramp : @linear-gradient(135deg, root.panel.with-alpha(solid) 0%, root.second.with-alpha(solid) 100%)
     }
     pure function ground-of(hue: float) -> brush {
         root.light ? @linear-gradient(160deg, oklch(0.955, 0.028, hue) 0%, oklch(0.975, 0.015, hue) 45%, oklch(0.985, 0.008, hue) 100%)
@@ -107,7 +116,7 @@ export global Theme {
     // Bir pencerenin en alttaki düz zemini; camda yerini `Glass` tutar.
     out property <brush> ground: root.glass ? transparent : root.duo ? root.blend(1) : root.panel;
     // Barın zemini.
-    out property <brush> base: root.glass ? transparent : root.duo ? @linear-gradient(90deg, root.panel.with-alpha(root.solid) 0%, root.second.with-alpha(root.solid) 100%) : root.panel.with-alpha(root.solid);
+    out property <brush> base: root.glass || root.custom ? transparent : root.duo ? @linear-gradient(90deg, root.panel.with-alpha(root.solid) 0%, root.second.with-alpha(root.solid) 100%) : root.panel.with-alpha(root.solid);
 }
 
 // Dışarı açılmaz: Rust tarafında easing türü yok.
@@ -210,6 +219,20 @@ export component DayPath inherits Rectangle {
         ArcTo { x: 23; y: 14; radius-x: 11.2; radius-y: 11.2; large-arc: true; sweep: false; }
         ArcTo { x: 14; y: 1; radius-x: 9.4; radius-y: 9.4; large-arc: false; sweep: true; }
         Close { }
+    }
+}
+
+// Kullanıcının renk geçişi, barın bir ucundan ötekine. Adacıklarda ve dinamik
+// adada herkes kendi payını gösterir. Kırpan bir kutunun ilk çocuğu olur.
+export component Flow inherits Rectangle {
+    width: 100%;
+    height: 100%;
+    if Theme.custom: Rectangle {
+        x: -root.absolute-position.x;
+        y: -root.absolute-position.y;
+        width: Theme.flow-width;
+        height: Theme.flow-height;
+        background: Theme.flow;
     }
 }
 
@@ -570,6 +593,32 @@ export component IconButton inherits Rectangle {
     touch := TouchArea { enabled: root.enabled; }
 }
 
+// Yerine sığmayan yazıyı biraz küçültür, yine sığmazsa sonunu keser.
+export component Snug inherits Rectangle {
+    in property <string> text;
+    in property <color> ink: Theme.text;
+    in property <length> size: 12px;
+    in property <int> weight: 600;
+    in property <string> family;
+    in property <TextHorizontalAlignment> align: center;
+    out property <length> wanted: whole.preferred-width;
+    whole := Text { visible: false; text: root.text; font-family: root.family; font-size: root.size; font-weight: root.weight; }
+    Text {
+        x: 0px;
+        y: 0px;
+        width: 100%;
+        height: 100%;
+        text: root.text;
+        color: root.ink;
+        font-family: root.family;
+        font-size: root.size * max(0.8, min(1, root.width / max(1px, root.wanted)));
+        font-weight: root.weight;
+        horizontal-alignment: root.align;
+        vertical-alignment: center;
+        overflow: elide;
+    }
+}
+
 export component Chip inherits Rectangle {
     in property <string> text;
     accessible-role: button;
@@ -581,7 +630,7 @@ export component Chip inherits Rectangle {
     in property <color> accent: Theme.accent;
     in property <color> on-accent: Theme.on-accent;
     callback clicked <=> touch.clicked;
-    min-width: label.preferred-width + 26px;
+    min-width: label.wanted + 26px;
     height: 30px;
     border-radius: 15px;
     opacity: root.enabled ? 1 : 0.6;
@@ -590,11 +639,10 @@ export component Chip inherits Rectangle {
     background: root.bright ? (touch.has-hover ? root.accent.brighter(10%) : root.accent)
         : touch.has-hover ? Theme.hover : Theme.pill;
     animate background { duration: 120ms; }
-    label := Text {
+    label := Snug {
+        width: max(0px, parent.width - 14px);
         text: root.text;
-        color: root.bright ? root.on-accent : Theme.text;
-        font-size: 12px;
-        font-weight: 600;
+        ink: root.bright ? root.on-accent : Theme.text;
     }
     touch := TouchArea { enabled: root.enabled; }
 }

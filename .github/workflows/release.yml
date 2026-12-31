@@ -1,4 +1,5 @@
-# "v1.2.3" etiketi gönderilince solis.exe'yi derler ve yayınlar.
+# "v1.2.3" etiketi gönderilince solis.exe'yi x64 ve ARM64 için derler, ikisi de
+# çalışıyorsa birlikte yayınlar. Biri derlenemezse hiçbir şey yayınlanmaz.
 name: Release
 
 on:
@@ -6,14 +7,19 @@ on:
     tags: ["v*"]
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  release:
-    runs-on: windows-latest
-    timeout-minutes: 60
+  build:
+    strategy:
+      matrix:
+        include:
+          - { runner: windows-latest, file: solis.exe, machine: "8664" }
+          - { runner: windows-11-arm, file: solis-arm64.exe, machine: aa64 }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
     env:
-      # KLIPY'nin Solis'e verdiği anahtar; yoksa GIF bölümü görünmez.
+      # KLIPY'nin Solis'e verdiği anahtar; yoksa GIF'ler yalnızca anahtarsız sitelerden gelir.
       SOLIS_GIF_KEY: ${{ secrets.KLIPY_KEY }}
     defaults:
       run:
@@ -23,12 +29,38 @@ jobs:
       - name: Etiket, sürüm ve yayın notu birbirini tutuyor mu
         run: |
           version="${GITHUB_REF_NAME#v}"
-          grep -q "^version = \"$version\"" Cargo.toml
+          grep -Fxq "version = \"$version\"" Cargo.toml
           grep -q "^### New in $version" .github/release.md
       - uses: ./.github/actions/build
+      - name: Doğru işlemci için mi, adı ve sürümü yazıyor mu, açılıyor mu
+        run: |
+          mkdir yayin
+          cp target/release/solis.exe "yayin/${{ matrix.file }}"
+          powershell -NoProfile -File .github/dene.ps1 "yayin/${{ matrix.file }}" "${GITHUB_REF_NAME#v}" ${{ matrix.machine }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.file }}
+          path: yayin/${{ matrix.file }}
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: yayin
+          merge-multiple: true
       - name: Yayınla
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" target/release/solis.exe LICENSE THIRD-PARTY.txt \
+          # İndirenler dosyaların buradan çıktığını doğrulayabilsin.
+          (cd yayin && sha256sum solis.exe solis-arm64.exe) | tee SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" yayin/solis.exe yayin/solis-arm64.exe SHA256SUMS.txt LICENSE THIRD-PARTY.txt \
             --title "Solis ${GITHUB_REF_NAME#v}" --notes-file .github/release.md --verify-tag

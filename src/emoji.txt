@@ -1,1301 +1,1932 @@
 #1
-😀	gülen yüz mutlu	grinning face
-😃	gülen neşeli	smiling face with open mouth
-😄	gülen mutlu	smiling open mouth and smiling eyes
-😁	sırıtma diş	grinning face with smiling eyes
-😆	kahkaha gülme	smiling open mouth and tightly-closed eyes
-😅	terli gülüş	smiling open mouth and cold sweat
-🤣	yerlere yatma gülme	rolling on the floor laughing
-😂	gülmekten ağlama kahkaha	face with tears of joy
-🙂	hafif gülümseme	slightly smiling face
-🙃	ters yüz	upside-down face
-🫠	eriyen erime	melting face
-😉	göz kırpma	winking face
-😊	utangaç gülümseme	smiling face with smiling eyes
-😇	melek	smiling face with halo
-🥰	aşık sevgi kalpli	smiling smiling eyes and three hearts
-😍	aşık kalp gözlü	smiling face with heart-shaped eyes
-🤩	yıldız gözlü hayran	grinning face with star eyes
-😘	öpücük	face throwing a kiss
-😗	öpücük	kissing face
-☺️	gülümseme	white smiling face
-😚	öpücük	kissing face with closed eyes
-😙	öpücük	kissing face with smiling eyes
-🥲	buruk gülümseme	smiling face with tear
-😋	lezzetli yum	face savouring delicious food
-😛	dil çıkarma	face with stuck-out tongue
-😜	dil göz kırpma şaka	stuck-out tongue and winking eye
-🤪	çılgın deli	grinning one large and one small eye
-😝	dil	stuck-out tongue and tightly-closed eyes
-🤑	para gözlü zengin	money-mouth face
-🤗	sarılma kucak	hugging face
-🤭	kıkırdama el ağız	smiling smiling eyes and hand covering mouth
-🫢	şaşkın el ağız	face with open eyes and hand over mouth
-🫣	gizlice bakma	face with peeking eye
-🤫	sus sessiz	face with finger covering closed lips
-🤔	düşünme hmm	thinking face
-🫡	selam asker emret	saluting face
-🤐	fermuar ağız sus	zipper-mouth face
-🤨	kaş kaldırma şüphe	face with one eyebrow raised
-😐	ifadesiz	neutral face
-😑	ifadesiz	expressionless face
-😶	ağızsız sessiz	face without mouth
-🫥	noktalı görünmez	dotted line face
-😶‍🌫️	bulutta dalgın	face without mouth fog
-😏	sinsi sırıtma	smirking face
-😒	bıkkın	unamused face
-🙄	göz devirme	face with rolling eyes
-😬	gergin diş	grimacing face
-😮‍💨	iç çekme of	face with open mouth dash symbol
-🤥	yalancı	lying face
-🫨	titreme sarsılma	shaking face
-😌	rahat huzur	relieved face
-😔	düşünceli üzgün	pensive face
-😪	uykulu	sleepy face
-🤤	salya	drooling face
-😴	uyku uyuyan	sleeping face
-😷	maske hasta	face with medical mask
-🤒	ateş hasta	face with thermometer
-🤕	yaralı bandaj	face with head-bandage
-🤢	mide bulantısı	nauseated face
-🤮	kusma	face with open mouth vomiting
-🤧	hapşırma nezle	sneezing face
-🥵	sıcak terleme	overheated face
-🥶	soğuk donma	freezing face
-🥴	sersem sarhoş	face with uneven eyes and wavy mouth
-😵	baygın	dizzy face
-😵‍💫	başı dönen	dizzy face dizzy symbol
-🤯	beyni yanan şok patlama	shocked face with exploding head
-🤠	kovboy	face with cowboy hat
-🥳	parti kutlama doğum günü	face with party horn and party hat
-🥸	kılık değiştirme	disguised face
-😎	havalı güneş gözlüğü	smiling face with sunglasses
-🤓	inek gözlük	nerd face
-🧐	monokl inceleme	face with monocle
-😕	kafası karışık	confused face
-🫤	kararsız	face with diagonal mouth
-😟	endişeli	worried face
-🙁	üzgün	slightly frowning face
-☹️	üzgün	white frowning face
-😮	şaşkın	face with open mouth
-😯	şaşkın	hushed face
-😲	hayret	astonished face
-😳	utanma kızarma	flushed face
-🥺	yalvarma lütfen	face with pleading eyes
-🥹	gözleri dolan duygulu	face holding back tears
-😦	şaşkın	frowning face with open mouth
-😧	ızdırap	anguished face
-😨	korku	fearful face
-😰	soğuk ter kaygı	face with open mouth and cold sweat
-😥	üzgün rahat	disappointed but relieved face
-😢	ağlama üzgün	crying face
-😭	hüngür ağlama	loudly crying face
-😱	çığlık korku	face screaming in fear
-😖	şaşkın	confounded face
-😣	dayanma	persevering face
-😞	hayal kırıklığı	disappointed face
-😓	ter	face with cold sweat
-😩	bitkin	weary face
-😫	yorgun	tired face
-🥱	esneme uyku	yawning face
-😤	burnundan soluma gurur	face with look of triumph
-😡	kızgın öfke	pouting face
-😠	kızgın sinirli	angry face
-🤬	küfür	serious face with symbols covering mouth
-😈	şeytan gülen	smiling face with horns
-👿	şeytan kızgın	imp
-💀	kurukafa ölü	skull
-☠️	kurukafa tehlike	skull and crossbones
-💩	kaka	pile of poo
-🤡	palyaço	clown face
-👹	canavar	japanese ogre
-👺	goblin	japanese goblin
-👻	hayalet	ghost
-👽	uzaylı	extraterrestrial alien
-👾	uzaylı oyun	alien monster
-🤖	robot	robot face
-😺	kedi gülen	smiling cat face with open mouth
-😸	kedi	grinning cat face with smiling eyes
-😹	kedi kahkaha	cat face with tears of joy
-😻	kedi aşık	smiling cat face with heart-shaped eyes
-😼	kedi	cat face with wry smile
-😽	kedi öpücük	kissing cat face with closed eyes
-🙀	kedi şaşkın	weary cat face
-😿	kedi ağlayan	crying cat face
-😾	kedi kızgın	pouting cat face
-🙈	görmedim maymun	see-no-evil monkey
-🙉	duymadım maymun	hear-no-evil monkey
-🙊	söylemedim maymun	speak-no-evil monkey
-💌	aşk mektubu	love letter
-💘	oklu kalp	heart with arrow
-💝	kurdeleli kalp hediye	heart with ribbon
-💖	parlak kalp	sparkling heart
-💗	büyüyen kalp	growing heart
-💓	atan kalp	beating heart
-💞	dönen kalpler	revolving hearts
-💕	iki kalp	two hearts
-💟	kalp	heart decoration
-❣️	kalp ünlem	heavy heart exclamation mark ornament
-💔	kırık kalp	broken heart
-❤️‍🔥	yanan kalp	heavy black heart fire
-❤️‍🩹	iyileşen kalp	heavy black heart adhesive bandage
-❤️	kırmızı kalp aşk sevgi	heavy black heart
-🩷	pembe kalp	pink heart
-🧡	turuncu kalp	orange heart
-💛	sarı kalp	yellow heart
-💚	yeşil kalp	green heart
-💙	mavi kalp	blue heart
-🩵	açık mavi kalp	light blue heart
-💜	mor kalp	purple heart
-🤎	kahverengi kalp	brown heart
-🖤	siyah kalp	black heart
-🩶	gri kalp	grey heart
-🤍	beyaz kalp	white heart
-💋	dudak öpücük	kiss mark
-💯	yüz puan tam	hundred points symbol
-💢	kızgın	anger symbol
-💥	patlama	collision symbol
-💫	baş dönmesi yıldız	dizzy symbol
-💦	ter su damla	splashing sweat symbol
-💨	hız rüzgar	dash symbol
-💬	konuşma balonu mesaj	speech balloon
-💭	düşünce balonu	thought balloon
-💤	uyku zzz	sleeping symbol
+😀	sırıtan yüz	gülen mutlu gülme keyifli lol neşeli sırıtma	grinning face	cheerful cheery grin happy laugh nice smile smiling teeth	881
+😃	ağzı açık sırıtma	gülen neşeli yüz gülümseme gülme lol	grinning face with big eyes	awesome grin happy mouth open smile smiling teeth yay	880
+😄	gülen gözlerle ağzı açık sırıtma	mutlu gözler gülümseme yüz gülme lol neşeli	grinning face with smiling eyes	eye grin happy laugh lol mouth open smile	879
+😁	gülen gözlerle sırıtma	diş sırıtan yüz gülme gülümseme gülümseyen gözler lol neşeli	beaming face with smiling eyes	eye grin grinning happy nice smile teeth	878
+😆	kapalı gözlerle ağzı açık sırıtma	kahkaha gülme 32 diş ağız ahaha çok komik gözler gülmek hahaha lol mutlu yüz	grinning squinting face	closed eyes haha hahaha happy laugh lol mouth open rofl smile smiling	877
+😅	soğuk terli ağzı açık gülümseme	gülüş heyecanlı ter stresli yüz	grinning face with sweat	cold dejected excited mouth nervous open smile smiling stress stressed	876
+🤣	gülmekten yerlere yatma	gülme ahaha çok komik gözümden yaş geldi gözyaşı hahaha kahkaha mutluluk neşe yatmak yüz	rolling on the floor laughing	crying face funny haha happy hehe hilarious joy laugh lmao lol rofl roflmao tear	874
+😂	sevinç gözyaşları	gülmekten ağlama kahkaha ağlamak gözyaşı gülmek haha inanılmaz katılmak komik mutluluk neşe	face with tears of joy	crying feels funny haha happy hehe hilarious laugh lmao lol rofl roflmao tear	875
+🙂	hafifçe gülümseyen yüz	hafif gülümseme gülme mutlu neşeli	slightly smiling face	happy smile	861
+🙃	ters yüz	gülme gülümseme hehe	upside-down face	hehe smile	862
+🫠	eriyen yüz	erime aşkından erimek çözülme eridim eriyorum ifade kaybolma sıcak sıvılaşma utanç ifadesi	melting face	disappear dissolve embarrassed haha heat hot liquid lol melt sarcasm sarcastic	863
+🫫	çatlayan yüz	açığa çıkarma dayanıklılık dönüşüm gerginlik kırılma maskeleme parçalanma	cracking face	breaking crumbling masking resilience reveal tension transformation
+😉	göz kırpan yüz	kırpma cilve	winking face	flirt heartbreaker sexy slide tease wink winks	872
+😊	ağzı açık gülme	utangaç gülümseme gülen gözlerle gülümseyen gözler yüz ve samimi sevecen	smiling face with smiling eyes	blush eye glad satisfied smile	858
+😇	ışık halkalı gülümseme	melek hare halkası yüz	smiling face with halo	angel angelic angels blessed fairy fairytale fantasy happy innocent peaceful smile spirit tale	780
+🥰	3 kalpli gülümseyen yüz	aşık sevgi aşk çarpılma gülen hayranlık ilk görüşte kalp mutluluk romantik seni seviyorum üç	smiling face with hearts	adore crush heart ily love romance smile you	867
+😍	kalp gözlü gülümseme	aşık aşk değer verme gözler kalpler romantik yüz	smiling face with heart-eyes	143 bae eye feels hearts ily kisses love romance romantic smile xoxo	866
+🤩	yıldız çarpmış	gözlü hayran gözler heyecanlı sırıtan surat vov yüz	star-struck	excited eyes face grinning smile starry eyed wow	865
+😘	öpücük gönderen yüz	aşk muah muck öptüm romantik sevgi	face blowing a kiss	adorbs bae flirt heart ily love lover miss muah romantic smooch xoxo you	868
+😗	öpen yüz	öpücük aşk cilve muah muck sevgi	kissing face	143 date dating flirt ily kiss love smooch smooches xoxo you	871
+☺️	gülen yüz	gülümseme içi boş masum mutlu utandım utanmış	smiling face	happy outlined relaxed smile	857
+😚	kapalı gözlerle öpen yüz	öpücük aşk gözler öpüşme yollama	kissing face with closed eyes	143 bae blush date dating eye flirt ily kisses smooches xoxo	869
+😙	gülen gözlerle öpen yüz	öpücük gülümseme gülümseyen gözler gülümseyerek öptüm	kissing face with smiling eyes	143 closed date dating eye flirt ily kiss kisses love night smile	870
+🥲	gözü yaşlı gülümseyen yüz	buruk gülümseme acı duygulanmış gözyaşı gururlu hislenmiş memnun minnettar mutluluk rahatlamış sevinç ifadesi	smiling face with tear	glad grateful happy joy pain proud relieved smile smiley touched	860
+😋	lezzetli yiyecek beğenen yüz	yum gülümseyen harika yemek keyifli oh	face savoring food	delicious eat full hungry savor smile smiling tasty um yum yummy	851
+😛	dil dışarıda	çıkarma çıkarmış yüz kalmış komik şapşal	face with tongue	awesome cool nice party stuck out sweet	850
+😜	dili dışarda göz kırpma	dil şaka dışardayken haylaz kışkırtma yaramaz yüz	winking face with tongue	crazy epic eye funny joke loopy nutty party stuck out wacky weirdo wink yolo	848
+🤪	çılgın surat	deli büyük göz gözler küçük	zany face	crazy eye eyes goofy large small	847
+😝	dil dışarıda ve gözler kapalı	iğrenç korkunç öğk yüz	squinting face with tongue	closed eye eyes gross horrible omg stuck out taste whatever yolo	849
+🤑	para ağızlı yüz	gözlü zengin ağız gözünü bürümüş göz	money-mouth face	paid	778
+🤗	kucaklayarak gülümseme	sarılma kucak heyecanlı kucaklama yüz	smiling face with open hands	hug hugging	830
+🤭	eliyle ağzını kapatan yüz	kıkırdama el ağız ah sır şok olmak süpriz surat tüh	face with hand over mouth	giggle giggling oops realization secret shock sudden surprise whoops	832
+🫢	gözleri açık ve eliyle ağzını kapatan yüz	şaşkın el ağız hayret ifade inanamama inanılmaz korku şaşkınlık şok sürpriz utanma ifadesi	face with open eyes and hand over mouth	amazement awe disbelief embarrass gasp omg quiet scared shock surprise	833
+🫣	gizlice bakan yüz	bakma çaktırmadan dikizleme gözetleme ifade korkma saklanma ürkek utanma ifadesi	face with peeking eye	captivated embarrass hide hiding peek peep scared shy stare	829
+🤫	sus işareti yapan yüz	sessiz şişt şş surat	shushing face	quiet shh shush	834
+🤔	düşünen yüz	düşünme hmm	thinking face	chin consider hmm ponder pondering wondering	835
+🫡	selamlayan yüz	selam asker emret anlaştık başüstüne emredersiniz güneşli ifade komutan onay saygı ifadesi	saluting face	good luck ma am ok respect salute sir troops yes	836
+🤐	ağzı fermuarlı yüz	fermuar ağız sus ağzım kapalı sır	zipper-mouth face	keep quiet secret shut zip	837
+🤨	tek kaşı çatık yüz	kaş kaldırma şüphe güvenmeyen şüpheci surat havada	face with raised eyebrow	disapproval disbelief distrust emoji hmm mild skeptic skeptical skepticism surprise what	827
+😐	duygusuz yüz	ifadesiz etkilenmemiş nötr umurumda değil yorum yok	neutral face	awkward blank deadpan expressionless fine jealous meh oh shade straight unamused unhappy unimpressed whatever	841
+😑	ifadesiz yüz	ifadesizlik kıskanç umurumda değil yorum yok	expressionless face	awkward dead fine inexpressive jealous meh not oh omg straight uh unhappy unimpressed whatever	842
+😶	ağzı olmayan yüz	ağızsız sessiz ağız ifadesiz sakin sesi kesilmiş sır suskun	face without mouth	awkward blank expressionless mouthless mute quiet secret silence silent speechless	840
+🫥	noktalı çizgili yüz	görünmez bilinmez depresif endişe gizlenme gizli içe dönük kaybolma kaygılı ifadesi	dotted line face	depressed disappear hidden hide introvert invisible meh whatever wtv	838
+😶‍🌫️	bulutlardaki yüz	bulutta dalgın kafa sisler arasındaki	face in clouds	absentminded fog head	839
+😏	imalı gülümseme	sinsi sırıtma hin kuşkucu yapmacık gülümseyen yüz	smirking face	boss dapper flirt homie kidding leer shade slick sly smirk smug snicker suave suspicious swag	853
+😒	keyifsiz yüz	bıkkın canı sıkkın canım sıkıldı garip mutsuz neyse sıkılmış	unamused face	bored fine jealous jel jelly pissed smh ugh uhh unhappy weird whatever	825
+🙄	gözlerini deviren yüz	göz devirme bana ne banane beni ilgilendirmez bilemiyorum her neyse hmm yani	face with rolling eyes	eyeroll shade ugh whatever	824
+😬	dişlerini gösteren yüz	gergin diş dişçi sıkmak endişeli tedirgin yüzünü ekşitme	grimacing face	awk awkward dentist grimace grinning smile smiling	843
+😮‍💨	nefes veren yüz	iç çekme of bitik duman fısıldama ıslık verme off rahatlama sızlanma üfleme yorgun	face exhaling	blow blowing exhale exhausted gasp groan relief sigh smiley smoke whisper whistle	823
+🤥	yalan söyleyen yüz	yalancı pinokyo söyleme	lying face	liar lie pinocchio	781
+🫨	sallanan yüz	titreme sarsılma deprem olamaz panik sallama sallanma sersemlik şok sürpriz titreşim titreyen	shaking face	crazy daze earthquake omg panic shock surprise vibrate whoa wow	794
+🙂‍↔️	yatay olarak sallanan yüz	hayır sallama	head shaking horizontally	no shake	854
+🙂‍↕️	dikey olarak sallanan yüz	evet onay	head shaking vertically	nod yes	855
+😌	rahatlamış yüz	rahat huzur	relieved face	calm peace relief zen	856
+😔	düşünceli yüz	üzgün dargın gemileri batmış karamsar	pensive face	awful bored dejected died disappointed losing lost sad sucks	845
+😪	uykulu yüz	ağlayan yorgun	sleepy face	crying good night sad sleep sleeping tired	786
+🤤	salya akıtan yüz	ağzı sulanmış akıtma	drooling face		852
+😴	uyuyan yüz	uyku esnemek iyi geceler uykular şekerleme tatlı rüyalar uykulu uyumak yatak yatmak yorgun zzz	sleeping face	bed bedtime good goodnight nap night sleep tired whatever yawn zzz	787
+🫩	gözlerinin altı torbalı yüz	tükenmiş uykulu yorgun	face with bags under eyes	bored exhausted fatigued late sleepy tired weary	788
+😷	maskeli yüz	maske hasta grip nezle rahatsız soğuk tıbbi	face with medical mask	cold dentist dermatologist doctor dr germs medicine sick	782
+🤒	ağzında termometre olan yüz	ateş hasta grip nezle	face with thermometer	ill sick	784
+🤕	kafası sarılı yüz	yaralı bandaj yara	face with head-bandage	hurt injury ouch	783
+🤢	kusmak üzere olan yüz	mide bulantısı iğrenç istifra midesi bulanmış	nauseated face	gross nasty sick vomit	790
+🤮	kusan yüz	kusma hasta istifra kusmak kusmuk surat	face vomiting	barf ew gross puke sick spew throw up vomit	789
+🤧	hapşıran yüz	hapşırma nezle çok yaşa grip hasta	sneezing face	fever flu gesundheit sick sneeze	785
+🥵	kızarmış yüz	sıcak terleme ateşlenmek çarpıntı hararet nefes nefese çarpması tükenmek yorgun	hot face	dying feverish heat panting red faced stroke sweating tongue	792
+🥶	üşümüş yüz	soğuk donma buz gibi kesme kış mavi surat morarmış sıfırın altı soğuktan donmak titremek üşümek	cold face	blue faced freezing frostbite icicles subzero teeth	791
+🥴	sarhoş yüz	sersem akşamdan kalma alkollü baş dönmesi çakırkeyif kaymış gözler şaşı sersemlemiş yamuk ağız yamulmak ifadesi	woozy face	dizzy drunk eyes intoxicated mouth tipsy uneven wavy	793
+😵	sersemlemiş yüz	baygın başı dönen baygınlık hasta	face with crossed-out eyes	dead dizzy feels knocked sick tired	796
+😵‍💫	sarmal gözlü yüz	başı dönen aklı karışık aman tanrım başım döndü gülen hipnotize inanamıyorum kafası bulanık mide bulantısı sersem sıkıntı ifadesi	face with spiral eyes	confused dizzy hypnotized omg smiley trouble whoa woah woozy	795
+🤯	patlayan kafa	beyni yanan şok patlama aklını başından almak şaşırmış olmuş şoke surat	exploding head	blown explode mind mindblown no shocked way	801
+🤠	kovboy şapkalı yüz	kadın şapkası yüzü şapka	cowboy hat face	cowgirl	779
+🥳	partide eğlenen yüz	parti kutlama doğum günü eğlence iyi ki doğdun konfeti mutlu yıllar neşeli oley şapka yılbaşı	partying face	bday birthday celebrate celebration excited happy hat hooray horn party	864
+🥸	gizlenmiş yüz	kılık değiştirme ajan bıyık burun casus gözlük kimliğini gizlemek değiştirmek maskeli ifadesi	disguised face	disguise eyebrow glasses incognito moustache mustache nose person spy tache tash	775
+😎	güneş gözlüklü gülümseme	havalı gözlüğü cool gözlükleri gözlükleriyle janti kanka kanki yüz	smiling face with sunglasses	awesome beach bright bro chilling cool rad relaxed shades slay smile style swag win	776
+🤓	ukala yüz	inek gözlük akıllı bilgili bilmiş çalışkan gözlüklü öğrenci zeki	nerd face	brainy clever expert geek gifted glasses intelligent smart	777
+🧐	tek cam gözlüklü yüz	monokl inceleme havalı kendini beğenmiş klas surat gözlük varlıklı zengin	face with monocle	classy fancy rich stuffy wealthy	826
+😕	kafası karışık yüz	bilmiyorum emin olmayan karışmış	confused face	befuddled confusing dunno frown hm meh not sad sorry sure	810
+🫤	yamuk ağızlı yüz	kararsız eh hayal kırıklığı hüsran ifade kırgın meh memnuniyetsiz şüpheli ifadesi	face with diagonal mouth	confused confusion disappointed doubt doubtful frustrated frustration meh skeptical unsure whatever wtv	811
+😟	endişeli yüz	gergin	worried face	anxious butterflies nerves nervous sad stress stressed surprised worry	816
+🙁	biraz asık surat	üzgün endişeli yüz	slightly frowning face	frown sad	812
+☹️	asık surat	üzgün darılmış yüz	frowning face	frown sad	813
+😮	ağzı açık yüz	şaşkın ağız şok süpriz	face with open mouth	believe forgot omg shocked surprised sympathy unbelievable unreal whoa wow you	805
+😯	şaşkın yüz	şaşırmış şok olmuş	hushed face	epic omg stunned surprised whoa woah	804
+😲	afallamış yüz	hayret şaşkın şoke olmuş tamamen	astonished face	cost no omg shocked totally way	803
+😳	kızarmış ve şaşkın yüz	utanma kızarma şaşırmış şaşkınlık içinde şok tuhaf	flushed face	amazed awkward crazy dazed dead disbelief embarrassed geez heat hot impressed jeez what wow	802
+🫪	biçimsiz yüz	kaygı panik şaşırmış şaşkın savunmasız şişkin	distorted face	anxiety bloated panic shocked surprised vulnerable	846
+🥺	yalvaran yüz	yalvarma lütfen acıklı bakışlar af dilemek gözleri dolmak koca göz merhamet pişmanlık üzgün gözler yalvarırım ifadesi	pleading face	begging big eyes mercy not please pretty puppy sad why	844
+🥹	gözleri dolmuş yüz	dolan duygulu ağlamaklı direnme duygusal gözyaşı gurur ifade kızgın mutlu sevinç gözyaşları sulugöz üzgün ifadesi	face holding back tears	admiration aww cry embarrassed feelings grateful gratitude joy please proud resist sad	859
+😦	hoşnutsuz yüz	şaşkın açık ağızlı ağzı boş bulunmuş korkmuş	frowning face with open mouth	caught frown guard scared scary surprise what wow	806
+😧	kederli yüz	ızdırap acı çeken mutsuz şaşkın	anguished face	forgot scared scary stressed surprise unhappy what wow	807
+😨	korkulu yüz	korku endişeli korkmuş	fearful face	afraid anxious blame fear scared worried	808
+😰	terli ve endişeli yüz	soğuk ter kaygı açık ağız korkmuş korkulu döken mavi	anxious face with sweat	blue cold eek mouth nervous open rushed scared yikes	809
+😥	üzgün ama rahatlamış yüz	rahat canı sıkkın endişeli kafası karışmış karışık yırttık	sad but relieved face	anxious call close complicated disappointed not sweat time whew	815
+😢	ağlayan yüz	ağlama üzgün gözyaşları mutsuz üzüntülü	crying face	awful cry feels miss sad tear triste unhappy	814
+😭	avaz avaz ağlayan yüz	hüngür ağlama gözyaşları mutsuz üzgün	loudly crying face	bawling cry sad sob tear tears unhappy	873
+😱	korkuyla çığlık atan yüz	korku korkmuş içinde bağıran korkunç haykıran	face screaming in fear	epic fearful munch scared scream screamer shocked surprised woah	828
+😖	kafası çok karışık yüz	şaşkın karışmış kızgın pişman	confounded face	annoyed confused cringe distraught feels frustrated mad sad	800
+😣	kararlı yüz	dayanma baş ağrısı dayanıklı dikkatli inatçı konsantre olmuş zorlanan	persevering face	concentrate concentration focus headache persevere	799
+😞	memnuniyetsiz yüz	hayal kırıklığı kırgın kırgınlık mutsuz umutsuz	disappointed face	awful blame dejected fail losing sad unhappy	818
+😓	soğuk ter	baş ağrısı endişeli terli yüz	downcast face with sweat	close cold feels headache nervous sad scared yikes	817
+😩	çok yorgun	bitkin acıkmış hayır olamaz pişman uykulu yüz yorulmuş	weary face	crying fail feels hungry mad nooo sad sleepy tired unhappy	798
+😫	yorgun yüz	hapşuran perişan pişman üzgün	tired face	cost feels nap sad sneeze	797
+🥱	esneyen yüz	esneme uyku iyi geceler uykular sıkıcı sıkılmış uykulu uykusuz uyuklama uyumak yatmak yorgun zzz	yawning face	bedtime bored goodnight nap night sleep sleepy tired whatever yawn zzz	831
+😤	burnundan soluyan yüz	soluma gurur ben kazandım yüzü kızgın mutsuz sinirli zafer	face with steam from nose	anger angry feels fume fuming furious fury mad triumph unhappy won	822
+😡	somurtkan yüz	kızgın öfke deli gibi kırmızı öfkeli	enraged face	anger angry feels mad maddening pouting rage red shade unhappy upset	820
+😠	öfkeli yüz	kızgın sinirli deli gibi mutsuz	angry face	anger blame feels frustrated mad maddening rage shade unhappy upset	821
+🤬	ağzında semboller olan yüz	küfür kızgın kızmış eden etmek sembol surat sensör	face with symbols on mouth	censor cursing cussing mad pissed swearing	819
+😈	boynuzlu gülen yüz	şeytan boynuzlar gülümseme şeytani	smiling face with horns	demon devil evil fairy fairytale fantasy purple shade smile tale	772
+👿	boynuzlu kızgın yüz	şeytan küçük şeytani	angry face with horns	demon devil evil fairy fairytale fantasy imp mischievous purple shade tale	771
+💀	kafatası	kurukafa ölü cadılar bayramı canavar iskelet masal ölüm yüz	skull	body dead death face fairy fairytale lmao monster tale yolo	769
+☠️	kuru kafa	kurukafa tehlike canavar iskelet kemik ölüm yüz	skull and crossbones	bone dead death face monster
+💩	kaka	yığını leş pislik yığın	pile of poo	bs comic doo dung face fml monster poop smelly smh stink stinks stinky turd	773
+🤡	palyaço yüzü	yüz	clown face		774
+👹	dev	canavar japon canavarı korkunç maske oni peri masalı yaratık yüz	ogre	creature devil face fairy fairytale fantasy mask monster scary tale	767
+👺	goblin	canavar cin japon cini maske peri masalı tengu yaratık yüz	goblin	angry creature face fairy fairytale fantasy mask mean monster tale
+👻	hayalet	cadılar bayramı öcü peri masalı yüz	ghost	boo creature excited face fairy fairytale fantasy halloween haunting monster scary silly tale	770
+👽	uzaylı	dünya dışı fantastik peri masalı ufo yabancı yaratık yüz	alien	creature extraterrestrial face fairy fairytale fantasy monster space tale ufo	764
+👾	uzaylı canavar	oyun dünya dışı peri masalı ufo yabancı yaratık yüz	alien monster	creature extraterrestrial face fairy fairytale fantasy game gamer games pixelated space tale ufo	763
+🤖	robot	canavar yüz	robot	face monster	768
+😺	sırıtan kedi	gülen açık ağız gülümseme gülümseyen yüzü ve ağzı yüz	grinning cat	animal face mouth open smile smiling	757
+😸	gülen gözlerle sırıtan kedi	göz gülümseme yüzü ve gözleri gülümseyen sırıtma yüz	grinning cat with smiling eyes	animal eye face grin smile	756
+😹	sevinç gözyaşları döken kedi	kahkaha göz yaşı gülen atan yüzü komik yüz	cat with tears of joy	animal face laugh laughing lol tear	755
+😻	kalp gözlü gülümseyen kedi	aşık aşk gözler gülümseme ve şeklinde gözleri olan yüzü sevgi yüz	smiling cat with heart-eyes	animal eye face love smile	754
+😼	iğneleyici kedi yüzü	gülümseme ironik kurnaz muzır yüz	cat with wry smile	animal face ironic	753
+😽	öpen kedi	öpücük göz gözler kapalı öptüm yüz	kissing cat	animal closed eye eyes face kiss	752
+🙀	korkuyla bağıran kedi	şaşkın aman tanrım sahiden şaşırmış yüzü yüz	weary cat	animal face oh surprised	751
+😿	ağlayan kedi	ağlama yüzü göz yaşı üzgün yüz	crying cat	animal cry face sad tear	750
+😾	somurtan kedi	kızgın yüzü somurtma yüz	pouting cat	animal face	749
+🙈	görmedim	maymun görmeyen hayvan komik oyun saklambaç	see-no-evil monkey	embarrassed face forbidden forgot gesture hide omg prohibited scared secret smh watch	748
+🙉	duymadım	maymun duymayan hayvan kulak üç	hear-no-evil monkey	animal ears face forbidden gesture listen not prohibited secret shh tmi	747
+🙊	bilmiyorum	söylemedim maymun ağzı kapalı hayvan konuşma konuşmadım söylemeyen sus üç	speak-no-evil monkey	animal face forbidden gesture not oops prohibited quiet secret stealth	746
+💌	aşk mektubu	kalp kalpli mektup romantizm	love letter	heart mail romance valentine	715
+💘	ok saplanmış kalp	oklu aşk duygu	heart with arrow	143 adorbs cupid date emotion ily love romance valentine	722
+💝	kurdeleli kalp	hediye duygu kurdele sevgililer günü	heart with ribbon	143 anniversary emotion ily kisses valentine xoxo	721
+💖	pırıldayan kalp	parlak duygu heyecanlı pembe	sparkling heart	143 emotion excited good ily kisses morning night sparkle xoxo	720
+💗	büyüyen kalp	aşk coşkulu duygu sinirli	growing heart	143 emotion excited heartpulse ily kisses muah nervous pulse xoxo	719
+💓	çarpan kalp	atan aşk duygu heyecan atışı	beating heart	143 cardio emotion heartbeat ily love pulsating pulse	718
+💞	dönen kalpler	aşk kalp kawaii sevimli	revolving hearts	143 adorbs anniversary emotion heart	717
+💕	iki kalp	aşıklar aşk duygu evlilik yıldönümü seni seviyorum sevgili	two hearts	143 anniversary date dating emotion heart ily kisses love loving xoxo	716
+💟	kalpli dekorasyon	kalp	heart decoration	143 emotion hearth purple white	714
+❣️	kalp şeklinde ünlem işareti	işaret noktalama	heart exclamation	bang heavy mark punctuation	712
+💔	kırık kalp	duygu hüsran kırılmış kırma	broken heart	break crushed emotion heartbroken lonely sad	710
+❤️‍🔥	ateşli kalp	yanan alev arzu aşk kutsal tutku	heart on fire	burn love lust sacred	709
+❤️‍🩹	iyileşen kalp	daha sağlıklı iyi onarılan	mending heart	healthier improving recovering recuperating well	711
+❤️	kırmızı kalp	aşk sevgi	red heart	emotion love	734
+🩷	pembe kalp	aşk beğen duygu özel kişi seni seviyorum sevgi sevimli şirin	pink heart	143 adorable cute emotion ily like love special sweet	723
+🧡	turuncu kalp	portakal	orange heart	143	733
+💛	sarı kalp	duygu	yellow heart	143 cardiac emotion ily love	732
+💚	yeşil kalp	duygu	green heart	143 emotion ily love romantic	731
+💙	mavi kalp	duygu	blue heart	143 emotion ily love romance	729
+🩵	açık mavi kalp	aşk camgöbeği deniz mavisi duygu gökyüzü özel kişi sevgi	light blue heart	143 cute cyan emotion ily like love sky special teal	730
+💜	mor kalp	duygu	purple heart	143 bestest emotion ily love	728
+🤎	kahverengi kalp		brown heart	143	727
+🖤	siyah kalp	fena kötü	black heart	evil wicked	726
+🩶	gri kalp	aşk duygu gümüş kurşun özel kişi sevgi taş	grey heart	143 emotion gray ily love silver slate special	725
+🤍	beyaz kalp		white heart	143	724
+💋	öpücük izi	dudak aşk dudaklar romantizm seksi	kiss mark	dating emotion heart kissing lips romance sexy	708
+💯	yüz puan	tam 100 skor yuz	hundred points	100 agree clearly definitely faithful fleek full keep perfect point score true truth yup	737
+💢	öfke simgesi	kızgın çizgi roman duygu işareti öfkeli	anger symbol	angry comic mad upset
+🫯	dövüş bulutu	anlaşmazlık arbede çekişme güreş kavga tartışma	fight cloud	argument brawl debate disagreement ruckus wrestle	740
+💥	çarpışma	patlama bomba bum işareti çizgi roman duygu	collision	bomb boom collide comic explode	741
+💫	baş dönmesi	yıldız çizgi roman dilek duygu gece gökyüzü kayan uzay yıldızlar yıldızları görme	dizzy	comic shining shooting star stars
+💦	ter damlası	su damla çizgi roman duygu fışkır terli	sweat droplets	comic drip droplet drops splashing squirt water wet work workout
+💨	hızla fırlama	hız rüzgar çizgi roman duygu fırla gaz çıkarma hızlı kaçma koş koşma	dashing away	cloud comic dash fart fast go gone gotta running smoke
+🕳️	delik	çukur	hole		739
+💬	konuşma balonu	mesaj balon çizgi roman iletişim	speech balloon	bubble comic dialog message sms talk text typing	31
+👁️‍🗨️	konuşma balonunda göz	boncuğu balonu nazar tanıklık	eye in speech bubble	balloon witness
+🗨️	sol konuşma balonu	diyalog	left speech bubble	balloon dialog
+🗯️	sağ öfke balonu	balon kızgın	right anger bubble	angry balloon mad	32
+💭	düşünce balonu	balon bulut çizgi roman fikir	thought balloon	bubble cartoon cloud comic daydream decisions dream idea invent invention realize think thoughts wonder
+💤	zzz	uyku çizgi roman gece iyi geceler uykular uyuklama uyuma yorgun	ZZZ	comic good goodnight night sleep sleeping sleepy tired
 #2
-👋	el sallama merhaba selam güle güle	waving hand sign
-🤚	el	raised back of hand
-🖐️	el beş	raised hand with fingers splayed
-✋	dur el	raised hand
-🖖	vulkan	raised hand with part between middle and ring fingers
-🫱	sağ el	rightwards hand
-🫲	sol el	leftwards hand
-🫳	avuç	palm down hand
-🫴	avuç	palm up hand
-🫷	itme	leftwards pushing hand
-🫸	itme	rightwards pushing hand
-👌	tamam okey	ok hand sign
-🤌	italyan el	pinched fingers
-🤏	azıcık küçük	pinching hand
-✌️	zafer barış	victory hand
-🤞	şans parmak	hand with index and middle fingers crossed
-🫰	kalp parmak para	hand with index finger and thumb crossed
-🤟	seni seviyorum	i love you hand sign
-🤘	rock	sign of the horns
-🤙	ara beni	call me hand
-👈	sol işaret	white left pointing backhand index
-👉	sağ işaret	white right pointing backhand index
-👆	yukarı işaret	white up pointing backhand index
-🖕	orta parmak	reversed hand with middle finger extended
-👇	aşağı işaret	white down pointing backhand index
-☝️	bir yukarı	white up pointing index
-🫵	sen işaret	index pointing at the viewer
-👍	beğen tamam onay	thumbs up sign
-👎	beğenme kötü	thumbs down sign
-✊	yumruk	raised fist
-👊	yumruk	fisted hand sign
-🤛	yumruk	left-facing fist
-🤜	yumruk	right-facing fist
-👏	alkış tebrik bravo	clapping hands sign
-🙌	yaşasın eller havada	person raising both hands in celebration
-🫶	kalp el	heart hands
-👐	açık eller	open hands sign
-🤲	dua avuç	palms up together
-🤝	tokalaşma anlaşma	handshake
-🙏	dua lütfen teşekkür rica	person with folded hands
-✍️	yazma el	writing hand
-💅	oje	nail polish
-🤳	özçekim selfi	selfie
-💪	kas güç	flexed biceps
-🦾	robot kol	mechanical arm
-🦿	robot bacak	mechanical leg
-🦵	bacak	leg
-🦶	ayak	foot
-👂	kulak	ear
-👃	burun	nose
-🧠	beyin	brain
-🫀	kalp organ	anatomical heart
-🫁	akciğer	lungs
-🦷	diş	tooth
-🦴	kemik	bone
-👀	gözler bakma	eyes
-👁️	göz	eye
-👅	dil	tongue
-👄	ağız dudak	mouth
-🫦	dudak ısırma	biting lip
-👶	bebek	baby
-🧒	çocuk	child
-👦	oğlan	boy
-👧	kız	girl
-🧑	kişi	adult
-👱	sarışın	person with blond hair
-👨	adam erkek	man
-🧔	sakallı	bearded person
-👩	kadın	woman
-🧓	yaşlı	older adult
-👴	dede	older man
-👵	nine	older woman
-🙍	üzgün kişi	person frowning
-🙎	küskün	person with pouting face
-🙅	hayır olmaz	face with no good gesture
-🙆	tamam	face with ok gesture
-💁	bilgi	information desk person
-🙋	el kaldırma ben	happy person raising one hand
-🧏	işitme engelli	deaf person
-🙇	özür eğilme	person bowing deeply
-🤦	yüz avuç of	face palm
-🤷	bilmem omuz silkme	shrug
-🧑‍⚕️	doktor	adult staff of aesculapius
-🧑‍🎓	öğrenci mezun	adult graduation cap
-🧑‍🏫	öğretmen	adult school
-🧑‍⚖️	hakim	adult scales
-🧑‍🌾	çiftçi	adult ear of rice
-🧑‍🍳	aşçı	adult cooking
-🧑‍🔧	tamirci	adult wrench
-🧑‍🏭	işçi	adult factory
-🧑‍💼	ofis iş	adult briefcase
-🧑‍🔬	bilim	adult microscope
-🧑‍💻	yazılımcı bilgisayar	adult personal computer
-🧑‍🎤	şarkıcı	adult microphone
-🧑‍🎨	ressam sanatçı	adult artist palette
-🧑‍✈️	pilot	adult airplane
-🧑‍🚀	astronot	adult rocket
-🧑‍🚒	itfaiyeci	adult fire engine
-👮	polis	police officer
-🕵️	dedektif	sleuth or spy
-💂	nöbetçi	guardsman
-🥷	ninja	ninja
-👷	inşaat işçi	construction worker
-🫅	kral kraliçe	person with crown
-🤴	prens	prince
-👸	prenses	princess
-🤵	damat smokin	man in tuxedo
-👰	gelin	bride with veil
-🤰	hamile	pregnant woman
-🤱	emzirme	breast-feeding
-👼	melek bebek	baby angel
-🎅	noel baba yılbaşı	father christmas
-🤶	noel anne	mother christmas
-🦸	süper kahraman	superhero
-🦹	kötü adam	supervillain
-🧙	büyücü	mage
-🧚	peri	fairy
-🧛	vampir	vampire
-🧜	denizkızı	merperson
-🧝	elf	elf
-🧞	cin	genie
-🧟	zombi	zombie
-💆	masaj	face massage
-💇	saç kesme	haircut
-🚶	yürüme	pedestrian
-🧍	ayakta	standing person
-🧎	diz çökme	kneeling person
-🏃	koşma	runner
-💃	dans	dancer
-🕺	dans erkek	man dancing
-👯	dans parti	woman with bunny ears
-🧖	sauna	person in steamy room
-🧗	tırmanma	person climbing
-🏇	at yarışı	horse racing
-⛷️	kayak	skier
-🏂	snowboard	snowboarder
-🏌️	golf	golfer
-🏄	sörf	surfer
-🚣	kürek	rowboat
-🏊	yüzme	swimmer
-⛹️	basketbol	person with ball
-🏋️	halter spor	weight lifter
-🚴	bisiklet	bicyclist
-🚵	dağ bisikleti	mountain bicyclist
-🤸	takla	person doing cartwheel
-🤼	güreş	wrestlers
-🤽	su topu	water polo
-🤾	hentbol	handball
-🤹	hokkabaz	juggling
-🧘	yoga meditasyon	person in lotus position
-🛀	banyo	bath
-🛌	yatak uyku	sleeping accommodation
-👭	kız arkadaşlar	two women holding hands
-👫	çift	man and woman holding hands
-👬	erkek arkadaşlar	two men holding hands
-💏	öpüşme	kiss
-💑	aşıklar	couple with heart
-👪	aile	family
-🗣️	konuşan	speaking head in silhouette
-👤	kişi	bust in silhouette
-👥	kişiler	busts in silhouette
-🫂	sarılma	people hugging
-👣	ayak izi	footprints
+👋a	el sallama	merhaba selam güle bay bye görüşürüz hey orada mısın sallamak	waving hand	bye cya g2g greetings gtg hello hey hi later outtie ttfn ttyl wave yo you	555
+🤚a	elinin tersini kaldırma	el tersi	raised back of hand	backhand	549
+🖐️a	parmaklar açık el kaldırma	beş avuç beden dur izin isteme parmak	hand with fingers splayed	finger raised stop	543
+✋a	el kaldırma	dur beş parmak işareti havada	raised hand	five high stop	537
+🖖a	Vulkan selamı	beden el parmak spock star trek uzay yolu volkan volkanlı vulcan	vulcan salute	finger hand hands	531
+🫱a	sağa bakan el	sağ anlaşma dokun uzatma merhaba selam temas tokalaşmak	rightwards hand	handshake hold reach right rightward shake	579
+🫲a	sola bakan el	sol anlaşma dokun uzatma merhaba selam temas tokalaşma	leftwards hand	handshake hold left leftward reach shake	573
+🫳a	avuç içi aşağı bakan el	al atmak bırak düşürmek kışkışlamak uzanmak uzat	palm down hand	dismiss drop dropped pick shoo up	591
+🫴a	avuç içi yukarı bakan el	çağırmak çağrı davet etmek uzatmak gel sunmak teklif yakalamak yardım	palm up hand	beckon catch come hold know lift me offer tell	585
+🫷a	sola iten el	itme bekle bekletme çak çakma dur durdurma reddetme	leftwards pushing hand	block five halt high hold leftward pause push refuse slap stop wait	561
+🫸a	sağa iten el	itme bekle bekletme çak çakma dur durdurma reddetme	rightwards pushing hand	block five halt high hold pause push refuse rightward slap stop wait	567
+👌a	tamam işareti	okey anlaştık el harika işaret işte bu mükemmel müthiş ok süper tam olarak tamamdır	OK hand	awesome bet dope fleek fosho got gotcha legit okay pinch rad sure sweet three	477
+🤌a	kıstırma hareketi yapan parmaklar	italyan el bravo çok güzel hareketleri harika lezzetli	pinched fingers	gesture hand hold huh interrogation patience relax sarcastic ugh what zip	489
+🤏a	kıstırma hareketi yapan el	azıcık küçük bir tutam biraz parmaklar	pinching hand	amount bit fingers little small sort	483
+✌️a	zafer işareti	barış el oleey eli	victory hand	peace	513
+🤞a	şans dileme	parmak çapraz el söz verme	crossed fingers	cross finger hand luck	507
+🫰a	işaret parmağı ve baş parmak birbirine geçmiş el	kalp para aşk borç hesap nakit pahalı sevgi	hand with index finger and thumb crossed	expensive heart love money snap	501
+🤟a	seni seviyorum işareti	el ss	love-you gesture	fingers hand ily three	525
+🤘a	boynuz işareti	rock beden el metal metalci parmak süper yeah yes	sign of the horns	finger hand rock on	519
+🤙a	beni ara işareti	el elle	call me hand	hang loose shaka	495
+👈a	elinin tersiyle solu gösteren işaret parmağı	sol el elin arkası parmak	backhand index pointing left	finger hand point	459
+👉a	elinin tersiyle sağı gösteren işaret parmağı	sağ el elin arkası parmak	backhand index pointing right	finger hand point	465
+👆a	elinin tersiyle yukarıyı gösteren işaret parmağı	yukarı el elin arkası parmak	backhand index pointing up	finger hand point	447
+🖕a	orta parmak	beden el	middle finger	hand	435
+👇a	elinin tersiyle aşağıyı gösteren işaret parmağı	aşağı parmak el elin arkası	backhand index pointing down	finger hand point	441
+☝️a	yukarıyı gösteren işaret parmağı	bir yukarı beden el gösterme izin isteme parmak	index pointing up	finger hand point this	453
+🫵a	karşıyı işaret eden işaret parmağı	sen dürtmek el göstermek onlar orası parmak	index pointing at the viewer	finger hand poke you	471
+👍a	baş parmak yukarıda	beğen tamam onay anlaştık beğendim bence de el iyi	thumbs up	good hand like thumb yes	651
+👎a	baş parmak aşağıda	beğenme kötü aşağı el işaret	thumbs down	bad dislike good hand no nope thumb	645
+🫹a	baş parmak solda	bu gösterme kavrama nötr sol şu	leftwards thumb sign	grip left neutral point that this
+🫺a	başparmak sağda	bu gösterme kavrama nötr sağ şu	rightwards thumb sign	grip neutral point right that this
+✊a	yumruk kaldırma	el havada	raised fist	clenched hand punch solidarity	603
+👊a	yaklaşan yumruk	anlaştık bam el katılıyorum tamam	oncoming fist	absolutely agree boom bro bruh bump clenched correct hand knuckle pound punch rock ttyl	597
+🤛a	sola bakan yumruk	el güm doğru	left-facing fist	leftwards	609
+🤜a	sağa bakan yumruk	el güm doğru	right-facing fist	rightwards	615
+👏a	el çırpma	alkış tebrik bravo eller işaret	clapping hands	applause approval awesome clap congrats congratulations excited good great hand homie job nice prayed well yay	657
+🙌a	eller havaya	yaşasın havada çak her iki el kutlama kutlamak için eli birden kaldırma tebrikler	raising hands	celebration gesture hand hooray praise raised	633
+🫶a	kalp oluşturan eller	el aşk birlikte biz sevgi seviyorum	heart hands	love you	639
+👐a	eller açık	el işareti işaret	open hands	hand hug jazz swerve	627
+🤲a	iki avuç açık	dua dilek eden eller etmek ellerini açmak	palms up together	cupped dua hands pray prayer wish	621
+🤝a	el sıkışma	tokalaşma anlaşma sallama toplantı	handshake	agreement deal hand meeting shake	405
+🙏a	birleşen eller	dua lütfen teşekkür rica etme el hareket	folded hands	appreciate ask beg blessed bow cmon five gesture hand high please pray thanks thx	417
+✍️a	yazı yazan el	yazma beden kalem tutma	writing hand	write	429
+💅a	oje sürme	kozmetik manikür tırnak bakımı	nail polish	bored care cosmetics done makeup manicure whatever	411
+🤳a	selfie	özçekim selfi kamera kendi çekim öz telefon	selfie	camera phone	423
+💪a	pazı	kas güç çizgi roman esnek güçlü esnetme vücutcu	flexed biceps	arm beast bench bodybuilder bro curls flex gains gym jacked muscle press ripped strong weightlift	663
+🦾	mekanik kol	robot erişilebilirlik protez	mechanical arm	accessibility prosthetic	664
+🦿	mekanik bacak	robot erişilebilirlik protez	mechanical leg	accessibility prosthetic	665
+🦵a	bacak	ayak diz tekme atmak uzuv	leg	bent foot kick knee limb	671
+🦶a	ayak	bilek parmak tekme topuk	foot	ankle feet kick stomp	677
+👂a	kulak	dinlemek gövde gürültü ses	ear	body ears hear hearing listen listening sound	689
+🦻a	işitme cihazı olan kulak	erişilebilirlik güçlüğü	ear with hearing aid	accessibility hard	683
+👃a	burun	gövde koklamak koku nefes yüz	nose	body noses nosey odor smell smells	695
+🧠	beyin	akıllı zeka zeki	brain	intelligent smart	703
+🫀	kalp	organ anatomi atışı kan kardiyoloji kırmızı merkez nabız	anatomical heart	beat cardiology heartbeat organ pulse real red	702
+🫁	akciğer	beden ciğerler nefes almak organ soluk solumak solunum vücut	lungs	breath breathe exhalation inhalation lung organ respiration
+🦷	diş	ağız ağrı azı dişi beyaz ağrısı hekimi perisi dişçi inci gibi köpek süt	tooth	dentist pearly teeth white
+🦴	kemik	iskelet köpek kemiği mama	bone	bones dog skeleton wishbone	699
+👀	gözler	bakma bakmak görmek gözcü gözetlemek yüz	eyes	body eye face googly look looking omg peep see seeing	698
+👁️	göz	beden kahverengi	eye	body one	697
+👅	dil	ağız gövde yalamak yüz	tongue	body lick slurp
+👄	ağız	dudak aşk dudaklar gövde öpme öptüm öpücük yüz	mouth	beauty body kiss kissing lips lipstick
+🫦	ısırılan dudak	ısırma davetkar davetkâr endişeli flört gergin korku öpücük rahatsız seksi tutku	biting lip	anxious bite fear flirt flirting kiss lipstick nervous sexy uncomfortable worried worry	696
+👶a	bebek	kişiler	baby	babies children goo infant newborn pregnant young
+🧒a	çocuk	genç insan kişi küçük surat	child	bright eyed grandchild kid young younger
+👦a	erkek çocuk	oğlan insan kişiler	boy	bright eyed child grandson kid son young younger
+👧a	kız çocuk	genç insan kişiler	girl	bright eyed child daughter granddaughter kid virgo young younger zodiac
+🧑a	yetişkin	kişi adam insan yüz	person	adult
+👱a	sarışın kişi	erkek insan kişiler saç sarı saçlı yüz	person: blond hair	haired human
+👨a	erkek	adam insan kişiler sarışın	man	adult bro
+🧔a	sakallı kişi	insan sakal yüz	person: beard	bearded whiskers
+🧔‍♂️a	erkek: sakal		man: beard	bearded whiskers
+🧔‍♀️a	kadın: sakal		woman: beard	bearded whiskers
+👨‍🦰a	erkek: kızıl saç	adam insan kişiler sarışın	man: red hair	adult bro
+👨‍🦱a	erkek: kıvırcık saç	adam insan kişiler sarışın	man: curly hair	adult bro
+👨‍🦳a	erkek: beyaz saç	adam insan kişiler sarışın	man: white hair	adult bro
+👨‍🦲a	erkek: kel	adam insan kişiler sarışın	man: bald	adult bro
+👩a	kadın	insan kişiler sarışın	woman	adult lady
+👩‍🦰a	kadın: kızıl saç	insan kişiler sarışın	woman: red hair	adult lady
+🧑‍🦰a	yetişkin: kızıl saç	adam insan kişi yüz	person: red hair	adult
+👩‍🦱a	kadın: kıvırcık saç	insan kişiler sarışın	woman: curly hair	adult lady
+🧑‍🦱a	yetişkin: kıvırcık saç	adam insan kişi yüz	person: curly hair	adult
+👩‍🦳a	kadın: beyaz saç	insan kişiler sarışın	woman: white hair	adult lady
+🧑‍🦳a	yetişkin: beyaz saç	adam insan kişi yüz	person: white hair	adult
+👩‍🦲a	kadın: kel	insan kişiler sarışın	woman: bald	adult lady
+🧑‍🦲a	yetişkin: kel	adam insan kişi yüz	person: bald	adult
+👱‍♀️a	sarışın kadın	bayan insan kız	woman: blond hair	haired blonde
+👱‍♂️a	sarışın erkek	adam	man: blond hair	haired
+🧓a	yaşlı yetişkin	insan kişi	older person	adult elderly grandparent old wise
+👴a	yaşlı erkek	dede büyükbaba insan kişiler	old man	adult bald elderly gramps grandfather grandpa wise
+👵a	yaşlı kadın	nine anneanne babaanne insan kişiler	old woman	adult elderly grandma grandmother granny lady wise
+🙍a	somurtma	üzgün kişi beğenmeme hareket hayal kırıklığı mimik öfkeli rahatsız sıkkın somurtan surat asma	person frowning	annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset
+🙍‍♂️a	somurtan erkek	adam insan mimik mutsuz somurtma	man frowning	annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset
+🙍‍♀️a	somurtan kadın	bayan mimik somurtma	woman frowning	annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset
+🙎a	darılma	küskün darılan kişi hareket hayal kırıklığı kırgın küsme mimik öfkeli somurtma surat asma üzgün	person pouting	disappointed downtrodden frown grimace scowl sulk upset whine
+🙎‍♂️a	darılan erkek	adam darılma mimik	man pouting	disappointed downtrodden frown grimace scowl sulk upset whine
+🙎‍♀️a	darılan kadın	bayan darılma mimik	woman pouting	disappointed downtrodden frown grimace scowl sulk upset whine
+🙅a	hayır hareketi	olmaz asla hareket insan iyi değil izin vermiyorum izinsiz kişi vücut yasak yüz	person gesturing NO	forbidden gesture hand not prohibit
+🙅‍♂️a	hayır hareketi yapan erkek	el hareket insan iyi değil yasak yok	man gesturing NO	forbidden gesture hand not prohibit
+🙅‍♀️a	hayır hareketi yapan kadın	bayan el hareket iyi değil yasak	woman gesturing NO	forbidden gesture hand not prohibit
+🙆a	tamam hareketi	aman tanrım egzersiz el hareket kişi kocaman oldu vücut yüz	person gesturing OK	exercise gesture hand omg
+🙆‍♂️a	tamam hareketi yapan erkek	adam aman allah tanrım egzersiz el eller yukarı hareket insan	man gesturing OK	exercise gesture hand omg
+🙆‍♀️a	tamam hareketi yapan kadın	bayan el hareket	woman gesturing OK	exercise gesture hand omg
+💁a	elini yana yatırma	bilgi alaycı bilgilendirme dedikodu el keyfin bilir kişi kişiler neyse saçını savurma sen bilirsin umurumda değil	person tipping hand	fetch flick flip gossip sarcasm sarcastic sassy seriously whatever
+💁‍♂️a	elini yana yatıran erkek	adam bilgi dedikodu insan küstah sarkastik yatmış el	man tipping hand	fetch flick flip gossip sarcasm sarcastic sassy seriously whatever
+💁‍♀️a	elini yana yatıran kadın	bayan küstah yatmış el	woman tipping hand	fetch flick flip gossip sarcasm sarcastic sassy seriously whatever
+🙋a	elini kaldırma	el ben burada hareket kalkan kişi merhaba selam soru söz isteme	person raising hand	gesture here know me pick question raise
+🙋‍♂️a	elini kaldıran erkek	adam el hareketi kaldırma hareket insan soru	man raising hand	gesture here know me pick question raise
+🙋‍♀️a	elini kaldıran kadın	bayan el kaldırma hareket	woman raising hand	gesture here know me pick question raise
+🧏a	işitme engelli kişi	duyma erişilebilirlik kulak	deaf person	accessibility ear gesture hear
+🧏‍♂️a	işitme engelli erkek	adam	deaf man	accessibility ear gesture hear
+🧏‍♀️a	işitme engelli kadın		deaf woman	accessibility ear gesture hear
+🙇a	başını öne eğme	özür eğilme affet affetme bağışlama hareket kişi merhamet dilerim üzgünüm yakarma yalvarma	person bowing	apology ask beg bow favor forgive gesture meditate meditation pity regret sorry
+🙇‍♂️a	başını öne eğen erkek	adam baş eğme hareket lütuf özür	man bowing	apology ask beg bow favor forgive gesture meditate meditation pity regret sorry
+🙇‍♀️a	başını öne eğen kadın	baş eğme bayan hareket lütuf özür	woman bowing	apology ask beg bow favor forgive gesture meditate meditation pity regret sorry
+🤦a	yüzünü eliyle kapama	yüz avuç of aman tanrım çileden çıkma inanamıyorum inanmama inanmıyorum kızgınlık öfke olamaz şok	person facepalming	again bewilder disbelief exasperation facepalm no not oh omg shock smh
+🤦‍♂️a	eliyle yüzünü kapatan erkek	adam aman tanrım çileden çıkma inanamıyorum inanmama öfke olamaz sinir utancından kapatma utanma	man facepalming	again bewilder disbelief exasperation facepalm no not oh omg shock smh
+🤦‍♀️a	eliyle yüzünü kapatan kadın	aman tanrım çileden çıkma el inanamıyorum inanmama öfke olamaz sinir utanç utancından kapatma	woman facepalming	again bewilder disbelief exasperation facepalm no not oh omg shock smh
+🤷a	omuz silkme	bilmem bilemem bilmeme bilmiyorum ilgisizlik kararsız kişi ne bileyim yapalım sanırım vücut	person shrugging	doubt dunno guess idk ignorance indifference knows maybe shrug whatever who
+🤷‍♂️a	omuz silken erkek	adam belki bilmem her neyse ilgisizlik kişi kuşku silkme sanırım şüphe	man shrugging	doubt dunno guess idk ignorance indifference knows maybe shrug whatever who
+🤷‍♀️a	omuz silken kadın	belki bilmem cahillik cehalet her neyse ilgisizlik kişi kuşku sanırım şüphe	woman shrugging	doubt dunno guess idk ignorance indifference knows maybe shrug whatever who
+🧑‍⚕️a	sağlık çalışanı	doktor hasta bakıcı hemşire personeli terapist	health worker	doctor healthcare nurse therapist
+👨‍⚕️a	erkek sağlık çalışanı	adam doktor hastabakıcı meslek terapist	man health worker	doctor healthcare nurse therapist
+👩‍⚕️a	kadın sağlık çalışanı	bayan doktor hemşire meslek terapist	woman health worker	doctor healthcare nurse therapist
+🧑‍🎓a	öğrenci	mezun talebe	student	graduate
+👨‍🎓a	erkek öğrenci	adam mezun	man student	graduate
+👩‍🎓a	kız öğrenci	bayan kadın mezun	woman student	graduate
+🧑‍🏫a	öğretmen	doçent eğitimci profesör	teacher	instructor lecturer professor
+👨‍🏫a	erkek öğretmen	adam eğitmen meslek profesör	man teacher	instructor lecturer professor
+👩‍🏫a	kadın öğretmen	bayan eğitmen meslek profesör	woman teacher	instructor lecturer professor
+🧑‍⚖️a	hakim	adalet terazi yargıç	judge	justice law scales
+👨‍⚖️a	erkek hakim	adalet adam meslek terazi yargıç	man judge	justice law scales
+👩‍⚖️a	kadın hakim	adalet bayan insan meslek savcı terazi	woman judge	justice law scales
+🧑‍🌾a	çiftçi	bahçıvan rençper	farmer	gardener rancher
+👨‍🌾a	erkek çiftçi	adam bahçıvan çiftlik sahibi meslek	man farmer	gardener rancher
+👩‍🌾a	kadın çiftçi	bahçıvan bayan çiftlik sahibi meslek	woman farmer	gardener rancher
+🧑‍🍳a	aşçı	yemek pişirme	cook	chef
+👨‍🍳a	erkek aşçı	adam meslek şef yemek yapma	man cook	chef
+👩‍🍳a	kadın aşçı	bayan şef yemek yapma	woman cook	chef
+🧑‍🔧a	tamirci	elektrikçi tesisatçı	mechanic	electrician plumber tradesperson
+👨‍🔧a	erkek tamirci	adam elektrikçi esnaf meslek tesisatçı	man mechanic	electrician plumber tradesperson
+👩‍🔧a	kadın tamirci	bayan elektrikçi esnaf meslek tesisatçı	woman mechanic	electrician plumber tradesperson
+🧑‍🏭a	fabrika işçisi	işçi endüstri montaj sanayi	factory worker	assembly industrial
+👨‍🏭a	erkek fabrika işçisi	adam işçi meslek montaj sanayi	man factory worker	assembly industrial
+👩‍🏭a	kadın fabrika işçisi	bayan işçi meslek montaj sanayi	woman factory worker	assembly industrial
+🧑‍💼a	ofis çalışanı	iş beyaz yakalı yeri mimar müdür yönetici	office worker	architect business manager white collar
+👨‍💼a	erkek ofis çalışanı	adam beyaz yaka iş meslek mimar yönetici	man office worker	architect business manager white collar
+👩‍💼a	kadın ofis çalışanı	bayan beyaz yaka iş kadını işkadını meslek mimar yönetici	woman office worker	architect business manager white collar
+🧑‍🔬a	bilim insanı	biyolog fizikçi kimyacı kimyager	scientist	biologist chemist engineer mathematician physicist
+👨‍🔬a	erkek bilim insanı	adam adamı biyolog fizikçi kimyacı matematikçi meslek mühendis	man scientist	biologist chemist engineer mathematician physicist
+👩‍🔬a	kadın bilim insanı	bayan adamı biyolog fizikçi kimyacı matematikçi meslek mühendis	woman scientist	biologist chemist engineer mathematician physicist
+🧑‍💻a	teknoloji uzmanı	yazılımcı bilgisayar geliştirici kodlayıcı mucit teknolog yazılım	technologist	coder computer developer inventor software
+👨‍💻a	erkek teknoloji uzmanı	adam bilgisayar mühendisi geliştirici kodlayıcı meslek mucit mühendis programlamacı yazılım	man technologist	coder computer developer inventor software
+👩‍💻a	kadın teknoloji uzmanı	bayan geliştirici mühendis kodlayıcı meslek mucit yazılım	woman technologist	coder computer developer inventor software
+🧑‍🎤a	şarkıcı	aktör aktris gösterici star yıldız	singer	actor entertainer rock rockstar star
+👨‍🎤a	erkek şarkıcı	adam aktör gösterici meslek rock star	man singer	actor entertainer rock rockstar star
+👩‍🎤a	kadın şarkıcı	aktör bayan gösterici meslek rock star	woman singer	actor entertainer rock rockstar star
+🧑‍🎨a	ressam	sanatçı palet	artist	palette
+👨‍🎨a	erkek ressam	adam meslek palet sanatçı	man artist	palette
+👩‍🎨a	kadın ressam	bayan meslek palet sanatçı	woman artist	palette
+🧑‍✈️a	pilot	uçak	pilot	plane
+👨‍✈️a	erkek pilot	adam insan meslek uçak	man pilot	plane
+👩‍✈️a	kadın pilot	bayan meslek uçak	woman pilot	plane
+🧑‍🚀a	astronot	roket uzay	astronaut	rocket space
+👨‍🚀a	erkek astronot	adam meslek roket uzay	man astronaut	rocket space
+👩‍🚀a	kadın astronot	bayan meslek roket uzay	woman astronaut	rocket space
+🧑‍🚒a	itfaiyeci	itfaiye aracı	firefighter	fire firetruck
+👨‍🚒a	erkek itfaiyeci	adam itfaiye aracı meslek	man firefighter	fire firetruck
+👩‍🚒a	kadın itfaiyeci	bayan itfaiye aracı meslek	woman firefighter	fire firetruck
+👮a	polis memuru	ceza erkek görevli gözaltı kanun kişi kişiler meslek tutuklama yasa	police officer	apprehend arrest citation cop law over pulled undercover
+👮‍♂️a	erkek polis memuru	adam aynasız memur	man police officer	apprehend arrest citation cop law over pulled undercover
+👮‍♀️a	kadın polis memuru	aynasız bayan ceza gözaltı kanun kişi kolluk memur tutuklama vücut yasa	woman police officer	apprehend arrest citation cop law over pulled undercover
+🕵️a	dedektif	casus erkek hafiye meslek	detective	sleuth spy
+🕵️‍♂️a	erkek dedektif	adam casus hafiye	man detective	sleuth spy
+🕵️‍♀️a	kadın dedektif	bayan casus hafiye meslek	woman detective	sleuth spy
+💂a	muhafız	nöbetçi bekçi kişiler koruma görevlisi londra	guard	buckingham helmet london palace
+💂‍♂️a	erkek muhafız	adam	man guard	buckingham helmet london palace
+💂‍♀️a	kadın muhafız	bayan buckingham sarayı londra	woman guard	buckingham helmet london palace
+🥷a	ninja	asker dövüşçü gizli insan katana kavga kiralık katil saklı savaş suikast	ninja	assassin fight fighter hidden person secret skills sly soldier stealth war
+👷a	inşaat işçisi	işçi baret iş kişi kişiler meslek onarım tadilat tamirat vücut	construction worker	build fix hardhat hat man person rebuild remodel repair work
+👷‍♂️a	erkek inşaat işçisi	adam işçi	man construction worker	build fix hardhat hat rebuild remodel repair work
+👷‍♀️a	kadın inşaat işçisi	bayan insan işçi kask meslek	woman construction worker	build fix hardhat hat man rebuild remodel repair work
+🫅a	taç takmış insan	kral kraliçe asil kraliyet soylu taht	person with crown	monarch noble regal royal royalty
+🤴a	prens	insan kraliyet	prince	crown fairy fairytale fantasy king royal royalty tale
+👸a	prenses	insan kişiler kraliçe peri masalı	princess	crown fairy fairytale fantasy queen royal royalty tale
+👳a	sarıklı kişi	başörtüsü insan kişiler sarık erkek türban türbanlı vücut	person wearing turban	
+👳‍♂️a	sarıklı erkek	adam sarık	man wearing turban	
+👳‍♀️a	sarıklı kadın	bayan insan sarık türban türbanlı	woman wearing turban	
+👲a	çin şapkalı erkek	adam çinli şapkası olan gua pi mao takan kişiler meslek	person with skullcap	cap chinese gua guapi hat mao pi
+🧕a	başörtülü kadın	baş örtüsü insan türban türbanlı	woman with headscarf	bandana head hijab kerchief mantilla tichel
+🤵a	smokinli kişi	damat smokin adam simokin	person in tuxedo	formal wedding
+🤵‍♂️a	smokinli erkek	adam smokin	man in tuxedo	formal groom wedding
+🤵‍♀️a	smokinli kadın	smokin	woman in tuxedo	formal wedding
+👰a	duvaklı gelin	duvak evlilik kişiler	person with veil	wedding
+👰‍♂️a	duvaklı erkek	adam duvak	man with veil	wedding
+👰‍♀️a	duvaklı kadın	duvak	woman with veil	bride wedding
+🤰a	hamile kadın		pregnant woman	
+🫃a	hamile adam	gaz göbek göbekli iki canlı insan karnı şiş obur şişmiş	pregnant man	belly bloated full overeat
+🫄a	hamile kişi	çok yemek gaz göbek göbekli iki canlı insan karnı şiş obur şişmiş	pregnant person	belly bloated full overeat stuffed
+🤱a	emziren kadın	emzirme anne sütü bebek göğüs meme verme süt izni	breast-feeding	baby mom mother nursing woman
+👩‍🍼a	bebek emziren kadın	anne bakıcı bakım bakıcısı beslemek emzirme insan kucak sevgi yenidoğan	woman feeding baby	feed mom mother nanny newborn nursing
+👨‍🍼a	bebek emziren erkek	baba bakıcı bakıcılık bakıcısı beslemek emzirme insan kucak sevgi yenidoğan	man feeding baby	dad father feed nanny newborn nursing
+🧑‍🍼a	bebek emziren kişi	anne baba bakıcı bakıcılık bakıcısı beslemek emzirme erkek insan kadın yenidoğan	person feeding baby	feed nanny newborn nursing parent
+👼a	bebek melek	peri masalı yüz	baby angel	church face fairy fairytale fantasy tale
+🎅a	Noel Baba	yılbaşı insan kutlama santa claus	Santa Claus	celebration christmas fairy fantasy father holiday merry tale xmas
+🤶a	Noel Anne	insan annesi	Mrs. Claus	celebration christmas fairy fantasy holiday merry mother santa tale xmas
+🧑‍🎄a	cinsiyet belirtmeyen noel karakteri	christmas insan mutlu noeller yıllar baba figürü santa claus şapka tatil yılbaşı	Mx Claus	celebration christmas fairy fantasy holiday merry santa tale xmas
+🦸a	süper kahraman	iyi iyilik kurtarmak pelerin güç uçmak	superhero	good hero superpower
+🦸‍♂️a	erkek süper kahraman	iyi güç	man superhero	good hero superpower
+🦸‍♀️a	kadın süper kahraman	iyi güç	woman superhero	good hero heroine superpower
+🦹a	süper kötü	adam acımasız hain pelerin şeytani suçlu güç kahraman vampir zalim	supervillain	bad criminal evil superpower villain
+🦹‍♂️a	erkek süper kötü	şeytani suçlu güç	man supervillain	bad criminal evil superpower villain
+🦹‍♀️a	kadın süper kötü	şeytani suçlu güç	woman supervillain	bad criminal evil superpower villain
+🧙a	büyücü	büyü cadı sihir sihirbaz	mage	fantasy magic play sorcerer sorceress sorcery spell summon witch wizard
+🧙‍♂️a	erkek büyücü	sihirbaz	man mage	fantasy magic play sorcerer sorceress sorcery spell summon witch wizard
+🧙‍♀️a	kadın büyücü	cadı	woman mage	fantasy magic play sorcerer sorceress sorcery spell summon witch wizard
+🧚a	peri	kanat masal mitoloji oberon puck titania	fairy	fairytale fantasy myth person pixie tale wings
+🧚‍♂️a	erkek peri	oberon puck	man fairy	fairytale fantasy myth oberon person pixie puck tale wings
+🧚‍♀️a	kadın peri	titania	woman fairy	fairytale fantasy myth person pixie tale titania wings
+🧛a	vampir	drakula hortlak kan	vampire	blood dracula fangs halloween scary supernatural teeth undead
+🧛‍♂️a	erkek vampir	drakula hortlak	man vampire	blood fangs halloween scary supernatural teeth undead
+🧛‍♀️a	kadın vampir	hortlak	woman vampire	blood fangs halloween scary supernatural teeth undead
+🧜a	balık insan	denizkızı kadın deniz altı kızı mitoloji peri masalı poseidon su üç dişli çatal	merperson	creature fairytale folklore ocean sea siren trident
+🧜‍♂️a	balık adam		merman	creature fairytale folklore neptune ocean poseidon sea siren trident triton
+🧜‍♀️a	denizkızı	balık kadın	mermaid	creature fairytale folklore merwoman ocean sea siren trident
+🧝a	elf	legolas sihirli sivri kulak	elf	elves enchantment fantasy folklore magic magical myth
+🧝‍♂️a	erkek elf	sihirli	man elf	elves enchantment fantasy folklore magic magical myth
+🧝‍♀️a	kadın elf	sihirli	woman elf	elves enchantment fantasy folklore magic magical myth
+🧞	cin	alaaddin in sihirli lambası alaaddinin dilek lamba sihir	genie	djinn fantasy jinn lamp myth rub wishes
+🧞‍♂️	erkek cin		man genie	djinn fantasy jinn lamp myth rub wishes
+🧞‍♀️	kadın cin		woman genie	djinn fantasy jinn lamp myth rub wishes
+🧟	zombi	hortlak kişi kıyamet korku korkunç ürkünç yaşayan ölü yürüyen	zombie	apocalypse dead halloween horror scary undead walking
+🧟‍♂️	erkek zombi	hortlak yürüyen ölü	man zombie	apocalypse dead halloween horror scary undead walking
+🧟‍♀️	kadın zombi	hortlak yürüyen ölü	woman zombie	apocalypse dead halloween horror scary undead walking
+🧌	trol	canavar dev fantezi gerçek dışı hayali hulk ork peri masalı yaratık yeşil	troll	fairy fantasy monster tale trolling
+🫈	tüylü yaratık	dev efsanevi koca ayak orman yeti	hairy creature	bigfoot cryptid forest giant sasquatch woodwose yeti	378
+💆a	yüz masajı	masaj baş ağrısı gerginlik kişi yaptıran rahatlama salon spa terapi	person getting massage	face headache relax relaxing salon soothe spa tension therapy treatment
+💆‍♂️a	yüz masajı yaptıran erkek	adam masaj	man getting massage	face headache relax relaxing salon soothe spa tension therapy treatment
+💆‍♀️a	yüz masajı yaptıran kadın	bayan masaj	woman getting massage	face headache relax relaxing salon soothe spa tension therapy treatment
+💇a	saç kesimi	kesme bakım güzellik salonu kes kişi kuaför makas kestirme stili salon tarz	person getting haircut	barber beauty chop cosmetology cut groom hair parlor shears style
+💇‍♂️a	saç kestiren erkek	adam berber insan kesimi kestirmek	man getting haircut	barber beauty chop cosmetology cut groom hair parlor person shears style
+💇‍♀️a	saç kestiren kadın	bayan kesimi	woman getting haircut	barber beauty chop cosmetology cut groom hair parlor person shears style
+🚶a	yürüyen kişi	yürüme aylak gezinti salınma tempo vücut yaya adam yürüyüş	person walking	amble gait hike man pace pedestrian stride stroll walk
+🚶‍♂️a	yürüyen erkek	adam dolaşma yürüme	man walking	amble gait hike pace pedestrian stride stroll walk
+🚶‍♀️a	yürüyen kadın	bayan dolaşma yaya yürüme	woman walking	amble gait hike man pace pedestrian stride stroll walk
+🚶‍➡️a	yürüyen kişi: sağa dönük	aylak gezinti salınma tempo vücut yaya yürüme adam yürüyüş	person walking: facing right	amble gait hike man pace pedestrian stride stroll walk
+🚶‍♀️‍➡️a	yürüyen kadın: sağa dönük	bayan dolaşma yaya yürüme	woman walking: facing right	amble gait hike man pace pedestrian stride stroll walk
+🚶‍♂️‍➡️a	yürüyen erkek: sağa dönük	adam dolaşma yürüme	man walking: facing right	amble gait hike pace pedestrian stride stroll walk
+🧍a	ayakta duran kişi	durma	person standing	stand
+🧍‍♂️a	ayakta duran erkek	adam	man standing	stand
+🧍‍♀️a	ayakta duran kadın		woman standing	stand
+🧎a	diz çöken kişi	çökme dizler	person kneeling	kneel knees
+🧎‍♂️a	diz çöken erkek	adam	man kneeling	kneel knees
+🧎‍♀️a	diz çöken kadın		woman kneeling	kneel knees
+🧎‍➡️a	diz çöken kişi: sağa dönük	çökme dizler	person kneeling: facing right	kneel knees
+🧎‍♀️‍➡️a	diz çöken kadın: sağa dönük		woman kneeling: facing right	kneel knees
+🧎‍♂️‍➡️a	diz çöken erkek: sağa dönük	adam	man kneeling: facing right	kneel knees
+🧑‍🦯a	görme engelli bastonlu kişi	erişilebilirlik kör	person with white cane	accessibility blind probing
+🧑‍🦯‍➡️a	görme engelli bastonlu kişi: sağa dönük	erişilebilirlik kör	person with white cane: facing right	accessibility blind probing
+👨‍🦯a	görme engelli bastonlu erkek	erişilebilirlik	man with white cane	accessibility blind probing
+👨‍🦯‍➡️a	görme engelli bastonlu erkek: sağa dönük	erişilebilirlik	man with white cane: facing right	accessibility blind probing
+👩‍🦯a	görme engelli bastonlu kadın	erişilebilirlik	woman with white cane	accessibility blind probing
+👩‍🦯‍➡️a	görme engelli bastonlu kadın: sağa dönük	erişilebilirlik	woman with white cane: facing right	accessibility blind probing
+🧑‍🦼a	elektrikli tekerlekli sandalyede kişi	erişilebilirlik sandalye	person in motorized wheelchair	accessibility
+🧑‍🦼‍➡️a	elektrikli tekerlekli sandalyede kişi: sağa dönük	erişilebilirlik sandalye	person in motorized wheelchair: facing right	accessibility
+👨‍🦼a	elektrikli tekerlekli sandalyede erkek	erişilebilirlik sandalye	man in motorized wheelchair	accessibility
+👨‍🦼‍➡️a	elektrikli tekerlekli sandalyede erkek: sağa dönük	erişilebilirlik sandalye	man in motorized wheelchair: facing right	accessibility
+👩‍🦼a	elektrikli tekerlekli sandalyede kadın	erişilebilirlik sandalye	woman in motorized wheelchair	accessibility
+👩‍🦼‍➡️a	elektrikli tekerlekli sandalyede kadın: sağa dönük	erişilebilirlik sandalye	woman in motorized wheelchair: facing right	accessibility
+🧑‍🦽a	tekerlekli sandalyede kişi	erişilebilirlik sandalye	person in manual wheelchair	accessibility
+🧑‍🦽‍➡️a	tekerlekli sandalyede kişi: sağa dönük	erişilebilirlik sandalye	person in manual wheelchair: facing right	accessibility
+👨‍🦽a	tekerlekli sandalyede erkek	erişilebilirlik sandalye	man in manual wheelchair	accessibility
+👨‍🦽‍➡️a	tekerlekli sandalyede erkek: sağa dönük	erişilebilirlik sandalye	man in manual wheelchair: facing right	accessibility
+👩‍🦽a	tekerlekli sandalyede kadın	erişilebilirlik sandalye	woman in manual wheelchair	accessibility
+👩‍🦽‍➡️a	tekerlekli sandalyede kadın: sağa dönük	erişilebilirlik sandalye	woman in manual wheelchair: facing right	accessibility
+🏃a	koşan kişi	koşma acele çabuk hızlı koşu koşucu maraton spor vücut yarış	person running	fast hurry marathon move quick race racing run rush speed
+🏃‍♂️a	koşan erkek	adam koşma maraton yarış	man running	fast hurry marathon move quick race racing run rush speed
+🏃‍♀️a	koşan kadın	bayan koşma maraton yarış	woman running	fast hurry marathon move quick race racing run rush speed
+🏃‍➡️a	koşan kişi: sağa dönük	acele çabuk hızlı koşu koşucu maraton spor vücut yarış	person running: facing right	fast hurry marathon move quick race racing run rush speed
+🏃‍♀️‍➡️a	koşan kadın: sağa dönük	bayan koşma maraton yarış	woman running: facing right	fast hurry marathon move quick race racing run rush speed
+🏃‍♂️‍➡️a	koşan erkek: sağa dönük	adam koşma maraton yarış	man running: facing right	fast hurry marathon move quick race racing run rush speed
+🧑‍🩰a	bale dansçısı	dansçı	ballet dancer	
+💃a	dans eden kadın	dansçı festival kişiler meslek tango	woman dancing	dance dancer elegant festive flair flamenco groove let salsa tango	377
+🕺a	dans eden adam	erkek meslek	man dancing	dance dancer elegant festive flair flamenco groove let salsa tango
+🕴️a	havalanan takım elbiseli adam	erkek iş işadamı elbise yukarıda süzülen adamı	person in suit levitating	business
+👯a	tavşan kulaklı kişiler	dans parti aynısı dansçı ikiz kadın ruh ikizi kulak kulaklar vücut	people with bunny ears	bestie bff counterpart dancer double ear identical pair party partying soulmate twin twinsies
+👯‍♂️a	tavşan kulaklı erkekler	adam dans eden dansçı erkek partiye katılan katılma kulak	men with bunny ears	bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies
+👯‍♀️a	tavşan kulaklı kadınlar	bayan dansçı kadın partiye katılma kulak	women with bunny ears	bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies
+🧖a	buhar odasındaki kişi	sauna banyosu odası hamam rahatlamak	person in steamy room	day luxurious pamper relax sauna spa steam steambath unwind
+🧖‍♂️a	buhar odasındaki erkek	odası sauna	man in steamy room	day luxurious pamper relax sauna spa steam steambath unwind
+🧖‍♀️a	buhar odasındaki kadın	odası sauna	woman in steamy room	day luxurious pamper relax sauna spa steam steambath unwind
+🧗a	dağcı kişi	tırmanma dağ kaya tırmanışı tırmanıcı tırmanmak	person climbing	climb climber mountain rock scale up
+🧗‍♂️a	dağcı erkek		man climbing	climb climber mountain rock scale up
+🧗‍♀️a	dağcı kadın		woman climbing	climb climber mountain rock scale up
+🤺	eskrimci	birey eskrim kılıç spor	person fencing	fencer sword
+🏇a	at yarışı	jokey spor yarış atı	horse racing	jockey racehorse riding sport
+⛷️	kayakçı	kayak kar	skier	ski snow
+🏂a	snowbordçu	snowboard kar kayağı yapan yapmak spor	snowboarder	ski snow snowboard sport
+🏌️a	golf oynayan kişi	sahası sopası golfçü top vücut vuruş	person golfing	ball birdie caddy driving golf green pga putt range tee
+🏌️‍♂️a	golf oynayan erkek	adam	man golfing	ball birdie caddy driving golf green pga putt range tee
+🏌️‍♀️a	golf oynayan kadın	bayan gol	woman golfing	ball birdie caddy driving golf green pga putt range tee
+🏄a	sörf yapan kişi	dalga sörfü erkek sörfçü okyanus plaj sahil spor vücut	person surfing	beach ocean sport surf surfer swell waves
+🏄‍♂️a	sörf yapan erkek	adam	man surfing	beach ocean sport surf surfer swell waves
+🏄‍♀️a	sörf yapan kadın	bayan	woman surfing	beach ocean person sport surf surfer swell waves
+🚣a	sandalda kürek çeken kişi	göl ırmak kano kayık erkek nehir sandal taşıt tekne	person rowing boat	canoe cruise fishing lake oar paddle raft river row rowboat
+🚣‍♂️a	sandalda kürek çeken erkek	adam kayık sandal	man rowing boat	canoe cruise fishing lake oar paddle raft river row rowboat
+🚣‍♀️a	sandalda kürek çeken kadın	bayan kayık sandal	woman rowing boat	canoe cruise fishing lake oar paddle raft river row rowboat
+🏊a	yüzen kişi	yüzme antrenman hareket havuz serbest stil spor triatlon vücut yüzücü	person swimming	freestyle sport swim swimmer triathlon
+🏊‍♂️a	yüzen erkek	adam yüzme	man swimming	freestyle sport swim swimmer triathlon
+🏊‍♀️a	yüzen kadın	bayan yüzme	woman swimming	freestyle man sport swim swimmer triathlon
+⛹️a	top sektiren kişi	basketbol atletik basketbolcu spor sporcu sürme vücut	person bouncing ball	athletic basketball championship dribble net player throw
+⛹️‍♂️a	top sektiren erkek	adam	man bouncing ball	athletic basketball championship dribble net player throw
+⛹️‍♀️a	top sektiren kadın	basketbol basketbolcu bayan	woman bouncing ball	athletic basketball championship dribble net player throw
+🏋️a	ağırlık kaldıran kişi	halter spor kaldırma antrenman erkek halterci vücut	person lifting weights	barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout
+🏋️‍♂️a	ağırlık kaldıran erkek	adam	man lifting weights	barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout
+🏋️‍♀️a	ağırlık kaldıran kadın	bayan halter	woman lifting weights	barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout
+🚴a	bisiklet süren kişi	antrenman sürücüsü bisikletçi hareket spor vücut	person biking	bicycle bicyclist bike cycle cyclist riding sport
+🚴‍♂️a	bisiklet süren erkek	adam sürme bisikletçi	man biking	bicycle bicyclist bike cycle cyclist riding sport
+🚴‍♀️a	bisiklet süren kadın	bayan sürme bisikletçi	woman biking	bicycle bicyclist bike cycle cyclist riding sport
+🚵a	dağ bisikletçisi	bisikleti antrenman atletik bisiklet bisikletçi kişi spor sürüş vücut	person mountain biking	bicycle bicyclist bike cycle cyclist riding sport
+🚵‍♂️a	dağ bisikleti süren erkek	adam bisiklet sürme bisikletçi	man mountain biking	bicycle bicyclist bike cycle cyclist riding sport
+🚵‍♀️a	dağ bisikleti süren kadın	bayan bisiklet sürme bisikletçi	woman mountain biking	bicycle bicyclist bike cycle cyclist riding sport
+🤸a	perende atan kişi	takla aktif birey jimnastik spor yanlamasına	person cartwheeling	active cartwheel excited flip gymnastics happy somersault
+🤸‍♂️a	perende atan erkek	adam çember hareketi jimnastik kişi spor	man cartwheeling	active cartwheel excited flip gymnastics happy somersault
+🤸‍♀️a	perende atan kadın	aktif bayan çember hareketi heyecanlı jimnastik kişi mutlu neşe oyun sevinç spor	woman cartwheeling	active cartwheel excited flip gymnastics happy somersault
+🤼a	güreşen kişiler	güreş birey dövüş düello minderi güreşçi güreşçilik kişi spor vücut	people wrestling	combat duel grapple ring tournament wrestle
+🤼‍♂️a	güreş yapan erkek	adam antrenman dövüş düello er meydanı kişi kırkpınar spor	men wrestling	combat duel grapple ring tournament wrestle
+🤼‍♀️a	güreş yapan kadın	bayan dövüş er meydanı turnuvası güreşçi kişi kırkpınar spor vücut	women wrestling	combat duel grapple ring tournament wrestle
+🤽a	su topu	antrenman birey havuz kişi spor sporları top vücut yüzme	person playing water polo	sport swimming waterpolo
+🤽‍♂️a	su topu oynayan erkek	adam antrenman havuz kişi spor sporu top vücut	man playing water polo	sport swimming waterpolo
+🤽‍♀️a	su topu oynayan kadın	antrenman bayan havuz kişi spor sporları vücut yüzme	woman playing water polo	sport swimming waterpolo
+🤾a	hentbol	atış atletik birey el kişi spor top vücut	person playing handball	athletics ball catch chuck hurl lob pitch sport throw toss
+🤾‍♂️a	hentbol oynayan erkek	adam spor	man playing handball	athletics ball catch chuck hurl lob pitch sport throw toss
+🤾‍♀️a	hentbol oynayan kadın	antrenman atış atletik bayan kişi spor top vücut	woman playing handball	athletics ball catch chuck hurl lob pitch sport throw toss
+🤹a	jonglör	hokkabaz aynı anda birçok iş yapma denge el becerisi hokkabazlık jonglörlük kişi top çeviren erkek çevirme vücut yetenek	person juggling	act balance balancing handle juggle manage multitask skill
+🤹‍♂️a	jonglör erkek	adam aynı anda birçok iş denge hokkabaz hokkabazlık top çevirme vücut	man juggling	act balance balancing handle juggle manage multitask skill
+🤹‍♀️a	jonglör kadın	aynı anda birçok iş bayan hokkabazlık yapan	woman juggling	act balance balancing handle juggle manage multitask skill
+🧘a	lotus pozisyonundaki kişi	yoga meditasyon bağdaş kurmak pozisyonu rahatlamak	person in lotus position	cross legged legs meditation peace relax serenity yoga yogi zen
+🧘‍♂️a	lotus pozisyonundaki erkek	meditasyon yoga	man in lotus position	cross legged legs meditation peace relax serenity yoga yogi zen
+🧘‍♀️a	lotus pozisyonundaki kadın	meditasyon yoga	woman in lotus position	cross legged legs meditation peace relax serenity yoga yogi zen
+🛀a	banyo yapan kişi	küvet	person taking bath	bathtub tub
+🛌a	yatakta yatan kişi	yatak uyku gece insan iyi geceler uykular kestirme otel saati uyumak yatmak zzz	person in bed	bedtime good goodnight hotel nap night sleep tired zzz
+🧑‍🤝‍🧑	el ele tutuşan insanlar	çift kişi tutmak eller	people holding hands	bae bestie bff couple dating flirt friends hand hold twins
+👭a	el ele tutuşan kadınlar	kız arkadaşlar arkadaş çift dost iki kadın kanki kişiler kızkardeşler	women holding hands	bae bestie bff couple dating flirt friends girls hand hold sisters twins
+👫a	el ele tutuşan erkek ve kadın	çift kız kişiler sevgili	woman and man holding hands	bae bestie bff couple dating flirt friends hand hold twins
+👬a	el ele tutuşan erkekler	erkek arkadaşlar çift iki ikizler kişiler	men holding hands	bae bestie bff boys brothers couple dating flirt friends hand hold twins
+💏a	öpücük	öpüşme aşk kişiler romantizm seni seviyorum yıldönümü	kiss	anniversary babe bae couple date dating heart love mwah person romance together xoxo
+👩‍❤️‍💋‍👨a	öpücük: kadın erkek	aşk kişiler öpüşme romantizm seni seviyorum yıldönümü	kiss: woman, man	anniversary babe bae couple date dating heart love mwah person romance together xoxo
+👨‍❤️‍💋‍👨a	öpücük: erkek erkek	aşk kişiler öpüşme romantizm seni seviyorum yıldönümü	kiss: man, man	anniversary babe bae couple date dating heart love mwah person romance together xoxo
+👩‍❤️‍💋‍👩a	öpücük: kadın kadın	aşk kişiler öpüşme romantizm seni seviyorum yıldönümü	kiss: woman, woman	anniversary babe bae couple date dating heart love mwah person romance together xoxo
+💑a	kalpli çift	aşıklar aşk kadın erkek kalp kişiler romantizm	couple with heart	anniversary babe bae dating kiss love person relationship romance together you
+👩‍❤️‍👨a	kalpli çift: kadın erkek	aşk kalp kişiler romantizm	couple with heart: woman, man	anniversary babe bae dating kiss love person relationship romance together you
+👨‍❤️‍👨a	kalpli çift: erkek erkek	aşk kadın kalp kişiler romantizm	couple with heart: man, man	anniversary babe bae dating kiss love person relationship romance together you
+👩‍❤️‍👩a	kalpli çift: kadın kadın	aşk erkek kalp kişiler romantizm	couple with heart: woman, woman	anniversary babe bae dating kiss love person relationship romance together you
+👨‍👩‍👦	aile: erkek kadın erkek çocuk	anne baba bir kişiler	family: man, woman, boy	child
+👨‍👩‍👧	aile: erkek kadın kız çocuk	anne baba bir kişiler	family: man, woman, girl	child
+👨‍👩‍👧‍👦	aile: erkek kadın kız çocuk erkek çocuk	anne baba bir kişiler	family: man, woman, girl, boy	child
+👨‍👩‍👦‍👦	aile: erkek kadın erkek çocuk erkek çocuk	anne baba bir kişiler	family: man, woman, boy, boy	child
+👨‍👩‍👧‍👧	aile: erkek kadın kız çocuk kız çocuk	anne baba bir kişiler	family: man, woman, girl, girl	child
+👨‍👨‍👦	aile: erkek erkek erkek çocuk	anne baba bir kadın kişiler	family: man, man, boy	child
+👨‍👨‍👧	aile: erkek erkek kız çocuk	anne baba bir kadın kişiler	family: man, man, girl	child
+👨‍👨‍👧‍👦	aile: erkek erkek kız çocuk erkek çocuk	anne baba bir kadın kişiler	family: man, man, girl, boy	child
+👨‍👨‍👦‍👦	aile: erkek erkek erkek çocuk erkek çocuk	anne baba bir kadın kişiler	family: man, man, boy, boy	child
+👨‍👨‍👧‍👧	aile: erkek erkek kız çocuk kız çocuk	anne baba bir kadın kişiler	family: man, man, girl, girl	child
+👩‍👩‍👦	aile: kadın kadın erkek çocuk	anne baba bir kişiler	family: woman, woman, boy	child
+👩‍👩‍👧	aile: kadın kadın kız çocuk	anne baba bir erkek kişiler	family: woman, woman, girl	child
+👩‍👩‍👧‍👦	aile: kadın kadın kız çocuk erkek çocuk	anne baba bir kişiler	family: woman, woman, girl, boy	child
+👩‍👩‍👦‍👦	aile: kadın kadın erkek çocuk erkek çocuk	anne baba bir kişiler	family: woman, woman, boy, boy	child
+👩‍👩‍👧‍👧	aile: kadın kadın kız çocuk kız çocuk	anne baba bir erkek kişiler	family: woman, woman, girl, girl	child
+👨‍👦	aile: erkek erkek çocuk	anne baba bir kadın kişiler	family: man, boy	child
+👨‍👦‍👦	aile: erkek erkek çocuk erkek çocuk	anne baba bir kadın kişiler	family: man, boy, boy	child
+👨‍👧	aile: erkek kız çocuk	anne baba bir kadın kişiler	family: man, girl	child
+👨‍👧‍👦	aile: erkek kız çocuk erkek çocuk	anne baba bir kadın kişiler	family: man, girl, boy	child
+👨‍👧‍👧	aile: erkek kız çocuk kız çocuk	anne baba bir kadın kişiler	family: man, girl, girl	child
+👩‍👦	aile: kadın erkek çocuk	anne baba bir kişiler	family: woman, boy	child
+👩‍👦‍👦	aile: kadın erkek çocuk erkek çocuk	anne baba bir kişiler	family: woman, boy, boy	child
+👩‍👧	aile: kadın kız çocuk	anne baba bir erkek kişiler	family: woman, girl	child
+👩‍👧‍👦	aile: kadın kız çocuk erkek çocuk	anne baba bir kişiler	family: woman, girl, boy	child
+👩‍👧‍👧	aile: kadın kız çocuk kız çocuk	anne baba bir erkek kişiler	family: woman, girl, girl	child
+🗣️	konuşan kişi	bağırma kafa konuşma profil siluet yüz	speaking head	face silhouette speak	706
+👤	siluet büst	kişi kişiler	bust in silhouette	mysterious shadow
+👥	siluet büstler	kişiler büst	busts in silhouette	bff bust everyone friend friends people
+🫂	kucaklaşan insanlar	sarılma aşk elveda hoşçakal insan kucaklaşma merhaba sağol sevgi teşekkür teselli veda	people hugging	comfort embrace farewell friendship goodbye hello hug love thanks	707
+👪	aile	anne baba bir erkek kadın çocuk kişiler	family	child
+🧑‍🧑‍🧒	aile: yetişkin, yetişkin, çocuk		family: adult, adult, child	
+🧑‍🧑‍🧒‍🧒	aile: yetişkin, yetişkin, çocuk, çocuk		family: adult, adult, child, child	
+🧑‍🧒	aile: yetişkin, çocuk		family: adult, child	
+🧑‍🧒‍🧒	aile: yetişkin, çocuk, çocuk		family: adult, child, child	
+👣	ayak izi	gövde iz	footprints	barefoot clothing footprint omw print walk	705
+🫆	parmak izi	adli tıp güvenlik kimlik	fingerprint	clue crime detective forensics identity mystery print safety trace	704
 #3
-🐵	maymun	monkey face
-🐒	maymun	monkey
-🦍	goril	gorilla
-🦧	orangutan	orangutan
-🐶	köpek	dog face
-🐕	köpek	dog
-🐩	kaniş	poodle
-🐺	kurt	wolf face
-🦊	tilki	fox face
-🦝	rakun	raccoon
-🐱	kedi	cat face
-🐈	kedi	cat
-🐈‍⬛	kara kedi	cat black large square
-🦁	aslan	lion face
-🐯	kaplan	tiger face
-🐅	kaplan	tiger
-🐆	leopar	leopard
-🐴	at	horse face
-🫎	geyik	moose
-🫏	eşek	donkey
-🐎	at	horse
-🦄	tek boynuzlu at	unicorn face
-🦓	zebra	zebra face
-🦌	geyik	deer
-🦬	bizon	bison
-🐮	inek	cow face
-🐂	öküz	ox
-🐃	manda	water buffalo
-🐄	inek	cow
-🐷	domuz	pig face
-🐖	domuz	pig
-🐗	yaban domuzu	boar
-🐏	koç	ram
-🐑	koyun	sheep
-🐐	keçi	goat
-🐪	deve	dromedary camel
-🐫	deve	bactrian camel
-🦙	lama	llama
-🦒	zürafa	giraffe face
-🐘	fil	elephant
-🦣	mamut	mammoth
-🦏	gergedan	rhinoceros
-🦛	su aygırı	hippopotamus
-🐭	fare	mouse face
-🐁	fare	mouse
-🐀	sıçan	rat
-🐹	hamster	hamster face
-🐰	tavşan	rabbit face
-🐇	tavşan	rabbit
-🐿️	sincap	chipmunk
-🦫	kunduz	beaver
-🦔	kirpi	hedgehog
-🦇	yarasa	bat
-🐻	ayı	bear face
-🐻‍❄️	kutup ayısı	bear face snowflake
-🐨	koala	koala
-🐼	panda	panda face
-🦥	tembel hayvan	sloth
-🦦	su samuru	otter
-🦨	kokarca	skunk
-🦘	kanguru	kangaroo
-🦡	porsuk	badger
-🐾	pati	paw prints
-🦃	hindi	turkey
-🐔	tavuk	chicken
-🐓	horoz	rooster
-🐣	civciv	hatching chick
-🐤	civciv	baby chick
-🐥	civciv	front-facing baby chick
-🐦	kuş	bird
-🐧	penguen	penguin
-🕊️	güvercin barış	dove of peace
-🦅	kartal	eagle
-🦆	ördek	duck
-🦢	kuğu	swan
-🦉	baykuş	owl
-🦤	dodo	dodo
-🪶	tüy	feather
-🦩	flamingo	flamingo
-🦚	tavus kuşu	peacock
-🦜	papağan	parrot
-🪽	kanat	wing
-🐦‍⬛	karga	bird black large square
-🪿	kaz	goose
-🐸	kurbağa	frog face
-🐊	timsah	crocodile
-🐢	kaplumbağa	turtle
-🦎	kertenkele	lizard
-🐍	yılan	snake
-🐲	ejderha	dragon face
-🐉	ejderha	dragon
-🦕	dinozor	sauropod
-🦖	dinozor	t-rex
-🐳	balina	spouting whale
-🐋	balina	whale
-🐬	yunus	dolphin
-🦭	fok	seal
-🐟	balık	fish
-🐠	balık	tropical fish
-🐡	balon balığı	blowfish
-🦈	köpekbalığı	shark
-🐙	ahtapot	octopus
-🐚	deniz kabuğu	spiral shell
-🪸	mercan	coral
-🪼	denizanası	jellyfish
-🐌	salyangoz	snail
-🦋	kelebek	butterfly
-🐛	tırtıl böcek	bug
-🐜	karınca	ant
-🐝	arı	honeybee
-🪲	böcek	beetle
-🐞	uğur böceği	lady beetle
-🦗	çekirge	cricket
-🪳	hamamböceği	cockroach
-🕷️	örümcek	spider
-🕸️	örümcek ağı	spider web
-🦂	akrep	scorpion
-🦟	sivrisinek	mosquito
-🪰	sinek	fly
-🪱	solucan	worm
-🦠	mikrop virüs	microbe
-💐	çiçek buket	bouquet
-🌸	kiraz çiçeği	cherry blossom
-💮	çiçek	white flower
-🪷	nilüfer	lotus
-🏵️	rozet	rosette
-🌹	gül	rose
-🥀	solmuş gül	wilted flower
-🌺	çiçek	hibiscus
-🌻	ayçiçeği	sunflower
-🌼	papatya	blossom
-🌷	lale	tulip
-🪻	sümbül	hyacinth
-🌱	filiz	seedling
-🪴	saksı bitki	potted plant
-🌲	çam ağaç	evergreen tree
-🌳	ağaç	deciduous tree
-🌴	palmiye	palm tree
-🌵	kaktüs	cactus
-🌾	başak	ear of rice
-🌿	ot bitki	herb
-☘️	yonca	shamrock
-🍀	dört yapraklı yonca şans	four leaf clover
-🍁	akçaağaç yaprak sonbahar	maple leaf
-🍂	sonbahar yaprak	fallen leaf
-🍃	yaprak rüzgar	leaf fluttering in wind
-🪹	yuva	empty nest
-🪺	yuva yumurta	nest with eggs
-🍄	mantar	mushroom
-🌑	yeni ay	new moon symbol
-🌒	ay	waxing crescent moon symbol
-🌓	yarım ay	first quarter moon symbol
-🌔	ay	waxing gibbous moon symbol
-🌕	dolunay	full moon symbol
-🌖	ay	waning gibbous moon symbol
-🌗	yarım ay	last quarter moon symbol
-🌘	ay	waning crescent moon symbol
-🌙	hilal ay gece	crescent moon
-🌚	ay yüz	new moon with face
-🌛	ay	first quarter moon with face
-🌜	ay	last quarter moon with face
-🌡️	termometre sıcaklık	thermometer
-☀️	güneş	black sun with rays
-🌝	dolunay yüz	full moon with face
-🌞	güneş yüz	sun with face
-🪐	gezegen satürn	ringed planet
-⭐	yıldız	white medium star
-🌟	parlak yıldız	glowing star
-🌠	kayan yıldız dilek	shooting star
-🌌	samanyolu galaksi	milky way
-☁️	bulut	cloud
-⛅	parçalı bulutlu	sun behind cloud
-⛈️	fırtına	thunder cloud and rain
-🌤️	az bulutlu	white sun with small cloud
-🌥️	bulutlu	white sun behind cloud
-🌦️	yağmur güneş	white sun behind cloud with rain
-🌧️	yağmur	cloud with rain
-🌨️	kar	cloud with snow
-🌩️	şimşek	cloud with lightning
-🌪️	hortum	cloud with tornado
-🌫️	sis	fog
-🌬️	rüzgar	wind blowing face
-🌀	girdap	cyclone
-🌈	gökkuşağı	rainbow
-🌂	şemsiye	closed umbrella
-☂️	şemsiye	umbrella
-☔	şemsiye yağmur	umbrella with rain drops
-⚡	şimşek elektrik	high voltage sign
-❄️	kar tanesi kış	snowflake
-☃️	kardan adam	snowman
-⛄	kardan adam	snowman without snow
-☄️	kuyruklu yıldız	comet
-🔥	ateş yanıyor	fire
-💧	damla su	droplet
-🌊	dalga deniz	water wave
-✨	parıltı	sparkles
-🎄	yılbaşı ağacı noel	christmas tree
+🐵	maymun yüzü	hayvan komik meraklı muz neşeli yüz	monkey face	animal banana
+🐒	maymun	hayvan muz orman	monkey	animal banana	301
+🦍	goril	hayvan	gorilla	animal	300
+🦧	orangutan	hayvan maymun	orangutan	animal ape monkey	299
+🐶	köpek yüzü	hayvan yüz	dog face	adorbs animal pet puppies puppy
+🐕	köpek	hav hayvan kuçu süs köpeği	dog	animal animals dogs pet	312
+🦮	rehber köpek	erişilebilirlik görme engelli	guide dog	accessibility animal blind	311
+🐕‍🦺	yardımcı köpek	erişilebilirlik rehber rehberlik yardım	service dog	accessibility animal assistance	310
+🐩	kaniş	hayvan köpek	poodle	animal dog fluffy	313
+🐺	kurt	hayvan yüzü orman yüz	wolf	animal face	329
+🦊	tilki	akıllı hayvan kurnaz yüzü yüz	fox	animal face	326
+🦝	rakun	gri hayvan meraklı sinsi	raccoon	animal curious sly	297
+🐱	kedi yüzü	ev hayvanı hayvan miyav mındık mırnav pisi şirin yüz	cat face	animal kitten kitty pet
+🐈	kedi	hayvan pisi sarman	cat	animal animals cats kitten pet
+🐈‍⬛	kara kedi	cadılar bayramı halloween hayvan miyav uğursuz	black cat	animal feline halloween meow unlucky
+🦁	aslan	yüzü burç hayvan ormanların kralı yüz	lion	alpha animal face leo mane order rawr roar safari strong zodiac	330
+🐯	kaplan yüzü	büyük kedi etobur hayvan kedigiller vahşi yüz	tiger face	animal big cat predator
+🐅	kaplan	büyük kedi etobur hayvanat bahçesi kedigiller vahşi	tiger	animal big cat predator zoo	302
+🐆	leopar	büyük kedi hayvan hayvanat bahçesi kedigiller vahşi	leopard	animal big cat predator zoo
+🐴	at yüzü	hayvan yüz	horse face	animal dressage equine farm horses
+🫎	sığın	geyik boynuz boynuzlar elk boynuzları hayvan memeli mus	moose	alces animal antlers elk mammal
+🫏	eşek	hayvan inatçı katır memeli merkep sıpa	donkey	animal ass burro hinny mammal mule stubborn	307
+🐎	at	hayvan yarış atı	horse	animal equestrian farm racehorse racing	308
+🦄	tek boynuzlu at	hayal hayvan sihirli boynuz unicorn yüz	unicorn	face	324
+🦓	zebra	çizgili hayvan hızlı şeritli	zebra	animal stripe
+🦌	geyik	boynuz hayvan orman ren geyiği	deer	animal
+🦬	bizon	boynuz bufalo hayvan sürü	bison	animal buffalo herd wisent
+🐮	inek yüzü	hayvan yüz	cow face	animal farm milk moo	325
+🐂	öküz	boğa burcu burçlar çiftlik hayvan	ox	animal animals bull farm taurus zodiac	306
+🐃	manda	buffalo hayvan su	water buffalo	animal zoo
+🐄	inek	büyükbaş hayvan çiftlik siyah beyaz süt	cow	animal animals farm milk moo
+🐷	domuz yüzü	hayvan yüz	pig face	animal bacon farm pork
+🐖	domuz	çiftlik dişi pembe şişko	pig	animal bacon farm pork sow	309
+🐗	yaban domuzu	domuz hayvan inatçı	boar	animal pig
+🐽	domuz burnu	burun hayvan yüz	pig nose	animal face farm smell snout
+🐏	koç	burç hayvan burcu orman	ram	animal aries horns male sheep zodiac zoo
+🐑	koyun	çiftlik dişi küçük baş hayvan yün	ewe	animal baa farm female fluffy lamb sheep wool
+🐐	keçi	burçlar çiftlik hayvan koç oğlak burcu peynir süt	goat	animal capricorn farm milk zodiac	305
+🐪	deve	hayvan hecin devesi hörgüç	camel	animal desert dromedary hump one
+🐫	iki hörgüçlü deve	çöl hayvan hörgüç kinci sahara	two-hump camel	animal bactrian desert
+🦙	lama	alpaka beyaz guanako hayvan sevimli tatlı vikunya yün	llama	alpaca animal guanaco vicuña wool
+🦒	zürafa	hayvan noktalar puanlar uzun	giraffe	animal spots
+🐘	fil	hayvan safari	elephant	animal
+🦣	mamut	büyük diş fil dişi hayvan nesli tükenen soyu yünlü	mammoth	animal extinction large tusk wooly
+🦏	gergedan	afrika hayvan safari	rhinoceros	animal
+🦛	hipopotam	su aygırı çamur hayvan hipo mor sevimli	hippopotamus	animal hippo
+🐭	fare yüzü	hayvan sıçan yüz	mouse face	animal
+🐁	fare	beyaz fil hayvan kemirgen	mouse	animal animals
+🐀	sıçan	hayvan kemirgen lağım faresi	rat	animal	314
+🐹	hamster	evcil hayvan yüzü kemirgen yüz	hamster	animal face pet
+🐰	tavşan yüzü	havuç hayvan kemirgen yüz	rabbit face	animal bunny pet
+🐇	tavşan	diş havuç hayvan kemirgen pamuk şirin zıp	rabbit	animal bunny pet	315
+🐿️	sincap	fındık	chipmunk	animal squirrel	298
+🦫	kunduz	baraj diş hayvan kemirgen kemirmek kuyruk	beaver	animal dam teeth
+🦔	kirpi	diken dikenli hayvan şirin	hedgehog	animal spiny	296
+🦇	yarasa	drakula hayvan kan emen kanatlı kuş mağara siyah vampir	bat	animal vampire	294
+🐻	ayı	yüzü hayvan orman yüz	bear	animal face grizzly growl honey	328
+🐻‍❄️	kutup ayısı	arktik ayı beyaz	polar bear	animal arctic white
+🐨	koala	hayvan ayısı	koala	animal australia bear down face marsupial under
+🐼	panda	bambu hayvan yüzü tembel yüz	panda	animal bamboo face	327
+🦥	tembel hayvan	yavaş	sloth	lazy slow	304
+🦦	su samuru	balık avlayan oyuncu	otter	animal fishing playful	295
+🦨	kokarca	kokan	skunk	animal stink
+🦘	kanguru	avustralya hayvan kese keseli kulak memeli otçul sıçrama yavru zıplamak	kangaroo	animal joey jump marsupial	303
+🦡	porsuk	bal porsuğu bela hayvan sevimli	badger	animal honey pester
+🐾	pençe izi	pati hayvan iz	paw prints	feet paws print	254
+🦃	hindi	hayvan kuş şükran günü	turkey	bird gobble thanksgiving
+🐔	tavuk	hayvan kuş	chicken	animal bird ornithology
+🐓	horoz	hayvan kuş	rooster	animal bird ornithology	291
+🐣	yumurtadan çıkan civciv	hayvan kuluçka tavuğu piliç tavuk yavru	hatching chick	animal baby bird egg	290
+🐤	civciv	başı hayvan piliç tavuk yavru	baby chick	animal bird ornithology	289
+🐥	önden civciv	hayvan piliç sarı şirin tavuk yavru yüzü dönük	front-facing baby chick	animal bird newborn ornithology	288
+🐦	kuş	hayvan	bird	animal ornithology	293
+🐧	penguen	antartika buz hayvan soğuk	penguin	animal antarctica bird ornithology	280
+🕊️	güvercin	barış beyaz kuş uçma	dove	bird fly ornithology peace	285
+🦅	kartal	amerika beşiktaş beyaz başlı hayvan kara kuş	eagle	animal bird ornithology	287
+🦆	ördek	hayvan kuş suna	duck	animal bird ornithology
+🦢	kuğu	beyaz çirkin ördek yavrusu gaga göl hayvan kuş	swan	animal bird cygnet duckling ornithology ugly
+🦉	baykuş	bilge hayvan kuş	owl	animal bird ornithology wise	286
+🦤	dodo kuşu	büyük hayvan kuş mauritius nesli tükenmiş soyu	dodo	animal bird extinction large ornithology
+🪶	kuş tüyü	tüy gıdıklamak hafif hayvan tüylü uçma	feather	bird flight light plumage
+🦩	flamingo	gösterişli tropikal	flamingo	animal bird flamboyant ornithology tropical	283
+🦚	tavus kuşu	dişi gösterişli gururlu hayvan kuş mavi renkli tavuskuşu züppe	peacock	animal bird colorful ornithology ostentatious peahen pretty proud	282
+🦜	papağan	hayvan kırmızı kuş konuşma korsan renkli	parrot	animal bird ornithology pirate talk
+🪽	kanat	cennet havacılık kuş kutsal melek gibi mitoloji semavi uçma uçuş	wing	angelic ascend aviation bird fly flying heavenly mythology soar
+🐦‍⬛	siyah kuş	karga gaga gak hayvan hilebaz kara kargagil kuzgun	black bird	animal beak caw corvid crow ornithology raven rook	292
+🪿	kaz	hayvan sesi kümes hayvanı kuş ördek paytak şapşal vak	goose	animal bird duck flock fowl gaggle gander geese honk ornithology silly	284
+🐦‍🔥	Anka	ateş kuşu dönüşüm fantezi hayvan küllerinden doğmak ölümsüz reenkarnasyon yeniden doğuş yenilenme zafer	phoenix	ascend ascension emerge fantasy firebird glory immortal rebirth reincarnation reinvent renewal revival revive rise transform	281
+🐸	kurbağa	hayvan yüzü vırak yüz zıp	frog	animal face	316
+🐊	timsah	hayvan	crocodile	animal zoo	318
+🐢	kaplumbağa	hayvan	turtle	animal terrapin tortoise	319
+🦎	kertenkele	hayvan sürüngen	lizard	animal reptile	323
+🐍	yılan	hayvan	snake	animal bearer ophiuchus serpent zodiac	317
+🐲	ejderha yüzü	hayvan masal yüz	dragon face	animal fairy fairytale tale
+🐉	ejderha	çin efsane hayvan masal	dragon	animal fairy fairytale knights tale	322
+🦕	soropod	dinozor brachiosaurus brontosaurus brontozor dinazor diplodocus hayvan korkunç	sauropod	brachiosaurus brontosaurus dinosaur diplodocus	320
+🦖	T-Rex	dinozor dinazor hayvan korkunç tyrannosaurus	T-Rex	dinosaur tyrannosaurus	321
+🐳	su püskürten balina	deniz hayvan mavi okyanus	spouting whale	animal beach face ocean	275
+🐋	balina	hayvan okyanus	whale	animal beach ocean
+🐬	yunus	balık deniz hayvan mavi okyanus	dolphin	animal beach flipper ocean	276
+🫍	orka	balina deniz okyanus	orca	marine ocean whale	277
+🦭	fok	ayı balığı balık bıyıklı deniz aslanı denizaslanı hayvan okyanus	seal	animal lion ocean sea	279
+🐟	balık	burç deniz hayvan mavi	fish	animal dinner fishes fishing pisces zodiac	274
+🐠	tropikal balık	hayvan okyanus	tropical fish	animal fishes
+🐡	balon balığı	balık hayvan	blowfish	animal fish	273
+🦈	köpek balığı	köpekbalığı balık deniz hayvan jaws okyanus	shark	animal fish	278
+🐙	ahtapot	hayvan okyanus	octopus	animal creature ocean	270
+🐚	deniz kabuğu	sesi hayvan midye okyanus spiral	spiral shell	animal beach conch sea
+🪸	mercan	canlı dalış deniz doğa hayvan iklim değişikliği okyanus resif su altı	coral	change climate ocean reef sea
+🪼	denizanası	ahh akvaryum çarpma deniz dokunaç hayvan iğne medüz okyanus omurgasız plankton sokma yanma	jellyfish	animal aquarium burn invertebrate jelly life marine ocean ouch plankton sea sting stinger tentacles	269
+🦀	yengeç	burç deniz ıstakoz	crab	cancer zodiac	271
+🦞	ıstakoz	bisque deniz ürünü hayvan kabuklu kırmızı kıskaç	lobster	animal bisque claws seafood	272
+🦐	karides	deniz mahsulü kabuklu hayvanı küçük okyanus yiyecek	shrimp	food shellfish small
+🦑	mürekkep balığı	kalamar okyanus yiyecek yumuşakçalar sınıfı	squid	animal food mollusk
+🦪	istiridye	dalma inci	oyster	diving pearl
+🐌	salyangoz	böcek hayvan sümüklü yavaş	snail	animal escargot garden nature slug	265
+🦋	kelebek	böcek şirin	butterfly	insect pretty	257
+🫌	kral kelebeği	başkalaşım böcek değişim dönüşüm göç kırılgan tırtıl umut	monarch butterfly	caterpillar change fragile hope insect metamorphosis migration transformation
+🐛	tırtıl	böcek hayvan kırkayak	bug	animal garden insect	256
+🐜	karınca	bahçe böcek çalışkan hayvan	ant	animal garden insect	264
+🐝	bal arısı	arı hayvan iğne vız	honeybee	animal bee bumblebee honey insect nature spring	259
+🪲	böcek	haşere hayvan	beetle	animal bug insect
+🐞	uğur böceği	benekli böcek hanım hanımböceği hayvan	lady beetle	animal garden insect ladybird ladybug nature	258
+🦗	cırcır böceği	çekirge böcek hayvan	cricket	animal bug grasshopper insect orthoptera	263
+🪳	hamam böceği	hamamböceği böcek haşere hayvan iğrenç kabuklu karafatma	cockroach	animal insect pest roach	261
+🕷️	örümcek	böcek	spider	animal insect	266
+🕸️	örümcek ağı		spider web	
+🦂	akrep	burç hayvan iğne zehir	scorpion	scorpio scorpius zodiac	267
+🦟	sivrisinek	ateş böcek hastalık sıtma virüs	mosquito	bite disease fever insect malaria pest virus	262
+🪰	karasinek	sinek at sineği böcek çürüme hastalık hayvan kurt larva uçmak	fly	animal disease insect maggot pest rotting	260
+🪱	solucan	hayvan kurt kurtçuk parazit sürüngen	worm	animal annelid earthworm parasite	255
+🦠	mikrop	virüs amip bakteri bilim deney hastalık hücre laboratuvar tek hücreli	microbe	amoeba bacteria science virus	700
+💐	buket	çiçek aşk doğum günü gül romantizm	bouquet	anniversary birthday date flower love plant romance	371
+🌸	kiraz çiçeği	bahar çiçek izleme	cherry blossom	flower plant spring springtime	366
+💮	beyaz çiçek	damgası damga iyi çalışma	white flower	
+🪷	nilüfer	bitki budizm çiçek hinduizm huzur lotus namaste saflık sakin yoga	lotus	beauty buddhism calm flower hinduism peace purity serenity	367
+🏵️	çiçek rozet	bitki gülce sarı	rosette	plant
+🌹	gül	aşk bitki çiçek kırmızı	rose	beauty elegant flower love plant red valentine	370
+🥀	solmuş çiçek	gül boynu bükük kırgın kırmızı üzgün	wilted flower	dying	369
+🌺	çingülü	çiçek atatürk çiçeği bitki hatmi	hibiscus	flower plant
+🌻	ayçiçeği	bitki çiçek güneş	sunflower	flower outdoors plant sun
+🌼	çiçek açma	papatya bitki sarı	blossom	buttercup dandelion flower plant	364
+🌷	lale	bitki çiçek kırmızı	tulip	blossom flower growth plant	368
+🪻	sümbül	acı bakla aslanağzı bahar bitki çiçek doğa eflatun lavanta lila lupin mor	hyacinth	bloom bluebonnet flower indigo lavender lilac lupine plant purple shrub snapdragon spring violet	365
+🌱	filizlenme	filiz fide genç bitki yeşil	seedling	plant sapling sprout young	359
+🪴	saksı bitkisi	bitki çiçek dekor doğa ev yeşil yetiştirme	potted plant	decor grow house nurturing pot
+🌲	yaprak dökmeyen ağaç	çam noel ağacı orman yeni yıl yeşil	evergreen tree	christmas forest pine	354
+🌳	yaprak döken ağaç	orman yeşil	deciduous tree	forest green habitat shedding
+🌴	palmiye ağacı	ağaç yaz yeşil	palm tree	beach plant tropical
+🌵	kaktüs	bitki çöl diken	cactus	desert drought nature plant	356
+🌾	pirinç bitkisi	başak başağı	sheaf of rice	ear grain grains plant
+🌿	ot	bitki yaprak	herb	leaf plant	360
+☘️	yonca	bitki yeşil yaprak	shamrock	irish plant
+🍀	dört yapraklı yonca	şans bitki iskoç şanslı yaprak yeşil	four leaf clover	irish lucky plant	357
+🍁	akçaağaç yaprağı	yaprak sonbahar düşen kırmızı sarı turuncu	maple leaf	falling	362
+🍂	düşen yapraklar	sonbahar yaprak düşmüş güz	fallen leaf	autumn fall falling	363
+🍃	rüzgardaki yaprak	rüzgar esen	leaf fluttering in wind	blow flutter	358
+🪹	boş yuva	dal doğa ev kuş	empty nest	branch home nesting
+🪺	yumurta bulunan yuva	dal doğa hayvan huzur kuş yuvası yavru	nest with eggs	bird branch egg nesting
+🍄	mantar	bitki kırmızı masal	mushroom	fungus toadstool	361
+🪾	yapraksız ağaç	çorak kış kurak	leafless tree	bare barren branches dead drought trunk winter wood	355
 #4
-🍇	üzüm	grapes
-🍈	kavun	melon
-🍉	karpuz	watermelon
-🍊	mandalina portakal	tangerine
-🍋	limon	lemon
-🍌	muz	banana
-🍍	ananas	pineapple
-🥭	mango	mango
-🍎	kırmızı elma	red apple
-🍏	yeşil elma	green apple
-🍐	armut	pear
-🍑	şeftali	peach
-🍒	kiraz	cherries
-🍓	çilek	strawberry
-🫐	yaban mersini	blueberries
-🥝	kivi	kiwifruit
-🍅	domates	tomato
-🫒	zeytin	olive
-🥥	hindistan cevizi	coconut
-🥑	avokado	avocado
-🍆	patlıcan	aubergine
-🥔	patates	potato
-🥕	havuç	carrot
-🌽	mısır	ear of maize
-🌶️	biber acı	hot pepper
-🫑	dolma biber	bell pepper
-🥒	salatalık	cucumber
-🥬	marul	leafy green
-🥦	brokoli	broccoli
-🧄	sarımsak	garlic
-🧅	soğan	onion
-🥜	yer fıstığı	peanuts
-🫘	fasulye	beans
-🌰	kestane	chestnut
-🫚	zencefil	ginger root
-🫛	bezelye	pea pod
-🍞	ekmek	bread
-🥐	kruvasan	croissant
-🥖	baget ekmek	baguette bread
-🫓	pide	flatbread
-🥨	simit kraker	pretzel
-🥯	simit	bagel
-🥞	krep	pancakes
-🧇	waffle	waffle
-🧀	peynir	cheese wedge
-🍖	et kemik	meat on bone
-🍗	tavuk but	poultry leg
-🥩	biftek et	cut of meat
-🥓	pastırma	bacon
-🍔	hamburger	hamburger
-🍟	patates kızartması	french fries
-🍕	pizza	slice of pizza
-🌭	sosisli	hot dog
-🥪	sandviç	sandwich
-🌮	taco	taco
-🌯	dürüm	burrito
-🫔	tamale	tamale
-🥙	döner pide	stuffed flatbread
-🧆	falafel	falafel
-🥚	yumurta	egg
-🍳	sahanda yumurta kahvaltı	cooking
-🥘	güveç yemek	shallow pan of food
-🍲	çorba tencere	pot of food
-🫕	fondü	fondue
-🥣	kase çorba	bowl with spoon
-🥗	salata	green salad
-🍿	patlamış mısır sinema	popcorn
-🧈	tereyağı	butter
-🧂	tuz	salt shaker
-🥫	konserve	canned food
-🍱	bento	bento box
-🍘	pirinç	rice cracker
-🍙	pirinç	rice ball
-🍚	pilav pirinç	cooked rice
-🍛	köri pilav	curry and rice
-🍜	noodle erişte	steaming bowl
-🍝	makarna spagetti	spaghetti
-🍠	tatlı patates	roasted sweet potato
-🍢	şiş	oden
-🍣	suşi	sushi
-🍤	karides	fried shrimp
-🍥	balık keki	fish cake with swirl design
-🥮	ay keki	moon cake
-🍡	tatlı	dango
-🥟	mantı	dumpling
-🥠	şans kurabiyesi	fortune cookie
-🥡	paket yemek	takeout box
-🦀	yengeç	crab
-🦞	ıstakoz	lobster
-🦐	karides	shrimp
-🦑	kalamar	squid
-🦪	istiridye	oyster
-🍦	dondurma	soft ice cream
-🍧	dondurma buz	shaved ice
-🍨	dondurma	ice cream
-🍩	donut çörek	doughnut
-🍪	kurabiye	cookie
-🎂	doğum günü pasta	birthday cake
-🍰	pasta dilim	shortcake
-🧁	kek	cupcake
-🥧	turta	pie
-🍫	çikolata	chocolate bar
-🍬	şeker	candy
-🍭	lolipop	lollipop
-🍮	puding	custard
-🍯	bal	honey pot
-🍼	biberon	baby bottle
-🥛	süt	glass of milk
-☕	kahve çay	hot beverage
-🫖	çaydanlık çay	teapot
-🍵	çay	teacup without handle
-🍶	sake	sake bottle and cup
-🍾	şampanya kutlama	bottle with popping cork
-🍷	şarap	wine glass
-🍸	kokteyl	cocktail glass
-🍹	tropik içecek	tropical drink
-🍺	bira	beer mug
-🍻	bira şerefe	clinking beer mugs
-🥂	şerefe kadeh	clinking glasses
-🥃	viski	tumbler glass
-🫗	dökme	pouring liquid
-🥤	içecek kola	cup with straw
-🧋	baloncuklu çay	bubble tea
-🧃	meyve suyu	beverage box
-🧉	mate	mate drink
-🧊	buz	ice cube
-🥢	çubuk	chopsticks
-🍽️	tabak yemek	fork and knife with plate
-🍴	çatal bıçak yemek	fork and knife
-🥄	kaşık	spoon
-🔪	bıçak	hocho
-🫙	kavanoz	jar
+🍇	üzüm	gıda meyve salkım	grapes	dionysus fruit grape	232
+🍈	kavun	gıda meyve meze rakı yemek	melon	cantaloupe fruit	242
+🍉	karpuz	gıda meyve	watermelon	fruit	249
+🍊	mandalina	portakal gıda meyve turunç	tangerine	citrus fruit nectarine orange vitamin	248
+🍋	limon	gıda meyve narenciye	lemon	citrus fruit sour	243
+🍋‍🟩	misket limonu	lim limon limonlu turta margarita meyve narenciye salsa tekila tropik yeşil yiyecek	lime	acidity citrus cocktail fruit garnish key margarita mojito refreshing salsa sour tangy tequila tropical zest
+🍌	muz	gıda maymun meyve	banana	fruit potassium
+🍍	ananas	gıda meyve tropik	pineapple	colada fruit pina tropical	245
+🥭	mango	meyve tropik tropikal yiyecek	mango	food fruit tropical	246
+🍎	kırmızı elma	gıda meyve	red apple	diet food fruit health ripe	251
+🍏	yeşil elma	ekşi gıda meyve yiyecek	green apple	fruit
+🍐	armut	ayı gıda meyve	pear	fruit	241
+🍑	şeftali	gıda meyve	peach	fruit
+🍒	kiraz	gıda meyve	cherries	berries cherry fruit red	252
+🍓	çilek	gıda meyve yumuşak	strawberry	berry fruit	253
+🫐	yaban mersini	dağ likapa mavi mersin meyve orman meyvesi yemek yiyecek	blueberries	berries berry bilberry blue blueberry food fruit	233
+🥝	kivi	gıda meyve yiyecek	kiwi fruit	food	237
+🍅	domates	gıda meyve sebze	tomato	food fruit vegetable	250
+🫒	zeytin	dal yemek yeşil yiyecek dalı	olive	food
+🥥	Hindistan cevizi	gıda maymun palmiye pina colada tropikal	coconut	colada palm piña
+🥑	avokado	gıda meyve tropik yiyecek	avocado	food fruit	236
+🍆	patlıcan	gıda sebze yemek	eggplant	aubergine vegetable
+🥔	patates	gıda sebze yiyecek	potato	food vegetable	230
+🥕	havuç	gıda sebze tavşan yiyecek	carrot	food vegetable	247
+🌽	mısır koçanı	başak gıda başağı	ear of corn	crops farm maize maze	244
+🌶️	acı biber	bitki gıda kırmızı	hot pepper	
+🫑	dolma biber	dolmalık sebze yemek yeşil yiyecek	bell pepper	capsicum food vegetable	238
+🥒	salatalık	gıda hıyar sebze turşu yiyecek	cucumber	food pickle vegetable	234
+🫝	turşu	çeşni fermente kornişon salatalık sorun tuzlu su	pickle	brine condiment cucumber ferment gherkin relish trouble
+🥬	yeşil yapraklı sebze	marul çin lahanası karalahana lahana salata yaprak yemek yeşillik yiyecek	leafy green	bok burgers cabbage choy kale lettuce salad	239
+🥦	brokoli	bitki gıda sebze yabani lahana yemek yeşil	broccoli	cabbage wild	235
+🧄	sarımsak	baharat	garlic	flavoring	227
+🧅	soğan	baharat sebze yiyecek	onion	flavoring	229
+🥜	yer fıstığı	fındık fıstık gıda kuruyemiş sebze yiyecek	peanuts	food nut peanut vegetable
+🫘	fasulye	baklagil barbunya bitki gıda tohum vegan vejetaryen yiyecek	beans	food kidney legume small	226
+🌰	kestane	ağaç bitki gıda	chestnut	almond plant
+🫚	kök zencefil	baharat bira bitki çeşni doğal sağlık şifalı yiyecek yumru	ginger root	beer health herb natural spice	228
+🫛	kabuklu bezelye	bakla baklagil barbunya edamame fasulye sırığı kabuk sebze vejetaryen	pea pod	beans beanstalk edamame legume soybean vegetable veggie	240
+🍄‍🟫	kahverengi mantar	doğa gıda pizza malzemesi portobello sebze şitaki trüf yiyecek	brown mushroom	food fungi fungus nature pizza portobello shiitake shroom spore sprout toppings truffle vegetable vegetarian veggie
+🫜	kök sebze	bahçe pancar turp	root vegetable	beet food garden radish salad turnip vegetarian	231
+🍞	ekmek	dilimi gıda kahvaltı restoran yemek	bread	carbs food grain loaf restaurant toast wheat	225
+🥐	kruvasan	ay çöreği ekmek fransız gıda pastane yiyecek	croissant	bread breakfast crescent food french roll
+🥖	baget ekmek	fransız gıda yiyecek	baguette bread	food french
+🫓	yassı ekmek	pide bazlama lavaş naan pita yemek yiyecek	flatbread	arepa bread food gordita lavash naan pita
+🥨	pretzel	simit kraker burgu çubuk gıda	pretzel	convoluted twisted	217
+🥯	simit	bagel donut ekmek fırın kahvaltı pasta peynirli sürme peynir	bagel	bakery bread breakfast schmear
+🥞	krep	gıda gözleme kahvaltı pancake pankek yiyecek	pancakes	breakfast crêpe food hotcake pancake	224
+🧇	waffle	hamur kahvaltı vafıl	waffle	breakfast indecisive iron
+🧀	peynir dilimi	fare gıda	cheese wedge		222
+🍖	kemikli et	kemik gıda restoran yemek	meat on bone	
+🍗	tavuk butu	but gıda restoran yemek	poultry leg	bone chicken drumstick hungry turkey	220
+🥩	parça et	biftek bonfile gıda ızgara kırmızı kuşbaşı sote steak yemek	cut of meat	chop lambchop porkchop red steak
+🥓	domuz pastırması	pastırma bacon et gıda kahvaltı yiyecek	bacon	breakfast food meat	221
+🍔	hamburger	çizburger gıda restoran yemek yiyecek	hamburger	burger eat fast food hungry	219
+🍟	patates kızartması	gıda kızartma mcdonald restoran	french fries	fast food
+🍕	pizza dilimi	dilim gıda peynirli restoran yiyecek	pizza	cheese food hungry pepperoni slice	216
+🌭	sosisli sandviç	gıda hot dog sosis	hot dog	frankfurter hotdog sausage	218
+🥪	sandviç	ekmek gıda tost yemek	sandwich	bread
+🌮	tako	taco gıda meksika sandviçi	taco	mexican	215
+🌯	burito	dürüm gıda meksika dürümü yemek	burrito	mexican wrap	214
+🫔	tamale	dürüm meksika yemeği yemek yiyecek	tamale	food mexican pamonha wrapped
+🥙	dürüm	döner pide ekmek arası falafel gıda kebap sarma yiyecek	stuffed flatbread	falafel food gyro kebab
+🧆	falafel	köfte nohut	falafel	chickpea meatball
+🥚	yumurta	gıda kahvaltı tavuk yiyecek	egg	breakfast food
+🍳	yemek pişirme	sahanda yumurta kahvaltı gıda kızartma tavası restoran tavada yiyecek	cooking	breakfast easy egg fry frying over pan restaurant side sunny up	223
+🥘	sahanda yemek	güveç gıda kahvaltı krep tavası küçük menemen paella tava yiyecek	shallow pan of food	casserole paella
+🍲	yemek tenceresi	çorba tencere gıda restoran yemeği yahni yiyecek	pot of food	soup stew
+🫕	fondü	çikolata çubuk erimiş kap kayak peynir raklet yemek yiyecek	fondue	cheese chocolate food melted pot ski
+🥣	kaşıklı kase	çorba gıda kahvaltı pirinç lapası tahıl gevreği yemek	bowl with spoon	breakfast cereal congee oatmeal porridge
+🥗	yeşil salata	gıda sağlıklı yemek yiyecek	green salad	food	212
+🍿	patlamış mısır	sinema gıda	popcorn	corn movie pop	202
+🧈	tereyağı	süt ürünü tereyağ	butter	dairy
+🧂	tuz	baharat baharatlık beyaz çeşni tuzlu tuzluk yemek	salt	condiment flavor mad salty shaker taste upset	203
+🥫	konserve gıda	domates	canned food	can
+🍱	bento	paketi gıda paket restoran sushi yemek	bento box	food
+🍘	pirinç gevreği	gıda yemek	rice cracker	food
+🍙	pirinç topu	gıda onigiri restoran yemek yiyecek	rice ball	food japanese
+🍚	pilav	pirinç gıda restoran	cooked rice	food
+🍛	körili pilav	köri gıda pirinç restoran yemek	curry rice	food
+🍜	erişte	noodle buharda pişmiş gıda makarna tabağı restoran tabak	steaming bowl	chopsticks food noodle pho ramen soup	211
+🍝	spagetti	makarna gıda restoran yemek	spaghetti	food meatballs pasta restaurant	213
+🍠	fırınlanmış patates	tatlı gıda restoran tırınlanmış	roasted sweet potato	food
+🍢	oden	şiş çubuk çubukta deniz ürünleri gıda kebap restoran	oden	food kebab restaurant seafood skewer stick	210
+🍣	suşi	çiğ balık gıda japon restoran sushi nigiri	sushi	food
+🍤	kızarmış karides	deniz ürünü gıda restoran yiyecek	fried shrimp	prawn tempura
+🍥	balık köftesi	keki çörek gıda restoran rulo yiyecek	fish cake with swirl	food pastry restaurant
+🥮	ay pastası	keki çörek festival kek pasta sonbahar tatlı yemek yiyecek yuèbǐng	moon cake	autumn festival yuèbǐng
+🍡	pirinç tatlısı	tatlı çubukta topları dango gıda japon restoran	dango	dessert japanese skewer stick sweet	209
+🥟	mantı	empanada gıda gyōza hamur köftesi haşlanmış içli jiaozi pierogi potsticker	dumpling	empanada gyōza jiaozi pierogi potsticker
+🥠	fal kurabiyesi	şans gıda içinden çıkan çin kurabiye kehanet talih	fortune cookie	prophecy
+🥡	yiyecek paketi	paket yemek çin yemeği eve servis gıda kutu	takeout box	chopsticks delivery food oyster pail
+🍦	yumuşak dondurma	külahı gıda krema külah restoran vanilyalı	soft ice cream	dessert food icecream restaurant serve sweet	207
+🍧	meyveli buz	dondurma restoran	shaved ice	dessert restaurant sweet
+🍨	dondurma	buz gıda krema kup restoran tatlı	ice cream	dessert food restaurant sweet	208
+🍩	donut	çörek çikolatalı lokma donat doughnut gıda restoran tatlı yiyecek	doughnut	breakfast dessert donut food sweet	205
+🍪	kurabiye	çikolatalı cookie gıda restoran	cookie	chip chocolate dessert sweet	204
+🎂	doğum günü pastası	pasta dilek gıda iyi ki doğdun kek krema kutlama mum mutlu yıllar nice senelere parti tatlı üflemek yaş yemek yiyecek	birthday cake	bday celebration dessert happy pastry sweet	154
+🍰	pasta dilimi	dilim doğum günü gıda restoran	shortcake	cake dessert pastry slice sweet
+🧁	cupcake	kek fırın kapkek krema muffin pasta pembe şekerli tatlı top yemek	cupcake	bakery dessert sprinkles sugar sweet treat
+🥧	tart	turta elmalı pay gıda pasta poğaça şeftalili tatlı yemek	pie	apple filling fruit meat pastry pumpkin slice	206
+🍫	çikolata	bar barı gıda restoran tatlı	chocolate bar	candy dessert halloween sweet tooth
+🍬	şekerleme	şeker bayram restoran	candy	cavities dessert halloween restaurant sweet tooth wrapper
+🍭	lolipop	bayram çocuk gıda restoran şeker şekerleme	lollipop	candy dessert food restaurant sweet
+🍮	krem karamel	puding gıda restoran tatlı	custard	dessert pudding sweet
+🍯	bal kabı	gıda kahvaltı kap restoran tatlı	honey pot	barrel bear food honeypot jar sweet
+🍼	biberon	bebek içecek küçük şişe süt	baby bottle	babies birth born drink infant milk newborn	199
+🥛	süt bardağı	bardak gıda içecek	glass of milk	drink
+☕	sıcak içecek	kahve çay dumanı tüten	hot beverage	cafe caffeine chai coffee drink morning steaming tea	197
+🫖	demlik	çaydanlık çay demlemek demleme içecek	teapot	brew drink food pot tea	196
+🍵	çay fincanı	içecek yeşil	teacup without handle	beverage cup drink oolong tea	198
+🍶	sake	bar fincan içecek restoran şişesi ve fincanı şişe	sake	bar beverage bottle cup drink restaurant
+🍾	patlayan mantarlı şişe	şampanya kutlama bar içki mantar	bottle with popping cork	bar drink	192
+🍷	şarap kadehi	bar bardak içecek içedek kadeh kırmızı restoran bardağı	wine glass	alcohol bar beverage booze club drink drinking drinks restaurant	191
+🍸	kokteyl kadehi	bar bardağı restoran	cocktail glass	alcohol bar booze club drink drinking drinks mad martini men
+🍹	tropik içecek	bar kokteyl restoran	tropical drink	alcohol bar booze club cocktail drinking drinks drunk mai party tai tropics	189
+🍺	bira kupası	bar kupa restoran	beer mug	alcohol ale bar booze drink drinking drinks octoberfest oktoberfest pint stein summer
+🍻	bira kupaları tokuşturma	şerefe bar içki kupa kupalar restoran	clinking beer mugs	alcohol bar booze bottoms cheers clink drinking drinks	194
+🥂	kadeh tokuşturma	şerefe bardak içecek kutlama şampanya	clinking glasses	celebrate clink drink glass	193
+🥃	kısa ve geniş bardak	viski içki likör tek	tumbler glass	liquor scotch shot whiskey whisky
+🫗	dökülen sıvı	dökme bardak boş cam dök dökmek içecek kaza	pouring liquid	accident drink empty glass oops pour spill water	190
+🥤	pipetli bardak	içecek kola ayran gazoz kamışlı plastik	cup with straw	drink juice malt soda soft water
+🧋	bubble tea	baloncuklu çay baloncuk boba içecek inci çayı süt tayvan	bubble tea	boba food milk pearl	201
+🧃	içecek kutusu	meyve suyu kutu pipet	beverage box	juice straw sweet	200
+🧉	mate çayı	içecek	mate	drink	195
+🧊	buz küpü	aysberg soğuk	ice	cold cube iceberg
+🥢	yemek çubukları	çubuk chopsticks çin çubuğu	chopsticks	hashi jeotgarak kuaizi	188
+🍽️	tabakla birlikte çatal ve bıçak	tabak yemek	fork and knife with plate	cooking dinner eat	187
+🍴	çatal ve bıçak	yemek aç akşam yemeği beslenmek brunch eline sağlık kahvaltı leziz meyhane mutfak öğle pişirmek restoran yiyecek	fork and knife	breakfast breaky cooking cutlery delicious dinner eat feed food hungry lunch restaurant yum yummy
+🥄	kaşık	yemek takımı	spoon	eat tableware
+🔪	mutfak bıçağı	bıçak	kitchen knife	chef cooking hocho tool weapon
+🫙	kavanoz	baharatlık bitmiş boş cam kap mutfak saklama kabı sos tamtakır	jar	condiment container empty nothing sauce store
+🏺	amfora	alet antika içecek kap silah	amphora	aquarius cooking drink jug tool weapon zodiac
 #5
-⚽	futbol top maç	soccer ball
-⚾	beyzbol	baseball
-🥎	softbol	softball
-🏀	basketbol	basketball and hoop
-🏐	voleybol	volleyball
-🏈	amerikan futbolu	american football
-🏉	ragbi	rugby football
-🎾	tenis	tennis racquet and ball
-🥏	frizbi	flying disc
-🎳	bowling	bowling
-🏏	kriket	cricket bat and ball
-🏑	hokey	field hockey stick and ball
-🏒	buz hokeyi	ice hockey stick and puck
-🥍	lakros	lacrosse stick and ball
-🏓	masa tenisi pinpon	table tennis paddle and ball
-🏸	badminton	badminton racquet and shuttlecock
-🥊	boks	boxing glove
-🥋	karate judo	martial arts uniform
-🥅	kale	goal net
-⛳	golf	flag in hole
-⛸️	buz pateni	ice skate
-🎣	balık tutma	fishing pole and fish
-🤿	dalış	diving mask
-🎽	koşu	running shirt with sash
-🎿	kayak	ski and ski boot
-🛷	kızak	sled
-🥌	körling	curling stone
-🎯	hedef dart	direct hit
-🪀	yoyo	yo-yo
-🪁	uçurtma	kite
-🔫	su tabancası	pistol
-🎱	bilardo	billiards
-🔮	kristal küre fal	crystal ball
-🪄	sihirli değnek	magic wand
-🎮	oyun kolu	video game
-🕹️	oyun	joystick
-🎰	kumar slot	slot machine
-🎲	zar	game die
-🧩	yapboz	jigsaw puzzle piece
-🧸	oyuncak ayı	teddy bear
-🪅	pinyata	pinata
-🪩	disko	mirror ball
-🪆	matruşka	nesting dolls
-♠️	maça	black spade suit
-♥️	kupa	black heart suit
-♦️	karo	black diamond suit
-♣️	sinek	black club suit
-♟️	satranç piyon	black chess pawn
-🃏	joker	playing card black joker
-🀄	mahjong	mahjong tile red dragon
-🎴	kart	flower playing cards
-🎭	tiyatro maske	performing arts
-🖼️	tablo resim	frame with picture
-🎨	palet boya sanat	artist palette
-🧵	iplik	spool of thread
-🪡	iğne	sewing needle
-🧶	yün	ball of yarn
-🪢	düğüm	knot
-🎃	cadılar bayramı balkabağı	jack-o-lantern
-🎆	havai fişek	fireworks
-🎇	maytap	firework sparkler
-🧨	havai fişek	firecracker
-🎈	balon	balloon
-🎉	konfeti kutlama parti	party popper
-🎊	konfeti	confetti ball
-🎋	bambu	tanabata tree
-🎍	bambu	pine decoration
-🎎	bebek	japanese dolls
-🎏	bayrak	carp streamer
-🎐	rüzgar çanı	wind chime
-🎑	ay	moon viewing ceremony
-🧧	zarf	red gift envelope
-🎀	kurdele	ribbon
-🎁	hediye	wrapped present
-🎗️	kurdele	reminder ribbon
-🎟️	bilet	admission tickets
-🎫	bilet	ticket
-🎖️	madalya	military medal
-🏆	kupa şampiyon	trophy
-🏅	madalya	sports medal
-🥇	birinci altın	first place medal
-🥈	ikinci gümüş	second place medal
-🥉	üçüncü bronz	third place medal
-🎪	sirk	circus tent
-🎤	mikrofon	microphone
-🎧	kulaklık müzik	headphone
-🎼	nota	musical score
-🎹	piyano	musical keyboard
-🥁	davul	drum with drumsticks
-🪘	davul	long drum
-🎷	saksafon	saxophone
-🎺	trompet	trumpet
-🪗	akordeon	accordion
-🎸	gitar	guitar
-🪕	banjo	banjo
-🎻	keman	violin
-🪈	flüt	flute
-🎬	film klaket	clapper board
-🏁	bitiş bayrak yarış	chequered flag
-🚩	bayrak	triangular flag on post
-🏴	siyah bayrak	waving black flag
-🏳️	beyaz bayrak	waving white flag
-🏴‍☠️	korsan bayrak	waving black flag skull and crossbones
+🎃	kabak fener	cadılar bayramı balkabağı halloween jack kutlama	jack-o-lantern	celebration halloween pumpkin
+🎄	Noel ağacı	yılbaşı ağaç çam kutlama süs	Christmas tree	celebration
+🎆	havai fişek	eğlence ışık kutlama	fireworks	boom celebration entertainment yolo	152
+🎇	fişek	maytap havai kıvılcım kutlama patlama	sparkler	boom celebration fireworks sparkle
+🧨	maytap	havai fişek ateş bomba dinamit kırmızı kıvılcım patlama patlayıcı	firecracker	dynamite explosive fire fireworks light pop popping spark
+✨	parıltılar	parıltı mucize parıldayan yıldızlar pırıldayan pırıltı sihir yıldız	sparkles	magic sparkle star	743
+🎈	balon	doğumgünü kırmızı kutlama parti	balloon	birthday celebrate celebration	155
+🎉	parti konfetisi	konfeti kutlama harika tebrikler	party popper	awesome birthday celebrate celebration excited hooray tada woohoo	736
+🎊	konfeti	topu kutlama top	confetti ball	celebrate celebration party woohoo	735
+🎋	tanabata ağacı	bambu ağaç ve kağıt şeritler japon kutlama star festivali	tanabata tree	banner celebration japanese
+🎍	çam süsleme	bambu japon kutlama yeni yıl	pine decoration	bamboo celebration japanese plant
+🎎	Japon oyuncak bebekleri	bebek festivali festival kutlama	Japanese dolls	celebration doll festival
+🎏	sazan şekilli flama	bayrak kutlama	carp streamer	celebration
+🎐	rüzgar çanı	çan	wind chime	bell celebration
+🎑	ay izleme	töreni kutlama	moon viewing ceremony	celebration
+🧧	kırmızı zarf	çin hediyesi hediye hóngbāo iyi şans şanslar kağıt lai see para uzak doğu	red envelope	gift good hóngbāo lai luck money see
+🎀	kurdele	kız kutlama pembe	ribbon	celebration
+🎁	paketlenmiş hediye	doğum günü kutlama paketli	wrapped gift	birthday bow box celebration christmas present surprise	153
+🎗️	anma kurdelesi	kurdele kutlama	reminder ribbon	celebration
+🎟️	giriş bileti	bilet	admission tickets	ticket	98
+🎫	bilet	eğlence giriş	ticket	admission stub
+🎖️	askeri madalya	kutlama	military medal	award celebration
+🏆	zafer kupası	kupa şampiyon ödül	trophy	champion champs prize slay sport victory win winning	145
+🏅	spor madalyası	madalya altın	sports medal	award gold winner
+🥇	birincilik madalyası	birinci altın madalya	1st place medal	first gold	148
+🥈	ikincilik madalyası	ikinci gümüş kincilik madalya	2nd place medal	second silver	147
+🥉	üçüncülük madalyası	üçüncü bronz madalya	3rd place medal	bronze third	146
+⚽	futbol topu	top maç spor	soccer ball	football futbol sport	144
+⚾	beyzbol	topu spor top	baseball	ball sport	143
+🥎	softball	softbol beyzbol eldiveni eldiven kol oyun spor tenis topu top oynamak yuvarlak	softball	ball glove sports underarm	142
+🏀	basketbol	potası topu pota spor top	basketball	ball hoop sport	141
+🏐	voleybol	maç top topu	volleyball	ball game
+🏈	amerikan futbolu	spor top	american football	ball bowl sport super
+🏉	ragbi	futbol topu futbolu spor top	rugby football	ball sport	140
+🎾	tenis	spor raketi ve topu top	tennis	ball racquet sport	139
+🥏	frizbi	atmak disk fırlatmak oynamak oyuncak turuncu tutmak ultimate	flying disc	ultimate	126
+🎳	bovling	bowling ekipmanı topu oyun top	bowling	ball game sport strike	119
+🏏	kriket	maç sopa top	cricket game	ball bat	136
+🏑	çim hokeyi	hokey maç saha sopa top	field hockey	ball game stick	135
+🏒	buz hokeyi	ve disk hokey maç sopa	ice hockey	game puck stick	134
+🥍	lakros	atış gol maç oyun raket sayı sopa spor top vurmak	lacrosse	ball goal sports stick	137
+🏓	masa tenisi	pinpon maç raket top	ping pong	ball bat game paddle pingpong table tennis	120
+🏸	badminton	maç raket tüylü top	badminton	birdie game racquet shuttlecock	138
+🥊	boks eldiveni	eldiven spor	boxing glove	
+🥋	dövüş sporu forması	karate judo forma spor tekvando	martial arts uniform	judo karate taekwondo	122
+🥅	kale ağı	ağ spor	goal net	
+⛳	delikteki bayrak	golf delik bayrağı	flag in hole	golf sport	128
+⛸️	buz pateni	paten	ice skate	skating	132
+🎣	olta	balık tutma balıkçı dinlenme eğlence kamış ve	fishing pole	entertainment fish sport	123
+🤿	dalgıç maskesi	dalış aletli skuba şnorkelle	diving mask	scuba snorkeling
+🎽	koşu tişörtü	çizgi çizgili spor tişört	running shirt	athletics sash
+🎿	kayak	bot ve spor	skis	ski snow sport	133
+🛷	kızak	kar kaymak	sled	luge sledge sleigh snow toboggan
+🥌	curling taşı	körling oyunu oyun taş	curling stone	game rock
+🎯	tam isabet	hedef dart hedefe on ikiden vurma oyun	bullseye	bull dart direct entertainment game hit target	127
+🪀	yoyo	inip çıkma oyuncak	yo-yo	fluctuate toy
+🪁	uçurtma	süzülme uçma	kite	fly soar	124
+🔫	su tabancası	revolver silah tabanca	water pistol	gun handgun revolver tool weapon
+🎱	bilardo	oyun sekiz top	pool 8 ball	8ball billiard eight game	121
+🔮	kristal küre	fal bakma	crystal ball	fairy fairytale fantasy fortune future magic tale tool	50
+🪄	sihirli asa	değnek aktivite büyü büyücü cadı etkinlik sihir sihirbaz	magic wand	magician witch wizard	115
+🎮	video oyunu	oyun kolu kontrol cihazı konsolu xbox	video game	controller entertainment
+🕹️	oyun çubuğu	video oyunu	joystick	game video videogame
+🎰	kumar makinesi	slot kollu makina oyun şans oyunu	slot machine	casino gamble gambling game slots	116
+🎲	oyun zarı	zar tavla	game die	dice entertainment	117
+🧩	yapboz parçası	bulmaca ipucu karmaşık kenetleme oyun parça puzzle yap boz	puzzle piece	clue interlocking jigsaw
+🧸	oyuncak ayı	ayıcık çocuk dolgu oyun peluş pelüş sevimli uyku	teddy bear	plaything plush stuffed toy
+🪅	pinyata	aktivite cinco de mayo etkinlik kutlama meksika parti pinata şapka şeker	piñata	candy celebrate celebration cinco de festive mayo party pinada pinata	150
+🪩	aynalı küre	disko 90 lar dans topu eğlence gece hayatı kulübü parlak parti	mirror ball	dance disco glitter party	149
+🪆	matruşka	aktivite babuşka bebek bebekler etkinlik iç içe bebekleri oyuncak rus rusya	nesting dolls	babooshka baboushka babushka doll matryoshka russia
+♠️	maça	iskambil kart pik	spade suit	card game	46
+♥️	kupa	iskambil kart kör	heart suit	card emotion game hearts	713
+♦️	karo	baklava iskambil kart kırmızı	diamond suit	card game
+♣️	sinek	iskambil kart trefl	club suit	card clubs game
+♟️	piyon	satranç harcanabilir kullanılma	chess pawn	dupe expendable	118
+🃏	joker	iskambil kartı kart	joker	card game wildcard
+🀄	kızıl ejder mahjong taşı	ejderha taş	mahjong red dragon	game
+🎴	çiçekli oyun kağıtları	kart çiçek hanafuda kağıt oyunu	flower playing cards	card game japanese
+🎭	sahne sanatları	tiyatro maske eğlence performans sanatı sanat	performing arts	actor actress art entertainment mask theater theatre thespian	99
+🖼️	resimli çerçeve	tablo resim müze sanat yağlı boya	framed picture	art frame museum painting
+🎨	boya paleti	palet sanat ressam sanatçı	artist palette	art artsy arty colorful creative entertainment museum painter painting
+🧵	iplik	dikiş dikmek iğne ip kırmızı makara terzi	thread	needle sewing spool string
+🪡	dikiş iğnesi	iğne aktivite dikme etkinlik iplik nakış sökük terzi	sewing needle	embroidery sew stitches sutures tailoring thread
+🧶	iplik yumağı	yün ip kedi kroşe örgü ipi tığ top yumak	yarn	ball crochet knit
+🪢	denizci düğümü	düğüm aktivite bağ bağlama bağlı dolaşık halat sicim	knot	cord rope tangled tie twine twist
 #6
-🌍	dünya avrupa afrika	earth globe europe-africa
-🌎	dünya amerika	earth globe americas
-🌏	dünya asya	earth globe asia-australia
-🌐	internet dünya	globe with meridians
-🗺️	harita	world map
-🧭	pusula	compass
-🏔️	karlı dağ	snow capped mountain
-⛰️	dağ	mountain
-🌋	yanardağ	volcano
-🗻	dağ	mount fuji
-🏕️	kamp	camping
-🏖️	plaj tatil	beach with umbrella
-🏜️	çöl	desert
-🏝️	ada tatil	desert island
-🏞️	park doğa	national park
-🏟️	stadyum	stadium
-🏛️	tarihi bina	classical building
-🏗️	inşaat	building construction
-🧱	tuğla	brick
-🪨	kaya	rock
-🪵	odun	wood
-🛖	kulübe	hut
-🏘️	evler	house buildings
-🏚️	harabe ev	derelict house building
-🏠	ev	house building
-🏡	bahçeli ev	house with garden
-🏢	ofis bina	office building
-🏤	postane	european post office
-🏥	hastane	hospital
-🏦	banka	bank
-🏨	otel	hotel
-🏩	otel	love hotel
-🏪	market	convenience store
-🏫	okul	school
-🏬	mağaza	department store
-🏭	fabrika	factory
-🏯	kale	japanese castle
-🏰	kale şato	european castle
-💒	düğün	wedding
-🗼	kule	tokyo tower
-🗽	özgürlük heykeli	statue of liberty
-⛪	kilise	church
-🕌	cami	mosque
-🛕	tapınak	hindu temple
-🕍	sinagog	synagogue
-⛩️	tapınak	shinto shrine
-🕋	kabe	kaaba
-⛲	çeşme	fountain
-⛺	çadır	tent
-🌁	sisli	foggy
-🌃	gece şehir	night with stars
-🏙️	şehir	cityscape
-🌄	gün doğumu	sunrise over mountains
-🌅	gün doğumu	sunrise
-🌆	akşam şehir	cityscape at dusk
-🌇	gün batımı	sunset over buildings
-🌉	köprü gece	bridge at night
-♨️	kaplıca	hot springs
-🎠	atlıkarınca	carousel horse
-🛝	kaydırak	playground slide
-🎡	dönme dolap	ferris wheel
-🎢	hız treni	roller coaster
-💈	berber	barber pole
-🚂	tren	steam locomotive
-🚃	vagon	railway car
-🚄	hızlı tren	high-speed train
-🚅	hızlı tren	high-speed train with bullet nose
-🚆	tren	train
-🚇	metro	metro
-🚈	tramvay	light rail
-🚉	istasyon	station
-🚊	tramvay	tram
-🚌	otobüs	bus
-🚍	otobüs	oncoming bus
-🚎	troleybüs	trolleybus
-🚐	minibüs	minibus
-🚑	ambulans	ambulance
-🚒	itfaiye	fire engine
-🚓	polis arabası	police car
-🚔	polis	oncoming police car
-🚕	taksi	taxi
-🚖	taksi	oncoming taxi
-🚗	araba	automobile
-🚘	araba	oncoming automobile
-🚙	araba	recreational vehicle
-🛻	kamyonet	pickup truck
-🚚	kamyon kargo	delivery truck
-🚛	tır	articulated lorry
-🚜	traktör	tractor
-🏎️	yarış arabası	racing car
-🏍️	motosiklet	racing motorcycle
-🛵	scooter motor	motor scooter
-🦽	tekerlekli sandalye	manual wheelchair
-🛺	üç tekerli	auto rickshaw
-🚲	bisiklet	bicycle
-🛴	scooter	scooter
-🛹	kaykay	skateboard
-🛼	paten	roller skate
-🚏	durak	bus stop
-🛣️	otoyol	motorway
-🛤️	ray	railway track
-⛽	benzin	fuel pump
-🛞	tekerlek	wheel
-🚨	siren acil	police cars revolving light
-🚥	trafik ışığı	horizontal traffic light
-🚦	trafik ışığı	vertical traffic light
-🛑	dur	octagonal sign
-🚧	yapım çalışma	construction sign
-⚓	çapa	anchor
-🛟	can simidi	ring buoy
-⛵	yelkenli	sailboat
-🛶	kano	canoe
-🚤	sürat teknesi	speedboat
-🛳️	gemi	passenger ship
-⛴️	feribot vapur	ferry
-🛥️	tekne	motor boat
-🚢	gemi	ship
-✈️	uçak	airplane
-🛩️	uçak	small airplane
-🛫	kalkış uçak	airplane departure
-🛬	iniş uçak	airplane arriving
-🪂	paraşüt	parachute
-💺	koltuk	seat
-🚁	helikopter	helicopter
-🚟	teleferik	suspension railway
-🚠	teleferik	mountain cableway
-🚡	teleferik	aerial tramway
-🛰️	uydu	satellite
-🚀	roket	rocket
-🛸	ufo	flying saucer
-🛎️	zil otel	bellhop bell
-🧳	bavul	luggage
+🌍	yerkürede Avrupa-Afrika	dünya yerküre	globe showing Europe-Africa	earth world	335
+🌎	yerkürede Amerika	dünya bölgeleri yerküre	globe showing Americas	earth world	334
+🌏	yerkürede Asya-Avustralya	dünya yerküre	globe showing Asia-Australia	earth world	333
+🌐	meridyenli yerküre	internet dünya boylamlar meridyen	globe with meridians	earth internet web world worldwide
+🗺️	dünya haritası	harita	world map	
+🗾	Japonya haritası	harita	map of Japan	
+🧭	pusula	hedef bulma kaybolmak manyetik navigasyon oryantiring yön	compass	direction magnetic navigation orienteering
+🏔️	karla kaplı dağ	karlı kar soğuk uludağ	snow-capped mountain	cold
+⛰️	dağ		mountain	
+🛘	heyelan	çığ dağ deprem felaket kayalar taşlar tehlike toprak kayması	landslide	avalanche danger disaster earthquake mountain mudslide rocks	352
+🌋	yanardağ	dağ doğa volkan patlaması	volcano	eruption mountain nature	351
+🗻	Fuji Dağı	dağ	mount fuji	mountain nature
+🏕️	kamp	yapma	camping		157
+🏖️	plaj ve şemsiye	tatil ada kumsal	beach with umbrella	
+🏜️	çöl	güneş sıcak	desert	
+🏝️	ıssız ada	tatil çöl	desert island	
+🏞️	milli park	doğa açık hava orman ulusal	national park		350
+🏟️	stadyum	maç	stadium	
+🏛️	tarihi yapı	bina klasik	classical building	
+🏗️	bina inşaatı	inşaat iş makinası vinç	building construction	crane
+🧱	tuğla	duvar örmek harç inşaat kil kiremit kırmızı seramik taş tuğlalar	brick	bricks clay mortar wall
+🪨	kaya	ağır büyük çakıl katı kayalık sert seyahat taş	rock	boulder heavy solid stone tough	353
+🪵	kütük	odun ağaç ahşap kereste seyahat tomruk	wood	log lumber timber
+🛖	kulübe	baraka ev seyahat sığınak yer yurt	hut	home house roundhouse shelter yurt
+🏘️	evler	bina ev komşu konut site	houses	house
+🏚️	terkedilmiş ev	harabe bina	derelict house	home	159
+🏠	ev	bina konut yuva	house	building country heart home ranch settle simple suburban suburbia where	158
+🏡	bahçeli ev	bahçe bina evim güzel yazlık	house with garden	building country heart home ranch settle simple suburban suburbia where
+🏢	ofis binası	bina belediye devlet dairesi	office building	city cubical job
+🏣	Japon postanesi	bina posta postane	Japanese post office	building
+🏤	postane	avrupa postanesi bina posta	post office	building european
+🏥	hastane	bina klinik sağlık ocağı	hospital	building doctor medicine
+🏦	banka	bina dolar para	bank	building
+🏨	otel	bina kalacak yer	hotel	building
+🏩	aşk oteli	otel bina	love hotel	building
+🏪	sürekli açık market	24 saat bina	convenience store	24 building hours
+🏫	okul	bina ilkokul lise binası	school	building
+🏬	çok katlı mağaza	büyük	department store	building
+🏭	fabrika	bina sanayi	factory	building
+🏯	Japon şatosu	kale bina kalesi şato	Japanese castle	building
+🏰	şato	kale avrupalı bina	castle	building european
+💒	düğün	evlenme kilise kilisede romantizm	wedding	chapel hitched nuptials romance
+🗼	Tokyo kulesi	kule	Tokyo tower	
+🗽	Özgürlük Heykeli	heykel new york nyc	Statue of Liberty	new ny nyc york
+⛪	kilise	bina din haç hristiyan papaz	church	bless chapel christian cross religion
+🕌	cami	din ibadet ibadethane islam slam mescit müslüman	mosque	islam masjid muslim religion
+🛕	Hindu tapınağı	tapınak	hindu temple	
+🕍	sinagog	din musevi tapınak yahudi	synagogue	jew jewish judaism religion temple
+⛩️	Şinto tapınağı	tapınak din	shinto shrine	religion
+🕋	Kâbe	kabe din islam müslüman	kaaba	hajj islam muslim religion umrah
+⛲	fıskiye	çeşme süs havuzu	fountain	
+⛺	çadır	kamp yeri	tent	camping
+🌁	sisli	sis	foggy	fog
+🌃	yıldızlı gece	şehir yıldızlar	night with stars	star
+🏙️	şehir manzarası	bina gökdelen	cityscape	city
+🌄	dağların arasından güneşin doğuşu	gün doğumu dağ ardında güneş sabah güneşi	sunrise over mountains	morning sun	348
+🌅	güneşin doğuşu	gün doğumu güneş sabah güneşi şafak	sunrise	morning nature sun	349
+🌆	şehirde alacakaranlık	akşam şehir bina gün batımı manzara	cityscape at dusk	building city evening landscape sun sunset
+🌇	gün batımı	alacakaranlık bina binaların üzerinden gökdelen maslak new york şehir	sunset	building dusk sun	156
+🌉	gece vakti köprü	boğaz golden gate manzara	bridge at night	
+♨️	kaplıca	hamam ılıca sıcak	hot springs	hotsprings steaming	24
+🎠	atlıkarınca	at atlı karınca atı eğlence karusel	carousel horse	entertainment	161
+🛝	kaydırak	çocuk parkı eğlence kaymak oyun park	playground slide	amusement park play playing sliding theme
+🎡	dönme dolap	eğlence parkı lunapark	ferris wheel	amusement park theme	162
+🎢	hız treni	eğlence parkı lunapark roller coaster tren	roller coaster	amusement park theme	163
+💈	berber dükkanı	işareti işaret	barber pole	cut fresh haircut shave
+🎪	sirk çadırı	çadır eğlence	circus tent	
+🚂	buharlı lokomotif	tren buhar seyahat taşıt yolu	locomotive	caboose engine railway steam train trains travel	171
+🚃	vagon	demir yolu demiryolu elektrik elektrikli tren taşıt toplu taşıma tramvay	railway car	electric train tram travel trolleybus
+🚄	yüksek hızlı tren	marmaray metro shinkansen taşıt	high-speed train	railway shinkansen
+🚅	yuvarlak uçlu yüksek hızlı tren	mermi burunlu shinkansen taşıt	bullet train	high speed nose railway shinkansen travel
+🚆	tren	demiryolu taşıt	train	arrived choo railway
+🚇	metro	marmaray taşıt toplu taşıma tren ulaşım	metro	subway travel
+🚈	hafif raylı	tramvay demiryolu taşıt tren yolculuğu yolu	light rail	arrived monorail railway
+🚉	tren istasyonu	istasyon taşıt yolu	station	railway train
+🚊	tramvay	metrobüs taşıt	tram	trolleybus
+🚝	monoray	araç metro taşıt tramvay	monorail	vehicle
+🚞	dağ demiryolu	teleferiği taşıt teleferik tren vagon yolculuk	mountain railway	car trip
+🚋	tramvay vagonu	taşıt toplu taşıma vagon	tram car	bus trolley trolleybus
+🚌	otobüs	minibüs taşıt toplu taşıma	bus	school vehicle	172
+🚍	yaklaşan otobüs	araba servis taşıt toplu taşıma	oncoming bus	cars
+🚎	troleybüs	otobüs taşıt toplu taşıma troley	trolleybus	bus tram trolley
+🚐	minibüs	otobüs taşıt toplu taşıma	minibus	bus drive van vehicle
+🚑	ambulans	acil taşıt	ambulance	emergency vehicle
+🚒	itfaiye arabası	araba kamyonu taşıt yangın	fire engine	truck
+🚓	polis arabası	araba devriye taşıt	police car	cops patrol
+🚔	yaklaşan polis arabası	taşıt	oncoming police car	
+🚕	taksi	araba sarı taşıt	taxi	cab cabbie car drive vehicle yellow	173
+🚖	yaklaşan taksi	taşıt	oncoming taxi	cab cabbie cars drove hail yellow
+🚗	araba	araç otomobil taşıt	automobile	car driving vehicle	177
+🚘	yaklaşan araba	araç otomobil taşıt	oncoming automobile	car cars drove vehicle
+🚙	cip	araba aile arabası eğlence taşıtı karavan mavi minivan spor taşıt	sport utility vehicle	car drive recreational sportutility
+🛻	pikap	kamyonet araba araç gitmek kamyon otomobil seyahat ulaşım yol	pickup truck	automobile car flatbed pick up transportation
+🚚	nakliye kamyonu	kamyon kargo eve servis taşıt teslimat ulaştırma	delivery truck	car drive vehicle	176
+🚛	tır	araba araç çekici kamyon taşıt treyler	articulated lorry	car drive move semi truck vehicle
+🚜	traktör	taşıt	tractor	vehicle	175
+🏎️	yarış arabası	araba gokart	racing car	zoom	174
+🏍️	motosiklet	motor yarış	motorcycle	racing	178
+🛵	motorlu skuter	scooter motor	motor scooter	
+🦽	tekerlekli sandalye	erişilebilirlik	manual wheelchair	accessibility
+🦼	elektrikli tekerlekli sandalye	akülü erişilebilirlik	motorized wheelchair	accessibility
+🛺	elektrikli çekçek	üç tekerli tuk	auto rickshaw	tuk
+🚲	bisiklet	bisiklete binmek cycling sürüş taşıt	bicycle	bike class cycle cycling cyclist gang ride spin spinning	179
+🛴	ayakla sürülen skuter	scooter ayak	kick scooter	
+🛹	kaykay	kaykaycı kaymak rampa spor tahta tekerlek	skateboard	board skate skater wheels	129
+🛼	paten	kaymak patenle roller blade skate seyahat spor tekerlek tekerlekli patenler	roller skate	blades skates sport	131
+🚏	otobüs durağı	durak minibüs toplu taşıma	bus stop	busstop
+🛣️	otoban	otoyol anayol cadde çevre yolu	motorway	highway road
+🛤️	tren yolu	ray demiryolu	railway track	train
+🛢️	petrol varili	benzin fıçısı fıçı varil	oil drum	
+⛽	akaryakıt istasyonu	benzin benzinci gaz istasyon pompa yakıt pompası	fuel pump	diesel fuelpump gas gasoline station	183
+🛞	tekerlek	araba çark dönüş jant lastik oto otomobil seyahat yedek parça yolculuk	wheel	car circle tire turn vehicle
+🚨	polis lambası	siren acil alarm araba arabası tepe	police car light	alarm alert beacon emergency revolving siren	184
+🚥	yatay trafik ışıkları	ışığı ışık lambası sinyalleri	horizontal traffic light	intersection signal stop stoplight
+🚦	dikey trafik ışıkları	ışığı ışık lambası sinyalleri	vertical traffic light	drove intersection signal stop stoplight	180
+🛑	dur işareti	işaret sekizgen	stop sign	octagonal	186
+🚧	inşaat	yapım çalışma işareti işaret	construction	barrier	185
+🛙	deniz feneri	aydınlanma denizcilik fener ışık navigasyon rehberlik sinyal umut	lighthouse	beacon enlightenment guidance hope light maritime navigation sea signal
+⚓	çıpa	çapa denizci denizcilik gemi işaret tekne	anchor	ship tool	181
+🛟	cankurtaran simidi	can deniz güvenlik havuz hayat kurtaran kurtarmak önlem simit yüzme	ring buoy	float life lifesaver preserver rescue safety save saver swim	182
+⛵	yelkenli tekne	deniz tatil yeri tatili yat	sailboat	boat resort sailing sea yacht	170
+🛶	kano	bot kayık tekne	canoe	boat	169
+🚤	sürat teknesi	bot taşıt tekne	speedboat	billionaire boat lake luxury millionaire summer travel
+🛳️	yolcu gemisi	gemi motor taşıt tekne vapur	passenger ship	
+⛴️	feribot	vapur arabalı gemi tekne	ferry	boat passenger
+🛥️	motorlu tekne	motor taşıt toplu taşıma vapur yat	motor boat	motorboat
+🚢	gemi	seyahat taşıt titanik toplu taşıma tur vapur	ship	boat passenger travel
+✈️	uçak	jet seyahat taşıt uçmak yolculuk	airplane	aeroplane fly flying jet plane travel	166
+🛩️	küçük uçak	taşıt	small airplane	aeroplane plane
+🛫	kalkan uçak	kalkış check in chek taşıt	airplane departure	aeroplane check in departures plane	165
+🛬	inen uçak	iniş inme inmek taşıt varış varmak	airplane arrival	aeroplane arrivals arriving landing plane	164
+🪂	paraşüt	delta kanat deniz paraşütü paraşütle atlama	parachute	hang glide parasail skydive	379
+💺	koltuk	sandalye	seat	chair
+🚁	helikopter	taşıt	helicopter	copter roflcopter travel vehicle
+🚟	asma demiryolu	teleferik taşıt	suspension railway	
+🚠	dağ teleferik hattı	teleferiği kablo taşıt telesiyej vagon	mountain cableway	cable gondola lift ski
+🚡	teleferik	gondol hava tramvayı havadan yol kablo yolu taşıt tramvay	aerial tramway	cable car gondola ropeway
+🛰️	uydu	araç uzay	satellite	space
+🚀	roket	çıkış taşıt uzay yolculuk	rocket	launch rockets space travel	167
+🛸	uçan daire	ufo uzaylı	flying saucer	aliens extra terrestrial ufo	168
+🛎️	resepsiyon zili	zil otel çan	bellhop bell	hotel	54
+🧳	bavul	bagaj çanta seyahat tatil valiz yol yolculuk	luggage	bag packing roller suitcase travel
+⌛	kum saati		hourglass done	sand time timer	56
+⏳	akan kum saati	bekle sayaç zamanlayıcı	hourglass not done	flowing hours sand timer waiting yolo	55
+⌚	kol saati	saat	watch	clock time
+⏰	çalar saat	alarm	alarm clock	hours hrs late time waiting	57
+⏱️	kronometre	saat	stopwatch	clock time
+⏲️	alarm	zamanlayıcı saat	timer clock	
+🕰️	raf saati	saat	mantelpiece clock	time
+🕛	saat 12	00 on iki	twelve o’clock	12 00 time
+🕧	on iki buçuk	12 30 otuz saat yarım	twelve-thirty	12 30 clock time
+🕐	saat 1	00 bir	one o’clock	00 time
+🕜	bir buçuk	30 saat	one-thirty	30 clock time
+🕑	saat 2	00 iki	two o’clock	00 time
+🕝	iki buçuk	30 saat	two-thirty	30 clock time
+🕒	saat 3	00 üç	three o’clock	00 time
+🕞	üç buçuk	30 saat	three-thirty	30 clock time
+🕓	saat 4	00 dört	four o’clock	00 time
+🕟	dört buçuk	30 saat	four-thirty	30 clock time
+🕔	saat 5	00 beş	five o’clock	00 time
+🕠	beş buçuk	30 saat	five-thirty	30 clock time
+🕕	saat 6	00 altı	six o’clock	00 time
+🕡	altı buçuk	30 saat	six-thirty	30 clock
+🕖	saat 7	00 yedi	seven o’clock	00
+🕢	yedi buçuk	30 saat	seven-thirty	30 clock
+🕗	saat 8	00 sekiz	eight o’clock	00 time
+🕣	sekiz buçuk	30 saat	eight-thirty	30 clock time
+🕘	saat 9	00 dokuz	nine o’clock	00 time
+🕤	dokuz buçuk	30 saat	nine-thirty	30 clock time
+🕙	saat 10	00 on	ten o’clock	10 00
+🕥	on buçuk	10 30 saat	ten-thirty	10 30 clock time
+🕚	saat 11	00 on bir	eleven o’clock	11 00 time
+🕦	on bir buçuk	11 30 saat	eleven-thirty	11 30 clock time
+🌑	yeni ay	karanlık	new moon	dark space
+🌒	büyüyen ay	hilal yükselen	waxing crescent moon	dreams space
+🌓	ilk dördün	yarım ay uzay	first quarter moon	space
+🌔	geniş ay	şişkin yükselen	waxing gibbous moon	space
+🌕	dolunay	ay dolu parlak tam	full moon	space
+🌖	küçülen ay	şişkin solgun uzay	waning gibbous moon	space
+🌗	son dördün	yarım ay	last quarter moon	space
+🌘	ince ay	kararması tutulması gece gökyüzü hilal solgun uzay	waning crescent moon	space
+🌙	hilal	ay gece dilek gökyüzü uzay yeni	crescent moon	ramadan space
+🌚	yeni ay yüzü	yüz gece olan	new moon face	space	762
+🌛	ilk dördün ay yüzü	yüz olan	first quarter moon face	space	759
+🌜	son dördün ay yüzü	yüz olan	last quarter moon face	dreams	758
+🌡️	termometre	sıcaklık derece hava durumu	thermometer	weather	74
+☀️	güneş	aydınlık güneşli hava durumu ışık sıcak uzay	sun	bright rays space sunny weather
+🌝	dolunay yüzü	yüz ay dolu olan	full moon face	bright	761
+🌞	güneş yüz	parlak sıcak yaz	sun with face	beach bright day heat shine sunny sunshine weather	760
+🪐	halkalı gezegen	satürn	ringed planet	saturn saturnine	336
+⭐	yıldız	beyaz orta gece gökyüzü kutup yıldızı	star	astronomy medium stars white	745
+🌟	parıldayan yıldız	parlak dilek yıldızı kıvılcım kutup parıldama parlayan pırıltı	glowing star	glittery glow night shining sparkle win	744
+🌠	yıldız kayması	kayan dilek gece meteor yağmuru uzay	shooting star	falling night space
+🌌	samanyolu	galaksi gökyüzü uzay	milky way	space	332
+☁️	bulut	hava durumu	cloud	weather	340
+⛅	bulutlar ardındaki güneş	parçalı bulutlu bulut hava	sun behind cloud	cloudy weather	337
+⛈️	şimşek ve yağmurlu bulut	fırtına gökgürültüsü hava durumu yağmur	cloud with lightning and rain	thunder thunderstorm
+🌤️	bulutun arkasındaki güneş	az bulutlu bulut hava durumu parçalı	sun behind small cloud	weather
+🌥️	bulutta kaybolan güneş	bulutlu bulut hava durumu parçalı	sun behind large cloud	weather
+🌦️	yağmur bulutunun arkasındaki güneş	bulut hava durumu parçalı bulutlu yer	sun behind rain cloud	weather
+🌧️	yağmur bulutu	bulut hava durumu	cloud with rain	weather	339
+🌨️	kar bulutu	bulut hava durumu soğuk	cloud with snow	cold weather
+🌩️	şimşek bulutu	bulut fırtına hava durumu yıldırım	cloud with lightning	weather	338
+🌪️	hortum	bulut fırtına hava durumu tayfun	tornado	cloud weather whirlwind	343
+🌫️	sis	bulut gökyüzü hava durumu	fog	cloud weather
+🌬️	rüzgar	esme hava durumu	wind face	blow cloud	346
+🌀	siklon	girdap baş dönmesi hortum tayfun	cyclone	dizzy hurricane twister typhoon weather	344
+🌈	gökkuşağı	biseksüel gay hava durumu lezbiyen yağmur	rainbow	gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia nature pride queer rain trans transgender weather	342
+🌂	kapalı şemsiye	yağmur yağmurlu	closed umbrella	clothing rain
+☂️	şemsiye	giyim hava durumu mor yağmur	umbrella	clothing rain	77
+☔	yağmur damlalı şemsiye	giyim hava durumu ıslak mor yağmurlu	umbrella with rain drops	clothing drop weather
+⛱️	sabit şemsiye	gölge güneş hava durumu kumsal plaj yağmur	umbrella on ground	rain sun
+⚡	yüksek voltaj	şimşek elektrik doğa fırtına işaret tehlike yıldırım işareti tehlikesi	high voltage	danger electric electricity lightning nature thunder thunderbolt zap	742
+❄️	kar tanesi	kış buz hava durumu soğuk	snowflake	cold snow weather	345
+☃️	kardan adam	hava durumu kar kış soğuk	snowman	cold man snow	766
+⛄	kar yağmadan kardan adam	karsız kış soğuk	snowman without snow	cold man	765
+☄️	kuyruklu yıldız	uzay	comet	space	331
+🪋	gök taşı	ateş topu düşüş kaya kıyamet uzay yerçekimi yıldız	meteor	apocalypse falling fireball gravity rock space star
+🔥	ateş	yanıyor alev sıcak yakmak	fire	af burn flame hot lit litaf tool	738
+💧	damlacık	damla su çizgi roman ter terli	droplet	cold comic drop nature sad sweat tear water weather	341
+🌊	dalga	deniz okyanus dalgası sörf su	water wave	nature ocean surf surfer surfing	347
 #7
-⌛	kum saati	hourglass
-⏳	kum saati bekle	hourglass with flowing sand
-⌚	kol saati	watch
-⏰	alarm saat	alarm clock
-⏱️	kronometre	stopwatch
-⏲️	zamanlayıcı	timer clock
-🕰️	saat	mantelpiece clock
-👓	gözlük	eyeglasses
-🕶️	güneş gözlüğü	dark sunglasses
-🥽	koruma gözlüğü	goggles
-🥼	önlük	lab coat
-🦺	yelek	safety vest
-👔	kravat gömlek	necktie
-👕	tişört	t-shirt
-👖	pantolon kot	jeans
-🧣	atkı	scarf
-🧤	eldiven	gloves
-🧥	mont	coat
-🧦	çorap	socks
-👗	elbise	dress
-👘	kimono	kimono
-🥻	sari	sari
-🩱	mayo	one-piece swimsuit
-🩳	şort	shorts
-👙	bikini	bikini
-👚	bluz	womans clothes
-🪭	yelpaze	folding hand fan
-👛	cüzdan	purse
-👜	çanta	handbag
-👝	çanta	pouch
-🛍️	alışveriş	shopping bags
-🎒	sırt çantası okul	school satchel
-🩴	terlik	thong sandal
-👞	ayakkabı	mans shoe
-👟	spor ayakkabı	athletic shoe
-🥾	bot	hiking boot
-🥿	babet	flat shoe
-👠	topuklu	high-heeled shoe
-👡	sandalet	womans sandal
-🩰	bale	ballet shoes
-👢	çizme	womans boots
-🪮	tarak	hair pick
-👑	taç kral	crown
-👒	şapka	womans hat
-🎩	silindir şapka	top hat
-🎓	mezuniyet kep	graduation cap
-🧢	şapka	billed cap
-🪖	miğfer	military helmet
-⛑️	kask	helmet with white cross
-📿	tespih	prayer beads
-💄	ruj	lipstick
-💍	yüzük nişan	ring
-💎	elmas	gem stone
-🔇	sessiz	speaker with cancellation stroke
-🔈	ses	speaker
-🔉	ses	speaker with one sound wave
-🔊	yüksek ses	speaker with three sound waves
-📢	duyuru	public address loudspeaker
-📣	megafon	cheering megaphone
-📯	boru	postal horn
-🔔	zil bildirim	bell
-🔕	zil kapalı	bell with cancellation stroke
-🎵	nota müzik	musical note
-🎶	notalar müzik	multiple musical notes
-🎙️	mikrofon	studio microphone
-🎚️	ayar	level slider
-🎛️	ayar	control knobs
-📻	radyo	radio
-📱	telefon	mobile phone
-📲	telefon arama	mobile phone with rightwards arrow at left
-☎️	telefon	black telephone
-📞	ahize telefon	telephone receiver
-📟	çağrı	pager
-📠	faks	fax machine
-🔋	pil batarya	battery
-🪫	düşük pil	low battery
-🔌	fiş	electric plug
-💻	dizüstü bilgisayar	personal computer
-🖥️	bilgisayar ekran	desktop computer
-🖨️	yazıcı	printer
-⌨️	klavye	keyboard
-🖱️	fare	three button mouse
-💽	disk	minidisc
-💾	disket kaydet	floppy disk
-💿	cd	optical disc
-📀	dvd	dvd
-🧮	abaküs	abacus
-🎥	kamera film	movie camera
-🎞️	film	film frames
-📽️	projektör	film projector
-📺	televizyon	television
-📷	fotoğraf kamera	camera
-📸	fotoğraf flaş	camera with flash
-📹	video kamera	video camera
-📼	kaset	videocassette
-🔍	arama büyüteç	left-pointing magnifying glass
-🔎	arama büyüteç	right-pointing magnifying glass
-🕯️	mum	candle
-💡	ampul fikir	electric light bulb
-🔦	fener	electric torch
-🏮	fener	izakaya lantern
-🪔	kandil	diya lamp
-📔	defter	notebook with decorative cover
-📕	kitap	closed book
-📖	açık kitap okuma	open book
-📗	yeşil kitap	green book
-📘	mavi kitap	blue book
-📙	turuncu kitap	orange book
-📚	kitaplar ders	books
-📓	defter	notebook
-📒	defter	ledger
-📃	sayfa	page with curl
-📜	parşömen	scroll
-📄	belge sayfa	page facing up
-📰	gazete haber	newspaper
-🗞️	gazete	rolled-up newspaper
-📑	sekme	bookmark tabs
-🔖	yer imi	bookmark
-🏷️	etiket	label
-💰	para	money bag
-🪙	madeni para	coin
-💴	yen	banknote with yen sign
-💵	dolar para	banknote with dollar sign
-💶	euro	banknote with euro sign
-💷	sterlin	banknote with pound sign
-💸	uçan para	money with wings
-💳	kredi kartı	credit card
-🧾	fiş fatura	receipt
-💹	borsa	chart with upwards trend and yen sign
-✉️	zarf mektup	envelope
-📧	e-posta	e-mail symbol
-📨	gelen	incoming envelope
-📩	zarf	envelope with downwards arrow above
-📤	giden	outbox tray
-📥	gelen kutusu	inbox tray
-📦	paket kargo koli	package
-📫	posta kutusu	closed mailbox with raised flag
-📮	posta	postbox
-🗳️	oy	ballot box with ballot
-✏️	kalem	pencil
-✒️	dolma kalem	black nib
-🖋️	dolma kalem	lower left fountain pen
-🖊️	tükenmez kalem	lower left ballpoint pen
-🖌️	fırça	lower left paintbrush
-🖍️	pastel boya	lower left crayon
-📝	not yazma	memo
-💼	iş çantası	briefcase
-📁	klasör	file folder
-📂	klasör	open file folder
-🗂️	dosya	card index dividers
-📅	takvim	calendar
-📆	takvim	tear-off calendar
-🗒️	not	spiral note pad
-🗓️	takvim	spiral calendar pad
-📇	kartvizit	card index
-📈	yükseliş grafik	chart with upwards trend
-📉	düşüş grafik	chart with downwards trend
-📊	grafik	bar chart
-📋	pano	clipboard
-📌	raptiye	pushpin
-📍	konum	round pushpin
-📎	ataş	paperclip
-🖇️	ataş	linked paperclips
-📏	cetvel	straight ruler
-📐	gönye	triangular ruler
-✂️	makas kes	black scissors
-🗃️	kutu	card file box
-🗄️	dolap	file cabinet
-🗑️	çöp	wastebasket
-🔒	kilit	lock
-🔓	açık kilit	open lock
-🔏	kilit	lock with ink pen
-🔐	kilit anahtar	closed lock with key
-🔑	anahtar	key
-🗝️	anahtar	old key
-🔨	çekiç	hammer
-🪓	balta	axe
-⛏️	kazma	pick
-⚒️	çekiç	hammer and pick
-🛠️	alet tamir	hammer and wrench
-🗡️	hançer	dagger knife
-⚔️	kılıç	crossed swords
-💣	bomba	bomb
-🪃	bumerang	boomerang
-🏹	ok yay	bow and arrow
-🛡️	kalkan	shield
-🪚	testere	carpentry saw
-🔧	anahtar tamir	wrench
-🪛	tornavida	screwdriver
-🔩	vida	nut and bolt
-⚙️	dişli ayar	gear
-⚖️	terazi adalet	scales
-🦯	baston	probing cane
-🔗	bağlantı zincir	link symbol
-⛓️	zincir	chains
-🪝	kanca	hook
-🧰	alet kutusu	toolbox
-🧲	mıknatıs	magnet
-🪜	merdiven	ladder
-⚗️	deney	alembic
-🧪	deney tüpü	test tube
-🧫	petri	petri dish
-🧬	dna	dna double helix
-🔬	mikroskop	microscope
-🔭	teleskop	telescope
-📡	anten uydu	satellite antenna
-💉	iğne şırınga	syringe
-🩸	kan	drop of blood
-💊	ilaç hap	pill
-🩹	yara bandı	adhesive bandage
-🩼	koltuk değneği	crutch
-🩺	stetoskop	stethoscope
-🩻	röntgen	x-ray
-🚪	kapı	door
-🛗	asansör	elevator
-🪞	ayna	mirror
-🪟	pencere	window
-🛏️	yatak	bed
-🛋️	koltuk	couch and lamp
-🪑	sandalye	chair
-🚽	tuvalet	toilet
-🪠	pompa	plunger
-🚿	duş	shower
-🛁	küvet	bathtub
-🪤	kapan	mouse trap
-🪒	tıraş	razor
-🧴	losyon	lotion bottle
-🧷	çengelli iğne	safety pin
-🧹	süpürge	broom
-🧺	sepet	basket
-🧻	tuvalet kağıdı	roll of paper
-🪣	kova	bucket
-🧼	sabun	bar of soap
-🫧	baloncuk	bubbles
-🪥	diş fırçası	toothbrush
-🧽	sünger	sponge
-🧯	yangın söndürücü	fire extinguisher
-🛒	alışveriş arabası	shopping trolley
-🚬	sigara	smoking symbol
-⚰️	tabut	coffin
-🪦	mezar	headstone
-🧿	nazar boncuğu	nazar amulet
-🪬	hamsa	hamsa
-🗿	moai heykel	moyai
-🪧	pankart	placard
-🪪	kimlik	identification card
+👓	gözlük	giyim	glasses	clothing eye eyeglasses eyewear
+🕶️	güneş gözlüğü	göz gözlük kara siyah	sunglasses	dark eye eyewear glasses
+🥽	koruyucu gözlük	koruma gözlüğü dalgıç dalış dalmak emniyet göz koruması iş kar kayak kaynak kaynakçı yüzme yüzücü	goggles	dive eye protection scuba swimming welding
+🥼	laboratuvar önlüğü	önlük beyaz bilim insanı deney doktor dr giysi gömlek hasta bakıcı hastane	lab coat	clothes doctor dr experiment jacket scientist white
+🦺	güvenlik yeleği	yelek acil durum	safety vest	emergency
+👔	kravat	gömlek giyim iş adamı takım kıyafet	necktie	clothing employed serious shirt tie
+👕	tişört	alışveriş giyim gömlek	t-shirt	blue casual clothes clothing collar dressed shopping tshirt weekend
+👖	kot	pantolon blucin blue jean bluejean giyim pantalon	jeans	blue casual clothes clothing denim dressed pants shopping trousers weekend
+🧣	atkı	sıkı giyinmek soğuk yaka	scarf	bundle cold neck up
+🧤	eldiven	el mavi	gloves	hand
+🧥	kaban	mont ceket manto sıkı giyinmek soğuk	coat	brr bundle cold jacket up
+🧦	çorap		socks	stocking	82
+👗	elbise	alışveriş giyim kokteyl elbisesi şık tek parça	dress	clothes clothing dressed fancy shopping
+👘	kimono	elbise giyim	kimono	clothing comfortable
+🥻	sari	elbise giysi	sari	clothing dress
+🩱	tek parça mayo		one-piece swimsuit	bathing suit
+🩲	slip mayo	alt iç çamaşırı tek parça	briefs	bathing one piece suit swimsuit underwear
+🩳	şort	alt iç çamaşırı mayo	shorts	bathing pants suit swimsuit underwear
+👙	bikini	benekli deniz giysisi giyim havuz kumsal tatil yaz	bikini	bathing beach clothing pool suit swim
+👚	kadın giysisi	bluz alışveriş giyim giysiler	woman’s clothes	blouse clothing collar dress dressed lady shirt shopping
+🪭	yelpaze	çırpma dans flört heyecan nesne şak serinletme sıcak utangaç yelleme	folding hand fan	clack clap cool cooling dance flirt flutter hot shy	78
+👛	cüzdan	bozuk para çantası giyim	purse	clothes clothing coin dress fancy handbag shopping
+👜	el çantası	çanta giyim kadın	handbag	bag clothes clothing dress lady purse shopping
+👝	para kesesi	çanta giyim	clutch bag	clothes clothing dress handbag pouch purse
+🛍️	alışveriş çantası	çanta hediye otel paket	shopping bags	bag hotel
+🎒	okul çantası	sırt kırmızı	backpack	backpacking bag bookbag education rucksack satchel school
+🩴	parmak arası terlik	ayakkabı deniz terliği eşya flip flop kumsal sahil sandalet zori	thong sandal	beach flip flop sandals shoe thongs zōri
+👞	erkek ayakkabısı	ayakkabı giyim	man’s shoe	brown clothes clothing feet foot kick shoes shopping
+👟	koşu ayakkabısı	spor ayakkabı bez giyim	running shoe	athletic clothes clothing fast kick shoes shopping sneaker tennis	75
+🥾	yürüyüş botu	bot ayakkabı dağcılık kamp kar kış kışlık sırt çantası yürümek	hiking boot	backpacking brown camping outdoors shoe
+🥿	düz ayakkabı	babet bale ayakkabısı dans pabuç patik puant rahat terlik topuksuz yeşil yürümek yürüyüş	flat shoe	ballet comfy flats slip on slipper
+👠	yüksek topuklu ayakkabı	giyim kırmızı	high-heeled shoe	clothes clothing dress fashion heel heels shoes shopping stiletto woman	76
+👡	kadın sandaleti	sandalet ayakkabı giyim topuklu	woman’s sandal	clothing shoe
+🩰	bale ayakkabıları	pabucu dans	ballet shoes	dance	130
+👢	kadın botu	çizme bot giyim çizmesi	woman’s boot	clothes clothing dress shoe shoes shopping
+🪮	perma tarağı	tarak afro saç kıvırcık nesne seçme tarama toka	hair pick	afro comb groom
+👑	taç	kral giyim kraliçe kraliyet	crown	clothing family king medieval queen royal royalty win	80
+👒	kadın şapkası	şapka giyim	woman’s hat	clothes clothing garden hats party
+🎩	silindir şapka	eğlence sihirbaz	top hat	clothes clothing fancy formal magic tophat
+🎓	mezuniyet kepi	kep kutlama	graduation cap	celebration clothing education hat scholar	81
+🧢	siperli şapka	beyzbol şapkası	billed cap	baseball bent dad hat
+🪖	asker kaskı	miğfer askerlik eşya kafa kask ordu savaş savaşçı	military helmet	army soldier war warrior
+⛑️	yardım ekibi kaskı	kask beyaz haçlı haç meslek şapka yüz	rescue worker’s helmet	aid cross face hat
+📿	tespih	boncuk din dua giyim kolye tesbih	prayer beads	clothing necklace religion
+💄	ruj	kırmızı kozmetik makyaj	lipstick	cosmetics date makeup
+💍	yüzük	nişan alyans evlilik nikah pırlanta romantizm tek taş	ring	diamond engaged engagement married romance shiny sparkling wedding	79
+💎	mücevher	elmas taşı pırlanta romantizm	gem stone	diamond engagement jewel money romance wedding	88
+🔇	ses kapalı	sessiz iptal işaretli hoparlör lütfen olun	muted speaker	mute quiet silent sound
+🔈	kısık ses	hoparlör düzeyi	speaker low volume	soft sound
+🔉	ses açık	düşük sesli hoparlör	speaker medium volume	sound
+🔊	yüksek ses	sesli hoparlör	speaker high volume	loud music sound
+📢	hoparlör	duyuru halka hitap iletişim megafon	loudspeaker	address communication loud public sound
+📣	megafon	iletişim karşılama	megaphone	cheering sound	52
+📯	posta klaksonu	boru borozan klakson	postal horn	post
+🔔	zil	bildirim çan kilise ses tenefüs	bell	break church sound	53
+🔕	üzeri çizili zil	kapalı çan yok iptal işaretli ses sessiz	bell with slash	forbidden mute no not prohibited quiet silent sound
+🎼	sol anahtarı	nota müzik partisyonu partisyon	musical score	music note
+🎵	müzik notası	nota	musical note	music sound
+🎶	müzik notaları	notalar nota	musical notes	music note sound	9
+🎙️	stüdyo mikrofonu	mikrofon müzik	studio microphone	mic music
+🎚️	ayarlama çubuğu	ayar kol müzik	level slider	music
+🎛️	kontrol düğmeleri	ayar düğme müzik	control knobs	music
+🎤	mikrofon	eğlence karaoke müzik şarkı şarkıcı	microphone	karaoke mic music sing sound
+🎧	kulaklık	müzik eğlence	headphone	earbud sound
+📻	radyo	video	radio	entertainment tbt video
+🎷	saksafon	alet müzik aleti	saxophone	instrument music sax	111
+🎺	trompet	alet müzik aleti	trumpet	instrument music	110
+🪊	trombon	bakır çalgı caz enstrüman hüzünlü müzik sürgü üzgün	trombone	brass instrument jazz music sad slide	109
+🪗	akordiyon	akordeon armonika çalmak enstrüman eşya körük müzik aleti tuş	accordion	box concertina instrument music squeeze squeezebox
+🎸	gitar	alet elektrik müzik aleti	guitar	instrument music strat	108
+🎹	müzik klavyesi	piyano alet klavye aleti	musical keyboard	instrument music piano
+🎻	keman	alet müzik aleti	violin	instrument music	106
+🪕	banjo	müzik yaylı	banjo	music stringed	107
+🥁	davul	bateri müzik ramazan davulu tokmak	drum	drumsticks music	104
+🪘	uzun davul	conga çalmak enstrüman eşya müzik aleti perküsyon ritim ritm tempo tumba vurmak vuruş	long drum	beat conga instrument rhythm
+🪇	marakas	alet çaça çıngırak dans enstrüman müzik aleti nesne parti perküsyon sallama sallamalı vurmalı	maracas	cha dance instrument music party percussion rattle shake shaker	103
+🪈	flüt	ahşap üflemeli bando blokflüt boru enstrüman fife fifre kaval müzik nefesli orkestra recorder	flute	band fife flautist instrument marching music orchestra piccolo pipe recorder woodwind
+🪉	arp	aşk enstrüman eros müzik orkestra	harp	cupid instrument love music orchestra	105
+📱	cep telefonu	telefon iphone mobil	mobile phone	cell communication telephone
+📲	ok işaretli cep telefonu	telefon arama çağrı yapmak mobil	mobile phone with arrow	build call cell communication receive telephone
+☎️	telefon	kırmızı	telephone	phone
+📞	ahize	telefon alıcı	telephone receiver	communication phone voip
+📟	çağrı cihazı	iletişim	pager	communication	97
+📠	faks makinesi	iletişim	fax machine	communication
+🔋	pil	batarya	battery		95
+🪫	düşük pil	az şarj batarya enerji elektronik güçsüz nesne	low battery	drained electronic energy power	94
+🔌	elektrik fişi	fiş	electric plug	electricity	96
+💻	dizüstü bilgisayar	kişisel	laptop	computer office pc personal	92
+🖥️	masaüstü bilgisayar	ekran	desktop computer	monitor
+🖨️	yazıcı	bilgisayar	printer	computer	91
+⌨️	klavye	bilgisayar	keyboard	computer
+🖱️	bilgisayar faresi	fare düğme	computer mouse	
+🖲️	iz topu	bilgisayar	trackball	computer
+💽	mini disk	bilgisayar	computer disk	minidisk optical
+💾	disket	kaydet floppy	floppy disk	computer
+💿	optik disk	cd dvd	optical disk	blu ray cd computer dvd	93
+📀	dvd	blu ray cd disk müzik	dvd	blu ray cd computer disk optical
+🧮	abaküs	çocuk hesap hesaplama renkli	abacus	calculation calculator
+🎥	film kamerası	kamera eğlence sinema	movie camera	bollywood cinema film hollywood record
+🎞️	film kareleri	karesi sinema	film frames	cinema movie	101
+📽️	film projektörü	projektör sinema video	film projector	cinema movie video
+🎬	film tahtası	klaket eğlence tahta	clapper board	action movie	100
+📺	televizyon	tv video	television	tv video	102
+📷	fotoğraf makinesi	kamera video	camera	photo selfie snap tbt trip video	114
+📸	flaşlı fotoğraf makinesi	flaş kamera video	camera with flash	video	113
+📹	video kamera		video camera	camcorder tbt
+📼	videokaset	kaset teyp video kaseti	videocassette	old school tape vcr vhs video
+🔍	sola dönük büyüteç	arama cam solu gösteren	magnifying glass tilted left	lab pointing science search tool
+🔎	sağa dönük büyüteç	arama cam sağı gösteren	magnifying glass tilted right	contact lab pointing science search tool	51
+🕯️	mum	ışık	candle	light
+💡	ampul	fikir bir fikrim var çizgi roman elektrik ışık	light bulb	comic electric idea	84
+🔦	el feneri	fener elektrik ışık	flashlight	electric light tool torch
+🏮	kırmızı kağıt fener	bar izakaya restoran	red paper lantern	bar light restaurant
+🪔	diya lamba	kandil yağ	diya lamp	light oil	151
+📔	süslü not defteri	defter dekorasyonlu kapak	notebook with decorative cover	book decorated education school writing
+📕	kapalı kitap	kırmızı	closed book	education
+📖	açık kitap	okuma defter okul	open book	education fantasy knowledge library novels reading
+📗	yeşil kitap	eğitim kütüphane okul	green book	education fantasy library reading
+📘	mavi kitap		blue book	education fantasy library reading
+📙	turuncu kitap		orange book	education fantasy library reading
+📚	kitaplar	ders kitap	books	book education fantasy knowledge library novels reading school study	64
+📓	not defteri	defter	notebook	
+📒	resmi defter	not defteri	ledger	notebook
+📃	kıvrık sayfa	kenarı kıvrılmış	page with curl	document paper
+📜	parşömen	bildiri kağıt	scroll	paper
+📄	yüzü yukarıda sayfa	belge doküman ön yüz görünen	page facing up	document paper
+📰	gazete	haber kağıt kâğıt	newspaper	communication news paper
+🗞️	rulo gazete	haber kağıt	rolled-up newspaper	news paper
+📑	sayfa ayraçları	sekme ayraçlar işaretçi işareti	bookmark tabs	mark marker
+🔖	yer işareti	imi defter işaret kitap not	bookmark	mark
+🏷️	etiket		label	tag
+🪙	bozuk para	madeni altın avro dolar gümüş hazine jeton metal sikke zengin	coin	dollar euro gold metal money rich silver treasure	89
+💰	para torbası	çanta dolar çantası çuvalı zengin	money bag	bank bet billion cash cost dollar gold million moneybag paid paying pot rich win
+🪎	hazine sandığı	altın değerli ganimet gümüş mücevher ödül para zenginlik	treasure chest	gem gold jewels loot money prize silver valuables wealth	90
+💴	yen banknot	döviz para	yen banknote	bank bill currency money note
+💵	dolar banknot	para döviz fatura	dollar banknote	bank bill currency money note
+💶	euro banknot	avro döviz fatura para	euro banknote	100 bank bill currency money note rich
+💷	sterlin banknot	döviz para	pound banknote	bank bill billion cash currency money note pounds
+💸	kanatlı para	uçan banka banknot	money with wings	bank banknote bill billion cash dollar fly million note pay	87
+💳	kredi kartı	kart	credit card	bank cash charge money pay
+🧾	makbuz	fiş fatura belge defter tutma dekont ekstre evrak hesap kanıt maliye muhasebe senet	receipt	accounting bookkeeping evidence invoice proof
+💹	yen simgeli artış grafiği	borsa banka grafik para piyasa yukarı giden yönlü	chart increasing with yen	bank currency graph growth market money rise trend upward
+✉️	zarf	mektup mail posta	envelope	mail email letter
+📧	e-posta	ileti iletişim mektup	e-mail	email letter
+📨	gelen zarf	alınan posta iletişim mektup	incoming envelope	delivering mail email letter receive sent
+📩	oklu zarf	posta giden gönderilen iletişim mektup	envelope with arrow	communication down mail email letter outgoing send sent
+📤	giden kutusu	iletişim kutu posta tepsi	outbox tray	box email letter mail sent
+📥	gelen kutusu	iletişim kutu posta tepsi	inbox tray	box email letter mail receive zero
+📦	paket	kargo koli kutu posta	package	box communication delivery parcel shipping	59
+📫	işareti yukarıda kapalı posta kutusu	işaret kaldırılmış	closed mailbox with raised flag	communication mail postbox
+📪	işareti aşağıda kapalı posta kutusu	işaret indirilmiş	closed mailbox with lowered flag	mail postbox
+📬	işareti yukarıda açık posta kutusu	işaret kaldırılmış	open mailbox with raised flag	mail postbox
+📭	işareti aşağıda açık posta kutusu	işaret indirilmiş	open mailbox with lowered flag	mail postbox
+📮	posta kutusu		postbox	mail mailbox
+🗳️	oy sandığı	kutu sandık seçim	ballot box with ballot		58
+✏️	kurşun kalem		pencil		65
+✒️	siyah uç	dolma kalem	black nib	pen
+🖋️	dolma kalem	mürekkepli	fountain pen	
+🖊️	kalem	tükenmez	pen	ballpoint
+🖌️	boya fırçası	fırça boyama	paintbrush	painting
+🖍️	pastel boya	mum	crayon	
+📝	not	yazma ders iletişim kalem kağıt defteri	memo	communication media notes pencil
+🪌	silgi	çizim düzeltme geri al hata kaldırmak silme yanlışlık yazma	eraser	correction delete drawing erase error mistake remove rub undo writing
+💼	evrak çantası	iş müfettiş ofis	briefcase	office
+📁	dosya klasörü	klasör	file folder	
+📂	açık dosya klasörü	klasör	open file folder	
+🗂️	dosya ayırıcı	dizin kart	card index dividers	
+📅	takvim	tarih	calendar	date
+📆	koparmalı takvim	sayfası tarih	tear-off calendar	
+🗒️	spiral not defteri	defter	spiral notepad	note pad
+🗓️	spiral takvim	defter	spiral calendar	pad
+📇	kart dizini	kartvizit dizin rolodeks	card index	old rolodex school
+📈	artış grafiği	yükseliş grafik yukarı yönlü yükselen	chart increasing	data graph growth right trend up upward	62
+📉	iniş grafiği	düşüş grafik alçalan aşağı yönlü	chart decreasing	data down downward graph negative trend	61
+📊	çubuk grafiği	grafik	bar chart	data graph	63
+📋	pano	duyuru	clipboard	do list notes
+📌	raptiye	iğne	pushpin	collage pin
+📍	yuvarlak raptiye	konum iğne	round pushpin	location map pin
+📎	ataş	klips	paperclip	
+🖇️	iç içe geçmiş ataşlar	ataş bağlantı	linked paperclips	link paperclip	67
+📏	düz cetvel		straight ruler	angle edge math straightedge
+📐	gönye	cetvel üçgen	triangular ruler	angle math rule set slide triangle
+✂️	makas	kes alet	scissors	cut cutting paper tool	66
+🗃️	dosya kutusu	kutu kart	card file box	
+🗄️	dosya dolabı	dolap	file cabinet	filing paper
+🗑️	çöp sepeti		wastebasket	can garbage trash waste	60
+🔒	kilit	kapalı	locked	closed lock private	47
+🔓	açık kilit	kilidini açma	unlocked	cracked lock open unlock
+🔏	kilit ve kalem	gizlilik mürekkepli kalemli	locked with pen	ink lock nib privacy
+🔐	anahtarlı kapalı kilit	anahtar güvenli	locked with key	bike closed lock secure
+🔑	anahtar	kilit parola şifre	key	keys lock major password unlock
+🗝️	eski anahtar	ipucu kilit	old key	clue lock
+🪍	kelebek ağı	ağ toplamak tuzak yakalamak	net with handle	catch collect mesh trap
+🔨	çekiç	araç	hammer	home improvement repairs tool
+🪓	balta	ağaç kesme kısa odun yarma	axe	ax chop hatchet split wood
+⛏️	kazma	alet maden	pick	hammer mining tool
+⚒️	çekiç ve kazma	alet inşaat	hammer and pick	tool
+🛠️	çekiç ve somun anahtarı	alet tamir ingiliz	hammer and wrench	spanner tool	72
+🗡️	hançer	bıçak silah	dagger	knife weapon
+⚔️	çapraz kılıçlar	kılıç çarpı çatma silah	crossed swords	weapon
+💣	bomba	çizgi roman duygu	bomb	boom comic dangerous explosion hot	49
+🪃	bumerang	aborjin atmak boomerang eşya fırlatmak geri gelmek tepme oyun sekme silah tepki	boomerang	rebound repercussion weapon	125
+🏹	ok ve yay	araç burç okçu silah	bow and arrow	archer archery sagittarius tool weapon zodiac
+🛡️	kalkan	silah	shield	weapon
+🪚	testere	alet eşya kereste kesmek marangoz odun	carpentry saw	carpenter cut lumber tool trim
+🔧	somun anahtarı	anahtar tamir araç ingiliz	wrench	home improvement spanner tool
+🪛	tornavida	alet düz uçlu eşya montaj sıkıştırmak sıkma tamir tamirci usta vida	screwdriver	flathead handy screw tool
+🔩	somun ve vida	araç	nut and bolt	home improvement tool
+⚙️	dişli	ayar alet	gear	cog cogwheel tool	70
+🗜️	mengene	alet sıkıştırma	clamp	compress tool vice
+⚖️	terazi	adalet ağırlık alet burç denge ölçek	balance scale	justice libra scales tool weight zodiac	86
+🦯	görme engelli bastonu	baston erişilebilirlik	white cane	accessibility blind probing
+🔗	bağlantı işareti	zincir bağlantılar iki halka	link	links
+⛓️‍💥	zincirleri kırmak	kelepçe kırık zincir özgürlük patlama zincirler	broken chain	break breaking cuffs freedom	69
+⛓️	zincir		chains	chain	68
+🪝	çengel	kanca askı asmak çengellemek eğri eşya	hook	catch crook curve ensnare point selling
+🧰	alet çantası	kutusu çanta ingiliz anahtarı kırmızı kutu onarmak sandık tamir tamirat tamirci	toolbox	box chest mechanic red tool
+🧲	mıknatıs	at nalı çekim çekmek elektrik yükü eş kutuplar manyetik pozitif negatif zıt	magnet	attraction horseshoe magnetic negative positive shape
+🪜	merdiven	adım aşağı ayaklı basamak çıkmak eşya tırmanış tırmanmak yukarı	ladder	climb rung step
+🪏	kürek	çukur kazı kazmak	shovel	bury dig garden hole plant scoop snow spade	71
+⚗️	imbik	deney alet damıtıcı kimya	alembic	chemistry tool
+🧪	deney tüpü	bilim kimya kimyacı laboratuvar	test tube	chemist chemistry experiment lab science
+🧫	petri kabı	bakteri biyolog biyoloji kültür laboratuvar	petri dish	bacteria biologist biology culture lab
+🧬	dna	biyolog biyoloji evrim gen genetik sarmal yaşam	dna	biologist evolution gene genetics life
+🔬	mikroskop	alet bilim labrotuar test	microscope	experiment lab science tool
+🔭	teleskop	alet uzay gözlemleme	telescope	contact extraterrestrial science tool
+📡	uydu anteni	anten çanak iletişim	satellite antenna	aliens contact dish science
+💉	şırınga	iğne doktor ilaç	syringe	doctor flu medicine needle shot sick tool vaccination
+🩸	kan damlası	âdet aybaşı ilaç bağışı mens menstrüasyon regl tıp yaralanma	drop of blood	bleed donation injury medicine menstruation	701
+💊	hap	ilaç doktor	pill	doctor drugs medicated medicine pills sick vitamin
+🩹	yara bandı	bandaj bant yapışkanlı	adhesive bandage	
+🩼	koltuk değneği	araç baston değnek engelli engellilik kırık nesne sakatlanmak yaralı yürüme yardımı	crutch	aid cane disability help hurt injured mobility stick
+🩺	stetoskop	doktor kalp tıp	stethoscope	doctor heart medicine	73
+🩻	x ışını	röntgen doktor film iskelet kaburga kemik medikal muayene nesne tıbbi	x-ray	bones doctor medical skeleton skull xray
+🚪	kapı		door	back closet front
+🛗	asansör	alt kat aşağı çağırmak çıkmak erişilebilirlik eşya inmek lift üst yukarı	elevator	accessibility hoist lift
+🪞	ayna	eşya görüntü makyaj reflektör spekulum yansıma yansıtıcı	mirror	makeup reflection reflector speculum
+🪟	pencere	cam çerçeve dışarı bakmak eşya izlemek manzara saydam şeffaf temiz hava	window	air frame fresh opening transparent view
+🛏️	yatak	otel uyku uyuma	bed	hotel sleep
+🛋️	kanepe ve lamba	koltuk otel	couch and lamp	hotel
+🪑	sandalye	iskemle oturma	chair	seat sit
+🚽	klozet	tuvalet alafranga wc	toilet	bathroom
+🪠	lavabo pompası	pompa açıcı çekme eşya tuvalet vakum	plunger	cup force plumber poop suction toilet
+🚿	duş	su	shower	water
+🛁	banyo küveti	küvet köpük köpüklü	bathtub	bath
+🪤	fare kapanı	kapan eşya kıskaç kıstırmak peynir tuzak yem	mouse trap	bait cheese lure mousetrap snare	48
+🪒	ustura	tıraş jilet keskin	razor	sharp shave
+🧴	losyon şişesi	güneş koruyucu kremi krem nemlendirici saç şampuan şişe	lotion bottle	moisturizer shampoo sunscreen
+🧷	çengelli iğne	bebek bezi çengel dikiş kancası iğnelemek kanca punk rock tutturmak	safety pin	diaper punk rock
+🧹	süpürge	büyücü cadı ev işi harry potter süpürme süpürmek temizlik uçmak	broom	cleaning sweeping witch	83
+🧺	sepet	çamaşır sepeti çiftçilik hasır piknik	basket	farming laundry picnic
+🧻	kağıt rulosu	tuvalet kağıdı banyo emici havlu rulo silmek temizlik	roll of paper	toilet towels
+🪣	kova	bakraç eşya fıçı gerdel kap kepçe sap silmek temizlik	bucket	cask pail vat
+🧼	sabun	banyo yapmak el yıkamak köpük köpürmek köpüğü sabunlamak temiz temizlik yıkanmak	soap	bar bathing clean cleaning lather soapdish
+🫧	baloncuk	hava kabarcığı kabarcık köpük nesne sabun su altı temiz	bubbles	bubble burp clean floating pearl soap underwater	268
+🪥	diş fırçası	ağız banyo dental eşya fırça hijyen lavabo oral temizlik	toothbrush	bathroom brush clean dental hygiene teeth toiletry
+🧽	sünger	banyo yapmak emici emmek gözenek gözenekli keselemek köpürtmek temizlik yıkamak yıkanmak	sponge	absorbing cleaning porous soak
+🧯	yangın söndürücü	ateş söndürme söndürmek tüpü	fire extinguisher	extinguish quench
+🛒	alışveriş arabası	araba pazar	shopping cart	trolley	85
+🚬	sigara	duman işaret içilebilir içme işareti	cigarette	smoking
+⚰️	tabut	cenaze ölüm	coffin	dead death vampire
+🪦	mezar taşı	cenaze defin defnetmek eşya huzur içinde uyu yat mezarlık nur ölüm	headstone	cemetery dead grave graveyard memorial rip tomb tombstone
+⚱️	kül kavanozu	cenaze ölüm vazo	funeral urn	ashes death
+🧿	nazarlık	nazar boncuğu boncuk maşallah mavi muska tılsım	nazar amulet	bead blue charm evil eye talisman
+🪬	Fatıma’nın Eli	hamsa fatma ana koruyucu meryem muska nazarlık şans sembol	hamsa	amulet fatima fortune guide hand mary miriam palm protect protection
+🗿	moyai heykeli	moai heykel taştan surat	moai	face moyai statue stoneface travel	160
+🪧	tabela	pankart bildiri döviz eşya gösteri işaret levha plaka protesto	placard	card demonstration notice picket plaque protest sign
+🪪	kimlik kartı	belge ehliyet güvenlik kart bilgisi lisans nesne nüfus cüzdanı	identification card	credentials document id license security
 #8
-✅	onay tik tamam	white heavy check mark
-☑️	onay	ballot box with check
-✔️	tik onay	heavy check mark
-❌	çarpı hayır iptal	cross mark
-❎	çarpı	negative squared cross mark
-➕	artı	heavy plus sign
-➖	eksi	heavy minus sign
-➗	bölü	heavy division sign
-✖️	çarpı	heavy multiplication x
-🟰	eşittir	heavy equals sign
-♾️	sonsuz	permanent paper sign
-‼️	ünlem	double exclamation mark
-⁉️	ünlem soru	exclamation question mark
-❓	soru	black question mark ornament
-❔	soru	white question mark ornament
-❕	ünlem	white exclamation mark ornament
-❗	ünlem dikkat	heavy exclamation mark symbol
-〰️	dalga	wavy dash
-💱	döviz	currency exchange
-💲	dolar	heavy dollar sign
-♻️	geri dönüşüm	black universal recycling symbol
-⚜️	zambak	fleur-de-lis
-🔱	üç dişli	trident emblem
-📛	isim	name badge
-🔰	acemi	japanese symbol for beginner
-⭕	daire	heavy large circle
-⚠️	uyarı dikkat	warning sign
-🚸	çocuk geçidi	children crossing
-⛔	giriş yok	no entry
-🚫	yasak	no entry sign
-🚳	bisiklet yasak	no bicycles
-🚭	sigara yasak	no smoking symbol
-🚯	çöp atma	do not litter symbol
-🚱	içilmez	non-potable water symbol
-🚷	yaya yasak	no pedestrians
-📵	telefon yasak	no mobile phones
-🔞	on sekiz	no one under eighteen symbol
-☢️	radyoaktif	radioactive sign
-☣️	biyolojik	biohazard sign
-⬆️	yukarı ok	upwards black arrow
-↗️	ok	north east arrow
-➡️	sağ ok	black rightwards arrow
-↘️	ok	south east arrow
-⬇️	aşağı ok	downwards black arrow
-↙️	ok	south west arrow
-⬅️	sol ok	leftwards black arrow
-↖️	ok	north west arrow
-↕️	ok	up down arrow
-↔️	ok	left right arrow
-↩️	geri ok	leftwards arrow with hook
-↪️	ok	rightwards arrow with hook
-⤴️	ok	arrow pointing rightwards then curving upwards
-⤵️	ok	arrow pointing rightwards then curving downwards
-🔃	yenile	clockwise downwards and upwards open circle arrows
-🔄	yenile döngü	anticlockwise downwards and upwards open circle arrows
-🔙	geri	back with leftwards arrow above
-🔚	son	end with leftwards arrow above
-🔛	açık	on with exclamation mark with left right arrow above
-🔜	yakında	soon with rightwards arrow above
-🔝	üst	top with upwards arrow above
-⚛️	atom	atom symbol
-🕉️	om	om symbol
-✡️	yıldız	star of david
-☸️	çark	wheel of dharma
-☯️	yin yang	yin yang
-✝️	haç	latin cross
-☪️	ay yıldız	star and crescent
-☮️	barış	peace symbol
-🕎	şamdan	menorah with nine branches
-♈	koç burcu	aries
-♉	boğa burcu	taurus
-♊	ikizler burcu	gemini
-♋	yengeç burcu	cancer
-♌	aslan burcu	leo
-♍	başak burcu	virgo
-♎	terazi burcu	libra
-♏	akrep burcu	scorpius
-♐	yay burcu	sagittarius
-♑	oğlak burcu	capricorn
-♒	kova burcu	aquarius
-♓	balık burcu	pisces
-🔀	karıştır	twisted rightwards arrows
-🔁	tekrar	clockwise rightwards and leftwards open circle arrows
-🔂	tekrar bir	clockwise rightwards and leftwards open circle arrows with circled one overlay
-▶️	oynat	black right-pointing triangle
-⏩	ileri	black right-pointing double triangle
-⏭️	sonraki	right-pointing double triangle with vertical bar
-⏯️	oynat duraklat	right-pointing triangle with double vertical bar
-◀️	geri	black left-pointing triangle
-⏪	geri	black left-pointing double triangle
-⏮️	önceki	left-pointing double triangle with vertical bar
-⏸️	duraklat	double vertical bar
-⏹️	durdur	black square for stop
-⏺️	kaydet	black circle for record
-⏏️	çıkar	eject symbol
-📶	sinyal	antenna with bars
-🛜	kablosuz	wireless
-📳	titreşim	vibration mode
-📴	telefon kapalı	mobile phone off
-♀️	kadın	female sign
-♂️	erkek	male sign
-⚕️	tıp	staff of aesculapius
-#️⃣	diyez	number sign
-*️⃣	yıldız	asterisk
-0️⃣	sıfır	digit zero
-1️⃣	bir	digit one
-2️⃣	iki	digit two
-3️⃣	üç	digit three
-4️⃣	dört	digit four
-5️⃣	beş	digit five
-6️⃣	altı	digit six
-7️⃣	yedi	digit seven
-8️⃣	sekiz	digit eight
-9️⃣	dokuz	digit nine
-🔟	on	keycap ten
-🔠	harf	input symbol for latin capital letters
-🔡	harf	input symbol for latin small letters
-🔢	rakam	input symbol for numbers
-🔤	abc	input symbol for latin letters
-🆎	ab	negative squared ab
-🆑	cl	squared cl
-🆒	havalı	squared cool
-🆓	ücretsiz	squared free
-ℹ️	bilgi	information source
-🆔	kimlik	squared id
-🆕	yeni	squared new
-🆗	tamam	squared ok
-🅿️	park	negative squared latin capital letter p
-🆘	yardım	squared sos
-🆙	yukarı	squared up with exclamation mark
-🆚	karşı	squared vs
-🔴	kırmızı daire	large red circle
-🟠	turuncu daire	large orange circle
-🟡	sarı daire	large yellow circle
-🟢	yeşil daire	large green circle
-🔵	mavi daire	large blue circle
-🟣	mor daire	large purple circle
-🟤	kahverengi daire	large brown circle
-⚫	siyah daire	medium black circle
-⚪	beyaz daire	medium white circle
-🟥	kırmızı kare	large red square
-🟧	turuncu kare	large orange square
-🟨	sarı kare	large yellow square
-🟩	yeşil kare	large green square
-🟦	mavi kare	large blue square
-🟪	mor kare	large purple square
-🟫	kahverengi kare	large brown square
-⬛	siyah kare	black large square
-⬜	beyaz kare	white large square
-🔶	turuncu elmas	large orange diamond
-🔷	mavi elmas	large blue diamond
-🔺	kırmızı üçgen	up-pointing red triangle
-🔻	aşağı üçgen	down-pointing red triangle
-💠	elmas	diamond shape with a dot inside
-🔘	düğme	radio button
-©️	telif	copyright sign
-®️	tescilli	registered sign
-™️	marka	trade mark sign
+🏧	ATM işareti	otomatik vezne	ATM sign	automated bank cash money teller
+🚮	çöp kutusu işareti	çöpü yerine atın işaret	litter in bin sign	litterbin	13
+🚰	içilebilir su	içme suyu işaret musluk ve bardak	potable water	drinking
+♿	tekerlekli sandalye sembolü	erişim işaret erişimi simgesi	wheelchair symbol	access handicap
+🚹	erkekler tuvaleti	işaret tuvalet	men’s room	bathroom lavatory man restroom toilet wc
+🚺	kadınlar tuvaleti	bayanlar işaret tuvalet	women’s room	bathroom lavatory restroom toilet wc woman
+🚻	tuvalet	lavabo wc	restroom	bathroom lavatory toilet wc
+🚼	bebek işareti	alt değiştirme yeri teknede	baby symbol	changing
+🚾	wc	lavabo tuvalet	water closet	bathroom lavatory restroom toilet wc
+🛂	pasaport kontrolü	kontrol	passport control	
+🛃	gümrük		customs	packing
+🛄	bagaj teslim	alma yeri bavul çanta seyahat	baggage claim	arrived bags case checked journey packing plane ready travel trip
+🛅	eşya emanet	bagaj hizmeti kasa kayıp	left luggage	baggage case locker
+⚠️	uyarı işareti	dikkat işaret	warning	caution	20
+🚸	karşıya geçen çocuklar	çocuk geçidi işaret geçiş	children crossing	child pedestrian traffic
+⛔	girilmez	giriş yok işareti hayır işaret yasak	no entry	do fail forbidden not pass prohibited traffic
+🚫	girmek yasak	girilmez işaret	prohibited	entry forbidden no not smoke
+🚳	bisiklet yasak	giremez taşıt	no bicycles	bicycle bike forbidden not prohibited
+🚭	sigara içilmez	yasak duman işareti tütün	no smoking	forbidden not prohibited smoke
+🚯	çöp atılmaz	atma atmayın işareti işaret	no littering	forbidden litter not prohibited
+🚱	içilmeyen su	içilmez	non-potable water	dry drinking prohibited
+🚷	yayalara yasak	yaya işaret yayalar giremez yürüyen	no pedestrians	forbidden not pedestrian prohibited
+📵	cep telefonu yasak	telefon çağrı yapılmaz mobil	no mobile phones	cell forbidden not phone prohibited telephone
+🔞	18 yaş altı yasak	on sekiz yasaktır den küçükler giremez	no one under eighteen	18 age forbidden not prohibited restriction underage
+☢️	radyoaktif	nükleer	radioactive	sign	22
+☣️	biyolojik tehlike	sembol	biohazard	sign	21
+⬆️	yukarı ok	ana yön kuzey yönlü	up arrow	cardinal direction north
+↗️	sağ yukarı ok	ara yön kuzey doğu	up-right arrow	direction intercardinal northeast
+➡️	sağ ok	ana yön doğu	right arrow	cardinal direction east
+↘️	sağ aşağı ok	ara yön güney doğu	down-right arrow	direction intercardinal southeast
+⬇️	aşağı ok	ana yön yönlü güney	down arrow	cardinal direction south
+↙️	sol aşağı ok	ara yön güney batı	down-left arrow	direction intercardinal southwest
+⬅️	sol ok	ana yön batı	left arrow	cardinal direction west
+↖️	sol yukarı ok	ara yön kuzey batı	up-left arrow	direction intercardinal northwest
+↕️	yukarı ve aşağı ok		up-down arrow	
+↔️	sol ve sağ ok		left-right arrow	
+↩️	sola kıvrımlı sağ ok	geri	right arrow curving left	
+↪️	sağa kıvrımlı sol ok		left arrow curving right	
+⤴️	yukarı kıvrımlı sağ ok		right arrow curving up	
+⤵️	aşağı kıvrımlı sağ ok		right arrow curving down	
+🔃	saat yönünde dönen oklar	yenile dikey yönüne yeniden yükle işareti	clockwise vertical arrows	arrow refresh reload
+🔄	saat yönünün tersinde dönen oklar	yenile döngü tersine	counterclockwise arrows button	again anticlockwise arrow deja refresh rewindershins vu
+🔙	geri oku	ok sol	BACK arrow	
+🔚	bitiş oku	son ok sol	END arrow	
+🔛	açık oku	ok ünlem işareti ve okla açik	ON! arrow	mark
+🔜	yakında işareti	ok sağ okla	SOON arrow	brb omw
+🔝	yukarı oku	üst işareti ok okla	TOP arrow	homie up
+🛐	ibadethane	din tapınma	place of worship	pray religion
+⚛️	atom sembolü	ateist	atom symbol	atheist
+🕉️	om	din hinduizm	om	hindu religion
+✡️	Davut yıldızı	yıldız din yahudi	star of David	jew jewish judaism religion
+☸️	darma çemberi	çark budist çember dharma tekeri din	wheel of dharma	buddhist religion
+☯️	yin yang	din tao taocu	yin yang	difficult lives religion tao taoist total yinyang	11
+✝️	Latin haçı	haç din hristiyan isa sa	latin cross	christ christian religion
+☦️	Ortodoks haçı	din haç hristiyan isa sa	orthodox cross	christian religion
+☪️	ay yıldız	din islam slam müslüman	star and crescent	islam muslim ramadan religion
+☮️	barış sembolü		peace symbol	healing peaceful	12
+🕎	Yahudi şamdanı	şamdan din menora mum mumluk	menorah	candelabrum candlestick hanukkah jewish judaism religion
+🔯	altı köşeli yıldız	fal bakma	dotted six-pointed star	fortune jewish judaism
+🪯	khanda	deg tegh fateh din inanç khalsa sih sihizm	khanda	deg fateh khalsa religion sikh sikhism tegh
+♈	koç burcu	burçlar	Aries	horoscope ram zodiac	45
+♉	boğa burcu	burçlar	Taurus	bull horoscope ox zodiac	44
+♊	ikizler burcu	burçlar	Gemini	horoscope twins zodiac	43
+♋	yengeç burcu	burçlar	Cancer	crab horoscope zodiac	42
+♌	aslan burcu	burçlar	Leo	horoscope lion zodiac	41
+♍	başak burcu	burçlar	Virgo	horoscope zodiac	40
+♎	terazi burcu	burçlar	Libra	balance horoscope justice scales zodiac	39
+♏	akrep burcu	burçlar	Scorpio	horoscope scorpion scorpius zodiac	38
+♐	yay burcu	burçlar	Sagittarius	archer horoscope zodiac	37
+♑	oğlak burcu	burçlar	Capricorn	goat horoscope zodiac	36
+♒	kova burcu	burçlar	Aquarius	bearer horoscope water zodiac	35
+♓	balık burcu	burçlar	Pisces	fish horoscope zodiac	34
+⛎	Yılancı	burçlar hain iblis yılan zodyak	Ophiuchus	bearer serpent snake zodiac	33
+🔀	parça karıştırma düğmesi	karıştır çapraz sağ oklar	shuffle tracks button	arrow crossed
+🔁	tekrarlama düğmesi	tekrar oklar saat yönünde	repeat button	arrow clockwise
+🔂	tek parça tekrarlama düğmesi	tekrar bir sayısı olan saat yönünde oklar	repeat single button	arrow clockwise once
+▶️	oynatma düğmesi	oynat ok sağ üçgen	play button	arrow right triangle
+⏩	ileri sarma düğmesi	ok sağ sağa çift	fast-forward button	arrow double
+⏭️	sonraki parça düğmesi	ok sahne üçgen	next track button	arrow scene triangle
+⏯️	oynatma veya duraklatma düğmesi	oynat duraklat ok sağ üçgen	play or pause button	arrow right triangle
+◀️	geri düğmesi	ok sol ters üçgen	reverse button	arrow left triangle
+⏪	hızlı geri düğmesi	sarma ok sol sola çift	fast reverse button	arrow double rewind
+⏮️	son parça düğmesi	önceki ok sahne atlama üçgen	last track button	arrow previous scene triangle
+🔼	yukarı düğmesi	düğme üçgen	upwards button	arrow red up
+⏫	hızlı yukarı düğmesi	ok çift	fast up button	arrow double
+🔽	aşağı düğmesi	üçgen düğme	downwards button	arrow down red
+⏬	hızlı aşağı düğmesi	çift ok	fast down button	arrow double
+⏸️	duraklatma düğmesi	duraklat çift çizgi çubuk dikey	pause button	bar double vertical
+⏹️	durdurma düğmesi	durdur kare	stop button	square
+⏺️	kayıt düğmesi	kaydet daire	record button	circle
+⏏️	çıkarma düğmesi	çıkar	eject button	
+🎦	sinema	eğlence film işareti	cinema	camera film movie
+🔅	düşük parlaklık	işareti karanlık	dim button	brightness low
+🔆	yüksek parlaklık	parlak işareti	bright button	brightness light
+📶	sinyal gücü	anten çubuk işaretli mobil telefon	antenna bars	bar cell communication mobile phone signal telephone
+🛜	kablosuz	ağ akıllı telefon bağlantı bilgisayar geniş bant internet modem wifi wlan	wireless	broadband computer connectivity hotspot internet network router smartphone wi fi wifi wlan
+📳	titreşim modu	cep telefonu mobil mod telefon	vibration mode	cell communication mobile phone telephone
+📴	cep telefonu kapalı	telefon mobil	mobile phone off	cell telephone	23
+♀️	kadın sembolü	bayan	female sign	woman
+♂️	erkek sembolü	adam	male sign	man
+⚧️	transgender sembolü	transseksüel	transgender symbol	
+✖️	çarpım işareti	çarpı çarpma iptal işaret kalın	multiply	cancel multiplication sign
+➕	artı	işareti işaret koyu renk matematik	plus		8
+➖	eksi	işareti işaret koyu renk matematik	minus	heavy math sign
+➗	bölü işareti	işaret koyu renk matematik	divide	division heavy math sign
+🟰	kalın eşittir işareti	eşit eşitlik işaret matematik sembol	heavy equals sign	answer equal equality math
+♾️	sonsuz	evrensel sınırsız sonsuzluk	infinity	forever unbounded universal	10
+‼️	çift ünlem	işaret noktalama	double exclamation mark	bangbang punctuation	27
+⁉️	ünlemli soru işareti	ünlem işaret noktalama	exclamation question mark	interrobang punctuation	28
+❓	kırmızı soru işareti	işaret noktalama	red question mark	punctuation	29
+❔	beyaz soru işareti	işaret noktalama	white question mark	outlined punctuation
+❕	beyaz ünlem işareti	işaret noktalama	white exclamation mark	bang outlined punctuation
+❗	kırmızı ünlem işareti	dikkat işaret noktalama	red exclamation mark	bang punctuation	30
+〰️	dalgalı çizgi	dalga uzun ses işareti	wavy dash	punctuation
+💱	kambiyo	döviz bozdurma para	currency exchange	bank money
+💲	dolar işareti	koyu renk para	heavy dollar sign	billion cash charge currency million money pay
+⚕️	tıp sembolü	asklepios medikal sembol personel tıbbi çalışanı	medical symbol	aesculapius medicine staff
+♻️	geri dönüşüm simgesi	evrensel işaret koyu renk	recycling symbol	recycle
+⚜️	zambak	fleur de lis	fleur-de-lis	knights
+🔱	üçlü çatal işareti	üç dişli amblem çıpa	trident emblem	anchor poseidon ship tool
+📛	ad rozeti	isim rozet	name badge	
+🔰	Japonca yeni başlayan sembolü	acemi yeşil ve sarı yaprak	Japanese symbol for beginner	chevron green leaf tool yellow
+⭕	kalın kırmızı çember	daire	hollow red circle	heavy large
+✅	onay işareti düğmesi	tik tamam düğme işaret kalın	check mark button	checked checkmark complete completed done fixed tick	19
+☑️	seçilmiş onay kutusu	kutu kutulu işareti seçili	check box with check	ballot checked done off tick
+✔️	onay işareti	tik işaret kalın	check mark	checked checkmark done heavy tick
+❌	çarpı işareti	hayır iptal çarpma işaret	cross mark	cancel multiplication multiply	26
+❎	çarpı işareti düğmesi	çarpım çarpma kare içinde	cross mark button	multiplication multiply square
+➰	kıvrık döngü	dönüş	curly loop	curl
+➿	çift kıvrık döngü	japonya ücretsiz numara	double curly loop	curl
+〽️	parça değiştirme işareti	bölüm işaret	part alternation mark	
+✳️	sekiz uçlu yıldız	asterisk	eight-spoked asterisk	
+✴️	sekiz noktalı yıldız		eight-pointed star	
+❇️	parlama	pırıltı	sparkle	
+©️	telif hakkı işareti		copyright		7 a9_fe0f
+®️	tescil işareti	tescilli	registered		6 ae_fe0f
+™️	ticari marka işareti	işaret	trade mark	tm trademark	5
+🫟	sıçratma	boya dökmek holi leke lekelemek sıçratmak	splatter	drip holi ink liquid mess paint spill stain	112
+#️⃣	tuş: #	diyez	keycap: #	
+*️⃣	tuş: *	yıldız	keycap: *	
+0️⃣	tuş: 0	sıfır	keycap: 0	zero
+1️⃣	tuş: 1	bir	keycap: 1	one
+2️⃣	tuş: 2	iki	keycap: 2	two
+3️⃣	tuş: 3	üç	keycap: 3	three
+4️⃣	tuş: 4	dört	keycap: 4	four
+5️⃣	tuş: 5	beş	keycap: 5	five
+6️⃣	tuş: 6	altı	keycap: 6	six
+7️⃣	tuş: 7	yedi	keycap: 7	seven
+8️⃣	tuş: 8	sekiz	keycap: 8	eight
+9️⃣	tuş: 9	dokuz	keycap: 9	nine
+🔟	tuş: 10	on	keycap: 10	
+🔠	büyük harfler	harf abcd latin harfleri harfleriyle giriş	input latin uppercase	abcd letters
+🔡	küçük harfler	harf abcd alfabe latin harfleri harfleriyle giriş	input latin lowercase	abcd letters
+🔢	sayılar	rakam 1234 sayı girişi	input numbers	1234
+🔣	işaretler	işaret girişi	input symbols	
+🔤	Latin alfabesi	abc ngilizce alfabesiyle giriş	input latin letters	abc alphabet
+🅰️	A düğmesi (kan grubu)	kırmızı kutuda harfi	A button (blood type)	
+🆎	AB düğmesi (kan grubu)		AB button (blood type)	
+🅱️	B grubu (kan grubu)	tuşu kırmızı kutuda harfi	B button (blood type)	
+🆑	CL düğmesi	işareti sil	CL button	
+🆒	COOL düğmesi	havalı harika hoş serin işareti	COOL button		14
+🆓	FREE düğmesi	ücretsiz bedava bedelsiz işaret işareti	FREE button		17
+ℹ️	bilgi	harfi	information	
+🆔	ID düğmesi	kimlik işaret işareti	ID button	identity
+Ⓜ️	daire içinde M harfi		circled M	circle
+🆕	NEW düğmesi	yeni işaret işareti	NEW button		18
+🆖	NG düğmesi	işaret işareti	NG button	
+🅾️	0 düğmesi (kan grubu)		O button (blood type)	
+🆗	OK düğmesi	tamam işareti	OK button	okay	15
+🅿️	P düğmesi	park yeri	P button	parking
+🆘	SOS düğmesi	yardım işaret işareti	SOS button	help	25
+🆙	UP! düğmesi	yukarı işaret yukari işareti	UP! button	mark	16
+🆚	VS düğmesi	karşı işaret karşılaştırma işareti	VS button	versus
+🈁	Japonca "burada" düğmesi	işareti	Japanese “here” button	katakana
+🈂️	Japonca "servis ücreti" düğmesi	simgesi	Japanese “service charge” button	katakana
+🈷️	Japonca "aylık ücret" düğmesi	sembolü	Japanese “monthly amount” button	ideograph
+🈶	Japonca "ücretsiz değil" düğmesi	bedava simgesi	Japanese “not free of charge” button	ideograph
+🈯	Japonca "rezerve" düğmesi	sembolü	Japanese “reserved” button	ideograph
+🉐	Japonca "avantaj" düğmesi	indirim simgesi	Japanese “bargain” button	ideograph
+🈹	Japonca "indirim" düğmesi	sembolü	Japanese “discount” button	ideograph
+🈚	Japonca "ücretsiz" düğmesi	bedava işareti	Japanese “free of charge” button	ideograph
+🈲	Japonca "yasak" düğmesi	japon sembolü	Japanese “prohibited” button	ideograph
+🉑	Japonca "kabul edilebilir" düğmesi	işareti	Japanese “acceptable” button	ideograph
+🈸	Japonca "uygulama" düğmesi	başvuru simgesi	Japanese “application” button	ideograph
+🈴	Japonca "geçer not" düğmesi		Japanese “passing grade” button	ideograph
+🈳	Japonca "yer var" düğmesi	çince	Japanese “vacancy” button	ideograph
+㊗️	Japonca "tebrikler" düğmesi	kutlama sembol tebrik sembolü	Japanese “congratulations” button	ideograph
+㊙️	Japonca "sır" düğmesi	simgesi sembol	Japanese “secret” button	ideograph
+🈺	Japonca "hizmete hazır" düğmesi	işletme açık japinca sembolü	Japanese “open for business” button	ideograph
+🈵	Japonca "yer yok" düğmesi		Japanese “no vacancy” button	ideograph
+🔴	kırmızı daire	büyük çember	red circle	geometric
+🟠	turuncu daire		orange circle	
+🟡	sarı daire		yellow circle	
+🟢	yeşil daire		green circle	
+🔵	mavi daire	büyük çember	blue circle	geometric
+🟣	mor daire		purple circle	
+🟤	kahverengi daire		brown circle	
+⚫	siyah daire	geometri	black circle	geometric
+⚪	beyaz daire	geometri	white circle	geometric
+🟥	kırmızı kare		red square	card penalty
+🟧	turuncu kare		orange square	
+🟨	sarı kare		yellow square	card penalty
+🟩	yeşil kare		green square	
+🟦	mavi kare		blue square	
+🟪	mor kare		purple square	
+🟫	kahverengi kare		brown square	
+⬛	büyük siyah kare	geometri	black large square	geometric
+⬜	büyük beyaz kare	geometri	white large square	geometric
+◼️	orta boy siyah kare	geometri	black medium square	geometric
+◻️	orta boy beyaz kare	geometri gri	white medium square	geometric
+◾	küçük-orta siyah kare	geometri	black medium-small square	geometric
+◽	küçük-orta beyaz kare	geometri gri	white medium-small square	geometric
+▪️	küçük siyah kare	geometri	black small square	geometric
+▫️	küçük beyaz kare	geometri	white small square	geometric
+🔶	büyük turuncu karo	elmas	large orange diamond	geometric
+🔷	büyük mavi karo	elmas	large blue diamond	geometric
+🔸	küçük turuncu karo		small orange diamond	geometric
+🔹	küçük mavi karo		small blue diamond	geometric
+🔺	yukarı bakan kırmızı üçgen		red triangle pointed up	geometric
+🔻	aşağı bakan kırmızı üçgen		red triangle pointed down	geometric
+💠	içinde noktalı karo	elmas baklava çizgi roman biçimli geometrik şekli biçimi	diamond with a dot	comic geometric
+🔘	radyo düğmesi	düğme	radio button	geometric
+🔳	beyaz kare düğme		white square button	geometric outlined
+🔲	siyah kare düğme		black square button	geometric
+#9
+🏁	damalı bayrak	bayrak bitiş yarış ralli spor	chequered flag	checkered finish flags game race racing sport win	4
+🚩	üçgen bayrak	bayrak işaret kırmızı konum bilgisi işareti	triangular flag	flag construction golf post	3
+🎌	çapraz bayraklar	japon bayrakları kutlama	crossed flags	flag celebration cross japanese
+🏴	siyah bayrak	bayrak dalgalanan	black flag	flag waving	2
+🏳️	beyaz bayrak	bayrak dalgalanan	white flag	flag waving	1
+🏳️‍🌈	gökkuşağı bayrağı	bayrak biseksüel gay homoseksüel lezbiyen lgbt trans	rainbow flag	flag bisexual gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia pride queer trans transgender
+🏳️‍⚧️	transgender bayrağı	açık mavi bayrak beyaz pembe	transgender flag	flag blue light pink white
+🏴‍☠️	korsan bayrağı	bayrak hazine jolly roger yağmacı	pirate flag	flag jolly plunder roger treasure
+🇦🇨	Ascension Adası	bayrak	Ascension Island	flag
+🇦🇩	Andorra	bayrak	Andorra	flag
+🇦🇪	Birleşik Arap Emirlikleri	bayrak	United Arab Emirates	flag
+🇦🇫	Afganistan	bayrak	Afghanistan	flag
+🇦🇬	Antigua ve Barbuda	bayrak	Antigua & Barbuda	flag
+🇦🇮	Anguilla	bayrak	Anguilla	flag
+🇦🇱	Arnavutluk	bayrak	Albania	flag
+🇦🇲	Ermenistan	bayrak	Armenia	flag
+🇦🇴	Angola	bayrak	Angola	flag
+🇦🇶	Antarktika	bayrak	Antarctica	flag
+🇦🇷	Arjantin	bayrak	Argentina	flag
+🇦🇸	Amerikan Samoası	bayrak	American Samoa	flag
+🇦🇹	Avusturya	bayrak	Austria	flag
+🇦🇺	Avustralya	bayrak	Australia	flag
+🇦🇼	Aruba	bayrak	Aruba	flag
+🇦🇽	Åland Adaları	bayrak	Åland Islands	flag
+🇦🇿	Azerbaycan	bayrak	Azerbaijan	flag
+🇧🇦	Bosna-Hersek	bayrak	Bosnia & Herzegovina	flag
+🇧🇧	Barbados	bayrak	Barbados	flag
+🇧🇩	Bangladeş	bayrak	Bangladesh	flag
+🇧🇪	Belçika	bayrak	Belgium	flag
+🇧🇫	Burkina Faso	bayrak	Burkina Faso	flag
+🇧🇬	Bulgaristan	bayrak	Bulgaria	flag
+🇧🇭	Bahreyn	bayrak	Bahrain	flag
+🇧🇮	Burundi	bayrak	Burundi	flag
+🇧🇯	Benin	bayrak	Benin	flag
+🇧🇱	Saint Barthelemy	bayrak	St. Barthélemy	flag
+🇧🇲	Bermuda	bayrak	Bermuda	flag
+🇧🇳	Brunei	bayrak	Brunei	flag
+🇧🇴	Bolivya	bayrak	Bolivia	flag
+🇧🇶	Karayip Hollandası	bayrak	Caribbean Netherlands	flag
+🇧🇷	Brezilya	bayrak	Brazil	flag
+🇧🇸	Bahamalar	bayrak	Bahamas	flag
+🇧🇹	Butan	bayrak	Bhutan	flag
+🇧🇻	Bouvet Adası	bayrak	Bouvet Island	flag
+🇧🇼	Botsvana	bayrak	Botswana	flag
+🇧🇾	Belarus	bayrak	Belarus	flag
+🇧🇿	Belize	bayrak	Belize	flag
+🇨🇦	Kanada	bayrak	Canada	flag
+🇨🇨	Cocos (Keeling) Adaları	bayrak	Cocos (Keeling) Islands	flag
+🇨🇩	Kongo - Kinşasa	bayrak	Congo - Kinshasa	flag
+🇨🇫	Orta Afrika Cumhuriyeti	bayrak	Central African Republic	flag
+🇨🇬	Kongo - Brazavil	bayrak	Congo - Brazzaville	flag
+🇨🇭	İsviçre	bayrak	Switzerland	flag
+🇨🇮	Côte d’Ivoire	bayrak	Côte d’Ivoire	flag
+🇨🇰	Cook Adaları	bayrak	Cook Islands	flag
+🇨🇱	Şili	bayrak	Chile	flag
+🇨🇲	Kamerun	bayrak	Cameroon	flag
+🇨🇳	Çin	bayrak	China	flag
+🇨🇴	Kolombiya	bayrak	Colombia	flag
+🇨🇵	Clipperton Adası	bayrak	Clipperton Island	flag
+🇨🇶	Sark	bayrak	Sark	flag
+🇨🇷	Kosta Rika	bayrak	Costa Rica	flag
+🇨🇺	Küba	bayrak	Cuba	flag
+🇨🇻	Cabo Verde	bayrak	Cape Verde	flag
+🇨🇼	Curaçao	bayrak	Curaçao	flag
+🇨🇽	Christmas Adası	bayrak	Christmas Island	flag
+🇨🇾	Kıbrıs	bayrak	Cyprus	flag
+🇨🇿	Çekya	bayrak	Czechia	flag
+🇩🇪	Almanya	bayrak	Germany	flag
+🇩🇬	Diego Garcia	bayrak	Diego Garcia	flag
+🇩🇯	Cibuti	bayrak	Djibouti	flag
+🇩🇰	Danimarka	bayrak	Denmark	flag
+🇩🇲	Dominika	bayrak	Dominica	flag
+🇩🇴	Dominik Cumhuriyeti	bayrak	Dominican Republic	flag
+🇩🇿	Cezayir	bayrak	Algeria	flag
+🇪🇦	Ceuta ve Melilla	bayrak	Ceuta & Melilla	flag
+🇪🇨	Ekvador	bayrak	Ecuador	flag
+🇪🇪	Estonya	bayrak	Estonia	flag
+🇪🇬	Mısır	bayrak	Egypt	flag
+🇪🇭	Batı Sahra	bayrak	Western Sahara	flag
+🇪🇷	Eritre	bayrak	Eritrea	flag
+🇪🇸	İspanya	bayrak	Spain	flag
+🇪🇹	Etiyopya	bayrak	Ethiopia	flag
+🇪🇺	Avrupa Birliği	bayrak	European Union	flag
+🇫🇮	Finlandiya	bayrak	Finland	flag
+🇫🇯	Fiji	bayrak	Fiji	flag
+🇫🇰	Falkland Adaları	bayrak	Falkland Islands	flag
+🇫🇲	Mikronezya	bayrak	Micronesia	flag
+🇫🇴	Faroe Adaları	bayrak	Faroe Islands	flag
+🇫🇷	Fransa	bayrak	France	flag
+🇬🇦	Gabon	bayrak	Gabon	flag
+🇬🇧	Birleşik Krallık	bayrak	United Kingdom	flag
+🇬🇩	Grenada	bayrak	Grenada	flag
+🇬🇪	Gürcistan	bayrak	Georgia	flag
+🇬🇫	Fransız Guyanası	bayrak	French Guiana	flag
+🇬🇬	Guernsey	bayrak	Guernsey	flag
+🇬🇭	Gana	bayrak	Ghana	flag
+🇬🇮	Cebelitarık	bayrak	Gibraltar	flag
+🇬🇱	Grönland	bayrak	Greenland	flag
+🇬🇲	Gambiya	bayrak	Gambia	flag
+🇬🇳	Gine	bayrak	Guinea	flag
+🇬🇵	Guadeloupe	bayrak	Guadeloupe	flag
+🇬🇶	Ekvator Ginesi	bayrak	Equatorial Guinea	flag
+🇬🇷	Yunanistan	bayrak	Greece	flag
+🇬🇸	Güney Georgia ve Güney Sandwich Adaları	bayrak	South Georgia & South Sandwich Islands	flag
+🇬🇹	Guatemala	bayrak	Guatemala	flag
+🇬🇺	Guam	bayrak	Guam	flag
+🇬🇼	Gine-Bissau	bayrak	Guinea-Bissau	flag
+🇬🇾	Guyana	bayrak	Guyana	flag
+🇭🇰	Çin Hong Kong ÖİB	bayrak	Hong Kong SAR China	flag
+🇭🇲	Heard Adası ve McDonald Adaları	bayrak	Heard Island & McDonald Islands	flag
+🇭🇳	Honduras	bayrak	Honduras	flag
+🇭🇷	Hırvatistan	bayrak	Croatia	flag
+🇭🇹	Haiti	bayrak	Haiti	flag
+🇭🇺	Macaristan	bayrak	Hungary	flag
+🇮🇨	Kanarya Adaları	bayrak	Canary Islands	flag
+🇮🇩	Endonezya	bayrak	Indonesia	flag
+🇮🇪	İrlanda	bayrak	Ireland	flag
+🇮🇱	İsrail	bayrak	Israel	flag
+🇮🇲	Man Adası	bayrak	Isle of Man	flag
+🇮🇳	Hindistan	bayrak	India	flag
+🇮🇴	Britanya Hint Okyanusu Toprakları	bayrak	British Indian Ocean Territory	flag
+🇮🇶	Irak	bayrak	Iraq	flag
+🇮🇷	İran	bayrak	Iran	flag
+🇮🇸	İzlanda	bayrak	Iceland	flag
+🇮🇹	İtalya	bayrak	Italy	flag
+🇯🇪	Jersey	bayrak	Jersey	flag
+🇯🇲	Jamaika	bayrak	Jamaica	flag
+🇯🇴	Ürdün	bayrak	Jordan	flag
+🇯🇵	Japonya	bayrak	Japan	flag
+🇰🇪	Kenya	bayrak	Kenya	flag
+🇰🇬	Kırgızistan	bayrak	Kyrgyzstan	flag
+🇰🇭	Kamboçya	bayrak	Cambodia	flag
+🇰🇮	Kiribati	bayrak	Kiribati	flag
+🇰🇲	Komorlar	bayrak	Comoros	flag
+🇰🇳	Saint Kitts ve Nevis	bayrak	St. Kitts & Nevis	flag
+🇰🇵	Kuzey Kore	bayrak	North Korea	flag
+🇰🇷	Güney Kore	bayrak	South Korea	flag
+🇰🇼	Kuveyt	bayrak	Kuwait	flag
+🇰🇾	Cayman Adaları	bayrak	Cayman Islands	flag
+🇰🇿	Kazakistan	bayrak	Kazakhstan	flag
+🇱🇦	Laos	bayrak	Laos	flag
+🇱🇧	Lübnan	bayrak	Lebanon	flag
+🇱🇨	Saint Lucia	bayrak	St. Lucia	flag
+🇱🇮	Liechtenstein	bayrak	Liechtenstein	flag
+🇱🇰	Sri Lanka	bayrak	Sri Lanka	flag
+🇱🇷	Liberya	bayrak	Liberia	flag
+🇱🇸	Lesotho	bayrak	Lesotho	flag
+🇱🇹	Litvanya	bayrak	Lithuania	flag
+🇱🇺	Lüksemburg	bayrak	Luxembourg	flag
+🇱🇻	Letonya	bayrak	Latvia	flag
+🇱🇾	Libya	bayrak	Libya	flag
+🇲🇦	Fas	bayrak	Morocco	flag
+🇲🇨	Monako	bayrak	Monaco	flag
+🇲🇩	Moldova	bayrak	Moldova	flag
+🇲🇪	Karadağ	bayrak	Montenegro	flag
+🇲🇫	Saint Martin	bayrak	St. Martin	flag
+🇲🇬	Madagaskar	bayrak	Madagascar	flag
+🇲🇭	Marshall Adaları	bayrak	Marshall Islands	flag
+🇲🇰	Kuzey Makedonya	bayrak	North Macedonia	flag
+🇲🇱	Mali	bayrak	Mali	flag
+🇲🇲	Myanmar (Burma)	bayrak	Myanmar (Burma)	flag
+🇲🇳	Moğolistan	bayrak	Mongolia	flag
+🇲🇴	Çin Makao ÖİB	bayrak	Macao SAR China	flag
+🇲🇵	Kuzey Mariana Adaları	bayrak	Northern Mariana Islands	flag
+🇲🇶	Martinik	bayrak	Martinique	flag
+🇲🇷	Moritanya	bayrak	Mauritania	flag
+🇲🇸	Montserrat	bayrak	Montserrat	flag
+🇲🇹	Malta	bayrak	Malta	flag
+🇲🇺	Mauritius	bayrak	Mauritius	flag
+🇲🇻	Maldivler	bayrak	Maldives	flag
+🇲🇼	Malavi	bayrak	Malawi	flag
+🇲🇽	Meksika	bayrak	Mexico	flag
+🇲🇾	Malezya	bayrak	Malaysia	flag
+🇲🇿	Mozambik	bayrak	Mozambique	flag
+🇳🇦	Namibya	bayrak	Namibia	flag
+🇳🇨	Yeni Kaledonya	bayrak	New Caledonia	flag
+🇳🇪	Nijer	bayrak	Niger	flag
+🇳🇫	Norfolk Adası	bayrak	Norfolk Island	flag
+🇳🇬	Nijerya	bayrak	Nigeria	flag
+🇳🇮	Nikaragua	bayrak	Nicaragua	flag
+🇳🇱	Hollanda	bayrak	Netherlands	flag
+🇳🇴	Norveç	bayrak	Norway	flag
+🇳🇵	Nepal	bayrak	Nepal	flag
+🇳🇷	Nauru	bayrak	Nauru	flag
+🇳🇺	Niue	bayrak	Niue	flag
+🇳🇿	Yeni Zelanda	bayrak	New Zealand	flag
+🇴🇲	Umman	bayrak	Oman	flag
+🇵🇦	Panama	bayrak	Panama	flag
+🇵🇪	Peru	bayrak	Peru	flag
+🇵🇫	Fransız Polinezyası	bayrak	French Polynesia	flag
+🇵🇬	Papua Yeni Gine	bayrak	Papua New Guinea	flag
+🇵🇭	Filipinler	bayrak	Philippines	flag
+🇵🇰	Pakistan	bayrak	Pakistan	flag
+🇵🇱	Polonya	bayrak	Poland	flag
+🇵🇲	Saint Pierre ve Miquelon	bayrak	St. Pierre & Miquelon	flag
+🇵🇳	Pitcairn Adaları	bayrak	Pitcairn Islands	flag
+🇵🇷	Porto Riko	bayrak	Puerto Rico	flag
+🇵🇸	Filistin Bölgeleri	bayrak	Palestinian Territories	flag
+🇵🇹	Portekiz	bayrak	Portugal	flag
+🇵🇼	Palau	bayrak	Palau	flag
+🇵🇾	Paraguay	bayrak	Paraguay	flag
+🇶🇦	Katar	bayrak	Qatar	flag
+🇷🇪	Reunion	bayrak	Réunion	flag
+🇷🇴	Romanya	bayrak	Romania	flag
+🇷🇸	Sırbistan	bayrak	Serbia	flag
+🇷🇺	Rusya	bayrak	Russia	flag
+🇷🇼	Ruanda	bayrak	Rwanda	flag
+🇸🇦	Suudi Arabistan	bayrak	Saudi Arabia	flag
+🇸🇧	Solomon Adaları	bayrak	Solomon Islands	flag
+🇸🇨	Seyşeller	bayrak	Seychelles	flag
+🇸🇩	Sudan	bayrak	Sudan	flag
+🇸🇪	İsveç	bayrak	Sweden	flag
+🇸🇬	Singapur	bayrak	Singapore	flag
+🇸🇭	Saint Helena	bayrak	St. Helena, Ascension & Tristan da Cunha	flag
+🇸🇮	Slovenya	bayrak	Slovenia	flag
+🇸🇯	Svalbard ve Jan Mayen	bayrak	Svalbard & Jan Mayen	flag
+🇸🇰	Slovakya	bayrak	Slovakia	flag
+🇸🇱	Sierra Leone	bayrak	Sierra Leone	flag
+🇸🇲	San Marino	bayrak	San Marino	flag
+🇸🇳	Senegal	bayrak	Senegal	flag
+🇸🇴	Somali	bayrak	Somalia	flag
+🇸🇷	Surinam	bayrak	Suriname	flag
+🇸🇸	Güney Sudan	bayrak	South Sudan	flag
+🇸🇹	Sao Tome ve Principe	bayrak	São Tomé & Príncipe	flag
+🇸🇻	El Salvador	bayrak	El Salvador	flag
+🇸🇽	Sint Maarten	bayrak	Sint Maarten	flag
+🇸🇾	Suriye	bayrak	Syria	flag
+🇸🇿	Esvatini	bayrak	Eswatini	flag
+🇹🇦	Tristan da Cunha	bayrak	Tristan da Cunha	flag
+🇹🇨	Turks ve Caicos Adaları	bayrak	Turks & Caicos Islands	flag
+🇹🇩	Çad	bayrak	Chad	flag
+🇹🇫	Fransız Güney Toprakları	bayrak	French Southern and Antarctic Lands	flag
+🇹🇬	Togo	bayrak	Togo	flag
+🇹🇭	Tayland	bayrak	Thailand	flag
+🇹🇯	Tacikistan	bayrak	Tajikistan	flag
+🇹🇰	Tokelau	bayrak	Tokelau	flag
+🇹🇱	Timor-Leste	bayrak	Timor-Leste	flag
+🇹🇲	Türkmenistan	bayrak	Turkmenistan	flag
+🇹🇳	Tunus	bayrak	Tunisia	flag
+🇹🇴	Tonga	bayrak	Tonga	flag
+🇹🇷	Türkiye	bayrak	Türkiye	flag
+🇹🇹	Trinidad ve Tobago	bayrak	Trinidad & Tobago	flag
+🇹🇻	Tuvalu	bayrak	Tuvalu	flag
+🇹🇼	Tayvan	bayrak	Taiwan	flag
+🇹🇿	Tanzanya	bayrak	Tanzania	flag
+🇺🇦	Ukrayna	bayrak	Ukraine	flag
+🇺🇬	Uganda	bayrak	Uganda	flag
+🇺🇲	ABD Küçük Harici Adaları	bayrak	U.S. Outlying Islands	flag
+🇺🇳	Birleşmiş Milletler	bayrak	United Nations	flag
+🇺🇸	Amerika Birleşik Devletleri	bayrak	United States	flag
+🇺🇾	Uruguay	bayrak	Uruguay	flag
+🇺🇿	Özbekistan	bayrak	Uzbekistan	flag
+🇻🇦	Vatikan	bayrak	Vatican City	flag
+🇻🇨	Saint Vincent ve Grenadinler	bayrak	St. Vincent & Grenadines	flag
+🇻🇪	Venezuela	bayrak	Venezuela	flag
+🇻🇬	Britanya Virjin Adaları	bayrak	British Virgin Islands	flag
+🇻🇮	ABD Virjin Adaları	bayrak	U.S. Virgin Islands	flag
+🇻🇳	Vietnam	bayrak	Vietnam	flag
+🇻🇺	Vanuatu	bayrak	Vanuatu	flag
+🇼🇫	Wallis ve Futuna	bayrak	Wallis & Futuna	flag
+🇼🇸	Samoa	bayrak	Samoa	flag
+🇽🇰	Kosova	bayrak	Kosovo	flag
+🇾🇪	Yemen	bayrak	Yemen	flag
+🇾🇹	Mayotte	bayrak	Mayotte	flag
+🇿🇦	Güney Afrika	bayrak	South Africa	flag
+🇿🇲	Zambiya	bayrak	Zambia	flag
+🇿🇼	Zimbabve	bayrak	Zimbabwe	flag
+🏴󠁧󠁢󠁥󠁮󠁧󠁿	İngiltere	bayrak	England	flag
+🏴󠁧󠁢󠁳󠁣󠁴󠁿	İskoçya	bayrak	Scotland	flag
+🏴󠁧󠁢󠁷󠁬󠁳󠁿	Galler	bayrak	Wales	flag

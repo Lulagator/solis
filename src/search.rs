@@ -2,14 +2,14 @@
 //! zamanlayıcı.
 
 use std::cell::{Cell, RefCell};
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::error::Error;
 use std::path::PathBuf;
 use std::rc::Rc;
 use std::time::Duration;
 use std::fs;
 
-use slint::{ComponentHandle, Image, Model, ModelRc, Timer, TimerMode, VecModel};
+use slint::{ComponentHandle, Global, Image, Model, ModelRc, Timer, TimerMode, VecModel};
 use windows::Win32::Foundation::{ERROR_CANCELLED, HWND};
 use windows::Win32::System::Shutdown::*;
 use windows::Win32::UI::Shell::{SEE_MASK_NOASYNC, SHELLEXECUTEINFOW, ShellExecuteExW};
@@ -19,6 +19,7 @@ use windows::core::{HSTRING, PCWSTR};
 use crate::lang::tr;
 use crate::catalog::{self, Pixels, Program, SETTINGS};
 use crate::matching::{fold, score};
+use crate::config::Align;
 use crate::widgets::Kind;
 use crate::{App, Letter, Search, SearchRow as Row, calculator, files, menu, popup, recent, with_app};
 
@@ -51,6 +52,8 @@ const ALWAYS: usize = 2;
 
 #[derive(Clone, Debug, PartialEq)]
 enum Target {
+    /// Başlat'taki klasör.
+    Group(String),
     Program(String),
     Open(String),
     Copy(String),
@@ -131,6 +134,80 @@ struct Entry {
 #[derive(serde::Serialize, serde::Deserialize)]
 struct Pins {
     pins: Vec<String>,
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    groups: BTreeMap<String, Group>,
+}
+
+/// Başlat'taki klasör; `pins` içinde numarasıyla durur.
+#[derive(Clone, Debug, Default, PartialEq, serde::Serialize, serde::Deserialize)]
+struct Group {
+    name: String,
+    apps: Vec<String>,
+}
+
+const GROUP: &str = "folder:";
+const GROUP_ROOM: usize = 20;
+
+impl Pins {
+    /// `moved`, `onto`nun üstüne bırakıldı: klasöre girer ya da ikisi klasör olur.
+    /// Klasör klasöre girmez, dolu klasör almaz.
+    fn join(&mut self, moved: &str, onto: &str, name: &str) -> bool {
+        if moved == onto || moved.starts_with(GROUP) || !self.pins.iter().any(|p| p == onto) {
+            return false;
+        }
+        if onto.starts_with(GROUP) {
+            let Some(group) = self.groups.get_mut(onto).filter(|g| g.apps.len() < GROUP_ROOM) else { return false };
+            if !group.apps.iter().any(|app| app == moved) {
+                group.apps.push(moved.to_owned());
+            }
+        } else {
+            let number = (1..).map(|n| format!("{GROUP}{n}")).find(|id| !self.groups.contains_key(id)).unwrap_or_default();
+            self.groups.insert(number.clone(), Group { name: name.to_owned(), apps: vec![onto.to_owned(), moved.to_owned()] });
+            self.pins.iter_mut().filter(|p| *p == onto).for_each(|p| p.clone_from(&number));
+        }
+        self.pins.retain(|p| p != moved);
+        true
+    }
+
+    /// Uygulamayı klasöründen çıkarır; `keep` ise klasörün hemen yanına koyar.
+    fn take_out(&mut self, app: &str, keep: bool) {
+        let Some(id) = self.group_of(app).map(str::to_owned) else { return };
+        if let Some(group) = self.groups.get_mut(&id) {
+            group.apps.retain(|a| a != app);
+        }
+        let at = self.pins.iter().position(|p| *p == id).map_or(self.pins.len(), |at| at + 1);
+        if keep {
+            self.pins.insert(at, app.to_owned());
+        }
+        self.tidy();
+    }
+
+    fn to_front(&mut self, id: &str) {
+        self.pins.retain(|p| p != id);
+        self.pins.insert(0, id.to_owned());
+    }
+
+    /// Tek uygulama kalan klasör dağılır.
+    fn tidy(&mut self) {
+        let small: Vec<String> = self.groups.iter().filter(|(_, g)| g.apps.len() < 2).map(|(id, _)| id.clone()).collect();
+        small.iter().for_each(|id| self.scatter(id));
+    }
+
+    /// Klasörün içindekiler onun yerine dizilir.
+    fn scatter(&mut self, id: &str) {
+        let Some(group) = self.groups.remove(id) else { return };
+        if let Some(at) = self.pins.iter().position(|p| p == id) {
+            self.pins.splice(at..=at, group.apps);
+        }
+    }
+
+    fn group_of(&self, app: &str) -> Option<&str> {
+        self.groups.iter().find(|(_, g)| g.apps.iter().any(|a| a == app)).map(|(id, _)| id.as_str())
+    }
+
+    fn has(&self, app: &str) -> bool {
+        self.pins.iter().any(|p| p == app) || self.group_of(app).is_some()
+    }
 }
 
 pub struct SearchBox {
@@ -144,7 +221,11 @@ pub struct SearchBox {
     /// Windows'un tuttuğu açılış sayıları; bizimkiler birikene kadar sıralamaya yarar.
     habits: HashMap<String, u32>,
     /// Başlat'a sabitlenenlerin kimlikleri, sırasıyla.
-    pins: RefCell<Vec<String>>,
+    pins: RefCell<Pins>,
+    /// Açık duran klasör.
+    opened: RefCell<Option<String>>,
+    /// Klasörlerin içindekilerden çizilen simgeleri.
+    group_icons: RefCell<HashMap<String, (Vec<(String, bool)>, Image)>>,
     pins_file: PathBuf,
     /// Önce ızgaralar, sonra liste.
     entries: RefCell<Vec<Entry>>,
@@ -167,6 +248,7 @@ impl SearchBox {
     pub async fn new(dir: &std::path::Path) -> Result<Self, Box<dyn Error>> {
         let ui = Search::new()?;
         ui.global::<crate::Resize>().on_at(crate::icon::sized);
+        crate::island::connect_media(&crate::Data::get(&ui));
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);
@@ -180,7 +262,7 @@ impl SearchBox {
         });
         let pins_file = dir.join("start.toml");
         let pins = fs::read_to_string(&pins_file).ok().and_then(|text| toml::from_str::<Pins>(&text).ok());
-        let pins = pins.map_or_else(|| FIRST_PINS.map(String::from).to_vec(), |p| p.pins);
+        let pins = pins.unwrap_or_else(|| Pins { pins: FIRST_PINS.map(String::from).to_vec(), groups: BTreeMap::new() });
         let usage_file = dir.join("usage.toml");
         let usage = fs::read_to_string(&usage_file).ok().and_then(|text| toml::from_str(&text).ok()).unwrap_or_default();
         let habits = crate::habits::read();
@@ -193,6 +275,8 @@ impl SearchBox {
             usage_file,
             habits,
             pins: RefCell::new(pins),
+            opened: RefCell::default(),
+            group_icons: RefCell::default(),
             pins_file,
             entries: RefCell::default(),
             base: Cell::default(),
@@ -226,6 +310,49 @@ impl SearchBox {
         search.ui.on_pin_moved(|from, to| {
             with_app(|app| app.search.move_pin(from as usize, to as usize));
         });
+        search.ui.on_pin_joined(|from, onto| _ = with_app(|app| app.search.join_pins(from as usize, onto as usize)));
+        search.ui.on_group_chosen(|i, admin| {
+            with_app(|app| {
+                if let Some(id) = app.search.group_app(i as usize) {
+                    app.search.start(&id, admin);
+                }
+            });
+        });
+        search.ui.on_group_menu(|i| {
+            with_app(|app| {
+                let id = app.search.group_app(i as usize);
+                let entry = id.and_then(|id| app.search.programs.borrow().iter().find(|(_, p)| p.id == id).map(|(_, p)| program_entry(p)));
+                if let Some(entry) = entry {
+                    app.search.entry_menu(app, entry);
+                }
+            });
+        });
+        search.ui.on_group_moved(|from, to| {
+            with_app(|app| {
+                let search = &app.search;
+                let (Some(from), Some(to), Some(id)) = (search.group_app(from as usize), search.group_app(to as usize), search.opened.borrow().clone()) else { return };
+                search.change_pins(|pins| {
+                    if let Some(group) = pins.groups.get_mut(&id) {
+                        move_beside(&mut group.apps, &from, &to);
+                    }
+                });
+            });
+        });
+        search.ui.on_group_out(|i| {
+            with_app(|app| {
+                if let Some(id) = app.search.group_app(i as usize) {
+                    app.search.change_pins(|pins| pins.take_out(&id, true));
+                }
+            });
+        });
+        search.ui.on_group_renamed(|name| {
+            with_app(|app| {
+                let Some(id) = app.search.opened.borrow().clone() else { return };
+                app.search.rename_group(&id, &name);
+                app.search.ui.set_group_text(app.search.ui.get_group_name());
+            });
+        });
+        search.ui.on_group_closed(|| _ = with_app(|app| app.search.close_group()));
         search.ui.on_open_settings(|| {
             with_app(|app| {
                 open_now("ms-settings:", false);
@@ -320,10 +447,7 @@ impl SearchBox {
             Order::Awake => app.quick.toggle_awake(app),
             Order::ScreenOff => crate::screen::turn_off(app.bar.hwnd()),
             Order::Lock => crate::lock(),
-            Order::Desktop => crate::keys::shortcut(&[
-                windows::Win32::UI::Input::KeyboardAndMouse::VK_LWIN,
-                windows::Win32::UI::Input::KeyboardAndMouse::VK_D,
-            ]),
+            Order::Desktop => crate::keys::show_desktop(),
             Order::Pomodoro => app.tiles.toggle_pomodoro(app),
         }
     }
@@ -399,7 +523,14 @@ impl SearchBox {
         self.ui.set_start(start);
         self.hide_timer.stop();
         app.close_popups();
-        let center = if app.here().config().edge.is_upright() { app.board.center_of(Kind::Start).or_else(|| app.board.center_of(Kind::SearchBox)).unwrap_or(0.0) } else { app.bar_length() / 2.0 };
+        let config = app.here().config();
+        // Bar sola ya da sağa hizalıysa pencere de o uca yaslanır.
+        let center = match config.align {
+            _ if config.edge.is_upright() => app.board.center_of(Kind::Start).or_else(|| app.board.center_of(Kind::SearchBox)).unwrap_or(0.0),
+            Align::Left => 0.0,
+            Align::Center => app.bar_length() / 2.0,
+            Align::Right => app.bar_length(),
+        };
         let spot = app.beside(center, fit!(app, self.ui, (WIDTH, HEIGHT), GAP), GAP);
         self.ui.set_at_top(spot.from_top);
         self.folder.take();
@@ -440,39 +571,133 @@ impl SearchBox {
         }
     }
 
-    fn change_pins(&self, change: impl FnOnce(&mut Vec<String>)) {
+    fn change_pins(&self, change: impl FnOnce(&mut Pins)) {
         change(&mut self.pins.borrow_mut());
-        crate::config::save_toml(&self.pins_file, &Pins { pins: self.pins.borrow().clone() }, "Başlat'a sabitlenenler");
+        crate::config::save_toml(&self.pins_file, &*self.pins.borrow(), "Başlat'a sabitlenenler");
         if self.ui.get_open() && self.ui.get_grid() {
             self.show_programs();
+        }
+        self.show_group();
+    }
+
+    /// Sıradaki sabitlenenin kimliği: uygulama ya da klasör.
+    fn pin_at(&self, row: usize) -> Option<String> {
+        match self.entries.borrow().get(row).map(|e| e.target.clone()) {
+            Some(Target::Program(id) | Target::Group(id)) if row < self.ui.get_pins() as usize => Some(id),
+            _ => None,
+        }
+    }
+
+    fn join_pins(&self, from: usize, onto: usize) {
+        let (Some(moved), Some(onto)) = (self.pin_at(from), self.pin_at(onto)) else { return };
+        self.change_pins(|pins| _ = pins.join(&moved, &onto, tr("Klasör")));
+    }
+
+    /// Açık klasördeki kurulu uygulamalar.
+    fn group_programs(&self) -> Option<(String, Vec<Program>)> {
+        let (pins, programs) = (self.pins.borrow(), self.programs.borrow());
+        let group = pins.groups.get(self.opened.borrow().as_deref()?)?;
+        Some((group.name.clone(), group.apps.iter().filter_map(|id| programs.iter().find(|(_, p)| p.id == *id)).map(|(_, p)| p.clone()).collect()))
+    }
+
+    fn group_app(&self, at: usize) -> Option<String> {
+        self.group_programs()?.1.into_iter().nth(at).map(|p| p.id)
+    }
+
+    fn open_group(&self, id: &str) {
+        self.opened.replace(Some(id.to_owned()));
+        self.show_group();
+        self.ui.set_group_text(self.ui.get_group_name());
+        self.ui.set_group_selected(-1);
+        self.ui.set_group_open(true);
+    }
+
+    /// Yazılıp onaylanmamış ad da kalır.
+    fn close_group(&self) {
+        self.ui.set_group_open(false);
+        if let Some(id) = self.opened.take() {
+            self.rename_group(&id, &self.ui.get_group_text());
+        }
+    }
+
+    fn rename_group(&self, id: &str, name: &str) {
+        let name = name.trim();
+        let known = self.pins.borrow().groups.get(id).is_some_and(|g| g.name != name);
+        if known && !name.is_empty() {
+            self.change_pins(|pins| _ = pins.groups.get_mut(id).map(|g| g.name = name.to_owned()));
+        }
+    }
+
+    fn show_group(&self) {
+        if self.opened.borrow().is_none() {
+            return;
+        }
+        let Some((name, apps)) = self.group_programs() else { return self.close_group() };
+        let icons = self.icons.borrow();
+        self.ui.set_group_name(name.into());
+        self.ui.set_group_apps(ModelRc::new(VecModel::from(apps.iter().map(|p| Row {
+            icon: icons.get(&catalog::shell_name(&p.id)).cloned().unwrap_or_default(),
+            glyph: "\u{E737}".into(),
+            title: p.name.as_str().into(),
+            kind: 1,
+            ..Default::default()
+        }).collect::<Vec<_>>())));
+    }
+
+    /// Klasörün ilk dört uygulamasından çizilen simge.
+    fn group_icon(&self, id: &str) -> Image {
+        let (pins, icons) = (self.pins.borrow(), self.icons.borrow());
+        let Some(group) = pins.groups.get(id) else { return Image::default() };
+        let faces: Vec<(String, Image)> = group.apps.iter().filter_map(|a| Some((a.clone(), icons.get(&catalog::shell_name(a))?.clone()))).take(4).collect();
+        let made_of: Vec<(String, bool)> = faces.iter().map(|(a, i)| (a.clone(), i.size().width > 0)).collect();
+        let mut known = self.group_icons.borrow_mut();
+        match known.get(id) {
+            Some((old, icon)) if *old == made_of => icon.clone(),
+            _ => {
+                let icon = crate::icon::Face::group(&faces.into_iter().map(|(_, i)| i).collect::<Vec<_>>()).icon;
+                known.insert(id.to_owned(), (made_of, icon.clone()));
+                icon
+            }
         }
     }
 
     /// Görünen sıradaki yerler; kaldırılmış uygulamalar listede durur ama görünmez.
     fn move_pin(&self, from: usize, to: usize) {
-        let id = |row: usize| match self.entries.borrow().get(row).map(|e| e.target.clone()) {
-            Some(Target::Program(id)) if row < self.ui.get_pins() as usize => Some(id),
-            _ => None,
-        };
-        let (Some(moved), Some(there)) = (id(from), id(to)) else { return };
-        self.change_pins(|pins| move_beside(pins, &moved, &there));
+        let (Some(moved), Some(there)) = (self.pin_at(from), self.pin_at(to)) else { return };
+        self.change_pins(|pins| move_beside(&mut pins.pins, &moved, &there));
     }
 
     fn row_menu(&self, app: &App, row: usize) {
         let Some(entry) = self.entries.borrow().get(row).cloned() else { return };
-        if self.folder.borrow().is_some() {
-            return;
+        if self.folder.borrow().is_none() {
+            self.entry_menu(app, entry);
         }
+    }
+
+    fn entry_menu(&self, app: &App, entry: Entry) {
         let items = match entry.target {
+            Target::Group(id) => {
+                let (open, first) = (id.clone(), id.clone());
+                vec![
+                    menu::item("\u{E8B7}", tr("Aç"), move |app| app.search.open_group(&open)),
+                    menu::item("\u{E74A}", tr("Başa taşı"), move |app| {
+                        app.search.change_pins(|pins| pins.to_front(&first));
+                    }),
+                    menu::separator(),
+                    menu::item("\u{E8E6}", tr("Klasörü dağıt"), move |app| app.search.change_pins(|pins| pins.scatter(&id))),
+                ]
+            }
             Target::Program(id) => {
-                let pinned = self.pins.borrow().contains(&id);
+                let pinned = self.pins.borrow().has(&id);
+                let grouped = self.pins.borrow().group_of(&id).is_some();
                 let (pin, bar, admin) = (id.clone(), id.clone(), id.clone());
                 let name = entry.title.clone();
                 let mut items = vec![
                     menu::item(if pinned { "\u{E77A}" } else { "\u{E718}" }, if pinned { tr("Başlat'tan kaldır") } else { tr("Başlat'a sabitle") }, move |app| {
-                        app.search.change_pins(|pins| match pins.iter().position(|p| *p == pin) {
-                            Some(at) => drop(pins.remove(at)),
-                            None => pins.push(pin.clone()),
+                        app.search.change_pins(|pins| match pins.pins.iter().position(|p| *p == pin) {
+                            Some(at) => drop(pins.pins.remove(at)),
+                            None if pins.has(&pin) => pins.take_out(&pin, false),
+                            None => pins.pins.push(pin.clone()),
                         });
                     }),
                     menu::item("\u{E840}", tr("Bara sabitle"), move |_| pin_to_bar(bar.clone(), name.clone())),
@@ -483,13 +708,13 @@ impl SearchBox {
                     }),
                 ];
                 // Sabitlenenlerin ilk sırasındakinin taşınacak yeri yok.
-                if pinned && self.pins.borrow().first() != Some(&id) {
+                if grouped {
+                    let id = id.clone();
+                    items.insert(1, menu::item("\u{E8E6}", tr("Klasörden çıkar"), move |app| app.search.change_pins(|pins| pins.take_out(&id, true))));
+                } else if pinned && self.pins.borrow().pins.first() != Some(&id) {
                     let id = id.clone();
                     items.insert(1, menu::item("\u{E74A}", tr("Başa taşı"), move |app| {
-                        app.search.change_pins(|pins| {
-                            pins.retain(|p| *p != id);
-                            pins.insert(0, id.clone());
-                        });
+                        app.search.change_pins(|pins| pins.to_front(&id));
                     }));
                 }
                 let family = crate::uninstall::family(&id).map(str::to_owned);
@@ -572,6 +797,7 @@ impl SearchBox {
         let turn = self.file_turn.get().wrapping_add(1);
         self.file_turn.set(turn);
         self.ui.set_powering(false);
+        self.close_group();
         let text = text.trim().to_owned();
         self.ui.set_grid(text.is_empty());
         if text.is_empty() {
@@ -613,15 +839,21 @@ impl SearchBox {
         let picking = self.folder.borrow().is_some();
         let programs = self.programs.borrow();
         let mut entries: Vec<Entry> = if start && !picking {
-            self.pins.borrow().iter().filter_map(|id| programs.iter().find(|(_, p)| p.id == *id)).map(|(_, p)| program_entry(p)).collect()
+            let pins = self.pins.borrow();
+            let entry = |id: &String| match pins.groups.get(id) {
+                Some(group) => Some(group_entry(id, &group.name)),
+                None => programs.iter().find(|(_, p)| p.id == *id).map(|(_, p)| program_entry(p)),
+            };
+            pins.pins.iter().filter_map(entry).collect()
         } else {
             vec![]
         };
         self.ui.set_pins(entries.len() as i32);
         if !picking {
-            let tops = self.favorites(TOPS * 2 + entries.len()).into_iter().map(|(name, id)| Program { name, id });
-            let pinned = if start { self.pins.borrow().clone() } else { vec![] };
-            entries.extend(tops.filter(|p| !pinned.contains(&p.id)).take(if start { TOPS } else { TOPS * 2 }).map(|p| program_entry(&p)));
+            let room: usize = self.pins.borrow().groups.values().map(|g| g.apps.len()).sum();
+            let tops = self.favorites(TOPS * 2 + entries.len() + room).into_iter().map(|(name, id)| Program { name, id });
+            let pins = self.pins.borrow();
+            entries.extend(tops.filter(|p| !(start && pins.has(&p.id))).take(if start { TOPS } else { TOPS * 2 }).map(|p| program_entry(&p)));
         }
         let base = entries.len();
         self.base.set(base);
@@ -752,7 +984,7 @@ impl SearchBox {
         let missing: Vec<String> = {
             let icons = self.icons.borrow();
             let mut missing: Vec<String> =
-                entries.iter().filter_map(|e| e.icon.clone()).filter(|name| !icons.contains_key(name)).collect();
+                entries.iter().filter_map(|e| e.icon.clone()).chain(self.pins.borrow().groups.values().flat_map(|g| g.apps.iter().map(|a| catalog::shell_name(a)))).filter(|name| !icons.contains_key(name)).collect();
             let mut seen = HashSet::new();
             missing.retain(|name| seen.insert(name.clone()));
             missing
@@ -788,6 +1020,7 @@ impl SearchBox {
             .borrow_mut()
             .extend(icons.into_iter().map(|(name, pixels)| (name, Image::from_rgba8_premultiplied(pixels))));
         self.publish();
+        self.show_group();
         with_app(|app| app.switcher.icons_changed(app));
     }
 
@@ -803,9 +1036,10 @@ impl SearchBox {
                 let (kind, on) = match &entry.target {
                     Target::Program(id) => (1, known.get(id).is_some_and(|program| inside.iter().any(|p| crate::apps::same(p, program)))),
                     Target::Open(_) if entry.icon.is_some() => (2, false),
+                    Target::Group(_) => (3, false),
                     _ => (0, false),
                 };
-                let icon = entry.icon.as_ref().and_then(|name| icons.get(name)).cloned().unwrap_or_default();
+                let icon = if let Target::Group(id) = &entry.target { self.group_icon(id) } else { entry.icon.as_ref().and_then(|name| icons.get(name)).cloned().unwrap_or_default() };
                 Row {
                     icon,
                     glyph: entry.glyph.into(),
@@ -835,14 +1069,8 @@ impl SearchBox {
                 self.close(true);
                 self.obey(app, order);
             }
-            Target::Program(id) => {
-                *self.usage.borrow_mut().entry(id.clone()).or_default() += 1;
-                self.save_usage();
-                // Öne geçme hakkı bizdeyken başlat, sonra kapan.
-                let what = catalog::shell_name(&id);
-                if admin { open(&what, true) } else { open_now(&what, false) }
-                self.close(false);
-            }
+            Target::Program(id) => self.start(&id, admin),
+            Target::Group(id) => self.open_group(&id),
             Target::Open(what) => {
                 if admin { open(&what, true) } else { open_now(&what, false) }
                 self.close(false);
@@ -864,6 +1092,15 @@ impl SearchBox {
                 app.island.add_todo(&text);
             }
         }
+    }
+
+    fn start(&self, id: &str, admin: bool) {
+        *self.usage.borrow_mut().entry(id.to_owned()).or_default() += 1;
+        self.save_usage();
+        // Öne geçme hakkı bizdeyken başlat, sonra kapan.
+        let what = catalog::shell_name(id);
+        if admin { open(&what, true) } else { open_now(&what, false) }
+        self.close(false);
     }
 
     fn save_usage(&self) {
@@ -890,6 +1127,10 @@ fn pin_to_bar(id: String, name: String) {
             }
         });
     });
+}
+
+fn group_entry(id: &str, name: &str) -> Entry {
+    Entry { title: name.to_owned(), detail: String::new(), glyph: "\u{E8B7}", icon: None, letter: String::new(), target: Target::Group(id.to_owned()) }
 }
 
 fn program_entry(program: &Program) -> Entry {
@@ -1033,6 +1274,26 @@ mod tests {
         let names = ["7-Zip", "Ayarlar", "Araçlar", "Çizim", "Cursor", "Word"];
         let found = first_letters(names.into_iter());
         assert_eq!(found, [(0, "#".into()), (1, "A".into()), (3, "C".into()), (5, "W".into())]);
+    }
+
+    #[test]
+    fn pins_dropped_on_each_other_become_a_folder() {
+        let mut pins = Pins { pins: ["a", "b", "c", "d"].map(String::from).to_vec(), groups: BTreeMap::new() };
+        assert!(pins.join("c", "a", "Klasör"));
+        assert_eq!(pins.pins, ["folder:1", "b", "d"]);
+        assert_eq!(pins.groups["folder:1"].apps, ["a", "c"]);
+        assert!(pins.join("d", "folder:1", ""));
+        assert!(!pins.join("folder:1", "b", ""));
+        assert!(!pins.join("b", "b", ""));
+        // Dosyadan geri okununca aynı kalır; eski dosyada klasör yoktur.
+        let text = toml::to_string(&pins).unwrap();
+        assert_eq!(toml::from_str::<Pins>(&text).unwrap().groups, pins.groups);
+        assert!(toml::from_str::<Pins>("pins = [\"a\"]").unwrap().groups.is_empty());
+        pins.take_out("a", true);
+        assert_eq!(pins.pins, ["folder:1", "a", "b"]);
+        pins.take_out("c", false);
+        assert_eq!(pins.pins, ["d", "a", "b"]);
+        assert!(pins.groups.is_empty());
     }
 
     #[test]

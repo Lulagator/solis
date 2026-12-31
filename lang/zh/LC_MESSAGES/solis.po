@@ -122,8 +122,8 @@ msgstr "照亮"
 msgid "{} gün kaldı"
 msgstr "还剩 {} 天"
 
-msgid "Hissedilen {}°"
-msgstr "体感 {}°"
+msgid "Hissedilen {}"
+msgstr "体感 {}"
 
 msgid "Nem %{}"
 msgstr "湿度 {}%"
@@ -881,9 +881,6 @@ msgstr "保存或删除布局"
 msgid "Barı düzenle"
 msgstr "编辑任务栏"
 
-msgid "Görünüm ve davranış"
-msgstr "外观和行为"
-
 msgid "Görev Yöneticisi"
 msgstr "任务管理器"
 
@@ -1378,9 +1375,6 @@ msgstr "由 Solis 打开 Win+V"
 
 msgid "Kopyaladıkların bellekte durur, sabitlediklerin kalır"
 msgstr "复制内容只在内存中，固定的会保留"
-
-msgid "Ekran görüntüsü dinamik adada belirsin"
-msgstr "在动态岛显示截图"
 
 msgid "Oradan istediğin yere sürüklenir"
 msgstr "可从那里拖到任何位置"
@@ -2489,9 +2483,6 @@ msgstr "最常使用"
 msgid "“{}” içine koymak istediklerine tıkla"
 msgstr "点击要放入“{}”的内容"
 
-msgid "Bütün uygulamalar"
-msgstr "所有应用"
-
 msgid "Klasörden çıkar"
 msgstr "从文件夹移除"
 
@@ -2515,9 +2506,6 @@ msgstr "小组件"
 
 msgid "Görünüm"
 msgstr "外观"
-
-msgid "Davranış"
-msgstr "行为"
 
 msgid "Widget ara"
 msgstr "搜索小组件"
@@ -2711,9 +2699,6 @@ msgstr "欢迎使用 Solis"
 msgid "Windows'un hangi işlerini Solis yapsın?"
 msgstr "要让 Solis 接管 Windows 的哪些功能？"
 
-msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Düzenle > Davranış'tan değiştirebilirsin."
-msgstr "试用期间，Windows 任务栏和按键保持不变。以后都可以在“编辑 > 行为”中更改。"
-
 msgid "Önce dene"
 msgstr "先试试看"
 
@@ -2900,9 +2885,6 @@ msgstr "符号"
 msgid "Emoji ara, sağ tıkla biriktir"
 msgstr "搜索表情，右键可累积"
 
-msgid "KLIPY'de ara"
-msgstr "搜索 KLIPY"
-
 msgid "Windows bildirimlerini okuma izni kapalı"
 msgstr "读取 Windows 通知的权限已关闭"
 
@@ -3059,9 +3041,6 @@ msgstr "什么时候？例如 明天 9:00"
 msgid "GIF'lere şu an ulaşılamıyor"
 msgstr "暂时无法获取 GIF"
 
-msgid "Şu an çok arama yapılıyor, biraz sonra yine dene"
-msgstr "当前搜索过多，请稍后再试"
-
 msgid "Güneş arkadaş"
 msgstr "太阳伙伴"
 
@@ -3073,12 +3052,6 @@ msgstr "音量键使用 Solis 指示器"
 
 msgid "Windows'un ses kutusu çıkmaz, ses adada görünür"
 msgstr "不再弹出 Windows 音量框，音量显示在灵动岛"
-
-msgid "Bildirimler adada belirsin"
-msgstr "在灵动岛显示通知"
-
-msgid "Gelen bildirim adada birkaç saniye görünür"
-msgstr "新通知会在灵动岛显示几秒"
 
 msgid "Sabitlenenler"
 msgstr "已固定"
@@ -3151,9 +3124,6 @@ msgstr "湖面"
 
 msgid "Hava"
 msgstr "空气"
-
-msgid "Bar stili"
-msgstr "栏样式"
 
 msgid "Barın üstüne renkli ışıklar asılır"
 msgstr "在栏上挂起彩灯"
@@ -3229,3 +3199,174 @@ msgstr "装饰保持静止，开启节能模式时也一样"
 
 msgid "Uygulamayı kapat"
 msgstr "关闭应用"
+
+msgid "Bar"
+msgstr "栏"
+
+msgid "Kısayollar"
+msgstr "快捷键"
+
+msgid "Genel"
+msgstr "常规"
+
+msgid "Tuş ata"
+msgstr "设置按键"
+
+msgid "Tuşlara bas"
+msgstr "请按下按键"
+
+msgid "Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas."
+msgstr "点击右侧的按钮，然后同时按下想要的按键。"
+
+msgid "Düzenlemeyi bitir"
+msgstr "完成编辑"
+
+msgid "Mikrofonu kapat veya aç"
+msgstr "关闭或打开麦克风"
+
+msgid "Müziği oynat veya duraklat"
+msgstr "播放或暂停音乐"
+
+msgid "Sonraki parça"
+msgstr "下一首"
+
+msgid "Önceki parça"
+msgstr "上一首"
+
+msgid "Yanında Ctrl, Alt veya Win de basılı olsun"
+msgstr "请同时按住 Ctrl、Alt 或 Win"
+
+msgid "Bu tuşlar her programda gerekli"
+msgstr "所有程序都需要这些按键"
+
+msgid "Bu tuşlar {} yazıyor, başka bir tuş seç"
+msgstr "这些按键会输入 {}，请选择其他按键"
+
+msgid "Bu tuşları Windows ya da başka bir program kullanıyor"
+msgstr "Windows 或其他程序正在使用这些按键"
+
+msgid "Denerken Windows'un görev çubuğu ve tuşları olduğu gibi kalır. Hepsini sonra Ayarlar'dan değiştirebilirsin."
+msgstr "试用期间，Windows 任务栏和按键保持不变。以后可以在“设置”中更改这些选项。"
+
+msgid "Oku"
+msgstr "阅读"
+
+msgid "Barın yanında"
+msgstr "在栏旁边"
+
+msgid "Sol üst köşede"
+msgstr "左上角"
+
+msgid "Üst ortada"
+msgstr "顶部居中"
+
+msgid "Sağ üst köşede"
+msgstr "右上角"
+
+msgid "Sol alt köşede"
+msgstr "左下角"
+
+msgid "Alt ortada"
+msgstr "底部居中"
+
+msgid "Sağ alt köşede"
+msgstr "右下角"
+
+msgid "Bildirimlerin yeri"
+msgstr "通知显示位置"
+
+msgid "Ekran görüntüsü de burada belirir. Windows'un kendi kutusunun yerini Windows seçer."
+msgstr "截图也会显示在这里。Windows 自带通知框的位置由 Windows 决定。"
+
+msgid "Alınan ekran görüntüsü belirsin"
+msgstr "显示截取的屏幕截图"
+
+msgid "Gelen bildirimler belirsin"
+msgstr "显示收到的通知"
+
+msgid "Aşağıda seçtiğin yerde birkaç saniye görünür"
+msgstr "在下方所选位置显示几秒"
+
+msgid "Simgelerde bildirim sayısı"
+msgstr "在图标上显示通知数"
+
+msgid "Uygulamaya bakınca kaybolur"
+msgstr "查看应用后消失"
+
+msgid "Vazgeçmek için Esc, silmek için Backspace"
+msgstr "Esc 取消，Backspace 清除"
+
+msgid "Kendi kısayolların"
+msgstr "自定义快捷键"
+
+msgid "°C, km/sa"
+msgstr "°C，公里/时"
+
+msgid "°F, mil/sa"
+msgstr "°F，英里/时"
+
+msgid "{} mil/sa {}"
+msgstr "{} 英里/时 {}"
+
+msgid "mil/sa {}"
+msgstr "英里/时 {}"
+
+msgid "Hava durumu birimi"
+msgstr "天气单位"
+
+msgid "Bu ekranda gizle"
+msgstr "在此屏幕上隐藏"
+
+msgid "Bu ekranda gizlenenler"
+msgstr "在此屏幕上隐藏的"
+
+msgid "Klavye dili"
+msgstr "键盘语言"
+
+msgid "Dil ve klavye ayarlarına git"
+msgstr "前往语言和键盘设置"
+
+msgid "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç."
+msgstr "你正在使用的输入语言。点击或滚动滚轮可切换到另一个键盘。"
+
+msgid "Windows'un rengi"
+msgstr "Windows 的颜色"
+
+msgid "GIF ara"
+msgstr "搜索 GIF"
+
+msgid "İfade ara"
+msgstr "搜索颜文字"
+
+msgid "Sembol ara"
+msgstr "搜索符号"
+
+msgid "Kendi renk geçişin"
+msgstr "自定义渐变"
+
+msgid "Boş yere tıkla: yeni nokta. Aşağı çek: silinir."
+msgstr "点击空白处添加色点，向下拖动可删除。"
+
+msgid "Barın renklerini noktalarla kendin yap"
+msgstr "用色点自己调配任务栏的颜色"
+
+msgid "Renk noktası {}"
+msgstr "色点 {}"
+
+msgid "Renk tonu"
+msgstr "色相"
+
+msgid "Noktayı sil"
+msgstr "删除色点"
+
+msgid "Ters çevir"
+msgstr "反转"
+
+msgid "Rastgele"
+msgstr "随机"
+
+msgid "Sadece logolar"
+msgstr "仅图标"
+
+msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
+msgstr "任务栏只显示应用；小组件会保留，换个样式就回来。"
