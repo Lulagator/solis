@@ -177,6 +177,8 @@ pub struct Tiles {
     tray_known: RefCell<Vec<tray::Entry>>,
     tray_live: RefCell<Vec<trayhost::Live>>,
     tray_click: Cell<Option<(usize, Instant)>>,
+    /// Farenin üstünde durduğu bardaki tepsi simgesi.
+    tray_hover: Cell<Option<usize>>,
     file: PathBuf,
     pub notes: crate::notes::Notes,
     /// Hatırlatmalara en son bakılan dakika.
@@ -272,6 +274,7 @@ impl Tiles {
             tray_known: RefCell::default(),
             tray_live: RefCell::default(),
             tray_click: Cell::default(),
+            tray_hover: Cell::default(),
             file,
             notes: crate::notes::Notes::new(&dir),
             reminded: Cell::new(local_minutes()),
@@ -1314,10 +1317,22 @@ impl Tiles {
         }
     }
 
+    pub fn tray_hovered(&self, row: usize, on: bool) {
+        if on {
+            self.tray_hover.set(Some(row));
+        } else if self.tray_hover.get() == Some(row) {
+            self.tray_hover.set(None);
+        }
+    }
+
+    pub fn over_tray_icon(&self) -> bool {
+        self.tray_hover.get().is_some()
+    }
+
     pub fn tray_menu(&self, app: &App, row: usize) {
         match self.tray_row(app, row) {
             Some(tray::Row::Live(live)) => {
-                app.hide_tooltip();
+                app.close_popups();
                 trayhost::click(&live, Click::Right);
             }
             Some(tray::Row::Known(entry)) => {

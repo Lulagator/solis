@@ -601,6 +601,7 @@ fn show_battery(data: &Data, battery: &system::Battery) {
 fn connect(data: &Data) {
     data.on_flash_clicked(|| on_app(|app| app.live.clicked(app)));
     data.on_tray_clicked(|row| _ = with_app(|app| app.tiles.tray_clicked(app, row as usize)));
+    data.on_tray_hovered(|row, on| _ = with_app(|app| app.tiles.tray_hovered(row as usize, on)));
     data.on_tray_menu(|row| _ = with_app(|app| app.tiles.tray_menu(app, row as usize)));
     data.on_tray_left(|row| _ = with_app(|app| app.tiles.tray_left(app, row as usize)));
     data.on_tray_moved(|from, to| _ = with_app(|app| app.tiles.tray_moved(app, from as usize, to as usize)));
@@ -1386,6 +1387,7 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_still(config.is_still());
     theme.set_haze(glass::haze(config.solid));
     theme.set_bare(config.surface == themes::Surface::Bare);
+    theme.set_icon_back(config.icon_back as i32);
 }
 
 /// Barın hazır görünüşü; yalnızca barlara uygulanır, açılan pencereler temada kalır.

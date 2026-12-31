@@ -590,13 +590,16 @@ component AgendaWidget inherits Cell {
 component TrayButton inherits Rectangle {
     in property <TrayIcon> entry;
     in property <int> index;
-    width: 24px;
-    height: 24px;
-    border-radius: 8px;
-    background: touch.has-hover ? Theme.hover : transparent;
+    // Basılan yer barın boyunca uzanır, görünen zemin 24'lük kalır.
     accessible-role: button;
     accessible-label: root.entry.name;
     accessible-action-default => { Data.tray-clicked(root.index); }
+    Rectangle {
+        width: 24px;
+        height: 24px;
+        border-radius: 8px;
+        background: touch.has-hover ? Theme.hover : transparent;
+    }
     Photo {
         x: (parent.width - self.width) / 2;
         y: (parent.height - self.height) / 2;
@@ -610,11 +613,12 @@ component TrayButton inherits Rectangle {
         // Bardan dışarı ya da okun üstüne çekilen iner; bar boyunca çekilen yer değiştirir.
         property <bool> away;
         property <int> target: root.index;
+        changed has-hover => { Data.tray-hovered(root.index, self.has-hover); }
         moved => {
             if (abs((self.mouse-x - self.pressed-x) / 1px) + abs((self.mouse-y - self.pressed-y) / 1px) > 16) { self.dragged = true; }
             if (self.dragged) {
                 self.target = root.index + round((Data.upright ? self.mouse-y - self.height / 2 : self.mouse-x - self.width / 2) / 26px);
-                self.away = (Data.upright ? self.mouse-x : self.mouse-y) < -8px || (Data.upright ? self.mouse-x : self.mouse-y) > 32px
+                self.away = (Data.upright ? self.mouse-x : self.mouse-y) < -8px || (Data.upright ? self.mouse-x - self.width : self.mouse-y - self.height) > 8px
                     || self.target >= Data.tray-icons.length || self.target < -1;
             }
         }
@@ -638,15 +642,14 @@ component TrayWidget inherits Cell {
     pad: Data.upright ? 4px : 8px;
     gap: 2px;
     if !Data.upright: HorizontalLayout {
-        spacing: 2px;
-        for entry[i] in Data.tray-icons: VerticalLayout { alignment: center; TrayButton { entry: entry; index: i; } }
+        for entry[i] in Data.tray-icons: TrayButton { entry: entry; index: i; width: 26px; }
         VerticalLayout { alignment: center; Lift { glyph: "\u{E70E}"; size: 12px; tint: root.has-hover ? Theme.text : Theme.muted; up: root.has-hover; } }
     }
     if Data.upright: VerticalLayout {
         padding-top: 6px;
         padding-bottom: 6px;
         spacing: 2px;
-        for entry[i] in Data.tray-icons: HorizontalLayout { alignment: center; TrayButton { entry: entry; index: i; } }
+        for entry[i] in Data.tray-icons: TrayButton { entry: entry; index: i; height: 26px; }
         HorizontalLayout { alignment: center; Lift { glyph: "\u{E70E}"; size: 12px; tint: root.has-hover ? Theme.text : Theme.muted; up: root.has-hover; } }
     }
 }
@@ -690,8 +693,8 @@ component AppButton inherits Rectangle {
         y: Data.upright ? 1px : Theme.pod-gap;
         height: parent.height - 2 * self.y;
         visible: !root.lifted;
-        border-radius: Data.upright ? min(12px, Theme.pod(self.width, self.height)) : Theme.pod(self.width, self.height);
-        background: root.joining ? Theme.accent.with-alpha(30%) : Theme.logos ? transparent : touch.pressed ? Theme.pill : app.active ? (Theme.plain ? Theme.text.with-alpha(9%) : Theme.accent.with-alpha(16%)) : app.closed ? transparent : Theme.text.with-alpha(5%);
+        border-radius: Theme.icon-back == 1 ? min(7px, Theme.inner) : Data.upright ? min(12px, Theme.pod(self.width, self.height)) : Theme.pod(self.width, self.height);
+        background: root.joining ? Theme.accent.with-alpha(30%) : Theme.logos || Theme.icon-back == 2 ? transparent : touch.pressed ? Theme.pill : app.active ? (Theme.plain ? Theme.text.with-alpha(9%) : Theme.accent.with-alpha(16%)) : app.closed ? transparent : Theme.text.with-alpha(5%);
         border-width: root.joining ? 1.5px : 0px;
         border-color: Theme.accent;
         animate background { duration: 120ms; }
@@ -711,10 +714,10 @@ component AppButton inherits Rectangle {
         Rectangle {
             border-radius: parent.border-radius;
             background: @linear-gradient(0deg, root.glow.with-alpha(46%) 0%, root.glow.with-alpha(10%) 100%);
-            opacity: root.away != 0 || Theme.logos ? 0 : Theme.plain ? 0.3 : 1;
+            opacity: root.away != 0 || Theme.logos || Theme.icon-back == 2 ? 0 : Theme.plain ? 0.3 : 1;
             animate opacity { duration: 140ms; }
         }
-        if !Theme.plain && !Theme.logos: Rim { thin: true; corner: parent.border-radius; opacity: root.away == 0 ? 1 : app.active ? 0.7 : app.closed ? 0 : 0.4; visible: self.opacity > 0; animate opacity { duration: 140ms; } }
+        if !Theme.plain && !Theme.logos && Theme.icon-back != 2: Rim { thin: true; corner: parent.border-radius; opacity: root.away == 0 ? 1 : app.active ? 0.7 : app.closed ? 0 : 0.4; visible: self.opacity > 0; animate opacity { duration: 140ms; } }
 
         // Yansıma: simge yukarı çekilir, altında kendi görüntüsü solar.
         if Theme.mirror && app.mirror.width > 0: Image {

@@ -10,7 +10,7 @@ use windows::Win32::Foundation::HWND;
 
 use crate::lang::tr;
 use crate::cards::list;
-use crate::config::{Align, Config, Edge, HideSpeed, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID, NewsPlace, Units};
+use crate::config::{Align, Config, Edge, HideSpeed, IconBack, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID, NewsPlace, Units};
 use crate::layout::Layout;
 use crate::ramp::{self, Dot, Ramp};
 use crate::themes::{Accent, Shape, Style, Surface, Theme};
@@ -54,9 +54,6 @@ pub const SWITCHES: [Switch; 23] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }, Page::Bar),
-    ("\u{E740}", "Pencere ekranı kaplayınca gizlensin", "Fareyi ekranın kenarına götürünce geri gelir", |c| c.hide_for_maximized, |c| {
-        c.hide_for_maximized = !c.hide_for_maximized
-    }, Page::Bar),
     ("\u{E721}", "Win tuşu Uygulamalar'ı açsın", "Kapalıyken Windows'un Başlat menüsü açılır", |c| c.replace_start, |c| c.replace_start = !c.replace_start, Page::Keys),
     ("\u{E7C4}", "Alt+Tab'ı Solis göstersin", "Arama ve pencere kapatma düğmesiyle", |c| c.replace_alt_tab, |c| c.replace_alt_tab = !c.replace_alt_tab, Page::Keys),
     ("\u{E790}", "Her widget kendi renginde", "Kapalıyken hepsi vurgu renginde olur", |c| c.widget_colors, |c| c.widget_colors = !c.widget_colors, Page::Look),
@@ -72,10 +69,13 @@ pub const SWITCHES: [Switch; 23] = [
     ("\u{EA8F}", "Gelen bildirimler belirsin", "Aşağıda seçtiğin yerde birkaç saniye görünür", |c| c.show_news, |c| c.show_news = !c.show_news, Page::News),
     ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm, Page::Main),
     ("\u{E8BD}", "Simgelerde bildirim sayısı", "Uygulamaya bakınca kaybolur", |c| c.show_badges, |c| c.show_badges = !c.show_badges, Page::News),
-    ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always, Page::Bar),
     ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent, Page::Bar),
     ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather, Page::Bar),
     ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps, Page::Bar),
+    ("\u{E740}", "Pencere ekranı kaplayınca gizlensin", "Fareyi ekranın kenarına götürünce geri gelir", |c| c.hide_for_maximized, |c| {
+        c.hide_for_maximized = !c.hide_for_maximized
+    }, Page::Bar),
+    ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always, Page::Bar),
     ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h, Page::Main),
     ("\u{E895}", "Haftada bir yeni sürüme baksın", "Yeni sürüm varsa hızlı ayarlarda nokta belirir", |c| c.check_updates, |c| c.check_updates = !c.check_updates, Page::Main),
 ];
@@ -176,6 +176,8 @@ pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: boo
     ui.set_size((config.height - MIN_HEIGHT) as f32 / (MAX_HEIGHT - MIN_HEIGHT) as f32);
     ui.set_edges(names(Edge::ALL, Edge::title));
     ui.set_edge(place(Edge::ALL, config.edge));
+    ui.set_icon_backs(names(IconBack::ALL, IconBack::title));
+    ui.set_icon_back(place(IconBack::ALL, config.icon_back));
     ui.set_speeds(names(HideSpeed::ALL, HideSpeed::title));
     ui.set_speed(place(HideSpeed::ALL, config.hide_speed));
     ui.set_aligns(names(Align::ALL, |align| align.title(config.edge.is_upright())));
@@ -262,6 +264,7 @@ impl StudioBox {
         ui.on_set_size(|to| pick(move |c| c.height = between(to, MIN_HEIGHT, MAX_HEIGHT)));
         ui.on_flip(|i| pick(SWITCHES[i as usize].4));
         ui.on_pick_edge(|i| pick(move |c| c.edge = Edge::ALL[i as usize]));
+        ui.on_pick_icon_back(|i| pick(move |c| c.icon_back = IconBack::ALL[i as usize]));
         ui.on_pick_speed(|i| pick(move |c| c.hide_speed = HideSpeed::ALL[i as usize]));
         ui.on_pick_align(|i| pick(move |c| c.align = Align::ALL[i as usize]));
         ui.on_pick_news_place(|i| pick(move |c| c.news_place = NewsPlace::ALL[i as usize]));

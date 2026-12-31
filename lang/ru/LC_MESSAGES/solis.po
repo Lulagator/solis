@@ -3472,3 +3472,12 @@ msgstr "Вернуть прошлую версию"
 
 msgid "Önceki sürüme dönülemedi"
 msgstr "Не удалось вернуть прошлую версию"
+
+msgid "Simge zemini"
+msgstr "Фон значков"
+
+msgid "Hap"
+msgstr "Капсула"
+
+msgid "Yumuşak kare"
+msgstr "Скруглённый квадрат"

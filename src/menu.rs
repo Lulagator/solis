@@ -440,8 +440,12 @@ impl MenuBox {
 
 /// Barda farenin altında ne varsa onun menüsü.
 pub fn open_for_pointer(app: &App) {
-    app.close_popups();
     let kind = app.board.under_pointer();
+    // Tepsi simgesinin sağ tıkı uygulamanındır; üstüne kendi menümüzü açmayız.
+    if kind == Some(Kind::Tray) && app.tiles.over_tray_icon() {
+        return;
+    }
+    app.close_popups();
     if kind.is_some_and(|kind| kind == Kind::Apps || kind.side() > 0)
         && let Some(row) = app.here().hovered.get()
     {
@@ -736,7 +740,8 @@ fn scene_items(app: &App) -> Vec<Item> {
 
 /// Barın kendi menüsü.
 fn general_items(app: &App) -> Vec<Item> {
-    let mut items: Vec<Item> = crate::studio::Page::ALL.iter().map(|page| tile(page.face(), |app| app.studio.open(app, *page))).collect();
+    let mut items = vec![header(Image::default(), "\u{E713}", tr("Ayarlar"))];
+    items.extend(crate::studio::Page::ALL.iter().map(|page| tile(page.face(), |app| app.studio.open(app, *page))));
     items.push(separator());
     if app.bar.editing.get() {
         items.push(item("\u{E73E}", tr("Düzenlemeyi bitir"), |app| app.set_editing(false)));

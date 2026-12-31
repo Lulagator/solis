@@ -1162,7 +1162,7 @@ fn gallery() {
     welcome.global::<crate::Resize>().on_at(crate::icon::sized);
     tint(Theme::get(&welcome));
     let config = crate::config::Config::default();
-    welcome.set_switches(list([0, 2, 3, 10, 8].map(|at| crate::studio::switch_card(&crate::studio::SWITCHES[at], &config)).to_vec()));
+    welcome.set_switches(list(crate::welcome::asked().map(|at| crate::studio::switch_card(&crate::studio::SWITCHES[at], &config)).to_vec()));
     shoot("karsilama", 460, 494, || welcome.show().unwrap());
     small!(welcome, "mini-karsilama", 460, 287);
 

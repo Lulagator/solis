@@ -11,8 +11,13 @@ use crate::studio::{SWITCHES, switch_card};
 use crate::{App, SwitchCard, Welcome, change_config, popup};
 
 const SIZE: (f32, f32) = (460.0, 494.0);
-/// Sorulanların `SWITCHES` içindeki yerleri: görev çubuğu, Win, Alt+Tab, Win+V, açılış.
-const ASKED: [usize; 5] = [0, 2, 3, 10, 8];
+/// Sorulan ayarlar adlarıyla: görev çubuğu, Win, Alt+Tab, Win+V, açılış.
+/// Sıra numarası kullanılmaz, ayarların yeri değişebilir.
+const ASKED: [&str; 5] = ["Windows görev çubuğunu gizle", "Win tuşu Uygulamalar'ı açsın", "Alt+Tab'ı Solis göstersin", "Win+V'yi Solis açsın", "Bilgisayarla birlikte açılsın"];
+
+pub(crate) fn asked() -> [usize; 5] {
+    ASKED.map(|name| SWITCHES.iter().position(|switch| switch.1 == name).expect(name))
+}
 
 pub struct WelcomeBox {
     pub ui: Welcome,
@@ -25,7 +30,7 @@ fn settle(config: &mut Config, chosen: &[bool]) {
     config.trial = false;
     let Config { show_captures, replace_volume, show_news, show_badges, .. } = Config::default();
     *config = Config { show_captures, replace_volume, show_news, show_badges, ..*config };
-    for (at, want) in ASKED.into_iter().zip(chosen) {
+    for (at, want) in asked().into_iter().zip(chosen) {
         let (.., on, flip, _) = SWITCHES[at];
         if on(config) != *want {
             flip(config);
@@ -40,7 +45,7 @@ impl WelcomeBox {
         let hwnd = popup::hwnd(ui.window()).await?;
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);
-        let cards = Rc::new(VecModel::from_iter(ASKED.map(|at| switch_card(&SWITCHES[at], &Config::default()))));
+        let cards = Rc::new(VecModel::from_iter(asked().map(|at| switch_card(&SWITCHES[at], &Config::default()))));
         ui.set_switches(cards.clone().into());
         let model = cards.clone();
         ui.on_flip(move |row| {
@@ -94,7 +99,7 @@ mod tests {
     #[test]
     fn nothing_is_taken_over_before_the_answer() {
         let config = Config::untouched();
-        assert!(ASKED.iter().all(|at| !SWITCHES[*at].3(&config)));
+        assert!(asked().iter().all(|at| !SWITCHES[*at].3(&config)));
         assert!(!config.show_captures);
     }
 

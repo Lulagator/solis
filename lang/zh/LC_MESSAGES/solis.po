@@ -3472,3 +3472,12 @@ msgstr "回到上一版本"
 
 msgid "Önceki sürüme dönülemedi"
 msgstr "无法回到上一版本"
+
+msgid "Simge zemini"
+msgstr "图标背景"
+
+msgid "Hap"
+msgstr "胶囊形"
+
+msgid "Yumuşak kare"
+msgstr "圆角方形"

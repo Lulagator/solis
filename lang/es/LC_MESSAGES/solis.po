@@ -3472,3 +3472,12 @@ msgstr "Volver a la versión anterior"
 
 msgid "Önceki sürüme dönülemedi"
 msgstr "No se pudo volver a la versión anterior"
+
+msgid "Simge zemini"
+msgstr "Fondo de los iconos"
+
+msgid "Hap"
+msgstr "Píldora"
+
+msgid "Yumuşak kare"
+msgstr "Cuadrado redondeado"

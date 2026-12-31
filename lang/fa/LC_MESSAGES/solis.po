@@ -3472,3 +3472,12 @@ msgstr "بازگشت به نسخه قبلی"
 
 msgid "Önceki sürüme dönülemedi"
 msgstr "بازگشت به نسخه قبلی ممکن نشد"
+
+msgid "Simge zemini"
+msgstr "پس‌زمینهٔ نمادها"
+
+msgid "Hap"
+msgstr "کپسولی"
+
+msgid "Yumuşak kare"
+msgstr "مربع گوشه‌گرد"

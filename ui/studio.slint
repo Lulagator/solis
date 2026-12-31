@@ -236,6 +236,9 @@ export component Studio inherits Window {
     in property <[string]> edges;
     in property <int> edge;
     callback pick-edge(int);
+    in property <[string]> icon-backs;
+    in property <int> icon-back;
+    callback pick-icon-back(int);
     in property <[string]> speeds;
     in property <int> speed;
     callback pick-speed(int);
@@ -603,6 +606,12 @@ export component Studio inherits Window {
                         }
                     }
                 }
+                if root.page == 1: Setting {
+                    glyph: "\u{E91B}";
+                    name: @tr("Simge zemini");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.icon-backs; selected: root.icon-back; picked(i) => { root.pick-icon-back(i); } }
+                }
                 if root.page == 1: RampMaker {
                     on: root.ramp-on;
                     dots: root.ramp-dots;
@@ -689,12 +698,6 @@ export component Studio inherits Window {
                     Segments { x: parent.width - self.width - 8px; width: 290px; names: root.edges; selected: root.edge; picked(i) => { root.pick-edge(i); } }
                 }
                 if root.page == 2: Setting {
-                    glyph: "\u{E916}";
-                    name: @tr("Gizlenme hızı");
-                    taken: 300px;
-                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.speeds; selected: root.speed; picked(i) => { root.pick-speed(i); } }
-                }
-                if root.page == 2: Setting {
                     glyph: "\u{E8E3}";
                     name: @tr("Hizalama");
                     taken: 300px;
@@ -730,6 +733,13 @@ export component Studio inherits Window {
                 for card in root.page == 1 ? root.look-switches : root.page == 2 ? root.bar-switches : root.page == 3 ? root.news-switches : root.page == 4 ? root.key-switches : root.main-switches: SwitchRow {
                     card: card;
                     flipped => { root.flip(card.at); }
+                }
+                // Gizlenme hızı, gizlenme düğmelerinin hemen altında.
+                if root.page == 2: Setting {
+                    glyph: "\u{E916}";
+                    name: @tr("Gizlenme hızı");
+                    taken: 300px;
+                    Segments { x: parent.width - self.width - 8px; width: 290px; names: root.speeds; selected: root.speed; picked(i) => { root.pick-speed(i); } }
                 }
 
                 // Bildirimlerin yeri: küçük ekranda tıklanan köşe.

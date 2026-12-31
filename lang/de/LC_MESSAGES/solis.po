@@ -3472,3 +3472,12 @@ msgstr "Vorherige Version"
 
 msgid "Önceki sürüme dönülemedi"
 msgstr "Vorherige Version nicht wiederherstellbar"
+
+msgid "Simge zemini"
+msgstr "Symbolhintergrund"
+
+msgid "Hap"
+msgstr "Pille"
+
+msgid "Yumuşak kare"
+msgstr "Abgerundetes Quadrat"

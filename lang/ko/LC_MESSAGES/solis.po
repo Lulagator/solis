@@ -3472,3 +3472,12 @@ msgstr "이전 버전으로"
 
 msgid "Önceki sürüme dönülemedi"
 msgstr "이전 버전으로 돌아갈 수 없습니다"
+
+msgid "Simge zemini"
+msgstr "아이콘 배경"
+
+msgid "Hap"
+msgstr "알약 모양"
+
+msgid "Yumuşak kare"
+msgstr "둥근 사각형"

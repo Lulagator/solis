@@ -51,6 +51,36 @@ impl HideSpeed {
     }
 }
 
+/// Uygulama simgesinin arkasında ne duracağı.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
+#[serde(rename_all = "lowercase")]
+pub enum IconBack {
+    #[default]
+    Pill,
+    Square,
+    None,
+}
+
+impl IconBack {
+    pub const ALL: &[Self] = &[Self::Pill, Self::Square, Self::None];
+
+    pub fn id(self) -> &'static str {
+        match self {
+            Self::Pill => "pill",
+            Self::Square => "square",
+            Self::None => "none",
+        }
+    }
+
+    pub fn title(self) -> &'static str {
+        match self {
+            Self::Pill => tr("Hap"),
+            Self::Square => tr("Yumuşak kare"),
+            Self::None => tr("Zeminsiz"),
+        }
+    }
+}
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Default)]
 #[serde(rename_all = "lowercase")]
 pub enum Edge {
@@ -350,6 +380,7 @@ pub struct Config {
     /// Ada saat yerine havayı göstersin mi?
     pub island_weather: bool,
     pub hide_speed: HideSpeed,
+    pub icon_back: IconBack,
     /// Ölçü widget'ları fare barın üstünde değilken de birkaç saniyede bir yenilensin mi?
     pub live_gauges: bool,
     pub start_with_windows: bool,
@@ -407,6 +438,7 @@ impl Default for Config {
             weather_24h: false,
             island_weather: true,
             hide_speed: HideSpeed::default(),
+            icon_back: IconBack::default(),
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
@@ -519,6 +551,8 @@ impl Config {
              island_weather = {}\n\n\
              # Barın çekilme hızı: fast (hızlı), normal veya slow (yavaş)\n\
              hide_speed = \"{}\"\n\n\
+             # Uygulama simgelerinin zemini: pill (hap), square (yumuşak kare) veya none (yok)\n\
+             icon_back = \"{}\"\n\n\
              # İşlemci, bellek gibi göstergeler sürekli yenilensin mi. Kapalıyken fare barın\n\
              # üstündeyken canlıdır, diğer zamanlarda dakikada bir yenilenir\n\
              live_gauges = {}\n\n\
@@ -577,6 +611,7 @@ impl Config {
             self.weather_24h,
             self.island_weather,
             self.hide_speed.id(),
+            self.icon_back.id(),
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
@@ -814,6 +849,7 @@ mod tests {
                 weather_24h: top,
                 island_weather: !top,
                 hide_speed: if top { HideSpeed::Slow } else { HideSpeed::Fast },
+                icon_back: if top { IconBack::Square } else { IconBack::None },
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,

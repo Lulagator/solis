@@ -934,7 +934,7 @@ impl Island {
         let weather = with_app(|app| app.bar.config().island_weather).unwrap_or(true);
         let (island, icon) = match forecast.as_ref().filter(|_| weather) {
             Some(_) if self.next_todo(now).is_some() => (note.clone(), -1),
-            Some(f) => (format!("{}° {}", f.temperature, f.text), f.sky as i32),
+            Some(f) => (format!("{} {}", weather::degrees(f.temperature), f.text), f.sky as i32),
             None => (String::new(), -1),
         };
         self.each(|data| {

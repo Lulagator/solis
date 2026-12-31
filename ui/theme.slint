@@ -40,6 +40,8 @@ export global Theme {
     in-out property <bool> mirror;
     // Barda uygulamaların logolarından başka bir şey çizilmez.
     in-out property <bool> logos;
+    // Uygulama simgesinin zemini: 0 hap, 1 yumuşak kare, 2 yok.
+    in-out property <int> icon-back;
     // Simgenin çizilmiş logosu; yoksa boş görüntü.
     pure callback logo(string) -> image;
     // Yılbaşı süsü: barda renkli ışıklar.

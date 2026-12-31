@@ -149,11 +149,14 @@ impl View {
         let starts: [usize; SIDES] = std::array::from_fn(|i| rows.iter().position(|row| side_of(row) > i).unwrap_or(rows.len()));
         for side in (1..=SIDES).rev() {
             let (first, model) = (starts[side - 1], &self.side_models[side - 1]);
-            crate::cards::sync_rows(model, rows.split_off(first));
+            let mut own = rows.split_off(first);
+            count_open(&mut own);
+            crate::cards::sync_rows(model, own);
             if self.sides.row_data(side - 1).is_some_and(|old| old.first != first as i32) {
                 self.sides.set_row_data(side - 1, SideApps { first: first as i32, items: model.clone().into() });
             }
         }
+        count_open(&mut rows);
         crate::cards::sync_rows(&self.model, rows);
     }
 }
@@ -1626,6 +1629,14 @@ mod tests {
         let found = receive.recv_timeout(Duration::from_secs(20));
         std::fs::remove_dir_all(&dir).unwrap();
         assert_eq!(found, Ok(true));
+    }
+
+    #[test]
+    fn every_bar_counts_the_open_apps_before_each_icon() {
+        let app = |closed| AppItem { closed, ..Default::default() };
+        let view = View::new();
+        view.show(vec![app(false), app(false), app(true), app(false)], |_| 0);
+        assert_eq!(view.model.iter().map(|row| row.before).collect::<Vec<_>>(), [0, 1, 2, 2]);
     }
 
     #[test]
