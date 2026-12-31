@@ -3301,3 +3301,24 @@ msgstr "Jeder Bildschirm zeigt eigene Apps"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "Aus: Alle Apps stehen auf jeder Leiste"
+
+msgid "Bar"
+msgstr "Leiste"
+
+msgid "Ayarların yedeği"
+msgstr "Einstellungen sichern"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, angeheftete und ausgeblendete Apps, Schaltflächenbilder"
+
+msgid "Dışa aktar"
+msgstr "Exportieren"
+
+msgid "İçe aktar"
+msgstr "Importieren"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "Keine Solis-Einstellungen in diesem Ordner"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Einstellungen konnten nicht kopiert werden"

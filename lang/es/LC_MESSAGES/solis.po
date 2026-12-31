@@ -3301,3 +3301,24 @@ msgstr "Cada pantalla muestra sus propias apps"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "Si se desactiva, todas las barras muestran todas"
+
+msgid "Bar"
+msgstr "Barra"
+
+msgid "Ayarların yedeği"
+msgstr "Copia de los ajustes"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Diseño, apps fijadas y ocultas, imágenes de botones"
+
+msgid "Dışa aktar"
+msgstr "Exportar"
+
+msgid "İçe aktar"
+msgstr "Importar"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No hay ajustes de Solis en esta carpeta"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "No se pudieron copiar los ajustes"

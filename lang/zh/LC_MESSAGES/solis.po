@@ -3301,3 +3301,24 @@ msgstr "每个屏幕只显示自己的应用"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "关闭后每个任务栏都显示全部"
+
+msgid "Bar"
+msgstr "任务栏"
+
+msgid "Ayarların yedeği"
+msgstr "设置备份"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "布局、固定和隐藏的应用、按钮图片"
+
+msgid "Dışa aktar"
+msgstr "导出"
+
+msgid "İçe aktar"
+msgstr "导入"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "此文件夹中没有 Solis 设置"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "无法复制设置"

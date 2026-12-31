@@ -3301,3 +3301,24 @@ msgstr "Каждый экран показывает свои приложени
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "Если выключено, на всех панелях видны все"
+
+msgid "Bar"
+msgstr "Панель"
+
+msgid "Ayarların yedeği"
+msgstr "Резервная копия настроек"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Расположение, закреплённые и скрытые приложения, картинки кнопок"
+
+msgid "Dışa aktar"
+msgstr "Экспорт"
+
+msgid "İçe aktar"
+msgstr "Импорт"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "В этой папке нет настроек Solis"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Не удалось скопировать настройки"

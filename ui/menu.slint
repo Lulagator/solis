@@ -27,6 +27,8 @@ export component Menu inherits Window {
     in property <int> columns;
     // Izgara bir uygulama klasörü: üstte adı, simgelerin altında adları.
     in property <bool> foldered;
+    // Tepsi ızgarasının simgeleri de bara sürüklenebilir.
+    in property <bool> pullable;
     in-out property <string> folder-name <=> title.text;
     callback renamed(string);
     public function edit-name() { title.take-focus(); }
@@ -198,7 +200,7 @@ export component Menu inherits Window {
                         property <length> from-x;
                         property <length> from-y;
                         moved => {
-                            if (root.foldered && row.glyph != "\u{E710}") {
+                            if ((root.foldered && row.glyph != "\u{E710}") || root.pullable) {
                                 if (root.pulling < 0 && abs((self.mouse-x - self.from-x) / 1px) + abs((self.mouse-y - self.from-y) / 1px) > 7) {
                                     root.pulling = i;
                                     self.pulled = true;

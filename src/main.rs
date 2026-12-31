@@ -24,6 +24,7 @@ mod appearance;
 mod apps;
 mod audio;
 mod autostart;
+mod backup;
 mod backlight;
 mod bluetooth;
 mod board;
@@ -562,6 +563,9 @@ fn show_battery(data: &Data, battery: &system::Battery) {
 /// Bardaki uygulama simgelerinin işleri; her ekranın barında aynıdır.
 fn connect(data: &Data) {
     data.on_flash_clicked(|| on_app(|app| app.live.clicked(app)));
+    data.on_tray_clicked(|row| _ = with_app(|app| app.tiles.tray_clicked(app, row as usize)));
+    data.on_tray_menu(|row| _ = with_app(|app| app.tiles.tray_menu(app, row as usize)));
+    data.on_tray_left(|row| _ = with_app(|app| app.tiles.tray_left(app, row as usize)));
     data.on_app_clicked(|row| {
         with_app(|app| {
             app.hide_tooltip();
@@ -706,6 +710,28 @@ impl App {
         if let Err(e) = std::process::Command::new("notepad.exe").arg(path).spawn() {
             log(&format!("dosya açılamadı: {e}"));
         }
+    }
+
+    /// Ayarları bir klasöre kopyalar (`import` değilse) ya da oradan alır.
+    fn move_settings(&self, import: bool) {
+        // Seçme penceresi düzenleme penceresinin altında kalmasın.
+        self.set_editing(false);
+        catalog::worker(move || {
+            let Some(chosen) = looks::choose(true) else { return };
+            on_app(move |app| {
+                let Some(dir) = app.config_path.parent() else { return };
+                let done = if import {
+                    backup::import(dir, &chosen).map(|()| update::restart())
+                } else {
+                    backup::export(dir, &chosen).and_then(|made| std::process::Command::new("explorer.exe").arg(made).spawn().map(drop))
+                };
+                if let Err(e) = done {
+                    log(&format!("ayarlar taşınamadı: {e}"));
+                    let text = if e.kind() == std::io::ErrorKind::NotFound { lang::tr("Bu klasörde Solis ayarı yok") } else { lang::tr("Ayarlar kopyalanamadı") };
+                    app.menu.open(app, vec![menu::header(Default::default(), "\u{E7BA}", text)]);
+                }
+            });
+        });
     }
 
     fn sync_keys(&self) {

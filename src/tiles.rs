@@ -33,7 +33,7 @@ use crate::meters;
 use crate::weather::Forecast;
 use crate::widgets::{Card, Kind};
 use crate::trayhost::Click;
-use crate::{App, Data, Tile, clipboard, icon, keys, launch, menu, quick, recent, system, tray, trayhost, with_app};
+use crate::{App, Data, Tile, TrayIcon, clipboard, icon, keys, launch, menu, quick, recent, system, tray, trayhost, with_app};
 
 const HISTORY: usize = 24;
 const FLASH: Duration = Duration::from_secs(2);
@@ -171,6 +171,8 @@ pub struct Tiles {
     history: Rc<VecModel<f32>>,
     /// Okun arkasındaki ızgarada görünenler.
     tray_rows: RefCell<Vec<tray::Row>>,
+    /// `tray_rows`un başındaki kaç simge barda duruyor?
+    tray_on_bar: Cell<usize>,
     tray_known: RefCell<Vec<tray::Entry>>,
     tray_live: RefCell<Vec<trayhost::Live>>,
     tray_click: Cell<Option<(usize, Instant)>>,
@@ -264,6 +266,7 @@ impl Tiles {
             model: Rc::new(tiles.into()),
             history: Rc::new(vec![0.0; HISTORY].into()),
             tray_rows: RefCell::default(),
+            tray_on_bar: Cell::default(),
             tray_known: RefCell::default(),
             tray_live: RefCell::default(),
             tray_click: Cell::default(),
@@ -1176,20 +1179,57 @@ impl Tiles {
 
     /// Izgara açıksa yeni haliyle doldurur.
     fn show_tray(&self, app: &App) {
-        if !app.menu.shows_grid() {
-            return;
-        }
-        let rows = tray::merge(&self.tray_live.borrow(), &self.tray_known.borrow());
-        if *self.tray_rows.borrow() == rows {
+        let (rows, on_bar) = self.arranged(app);
+        if *self.tray_rows.borrow() == rows && self.tray_on_bar.get() == on_bar {
             return;
         }
         self.tray_rows.replace(rows);
-        app.menu.refill_grid(self.tray_cells());
+        self.tray_on_bar.set(on_bar);
+        self.show_bar_tray(app);
+        if app.menu.is_tray() {
+            let cells = self.tray_cells();
+            if cells.is_empty() { app.menu.close(true) } else { app.menu.refill_grid(cells) }
+        }
+    }
+
+    /// Bütün simgeler, barda duranlar başta; ve barda kaç tane oldukları.
+    fn arranged(&self, app: &App) -> (Vec<tray::Row>, usize) {
+        let mut rows = tray::merge(&self.tray_live.borrow(), &self.tray_known.borrow());
+        let on_bar = tray::split(&mut rows, &app.apps.tray_on_bar());
+        (rows, on_bar)
+    }
+
+    fn show_bar_tray(&self, app: &App) {
+        let rows = self.tray_rows.borrow();
+        let icons = rows.iter().take(self.tray_on_bar.get()).map(|row| TrayIcon { name: row.name().into(), icon: tray_icon(row) });
+        let icons = ModelRc::from(Rc::new(VecModel::from(icons.collect::<Vec<_>>())));
+        app.each_data(|data| data.set_tray_icons(icons.clone()));
+    }
+
+    /// Izgaradan bara sürüklenen simge: sırası ızgaradaki yeridir.
+    pub fn tray_pulled(&self, cell: usize) -> Option<(Image, String)> {
+        let rows = self.tray_rows.borrow();
+        rows.get(self.tray_on_bar.get() + cell).map(|row| (tray_icon(row), row.path().to_owned()))
+    }
+
+    /// Simgeyi bara alır ya da okun arkasına geri koyar.
+    pub fn place_tray(&self, app: &App, program: &str, on_bar: bool) {
+        app.apps.set_tray_on_bar(program, on_bar);
+        self.show_tray(app);
+    }
+
+    /// Bardaki simge dışarı sürüklendi.
+    pub fn tray_left(&self, app: &App, row: usize) {
+        let program = self.tray_rows.borrow().get(row).map(|r| r.path().to_owned());
+        if let Some(program) = program {
+            self.place_tray(app, &program, false);
+        }
     }
 
     fn tray_cells(&self) -> Vec<menu::Item> {
         let live = |row: &tray::Row| matches!(row, tray::Row::Live(_));
-        self.tray_rows.borrow().iter().enumerate().map(|(i, row)| menu::tray_cell(i, row.name(), tray_icon(row), live(row))).collect()
+        let rows = self.tray_rows.borrow();
+        rows.iter().enumerate().skip(self.tray_on_bar.get()).map(|(i, row)| menu::tray_cell(i, row.name(), tray_icon(row), live(row))).collect()
     }
 
     /// Ok: simgeleri açar, açıksa kapatır.
@@ -1198,7 +1238,10 @@ impl Tiles {
             return app.close_popups();
         }
         app.close_popups();
-        self.tray_rows.replace(tray::merge(&self.tray_live.borrow(), &self.tray_known.borrow()));
+        let (rows, on_bar) = self.arranged(app);
+        self.tray_rows.replace(rows);
+        self.tray_on_bar.set(on_bar);
+        self.show_bar_tray(app);
         let cells = self.tray_cells();
         if cells.is_empty() {
             app.menu.open(app, menu::empty_tray());
@@ -1215,6 +1258,8 @@ impl Tiles {
         if !self.shows(app, &[Kind::Tray, Kind::Apps]) {
             trayhost::stop();
             self.tray_live.borrow_mut().clear();
+            self.tray_rows.borrow_mut().clear();
+            self.tray_on_bar.set(0);
             return;
         }
         let r = app.bar.rect();

@@ -146,7 +146,10 @@ impl MenuBox {
         });
         ui.on_pulled(|row, x, y, out, dropped| {
             with_app(|app| {
-                let Some(folder) = app.menu.folder() else { return };
+                let folder = app.menu.folder();
+                if folder.is_none() && !app.menu.is_tray() {
+                    return;
+                }
                 // Çekilen simge kutunun dışında da görünsün diye pencerenin tamamı açılır.
                 if dropped {
                     app.menu.ui.invoke_report_shape();
@@ -158,7 +161,10 @@ impl MenuBox {
                 app.hide_tooltip();
                 let (corner, scale) = (app.menu.corner.get(), app.menu.ui.window().scale_factor());
                 let at = (corner.0 + (x * scale) as i32, corner.1 + (y * scale) as i32);
-                crate::folders::dragged(app, &folder, row as usize, at, out, dropped);
+                match folder {
+                    Some(folder) => crate::folders::dragged(app, &folder, row as usize, at, out, dropped),
+                    None => dragged_from_tray(app, row as usize, at, out, dropped),
+                }
             });
         });
         ui.on_renamed(|name| {
@@ -197,11 +203,6 @@ impl MenuBox {
         self.ui.get_open()
     }
 
-    /// Tepsi simgeleri mi açık?
-    pub fn shows_grid(&self) -> bool {
-        self.is_open() && self.ui.get_columns() > 0 && !self.ui.get_foldered()
-    }
-
     /// Tepsi okunun açtığı kutu mu açık? Simge yoksa bir satırlık menüdür.
     pub fn is_tray(&self) -> bool {
         self.is_open() && self.of_tray.get()
@@ -209,6 +210,7 @@ impl MenuBox {
 
     pub fn mark_tray(&self) {
         self.of_tray.set(true);
+        self.ui.set_pullable(true);
     }
 
     pub fn folder(&self) -> Option<String> {
@@ -337,6 +339,7 @@ impl MenuBox {
     fn open_at(&self, items: Vec<Item>, columns: usize, spot: Spot) {
         self.timer.stop();
         self.of_tray.set(false);
+        self.ui.set_pullable(false);
         self.folder.replace(None);
         self.ui.set_columns(columns as i32);
         self.ui.set_upward(!spot.from_top);
@@ -856,6 +859,20 @@ pub fn tray_cell(row: usize, name: String, icon: Image, stays: bool) -> Item {
     cell.other = Some(Rc::new(move |app| app.tiles.tray_menu(app, row)));
     cell.keeps_open = stays;
     cell
+}
+
+/// Tepsi ızgarasından çekilen simge; barın üstüne bırakılırsa orada durur.
+fn dragged_from_tray(app: &App, cell: usize, (x, y): (i32, i32), out: bool, dropped: bool) {
+    let Some((icon, program)) = app.tiles.tray_pulled(cell) else { return };
+    let bar = app.here();
+    let over = (out && bar.rect().contains(x, y)).then(|| bar.along_at(x, y) as f32 / app.scale());
+    app.here_ui(|ui| {
+        ui.set_visitor(if over.is_some() && !dropped { icon.clone() } else { Default::default() });
+        ui.set_visitor_x(over.unwrap_or_default());
+    });
+    if dropped && over.is_some() {
+        app.tiles.place_tray(app, &program, true);
+    }
 }
 
 /// Tepside hiç simge yokken.

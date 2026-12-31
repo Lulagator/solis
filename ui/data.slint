@@ -32,6 +32,12 @@ export struct SideApps {
     items: [AppItem],
 }
 
+// Barda duran tepsi simgesi.
+export struct TrayIcon {
+    name: string,
+    icon: image,
+}
+
 // Bir widget'ın o an gösterdikleri. Hangisinin kullanıldığı görünüşüne bağlı.
 export struct Tile {
     glyph: string,
@@ -212,6 +218,12 @@ export global Data {
     // Simge bir başkasının ya da klasörün üstüne bırakıldı.
     callback app-joined(int, int);
     callback show-desktop();
+    // Okun arkasından bara alınan tepsi simgeleri; sıra bu listedekidir.
+    in property <[TrayIcon]> tray-icons;
+    callback tray-clicked(int);
+    callback tray-menu(int);
+    // Bardan dışarı sürüklendi: okun arkasına döner.
+    callback tray-left(int);
     callback desktop-hovered(bool);
 
     // Sıra, widget listesindeki sıradır.

@@ -50,6 +50,9 @@ pub const SWITCHES: [Switch; 21] = [
     ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps),
 ];
 
+/// Her ayarın sayfası, `SWITCHES` sırasıyla: bar, hava, başlat, sistem.
+const SECTIONS: [i32; SWITCHES.len()] = [0, 0, 2, 3, 0, 0, 0, 3, 3, 0, 3, 3, 0, 3, 3, 3, 0, 2, 1, 1, 0];
+
 #[derive(Clone, PartialEq)]
 struct State {
     layout: Layout,
@@ -111,7 +114,7 @@ pub fn beads() -> Vec<Bead> {
 }
 
 pub fn switch_card((glyph, name, detail, on, _): &Switch, config: &Config) -> SwitchCard {
-    SwitchCard { glyph: (*glyph).into(), name: tr(name).into(), detail: tr(detail).into(), on: on(config) }
+    SwitchCard { glyph: (*glyph).into(), name: tr(name).into(), detail: tr(detail).into(), on: on(config), ..Default::default() }
 }
 
 /// Ayarların ekrandaki karşılığı.
@@ -148,7 +151,10 @@ pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: boo
     ui.set_version(crate::update::VERSION.into());
     ui.set_from_store(crate::packaged::on());
     ui.set_switches(list(
-        SWITCHES.iter().map(|switch| switch_card(switch, config)).collect(),
+        SWITCHES.iter().zip(SECTIONS).enumerate().map(|(i, (switch, group))| {
+            let slot = SECTIONS[..i].iter().filter(|g| **g == group).count() as i32;
+            SwitchCard { group, slot, ..switch_card(switch, config) }
+        }).collect(),
     ));
 }
 
@@ -186,6 +192,8 @@ impl StudioBox {
         ui.on_update(|| _ = with_app(|app| app.updater.press(app)));
         ui.on_undo(|| _ = with_app(|app| app.studio.step(app, -1)));
         ui.on_redo(|| _ = with_app(|app| app.studio.step(app, 1)));
+        ui.on_export_settings(|| _ = with_app(|app| app.move_settings(false)));
+        ui.on_import_settings(|| _ = with_app(|app| app.move_settings(true)));
         ui.on_new_folder(|| _ = with_app(crate::folders::create));
         ui.on_open_file(|| _ = with_app(|app| app.edit_file("config.toml")));
         ui.on_done(|| _ = with_app(|app| app.set_editing(false)));

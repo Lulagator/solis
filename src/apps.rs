@@ -108,6 +108,9 @@ struct Pins {
     /// Barda hiç gösterilmeyen uygulamalar. Çalışmaya devam ederler.
     #[serde(default)]
     hidden: Vec<Pin>,
+    /// Okun arkasında değil barda duran tepsi simgeleri, programlarıyla.
+    #[serde(default)]
+    tray: Vec<String>,
 }
 
 /// Klasörün içindekiler (açık mı?) ve onlardan çizilen simge.
@@ -287,6 +290,7 @@ pub struct Apps {
     refresh: Timer,
     pins: RefCell<Vec<Pin>>,
     hidden: RefCell<Vec<Pin>>,
+    tray: RefCell<Vec<String>>,
     order: RefCell<Vec<String>>,
     /// Bir simge sürükleniyor; sıra o sırada değişmesin.
     held: Cell<bool>,
@@ -356,6 +360,7 @@ impl Apps {
             pins: RefCell::new(saved.apps),
             order: RefCell::new(saved.order),
             hidden: RefCell::new(saved.hidden),
+            tray: RefCell::new(saved.tray),
             held: Cell::default(),
             folder_icons: RefCell::default(),
             pin_faces: RefCell::default(),
@@ -588,6 +593,22 @@ impl Apps {
         self.pins.borrow().iter().any(|p| same(&p.program, program))
     }
 
+    /// Barda duran tepsi simgelerinin programları, sırasıyla.
+    pub fn tray_on_bar(&self) -> Vec<String> {
+        self.tray.borrow().clone()
+    }
+
+    pub fn set_tray_on_bar(&self, program: &str, on: bool) {
+        {
+            let mut tray = self.tray.borrow_mut();
+            tray.retain(|p| !p.eq_ignore_ascii_case(program));
+            if on {
+                tray.push(program.to_owned());
+            }
+        }
+        self.save();
+    }
+
     /// Gizlenen uygulamaların programı ve adı.
     pub fn hidden(&self) -> Vec<(String, String)> {
         self.hidden.borrow().iter().map(|app| (app.program.clone(), app.name.clone())).collect()
@@ -655,7 +676,7 @@ impl Apps {
         if self.locked.take() {
             crate::config::set_aside(&self.pin_file);
         }
-        let pins = Pins { order: self.order.borrow().clone(), apps: self.pins.borrow().clone(), hidden: self.hidden.borrow().clone() };
+        let pins = Pins { order: self.order.borrow().clone(), apps: self.pins.borrow().clone(), hidden: self.hidden.borrow().clone(), tray: self.tray.borrow().clone() };
         crate::config::save_toml(&self.pin_file, &pins, "sabitlenenler");
     }
 
@@ -1592,7 +1613,7 @@ mod tests {
         let open = [(hwnd(1), "a"), (hwnd(2), "b")];
         let slots = arrange(&[], &open, &[pin("z"), folder.clone()], &[]);
         assert_eq!(text(&slots), "z folder:1 b2");
-        let saved = toml::to_string(&Pins { order: vec!["b".into()], apps: vec![pin("z"), folder.clone()], hidden: Vec::new() }).unwrap();
+        let saved = toml::to_string(&Pins { order: vec!["b".into()], apps: vec![pin("z"), folder.clone()], hidden: Vec::new(), tray: Vec::new() }).unwrap();
         let read: Pins = toml::from_str(&saved).unwrap();
         assert_eq!((read.order, read.apps), (vec!["b".to_owned()], vec![pin("z"), folder]));
         // Önceki sürümün dosyası.

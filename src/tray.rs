@@ -40,7 +40,7 @@ impl Row {
         }
     }
 
-    fn path(&self) -> &str {
+    pub fn path(&self) -> &str {
         match self {
             Row::Known(entry) => &entry.path,
             Row::Live(live) => &live.path,
@@ -58,6 +58,13 @@ pub fn merge(live: &[Live], known: &[Entry]) -> Vec<Row> {
     let pinned = |path: &str| known.iter().any(|e| e.pinned && e.path.eq_ignore_ascii_case(path));
     rows.sort_by_key(|row| (!pinned(row.path()), file_name(row.path()).to_lowercase()));
     rows
+}
+
+/// Barda duranları listenin başına alır, `bar`daki sırayla. Kaç tane oldukları döner.
+pub fn split(rows: &mut [Row], bar: &[String]) -> usize {
+    let place = |row: &Row| bar.iter().position(|p| p.eq_ignore_ascii_case(row.path()));
+    rows.sort_by_key(|row| place(row).unwrap_or(bar.len()));
+    rows.iter().filter(|row| place(row).is_some()).count()
 }
 
 /// Çalışıp da simgesini bize bildirmemiş programların küçük harfli yolları.
@@ -120,6 +127,14 @@ fn running() -> HashSet<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn icons_on_the_bar_come_first_in_the_chosen_order() {
+        let row = |path: &str| Row::Known(Entry { name: path.into(), path: path.into(), icon: Vec::new(), pinned: false });
+        let mut rows = vec![row("a"), row("b"), row("c"), row("d")];
+        assert_eq!(split(&mut rows, &["C".into(), "gone".into(), "a".into()]), 2);
+        assert_eq!(rows.iter().map(Row::path).collect::<Vec<_>>(), ["c", "a", "b", "d"]);
+    }
 
     #[test]
     fn known_folders_are_expanded() {

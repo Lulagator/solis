@@ -1,5 +1,5 @@
 import { Theme, Glass, Rim, Motion, Icon, IconButton, Hop, Badge, Mark, Pop, Lift, WinLogo, Ring, ClockFace, MoonFace, DayPath, Photo } from "theme.slint";
-import { Data, Flash, AppItem, Tile, Hour, Equalizer } from "data.slint";
+import { Data, Flash, AppItem, TrayIcon, Tile, Hour, Equalizer } from "data.slint";
 import { SkyIcon, LiveSky } from "sky.slint";
 import { SunnyFace } from "festive.slint";
 
@@ -575,9 +575,61 @@ component AgendaWidget inherits Cell {
 }
 
 // Tepsi: yalnızca ok. Arka plandaki uygulamaların simgeleri okun arkasında açılır.
+component TrayButton inherits Rectangle {
+    in property <TrayIcon> entry;
+    in property <int> index;
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    background: touch.has-hover ? Theme.hover : transparent;
+    accessible-role: button;
+    accessible-label: root.entry.name;
+    accessible-action-default => { Data.tray-clicked(root.index); }
+    Photo {
+        x: (parent.width - self.width) / 2;
+        y: (parent.height - self.height) / 2;
+        width: 16px;
+        height: 16px;
+        source: root.entry.icon;
+        opacity: touch.away ? 0.3 : 1;
+    }
+    touch := TouchArea {
+        property <bool> dragged;
+        // Basılan yerden uzaklaşıp simgenin dışına çıkıldıysa bırakınca bardan iner.
+        property <bool> away;
+        moved => {
+            if (abs((self.mouse-x - self.pressed-x) / 1px) + abs((self.mouse-y - self.pressed-y) / 1px) > 16) { self.dragged = true; }
+            self.away = self.dragged && (self.mouse-x < 0px || self.mouse-x > self.width || self.mouse-y < 0px || self.mouse-y > self.height);
+        }
+        clicked => { if (!self.dragged) { Data.tray-clicked(root.index); } }
+        pointer-event(event) => {
+            if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { Data.tray-menu(root.index); }
+            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.dragged = false; self.away = false; }
+            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.up && self.away) {
+                self.away = false;
+                Data.tray-left(root.index);
+            }
+            if (event.kind == PointerEventKind.cancel) { self.away = false; }
+        }
+    }
+}
+
+// Tepsi: ok ve bara alınmış simgeler. Ötekiler okun arkasında açılır.
 component TrayWidget inherits Cell {
-    pad: 8px;
-    VerticalLayout { alignment: center; Lift { glyph: "\u{E70E}"; size: 12px; tint: root.has-hover ? Theme.text : Theme.muted; up: root.has-hover; } }
+    pad: Data.upright ? 4px : 8px;
+    gap: 2px;
+    if !Data.upright: HorizontalLayout {
+        spacing: 2px;
+        for entry[i] in Data.tray-icons: VerticalLayout { alignment: center; TrayButton { entry: entry; index: i; } }
+        VerticalLayout { alignment: center; Lift { glyph: "\u{E70E}"; size: 12px; tint: root.has-hover ? Theme.text : Theme.muted; up: root.has-hover; } }
+    }
+    if Data.upright: VerticalLayout {
+        padding-top: 6px;
+        padding-bottom: 6px;
+        spacing: 2px;
+        for entry[i] in Data.tray-icons: HorizontalLayout { alignment: center; TrayButton { entry: entry; index: i; } }
+        HorizontalLayout { alignment: center; Lift { glyph: "\u{E70E}"; size: 12px; tint: root.has-hover ? Theme.text : Theme.muted; up: root.has-hover; } }
+    }
 }
 
 // Uygulamanın simgesi; klasörse küçük simgelerin arkasında ince bir kutu.
@@ -1343,7 +1395,8 @@ component UprightWidget inherits VerticalLayout {
             IconButton { tint: Theme.tint(item.hue); glyph: "\u{E893}"; enabled: Data.media-active && Data.media-can-next; clicked => { Data.media-next(); } }
         }
     }
-    if root.style != WidgetStyle.island && root.style != WidgetStyle.space && root.style != WidgetStyle.separator && root.style != WidgetStyle.controls: cell := Cell {
+    if root.style == WidgetStyle.tray: TrayWidget { index: root.index; hue: item.hue; }
+    if root.style != WidgetStyle.island && root.style != WidgetStyle.space && root.style != WidgetStyle.separator && root.style != WidgetStyle.controls && root.style != WidgetStyle.tray: cell := Cell {
         // Simgesiz widget'ta (saat, tarih) ilk yazı daha büyük durur.
         property <bool> drawn: (root.style != WidgetStyle.tile || tile.glyph != "") && root.style != WidgetStyle.date && root.style != WidgetStyle.net && root.style != WidgetStyle.hours;
         property <bool> worded: root.style == WidgetStyle.tile || root.style == WidgetStyle.button || root.style == WidgetStyle.ring || root.style == WidgetStyle.graph
@@ -1383,7 +1436,6 @@ component UprightWidget inherits VerticalLayout {
                 if root.style == WidgetStyle.moon: MoonFace { width: 20px; height: 20px; phase: tile.value; }
                 if root.style == WidgetStyle.sunny: SunnyFace { petted: cell.held; noticed: cell.has-hover; look: cell.pointer / cell.width; hat: tile.on; }
                 if root.style == WidgetStyle.battery: BatteryGlyph { tint: cell.tint; chosen: item.hue >= 1000; }
-                if root.style == WidgetStyle.tray: Lift { glyph: "\u{E70E}"; size: 12px; tint: cell.has-hover ? Theme.text : Theme.muted; up: cell.has-hover; }
                 if root.style == WidgetStyle.quick && !Theme.plain: Lift { glyph: "\u{E9E9}"; tint: cell.tint; up: cell.has-hover; }
                 if root.style == WidgetStyle.quick && Theme.plain: VerticalLayout {
                     spacing: 6px;

@@ -3301,3 +3301,24 @@ msgstr "화면마다 자기 앱만 표시"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "끄면 모든 바에 전부 표시됩니다"
+
+msgid "Bar"
+msgstr "바"
+
+msgid "Ayarların yedeği"
+msgstr "설정 백업"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "배치, 고정 및 숨긴 앱, 버튼 이미지"
+
+msgid "Dışa aktar"
+msgstr "내보내기"
+
+msgid "İçe aktar"
+msgstr "가져오기"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "이 폴더에 Solis 설정이 없습니다"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "설정을 복사할 수 없습니다"

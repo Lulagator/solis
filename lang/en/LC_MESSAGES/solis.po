@@ -3301,3 +3301,24 @@ msgstr "Each display shows its own apps"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "When off, every bar shows all of them"
+
+msgid "Bar"
+msgstr "Bar"
+
+msgid "Ayarların yedeği"
+msgstr "Settings backup"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "Layout, pinned and hidden apps, button images"
+
+msgid "Dışa aktar"
+msgstr "Export"
+
+msgid "İçe aktar"
+msgstr "Import"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "No Solis settings in this folder"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "Could not copy the settings"

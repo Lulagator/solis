@@ -2,6 +2,14 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.4.3
+
+- **Each screen, its own apps:** a bar shows the windows on its screen; pinned apps stay on all bars
+- **Tray icons on the bar:** drag an icon from behind the arrow onto the bar, drag it off to put it back
+- **Tidier settings:** *Behavior* is split into Bar, Weather, Start and System
+- **Settings backup:** export and import your layout, pins, hidden apps and button images (*System*)
+- Fixed: auto-hide did nothing on a screen with another screen beyond its edge
+
 ### New in 1.4.2
 
 - **Island:** choose weather or time, with an animated weather icon when you point at it

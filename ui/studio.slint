@@ -26,7 +26,7 @@ export struct ThemeCard {
     twin: color,
 }
 
-export struct SwitchCard { glyph: string, name: string, detail: string, on: bool }
+export struct SwitchCard { glyph: string, name: string, detail: string, on: bool, group: int, slot: int }
 
 // Yan yana seçenekler.
 component Segments inherits Rectangle {
@@ -171,6 +171,10 @@ export component Studio inherits Window {
     in property <int> least-size;
     in property <int> most-size;
     in property <[SwitchCard]> switches;
+    // Ayarlar sayfasının açık bölümü: bar, hava, başlat, sistem.
+    in-out property <int> tab;
+    callback export-settings();
+    callback import-settings();
     in property <[string]> languages;
     in property <int> language;
     in-out property <bool> choosing-language;
@@ -517,8 +521,10 @@ export component Studio inherits Window {
                 accessible-checkable: true;
                 accessible-checked: card.on;
                 accessible-action-default => { root.flip(i); }
-                x: mod(i, 2) * (parent.width + 8px) / 2;
-                y: (floor(i / 2) + 1) * 38px;
+                visible: card.group == root.tab;
+                x: mod(card.slot, 2) * (parent.width + 8px) / 2;
+                // Barda ilk sıra barın yeri.
+                y: 44px + (floor(card.slot / 2) + (card.group == 0 ? 1 : 0)) * 38px;
                 width: (parent.width - 8px) / 2;
                 height: 35px;
                 border-radius: 13px;
@@ -534,11 +540,19 @@ export component Studio inherits Window {
                 Toggle { x: parent.width - 50px; on: card.on; }
                 switch-touch := TouchArea { clicked => { root.flip(i); } }
             }
-            // Barın yeri ve dil ilk sırada, düğmeler altında ikişer ikişer durur.
-            Rectangle {
+            // Bölümler en üstte, her bölümün ayarları altında ikişer ikişer durur.
+            Segments {
                 x: 0;
                 y: 0;
-                width: (parent.width - 8px) / 2;
+                width: parent.width;
+                names: [@tr("Bar"), @tr("Hava durumu"), @tr("Başlat"), @tr("Sistem")];
+                selected: root.tab;
+                picked(i) => { root.tab = i; root.choosing-language = false; }
+            }
+            if root.tab == 0: Rectangle {
+                x: 0;
+                y: 44px;
+                width: parent.width;
                 height: 35px;
                 border-radius: 13px;
                 background: Theme.pill;
@@ -553,8 +567,8 @@ export component Studio inherits Window {
                 }
             }
             // Çekilme hızı, düğmelerin altında.
-            Rectangle {
-                y: 11 * 38px;
+            if root.tab == 0: Rectangle {
+                y: 44px + 6 * 38px;
                 width: parent.width;
                 height: 35px;
                 border-radius: 13px;
@@ -569,11 +583,11 @@ export component Studio inherits Window {
                     picked(i) => { root.pick-speed(i); }
                 }
             }
-            // Dil, barın yerinin yanında.
-            Rectangle {
-                x: (parent.width + 8px) / 2;
-                y: 0;
-                width: (parent.width - 8px) / 2;
+            // Dil, yedek ve güncelleme sistem ayarlarının altında.
+            if root.tab == 3: Rectangle {
+                x: 0;
+                y: 44px + 4 * 38px;
+                width: parent.width;
                 height: 35px;
                 border-radius: 13px;
                 background: Theme.pill;
@@ -586,8 +600,25 @@ export component Studio inherits Window {
                     clicked => { root.choosing-language = !root.choosing-language; }
                 }
             }
-            Rectangle {
-                y: 12 * 38px;
+            if root.tab == 3: Rectangle {
+                y: 44px + 5 * 38px;
+                width: parent.width;
+                height: 35px;
+                border-radius: 13px;
+                background: Theme.pill;
+                Badge { x: 8px; size: 26px; glyph: "\u{E8B7}"; }
+                VerticalLayout {
+                    x: 44px;
+                    width: parent.width - 320px;
+                    alignment: center;
+                    Text { text: @tr("Ayarların yedeği"); color: Theme.text; font-size: 12px; font-weight: 600; overflow: elide; }
+                    Text { text: @tr("Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"); color: Theme.muted; font-size: 10px; overflow: elide; }
+                }
+                Chip { x: parent.width - 263px; width: 124px; text: @tr("Dışa aktar"); clicked => { root.export-settings(); } }
+                Chip { x: parent.width - 135px; width: 128px; text: @tr("İçe aktar"); clicked => { root.import-settings(); } }
+            }
+            if root.tab == 3: Rectangle {
+                y: 44px + 6 * 38px;
                 width: parent.width;
                 height: 40px;
                 border-radius: 13px;
@@ -618,8 +649,8 @@ export component Studio inherits Window {
             if root.choosing-language: TouchArea {
                 clicked => { root.choosing-language = false; }
                 Rectangle {
-                    x: (parent.width + 8px) / 2;
-                    y: 39px;
+                    x: parent.width - self.width;
+                    y: 44px + 5 * 38px + 1px;
                     width: (parent.width - 8px) / 2;
                     height: 4 * 36px + 10px;
                     border-radius: 15px;

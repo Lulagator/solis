@@ -142,7 +142,7 @@ fn data(data: Data<'_>) {
         colors
             .iter()
             .enumerate()
-            .map(|(i, c)| AppItem {
+            .map(|(i, c)| AppItem { id: i as i32,
                 active: i == 5,
                 closed: i == 4,
                 calling: i == 1,
@@ -926,6 +926,10 @@ fn gallery() {
         studio.set_page(page);
         shoot(&format!("studio{page}"), 960, 490, || studio.show().unwrap());
         if page == 2 {
+            for tab in 1..4 {
+                studio.set_tab(tab);
+                shoot(&format!("studio-ayar{tab}"), 960, 490, || studio.show().unwrap());
+            }
             studio.set_choosing_language(true);
             shoot("studio-dil", 960, 490, || studio.show().unwrap());
             studio.set_choosing_language(false);

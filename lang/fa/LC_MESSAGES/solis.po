@@ -3301,3 +3301,24 @@ msgstr "هر نمایشگر برنامه‌های خودش را نشان دهد"
 
 msgid "Kapalıyken bütün barlarda hepsi durur"
 msgstr "در حالت خاموش، همه نوارها همه برنامه‌ها را نشان می‌دهند"
+
+msgid "Bar"
+msgstr "نوار"
+
+msgid "Ayarların yedeği"
+msgstr "پشتیبان تنظیمات"
+
+msgid "Düzen, sabitlenen ve gizlenen uygulamalar, düğme resimleri"
+msgstr "چیدمان، برنامه‌های سنجاق‌شده و پنهان، تصاویر دکمه"
+
+msgid "Dışa aktar"
+msgstr "خروجی گرفتن"
+
+msgid "İçe aktar"
+msgstr "وارد کردن"
+
+msgid "Bu klasörde Solis ayarı yok"
+msgstr "در این پوشه تنظیمات Solis نیست"
+
+msgid "Ayarlar kopyalanamadı"
+msgstr "تنظیمات کپی نشد"
