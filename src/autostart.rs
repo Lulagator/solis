@@ -79,10 +79,12 @@ pub fn sync(on: bool) {
 }
 
 fn enable() -> io::Result<()> {
-    let folder = crate::config::dir()?.join("bin");
-    let installed = folder.join("solis.exe");
     let current = std::env::current_exe()?;
-    if !same(&current, &installed) {
+    let folder = crate::config::dir()?.join("bin");
+    // MSI'yle kurulan yerinden açılır: kopyası güncellemede geride kalırdı.
+    let package = crate::update::installed_by_package();
+    let installed = if package { current.clone() } else { folder.join("solis.exe") };
+    if !package && !same(&current, &installed) {
         fs::create_dir_all(&folder)?;
         put_in_place(&current, &installed)?;
     }
@@ -116,6 +118,11 @@ pub fn put_in_place(from: &Path, to: &Path) -> io::Result<()> {
     }
     let _ = fs::remove_file(&old);
     Ok(())
+}
+
+/// MSI kaldırırken: açılış kayıtları silinir.
+pub fn forget() -> io::Result<()> {
+    disable()
 }
 
 fn disable() -> io::Result<()> {

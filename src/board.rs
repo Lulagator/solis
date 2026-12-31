@@ -417,6 +417,14 @@ impl Board {
         self.change(|layout| layout.toggle_key(kind));
     }
 
+    pub fn move_switch(&self, item: Switch, target: Switch) {
+        self.change(|layout| layout.move_switch(item, target));
+    }
+
+    pub fn move_key(&self, item: Kind, target: Kind) {
+        self.change(|layout| layout.move_key(item, target));
+    }
+
     pub fn toggle_switch(&self, switch: Switch) {
         self.change(|layout| layout.toggle_switch(switch));
     }

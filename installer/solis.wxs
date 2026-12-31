@@ -1,0 +1,45 @@
+<!-- Kullanıcıya özel kurulum: yönetici izni istemez. Güncelleme de bununla yapılır.
+     wix build installer\solis.wxs -arch x64 -d Version=1.2.3 -d Exe=target\release\solis.exe -o Solis.msi -->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Solis" Manufacturer="Solis" Version="$(var.Version)" Scope="perUser"
+           UpgradeCode="7B1E5B5A-3C0F-4E6B-9C55-6E2D2F4A91C7">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Solis is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+    <Icon Id="solis.exe" SourceFile="$(var.Exe)" />
+    <Property Id="ARPPRODUCTICON" Value="solis.exe" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="Programs" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Solis" />
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+
+    <Feature Id="Main">
+      <Component Directory="INSTALLFOLDER" Guid="0F4C9C1E-9C0B-4B43-9E7D-2B7E7C1A5D10">
+        <RegistryValue Root="HKCU" Key="Software\Solis" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
+        <File Id="SolisExe" Source="$(var.Exe)" Name="solis.exe" />
+        <File Source="LICENSE" />
+        <File Source="THIRD-PARTY.txt" />
+        <!-- Güncellemenin sakladığı önceki sürüm ve takas artıkları da gitsin. -->
+        <RemoveFile Name="solis-previous.exe" On="uninstall" />
+        <RemoveFile Name="solis.eski*" On="uninstall" />
+        <RemoveFolder Id="RemoveInstall" On="uninstall" />
+        <RemoveFolder Id="RemovePrograms" Directory="Programs" On="uninstall" />
+      </Component>
+      <Component Directory="ProgramMenuFolder" Guid="5A6D2E47-8C1B-4F0A-A2F3-7D9B6C3E8F21">
+        <RegistryValue Root="HKCU" Key="Software\Solis" Name="Shortcut" Type="integer" Value="1" KeyPath="yes" />
+        <Shortcut Id="StartMenu" Name="Solis" Target="[INSTALLFOLDER]solis.exe" WorkingDirectory="INSTALLFOLDER" />
+      </Component>
+    </Feature>
+
+    <CustomAction Id="Launch" FileRef="SolisExe" ExeCommand="" Return="asyncNoWait" />
+    <!-- Kaldırırken: bar kapanır, açılış kaydı silinir, görev çubuğu geri gelir. -->
+    <CustomAction Id="Forget" FileRef="SolisExe" ExeCommand="--uninstall" Return="ignore" />
+    <InstallExecuteSequence>
+      <Custom Action="Forget" Before="InstallValidate" Condition='REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE' />
+      <Custom Action="Launch" After="InstallFinalize" Condition="NOT Installed" />
+    </InstallExecuteSequence>
+  </Package>
+</Wix>

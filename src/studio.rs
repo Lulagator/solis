@@ -22,7 +22,7 @@ const STEPS: usize = 60;
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config));
 
-pub const SWITCHES: [Switch; 21] = [
+pub const SWITCHES: [Switch; 22] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }),
@@ -48,10 +48,11 @@ pub const SWITCHES: [Switch; 21] = [
     ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h),
     ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather),
     ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps),
+    ("\u{E895}", "Haftada bir yeni sürüme baksın", "Yeni sürüm varsa hızlı ayarlarda nokta belirir", |c| c.check_updates, |c| c.check_updates = !c.check_updates),
 ];
 
 /// Her ayarın sayfası, `SWITCHES` sırasıyla: bar, hava, başlat, sistem.
-const SECTIONS: [i32; SWITCHES.len()] = [0, 0, 2, 3, 0, 0, 0, 3, 3, 0, 3, 3, 0, 3, 3, 3, 0, 2, 1, 1, 0];
+const SECTIONS: [i32; SWITCHES.len()] = [0, 0, 2, 3, 0, 0, 0, 3, 3, 0, 3, 3, 0, 3, 3, 3, 0, 2, 1, 1, 0, 3];
 
 #[derive(Clone, PartialEq)]
 struct State {
@@ -150,6 +151,7 @@ pub fn show(ui: &Studio, config: &Config, tone: crate::palette::Tone, light: boo
     ui.set_language(place(Language::ALL, config.language));
     ui.set_version(crate::update::VERSION.into());
     ui.set_from_store(crate::packaged::on());
+    ui.set_has_previous(crate::update::previous().is_some());
     ui.set_switches(list(
         SWITCHES.iter().zip(SECTIONS).enumerate().map(|(i, (switch, group))| {
             let slot = SECTIONS[..i].iter().filter(|g| **g == group).count() as i32;
@@ -194,6 +196,7 @@ impl StudioBox {
         ui.on_redo(|| _ = with_app(|app| app.studio.step(app, 1)));
         ui.on_export_settings(|| _ = with_app(|app| app.move_settings(false)));
         ui.on_import_settings(|| _ = with_app(|app| app.move_settings(true)));
+        ui.on_restore_previous(|| _ = with_app(|app| app.updater.restore(app)));
         ui.on_new_folder(|| _ = with_app(crate::folders::create));
         ui.on_open_file(|| _ = with_app(|app| app.edit_file("config.toml")));
         ui.on_done(|| _ = with_app(|app| app.set_editing(false)));

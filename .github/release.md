@@ -1,6 +1,14 @@
-**English:** Download `solis.exe` and run it. Windows may show a SmartScreen warning because the file is not code-signed yet: choose *More info > Run anyway*.
+**English:** Download `Solis.msi` to install, or `solis.exe` to run without installing. Windows may show a SmartScreen warning because the files are not code-signed yet: choose *More info > Run anyway*.
 
-**Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
+**Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
+
+### New in 1.4.4
+
+- **Installer:** `Solis.msi` installs for your account, with a Start menu shortcut and an entry in *Installed apps*
+- **Button order:** in the quick settings edit mode, drag your buttons and keys into place
+- **Tray order:** drag icons along the bar to rearrange them
+- **Go back a version** from *Behavior > System*, and your settings are copied before every update
+- **Weekly update check** (off by default): a dot appears on the quick settings button
 
 ### New in 1.4.3
 

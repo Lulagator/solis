@@ -11,7 +11,7 @@ const FOLDER: &str = "Solis settings";
 const FILES: [&str; 8] = ["config.toml", "layout.toml", "layout-classic.toml", "pins.toml", "looks.toml", "start.toml", "weather.toml", "widgets.toml"];
 const BUTTONS: &str = "start-buttons";
 
-fn copy(from: &Path, to: &Path) -> io::Result<()> {
+pub fn copy(from: &Path, to: &Path) -> io::Result<()> {
     fs::create_dir_all(to)?;
     for name in FILES {
         if from.join(name).is_file() {

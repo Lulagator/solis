@@ -2549,8 +2549,8 @@ msgstr "Idioma"
 msgid "Güncellemeler Microsoft Store'dan gelir."
 msgstr "Las actualizaciones llegan desde Microsoft Store."
 
-msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
-msgstr "Solo se buscan versiones nuevas cuando haces clic. No se envía ninguna información."
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Nada se instala sin que pulses. No se envía información."
 
 msgid "Güncelle"
 msgstr "Actualizar"
@@ -3322,3 +3322,15 @@ msgstr "No hay ajustes de Solis en esta carpeta"
 
 msgid "Ayarlar kopyalanamadı"
 msgstr "No se pudieron copiar los ajustes"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Buscar una versión nueva cada semana"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "Aparece un punto en los ajustes rápidos si la hay"
+
+msgid "Önceki sürüme dön"
+msgstr "Volver a la versión anterior"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "No se pudo volver a la versión anterior"

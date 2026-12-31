@@ -2549,8 +2549,8 @@ msgstr "اللغة"
 msgid "Güncellemeler Microsoft Store'dan gelir."
 msgstr "تصل التحديثات من Microsoft Store."
 
-msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
-msgstr "لا يُبحث عن إصدارات جديدة إلا عند نقرك، ولا تُرسل أي معلومات."
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "لا يُثبَّت شيء دون ضغطك، ولا تُرسل أي معلومات."
 
 msgid "Güncelle"
 msgstr "تحديث"
@@ -3322,3 +3322,15 @@ msgstr "لا توجد إعدادات Solis في هذا المجلد"
 
 msgid "Ayarlar kopyalanamadı"
 msgstr "تعذر نسخ الإعدادات"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "التحقق من إصدار جديد أسبوعيًا"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "تظهر نقطة على الإعدادات السريعة عند توفر إصدار"
+
+msgid "Önceki sürüme dön"
+msgstr "العودة للإصدار السابق"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "تعذرت العودة للإصدار السابق"

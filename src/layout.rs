@@ -460,6 +460,15 @@ impl Layout {
         (total - 2.0 * (EDGE + BETWEEN) - reserved - others).max(0.0)
     }
 
+    /// `item`i `target`ın yerine taşır; ötekiler kayar.
+    pub fn move_switch(&mut self, item: Switch, target: Switch) {
+        reorder(&mut self.quick, item, target);
+    }
+
+    pub fn move_key(&mut self, item: Kind, target: Kind) {
+        reorder(&mut self.keys, item, target);
+    }
+
     pub fn toggle_switch(&mut self, switch: Switch) {
         match self.quick.iter().position(|s| *s == switch) {
             Some(at) => drop(self.quick.remove(at)),
@@ -473,6 +482,12 @@ impl Layout {
             None => self.keys.push(kind),
         }
     }
+}
+
+fn reorder<T: PartialEq + Copy>(list: &mut Vec<T>, item: T, target: T) {
+    let (Some(from), Some(to)) = (list.iter().position(|i| *i == item), list.iter().position(|i| *i == target)) else { return };
+    list.remove(from);
+    list.insert(to, item);
 }
 
 /// Kartların panelde oturduğu sütun ve satır. Her kart sığdığı ilk boşluğa
@@ -752,5 +767,16 @@ mod tests {
         assert_eq!(layout.quick.last(), Some(&Switch::Lock));
         layout.toggle_switch(Switch::Lock);
         assert_eq!(layout.quick, first_switches());
+    }
+
+    #[test]
+    fn a_dragged_button_takes_the_place_it_is_dropped_on() {
+        let mut list = vec![1, 2, 3, 4];
+        reorder(&mut list, 1, 3);
+        assert_eq!(list, [2, 3, 1, 4]);
+        reorder(&mut list, 4, 2);
+        assert_eq!(list, [4, 2, 3, 1]);
+        reorder(&mut list, 9, 2);
+        assert_eq!(list, [4, 2, 3, 1]);
     }
 }

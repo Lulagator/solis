@@ -486,6 +486,14 @@ component SeparatorWidget inherits HorizontalLayout {
 
 // Hızlı panelin kendi işareti: iki sürgü, biri açık biri kapalı. Üstüne
 // gelince düğmeleri yer değiştirir.
+component UpdateDot inherits Rectangle {
+    width: 6px;
+    height: 6px;
+    border-radius: 3px;
+    background: Theme.accent;
+    visible: Data.update-waiting;
+}
+
 component QuickWidget inherits Cell {
     pad: 7px;
     gap: 12px;
@@ -493,11 +501,13 @@ component QuickWidget inherits Cell {
     if Theme.plain: VerticalLayout { alignment: center; Lift { glyph: Data.network-glyph; tint: root.tint; up: root.has-hover; } }
     if Theme.plain: VerticalLayout { alignment: center; Lift { glyph: Data.volume-glyph; tint: root.tint; up: root.has-hover; } }
     if Theme.plain && Data.battery-present: VerticalLayout { alignment: center; BatteryGlyph { tint: root.tint; } }
+    if Theme.plain && Data.update-waiting: VerticalLayout { alignment: center; UpdateDot {} }
     if !Theme.plain: VerticalLayout {
         alignment: center;
         Rectangle {
             width: 26px;
             height: 24px;
+            UpdateDot { x: parent.width - 2px; y: -4px; z: 1; }
             Rectangle {
                 y: 0;
                 height: 11px;
@@ -595,19 +605,26 @@ component TrayButton inherits Rectangle {
     }
     touch := TouchArea {
         property <bool> dragged;
-        // Basılan yerden uzaklaşıp simgenin dışına çıkıldıysa bırakınca bardan iner.
+        // Bardan dışarı ya da okun üstüne çekilen iner; bar boyunca çekilen yer değiştirir.
         property <bool> away;
+        property <int> target: root.index;
         moved => {
             if (abs((self.mouse-x - self.pressed-x) / 1px) + abs((self.mouse-y - self.pressed-y) / 1px) > 16) { self.dragged = true; }
-            self.away = self.dragged && (self.mouse-x < 0px || self.mouse-x > self.width || self.mouse-y < 0px || self.mouse-y > self.height);
+            if (self.dragged) {
+                self.target = root.index + round((Data.upright ? self.mouse-y - self.height / 2 : self.mouse-x - self.width / 2) / 26px);
+                self.away = (Data.upright ? self.mouse-x : self.mouse-y) < -8px || (Data.upright ? self.mouse-x : self.mouse-y) > 32px
+                    || self.target >= Data.tray-icons.length || self.target < -1;
+            }
         }
         clicked => { if (!self.dragged) { Data.tray-clicked(root.index); } }
         pointer-event(event) => {
             if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { Data.tray-menu(root.index); }
-            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.dragged = false; self.away = false; }
+            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.dragged = false; self.away = false; self.target = root.index; }
             if (event.button == PointerEventButton.left && event.kind == PointerEventKind.up && self.away) {
                 self.away = false;
                 Data.tray-left(root.index);
+            } else if (event.button == PointerEventButton.left && event.kind == PointerEventKind.up && self.dragged && max(0, self.target) != root.index) {
+                Data.tray-moved(root.index, max(0, self.target));
             }
             if (event.kind == PointerEventKind.cancel) { self.away = false; }
         }
@@ -1436,6 +1453,7 @@ component UprightWidget inherits VerticalLayout {
                 if root.style == WidgetStyle.moon: MoonFace { width: 20px; height: 20px; phase: tile.value; }
                 if root.style == WidgetStyle.sunny: SunnyFace { petted: cell.held; noticed: cell.has-hover; look: cell.pointer / cell.width; hat: tile.on; }
                 if root.style == WidgetStyle.battery: BatteryGlyph { tint: cell.tint; chosen: item.hue >= 1000; }
+                if root.style == WidgetStyle.quick && Data.update-waiting: VerticalLayout { alignment: start; UpdateDot {} }
                 if root.style == WidgetStyle.quick && !Theme.plain: Lift { glyph: "\u{E9E9}"; tint: cell.tint; up: cell.has-hover; }
                 if root.style == WidgetStyle.quick && Theme.plain: VerticalLayout {
                     spacing: 6px;

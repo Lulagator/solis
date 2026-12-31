@@ -21,3 +21,8 @@ jobs:
       - uses: ./.github/actions/build
       - name: Run tests
         run: cargo test --locked
+      - name: MSI de kurulabiliyor mu
+        shell: bash
+        run: |
+          dotnet tool install --global wix --version 5.0.2
+          "$USERPROFILE/.dotnet/tools/wix.exe" build installer/solis.wxs -arch x64 -d Version=0.0.0 -d Exe=target/release/solis.exe -o target/Solis.msi

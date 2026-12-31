@@ -280,6 +280,7 @@ copied! {
     get_asleep set_asleep,
     get_tiles set_tiles,
     get_tray_icons set_tray_icons,
+    get_update_waiting set_update_waiting,
     get_widget_names set_widget_names,
     get_cpu_history set_cpu_history,
     get_hours set_hours,

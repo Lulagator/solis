@@ -297,6 +297,23 @@ fn trim_log() {
     }
 }
 
+/// MSI dosyaları silmeden önce: çalışan bar ve bekçisi kapanır, açılış kaydı
+/// silinir, Windows'un görev çubuğu geri gelir.
+fn uninstalling() {
+    let _ = unsafe { windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_APARTMENTTHREADED) };
+    if let Ok(exe) = std::env::current_exe() {
+        // Bar, bekçisi ölünce yenisini açabilir; ikinci tur onu da alır.
+        for _ in 0..2 {
+            apps::quit(&exe.to_string_lossy());
+            std::thread::sleep(std::time::Duration::from_millis(400));
+        }
+    }
+    if let Err(e) = autostart::forget() {
+        log(&format!("açılış kaydı silinemedi: {e}"));
+    }
+    restore_taskbar();
+}
+
 fn main() {
     trim_log();
     if let Err(e) = run() {
@@ -306,6 +323,10 @@ fn main() {
 }
 
 fn run() -> Result<(), Box<dyn Error>> {
+    if std::env::args().skip(1).eq(["--uninstall"]) {
+        uninstalling();
+        return Ok(());
+    }
     if leftovers::is_status_line() || guard::run_if_requested()? || autostart::is_refused() {
         return Ok(());
     }
@@ -488,6 +509,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         app.sync_keys();
         app.sync_corner();
         app.sync_autostart();
+        app.updater.start();
         app.tiles.devices_changed(app);
         app.island.update_todos();
         app.island.show_place();
@@ -566,6 +588,7 @@ fn connect(data: &Data) {
     data.on_tray_clicked(|row| _ = with_app(|app| app.tiles.tray_clicked(app, row as usize)));
     data.on_tray_menu(|row| _ = with_app(|app| app.tiles.tray_menu(app, row as usize)));
     data.on_tray_left(|row| _ = with_app(|app| app.tiles.tray_left(app, row as usize)));
+    data.on_tray_moved(|from, to| _ = with_app(|app| app.tiles.tray_moved(app, from as usize, to as usize)));
     data.on_app_clicked(|row| {
         with_app(|app| {
             app.hide_tooltip();

@@ -2549,8 +2549,8 @@ msgstr "زبان"
 msgid "Güncellemeler Microsoft Store'dan gelir."
 msgstr "به‌روزرسانی‌ها از Microsoft Store می‌آیند."
 
-msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
-msgstr "نسخه تازه فقط با کلیک شما بررسی می‌شود. هیچ اطلاعاتی فرستاده نمی‌شود."
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "بدون کلیک شما نصب نمی‌شود و اطلاعاتی ارسال نمی‌شود."
 
 msgid "Güncelle"
 msgstr "به‌روزرسانی"
@@ -3322,3 +3322,15 @@ msgstr "در این پوشه تنظیمات Solis نیست"
 
 msgid "Ayarlar kopyalanamadı"
 msgstr "تنظیمات کپی نشد"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "هر هفته نسخه جدید بررسی شود"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "اگر باشد، نقطه‌ای روی تنظیمات سریع ظاهر می‌شود"
+
+msgid "Önceki sürüme dön"
+msgstr "بازگشت به نسخه قبلی"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "بازگشت به نسخه قبلی ممکن نشد"

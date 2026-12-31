@@ -1,4 +1,4 @@
-# "v1.2.3" etiketi gönderilince solis.exe'yi derler ve yayınlar.
+# "v1.2.3" etiketi gönderilince solis.exe ile Solis.msi'yi derler ve yayınlar.
 name: Release
 
 on:
@@ -28,9 +28,14 @@ jobs:
       - uses: ./.github/actions/build
       - name: Run tests
         run: cargo test --locked
+      - name: MSI
+        run: |
+          # WiX 6 ve sonrası ücretli bakım anlaşması ister; 5'te kalınır.
+          dotnet tool install --global wix --version 5.0.2
+          "$USERPROFILE/.dotnet/tools/wix.exe" build installer/solis.wxs -arch x64 -d Version="${GITHUB_REF_NAME#v}" -d Exe=target/release/solis.exe -o target/release/Solis.msi
       - name: Yayınla
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" target/release/solis.exe LICENSE THIRD-PARTY.txt \
+          gh release create "$GITHUB_REF_NAME" target/release/solis.exe target/release/Solis.msi LICENSE THIRD-PARTY.txt \
             --title "Solis ${GITHUB_REF_NAME#v}" --notes-file .github/release.md --verify-tag

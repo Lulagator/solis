@@ -201,6 +201,24 @@ impl QuickBox {
                 }
             });
         });
+        ui.on_tile_moved(|from, to| {
+            call(|q, app| {
+                let shown = q.shown(app);
+                if let (Some(item), Some(target)) = (shown.get(from as usize), shown.get(to as usize)) {
+                    app.board.move_switch(*item, *target);
+                    q.refresh(app);
+                }
+            });
+        });
+        ui.on_key_moved(|from, to| {
+            call(|q, app| {
+                let shown = q.keys(app);
+                if let (Some(item), Some(target)) = (shown.get(from as usize), shown.get(to as usize)) {
+                    app.board.move_key(*item, *target);
+                    q.refresh(app);
+                }
+            });
+        });
         ui.on_tile_expanded(|row| {
             call(|q, app| {
                 if let Some(page) = q.shown(app).get(row as usize).and_then(|s| info(*s).page) {
@@ -282,7 +300,13 @@ impl QuickBox {
 
     /// Kutular: düzenlerken hepsi, yoksa seçilenler.
     fn shown(&self, app: &App) -> Vec<Switch> {
-        if self.ui.get_editing() { Switch::ALL.to_vec() } else { app.board.switches() }
+        let mut switches = app.board.switches();
+        // Düzenlerken hepsi: seçilenler kendi sırasıyla başta.
+        if self.ui.get_editing() {
+            let rest: Vec<Switch> = Switch::ALL.iter().copied().filter(|s| !switches.contains(s)).collect();
+            switches.extend(rest);
+        }
+        switches
     }
 
     /// İkinci sayfadaki tuşlar: düzenlerken hepsi, yoksa seçilenler.

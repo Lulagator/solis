@@ -609,6 +609,18 @@ impl Apps {
         self.save();
     }
 
+    /// Barda `program`ı `target`ın yerine taşır.
+    pub fn move_tray(&self, program: &str, target: &str) {
+        {
+            let mut tray = self.tray.borrow_mut();
+            let find = |p: &str| tray.iter().position(|t| t.eq_ignore_ascii_case(p));
+            let (Some(from), Some(to)) = (find(program), find(target)) else { return };
+            let moved = tray.remove(from);
+            tray.insert(to, moved);
+        }
+        self.save();
+    }
+
     /// Gizlenen uygulamaların programı ve adı.
     pub fn hidden(&self) -> Vec<(String, String)> {
         self.hidden.borrow().iter().map(|app| (app.program.clone(), app.name.clone())).collect()

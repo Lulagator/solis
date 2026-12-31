@@ -55,6 +55,11 @@ component Switch inherits Rectangle {
     callback clicked();
     callback expanded();
     callback menu();
+    // Düzenlerken seçili olan sürüklenip sıralanır: farenin düğmeye göre yeri.
+    callback dropped(length, length);
+    callback dragged-over(length, length);
+    // Sürüklenen bunun üstüne bırakılacak.
+    in property <bool> target;
     height: 56px;
     property <bool> lit: root.tile.on && !root.editing;
     border-radius: root.lit ? 20px : 16px;
@@ -62,10 +67,20 @@ component Switch inherits Rectangle {
     opacity: root.editing ? (root.tile.chosen ? 1 : 0.5) : root.tile.missing ? 0.5 : 1;
     if !root.lit: Bezel { thin: true; corner: root.border-radius; }
     animate background { duration: 140ms; }
+    if root.target: Rectangle { border-radius: root.border-radius; border-width: 2px; border-color: Theme.accent; }
     touch := TouchArea {
-        clicked => { root.clicked(); }
+        property <bool> pulled;
+        mouse-cursor: root.editing && root.tile.chosen ? (self.pulled ? MouseCursor.grabbing : MouseCursor.grab) : MouseCursor.default;
+        moved => {
+            if (root.editing && root.tile.chosen && abs((self.mouse-x - self.pressed-x) / 1px) + abs((self.mouse-y - self.pressed-y) / 1px) > 10) { self.pulled = true; }
+            if (self.pulled) { root.dragged-over(self.mouse-x, self.mouse-y); }
+        }
+        clicked => { if (!self.pulled) { root.clicked(); } }
         pointer-event(event) => {
             if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.menu(); }
+            if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.pulled = false; }
+            if (self.pulled && event.button == PointerEventButton.left && event.kind == PointerEventKind.up) { root.dropped(self.mouse-x, self.mouse-y); }
+            if (self.pulled && event.kind == PointerEventKind.cancel) { root.dropped(self.pressed-x, self.pressed-y); }
         }
     }
     Rectangle {
@@ -215,6 +230,16 @@ export component Quick inherits Window {
     in property <float> brightness;
     in property <bool> brightness-present;
 
+    // Düzenlerken sürüklenen seçili düğme ve bırakılacağı yer.
+    property <int> pulling: -1;
+    property <int> over: -1;
+    callback tile-moved(int, int);
+    callback key-moved(int, int);
+    // İki sütunlu ızgarada o hücredeki seçili düğme; yoksa -1.
+    pure function cell-at(col: int, row: int) -> int {
+        // Tek kalan sonuncu satırı doldurur.
+        (row < 0 ? -1 : row * 2 + max(0, min(1, col)) == root.tiles.length && col > 0 ? root.tiles.length - 1 : row * 2 + max(0, min(1, col)))
+    }
     callback tile-clicked(int);
     callback tile-expanded(int);
     callback tile-menu(int);
@@ -350,7 +375,7 @@ export component Quick inherits Window {
                         SwipeGestureHandler {
                             y: 0;
                             height: root.tiles-height;
-                            handle-swipe-left: true;
+                            handle-swipe-left: !root.editing;
                             swiped => { if (self.current-position.x - self.pressed-position.x < -40px) { root.side = 1; } }
                             Flickable {
                                 interactive: false;
@@ -362,6 +387,17 @@ export component Quick inherits Window {
                                     width: i == root.tiles.length - 1 && mod(i, 2) == 0 ? 332px : 162px;
                                     tile: tile;
                                     editing: root.editing;
+                                    target: i == root.over && i != root.pulling;
+                                    dragged-over(x, y) => {
+                                        root.pulling = i;
+                                        let at = root.cell-at(floor((self.x + x) / 170px), floor((self.y + y) / 64px));
+                                        root.over = at >= 0 && at < root.tiles.length && root.tiles[at].chosen ? at : -1;
+                                    }
+                                    dropped(x, y) => {
+                                        if (root.over >= 0 && root.over != i) { root.tile-moved(i, root.over); }
+                                        root.pulling = -1;
+                                        root.over = -1;
+                                    }
                                     clicked => { root.tile-clicked(i); }
                                     expanded => { root.tile-expanded(i); }
                                     menu => { root.tile-menu(i); }
@@ -402,7 +438,7 @@ export component Quick inherits Window {
                     SwipeGestureHandler {
                         x: (1 - strip.at) * (strip.width + 16px);
                         visible: strip.at > 0.01;
-                        handle-swipe-right: true;
+                        handle-swipe-right: !root.editing;
                         swiped => { if (self.current-position.x - self.pressed-position.x > 40px) { root.side = 0; } }
                         if root.keys.length == 0: Text { text: @tr("Kaleme bas, istediğin tuşları seç."); color: Theme.muted; font-size: 12px; }
                         board := Flickable {
@@ -418,6 +454,8 @@ export component Quick inherits Window {
                                 width: board.cell - 2px;
                                 height: 70px;
                                 border-radius: 14px;
+                                border-width: i == root.over && i != root.pulling ? 2px : 0px;
+                                border-color: Theme.accent;
                                 background: push.pressed ? Theme.tint(key.hue).with-alpha(26%) : push.has-hover ? Theme.tint(key.hue).with-alpha(15%) : root.editing && key.chosen ? Theme.pill : transparent;
                                 opacity: root.editing && !key.chosen ? 0.4 : 1;
                                 animate background { duration: 120ms; }
@@ -447,7 +485,25 @@ export component Quick inherits Window {
                                     changed has-hover => {
                                         if (self.has-hover) { root.hovered = key.name; root.key-note = ""; } else if (root.hovered == key.name) { root.hovered = ""; }
                                     }
-                                    clicked => { root.key-clicked(i); }
+                                    property <bool> pulled;
+                                    moved => {
+                                        if (root.editing && key.chosen && abs((self.mouse-x - self.pressed-x) / 1px) + abs((self.mouse-y - self.pressed-y) / 1px) > 10) { self.pulled = true; }
+                                        if (self.pulled) {
+                                            root.pulling = i;
+                                            let col = max(0, min(4, floor((parent.x + self.mouse-x) / board.cell)));
+                                            let at = floor((parent.y + self.mouse-y) / 72px) * 5 + col;
+                                            root.over = at >= 0 && at < root.keys.length && root.keys[at].chosen ? at : -1;
+                                        }
+                                    }
+                                    pointer-event(event) => {
+                                        if (event.button == PointerEventButton.left && event.kind == PointerEventKind.down) { self.pulled = false; }
+                                        if (self.pulled && (event.kind == PointerEventKind.cancel || event.kind == PointerEventKind.up)) {
+                                            if (event.kind == PointerEventKind.up && root.over >= 0 && root.over != i) { root.key-moved(i, root.over); }
+                                            root.pulling = -1;
+                                            root.over = -1;
+                                        }
+                                    }
+                                    clicked => { if (!self.pulled) { root.key-clicked(i); } }
                                 }
                             }
                         }

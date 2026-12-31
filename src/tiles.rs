@@ -1218,6 +1218,14 @@ impl Tiles {
         self.show_tray(app);
     }
 
+    pub fn tray_moved(&self, app: &App, from: usize, to: usize) {
+        let path = |row| self.tray_rows.borrow().get(row).map(|r: &tray::Row| r.path().to_owned());
+        if let (Some(program), Some(target)) = (path(from), path(to.min(self.tray_on_bar.get().saturating_sub(1)))) {
+            app.apps.move_tray(&program, &target);
+            self.show_tray(app);
+        }
+    }
+
     /// Bardaki simge dışarı sürüklendi.
     pub fn tray_left(&self, app: &App, row: usize) {
         let program = self.tray_rows.borrow().get(row).map(|r| r.path().to_owned());

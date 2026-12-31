@@ -224,6 +224,10 @@ export global Data {
     callback tray-menu(int);
     // Bardan dışarı sürüklendi: okun arkasına döner.
     callback tray-left(int);
+    // Barda başka bir simgenin yerine sürüklendi.
+    callback tray-moved(int, int);
+    // Daha yeni bir sürüm bulundu.
+    in property <bool> update-waiting;
     callback desktop-hovered(bool);
 
     // Sıra, widget listesindeki sıradır.

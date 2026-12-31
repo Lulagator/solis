@@ -2549,8 +2549,8 @@ msgstr "Язык"
 msgid "Güncellemeler Microsoft Store'dan gelir."
 msgstr "Обновления приходят из Microsoft Store."
 
-msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
-msgstr "Новые версии проверяются только по вашему нажатию. Никакие данные не отправляются."
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "Без вашего нажатия ничего не устанавливается и не отправляется."
 
 msgid "Güncelle"
 msgstr "Обновить"
@@ -3322,3 +3322,15 @@ msgstr "В этой папке нет настроек Solis"
 
 msgid "Ayarlar kopyalanamadı"
 msgstr "Не удалось скопировать настройки"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "Проверять новую версию раз в неделю"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "Если она есть, на быстрых настройках появится точка"
+
+msgid "Önceki sürüme dön"
+msgstr "Вернуть прошлую версию"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "Не удалось вернуть прошлую версию"

@@ -2549,8 +2549,8 @@ msgstr "语言"
 msgid "Güncellemeler Microsoft Store'dan gelir."
 msgstr "更新来自 Microsoft Store。"
 
-msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
-msgstr "仅在你点击时检查新版本，不发送任何信息。"
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "不点击就不会安装，也不发送任何信息。"
 
 msgid "Güncelle"
 msgstr "更新"
@@ -3322,3 +3322,15 @@ msgstr "此文件夹中没有 Solis 设置"
 
 msgid "Ayarlar kopyalanamadı"
 msgstr "无法复制设置"
+
+msgid "Haftada bir yeni sürüme baksın"
+msgstr "每周检查新版本"
+
+msgid "Yeni sürüm varsa hızlı ayarlarda nokta belirir"
+msgstr "有新版本时快速设置上会出现圆点"
+
+msgid "Önceki sürüme dön"
+msgstr "回到上一版本"
+
+msgid "Önceki sürüme dönülemedi"
+msgstr "无法回到上一版本"
