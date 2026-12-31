@@ -60,14 +60,16 @@ component Switch inherits Rectangle {
     callback dragged-over(length, length);
     // Sürüklenen bunun üstüne bırakılacak.
     in property <bool> target;
+    // Sürüklenirken yerinde soluk kalır.
+    in property <bool> away;
     height: 56px;
     property <bool> lit: root.tile.on && !root.editing;
     border-radius: root.lit ? 20px : 16px;
     background: root.lit ? (touch.has-hover ? Theme.accent.brighter(8%) : Theme.accent) : touch.has-hover ? Theme.hover : Theme.pill;
-    opacity: root.editing ? (root.tile.chosen ? 1 : 0.5) : root.tile.missing ? 0.5 : 1;
+    opacity: root.away ? 0.3 : root.editing ? (root.tile.chosen ? 1 : 0.5) : root.tile.missing ? 0.5 : 1;
     if !root.lit: Bezel { thin: true; corner: root.border-radius; }
     animate background { duration: 140ms; }
-    if root.target: Rectangle { border-radius: root.border-radius; border-width: 2px; border-color: Theme.accent; }
+    if root.target: Rectangle { border-radius: root.border-radius; border-width: 2px; border-color: Theme.accent; background: Theme.accent.with-alpha(30%); }
     touch := TouchArea {
         property <bool> pulled;
         mouse-cursor: root.editing && root.tile.chosen ? (self.pulled ? MouseCursor.grabbing : MouseCursor.grab) : MouseCursor.default;
@@ -233,6 +235,9 @@ export component Quick inherits Window {
     // Düzenlerken sürüklenen seçili düğme ve bırakılacağı yer.
     property <int> pulling: -1;
     property <int> over: -1;
+    // Sürüklenenin penceredeki yeri: kopyası farenin altında gider.
+    property <length> pull-x;
+    property <length> pull-y;
     callback tile-moved(int, int);
     callback key-moved(int, int);
     // İki sütunlu ızgarada o hücredeki seçili düğme; yoksa -1.
@@ -388,8 +393,11 @@ export component Quick inherits Window {
                                     tile: tile;
                                     editing: root.editing;
                                     target: i == root.over && i != root.pulling;
+                                    away: i == root.pulling && root.side == 0;
                                     dragged-over(x, y) => {
                                         root.pulling = i;
+                                        root.pull-x = self.absolute-position.x + x;
+                                        root.pull-y = self.absolute-position.y + y;
                                         let at = root.cell-at(floor((self.x + x) / 170px), floor((self.y + y) / 64px));
                                         root.over = at >= 0 && at < root.tiles.length && root.tiles[at].chosen ? at : -1;
                                     }
@@ -456,8 +464,8 @@ export component Quick inherits Window {
                                 border-radius: 14px;
                                 border-width: i == root.over && i != root.pulling ? 2px : 0px;
                                 border-color: Theme.accent;
-                                background: push.pressed ? Theme.tint(key.hue).with-alpha(26%) : push.has-hover ? Theme.tint(key.hue).with-alpha(15%) : root.editing && key.chosen ? Theme.pill : transparent;
-                                opacity: root.editing && !key.chosen ? 0.4 : 1;
+                                background: i == root.over && i != root.pulling ? Theme.accent.with-alpha(30%) : push.pressed ? Theme.tint(key.hue).with-alpha(26%) : push.has-hover ? Theme.tint(key.hue).with-alpha(15%) : root.editing && key.chosen ? Theme.pill : transparent;
+                                opacity: i == root.pulling && root.side == 1 ? 0.3 : root.editing && !key.chosen ? 0.4 : 1;
                                 animate background { duration: 120ms; }
                                 if key.icon.width > 0: Photo { y: 10px; width: 24px; height: 24px; source: key.icon; opacity: push.pressed ? 0.8 : 1; }
                                 if key.icon.width == 0: Icon {
@@ -490,6 +498,8 @@ export component Quick inherits Window {
                                         if (root.editing && key.chosen && abs((self.mouse-x - self.pressed-x) / 1px) + abs((self.mouse-y - self.pressed-y) / 1px) > 10) { self.pulled = true; }
                                         if (self.pulled) {
                                             root.pulling = i;
+                                            root.pull-x = self.absolute-position.x + self.mouse-x;
+                                            root.pull-y = self.absolute-position.y + self.mouse-y;
                                             let col = max(0, min(4, floor((parent.x + self.mouse-x) / board.cell)));
                                             let at = floor((parent.y + self.mouse-y) / 72px) * 5 + col;
                                             root.over = at >= 0 && at < root.keys.length && root.keys[at].chosen ? at : -1;
@@ -670,5 +680,36 @@ export component Quick inherits Window {
                 }
             }
         }
+    }
+
+    // Sürüklenen düğmenin farenin altında giden kopyası.
+    if root.pulling >= 0 && root.editing && root.side == 0 && root.pulling < root.tiles.length: Rectangle {
+        x: root.pull-x - self.width / 2;
+        y: root.pull-y - self.height / 2;
+        width: 150px;
+        height: 48px;
+        border-radius: 16px;
+        border-width: 1px;
+        border-color: Theme.accent;
+        background: Theme.ground-solid;
+        drop-shadow-blur: 12px;
+        drop-shadow-color: #00000080;
+        Icon { x: 12px; width: 20px; text: root.tiles[root.pulling].glyph; font-size: 16px; color: Theme.text; }
+        Text { x: 40px; width: parent.width - 48px; text: root.tiles[root.pulling].name; color: Theme.text; font-size: 12px; font-weight: 600; vertical-alignment: center; overflow: elide; }
+    }
+    if root.pulling >= 0 && root.editing && root.side == 1 && root.pulling < root.keys.length: Rectangle {
+        x: root.pull-x - self.width / 2;
+        y: root.pull-y - self.height / 2;
+        width: 66px;
+        height: 66px;
+        border-radius: 14px;
+        border-width: 1px;
+        border-color: Theme.accent;
+        background: Theme.ground-solid;
+        drop-shadow-blur: 12px;
+        drop-shadow-color: #00000080;
+        if root.keys[root.pulling].icon.width > 0: Photo { y: 10px; width: 24px; height: 24px; source: root.keys[root.pulling].icon; }
+        if root.keys[root.pulling].icon.width == 0: Icon { y: 8px; height: 28px; text: root.keys[root.pulling].glyph; font-size: 19px; color: Theme.tint(root.keys[root.pulling].hue); }
+        Text { x: 2px; y: 40px; width: parent.width - 4px; height: 22px; text: root.keys[root.pulling].name; color: Theme.text; font-size: 10px; horizontal-alignment: center; overflow: elide; }
     }
 }

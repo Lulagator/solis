@@ -3481,3 +3481,48 @@ msgstr "حبة"
 
 msgid "Yumuşak kare"
 msgstr "مربع مستدير"
+
+msgid "Saat takvimi açsın"
+msgstr "الساعة تفتح التقويم"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "عند الإيقاف تُفتح بطاقة الساعة"
+
+msgid "Haftalık yedek"
+msgstr "نسخة احتياطية أسبوعية"
+
+msgid "Klasör seçilmedi"
+msgstr "لم يتم اختيار مجلد"
+
+msgid "Son yedek: {}"
+msgstr "آخر نسخة: {}"
+
+msgid "Yedek alınamadı"
+msgstr "فشل النسخ الاحتياطي"
+
+msgid "Henüz yedek yok"
+msgstr "لا توجد نسخة بعد"
+
+msgid "Klasör seç"
+msgstr "اختر مجلدًا"
+
+msgid "Ekran alıntısı programı"
+msgstr "برنامج قص الشاشة"
+
+msgid "Görev Yöneticisi programı"
+msgstr "برنامج إدارة المهام"
+
+msgid "Dosya Gezgini programı"
+msgstr "برنامج مستكشف الملفات"
+
+msgid "Windows'unki"
+msgstr "الافتراضي في Windows"
+
+msgid "Seç…"
+msgstr "اختر…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

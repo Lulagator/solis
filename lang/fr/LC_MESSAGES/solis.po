@@ -3481,3 +3481,48 @@ msgstr "Pilule"
 
 msgid "Yumuşak kare"
 msgstr "Carré arrondi"
+
+msgid "Saat takvimi açsın"
+msgstr "L'horloge ouvre le calendrier"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "Désactivé : ouvre la carte de l'horloge"
+
+msgid "Haftalık yedek"
+msgstr "Sauvegarde hebdomadaire"
+
+msgid "Klasör seçilmedi"
+msgstr "Aucun dossier choisi"
+
+msgid "Son yedek: {}"
+msgstr "Dernière sauvegarde : {}"
+
+msgid "Yedek alınamadı"
+msgstr "Échec de la sauvegarde"
+
+msgid "Henüz yedek yok"
+msgstr "Pas encore de sauvegarde"
+
+msgid "Klasör seç"
+msgstr "Choisir un dossier"
+
+msgid "Ekran alıntısı programı"
+msgstr "Programme de capture"
+
+msgid "Görev Yöneticisi programı"
+msgstr "Programme du Gestionnaire des tâches"
+
+msgid "Dosya Gezgini programı"
+msgstr "Programme de l'Explorateur de fichiers"
+
+msgid "Windows'unki"
+msgstr "Celui de Windows"
+
+msgid "Seç…"
+msgstr "Choisir…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

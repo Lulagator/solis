@@ -3481,3 +3481,48 @@ msgstr "Капсула"
 
 msgid "Yumuşak kare"
 msgstr "Скруглённый квадрат"
+
+msgid "Saat takvimi açsın"
+msgstr "Часы открывают календарь"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "Выкл.: открывается карточка часов"
+
+msgid "Haftalık yedek"
+msgstr "Еженедельная копия"
+
+msgid "Klasör seçilmedi"
+msgstr "Папка не выбрана"
+
+msgid "Son yedek: {}"
+msgstr "Последняя копия: {}"
+
+msgid "Yedek alınamadı"
+msgstr "Не удалось сделать копию"
+
+msgid "Henüz yedek yok"
+msgstr "Копий пока нет"
+
+msgid "Klasör seç"
+msgstr "Выбрать папку"
+
+msgid "Ekran alıntısı programı"
+msgstr "Программа для снимка экрана"
+
+msgid "Görev Yöneticisi programı"
+msgstr "Программа диспетчера задач"
+
+msgid "Dosya Gezgini programı"
+msgstr "Программа проводника"
+
+msgid "Windows'unki"
+msgstr "Как в Windows"
+
+msgid "Seç…"
+msgstr "Выбрать…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

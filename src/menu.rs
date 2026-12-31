@@ -19,7 +19,7 @@ use crate::widgets::{Card, Kind};
 use crate::{App, Menu, MenuRow, apps, keyboard, launch, popup, search, with_app};
 
 const WIDTH: f32 = 268.0;
-const HEIGHT: f32 = 640.0;
+const HEIGHT: f32 = 900.0;
 const GAP: f32 = 8.0;
 const FADE: Duration = Duration::from_millis(110);
 /// Menünün sol kenarı farenin bu kadar solunda.

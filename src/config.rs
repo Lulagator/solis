@@ -381,6 +381,8 @@ pub struct Config {
     pub island_weather: bool,
     pub hide_speed: HideSpeed,
     pub icon_back: IconBack,
+    /// Saate tıklayınca saat kartı yerine takvim açılsın.
+    pub clock_calendar: bool,
     /// Ölçü widget'ları fare barın üstünde değilken de birkaç saniyede bir yenilensin mi?
     pub live_gauges: bool,
     pub start_with_windows: bool,
@@ -439,6 +441,7 @@ impl Default for Config {
             island_weather: true,
             hide_speed: HideSpeed::default(),
             icon_back: IconBack::default(),
+            clock_calendar: false,
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
@@ -553,6 +556,8 @@ impl Config {
              hide_speed = \"{}\"\n\n\
              # Uygulama simgelerinin zemini: pill (hap), square (yumuşak kare) veya none (yok)\n\
              icon_back = \"{}\"\n\n\
+             # Saate tıklayınca takvim mi açılsın\n\
+             clock_calendar = {}\n\n\
              # İşlemci, bellek gibi göstergeler sürekli yenilensin mi. Kapalıyken fare barın\n\
              # üstündeyken canlıdır, diğer zamanlarda dakikada bir yenilenir\n\
              live_gauges = {}\n\n\
@@ -612,6 +617,7 @@ impl Config {
             self.island_weather,
             self.hide_speed.id(),
             self.icon_back.id(),
+            self.clock_calendar,
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
@@ -850,6 +856,7 @@ mod tests {
                 island_weather: !top,
                 hide_speed: if top { HideSpeed::Slow } else { HideSpeed::Fast },
                 icon_back: if top { IconBack::Square } else { IconBack::None },
+                clock_calendar: top,
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,

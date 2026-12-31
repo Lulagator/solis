@@ -8,7 +8,7 @@ use crate::config::Config;
 
 /// Dışa aktarılan klasörün adı.
 const FOLDER: &str = "Solis settings";
-const FILES: [&str; 8] = ["config.toml", "layout.toml", "layout-classic.toml", "pins.toml", "looks.toml", "start.toml", "weather.toml", "widgets.toml"];
+const FILES: [&str; 9] = ["config.toml", "layout.toml", "layout-classic.toml", "pins.toml", "looks.toml", "start.toml", "weather.toml", "widgets.toml", "tools.toml"];
 const BUTTONS: &str = "start-buttons";
 
 pub fn copy(from: &Path, to: &Path) -> io::Result<()> {

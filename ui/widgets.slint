@@ -69,9 +69,9 @@ component Cell inherits Rectangle {
     out property <bool> held: touch.pressed;
     // Farenin widget içindeki yeri.
     out property <length> pointer: touch.mouse-x;
-    // Arama kutusunun kendi zemini var.
+    // Arama kutusunun kendi zemini var. Simge zemini "yok" iken hiçbir widget'ta kutu çıkmaz.
     in property <bool> skinless;
-    if !root.skinless: Rectangle {
+    if !root.skinless && Theme.icon-back != 2: Rectangle {
         x: Data.upright ? 2px : 0px;
         width: parent.width - 2 * self.x;
         y: Data.upright ? 1px : Theme.pod-gap;

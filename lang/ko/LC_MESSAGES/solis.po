@@ -3481,3 +3481,48 @@ msgstr "알약 모양"
 
 msgid "Yumuşak kare"
 msgstr "둥근 사각형"
+
+msgid "Saat takvimi açsın"
+msgstr "시계를 누르면 달력 열기"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "끄면 시계 카드가 열립니다"
+
+msgid "Haftalık yedek"
+msgstr "주간 백업"
+
+msgid "Klasör seçilmedi"
+msgstr "선택한 폴더 없음"
+
+msgid "Son yedek: {}"
+msgstr "마지막 백업: {}"
+
+msgid "Yedek alınamadı"
+msgstr "백업 실패"
+
+msgid "Henüz yedek yok"
+msgstr "아직 백업 없음"
+
+msgid "Klasör seç"
+msgstr "폴더 선택"
+
+msgid "Ekran alıntısı programı"
+msgstr "화면 캡처 프로그램"
+
+msgid "Görev Yöneticisi programı"
+msgstr "작업 관리자 프로그램"
+
+msgid "Dosya Gezgini programı"
+msgstr "파일 탐색기 프로그램"
+
+msgid "Windows'unki"
+msgstr "Windows 기본값"
+
+msgid "Seç…"
+msgstr "선택…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

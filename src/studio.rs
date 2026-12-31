@@ -50,7 +50,7 @@ impl Page {
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren, sayfası.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config), Page);
 
-pub const SWITCHES: [Switch; 23] = [
+pub const SWITCHES: [Switch; 24] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }, Page::Bar),
@@ -70,6 +70,7 @@ pub const SWITCHES: [Switch; 23] = [
     ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm, Page::Main),
     ("\u{E8BD}", "Simgelerde bildirim sayısı", "Uygulamaya bakınca kaybolur", |c| c.show_badges, |c| c.show_badges = !c.show_badges, Page::News),
     ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent, Page::Bar),
+    ("\u{E787}", "Saat takvimi açsın", "Kapalıyken saat kartı açılır", |c| c.clock_calendar, |c| c.clock_calendar = !c.clock_calendar, Page::Bar),
     ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather, Page::Bar),
     ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps, Page::Bar),
     ("\u{E740}", "Pencere ekranı kaplayınca gizlensin", "Fareyi ekranın kenarına götürünce geri gelir", |c| c.hide_for_maximized, |c| {
@@ -276,6 +277,11 @@ impl StudioBox {
         ui.on_export_settings(|| _ = with_app(|app| app.move_settings(false)));
         ui.on_import_settings(|| _ = with_app(|app| app.move_settings(true)));
         ui.on_restore_previous(|| _ = with_app(|app| app.updater.restore(app)));
+        ui.on_backup_choose(|| _ = with_app(|app| app.tools.choose(app, None)));
+        ui.on_backup_now(|| _ = with_app(|app| app.tools.back_up()));
+        ui.on_backup_stop(|| _ = with_app(|app| app.tools.stop_backup(app)));
+        ui.on_program_choose(|at| _ = with_app(|app| app.tools.choose(app, Some(at as usize))));
+        ui.on_program_reset(|at| _ = with_app(|app| app.tools.reset_program(app, at as usize)));
         ui.on_new_folder(|| _ = with_app(crate::folders::create));
         ui.on_open_file(|| _ = with_app(|app| app.edit_file("config.toml")));
         ui.on_record(|row| _ = with_app(|app| app.shortcuts.record(app, usize::try_from(row).ok())));
@@ -346,6 +352,13 @@ impl StudioBox {
         if app.bar.editing.get() {
             let config = app.bar.config();
             show(&self.ui, &config, app.tone.get(), !quick::is_dark());
+            {
+                let tools = app.tools.choice.get();
+                self.ui.set_backup_status(tools.status().into());
+                self.ui.set_backup_on(!tools.backup_folder.is_empty());
+                self.ui.set_backup_failed(tools.backup_failed);
+                self.ui.set_programs(list((0..crate::tools::PROGRAMS.len()).map(|at| tools.program(at).into()).collect()));
+            }
             if !self.loose.get() {
                 let changed = self.ramp.replace(config.gradient) != config.gradient;
                 self.show_ramp();

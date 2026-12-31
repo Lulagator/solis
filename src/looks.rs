@@ -160,6 +160,17 @@ fn windows_picture() -> Option<PathBuf> {
     file.is_file().then_some(file)
 }
 
+/// Program ya da kısayolunu seçtirir. COM'u kurulu bir iş parçacığında çağrılır.
+pub fn choose_program() -> Option<PathBuf> {
+    unsafe {
+        let dialog: IFileOpenDialog = CoCreateInstance(&FileOpenDialog, None, CLSCTX_INPROC_SERVER).ok()?;
+        let kinds = [COMDLG_FILTERSPEC { pszName: w!("EXE, LNK"), pszSpec: w!("*.exe;*.lnk") }];
+        dialog.SetFileTypes(&kinds).ok()?;
+        dialog.Show(None).ok()?;
+        crate::catalog::name(&dialog.GetResult().ok()?, SIGDN_FILESYSPATH).map(PathBuf::from)
+    }
+}
+
 /// Windows'un seçme penceresi. COM'u kurulu bir iş parçacığında çağrılır.
 pub fn choose(folder: bool) -> Option<PathBuf> {
     unsafe {

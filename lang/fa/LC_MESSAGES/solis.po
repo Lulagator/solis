@@ -3481,3 +3481,48 @@ msgstr "کپسولی"
 
 msgid "Yumuşak kare"
 msgstr "مربع گوشه‌گرد"
+
+msgid "Saat takvimi açsın"
+msgstr "ساعت تقویم را باز کند"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "اگر خاموش باشد کارت ساعت باز می‌شود"
+
+msgid "Haftalık yedek"
+msgstr "پشتیبان هفتگی"
+
+msgid "Klasör seçilmedi"
+msgstr "پوشه‌ای انتخاب نشده"
+
+msgid "Son yedek: {}"
+msgstr "آخرین پشتیبان: {}"
+
+msgid "Yedek alınamadı"
+msgstr "پشتیبان‌گیری ناموفق بود"
+
+msgid "Henüz yedek yok"
+msgstr "هنوز پشتیبانی نیست"
+
+msgid "Klasör seç"
+msgstr "انتخاب پوشه"
+
+msgid "Ekran alıntısı programı"
+msgstr "برنامهٔ برش صفحه"
+
+msgid "Görev Yöneticisi programı"
+msgstr "برنامهٔ مدیر وظیفه"
+
+msgid "Dosya Gezgini programı"
+msgstr "برنامهٔ کاوشگر پرونده"
+
+msgid "Windows'unki"
+msgstr "پیش‌فرض Windows"
+
+msgid "Seç…"
+msgstr "انتخاب…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

@@ -3481,3 +3481,48 @@ msgstr "Pill"
 
 msgid "Yumuşak kare"
 msgstr "Rounded square"
+
+msgid "Saat takvimi açsın"
+msgstr "Clock opens the calendar"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "When off, it opens the clock card"
+
+msgid "Haftalık yedek"
+msgstr "Weekly backup"
+
+msgid "Klasör seçilmedi"
+msgstr "No folder chosen"
+
+msgid "Son yedek: {}"
+msgstr "Last backup: {}"
+
+msgid "Yedek alınamadı"
+msgstr "Backup failed"
+
+msgid "Henüz yedek yok"
+msgstr "No backup yet"
+
+msgid "Klasör seç"
+msgstr "Choose folder"
+
+msgid "Ekran alıntısı programı"
+msgstr "Screen snip program"
+
+msgid "Görev Yöneticisi programı"
+msgstr "Task Manager program"
+
+msgid "Dosya Gezgini programı"
+msgstr "File Explorer program"
+
+msgid "Windows'unki"
+msgstr "Windows default"
+
+msgid "Seç…"
+msgstr "Choose…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

@@ -108,6 +108,7 @@ mod snippets;
 mod spoken;
 mod store;
 mod shortcuts;
+mod tools;
 mod studio;
 mod switcher;
 mod system;
@@ -229,6 +230,7 @@ struct App {
     lens: LensBox,
     profiles: Profiles,
     looks: looks::Looks,
+    tools: tools::Tools,
     shortcuts: shortcuts::Shortcuts,
     scenes: Scenes,
     shelf: Shelf,
@@ -489,6 +491,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         lens,
         profiles: Profiles::new(&dir),
         looks: looks::Looks::new(&dir),
+        tools: tools::Tools::new(&dir),
         shortcuts: shortcuts::Shortcuts::new(&dir),
         scenes: Scenes::new(&dir),
         shelf: Shelf::new(&dir),
@@ -520,6 +523,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         app.sync_corner();
         app.sync_autostart();
         app.updater.start();
+        app.tools.start();
         app.tiles.devices_changed(app);
         app.island.update_todos();
         app.island.show_place();
@@ -1468,7 +1472,9 @@ fn on_key(action: keys::Action) {
 /// Dosya, klasör, program veya `ms-settings:` gibi bir adres açar.
 fn launch(what: &str) {
     with_app(App::make_way);
-    search::open(what, false);
+    // Ekran alıntısı, Görev Yöneticisi ve Dosya Gezgini'nin yerine başkası seçilmiş olabilir.
+    let own = with_app(|app| app.tools.choice.get().instead(what, |path| path.is_file())).flatten();
+    search::open(own.as_deref().unwrap_or(what), false);
 }
 
 fn lock() {

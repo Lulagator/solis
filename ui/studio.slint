@@ -236,6 +236,16 @@ export component Studio inherits Window {
     in property <[string]> edges;
     in property <int> edge;
     callback pick-edge(int);
+    in property <string> backup-status;
+    in property <bool> backup-on;
+    in property <bool> backup-failed;
+    callback backup-choose();
+    callback backup-stop();
+    callback backup-now();
+    // Ekran alıntısı, Görev Yöneticisi, Dosya Gezgini yerine seçilenler; boşsa Windows'unki.
+    in property <[string]> programs: ["", "", ""];
+    callback program-choose(int);
+    callback program-reset(int);
     in property <[string]> icon-backs;
     in property <int> icon-back;
     callback pick-icon-back(int);
@@ -877,6 +887,26 @@ export component Studio inherits Window {
                     taken: 268px;
                     Chip { x: parent.width - 264px; width: 124px; text: @tr("Dışa aktar"); clicked => { root.export-settings(); } }
                     Chip { x: parent.width - 136px; width: 128px; text: @tr("İçe aktar"); clicked => { root.import-settings(); } }
+                }
+                if root.page == 5: Setting {
+                    glyph: "\u{E823}";
+                    tint: root.backup-failed ? Theme.warning : root.backup-on ? Theme.accent : Theme.muted;
+                    name: @tr("Haftalık yedek");
+                    detail: root.backup-status;
+                    detail-color: root.backup-failed ? Theme.warning : Theme.muted;
+                    taken: root.backup-on ? 400px : 136px;
+                    if root.backup-on: Chip { x: parent.width - 396px; width: 128px; text: @tr("Şimdi yedekle"); clicked => { root.backup-now(); } }
+                    if root.backup-on: Chip { x: parent.width - 264px; width: 124px; text: @tr("Durdur"); clicked => { root.backup-stop(); } }
+                    Chip { x: parent.width - 136px; width: 128px; text: @tr("Klasör seç"); clicked => { root.backup-choose(); } }
+                }
+                for name[i] in root.page == 5 ? [@tr("Ekran alıntısı programı"), @tr("Görev Yöneticisi programı"), @tr("Dosya Gezgini programı")] : []: Setting {
+                    glyph: ["\u{E8C6}", "\u{E9D9}", "\u{E8B7}"][i];
+                    tint: root.programs[i] != "" ? Theme.accent : Theme.muted;
+                    name: name;
+                    detail: root.programs[i] != "" ? root.programs[i] : @tr("Windows'unki");
+                    taken: root.programs[i] != "" ? 268px : 136px;
+                    if root.programs[i] != "": Chip { x: parent.width - 264px; width: 124px; text: @tr("Windows'unki"); clicked => { root.program-reset(i); } }
+                    Chip { x: parent.width - 136px; width: 128px; text: @tr("Seç…"); clicked => { root.program-choose(i); } }
                 }
                 if root.page == 5: Setting {
                     glyph: "\u{E8A5}";

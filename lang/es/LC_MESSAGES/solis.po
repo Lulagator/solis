@@ -3481,3 +3481,48 @@ msgstr "Píldora"
 
 msgid "Yumuşak kare"
 msgstr "Cuadrado redondeado"
+
+msgid "Saat takvimi açsın"
+msgstr "El reloj abre el calendario"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "Desactivado: abre la tarjeta del reloj"
+
+msgid "Haftalık yedek"
+msgstr "Copia semanal"
+
+msgid "Klasör seçilmedi"
+msgstr "Ninguna carpeta elegida"
+
+msgid "Son yedek: {}"
+msgstr "Última copia: {}"
+
+msgid "Yedek alınamadı"
+msgstr "La copia falló"
+
+msgid "Henüz yedek yok"
+msgstr "Aún no hay copia"
+
+msgid "Klasör seç"
+msgstr "Elegir carpeta"
+
+msgid "Ekran alıntısı programı"
+msgstr "Programa de recorte"
+
+msgid "Görev Yöneticisi programı"
+msgstr "Programa de Administrador de tareas"
+
+msgid "Dosya Gezgini programı"
+msgstr "Programa de Explorador de archivos"
+
+msgid "Windows'unki"
+msgstr "El de Windows"
+
+msgid "Seç…"
+msgstr "Elegir…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

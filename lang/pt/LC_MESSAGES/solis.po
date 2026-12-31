@@ -3481,3 +3481,48 @@ msgstr "Pílula"
 
 msgid "Yumuşak kare"
 msgstr "Quadrado arredondado"
+
+msgid "Saat takvimi açsın"
+msgstr "O relógio abre o calendário"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "Desligado: abre o cartão do relógio"
+
+msgid "Haftalık yedek"
+msgstr "Cópia semanal"
+
+msgid "Klasör seçilmedi"
+msgstr "Nenhuma pasta escolhida"
+
+msgid "Son yedek: {}"
+msgstr "Última cópia: {}"
+
+msgid "Yedek alınamadı"
+msgstr "A cópia falhou"
+
+msgid "Henüz yedek yok"
+msgstr "Ainda sem cópia"
+
+msgid "Klasör seç"
+msgstr "Escolher pasta"
+
+msgid "Ekran alıntısı programı"
+msgstr "Programa de recorte"
+
+msgid "Görev Yöneticisi programı"
+msgstr "Programa do Gerenciador de Tarefas"
+
+msgid "Dosya Gezgini programı"
+msgstr "Programa do Explorador de Arquivos"
+
+msgid "Windows'unki"
+msgstr "O do Windows"
+
+msgid "Seç…"
+msgstr "Escolher…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"

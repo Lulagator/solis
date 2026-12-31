@@ -1551,6 +1551,7 @@ impl Tiles {
         if let Some(card) = kind.info().card {
             // Şehir daha seçilmediyse hangi hava widget'ı olursa olsun önce o sorulur.
             let card = if WEATHER.contains(&kind) && !app.island.has_place() { Card::Hourly } else { card };
+            let card = if kind == Kind::Clock && app.bar.config().clock_calendar { Card::Calendar } else { card };
             cards::prepare(app, kind);
             let center = app.board.center_of(kind).unwrap_or_else(|| self.center.get());
             app.board.tint_card(card, Some(kind));

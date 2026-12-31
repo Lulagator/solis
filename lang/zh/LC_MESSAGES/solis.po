@@ -3481,3 +3481,48 @@ msgstr "胶囊形"
 
 msgid "Yumuşak kare"
 msgstr "圆角方形"
+
+msgid "Saat takvimi açsın"
+msgstr "点击时钟打开日历"
+
+msgid "Kapalıyken saat kartı açılır"
+msgstr "关闭时打开时钟卡片"
+
+msgid "Haftalık yedek"
+msgstr "每周备份"
+
+msgid "Klasör seçilmedi"
+msgstr "未选择文件夹"
+
+msgid "Son yedek: {}"
+msgstr "上次备份：{}"
+
+msgid "Yedek alınamadı"
+msgstr "备份失败"
+
+msgid "Henüz yedek yok"
+msgstr "尚无备份"
+
+msgid "Klasör seç"
+msgstr "选择文件夹"
+
+msgid "Ekran alıntısı programı"
+msgstr "截图程序"
+
+msgid "Görev Yöneticisi programı"
+msgstr "任务管理器程序"
+
+msgid "Dosya Gezgini programı"
+msgstr "文件资源管理器程序"
+
+msgid "Windows'unki"
+msgstr "Windows 默认"
+
+msgid "Seç…"
+msgstr "选择…"
+
+msgid "Şimdi yedekle"
+msgstr "Back up now"
+
+msgid "Yedek alındı"
+msgstr "Backup done"
