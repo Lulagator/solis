@@ -2,6 +2,15 @@
 
 **Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir (ARM bilgisayarda `solis-arm64.exe`). Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.6.0
+
+- **Clock opens the calendar:** a switch in *General*
+- **Your own programs:** choose what Screen snip, Task Manager and File Explorer open, or go back to the Windows default
+- **Weekly settings backup** to a folder you pick (a NAS works), with *Back up now* and one previous copy kept
+- **Icon background:** pill, square or none
+- **Dragging** quick settings and keys now shows what you are moving and where it will land
+- Fixed: overlapping icons, right-click on tray icons, island temperature units and a clipped clock menu
+
 ### New in 1.5.0
 
 Includes [Solis 1.4.0](https://github.com/canraenn9/solis/releases) by canraenn9, on top of everything this fork already had.
