@@ -3268,3 +3268,12 @@ msgstr "Картинка из Windows"
 
 msgid "Dosya konumu bulunamadı"
 msgstr "Расположение файла не найдено"
+
+msgid "Açık hava"
+msgstr "Ясно"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "Время погоды в 24-часовом формате"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "Если выключено, в виде 9 PM"

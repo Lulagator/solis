@@ -3268,3 +3268,12 @@ msgstr "Windows 계정 사진 사용"
 
 msgid "Dosya konumu bulunamadı"
 msgstr "파일 위치를 찾을 수 없습니다"
+
+msgid "Açık hava"
+msgstr "맑음"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "날씨 시간을 24시간제로"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "끄면 9 PM처럼 표시됩니다"

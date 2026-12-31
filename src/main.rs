@@ -646,6 +646,8 @@ impl App {
             self.sync_corner();
             self.tuck.sync(self);
             self.inbox.sync(self);
+            // Hava saatlerinin yazımı değişmiş olabilir.
+            self.island.show_weather(self);
             // Saatin saniyesi açılıp kapanmış olabilir.
             self.tiles.second(self);
             if start {

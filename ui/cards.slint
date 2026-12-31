@@ -1919,6 +1919,20 @@ component MailCard inherits StateCard {
     }
 }
 
+// Düğmenin adı, üstünde durulunca altında belirir. Sağ kenarı düğmeninkiyle hizalı.
+component Tip inherits Rectangle {
+    in property <string> text <=> name.text;
+    x: 30px - self.width;
+    y: 33px;
+    width: name.preferred-width + 16px;
+    height: 22px;
+    border-radius: 8px;
+    background: Theme.panel;
+    border-width: 1px;
+    border-color: Theme.line;
+    name := Text { color: Theme.text; font-size: 11px; horizontal-alignment: center; vertical-alignment: center; width: 100%; height: 100%; }
+}
+
 component InboxCard inherits StateCard {
     HorizontalLayout {
         height: 34px;
@@ -1929,10 +1943,10 @@ component InboxCard inherits StateCard {
             Title { text: root.state.title; height: 19px; font-size: 15px; overflow: elide; }
             Soft { text: root.state.sub == "" ? @tr("Her şeye baktın") : root.state.sub; }
         }
-        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E715}"; label: @tr("Posta"); tint: Theme.muted; clicked => { PanelData.card-action(root.index, 13); } }
-        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E713}"; label: @tr("Bildirim ayarları"); tint: Theme.muted; clicked => { PanelData.card-action(root.index, 12); } }
-        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E708}"; label: @tr("Rahatsız etme"); tint: PanelData.inbox-quiet ? root.tint : Theme.muted; clicked => { PanelData.card-action(root.index, 11); } }
-        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E74D}"; label: @tr("Hepsini temizle"); tint: Theme.muted; clicked => { PanelData.card-action(root.index, 10); } }
+        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E715}"; label: @tr("Posta"); tint: Theme.muted; clicked => { PanelData.card-action(root.index, 13); } if self.has-hover: Tip { text: @tr("Posta"); } }
+        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E713}"; label: @tr("Bildirim ayarları"); tint: Theme.muted; clicked => { PanelData.card-action(root.index, 12); } if self.has-hover: Tip { text: @tr("Bildirim ayarları"); } }
+        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E708}"; label: @tr("Rahatsız etme"); tint: PanelData.inbox-quiet ? root.tint : Theme.muted; clicked => { PanelData.card-action(root.index, 11); } if self.has-hover: Tip { text: @tr("Rahatsız etme"); } }
+        IconButton { size: 30px; glyph-size: 13px; glyph: "\u{E74D}"; label: @tr("Hepsini temizle"); tint: Theme.muted; clicked => { PanelData.card-action(root.index, 10); } if self.has-hover: Tip { text: @tr("Hepsini temizle"); } }
     }
     HorizontalLayout {
         alignment: start;

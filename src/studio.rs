@@ -15,14 +15,14 @@ use crate::themes::{Accent, Shape, Style, Surface, Theme};
 use crate::widgets::{GROUPS, Kind};
 use crate::{App, Bead, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
 
-const SIZE: (f32, f32) = (960.0, 530.0);
+const SIZE: (f32, f32) = (960.0, 570.0);
 /// Geri alınabilen adım sayısı.
 const STEPS: usize = 60;
 
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config));
 
-pub const SWITCHES: [Switch; 18] = [
+pub const SWITCHES: [Switch; 19] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }),
@@ -45,6 +45,7 @@ pub const SWITCHES: [Switch; 18] = [
     ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm),
     ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always),
     ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent),
+    ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h),
 ];
 
 #[derive(Clone, PartialEq)]

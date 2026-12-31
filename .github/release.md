@@ -2,6 +2,12 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.4.1
+
+- **Weather timeline** in 12 or 24 hour, a switch in *Behavior*
+- **Names on hover** for the buttons of the notification card
+- Fixed: a clear sky read *On* in English
+
 ### New in 1.4.0
 
 A personal fork of [Solis](https://github.com/canraenn9/solis). Updates now come from this repository.

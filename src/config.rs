@@ -206,6 +206,8 @@ pub struct Config {
     pub hide_always: bool,
     /// Başlat ekranında en çok kullanılanlar görünsün mü?
     pub show_frequent: bool,
+    /// Saat saat havada 24 saatlik yazım.
+    pub weather_24h: bool,
     /// Ölçü widget'ları fare barın üstünde değilken de birkaç saniyede bir yenilensin mi?
     pub live_gauges: bool,
     pub start_with_windows: bool,
@@ -251,6 +253,7 @@ impl Default for Config {
             hide_for_maximized: false,
             hide_always: false,
             show_frequent: true,
+            weather_24h: false,
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
@@ -340,6 +343,8 @@ impl Config {
              hide_always = {}\n\n\
              # Başlat ekranında en çok kullanılanlar görünsün mü\n\
              show_frequent = {}\n\n\
+             # Saat saat hava 24 saatlik mi yazılsın (21:00), yoksa 12 saatlik mi (9 PM)\n\
+             weather_24h = {}\n\n\
              # İşlemci, bellek gibi göstergeler sürekli yenilensin mi. Kapalıyken fare barın\n\
              # üstündeyken canlıdır, diğer zamanlarda dakikada bir yenilenir\n\
              live_gauges = {}\n\n\
@@ -383,6 +388,7 @@ impl Config {
             self.hide_for_maximized,
             self.hide_always,
             self.show_frequent,
+            self.weather_24h,
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
@@ -609,6 +615,7 @@ mod tests {
                 hide_for_maximized: !top,
                 hide_always: top,
                 show_frequent: !top,
+                weather_24h: top,
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,

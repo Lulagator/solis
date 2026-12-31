@@ -285,7 +285,7 @@ fn parse_forecast(body: &str) -> Result<Forecast, String> {
 fn sky(code: u32, day: bool) -> (Sky, &'static str) {
     match code {
         0 if day => (Sky::Clear, tr("Güneşli")),
-        0 => (Sky::Night, tr("Açık")),
+        0 => (Sky::Night, tr("Açık hava")),
         1 | 2 if day => (Sky::Partly, tr("Parçalı bulutlu")),
         1 | 2 => (Sky::Night, tr("Az bulutlu")),
         3 => (Sky::Cloudy, tr("Bulutlu")),

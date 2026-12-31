@@ -3268,3 +3268,12 @@ msgstr "使用 Windows 头像"
 
 msgid "Dosya konumu bulunamadı"
 msgstr "未找到文件位置"
+
+msgid "Açık hava"
+msgstr "晴朗"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "天气时间使用 24 小时制"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "关闭时显示为 9 PM"

@@ -982,11 +982,12 @@ impl Island {
     /// Son tahmini bara ve kartlara yazar. Saat başı da değişir.
     pub fn show_weather(&self, app: &App) {
         let forecast = self.forecast.borrow();
+        let day24 = app.bar.config().weather_24h;
         let hours: Vec<Hour> = forecast
             .iter()
             .flat_map(|f| &f.hours)
             .map(|h| Hour {
-                name: h.time.as_str().into(),
+                name: hour_name(&h.time, day24).into(),
                 sky: h.sky as i32,
                 degrees: format!("{}°", h.degrees).into(),
                 rain: if h.rain >= 10 { trf!("%{}", h.rain) } else { String::new() }.into(),
@@ -1111,6 +1112,26 @@ impl Island {
 }
 
 /// Şarkı süresi: 3:07.
+/// `21:00`, 12 saatlik yazımda `9 PM`.
+fn hour_name(time: &str, day24: bool) -> String {
+    let hour = time.split_once(':').and_then(|(h, _)| h.parse::<u32>().ok());
+    match hour {
+        Some(hour) if !day24 => format!("{} {}", (hour + 11) % 12 + 1, if hour < 12 { "AM" } else { "PM" }),
+        _ => time.to_owned(),
+    }
+}
+
+#[cfg(test)]
+mod hour_tests {
+    #[test]
+    fn hours_are_written_both_ways() {
+        let both = |t| (super::hour_name(t, false), super::hour_name(t, true));
+        assert_eq!(both("00:00"), ("12 AM".into(), "00:00".into()));
+        assert_eq!(both("12:00"), ("12 PM".into(), "12:00".into()));
+        assert_eq!(both("21:00"), ("9 PM".into(), "21:00".into()));
+    }
+}
+
 fn clock_text(time: Duration) -> String {
     let text = countdown::format(Duration::from_secs(time.as_secs()));
     text.strip_prefix('0').map(str::to_owned).unwrap_or(text)

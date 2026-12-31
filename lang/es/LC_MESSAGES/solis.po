@@ -3268,3 +3268,12 @@ msgstr "Usar la imagen de Windows"
 
 msgid "Dosya konumu bulunamadı"
 msgstr "No se encontró la ubicación"
+
+msgid "Açık hava"
+msgstr "Despejado"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "Horas del tiempo en formato 24 h"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "Desactivado: se muestra como 9 PM"

@@ -3268,3 +3268,12 @@ msgstr "استفاده از تصویر Windows"
 
 msgid "Dosya konumu bulunamadı"
 msgstr "محل فایل پیدا نشد"
+
+msgid "Açık hava"
+msgstr "صاف"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "ساعت‌های هوا به صورت ۲۴ ساعته"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "وقتی خاموش است مثل 9 PM نشان داده می‌شود"

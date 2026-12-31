@@ -3268,3 +3268,12 @@ msgstr "Windows-Bild verwenden"
 
 msgid "Dosya konumu bulunamadı"
 msgstr "Speicherort nicht gefunden"
+
+msgid "Açık hava"
+msgstr "Klar"
+
+msgid "Hava saatleri 24 saatlik"
+msgstr "Wetterzeiten im 24-Stunden-Format"
+
+msgid "Kapalıyken 9 PM gibi yazılır"
+msgstr "Aus: Anzeige wie 9 PM"
