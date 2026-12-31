@@ -321,6 +321,11 @@ impl AppBar {
             crate::log("bar Windows'a kaydedilemedi");
         }
         self.registered.set(true);
+        // Kayıttan önce açılmış tam ekran uygulamayı Windows haber vermez.
+        if self.monitor().and_then(|m| crate::apps::covering(m.area)).is_some_and(crate::apps::is_full_front) {
+            self.covered.set(true);
+            slint::Timer::single_shot(Duration::ZERO, || self.update_fullscreen());
+        }
         self.reposition();
     }
 
@@ -342,7 +347,7 @@ impl AppBar {
         // Tam ekran bir uygulama öndeyken Explorer yer hesabını tazelemiyor;
         // o kapanınca yeniden bakılır.
         if self.fullscreen.get() {
-            return;
+            return self.space_tries.set(0);
         }
         let tries = self.space_tries.get();
         if tries == SPACE_TRIES {

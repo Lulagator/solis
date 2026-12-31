@@ -1385,6 +1385,11 @@ pub fn is_maximized(hwnd: HWND) -> bool {
     unsafe { IsZoomed(hwnd).as_bool() && WINDOW_STYLE(GetWindowLongPtrW(hwnd, GWL_STYLE) as u32).contains(WS_THICKFRAME) }
 }
 
+/// Öndeki pencere mi, büyütülmekle kalmayıp ekranı gerçekten mi kaplıyor?
+pub fn is_full_front(hwnd: HWND) -> bool {
+    hwnd == foreground() && !is_maximized(hwnd)
+}
+
 fn title(hwnd: HWND) -> SharedString {
     let mut buffer = [0u16; 256];
     let len = unsafe { GetWindowTextW(hwnd, &mut buffer) } as usize;
