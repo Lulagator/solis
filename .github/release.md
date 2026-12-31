@@ -2,6 +2,23 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.5.0
+
+- **A new look for cards:** every card now has its own drawing on a spine in its own color, and the edge of the spine is cut to suit the card: waves for the weather, gear teeth for the clock, torn paper for your to-dos. The name and the most important number are on it, the details beside it
+- **Downloads on the island:** a finished download appears there. Click to open it, hold to drag it anywhere
+- **Sign-in codes:** when a notification or mail brings a code, copy it with one click. The code is read on your PC only
+- **Virtual desktops on the bar:** a new widget. Click a desktop or turn the wheel to switch
+- **QR codes:** read one from your screen, or turn a copied link or text into one. Wi-Fi codes work too
+- **Game mode:** notifications stay quiet while you play in full screen, then you get a summary. The switch is in *Notifications*
+- **The music bars follow the real sound** that is playing. Nothing is recorded
+- **Theme codes:** share your look with a short code, in *Look*
+- **Settings backup:** all your settings in one file, in *General*. Your notes, to-dos, ready texts and city are in it, your mail account is not
+- The bar now shows when you press the Win key in a full-screen game
+- A lightning sign shows on the battery while it charges
+- Fixed: web apps such as Prime Video took the icon of the browser and opened the browser instead. The same is fixed for other site apps, browser profiles, Store apps and game launchers. If you already have a wrong icon on the bar, remove it and pin the app again
+- Fixed: scroll bars in Win+V and other lists can be held and dragged with the mouse
+- Fixed: an empty gap above the bar when Solis started while a full-screen app was open
+
 ### New in 1.4.0
 
 Happy New Year from Solis!

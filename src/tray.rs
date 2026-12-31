@@ -129,7 +129,7 @@ pub fn is_part_of_windows(path: &str) -> bool {
 /// Yeniden çalıştırmanın ikinci bir kopya açacağı genel programlar.
 pub fn is_host(path: &str) -> bool {
     let name = file_name(&path.to_lowercase());
-    ["python", "pythonw", "node", "java", "javaw", "powershell", "pwsh", "cmd", "electron", "msedgewebview2"].contains(&name.as_str())
+    ["python", "pythonw", "node", "java", "javaw", "powershell", "pwsh", "cmd", "electron", "msedgewebview2", "mmc", "rundll32", "wscript", "mshta"].contains(&name.as_str())
 }
 
 /// Kayıtta yolun başı `{klasör kimliği}` olabilir.

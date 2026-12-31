@@ -3370,3 +3370,132 @@ msgstr "Vain kuvakkeet"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Palkissa näkyvät vain sovellukset; widgetit säilyvät ja palaavat toisella tyylillä."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Kaverisi voi liittää sen sivulla Ulkoasu"
+
+msgid "Ayar yedeği"
+msgstr "Asetusten varmuuskopio"
+
+msgid "Ayarların yedeklendi"
+msgstr "Asetuksesi on tallennettu"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Tiedosto ei ole Solis-kopio"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Teksti on liian pitkä QR-koodiin"
+
+msgid "Dosya indi"
+msgstr "Tiedosto ladattu"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Etsii QR-koodin näytöltä ja avaa tai kopioi sisällön. Kuva ei poistu koneeltasi."
+
+msgid "Geri yükle"
+msgstr "Palauta"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Jaa ulkoasusi lyhyellä koodilla. Kopioi kaverisi koodi ja paina Käytä."
+
+msgid "Göster"
+msgstr "Näytä"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-salasana kopioitu"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Koko koodin pitää näkyä, suurenna sitä hieman ja yritä uudelleen"
+
+msgid "Kod kopyalandı"
+msgstr "Koodi kopioitu"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Muuttaa kopioidun linkin tai tekstin QR-koodiksi puhelinta varten."
+
+msgid "Masaüstleri"
+msgstr "Työpöydät"
+
+msgid "Masaüstü {}"
+msgstr "Työpöytä {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Muistiinpanot ja tehtävät ovat mukana, sähköpostitili ei."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Avaa ne siellä tai vedä minne haluat"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Ilmoitukset ovat hiljaa pelatessa, ja lopuksi saat yhteenvedon"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Ilmoituksia pelin aikana: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR-koodia ei löytynyt"
+
+msgid "QR kod oku"
+msgstr "Lue QR-koodi"
+
+msgid "QR kod yap"
+msgstr "Luo QR-koodi"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR-koodin linkki kopioitu"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR-koodin teksti kopioitu"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Virtuaalityöpöytäsi vierekkäin. Vaihda napsauttamalla tai rullaamalla."
+
+msgid "Solis yedeği"
+msgstr "Solis-kopio"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Sitten siitä tulee QR-koodi"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Teemakoodia ei löytynyt"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Teemakoodi kopioitu"
+
+msgid "Tema kodu"
+msgstr "Teemakoodi"
+
+msgid "Yedek alınamadı"
+msgstr "Varmuuskopiointi epäonnistui"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopion palautus epäonnistui"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kopioi napsauttamalla"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopioi ensin kaverisi lähettämä koodi"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopioi ensin linkki tai teksti"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Ladattu. Avaa napsauttamalla, vedä pitämällä."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Näytä lataukset saaressa"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi-verkko ilman salasanaa"
+
+msgid "Giy"
+msgstr "Käytä"
+
+msgid "Yedekle"
+msgstr "Tallenna"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-kopio"

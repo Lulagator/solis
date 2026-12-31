@@ -3370,3 +3370,132 @@ msgstr "仅图标"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "任务栏只显示应用；小组件会保留，换个样式就回来。"
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "朋友可以在“外观”页面粘贴"
+
+msgid "Ayar yedeği"
+msgstr "设置备份"
+
+msgid "Ayarların yedeklendi"
+msgstr "你的设置已备份"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "此文件不是 Solis 备份"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "这段文字太长，无法生成二维码"
+
+msgid "Dosya indi"
+msgstr "文件已下载"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "找到屏幕上的二维码，并打开或复制其内容。图片不会离开你的电脑。"
+
+msgid "Geri yükle"
+msgstr "还原"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "用一段短代码分享你的外观。复制朋友的代码，然后点“应用”。"
+
+msgid "Göster"
+msgstr "显示"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi 密码已复制"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "请让二维码完整显示，稍微放大后重试"
+
+msgid "Kod kopyalandı"
+msgstr "代码已复制"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "把复制的链接或文字变成二维码，用手机扫描。"
+
+msgid "Masaüstleri"
+msgstr "桌面"
+
+msgid "Masaüstü {}"
+msgstr "桌面 {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "包含你的笔记和待办，不包含邮件账户。"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "可在那里打开，或拖到任意位置"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "玩游戏时通知保持安静，结束后给你汇总"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "游戏期间的通知：{} 条"
+
+msgid "QR kod bulunamadı"
+msgstr "未找到二维码"
+
+msgid "QR kod oku"
+msgstr "读取二维码"
+
+msgid "QR kod yap"
+msgstr "生成二维码"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "已复制二维码中的链接"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "已复制二维码中的文字"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "你的虚拟桌面并排显示。点击或滚动即可切换。"
+
+msgid "Solis yedeği"
+msgstr "Solis 备份"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "然后会变成二维码"
+
+msgid "Tema kodu bulunamadı"
+msgstr "未找到主题代码"
+
+msgid "Tema kodu kopyalandı"
+msgstr "主题代码已复制"
+
+msgid "Tema kodu"
+msgstr "主题代码"
+
+msgid "Yedek alınamadı"
+msgstr "备份失败"
+
+msgid "Yedek yüklenemedi"
+msgstr "无法还原备份"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · 点击复制"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "请先复制朋友发来的代码"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "请先复制链接或文字"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "已下载。点击打开，按住拖动。"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "在岛上显示下载的文件"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "无密码的 Wi-Fi 网络"
+
+msgid "Giy"
+msgstr "应用"
+
+msgid "Yedekle"
+msgstr "备份"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis 备份"

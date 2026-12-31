@@ -3370,3 +3370,132 @@ msgstr "მხოლოდ ხატულები"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "ზოლზე მხოლოდ აპებია; ვიჯეტები ინახება და სხვა სტილით ბრუნდება."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "მეგობარს შეუძლია ჩასვას გვერდზე „გარეგნობა“"
+
+msgid "Ayar yedeği"
+msgstr "პარამეტრების ასლი"
+
+msgid "Ayarların yedeklendi"
+msgstr "შენი პარამეტრები შენახულია"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "ეს ფაილი Solis-ის ასლი არ არის"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "ეს ტექსტი QR კოდისთვის ზედმეტად გრძელია"
+
+msgid "Dosya indi"
+msgstr "ფაილი ჩამოიტვირთა"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "პოულობს QR კოდს ეკრანზე და ხსნის ან აკოპირებს შიგთავსს. სურათი არ ტოვებს შენს კომპიუტერს."
+
+msgid "Geri yükle"
+msgstr "აღდგენა"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "გააზიარე შენი გარეგნობა მოკლე კოდით. დააკოპირე მეგობრის კოდი და დააჭირე „გამოყენება“."
+
+msgid "Göster"
+msgstr "ჩვენება"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-ის პაროლი დაკოპირდა"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "კოდი მთლიანად უნდა ჩანდეს, ცოტა გაადიდე და სცადე ხელახლა"
+
+msgid "Kod kopyalandı"
+msgstr "კოდი დაკოპირდა"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "დაკოპირებულ ბმულს ან ტექსტს აქცევს QR კოდად ტელეფონისთვის."
+
+msgid "Masaüstleri"
+msgstr "სამუშაო მაგიდები"
+
+msgid "Masaüstü {}"
+msgstr "სამუშაო მაგიდა {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "ჩანიშვნები და საქმეები შედის, ფოსტის ანგარიში არა."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "გახსენი იქვე ან გადაიტანე სადაც გინდა"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "თამაშისას შეტყობინებები ჩუმადაა, მერე კი შეჯამებას მიიღებ"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "შეტყობინებები თამაშისას: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR კოდი ვერ მოიძებნა"
+
+msgid "QR kod oku"
+msgstr "QR კოდის წაკითხვა"
+
+msgid "QR kod yap"
+msgstr "QR კოდის შექმნა"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR კოდის ბმული დაკოპირდა"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR კოდის ტექსტი დაკოპირდა"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "შენი ვირტუალური სამუშაო მაგიდები გვერდიგვერდ. გადასართავად დააწკაპუნე ან დაატრიალე ბორბალი."
+
+msgid "Solis yedeği"
+msgstr "Solis-ის ასლი"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "შემდეგ QR კოდად იქცევა"
+
+msgid "Tema kodu bulunamadı"
+msgstr "თემის კოდი ვერ მოიძებნა"
+
+msgid "Tema kodu kopyalandı"
+msgstr "თემის კოდი დაკოპირდა"
+
+msgid "Tema kodu"
+msgstr "თემის კოდი"
+
+msgid "Yedek alınamadı"
+msgstr "ასლი ვერ შეიქმნა"
+
+msgid "Yedek yüklenemedi"
+msgstr "ასლი ვერ აღდგა"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · დააწკაპუნე კოპირებისთვის"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "ჯერ დააკოპირე მეგობრის გამოგზავნილი კოდი"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "ჯერ დააკოპირე ბმული ან ტექსტი"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "ჩამოიტვირთა. დააწკაპუნე გასახსნელად, დააჭირე და გადაათრიე."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "ჩამოტვირთვების ჩვენება კუნძულზე"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi ქსელი პაროლის გარეშე"
+
+msgid "Giy"
+msgstr "გამოყენება"
+
+msgid "Yedekle"
+msgstr "შენახვა"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-ის ასლი"

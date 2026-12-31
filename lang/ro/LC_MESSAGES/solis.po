@@ -3370,3 +3370,132 @@ msgstr "Doar pictograme"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Bara arată doar aplicațiile; widgeturile tale se păstrează și revin cu alt stil."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Prietenul tău îl poate lipi pe pagina Aspect"
+
+msgid "Ayar yedeği"
+msgstr "Copia setărilor"
+
+msgid "Ayarların yedeklendi"
+msgstr "Setările tale sunt salvate"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Acest fișier nu este o copie Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Textul este prea lung pentru un cod QR"
+
+msgid "Dosya indi"
+msgstr "Fișier descărcat"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Găsește codul QR de pe ecran și îi deschide sau copiază conținutul. Imaginea nu părăsește computerul."
+
+msgid "Geri yükle"
+msgstr "Restaurează"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Împărtășește aspectul tău printr-un cod scurt. Copiază codul prietenului și apasă Aplică."
+
+msgid "Göster"
+msgstr "Arată"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Parola Wi-Fi a fost copiată"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Codul trebuie să se vadă întreg, mărește-l puțin și încearcă din nou"
+
+msgid "Kod kopyalandı"
+msgstr "Cod copiat"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Transformă linkul sau textul copiat într-un cod QR pentru telefon."
+
+msgid "Masaüstleri"
+msgstr "Desktopuri"
+
+msgid "Masaüstü {}"
+msgstr "Desktop {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Notele și sarcinile sunt incluse, contul de e-mail nu."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Deschide-le acolo sau trage-le unde vrei"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Notificările tac cât timp te joci, apoi primești un rezumat"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Notificări în timpul jocului: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Nu s-a găsit niciun cod QR"
+
+msgid "QR kod oku"
+msgstr "Citește cod QR"
+
+msgid "QR kod yap"
+msgstr "Creează cod QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Linkul din codul QR a fost copiat"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Textul din codul QR a fost copiat"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Desktopurile tale virtuale unul lângă altul. Dă clic sau derulează pentru a schimba."
+
+msgid "Solis yedeği"
+msgstr "Copie Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Apoi devine un cod QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Nu s-a găsit niciun cod de temă"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Codul temei a fost copiat"
+
+msgid "Tema kodu"
+msgstr "Cod de temă"
+
+msgid "Yedek alınamadı"
+msgstr "Copia nu a putut fi făcută"
+
+msgid "Yedek yüklenemedi"
+msgstr "Copia nu a putut fi restaurată"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · clic pentru copiere"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Copiază mai întâi codul trimis de prieten"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Copiază mai întâi un link sau un text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Descărcat. Clic pentru a deschide, ține apăsat pentru a trage."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Arată descărcările în insulă"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Rețea Wi-Fi fără parolă"
+
+msgid "Giy"
+msgstr "Aplică"
+
+msgid "Yedekle"
+msgstr "Salvează"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Copie Solis"

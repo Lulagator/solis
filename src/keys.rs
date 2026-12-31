@@ -458,7 +458,7 @@ pub fn type_text(text: &str) {
 /// Windows'un bir kısayoluna basar, örneğin Win+D. Sondaki tuş asıl tuştur.
 pub fn shortcut(keys: &[VIRTUAL_KEY]) {
     // Win ve Tab gibi tuşlar "genişletilmiş" sayılmazsa bazı kısayollar çalışmaz.
-    let flags = |key: VIRTUAL_KEY| if key == VK_LWIN { KEYEVENTF_EXTENDEDKEY } else { Default::default() };
+    let flags = |key: VIRTUAL_KEY| if matches!(key, VK_LWIN | VK_LEFT | VK_RIGHT) { KEYEVENTF_EXTENDEDKEY } else { Default::default() };
     let down = keys.iter().map(|k| input(*k, 0, flags(*k)));
     let up = keys.iter().rev().map(|k| input(*k, 0, flags(*k) | KEYEVENTF_KEYUP));
     let inputs: Vec<INPUT> = down.chain(up).collect();

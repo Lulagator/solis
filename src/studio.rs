@@ -50,7 +50,7 @@ impl Page {
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren, sayfası.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config), Page);
 
-pub const SWITCHES: [Switch; 17] = [
+pub const SWITCHES: [Switch; 19] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }, Page::Bar),
@@ -72,6 +72,8 @@ pub const SWITCHES: [Switch; 17] = [
     ("\u{EA8F}", "Gelen bildirimler belirsin", "Aşağıda seçtiğin yerde birkaç saniye görünür", |c| c.show_news, |c| c.show_news = !c.show_news, Page::News),
     ("\u{E8BE}", "Hafif mod", "Süsler kıpırdamaz; enerji tasarrufu açıkken de böyledir", |c| c.calm, |c| c.calm = !c.calm, Page::Main),
     ("\u{E8BD}", "Simgelerde bildirim sayısı", "Uygulamaya bakınca kaybolur", |c| c.show_badges, |c| c.show_badges = !c.show_badges, Page::News),
+    ("\u{E896}", "İnen dosyalar adada belirsin", "Oradan açılır ya da istediğin yere sürüklenir", |c| c.show_downloads, |c| c.show_downloads = !c.show_downloads, Page::News),
+    ("\u{E7FC}", "Oyun modu", "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir", |c| c.game_mode, |c| c.game_mode = !c.game_mode, Page::News),
 ];
 
 #[derive(Clone, PartialEq)]
@@ -262,6 +264,10 @@ impl StudioBox {
         ui.on_redo(|| _ = with_app(|app| app.studio.step(app, 1)));
         ui.on_new_folder(|| _ = with_app(crate::folders::create));
         ui.on_open_file(|| _ = with_app(|app| app.edit_file("config.toml")));
+        ui.on_save_backup(crate::backup::save);
+        ui.on_load_backup(crate::backup::load);
+        ui.on_copy_code(|| _ = with_app(crate::backup::copy_code));
+        ui.on_wear_code(crate::backup::wear_copied);
         ui.on_record(|row| _ = with_app(|app| app.shortcuts.record(app, usize::try_from(row).ok())));
         ui.on_forget(|row| _ = with_app(|app| app.shortcuts.forget(app, row as usize)));
         ui.on_done(|| _ = with_app(|app| app.set_editing(false)));

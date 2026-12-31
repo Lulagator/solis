@@ -3370,3 +3370,132 @@ msgstr "Nur Symbole"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Die Leiste zeigt nur Apps; deine Widgets bleiben gespeichert und kommen mit einem anderen Stil zurück."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Dein Freund kann ihn auf der Seite Aussehen einfügen"
+
+msgid "Ayar yedeği"
+msgstr "Einstellungen sichern"
+
+msgid "Ayarların yedeklendi"
+msgstr "Deine Einstellungen sind gesichert"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Diese Datei ist keine Solis-Sicherung"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Dieser Text ist zu lang für einen QR-Code"
+
+msgid "Dosya indi"
+msgstr "Datei heruntergeladen"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Findet den QR-Code auf dem Bildschirm und öffnet oder kopiert den Inhalt. Das Bild verlässt deinen Computer nicht."
+
+msgid "Geri yükle"
+msgstr "Wiederherstellen"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Teile dein Aussehen mit einem kurzen Code. Kopiere den Code deines Freundes und klicke auf Anwenden."
+
+msgid "Göster"
+msgstr "Zeigen"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "WLAN-Passwort kopiert"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Der ganze Code muss sichtbar sein, vergrößere ihn etwas und versuche es erneut"
+
+msgid "Kod kopyalandı"
+msgstr "Code kopiert"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Macht aus dem kopierten Link oder Text einen QR-Code, den du mit dem Handy scannst."
+
+msgid "Masaüstleri"
+msgstr "Desktops"
+
+msgid "Masaüstü {}"
+msgstr "Desktop {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Deine Notizen und Aufgaben sind dabei, dein Mailkonto nicht."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Dort öffnen oder ziehen, wohin du willst"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Beim Spielen bleiben Benachrichtigungen stumm, danach kommt eine Übersicht"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Benachrichtigungen während des Spiels: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Kein QR-Code gefunden"
+
+msgid "QR kod oku"
+msgstr "QR-Code lesen"
+
+msgid "QR kod yap"
+msgstr "QR-Code erstellen"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Link aus dem QR-Code kopiert"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Text aus dem QR-Code kopiert"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Deine virtuellen Desktops nebeneinander. Klicke auf einen oder wechsle mit dem Mausrad."
+
+msgid "Solis yedeği"
+msgstr "Solis-Sicherung"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Dann wird daraus ein QR-Code"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Kein Design-Code gefunden"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Design-Code kopiert"
+
+msgid "Tema kodu"
+msgstr "Design-Code"
+
+msgid "Yedek alınamadı"
+msgstr "Sicherung fehlgeschlagen"
+
+msgid "Yedek yüklenemedi"
+msgstr "Sicherung konnte nicht geladen werden"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klicken zum Kopieren"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopiere zuerst den Code deines Freundes"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopiere zuerst einen Link oder Text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Heruntergeladen. Klicken zum Öffnen, halten zum Ziehen."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Downloads in der Insel zeigen"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "WLAN ohne Passwort"
+
+msgid "Giy"
+msgstr "Anwenden"
+
+msgid "Yedekle"
+msgstr "Sichern"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-Sicherung"

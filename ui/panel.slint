@@ -1,6 +1,9 @@
 import { Bezel, Theme, Motion, Icon, Mark, IconButton, Chip, Slider, Glass, Trail, DayPath, Daylight, Photo } from "theme.slint";
 import { Data } from "data.slint";
 import { PanelData, CardKind, CardBody } from "cards.slint";
+import { CardState } from "data.slint";
+import { SkyIcon } from "sky.slint";
+import { Art } from "art.slint";
 export { PanelData, CardKind }
 
 export struct CardItem {
@@ -138,6 +141,97 @@ component Horizon inherits Rectangle {
     }
 }
 
+// Tek kartın sırtı: kartın renginde bir şerit. Adı üstte, en önemli değeri
+// ortada kocaman, ek bilgisi altta. Uygulama gibi kullanılan kartta incelir.
+component Spine inherits Rectangle {
+    in property <CardItem> card;
+    in property <int> index;
+    in property <bool> slim;
+    property <CardState> state: PanelData.states[root.index];
+    property <CardKind> kind: card.kind;
+    // Kendi kadranı olan kartın değeri orada okunur.
+    property <bool> dial: root.kind == CardKind.air || root.kind == CardKind.water || root.kind == CardKind.pomodoro || root.kind == CardKind.timer || root.kind == CardKind.alarm
+        || root.kind == CardKind.workend || root.kind == CardKind.break || root.kind == CardKind.counter || root.kind == CardKind.stopwatch || root.kind == CardKind.devices || root.kind == CardKind.convert || root.kind == CardKind.year || root.kind == CardKind.hourly || root.kind == CardKind.music;
+    property <bool> kept: root.kind == CardKind.habits || root.kind == CardKind.profiles || root.kind == CardKind.shelf || root.kind == CardKind.snippets;
+    property <string> big: root.kind == CardKind.year ? root.state.title : root.dial ? "" : root.kind == CardKind.weather ? PanelData.weather-temperature : root.kind == CardKind.calendar ? PanelData.today : root.kind == CardKind.clock ? Data.time
+        : root.kind == CardKind.todos ? PanelData.todos-left : root.kept ? root.state.lines.length : root.kind == CardKind.system && root.state.lines.length > 0 ? root.state.lines[0].value : root.state.big;
+    property <string> head: root.kind == CardKind.weather && PanelData.weather-city != "" ? PanelData.weather-city : root.dial || root.kept || root.state.title == "" ? card.name : root.state.title;
+    property <string> note: root.kind == CardKind.weather ? PanelData.weather-text : root.kind == CardKind.calendar ? PanelData.weekday : root.kind == CardKind.clock ? Data.long-date
+        : root.kind == CardKind.todos ? PanelData.todo-day : root.kind == CardKind.system && root.state.lines.length > 0 ? root.state.lines[0].title
+        : root.kind == CardKind.hourly || root.kind == CardKind.air || root.kind == CardKind.devices || root.kind == CardKind.water || root.kind == CardKind.asset || root.kind == CardKind.music ? "" : root.state.sub;
+    property <bool> quiet: Theme.plain && card.hue < 1000;
+    property <color> ink: root.quiet ? Theme.text : Theme.on-tint(card.hue);
+    property <brush> paint: root.quiet ? Theme.hover : @linear-gradient(180deg, root.tone.brighter(8%) 0%, root.tone 45%, root.tone.darker(14%) 100%);
+    property <color> tone: Theme.tint(card.hue).with-alpha(Theme.glass ? 88% : 100%);
+    property <bool> sky: root.kind == CardKind.weather || root.kind == CardKind.hourly;
+    property <length> body: root.width - 22px;
+    // Çizim kart açılırken yerine düşer.
+    property <length> drop: 16px;
+    animate drop { duration: 380ms; easing: ease-out-back; }
+    init => { root.drop = 0px; }
+    clip: true;
+
+    // Kenarın arkasından görünen ikinci kat.
+    Path {
+        x: root.body + 7px;
+        y: -17px;
+        width: 14px;
+        height: root.height + 17px;
+        viewbox-width: 14;
+        viewbox-height: (root.height + 17px) / 1px;
+        clip: true;
+        commands: Art.edge(root.kind);
+        fill: root.quiet ? transparent : root.tone.with-alpha(32%);
+    }
+    Rectangle { x: root.body; width: 7px; background: root.quiet ? transparent : root.tone.with-alpha(32%); }
+    Rectangle { x: 0; width: root.body; background: root.paint; }
+    Path {
+        x: root.body;
+        y: 0;
+        width: 14px;
+        height: root.height;
+        viewbox-width: 14;
+        viewbox-height: root.height / 1px;
+        clip: true;
+        commands: Art.edge(root.kind);
+        fill: root.paint;
+    }
+    // Çizimin arkasındaki halkalar.
+    if !root.slim: Rectangle { x: (root.body - 104px) / 2; y: 50px; width: 104px; height: 104px; border-radius: 52px; background: root.ink.with-alpha(6%); }
+    if !root.slim: Rectangle { x: (root.body - 80px) / 2; y: 62px; width: 80px; height: 80px; border-radius: 40px; background: root.ink.with-alpha(7%); }
+    if root.sky: SkyIcon { x: (root.body - 78px) / 2; y: 63px - root.drop; width: 78px; height: 78px; sky: PanelData.weather-sky; }
+    if !root.sky: Image {
+        property <length> size: root.slim ? 34px : 72px;
+        x: (root.body - self.size) / 2;
+        y: (root.slim ? 16px : 66px) - root.drop;
+        width: self.size;
+        height: self.size;
+        source: Art.of(root.kind);
+    }
+    if !root.slim: Text { x: 13px; y: 14px; width: root.body - 14px; text: root.head; color: root.ink; font-size: 12.5px; font-weight: 700; wrap: word-wrap; max-height: 34px; overflow: elide; }
+    if !root.slim: VerticalLayout {
+        x: 13px;
+        y: 160px;
+        width: root.body - 14px;
+        height: root.height - 172px;
+        alignment: start;
+        spacing: 1px;
+        if root.big != "": Text {
+            text: root.big;
+            color: root.ink;
+            font-family: Theme.display;
+            font-size: root.big.character-count <= 3 ? 42px : root.big.character-count <= 5 ? 32px : root.big.character-count <= 8 ? 21px : 17px;
+            font-weight: 700;
+            letter-spacing: -0.6px;
+            wrap: word-wrap;
+            max-height: 56px;
+            overflow: elide;
+        }
+        if root.note != "": Text { text: root.note; color: root.ink; font-size: 12px; font-weight: 600; wrap: word-wrap; max-height: 34px; overflow: elide; }
+        if root.kind == CardKind.weather: Text { text: PanelData.weather-feels; color: root.ink.with-alpha(80%); font-size: 11px; wrap: word-wrap; }
+    }
+}
+
 // Adanın üstüne gelince açılan panel. Bir widget'a tıklanınca yalnızca o
 // widget'ın kartını gösterir (solo). Pencere sabit boyda ve saydam; içindeki
 // yüzey adanın boyundan başlayıp büyür.
@@ -165,8 +259,13 @@ export component Panel inherits Window {
     }
 
     property <bool> alone: root.solo >= 0;
+    init => { PanelData.spined = root.alone; }
+    changed alone => { PanelData.spined = self.alone; }
+    // Uygulama gibi kullanılan kartın sırtı ince olur, yer içeriğe kalır.
+    property <bool> slim: root.only == CardKind.notes || root.only == CardKind.mail || root.only == CardKind.inbox || root.only == CardKind.scenes || root.only == CardKind.agenda || root.only == CardKind.calculator;
+    property <length> spine: !root.alone ? 0px : root.slim ? 66px : 136px;
     // Dar ekranda kartlar daralır.
-    property <length> step: min(root.alone ? 238px : 232px, (root.wide - 18px) / (root.alone ? root.cards[root.solo].span : root.columns));
+    property <length> step: min(root.alone ? 238px : 232px, (root.wide - 18px - root.spine) / (root.alone ? root.cards[root.solo].span : root.columns));
     property <length> line: 300px;
     property <length> grid-height: max(1, root.rows) * root.line - 10px;
     // Kart seçme tepsisi; ekran kısaysa kartlara yer kalsın diye kısalır ve kayar.
@@ -174,7 +273,7 @@ export component Panel inherits Window {
     property <int> picks: root.columns + 1;
     property <length> tray-height: root.editing ? min(root.tray-full, 200px, max(98px, root.room - 444px - root.player)) + 10px : 0px;
     property <length> player: Data.media-active ? 98px : 0px;
-    property <length> full-width: root.alone ? root.cards[root.solo].span * root.step - 10px
+    property <length> full-width: root.alone ? root.cards[root.solo].span * root.step - 10px + root.spine
         : root.columns * root.step - 10px + 28px;
     // Uygulama gibi kullanılan kartlar tek başınayken daha uzundur.
     property <CardKind> only: root.cards[root.solo].kind;
@@ -217,10 +316,11 @@ export component Panel inherits Window {
             height: root.full-height;
             background: Theme.surface(card.hue);
             TouchArea { changed has-hover => { root.hover-changed(self.has-hover); } }
+            Spine { x: 0; width: root.spine; height: parent.height; card: parent.card; index: root.solo; slim: root.slim; }
             CardBody {
-                x: 16px;
+                x: root.spine + 12px;
                 y: 12px;
-                width: parent.width - 32px;
+                width: parent.width - root.spine - 28px;
                 height: parent.height - 26px;
                 kind: card.kind;
                 index: root.solo;
@@ -275,6 +375,9 @@ export component Panel inherits Window {
                         background: Theme.calm(card.hue);
                         border-width: root.editing ? 1.5px : 1px;
                         border-color: root.editing ? Theme.tint(card.hue).with-alpha(grip.pressed ? 100% : 45%) : Theme.edge;
+                        clip: true;
+                        // Aynı sırtın ince hali.
+                        Rectangle { x: 0; width: 5px; background: Theme.tint(card.hue); }
                         if !root.editing: Bezel { thin: true; corner: parent.border-radius; }
                         animate x, y { duration: grip.pressed ? 0ms : 240ms; easing: Motion.soft; }
 
@@ -330,7 +433,7 @@ export component Panel inherits Window {
                     }
                 }
                 // Aşağıda daha kart var.
-                Trail { x: parent.width + 4px; view: board.height; full: board.content-height; at: board.content-y; }
+                Trail { x: parent.width + 4px; view: board.height; full: board.content-height; at <=> board.content-y; }
                 }
 
                 if root.editing: Rectangle {
@@ -355,7 +458,7 @@ export component Panel inherits Window {
                             pick := TouchArea { clicked => { if (card.shown) { PanelData.card-removed(i); } else { PanelData.card-added(i); } } }
                         }
                     }
-                    Trail { x: parent.width + 5px; view: choices.height; full: choices.content-height; at: choices.content-y; }
+                    Trail { x: parent.width + 5px; view: choices.height; full: choices.content-height; at <=> choices.content-y; }
                 }
             }
         }

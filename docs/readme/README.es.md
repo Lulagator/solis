@@ -164,6 +164,16 @@ Guarda las aplicaciones que usas para estudiar, jugar o trabajar junto con su lu
 - °C o °F, km/h o mph.
 - Oculta un widget solo en una pantalla y activa la luz nocturna en cada pantalla por separado.
 
+### 🪄 Menos idas y vueltas
+
+- **Descargas en la isla.** Al terminar, el archivo aparece ahí. Haz clic para abrirlo o arrástralo adonde lo necesites.
+- **Códigos de acceso.** Si una notificación o un correo trae un código, lo copias con un clic. Solo se lee en tu PC.
+- **Escritorios virtuales en la barra.** Haz clic en uno o cambia con la rueda.
+- **Códigos QR.** Lee uno de la pantalla o convierte un enlace copiado en uno para tu móvil.
+- **Modo juego.** Las notificaciones callan mientras juegas a pantalla completa y después recibes un resumen.
+- **Barras de música que escuchan de verdad.** Se mueven con el sonido. No se graba nada, solo se lee su nivel.
+- **Códigos de tema y copia de ajustes.** Comparte tu aspecto con un código corto y guarda todos tus ajustes en un archivo.
+
 ### 🎄 Luces de Año Nuevo
 
 Una tira de lucecitas brilla a lo largo de la barra, una tras otra. Viene desactivada; el interruptor es **Efecto de Año Nuevo**, en **Aspecto**.

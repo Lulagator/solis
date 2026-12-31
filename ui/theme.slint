@@ -794,15 +794,34 @@ export component Field inherits Rectangle {
 export component Trail inherits Rectangle {
     in property <length> view;
     in property <length> full;
-    // Listenin `content-y` değeri.
-    in property <length> at;
+    // Listenin `content-y` değeri; iz sürüklenince o da değişir.
+    in-out property <length> at;
     in property <length> top;
+    property <length> grip;
     visible: root.full > root.view + 1px;
     width: 3px;
     height: max(24px, root.view * (root.view / max(root.full, 1px)));
     y: root.top + (root.view - self.height) * clamp(-root.at / max(root.full - root.view, 1px), 0, 1);
-    border-radius: 1.5px;
-    background: Theme.track;
+    Rectangle {
+        x: grab.pressed || grab.has-hover ? -2px : 0px;
+        width: parent.width - 2 * self.x;
+        border-radius: self.width / 2;
+        background: grab.pressed ? Theme.accent : grab.has-hover ? Theme.muted : Theme.track;
+        animate x, background { duration: 100ms; }
+    }
+    // İnce izi tutmak kolay olsun diye çevresi de sayılır.
+    grab := TouchArea {
+        // Sola az taşar: satırların sil düğmeleri hemen yanındadır.
+        x: -3px;
+        y: -3px;
+        width: 14px;
+        height: parent.height + 6px;
+        enabled: root.visible;
+        changed pressed => { if (self.pressed) { root.grip = self.mouse-y; } }
+        moved => {
+            if (root.view > root.height + 4px) { root.at = clamp(root.at - (self.mouse-y - root.grip) * ((root.full - root.view) / max(root.view - root.height, 1px)), root.view - root.full, 0px); }
+        }
+    }
 }
 
 // Oranı gösteren halka.

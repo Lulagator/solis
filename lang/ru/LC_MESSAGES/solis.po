@@ -3370,3 +3370,132 @@ msgstr "Только значки"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "На панели только приложения; виджеты сохранены и вернутся с другим стилем."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Друг может вставить его на странице «Вид»"
+
+msgid "Ayar yedeği"
+msgstr "Резервная копия настроек"
+
+msgid "Ayarların yedeklendi"
+msgstr "Настройки сохранены"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Этот файл не является копией Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Этот текст слишком длинный для QR-кода"
+
+msgid "Dosya indi"
+msgstr "Файл загружен"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Находит QR-код на экране и открывает или копирует содержимое. Изображение не покидает компьютер."
+
+msgid "Geri yükle"
+msgstr "Восстановить"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Поделитесь своим оформлением с помощью короткого кода. Скопируйте код друга и нажмите «Применить»."
+
+msgid "Göster"
+msgstr "Показать"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Пароль Wi-Fi скопирован"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Код должен быть виден целиком, немного увеличьте его и повторите"
+
+msgid "Kod kopyalandı"
+msgstr "Код скопирован"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Превращает скопированную ссылку или текст в QR-код для телефона."
+
+msgid "Masaüstleri"
+msgstr "Рабочие столы"
+
+msgid "Masaüstü {}"
+msgstr "Рабочий стол {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Заметки и задачи входят в копию, почтовый аккаунт нет."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Открывайте их там или перетаскивайте куда угодно"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Во время игры уведомления молчат, а потом приходит сводка"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Уведомлений во время игры: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR-код не найден"
+
+msgid "QR kod oku"
+msgstr "Прочитать QR-код"
+
+msgid "QR kod yap"
+msgstr "Создать QR-код"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Ссылка из QR-кода скопирована"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Текст из QR-кода скопирован"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Ваши виртуальные рабочие столы рядом. Нажмите или прокрутите для перехода."
+
+msgid "Solis yedeği"
+msgstr "Копия Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Затем он станет QR-кодом"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Код темы не найден"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Код темы скопирован"
+
+msgid "Tema kodu"
+msgstr "Код темы"
+
+msgid "Yedek alınamadı"
+msgstr "Не удалось создать копию"
+
+msgid "Yedek yüklenemedi"
+msgstr "Не удалось восстановить копию"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · нажмите, чтобы скопировать"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Сначала скопируйте код, присланный другом"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Сначала скопируйте ссылку или текст"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Загружено. Нажмите, чтобы открыть, удерживайте, чтобы перетащить."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Показывать загрузки на острове"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Сеть Wi-Fi без пароля"
+
+msgid "Giy"
+msgstr "Применить"
+
+msgid "Yedekle"
+msgstr "Сохранить"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Копия Solis"

@@ -3370,3 +3370,132 @@ msgstr "শুধু আইকন"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "বারে শুধু অ্যাপ দেখা যায়; উইজেটগুলো রাখা থাকে, অন্য স্টাইলে ফিরে আসে।"
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "আপনার বন্ধু এটি চেহারা পাতায় পেস্ট করতে পারে"
+
+msgid "Ayar yedeği"
+msgstr "সেটিংস ব্যাকআপ"
+
+msgid "Ayarların yedeklendi"
+msgstr "আপনার সেটিংস সংরক্ষিত হয়েছে"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "এই ফাইলটি Solis ব্যাকআপ নয়"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "QR কোডের জন্য লেখাটি খুব লম্বা"
+
+msgid "Dosya indi"
+msgstr "ফাইল ডাউনলোড হয়েছে"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "স্ক্রিনে QR কোড খুঁজে তার বিষয়বস্তু খোলে বা কপি করে। ছবি আপনার কম্পিউটার ছাড়ে না।"
+
+msgid "Geri yükle"
+msgstr "পুনরুদ্ধার"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "ছোট কোড দিয়ে আপনার চেহারা শেয়ার করুন। বন্ধুর কোড কপি করে প্রয়োগ চাপুন।"
+
+msgid "Göster"
+msgstr "দেখান"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "ওয়াই-ফাই পাসওয়ার্ড কপি হয়েছে"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "পুরো কোড দেখা যেতে হবে, একটু বড় করে আবার চেষ্টা করুন"
+
+msgid "Kod kopyalandı"
+msgstr "কোড কপি হয়েছে"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "কপি করা লিংক বা লেখাকে ফোনের জন্য QR কোডে বদলায়।"
+
+msgid "Masaüstleri"
+msgstr "ডেস্কটপ"
+
+msgid "Masaüstü {}"
+msgstr "ডেস্কটপ {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "আপনার নোট ও কাজ থাকে, মেইল অ্যাকাউন্ট থাকে না।"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "সেখানেই খুলুন বা যেখানে খুশি টেনে নিন"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "খেলার সময় বিজ্ঞপ্তি নীরব থাকে, পরে সারাংশ আসে"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "খেলার সময়ের বিজ্ঞপ্তি: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "কোনো QR কোড পাওয়া যায়নি"
+
+msgid "QR kod oku"
+msgstr "QR কোড পড়ুন"
+
+msgid "QR kod yap"
+msgstr "QR কোড তৈরি করুন"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR কোডের লিংক কপি হয়েছে"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR কোডের লেখা কপি হয়েছে"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "আপনার ভার্চুয়াল ডেস্কটপ পাশাপাশি। বদলাতে ক্লিক বা স্ক্রল করুন।"
+
+msgid "Solis yedeği"
+msgstr "Solis ব্যাকআপ"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "তারপর এটি QR কোড হয়ে যায়"
+
+msgid "Tema kodu bulunamadı"
+msgstr "কোনো থিম কোড পাওয়া যায়নি"
+
+msgid "Tema kodu kopyalandı"
+msgstr "থিম কোড কপি হয়েছে"
+
+msgid "Tema kodu"
+msgstr "থিম কোড"
+
+msgid "Yedek alınamadı"
+msgstr "ব্যাকআপ করা যায়নি"
+
+msgid "Yedek yüklenemedi"
+msgstr "ব্যাকআপ পুনরুদ্ধার করা যায়নি"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · কপি করতে ক্লিক করুন"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "আগে বন্ধুর পাঠানো কোড কপি করুন"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "আগে একটি লিংক বা লেখা কপি করুন"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "ডাউনলোড হয়েছে। খুলতে ক্লিক করুন, টানতে চেপে ধরুন।"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "ডাউনলোড আইল্যান্ডে দেখান"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "পাসওয়ার্ড ছাড়া ওয়াই-ফাই নেটওয়ার্ক"
+
+msgid "Giy"
+msgstr "প্রয়োগ"
+
+msgid "Yedekle"
+msgstr "সংরক্ষণ"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis ব্যাকআপ"

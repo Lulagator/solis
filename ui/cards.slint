@@ -73,6 +73,12 @@ export global PanelData {
 
     // Kart sırasına göre içerikler.
     in property <[CardState]> states;
+    // Kart sırtıyla duruyor: adı ve büyük değeri orada, içeride yinelenmez.
+    in-out property <bool> spined;
+    in property <string> today;
+    in property <string> weekday;
+    // Bitmemiş işlerin sayısı.
+    in property <int> todos-left;
     // Ondalık ayracı, hesap makinesinin tuşunda.
     in property <string> decimal: ",";
     // Kart ve satır sırası.
@@ -154,7 +160,7 @@ component WeatherCard inherits VerticalLayout {
         height: 24px;
         Title {
             horizontal-stretch: 1;
-            text: PanelData.weather-city == "" ? @tr("Hava durumu") : PanelData.weather-city;
+            text: PanelData.spined ? "" : PanelData.weather-city == "" ? @tr("Hava durumu") : PanelData.weather-city;
             overflow: elide;
         }
         if PanelData.weather-city != "": IconButton {
@@ -182,7 +188,7 @@ component WeatherCard inherits VerticalLayout {
         }
     }
     if !PanelData.weather-picking && PanelData.weather-city != "" && PanelData.weather-temperature != "": VerticalLayout {
-        HorizontalLayout {
+        if !PanelData.spined: HorizontalLayout {
             spacing: 12px;
             alignment: start;
             SkyIcon { sky: PanelData.weather-sky; width: 62px; height: 62px; }
@@ -196,13 +202,13 @@ component WeatherCard inherits VerticalLayout {
                 vertical-alignment: center;
             }
         }
-        Text { text: PanelData.weather-text; color: Theme.text; font-size: 13px; font-weight: 600; }
-        Text { text: PanelData.weather-feels; color: Theme.muted; font-size: 11px; }
+        if !PanelData.spined: Text { text: PanelData.weather-text; color: Theme.text; font-size: 13px; font-weight: 600; }
+        if !PanelData.spined: Text { text: PanelData.weather-feels; color: Theme.muted; font-size: 11px; }
         Rectangle { vertical-stretch: 1; }
         for day in PanelData.weather-days: HorizontalLayout {
-            height: 26px;
+            height: PanelData.spined ? 54px : 26px;
             Text {
-                width: 62px;
+                width: PanelData.spined ? 56px : 62px;
                 text: day.name;
                 color: Theme.muted;
                 font-size: 12px;
@@ -210,9 +216,19 @@ component WeatherCard inherits VerticalLayout {
                 overflow: elide;
             }
             SkyIcon { sky: day.sky; width: 22px; }
-            Rectangle { }
-            Text { width: 32px; text: day.high; color: Theme.text; font-size: 12px; font-weight: 600; horizontal-alignment: right; vertical-alignment: center; }
-            Text { width: 32px; text: day.low; color: Theme.muted; font-size: 12px; horizontal-alignment: right; vertical-alignment: center; }
+            Rectangle {
+                // Haftanın en soğuğundan en sıcağına, o günün payı.
+                if PanelData.spined: Rectangle {
+                    x: 10px;
+                    width: parent.width - 12px;
+                    height: 5px;
+                    border-radius: 2.5px;
+                    background: Theme.track;
+                    Rectangle { x: parent.width * day.from; width: max(5px, parent.width * (day.to - day.from)); height: 5px; border-radius: 2.5px; background: root.tint; }
+                }
+            }
+            Text { width: PanelData.spined ? 28px : 32px; text: day.high; color: Theme.text; font-size: 12px; font-weight: 600; horizontal-alignment: right; vertical-alignment: center; }
+            Text { width: PanelData.spined ? 28px : 32px; text: day.low; color: Theme.muted; font-size: 12px; horizontal-alignment: right; vertical-alignment: center; }
         }
     }
 }
@@ -223,7 +239,8 @@ component TodosCard inherits VerticalLayout {
     property <color> on-tint: Theme.on-tint(root.hue);
     spacing: 8px;
     HorizontalLayout {
-        height: 24px;
+        height: PanelData.spined ? 0px : 24px;
+        visible: !PanelData.spined;
         Title { horizontal-stretch: 1; text: @tr("Yapılacaklar"); }
         if PanelData.todo-day != "": Text {
             text: PanelData.todo-day;
@@ -248,7 +265,6 @@ component TodosCard inherits VerticalLayout {
             color: Theme.muted;
             font-size: 12px;
         }
-        Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
         flick := Flickable {
             interactive: false;
             content-height: max(self.height, list.preferred-height);
@@ -304,6 +320,7 @@ component TodosCard inherits VerticalLayout {
                 }
             }
         }
+        Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
     }
 }
 
@@ -382,7 +399,8 @@ component Header inherits HorizontalLayout {
     in property <string> title <=> name.text;
     in property <string> sub;
     in property <color> tint;
-    height: 24px;
+    height: PanelData.spined ? 0px : 24px;
+    visible: !PanelData.spined;
     name := Title { horizontal-stretch: 1; overflow: elide; }
     Text { text: root.sub; color: root.tint; font-size: 11px; font-weight: 600; vertical-alignment: center; }
 }
@@ -468,7 +486,7 @@ component Lines inherits Rectangle {
             }
         }
     }
-    Trail { x: root.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
+    Trail { x: root.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
 }
 
 // Yeni kartların ortak temeli: içerik `states` içinden gelir.
@@ -488,13 +506,14 @@ component ListCard inherits StateCard {
     in property <bool> browse: false;
     in property <bool> clickable: true;
     HorizontalLayout {
-        height: 24px;
-        Title { horizontal-stretch: 1; text: root.state.title != "" ? root.state.title : root.name; overflow: elide; }
-        if root.state.sub != "": Text { text: root.state.sub; color: root.tint; font-size: 11px; font-weight: 600; vertical-alignment: center; }
+        height: PanelData.spined && !root.browse ? 0px : 24px;
+        visible: !PanelData.spined || root.browse;
+        Title { horizontal-stretch: 1; text: PanelData.spined ? "" : root.state.title != "" ? root.state.title : root.name; overflow: elide; }
+        if root.state.sub != "" && !PanelData.spined: Text { text: root.state.sub; color: root.tint; font-size: 11px; font-weight: 600; vertical-alignment: center; }
         if root.browse: IconButton { size: 24px; glyph-size: 10px; glyph: "\u{E76B}"; tint: Theme.muted; clicked => { PanelData.card-action(root.index, 0); } }
         if root.browse: IconButton { size: 24px; glyph-size: 10px; glyph: "\u{E76C}"; tint: Theme.muted; clicked => { PanelData.card-action(root.index, 1); } }
     }
-    if root.state.big != "": Big { text: root.state.big; }
+    if root.state.big != "" && !PanelData.spined: Big { text: root.state.big; }
     Lines {
         vertical-stretch: 1;
         card: root.index;
@@ -649,7 +668,7 @@ component AgendaCard inherits StateCard {
                         }
                     }
                 }
-                Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
+                Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
             }
         }
     }
@@ -679,25 +698,25 @@ component ClockCard inherits StateCard {
         alignment: center;
         ClockFace { width: min(186px, root.width); large: true; hour: Data.hour; minute: Data.minute; second: Data.second; tint: root.tint; }
     }
-    Text { text: Data.time; color: Theme.text; font-size: 22px; font-weight: 600; horizontal-alignment: center; }
-    Soft { text: Data.long-date; font-size: 12px; horizontal-alignment: center; }
+    if !PanelData.spined: Text { text: Data.time; color: Theme.text; font-size: 22px; font-weight: 600; horizontal-alignment: center; }
+    if !PanelData.spined: Soft { text: Data.long-date; font-size: 12px; horizontal-alignment: center; }
 }
 
 component SunCard inherits StateCard {
-    Title { height: 24px; text: root.name; }
+    Title { height: PanelData.spined ? 0px : 24px; visible: !PanelData.spined; text: root.name; }
     Rectangle {
         height: 96px;
         clip: true;
         DayPath { x: (parent.width - self.width) / 2; width: min(196px, parent.width); horizon: 88px; sun: Data.sun; night: Data.night; }
         Rectangle { y: 88px; height: 1px; background: Theme.muted.with-alpha(35%); }
-        Text { y: 50px; text: root.state.big; color: Theme.text; font-size: 17px; font-weight: 600; }
+        if !PanelData.spined: Text { y: 50px; text: root.state.big; color: Theme.text; font-size: 17px; font-weight: 600; }
     }
     Lines { vertical-stretch: 1; card: root.index; lines: root.state.lines; tint: root.tint; clickable: false; }
     if root.state.note != "" && root.state.lines.length == 0: Soft { text: root.state.note; wrap: word-wrap; horizontal-alignment: center; }
 }
 
 component MoonCard inherits StateCard {
-    Title { height: 24px; text: root.name; }
+    Title { height: PanelData.spined ? 0px : 24px; visible: !PanelData.spined; text: root.name; }
     HorizontalLayout {
         alignment: center;
         MoonFace {
@@ -707,7 +726,7 @@ component MoonCard inherits StateCard {
             light: @radial-gradient(circle, #fffdf4 0%, #d9d6e8 100%);
         }
     }
-    Text { text: root.state.big; color: Theme.text; font-size: 18px; font-weight: 600; horizontal-alignment: center; }
+    if !PanelData.spined: Text { text: root.state.big; color: Theme.text; font-size: 18px; font-weight: 600; horizontal-alignment: center; }
     Lines { vertical-stretch: 1; card: root.index; lines: root.state.lines; tint: root.tint; clickable: false; }
 }
 
@@ -807,7 +826,7 @@ component HourlyCard inherits StateCard {
 }
 
 component GaugeCard inherits StateCard {
-    Title { height: 24px; text: root.name; }
+    Title { height: PanelData.spined ? 0px : 24px; visible: !PanelData.spined; text: root.name; }
     Rectangle {
         height: 128px;
         Ring { size: 120px; thickness: 8; value: root.state.value; tint: root.state.warn ? Theme.warning : root.tint; }
@@ -965,7 +984,6 @@ component KeepCard inherits StateCard {
         vertical-stretch: 1;
         clip: true;
         if root.state.lines.length == 0: Soft { width: 100%; text: root.state.note; wrap: word-wrap; horizontal-alignment: center; }
-        Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
         flick := Flickable {
             interactive: false;
             content-height: max(self.height, list.preferred-height);
@@ -1012,6 +1030,7 @@ component KeepCard inherits StateCard {
                 }
             }
         }
+        Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
     }
     if root.state.actions.length > 0: HorizontalLayout {
         spacing: 6px;
@@ -1084,7 +1103,7 @@ component ScenesCard inherits StateCard {
                 drop := IconButton { visible: parent.over; label: @tr("Sil"); x: parent.width - 28px; y: 76px; size: 23px; glyph-size: 10px; glyph: "\u{E711}"; tint: Theme.muted; clicked => { PanelData.card-action(root.index, 100 + i); } }
             }
         }
-        Trail { x: parent.width - 3px; view: shelf.height; full: shelf.content-height; at: shelf.content-y; }
+        Trail { x: parent.width - 3px; view: shelf.height; full: shelf.content-height; at <=> shelf.content-y; }
     }
     if !PanelData.scene-draft: now := Field {
         accent: root.tint;
@@ -1177,7 +1196,7 @@ component ScenesCard inherits StateCard {
                         if app.on: Icon { x: parent.width - 18px; text: "\u{E73E}"; font-size: 10px; color: root.tint; }
                     }
                 }
-                Trail { x: parent.width - 3px; view: apps.height; full: apps.content-height; at: apps.content-y; }
+                Trail { x: parent.width - 3px; view: apps.height; full: apps.content-height; at <=> apps.content-y; }
             }
         }
     }
@@ -1305,7 +1324,7 @@ component NotesCard inherits StateCard {
                         }
                     }
                 }
-                Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
+                Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
             }
             if root.state.warn: Chip { text: @tr("Geri al"); clicked => { PanelData.card-action(root.index, 3); } }
         }
@@ -1376,7 +1395,7 @@ component NotesCard inherits StateCard {
                 mouse-cursor: MouseCursor.text;
                 clicked => { PanelData.wants-keyboard(); note.focus(); }
             }
-            Trail { x: parent.width - 5px; view: scroll.height; top: 36px; full: scroll.content-height; at: scroll.content-y; }
+            Trail { x: parent.width - 5px; view: scroll.height; top: 36px; full: scroll.content-height; at <=> scroll.content-y; }
             if root.has-list: VerticalLayout {
                 x: 8px;
                 y: scroll.y + scroll.height + 4px;
@@ -1416,7 +1435,7 @@ component NotesCard inherits StateCard {
                             }
                         }
                     }
-                    Trail { x: parent.width - 3px; view: items.height; full: items.content-height; at: items.content-y; }
+                    Trail { x: parent.width - 3px; view: items.height; full: items.content-height; at <=> items.content-y; }
                 }
                 Entry {
                     height: 28px;
@@ -1546,7 +1565,7 @@ component CalculatorCard inherits StateCard {
 }
 
 component WaterCard inherits StateCard {
-    Title { height: 24px; text: root.name; }
+    Title { height: PanelData.spined ? 0px : 24px; visible: !PanelData.spined; text: root.name; }
     Rectangle {
         vertical-stretch: 1;
         Rectangle {
@@ -1599,7 +1618,7 @@ component SystemCard inherits StateCard {
 
 // Bağlı cihaz büyük, kalanlar altta.
 component DevicesCard inherits StateCard {
-    Title { height: 24px; text: root.name; }
+    Title { height: PanelData.spined ? 0px : 24px; visible: !PanelData.spined; text: root.name; }
     if root.state.title != "": Rectangle {
         height: 136px;
         Ring { y: 0px; size: 96px; thickness: 6; value: root.state.value; tint: root.state.warn ? Theme.warning : root.tint; }
@@ -1628,8 +1647,8 @@ component AssetCard inherits StateCard {
         height: 58px;
         VerticalLayout {
             horizontal-stretch: 1;
-            Title { text: root.state.title; height: 20px; }
-            Big { text: root.state.big; font-size: 28px; }
+            Title { text: PanelData.spined ? "" : root.state.title; height: 20px; }
+            if !PanelData.spined: Big { text: root.state.big; font-size: 28px; }
         }
         VerticalLayout {
             alignment: center;
@@ -1780,7 +1799,7 @@ component Paper inherits Rectangle {
         }
     }
     if !input.has-focus: TouchArea { mouse-cursor: MouseCursor.text; clicked => { PanelData.wants-keyboard(); input.focus(); } }
-    Trail { x: parent.width - 4px; view: scroll.height; full: scroll.content-height; at: scroll.content-y; }
+    Trail { x: parent.width - 4px; view: scroll.height; full: scroll.content-height; at <=> scroll.content-y; }
 }
 
 component MailCard inherits StateCard {
@@ -1867,7 +1886,7 @@ component MailCard inherits StateCard {
                     }
                 }
             }
-            Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
+            Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
         }
         Rectangle {
             horizontal-stretch: 1;
@@ -2001,7 +2020,7 @@ component InboxCard inherits StateCard {
                 }
             }
         }
-        Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at: flick.content-y; }
+        Trail { x: parent.width - 3px; view: flick.height; full: flick.content-height; at <=> flick.content-y; }
     }
 }
 

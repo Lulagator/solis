@@ -10,6 +10,7 @@ use std::time::Duration;
 
 use slint::{ModelRc, Timer, TimerMode, VecModel};
 use windows::Win32::Foundation::{HWND, S_OK};
+use windows::Win32::Media::Audio::Endpoints::IAudioMeterInformation;
 use windows::Win32::Media::Audio::*;
 use windows::Win32::System::Com::{CLSCTX_ALL, COINIT_MULTITHREADED, CoCreateInstance, CoInitializeEx, CoUninitialize};
 use windows::core::{BOOL, GUID, Interface, PCWSTR, Ref, Result, implement};
@@ -299,6 +300,15 @@ fn run(send: &Sender<Message>, receive: Receiver<Message>, on_change: impl Fn(St
             set(&opened.1, path, if voice.muted { 0.0 } else { voice.volume } + nudge);
         }
     }
+}
+
+/// Müziği çalan uygulamanın o anki ses yüksekliğini söyleyenler.
+pub fn meters(id: &str) -> Vec<IAudioMeterInformation> {
+    let Ok(devices) = (unsafe { CoCreateInstance::<_, IMMDeviceEnumerator>(&MMDeviceEnumerator, None, CLSCTX_ALL) }) else { return Vec::new() };
+    let (send, _receive) = channel();
+    let (_watched, sessions) = open(&devices, &send, &mut HashMap::new());
+    let Some(path) = owner(id, &sessions) else { return Vec::new() };
+    sessions.iter().filter(|s| s.path == path).filter_map(|s| s.control.cast().ok()).collect()
 }
 
 fn set(sessions: &[Session], path: &str, to: f32) {

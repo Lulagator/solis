@@ -317,6 +317,10 @@ export component Studio inherits Window {
     callback redo();
     callback new-folder();
     callback open-file();
+    callback save-backup();
+    callback load-backup();
+    callback copy-code();
+    callback wear-code();
     callback done();
 
     public function reset() {
@@ -540,9 +544,8 @@ export component Studio inherits Window {
                 }
             }
         }
-        if root.page == 0: Trail { x: parent.width - 12px; top: shelf.y; view: shelf.height; full: shelf.content-height; at: shelf.content-y; }
+        if root.page == 0: Trail { x: parent.width - 12px; top: shelf.y; view: shelf.height; full: shelf.content-height; at <=> shelf.content-y; }
 
-        if root.page != 0: Trail { x: parent.width - 12px; top: root.sheet-y; view: root.height - root.sheet-y - 16px; full: root.sheet-full; at: root.sheet-at; }
         if root.page != 0: sheet := Flickable {
             x: root.sheet-x;
             y: root.sheet-y;
@@ -660,6 +663,15 @@ export component Studio inherits Window {
                         }
                         theme-touch := TouchArea { clicked => { root.pick-theme(i); } }
                     }
+                }
+
+                if root.page == 1: Setting {
+                    glyph: "\u{E790}";
+                    name: @tr("Tema kodu");
+                    detail: @tr("Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas.");
+                    taken: 236px;
+                    Chip { x: parent.width - 236px; width: 110px; text: @tr("Kopyala"); clicked => { root.copy-code(); } }
+                    Chip { x: parent.width - 118px; width: 110px; text: @tr("Giy"); clicked => { root.wear-code(); } }
                 }
 
                 // Bar: hazır görünüşü, yeri, biçimi.
@@ -841,6 +853,14 @@ export component Studio inherits Window {
                     }
                 }
                 if root.page == 5: Setting {
+                    glyph: "\u{E8F7}";
+                    name: @tr("Ayar yedeği");
+                    detail: @tr("Notların ve yapılacakların da içinde olur, posta hesabın olmaz.");
+                    taken: 236px;
+                    Chip { x: parent.width - 236px; width: 110px; text: @tr("Yedekle"); clicked => { root.save-backup(); } }
+                    Chip { x: parent.width - 118px; width: 110px; text: @tr("Geri yükle"); clicked => { root.load-backup(); } }
+                }
+                if root.page == 5: Setting {
                     glyph: "\u{E8A5}";
                     tint: Theme.muted;
                     name: @tr("Ayar dosyasını aç");
@@ -850,6 +870,7 @@ export component Studio inherits Window {
                 }
             }
         }
+        if root.page != 0: Trail { x: parent.width - 12px; top: root.sheet-y; view: root.height - root.sheet-y - 16px; full: root.sheet-full; at <=> root.sheet-at; }
         Bezel { corner: parent.border-radius; }
     }
     property <string> search-text: find.text;

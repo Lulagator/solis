@@ -3370,3 +3370,132 @@ msgstr "فقط نمادها"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "نوار فقط برنامه‌ها را نشان می‌دهد؛ ابزارک‌هایت می‌مانند و با سبک دیگر برمی‌گردند."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "دوستت می‌تواند آن را در صفحه ظاهر بچسباند"
+
+msgid "Ayar yedeği"
+msgstr "پشتیبان تنظیمات"
+
+msgid "Ayarların yedeklendi"
+msgstr "تنظیماتت ذخیره شد"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "این فایل پشتیبان Solis نیست"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "این متن برای کد QR خیلی بلند است"
+
+msgid "Dosya indi"
+msgstr "فایل دانلود شد"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "کد QR روی صفحه را پیدا می‌کند و محتوایش را باز یا کپی می‌کند. تصویر از رایانه‌ات خارج نمی‌شود."
+
+msgid "Geri yükle"
+msgstr "بازیابی"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "ظاهرت را با یک کد کوتاه به اشتراک بگذار. کد دوستت را کپی کن و اعمال را بزن."
+
+msgid "Göster"
+msgstr "نمایش"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "گذرواژه وای‌فای کپی شد"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "کد باید کامل دیده شود، کمی بزرگش کن و دوباره امتحان کن"
+
+msgid "Kod kopyalandı"
+msgstr "کد کپی شد"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "پیوند یا متن کپی‌شده را به کد QR برای تلفن تبدیل می‌کند."
+
+msgid "Masaüstleri"
+msgstr "میزکارها"
+
+msgid "Masaüstü {}"
+msgstr "میزکار {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "یادداشت‌ها و کارهایت در آن هست، حساب ایمیلت نیست."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "همان‌جا باز کن یا هر جا خواستی بکش"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "هنگام بازی اعلان‌ها ساکت‌اند و بعد خلاصه می‌گیری"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "اعلان‌ها هنگام بازی: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "کد QR پیدا نشد"
+
+msgid "QR kod oku"
+msgstr "خواندن کد QR"
+
+msgid "QR kod yap"
+msgstr "ساخت کد QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "پیوند کد QR کپی شد"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "متن کد QR کپی شد"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "میزکارهای مجازی‌ات کنار هم. برای جابه‌جایی کلیک یا اسکرول کن."
+
+msgid "Solis yedeği"
+msgstr "پشتیبان Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "سپس به کد QR تبدیل می‌شود"
+
+msgid "Tema kodu bulunamadı"
+msgstr "کد پوسته پیدا نشد"
+
+msgid "Tema kodu kopyalandı"
+msgstr "کد پوسته کپی شد"
+
+msgid "Tema kodu"
+msgstr "کد پوسته"
+
+msgid "Yedek alınamadı"
+msgstr "پشتیبان گرفته نشد"
+
+msgid "Yedek yüklenemedi"
+msgstr "پشتیبان بازیابی نشد"
+
+msgid "{} · tıkla, kopyala"
+msgstr "‏{} · برای کپی کلیک کن"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "اول کدی را که دوستت فرستاده کپی کن"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "اول یک پیوند یا متن کپی کن"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "دانلود شد. برای باز کردن کلیک کن، برای کشیدن نگه دار."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "نمایش دانلودها در جزیره"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "شبکه وای‌فای بدون گذرواژه"
+
+msgid "Giy"
+msgstr "اعمال"
+
+msgid "Yedekle"
+msgstr "ذخیره"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "پشتیبان Solis"

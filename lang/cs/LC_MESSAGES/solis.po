@@ -3370,3 +3370,132 @@ msgstr "Jen ikony"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Lišta ukazuje jen aplikace; widgety zůstanou uložené a vrátí se s jiným stylem."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Kamarád ho může vložit na stránce Vzhled"
+
+msgid "Ayar yedeği"
+msgstr "Záloha nastavení"
+
+msgid "Ayarların yedeklendi"
+msgstr "Nastavení je zálohováno"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Tento soubor není záloha Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Tento text je pro QR kód příliš dlouhý"
+
+msgid "Dosya indi"
+msgstr "Soubor stažen"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Najde QR kód na obrazovce a otevře nebo zkopíruje jeho obsah. Obrázek neopustí váš počítač."
+
+msgid "Geri yükle"
+msgstr "Obnovit"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Sdílejte svůj vzhled krátkým kódem. Zkopírujte kód kamaráda a klikněte na Použít."
+
+msgid "Göster"
+msgstr "Zobrazit"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Heslo k Wi-Fi zkopírováno"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kód musí být vidět celý, trochu ho zvětšete a zkuste to znovu"
+
+msgid "Kod kopyalandı"
+msgstr "Kód zkopírován"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Změní zkopírovaný odkaz nebo text na QR kód pro telefon."
+
+msgid "Masaüstleri"
+msgstr "Plochy"
+
+msgid "Masaüstü {}"
+msgstr "Plocha {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Poznámky a úkoly jsou součástí, e-mailový účet ne."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Otevřete je tam nebo přetáhněte, kam chcete"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Během hry jsou oznámení ztlumená, potom dostanete přehled"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Oznámení během hry: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Žádný QR kód nenalezen"
+
+msgid "QR kod oku"
+msgstr "Přečíst QR kód"
+
+msgid "QR kod yap"
+msgstr "Vytvořit QR kód"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Odkaz z QR kódu zkopírován"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Text z QR kódu zkopírován"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Vaše virtuální plochy vedle sebe. Přepněte kliknutím nebo kolečkem."
+
+msgid "Solis yedeği"
+msgstr "Záloha Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Pak se změní na QR kód"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Kód motivu nenalezen"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Kód motivu zkopírován"
+
+msgid "Tema kodu"
+msgstr "Kód motivu"
+
+msgid "Yedek alınamadı"
+msgstr "Zálohu se nepodařilo vytvořit"
+
+msgid "Yedek yüklenemedi"
+msgstr "Zálohu se nepodařilo obnovit"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kliknutím zkopírujete"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Nejdřív zkopírujte kód od kamaráda"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Nejdřív zkopírujte odkaz nebo text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Staženo. Kliknutím otevřete, podržením přetáhnete."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Zobrazovat stažené soubory na ostrově"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Síť Wi-Fi bez hesla"
+
+msgid "Giy"
+msgstr "Použít"
+
+msgid "Yedekle"
+msgstr "Zálohovat"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Záloha Solis"

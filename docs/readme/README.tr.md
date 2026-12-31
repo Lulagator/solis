@@ -164,6 +164,16 @@ Ders, oyun ya da iş için kullandığın uygulamaları ekrandaki yerleriyle kay
 - °C ya da °F, km/sa ya da mil/sa.
 - Bir widget’ı yalnızca bir ekranda gizleyebilir, gece ışığını her ekranda ayrı açabilirsin.
 
+### 🪄 Daha az koşturma
+
+- **İnen dosyalar adada.** İndirme bitince dosya adada belirir. Tıkla aç ya da tutup istediğin yere sürükle.
+- **Giriş kodları.** Bildirimle ya da postayla kod gelince tek tıkla kopyalarsın. Kod yalnızca bilgisayarında okunur.
+- **Sanal masaüstleri barda.** Birine tıkla ya da tekerlekle geç.
+- **QR kodlar.** Ekrandaki kodu oku ya da kopyaladığın bağlantıyı telefonun için koda çevir.
+- **Oyun modu.** Tam ekran oynarken bildirimler susar, çıkınca bir özet gelir.
+- **Gerçekten dinleyen müzik çubukları.** Çalan sesle birlikte oynarlar. Ses kaydedilmez, yalnızca düzeyi okunur.
+- **Tema kodu ve ayar yedeği.** Görünüşünü kısa bir kodla paylaş, bütün ayarlarını tek dosyada sakla.
+
 ### 🎄 Yılbaşı ışıkları
 
 Barın üstünde küçük ışıklar sırayla yanıp söner. Normalde kapalıdır; canın isteyince **Görünüm** sekmesindeki **Yılbaşı efekti** ile aç.

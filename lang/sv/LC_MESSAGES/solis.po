@@ -3370,3 +3370,132 @@ msgstr "Bara ikoner"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Fältet visar bara appar; dina widgetar sparas och kommer tillbaka med en annan stil."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Din vän kan klistra in den på sidan Utseende"
+
+msgid "Ayar yedeği"
+msgstr "Säkerhetskopia av inställningar"
+
+msgid "Ayarların yedeklendi"
+msgstr "Dina inställningar är sparade"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Filen är inte en Solis-kopia"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Texten är för lång för en QR-kod"
+
+msgid "Dosya indi"
+msgstr "Fil hämtad"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Hittar QR-koden på skärmen och öppnar eller kopierar innehållet. Bilden lämnar inte din dator."
+
+msgid "Geri yükle"
+msgstr "Återställ"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Dela ditt utseende med en kort kod. Kopiera din väns kod och klicka på Använd."
+
+msgid "Göster"
+msgstr "Visa"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-lösenord kopierat"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Hela koden måste synas, förstora den lite och försök igen"
+
+msgid "Kod kopyalandı"
+msgstr "Kod kopierad"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Gör om den kopierade länken eller texten till en QR-kod för telefonen."
+
+msgid "Masaüstleri"
+msgstr "Skrivbord"
+
+msgid "Masaüstü {}"
+msgstr "Skrivbord {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Dina anteckningar och uppgifter är med, men inte ditt e-postkonto."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Öppna dem där eller dra dem vart du vill"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Aviseringar är tysta medan du spelar, sedan får du en sammanfattning"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Aviseringar medan du spelade: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Ingen QR-kod hittades"
+
+msgid "QR kod oku"
+msgstr "Läs QR-kod"
+
+msgid "QR kod yap"
+msgstr "Skapa QR-kod"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Länk från QR-koden kopierad"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Text från QR-koden kopierad"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Dina virtuella skrivbord sida vid sida. Klicka på ett eller rulla för att byta."
+
+msgid "Solis yedeği"
+msgstr "Solis-kopia"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Sedan blir det en QR-kod"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Ingen temakod hittades"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Temakod kopierad"
+
+msgid "Tema kodu"
+msgstr "Temakod"
+
+msgid "Yedek alınamadı"
+msgstr "Kopian kunde inte skapas"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopian kunde inte återställas"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klicka för att kopiera"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopiera först koden från din vän"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopiera först en länk eller text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Hämtad. Klicka för att öppna, håll för att dra."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Visa hämtade filer i ön"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi-nätverk utan lösenord"
+
+msgid "Giy"
+msgstr "Använd"
+
+msgid "Yedekle"
+msgstr "Spara"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-kopia"

@@ -3370,3 +3370,132 @@ msgstr "Csak ikonok"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "A sávon csak alkalmazások látszanak; a widgetjeid megmaradnak, és más stílussal visszatérnek."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "A barátod a(z) Megjelenés oldalon illesztheti be"
+
+msgid "Ayar yedeği"
+msgstr "Beállítások mentése"
+
+msgid "Ayarların yedeklendi"
+msgstr "A beállításaid el vannak mentve"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Ez a fájl nem Solis-mentés"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Ez a szöveg túl hosszú egy QR-kódhoz"
+
+msgid "Dosya indi"
+msgstr "Fájl letöltve"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Megkeresi a képernyőn lévő QR-kódot, és megnyitja vagy kimásolja a tartalmát. A kép nem hagyja el a gépedet."
+
+msgid "Geri yükle"
+msgstr "Visszaállítás"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Oszd meg a megjelenésed egy rövid kóddal. Másold ki a barátod kódját, és nyomd meg: Alkalmaz."
+
+msgid "Göster"
+msgstr "Mutatás"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-jelszó kimásolva"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "A teljes kódnak látszania kell, nagyítsd fel kicsit, és próbáld újra"
+
+msgid "Kod kopyalandı"
+msgstr "Kód kimásolva"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "A kimásolt linkből vagy szövegből QR-kódot készít a telefonodhoz."
+
+msgid "Masaüstleri"
+msgstr "Asztalok"
+
+msgid "Masaüstü {}"
+msgstr "{}. asztal"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "A jegyzeteid és teendőid benne vannak, a levelezőfiókod nincs."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Nyisd meg ott, vagy húzd, ahová szeretnéd"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Játék közben az értesítések némák, utána összefoglalót kapsz"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Értesítések játék közben: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Nem található QR-kód"
+
+msgid "QR kod oku"
+msgstr "QR-kód olvasása"
+
+msgid "QR kod yap"
+msgstr "QR-kód készítése"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "A QR-kód linkje kimásolva"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "A QR-kód szövege kimásolva"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Virtuális asztalaid egymás mellett. Kattints vagy görgess a váltáshoz."
+
+msgid "Solis yedeği"
+msgstr "Solis-mentés"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Utána QR-kód lesz belőle"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Nem található témakód"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Témakód kimásolva"
+
+msgid "Tema kodu"
+msgstr "Témakód"
+
+msgid "Yedek alınamadı"
+msgstr "A mentés nem sikerült"
+
+msgid "Yedek yüklenemedi"
+msgstr "A mentést nem sikerült visszaállítani"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kattints a másoláshoz"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Előbb másold ki a barátod kódját"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Előbb másolj ki egy linket vagy szöveget"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Letöltve. Kattints a megnyitáshoz, tartsd lenyomva a húzáshoz."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Letöltések mutatása a szigeten"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Jelszó nélküli Wi-Fi-hálózat"
+
+msgid "Giy"
+msgstr "Alkalmaz"
+
+msgid "Yedekle"
+msgstr "Mentés"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-mentés"

@@ -43,7 +43,12 @@ fn list(folder: PathBuf, keep: impl Fn(&str) -> Option<String>, limit: usize) ->
 }
 
 pub fn downloads(limit: usize) -> Vec<File> {
-    known(&FOLDERID_Downloads).map(|folder| list(folder, finished_download, limit)).unwrap_or_default()
+    known(&FOLDERID_Downloads).map(|folder| finished_in(folder, limit)).unwrap_or_default()
+}
+
+/// Klasördeki inmesi bitmiş dosyalar, en yenisi başta.
+pub fn finished_in(folder: PathBuf, limit: usize) -> Vec<File> {
+    list(folder, finished_download, limit)
 }
 
 /// Windows her açılan dosya için bir kısayol bırakır; kısayolu açmak dosyayı açar.

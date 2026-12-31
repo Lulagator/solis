@@ -4,7 +4,7 @@
 use std::cell::{Cell, RefCell};
 use std::time::Duration;
 
-use slint::{Image, Timer, TimerMode};
+use slint::{ComponentHandle, Image, Timer, TimerMode};
 
 use crate::config::NewsPlace;
 use crate::widgets::Kind;
@@ -20,6 +20,10 @@ pub struct Live {
     timer: Timer,
     /// Görünen habere tıklanınca yapılacak iş.
     action: RefCell<Option<Action>>,
+    /// Haberden tutulup sürüklenebilecek dosya.
+    carried: RefCell<Option<String>>,
+    /// Kaçırılmaması gereken haber ekranda; ötekiler onu silmesin.
+    held: Cell<bool>,
     /// Kaçıncı haber; geç gelen simge başkasının üstüne konmasın.
     turn: Cell<u32>,
 }
@@ -36,12 +40,14 @@ impl Live {
 
     fn put(&self, app: &App, flash: Flash, stay: Duration) {
         self.turn.set(self.turn.get().wrapping_add(1));
+        self.carried.take();
+        self.held.set(false);
         app.each_data(|data| data.set_flash(flash.clone()));
         self.timer.start(TimerMode::SingleShot, stay, || _ = with_app(|app| app.live.clear(app)));
     }
 
     pub fn level(&self, app: &App, glyph: &str, level: f32) -> bool {
-        if !Self::has_room(app) {
+        if self.held.get() || !Self::has_room(app) {
             return false;
         }
         self.action.take();
@@ -51,15 +57,19 @@ impl Live {
     }
 
     /// `program` verilirse simgesi işaretin yerine geçer.
-    pub fn news(&self, app: &App, mut flash: Flash, program: Option<String>, action: Option<Action>) -> bool {
-        let config = app.bar.config();
-        if !(config.show_news && config.news_place == NewsPlace::Bar && Self::has_room(app)) {
+    pub fn news(&self, app: &App, flash: Flash, program: Option<String>, action: Option<Action>) -> bool {
+        app.bar.config().show_news && self.offer(app, flash, program, action, NEWS)
+    }
+
+    /// Kendi ayarı olan ya da ekranda daha uzun kalması gereken haber.
+    pub fn offer(&self, app: &App, mut flash: Flash, program: Option<String>, action: Option<Action>, stay: Duration) -> bool {
+        if self.held.get() || app.bar.config().news_place != NewsPlace::Bar || !Self::has_room(app) {
             return false;
         }
         if flash.title.is_empty() {
             flash.title = std::mem::take(&mut flash.text);
         }
-        self.put(app, Flash { kind: 2, ..flash }, NEWS);
+        self.put(app, Flash { kind: 2, ..flash }, stay);
         self.action.replace(action);
         if let Some(program) = program {
             let turn = self.turn.get();
@@ -76,6 +86,31 @@ impl Live {
         true
     }
 
+    /// Giriş kodu: süresi dolana kadar başka haber üstüne gelmez, yalnız yeni kod gelir.
+    pub fn hold(&self, app: &App, flash: Flash, action: Option<Action>, stay: Duration) -> bool {
+        let before = self.held.replace(false);
+        let shown = self.offer(app, flash, None, action, stay);
+        self.held.set(shown || before);
+        shown
+    }
+
+    /// Görünen haber tutulup sürüklenince bu dosya gider.
+    pub fn carry(&self, path: String) {
+        self.carried.replace(Some(path));
+    }
+
+    /// Bırakılana kadar dönmez.
+    pub fn drag(&self, app: &App) {
+        let Some(path) = self.carried.take() else { return };
+        self.timer.stop();
+        let turn = self.turn.get();
+        app.here_ui(|ui| _ = crate::shelf::drag_out(app.here().hwnd(), ui.window(), &path));
+        // Sürüklerken yeni bir haber geldiyse o kalır.
+        if self.turn.get() == turn {
+            self.clear(app);
+        }
+    }
+
     pub fn clicked(&self, app: &App) {
         let action = self.action.take();
         self.clear(app);
@@ -87,6 +122,8 @@ impl Live {
     fn clear(&self, app: &App) {
         self.timer.stop();
         self.action.take();
+        self.carried.take();
+        self.held.set(false);
         self.turn.set(self.turn.get().wrapping_add(1));
         // Yazılar kalır ki kapanırken boşalmasın.
         app.each_data(|data| data.set_flash(Flash { kind: 0, ..data.get_flash() }));

@@ -45,6 +45,8 @@ pub struct Hiding {
     out: Cell<bool>,
     until: Cell<Option<Instant>>,
     timer: Timer,
+    /// Tam ekran uygulamanın üstüne çağrılmışken işin bitmesini bekler.
+    called: Timer,
     slide: Timer,
     /// Kayma: 0 yerinde, `STEPS` tamamen dışarıda.
     step: Cell<i32>,
@@ -127,10 +129,39 @@ impl Hiding {
     /// Barı kapanan ekrandan geriye bir şey kalmasın.
     pub fn forget(&self) {
         self.rest();
+        self.called.stop();
         self.slide.stop();
         if let Some(sensor) = self.sensor.take() {
             let _ = unsafe { DestroyWindow(sensor) };
         }
+    }
+}
+
+/// Win tuşuna basıldı: tam ekran oyunun üstünde de bar gelir ki oradan başka
+/// uygulamaya geçilebilsin. Ondan açılanlar kapanınca yeniden gizlenir.
+pub fn summon(app: &App, bar: &'static AppBar) {
+    reveal(app, bar);
+    if !bar.is_fullscreen() || bar.is_summoned() {
+        return;
+    }
+    bar.summon(true);
+    bar.hiding.called.start(TimerMode::Repeated, LINGER, move || {
+        with_app(|app| {
+            if !in_use(app, bar) && !apps::start_in_front() {
+                bar.hiding.called.stop();
+                bar.summon(false);
+            }
+        });
+    });
+}
+
+/// Windows'un başlat menüsü hangi ekranda açıldıysa oranın barı gelir.
+pub fn summon_beside(app: &App, start: HWND) {
+    let screen = unsafe { MonitorFromWindow(start, MONITOR_DEFAULTTONEAREST) };
+    let mut bars = vec![app.bar];
+    app.twins.each(|twin| bars.push(twin.bar));
+    if let Some(bar) = bars.into_iter().find(|bar| bar.is_fullscreen() && screen_of(bar) == screen) {
+        summon(app, bar);
     }
 }
 

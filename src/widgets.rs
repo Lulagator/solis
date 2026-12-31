@@ -229,6 +229,7 @@ kinds! {
     Recycle Button 7 130 () "\u{E74D}" "Çöp kutusu" "İçindeki dosya sayısı. Tıklayınca açılır, boşaltmaz.";
     Desktop Button 7 210 () "\u{E7F4}" "Masaüstü" "Bütün pencereleri indirir, bir daha tıklayınca geri getirir.";
     TaskView Button 7 255 () "\u{E7C4}" "Görev görünümü" "Windows'un görev görünümünü açar.";
+    Desktops Desks 7 265 () "\u{E7C4}" "Masaüstleri" "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç.";
     TaskManager Button 7 170 () "\u{E9D9}" "Görev Yöneticisi" "Görev Yöneticisi'ni açar.";
     FreeGame Tile 7 200 (Gifts) "\u{E7FC}" "Bedava oyun" "Epic Games'te şu an bedava olan oyun ve kalan süresi.";
     Deals Tile 7 100 (Deals) "\u{E8EC}" "Steam indirimleri" "Steam'in öne çıkan indirimleri. Tekerlekle gez, tıkla listeyi aç.";
@@ -262,6 +263,8 @@ kinds! {
     Snippets Button 9 135 (Snippets) "\u{E7BC}" "Hazır metinler" "Sık yazdığın metinler. Tıklayınca yazdığın yere yapışır.";
     Picker Tile 9 340 () "\u{EF3C}" "Renk seçici" "Ekrandaki bir rengin kodunu kopyalar.";
     ReadText Button 9 170 () "\u{E8D2}" "Ekrandan yazı kopyala" "Seçtiğin alandaki yazıyı okuyup panoya koyar. Görüntü bilgisayarından çıkmaz.";
+    ReadQr Button 3 145 () "\u{EE6F}" "QR kod oku" "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz.";
+    MakeQr Button 3 260 () "\u{ED14}" "QR kod yap" "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun.";
 }
 
 cards! {

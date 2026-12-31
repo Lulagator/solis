@@ -31,7 +31,6 @@ export component Welcome inherits Window {
         Snug { x: 82px; y: 24px; width: parent.width - 102px; height: 27px; text: @tr("Solis'e hoş geldin"); size: 20px; weight: 700; align: left; }
         Snug { x: 82px; y: 51px; width: parent.width - 102px; height: 18px; text: @tr("Windows'un hangi işlerini Solis yapsın?"); ink: Theme.muted; size: 13px; weight: 400; align: left; }
 
-        Trail { x: parent.width - 11px; top: list.y; view: list.height; full: list.content-height; at: list.content-y; }
         list := Flickable {
             x: 20px;
             y: 90px;
@@ -64,6 +63,7 @@ export component Welcome inherits Window {
                 touch := TouchArea { clicked => { root.flip(i); } }
             }
         }
+        Trail { x: parent.width - 11px; top: list.y; view: list.height; full: list.content-height; at <=> list.content-y; }
 
         Text {
             x: 24px;

@@ -327,6 +327,10 @@ pub struct Config {
     pub news_place: NewsPlace,
     /// Uygulamanın simgesinde okunmamış bildirimlerinin sayısı dursun.
     pub show_badges: bool,
+    /// Biten indirme adada belirsin.
+    pub show_downloads: bool,
+    /// Oyun ekranı kaplayınca bildirimler sussun, çıkınca özetlensin.
+    pub game_mode: bool,
     /// Saat widget'ı saniyeyi de göstersin. Dik bara sığmaz.
     pub clock_seconds: bool,
     /// Yılbaşı süsü: barda renkli ışıklar.
@@ -368,6 +372,8 @@ impl Default for Config {
             show_news: true,
             news_place: NewsPlace::Bar,
             show_badges: true,
+            show_downloads: true,
+            game_mode: true,
             clock_seconds: true,
             snow: false,
             calm: false,
@@ -474,6 +480,10 @@ impl Config {
              news_place = \"{}\"\n\n\
              # Uygulama simgelerinde okunmamış bildirim sayısı dursun mu\n\
              show_badges = {}\n\n\
+             # İnmesi biten dosya adada belirsin mi\n\
+             show_downloads = {}\n\n\
+             # Oyun modu: oyun açıkken bildirimler sussun, çıkınca özetlensin mi\n\
+             game_mode = {}\n\n\
              # Saat saniyeyi de göstersin mi\n\
              clock_seconds = {}\n\n\
              # Yılbaşı efekti: bara renkli ışıklar asılsın mı\n\
@@ -513,6 +523,8 @@ impl Config {
             names(NewsPlace::ALL, NewsPlace::id),
             self.news_place.id(),
             self.show_badges,
+            self.show_downloads,
+            self.game_mode,
             self.clock_seconds,
             self.snow,
             self.calm,
@@ -543,6 +555,8 @@ impl Config {
             replace_volume: false,
             show_news: false,
             show_badges: false,
+            show_downloads: false,
+            game_mode: false,
             start_with_windows: false,
             ..Self::default()
         }
@@ -742,6 +756,8 @@ mod tests {
                 show_news: top,
                 news_place: if top { NewsPlace::TopRight } else { NewsPlace::Bar },
                 show_badges: !top,
+                show_downloads: top,
+                game_mode: !top,
                 clock_seconds: !top,
                 snow: true,
                 calm: top,

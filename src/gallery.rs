@@ -411,15 +411,18 @@ fn panel_data(p: PanelData<'_>) {
         ["Bugün", "Cuma", "Cumartesi", "Pazar"]
             .iter()
             .enumerate()
-            .map(|(i, d)| ForecastDay { name: (*d).into(), sky: i as i32 + 2, high: "11°".into(), low: "3°".into() })
+            .map(|(i, d)| ForecastDay { name: (*d).into(), sky: i as i32 + 2, high: "11°".into(), low: "3°".into(), from: i as f32 * 0.12, to: 0.55 + i as f32 * 0.15 })
             .collect(),
     ));
+    p.set_todos_left(2);
     p.set_todos(list(vec![
         TodoItem { text: "Tasarımı bitir".into(), done: true, ..Default::default() },
         TodoItem { text: "Ölçümü yaz".into(), day: "Yarın".into(), ..Default::default() },
         TodoItem { text: "Market".into(), day: "Dün".into(), late: true, ..Default::default() },
     ]));
     p.set_month("Aralık 2026".into());
+    p.set_today("31".into());
+    p.set_weekday("Perşembe".into());
     p.set_weekdays(list(["Pt", "Sa", "Ça", "Pe", "Cu", "Ct", "Pz"].map(slint::SharedString::from).to_vec()));
     p.set_days(list(
         (0..42)
@@ -731,7 +734,7 @@ fn gallery() {
     }
 
     // Uygulama gibi kullanılan kartlar tek başına.
-    for card in [Card::Limits, Card::Agenda, Card::Notes, Card::Calculator, Card::Scenes, Card::Mail, Card::Inbox] {
+    for card in Card::ALL.iter().copied() {
         let panel = Panel::new().unwrap();
         panel.global::<crate::Resize>().on_at(crate::icon::sized);
         tint(Theme::get(&panel));
@@ -1106,7 +1109,7 @@ fn gallery() {
     let row = |(glyph, text, detail, height): (&str, &str, &str, f32)| {
         let picture = if height > 80.0 { icon(90, 160, 240) } else { Image::default() };
         y += height + 6.0;
-        ClipRow { y: y - height - 6.0, height, picture, glyph: glyph.into(), text: text.into(), detail: detail.into(), pinned: glyph == "\u{E8A5}" || y < 70.0 }
+        ClipRow { y: y - height - 6.0, height, picture, glyph: glyph.into(), text: text.into(), detail: detail.into(), pinned: glyph == "\u{E8A5}" || y < 70.0, written: glyph == "\u{E8C8}" }
     };
     clips.set_rows(list(
         [

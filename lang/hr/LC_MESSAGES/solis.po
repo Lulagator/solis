@@ -3370,3 +3370,132 @@ msgstr "Samo ikone"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Traka prikazuje samo aplikacije; widgeti su spremljeni i vraćaju se s drugim stilom."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Prijatelj ga može zalijepiti na stranici Izgled"
+
+msgid "Ayar yedeği"
+msgstr "Sigurnosna kopija postavki"
+
+msgid "Ayarların yedeklendi"
+msgstr "Postavke su spremljene"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Ova datoteka nije Solis kopija"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Ovaj je tekst predug za QR kod"
+
+msgid "Dosya indi"
+msgstr "Datoteka preuzeta"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Pronalazi QR kod na zaslonu i otvara ili kopira sadržaj. Slika ne napušta računalo."
+
+msgid "Geri yükle"
+msgstr "Vrati"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Podijeli svoj izgled kratkim kodom. Kopiraj prijateljev kod i klikni Primijeni."
+
+msgid "Göster"
+msgstr "Prikaži"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Lozinka za Wi-Fi kopirana"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kod mora biti cijeli vidljiv, malo ga povećaj i pokušaj ponovno"
+
+msgid "Kod kopyalandı"
+msgstr "Kod kopiran"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Pretvara kopiranu poveznicu ili tekst u QR kod za mobitel."
+
+msgid "Masaüstleri"
+msgstr "Radne površine"
+
+msgid "Masaüstü {}"
+msgstr "Radna površina {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Bilješke i zadaci su uključeni, račun e-pošte nije."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Otvori ih ondje ili povuci kamo želiš"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Dok igraš obavijesti su tihe, a zatim dobiješ sažetak"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Obavijesti tijekom igre: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR kod nije pronađen"
+
+msgid "QR kod oku"
+msgstr "Pročitaj QR kod"
+
+msgid "QR kod yap"
+msgstr "Izradi QR kod"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Poveznica iz QR koda kopirana"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Tekst iz QR koda kopiran"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Tvoje virtualne radne površine jedna do druge. Klikni ili okreni kotačić za promjenu."
+
+msgid "Solis yedeği"
+msgstr "Solis kopija"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Zatim postaje QR kod"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Kod teme nije pronađen"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Kod teme kopiran"
+
+msgid "Tema kodu"
+msgstr "Kod teme"
+
+msgid "Yedek alınamadı"
+msgstr "Kopiranje nije uspjelo"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopija se nije mogla vratiti"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klikni za kopiranje"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Prvo kopiraj kod koji ti je prijatelj poslao"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Prvo kopiraj poveznicu ili tekst"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Preuzeto. Klikni za otvaranje, drži za povlačenje."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Prikaži preuzimanja na otoku"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi mreža bez lozinke"
+
+msgid "Giy"
+msgstr "Primijeni"
+
+msgid "Yedekle"
+msgstr "Spremi"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis kopija"

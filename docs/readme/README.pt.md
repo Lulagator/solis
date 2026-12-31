@@ -164,6 +164,16 @@ Salve os aplicativos que você usa para estudar, jogar ou trabalhar com o lugar 
 - °C ou °F, km/h ou mph.
 - Esconda um widget em uma só tela e ligue a luz noturna em cada tela separadamente.
 
+### 🪄 Menos idas e vindas
+
+- **Downloads na ilha.** O arquivo aparece ali quando termina. Clique para abrir ou arraste para onde precisar.
+- **Códigos de acesso.** Quando uma notificação ou e-mail traz um código, um clique o copia. Ele só é lido no seu PC.
+- **Áreas de trabalho virtuais na barra.** Clique em uma ou troque com a roda do mouse.
+- **Códigos QR.** Leia um da tela ou transforme um link copiado em um para o celular.
+- **Modo de jogo.** As notificações ficam em silêncio no jogo em tela cheia e depois vem um resumo.
+- **Barras de música que ouvem de verdade.** Elas se movem com o som. Nada é gravado, só o nível é lido.
+- **Códigos de tema e backup.** Compartilhe sua aparência com um código curto e guarde todos os ajustes em um arquivo.
+
 ### 🎄 Luzes de Ano Novo
 
 Um cordão de luzinhas brilha ao longo da barra, uma após a outra. Vem desligado; a opção é **Efeito de Ano Novo**, em **Aparência**.

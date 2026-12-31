@@ -6,7 +6,7 @@ import { SunnyFace } from "festive.slint";
 export enum WidgetStyle {
     apps, island, tile, button, ring, analog, date, graph, net, battery,
     music, controls, weather, moon, separator, space, tray,
-    flip, binary, hours, quote, bars, quick, agenda, start, search, sunny, side
+    flip, binary, hours, quote, bars, quick, agenda, start, search, sunny, side, desks
 }
 
 export struct WidgetItem {
@@ -170,6 +170,45 @@ component OwnIcon inherits Rectangle {
         app: { icon: tile.icon };
         size: root.down ? 22 : root.up ? 28 : 24;
         animate size { duration: 140ms; easing: Motion.bounce; }
+    }
+}
+
+// Bir sanal masaüstü: üstünde durulan geniş ve dolu, ötekiler ince.
+component Desk inherits Rectangle {
+    in property <int> index;
+    in property <string> name;
+    in property <bool> current;
+    in property <float> hue;
+    callback hovered(bool);
+    width: Data.upright ? 28px : root.current ? 28px : 18px;
+    height: Data.upright ? (root.current ? 24px : 16px) : 20px;
+    border-radius: 7px;
+    background: root.current ? Theme.tint(root.hue) : touch.has-hover ? Theme.hover : Theme.track;
+    animate width, height { duration: 180ms; easing: Motion.soft; }
+    animate background { duration: 140ms; }
+    Text { text: root.name; color: root.current ? Theme.on-tint(root.hue) : touch.has-hover ? Theme.text : Theme.muted; font-size: 11px; font-weight: root.current ? 700 : 600; }
+    touch := TouchArea {
+        accessible-role: button;
+        accessible-label: @tr("Masaüstü {}", root.name);
+        accessible-action-default => { Data.desktop-picked(root.index); }
+        clicked => { Data.desktop-picked(root.index); }
+        changed has-hover => { root.hovered(self.has-hover); }
+    }
+}
+
+component DesksWidget inherits Cell {
+    in property <Tile> tile;
+    pad: 6px;
+    gap: 4px;
+    for name[i] in tile.names: VerticalLayout {
+        alignment: center;
+        Desk {
+            index: i;
+            name: name;
+            hue: root.hue;
+            current: i == round(tile.value);
+            hovered(on) => { Data.tile-hovered(on ? root.index : -1, root.absolute-position.x + root.width / 2); }
+        }
     }
 }
 
@@ -409,6 +448,19 @@ component BatteryGlyph inherits Rectangle {
         }
     }
     Rectangle { x: 22px; width: 2px; height: 4px; border-radius: 1px; background: Theme.muted; }
+    // Çevresindeki zemin rengi şimşeği dolu yerden de boş yerden de ayırır.
+    if Data.battery-present && Data.battery-charging: Path {
+        x: 5px;
+        y: -2px;
+        width: 11px;
+        height: 16px;
+        viewbox-width: 11;
+        viewbox-height: 16;
+        commands: "M6.6 1.6 L2 9 L5 9 L4.4 14.4 L9 7 L6 7 Z";
+        fill: Theme.text;
+        stroke: Theme.board;
+        stroke-width: 1.4px;
+    }
 }
 
 component BatteryWidget inherits Cell {
@@ -1042,7 +1094,15 @@ component IslandWidget inherits Rectangle {
         if !Theme.plain: Rim { thin: true; corner: parent.border-radius; }
 
         touch := TouchArea {
-            clicked => { if (Data.timer-over) { Data.timer-cancel(); } else if (Data.flash.kind == 2) { Data.flash-clicked(); } else { Data.island-clicked(root.absolute-position.x + root.width / 2, root.width); } }
+            property <bool> away;
+            changed pressed => { if (self.pressed) { self.away = false; } }
+            moved => {
+                if (root.flash && Data.flash.drags && !self.away && (abs(self.mouse-x - self.pressed-x) > 6px || abs(self.mouse-y - self.pressed-y) > 6px)) {
+                    self.away = true;
+                    Data.flash-dragged();
+                }
+            }
+            clicked => { if (self.away) { return; } if (Data.timer-over) { Data.timer-cancel(); } else if (Data.flash.kind == 2) { Data.flash-clicked(); } else { Data.island-clicked(root.absolute-position.x + root.width / 2, root.width); } }
             scroll-event(event) => {
                 if (event.delta-y != 0) {
                     Data.island-scrolled(event.delta-y > 0 ? 1 : -1);
@@ -1478,6 +1538,16 @@ component UprightWidget inherits VerticalLayout {
                 if root.style == WidgetStyle.ring: Ring { size: 24px; thickness: 3; value: tile.value; tint: cell.ink; }
                 if root.style == WidgetStyle.analog: ClockFace { hour: Data.hour; minute: Data.minute; tint: cell.tint; }
                 if root.style == WidgetStyle.weather: SkyIcon { sky: tile.value; width: 24px; height: 24px; }
+                if root.style == WidgetStyle.desks: VerticalLayout {
+                    spacing: 4px;
+                    for name[i] in tile.names: Desk {
+                        index: i;
+                        name: name;
+                        hue: item.hue;
+                        current: i == round(tile.value);
+                        hovered(on) => { Data.tile-hovered(on ? root.index : -1, cell.absolute-position.y + cell.height / 2); }
+                    }
+                }
                 if root.style == WidgetStyle.moon: MoonFace { width: 20px; height: 20px; phase: tile.value; }
                 if root.style == WidgetStyle.sunny: SunnyFace { petted: cell.held; noticed: cell.has-hover; look: cell.pointer / cell.width; hat: tile.on; }
                 if root.style == WidgetStyle.battery: BatteryGlyph { tint: cell.tint; chosen: item.hue >= 1000; }
@@ -1645,6 +1715,7 @@ export component WidgetHost inherits Rectangle {
         if root.flat && item.style == WidgetStyle.island: IslandWidget { limit: item.limit; own: Theme.tint(item.hue); hue: item.hue; }
         if root.flat && item.style == WidgetStyle.tile: TileWidget { index: root.index; limit: item.limit; hue: item.hue; tile: Data.tiles[root.index]; }
         if root.flat && item.style == WidgetStyle.button: ButtonWidget { index: root.index; hue: item.hue; tile: Data.tiles[root.index]; }
+        if root.flat && item.style == WidgetStyle.desks: DesksWidget { index: root.index; hue: item.hue; tile: Data.tiles[root.index]; }
         if root.flat && item.style == WidgetStyle.start: StartWidget { index: root.index; hue: item.hue; }
         if root.flat && item.style == WidgetStyle.search: SearchWidget { index: root.index; hue: item.hue; }
         if root.flat && item.style == WidgetStyle.ring: RingWidget { index: root.index; limit: item.limit; hue: item.hue; tile: Data.tiles[root.index]; }

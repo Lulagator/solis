@@ -3370,3 +3370,132 @@ msgstr "Yalnız ikonlar"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Paneldə yalnız tətbiqlər görünür; vidcetlərin saxlanılır, stil dəyişəndə qayıdır."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Dostun onu Görünüş səhifəsinə yapışdıra bilər"
+
+msgid "Ayar yedeği"
+msgstr "Ayarların ehtiyat nüsxəsi"
+
+msgid "Ayarların yedeklendi"
+msgstr "Ayarların saxlanıldı"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Bu fayl Solis nüsxəsi deyil"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Bu yazı QR kod üçün çox uzundur"
+
+msgid "Dosya indi"
+msgstr "Fayl endirildi"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Ekrandakı QR kodu tapıb içindəkini açır və ya kopyalayır. Şəkil kompüterindən çıxmır."
+
+msgid "Geri yükle"
+msgstr "Geri yüklə"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Görünüşünü qısa kodla paylaş. Dostunun kodunu kopyala və Tətbiq et düyməsini bas."
+
+msgid "Göster"
+msgstr "Göstər"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi parolu kopyalandı"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kod tam görünməlidir, bir az böyüt və yenidən yoxla"
+
+msgid "Kod kopyalandı"
+msgstr "Kod kopyalandı"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Kopyaladığın keçidi və ya yazını telefonla oxutmaq üçün QR koda çevirir."
+
+msgid "Masaüstleri"
+msgstr "Masaüstlər"
+
+msgid "Masaüstü {}"
+msgstr "Masaüstü {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Qeydlərin və tapşırıqların da daxildir, poçt hesabın yox."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Oradan aç və ya istədiyin yerə sürüklə"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Oyun zamanı bildirişlər susur, sonra xülasə gəlir"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Oyun zamanı bildirişlər: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR kod tapılmadı"
+
+msgid "QR kod oku"
+msgstr "QR kod oxu"
+
+msgid "QR kod yap"
+msgstr "QR kod yarat"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR koddakı keçid kopyalandı"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR koddakı yazı kopyalandı"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Virtual masaüstlərin yan-yana. Birinə kliklə və ya təkərlə keç."
+
+msgid "Solis yedeği"
+msgstr "Solis nüsxəsi"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Sonra QR koda çevrilir"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Tema kodu tapılmadı"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Tema kodu kopyalandı"
+
+msgid "Tema kodu"
+msgstr "Tema kodu"
+
+msgid "Yedek alınamadı"
+msgstr "Nüsxə alınmadı"
+
+msgid "Yedek yüklenemedi"
+msgstr "Nüsxə geri yüklənmədi"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kliklə, kopyala"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Əvvəlcə dostunun göndərdiyi kodu kopyala"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Əvvəlcə keçid və ya yazı kopyala"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Endirildi. Kliklə aç, tutub sürüklə."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Endirilən fayllar adada görünsün"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Parolsuz Wi-Fi şəbəkəsi"
+
+msgid "Giy"
+msgstr "Tətbiq et"
+
+msgid "Yedekle"
+msgstr "Saxla"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis nüsxəsi"

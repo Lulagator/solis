@@ -640,9 +640,13 @@ impl Post {
         }
         let before = self.newest.replace(Some(mails.iter().map(|m| m.uid).max().unwrap_or(0)));
         // İlk bağlanışta eskiler haber verilmez.
-        if let Some(before) = before {
+        // Rahatsız etme açıkken ve oyunda da: posta kutusunda dururlar.
+        if let Some(before) = before.filter(|_| !app.inbox.is_quiet() && !crate::play::on()) {
             let fresh: Vec<&Mail> = mails.iter().filter(|m| m.uid > before && !m.seen).collect();
-            if let Some(first) = fresh.first() {
+            let code = fresh.iter().find_map(|mail| Some((crate::codes::find(&mail.subject)?, mail.name.clone())));
+            if let Some((code, from)) = code {
+                crate::inbox::tell_code(app, code, &from, 215.0);
+            } else if let Some(first) = fresh.first() {
                 let name = if fresh.len() > 1 { trf!("{} yeni posta", fresh.len()) } else { first.name.clone() };
                 let flash = Flash { glyph: "\u{E715}".into(), title: name.as_str().into(), text: first.subject.as_str().into(), hue: 215.0, ..Default::default() };
                 if !app.live.news(app, flash, None, Some(Box::new(open_newest))) {

@@ -3370,3 +3370,132 @@ msgstr "صرف آئیکن"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "بار پر صرف ایپس دکھتی ہیں؛ آپ کے ویجٹ محفوظ رہتے ہیں اور دوسرے انداز پر لوٹ آتے ہیں۔"
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "آپ کا دوست اسے ظاہری شکل صفحے پر چسپاں کر سکتا ہے"
+
+msgid "Ayar yedeği"
+msgstr "ترتیبات کا بیک اپ"
+
+msgid "Ayarların yedeklendi"
+msgstr "آپ کی ترتیبات محفوظ ہو گئیں"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "یہ فائل Solis بیک اپ نہیں ہے"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "یہ متن QR کوڈ کے لیے بہت لمبا ہے"
+
+msgid "Dosya indi"
+msgstr "فائل ڈاؤن لوڈ ہو گئی"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "اسکرین پر QR کوڈ ڈھونڈ کر اس کا مواد کھولتا یا کاپی کرتا ہے۔ تصویر آپ کے کمپیوٹر سے باہر نہیں جاتی۔"
+
+msgid "Geri yükle"
+msgstr "بحال کریں"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "اپنی شکل ایک مختصر کوڈ سے شیئر کریں۔ دوست کا کوڈ کاپی کریں اور لاگو کریں دبائیں۔"
+
+msgid "Göster"
+msgstr "دکھائیں"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "وائی فائی پاس ورڈ کاپی ہو گیا"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "پورا کوڈ نظر آنا چاہیے، تھوڑا بڑا کریں اور دوبارہ کوشش کریں"
+
+msgid "Kod kopyalandı"
+msgstr "کوڈ کاپی ہو گیا"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "کاپی کیے گئے لنک یا متن کو فون کے لیے QR کوڈ میں بدلتا ہے۔"
+
+msgid "Masaüstleri"
+msgstr "ڈیسک ٹاپس"
+
+msgid "Masaüstü {}"
+msgstr "ڈیسک ٹاپ {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "آپ کے نوٹس اور کام شامل ہیں، میل اکاؤنٹ نہیں۔"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "وہیں کھولیں یا جہاں چاہیں گھسیٹیں"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "کھیلتے وقت اطلاعات خاموش رہتی ہیں، پھر خلاصہ ملتا ہے"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "کھیل کے دوران اطلاعات: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "کوئی QR کوڈ نہیں ملا"
+
+msgid "QR kod oku"
+msgstr "‏QR کوڈ پڑھیں"
+
+msgid "QR kod yap"
+msgstr "‏QR کوڈ بنائیں"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "‏QR کوڈ کا لنک کاپی ہو گیا"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "‏QR کوڈ کا متن کاپی ہو گیا"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "آپ کے ورچوئل ڈیسک ٹاپ ساتھ ساتھ۔ بدلنے کے لیے کلک یا اسکرول کریں۔"
+
+msgid "Solis yedeği"
+msgstr "بیک اپ Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "پھر یہ QR کوڈ بن جاتا ہے"
+
+msgid "Tema kodu bulunamadı"
+msgstr "کوئی تھیم کوڈ نہیں ملا"
+
+msgid "Tema kodu kopyalandı"
+msgstr "تھیم کوڈ کاپی ہو گیا"
+
+msgid "Tema kodu"
+msgstr "تھیم کوڈ"
+
+msgid "Yedek alınamadı"
+msgstr "بیک اپ نہیں بن سکا"
+
+msgid "Yedek yüklenemedi"
+msgstr "بیک اپ بحال نہیں ہو سکا"
+
+msgid "{} · tıkla, kopyala"
+msgstr "‏{} · کاپی کے لیے کلک کریں"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "پہلے دوست کا بھیجا ہوا کوڈ کاپی کریں"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "پہلے کوئی لنک یا متن کاپی کریں"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "ڈاؤن لوڈ ہو گیا۔ کھولنے کے لیے کلک کریں، گھسیٹنے کے لیے دبائے رکھیں۔"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "ڈاؤن لوڈز آئی لینڈ میں دکھائیں"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "بغیر پاس ورڈ وائی فائی نیٹ ورک"
+
+msgid "Giy"
+msgstr "لاگو کریں"
+
+msgid "Yedekle"
+msgstr "محفوظ کریں"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "بیک اپ Solis"

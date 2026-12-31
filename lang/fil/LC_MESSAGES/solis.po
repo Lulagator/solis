@@ -3370,3 +3370,132 @@ msgstr "Mga icon lang"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Mga app lang ang makikita sa bar; nakatago ang mga widget mo at babalik sa ibang estilo."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Puwede itong i-paste ng kaibigan mo sa pahinang Hitsura"
+
+msgid "Ayar yedeği"
+msgstr "Backup ng settings"
+
+msgid "Ayarların yedeklendi"
+msgstr "Na-back up na ang settings mo"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Hindi backup ng Solis ang file na ito"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Masyadong mahaba ang text para sa QR code"
+
+msgid "Dosya indi"
+msgstr "Na-download ang file"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Hinahanap ang QR code sa screen at binubuksan o kinokopya ang laman. Hindi umaalis ang larawan sa computer mo."
+
+msgid "Geri yükle"
+msgstr "Ibalik"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Ibahagi ang hitsura mo gamit ang maikling code. Kopyahin ang code ng kaibigan mo at pindutin ang Ilapat."
+
+msgid "Göster"
+msgstr "Ipakita"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Nakopya ang password ng Wi-Fi"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Dapat kita ang buong code, palakihin nang kaunti at subukan ulit"
+
+msgid "Kod kopyalandı"
+msgstr "Nakopya ang code"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Ginagawang QR code para sa telepono ang kinopyang link o text."
+
+msgid "Masaüstleri"
+msgstr "Mga desktop"
+
+msgid "Masaüstü {}"
+msgstr "Desktop {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Kasama ang mga tala at gawain mo, hindi ang mail account mo."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Buksan doon o i-drag kung saan mo gusto"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Tahimik ang mga notification habang naglalaro, tapos may buod"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Mga notification habang naglalaro: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Walang nakitang QR code"
+
+msgid "QR kod oku"
+msgstr "Basahin ang QR code"
+
+msgid "QR kod yap"
+msgstr "Gumawa ng QR code"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Nakopya ang link mula sa QR code"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Nakopya ang text mula sa QR code"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Magkakatabi ang mga virtual desktop mo. Mag-click o mag-scroll para lumipat."
+
+msgid "Solis yedeği"
+msgstr "Backup ng Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Pagkatapos ay magiging QR code ito"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Walang nakitang theme code"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Nakopya ang theme code"
+
+msgid "Tema kodu"
+msgstr "Theme code"
+
+msgid "Yedek alınamadı"
+msgstr "Hindi nagawa ang backup"
+
+msgid "Yedek yüklenemedi"
+msgstr "Hindi naibalik ang backup"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · i-click para kopyahin"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopyahin muna ang code na ipinadala ng kaibigan mo"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopyahin muna ang isang link o text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Na-download. I-click para buksan, hawakan para i-drag."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Ipakita ang mga download sa island"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi network na walang password"
+
+msgid "Giy"
+msgstr "Ilapat"
+
+msgid "Yedekle"
+msgstr "I-back up"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Backup ng Solis"

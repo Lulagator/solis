@@ -387,6 +387,10 @@ impl Tiles {
             if tray_changed {
                 self.sync_tray(app);
             }
+            app.wave.sync(app);
+            if app.board.shows(Kind::Desktops) {
+                app.desktops.sync(app);
+            }
             if copied_changed {
                 app.watch_clipboard();
             }
@@ -1351,6 +1355,12 @@ impl Tiles {
         self.set(Kind::Notifications, tile("\u{E91C}", some(count)));
     }
 
+    pub fn show_desktops(&self, state: &crate::desktops::State) {
+        let names: Vec<slint::SharedString> = (1..=state.names.len().min(crate::desktops::MOST)).map(|n| n.to_string().into()).collect();
+        let name = state.names.get(state.now).filter(|n| !n.is_empty()).cloned().unwrap_or_else(|| trf!("Masaüstü {}", state.now + 1));
+        self.set(Kind::Desktops, Tile { names: crate::cards::list(names), value: state.now as f32, text: name.into(), ..Default::default() });
+    }
+
     pub fn show_shelf(&self, app: &App) {
         let count = app.shelf.count();
         self.set(Kind::Shelf, tile("\u{E7B8}", if count == 0 { String::new() } else { count.to_string() }));
@@ -1411,6 +1421,12 @@ impl Tiles {
             Kind::Snip => launch("ms-screenclip:"),
             Kind::Picker => app.lens.start(app, Job::Color),
             Kind::ReadText => app.lens.start(app, Job::Text),
+            Kind::ReadQr => crate::scan::read(app),
+            Kind::MakeQr => crate::scan::make_copied(),
+            Kind::Desktops => {
+                app.make_way();
+                keys::shortcut(&[VK_LWIN, VK_TAB]);
+            }
             Kind::Password => match clipboard::set_secret(&password()) {
                 Ok(()) => self.done(kind, tr("Kopyalandı")),
                 Err(e) => crate::log(&format!("şifre kopyalanamadı: {e}")),
@@ -1494,6 +1510,7 @@ impl Tiles {
         match kind {
             Kind::Volume | Kind::QuickPanel => app.quick.change_volume(app, Device::Speaker, by as f32 * 0.02),
             Kind::Profiles => app.profiles.step(app, -by),
+            Kind::Desktops => app.desktops.step(app, -by),
             Kind::Keyboard => _ = self.step_keyboard(-by),
             Kind::Mic => app.quick.change_volume(app, Device::Microphone, by as f32 * 0.02),
             Kind::Brightness => {

@@ -3370,3 +3370,132 @@ msgstr "アイコンのみ"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "バーにはアプリだけが表示されます。ウィジェットは保存され、別のスタイルで戻ります。"
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "友だちは「外観」ページに貼り付けられます"
+
+msgid "Ayar yedeği"
+msgstr "設定のバックアップ"
+
+msgid "Ayarların yedeklendi"
+msgstr "設定をバックアップしました"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "このファイルは Solis のバックアップではありません"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "このテキストは QR コードには長すぎます"
+
+msgid "Dosya indi"
+msgstr "ファイルをダウンロードしました"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "画面の QR コードを見つけて、中身を開くかコピーします。画像がパソコンの外に出ることはありません。"
+
+msgid "Geri yükle"
+msgstr "復元"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "短いコードで外観を共有できます。友だちのコードをコピーして「適用」を押してください。"
+
+msgid "Göster"
+msgstr "表示"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi のパスワードをコピーしました"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "コード全体が見えるように少し拡大して、もう一度お試しください"
+
+msgid "Kod kopyalandı"
+msgstr "コードをコピーしました"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "コピーしたリンクやテキストを、スマホで読める QR コードにします。"
+
+msgid "Masaüstleri"
+msgstr "デスクトップ"
+
+msgid "Masaüstü {}"
+msgstr "デスクトップ {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "メモと ToDo は含まれますが、メール アカウントは含まれません。"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "そこから開くか、好きな場所へドラッグできます"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "ゲーム中は通知が静かになり、終わるとまとめが届きます"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "ゲーム中の通知: {} 件"
+
+msgid "QR kod bulunamadı"
+msgstr "QR コードが見つかりません"
+
+msgid "QR kod oku"
+msgstr "QR コードを読み取る"
+
+msgid "QR kod yap"
+msgstr "QR コードを作る"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR コードのリンクをコピーしました"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR コードのテキストをコピーしました"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "仮想デスクトップを並べて表示します。クリックかスクロールで切り替えます。"
+
+msgid "Solis yedeği"
+msgstr "Solis のバックアップ"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "その後 QR コードになります"
+
+msgid "Tema kodu bulunamadı"
+msgstr "テーマ コードが見つかりません"
+
+msgid "Tema kodu kopyalandı"
+msgstr "テーマ コードをコピーしました"
+
+msgid "Tema kodu"
+msgstr "テーマ コード"
+
+msgid "Yedek alınamadı"
+msgstr "バックアップできませんでした"
+
+msgid "Yedek yüklenemedi"
+msgstr "バックアップを復元できませんでした"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · クリックでコピー"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "先に友だちから届いたコードをコピーしてください"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "先にリンクかテキストをコピーしてください"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "ダウンロード完了。クリックで開き、押したままドラッグ。"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "ダウンロードをアイランドに表示"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "パスワードのない Wi-Fi ネットワーク"
+
+msgid "Giy"
+msgstr "適用"
+
+msgid "Yedekle"
+msgstr "バックアップ"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis のバックアップ"

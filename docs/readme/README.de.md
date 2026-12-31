@@ -164,6 +164,16 @@ Speichere die Apps für Lernen, Spiele oder Arbeit samt ihrem Platz auf dem Bild
 - °C oder °F, km/h oder mph.
 - Blende ein Widget nur auf einem Bildschirm aus und schalte das Nachtlicht für jeden Bildschirm einzeln ein.
 
+### 🪄 Weniger Lauferei
+
+- **Downloads in der Insel.** Ein fertiger Download erscheint dort. Klicke zum Öffnen oder zieh ihn dorthin, wo du ihn brauchst.
+- **Anmeldecodes.** Kommt ein Code per Benachrichtigung oder Mail, kopierst du ihn mit einem Klick. Er wird nur auf deinem PC gelesen.
+- **Virtuelle Desktops auf der Leiste.** Klicke auf einen oder wechsle mit dem Mausrad.
+- **QR-Codes.** Lies einen vom Bildschirm oder mach aus einem kopierten Link einen für dein Handy.
+- **Spielmodus.** Im Vollbildspiel bleiben Benachrichtigungen stumm, danach bekommst du eine Übersicht.
+- **Musikbalken, die wirklich zuhören.** Sie bewegen sich mit dem laufenden Ton. Er wird nicht aufgenommen, nur sein Pegel gelesen.
+- **Design-Codes und Sicherung.** Teile dein Aussehen mit einem kurzen Code und bewahre alle Einstellungen in einer Datei auf.
+
 ### 🎄 Neujahrslichter
 
 Eine Kette kleiner Lichter leuchtet nacheinander an der Leiste auf. Standardmäßig ist sie aus; der Schalter heißt **Neujahrseffekt** unter **Aussehen**.

@@ -3370,3 +3370,132 @@ msgstr "Ikon sahaja"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Bar hanya memaparkan aplikasi; widget anda disimpan dan kembali dengan gaya lain."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Rakan anda boleh menampalnya di halaman Penampilan"
+
+msgid "Ayar yedeği"
+msgstr "Sandaran tetapan"
+
+msgid "Ayarların yedeklendi"
+msgstr "Tetapan anda telah disandarkan"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Fail ini bukan sandaran Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Teks ini terlalu panjang untuk kod QR"
+
+msgid "Dosya indi"
+msgstr "Fail dimuat turun"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Mencari kod QR pada skrin lalu membuka atau menyalin kandungannya. Imej tidak meninggalkan komputer anda."
+
+msgid "Geri yükle"
+msgstr "Pulihkan"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Kongsi penampilan anda dengan kod pendek. Salin kod rakan anda dan tekan Guna."
+
+msgid "Göster"
+msgstr "Tunjukkan"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Kata laluan Wi-Fi disalin"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Pastikan seluruh kod kelihatan, besarkan sedikit dan cuba lagi"
+
+msgid "Kod kopyalandı"
+msgstr "Kod disalin"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Menukar pautan atau teks yang disalin kepada kod QR untuk telefon."
+
+msgid "Masaüstleri"
+msgstr "Desktop"
+
+msgid "Masaüstü {}"
+msgstr "Desktop {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Nota dan tugasan anda disertakan, akaun e-mel tidak."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Buka di situ atau seret ke mana sahaja"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Pemberitahuan senyap semasa bermain, kemudian anda mendapat ringkasan"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Pemberitahuan semasa bermain: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Kod QR tidak ditemui"
+
+msgid "QR kod oku"
+msgstr "Baca kod QR"
+
+msgid "QR kod yap"
+msgstr "Cipta kod QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Pautan daripada kod QR disalin"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Teks daripada kod QR disalin"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Desktop maya anda sebelah-menyebelah. Klik atau tatal untuk bertukar."
+
+msgid "Solis yedeği"
+msgstr "Sandaran Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Kemudian ia menjadi kod QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Kod tema tidak ditemui"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Kod tema disalin"
+
+msgid "Tema kodu"
+msgstr "Kod tema"
+
+msgid "Yedek alınamadı"
+msgstr "Gagal membuat sandaran"
+
+msgid "Yedek yüklenemedi"
+msgstr "Gagal memulihkan sandaran"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klik untuk menyalin"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Salin dahulu kod yang dihantar rakan anda"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Salin dahulu pautan atau teks"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Dimuat turun. Klik untuk membuka, tahan untuk menyeret."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Tunjukkan muat turun di pulau"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Rangkaian Wi-Fi tanpa kata laluan"
+
+msgid "Giy"
+msgstr "Guna"
+
+msgid "Yedekle"
+msgstr "Sandarkan"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Sandaran Solis"

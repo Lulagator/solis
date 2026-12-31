@@ -3370,3 +3370,132 @@ msgstr "Vetëm ikonat"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Shiriti tregon vetëm aplikacionet; widget-et ruhen dhe kthehen me një stil tjetër."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Shoku yt mund ta ngjisë te faqja Pamja"
+
+msgid "Ayar yedeği"
+msgstr "Kopja e cilësimeve"
+
+msgid "Ayarların yedeklendi"
+msgstr "Cilësimet u ruajtën"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Ky skedar nuk është kopje e Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Ky tekst është shumë i gjatë për kod QR"
+
+msgid "Dosya indi"
+msgstr "Skedari u shkarkua"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Gjen kodin QR në ekran dhe hap ose kopjon përmbajtjen. Pamja nuk del nga kompjuteri yt."
+
+msgid "Geri yükle"
+msgstr "Rikthe"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Ndaje pamjen tënde me një kod të shkurtër. Kopjo kodin e shokut dhe shtyp Zbato."
+
+msgid "Göster"
+msgstr "Shfaq"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Fjalëkalimi i Wi-Fi u kopjua"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kodi duhet të duket i plotë, zmadhoje pak dhe provo përsëri"
+
+msgid "Kod kopyalandı"
+msgstr "Kodi u kopjua"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "E kthen lidhjen ose tekstin e kopjuar në kod QR për telefonin."
+
+msgid "Masaüstleri"
+msgstr "Desktopët"
+
+msgid "Masaüstü {}"
+msgstr "Desktopi {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Shënimet dhe detyrat janë brenda, llogaria e postës jo."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Hapi aty ose tërhiqi ku të duash"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Njoftimet heshtin kur luan, pastaj merr një përmbledhje"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Njoftime gjatë lojës: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Nuk u gjet kod QR"
+
+msgid "QR kod oku"
+msgstr "Lexo kod QR"
+
+msgid "QR kod yap"
+msgstr "Krijo kod QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Lidhja nga kodi QR u kopjua"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Teksti nga kodi QR u kopjua"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Desktopët e tu virtualë krah për krah. Kliko ose rrotullo për të ndërruar."
+
+msgid "Solis yedeği"
+msgstr "Kopje e Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Pastaj bëhet kod QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Nuk u gjet kod teme"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Kodi i temës u kopjua"
+
+msgid "Tema kodu"
+msgstr "Kodi i temës"
+
+msgid "Yedek alınamadı"
+msgstr "Kopja nuk u krijua dot"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopja nuk u rikthye dot"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kliko për ta kopjuar"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopjo më parë kodin që dërgoi shoku"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopjo më parë një lidhje ose tekst"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "U shkarkua. Kliko për ta hapur, mbaje për ta tërhequr."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Shfaq shkarkimet në ishull"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Rrjet Wi-Fi pa fjalëkalim"
+
+msgid "Giy"
+msgstr "Zbato"
+
+msgid "Yedekle"
+msgstr "Ruaj"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Kopje e Solis"

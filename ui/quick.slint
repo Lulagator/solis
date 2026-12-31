@@ -451,7 +451,7 @@ export component Quick inherits Window {
                                 }
                             }
                         }
-                        Trail { x: parent.width - 3px; view: board.height; full: board.content-height; at: board.content-y; }
+                        Trail { x: parent.width - 3px; view: board.height; full: board.content-height; at <=> board.content-y; }
                     }
                 }
 
@@ -597,7 +597,7 @@ export component Quick inherits Window {
                 }
                 if root.page-action != "": Chip { text: root.page-action; clicked => { root.page-acted(); } }
             }
-            Trail { x: parent.width - 6px; top: pages.y; view: pages.height; full: pages.content-height; at: pages.content-y; }
+            Trail { x: parent.width - 6px; top: pages.y; view: pages.height; full: pages.content-height; at <=> pages.content-y; }
             // Uygulama sesleri aşağıda kaldıysa oraya götürür.
             if root.page-mixes && mixer-top.y + pages.content-y > pages.height - 50px: Chip {
                 x: (parent.width - self.width) / 2;

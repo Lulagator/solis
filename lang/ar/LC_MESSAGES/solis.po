@@ -3370,3 +3370,132 @@ msgstr "الأيقونات فقط"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "يعرض الشريط التطبيقات فقط؛ أدواتك محفوظة وتعود مع نمط آخر."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "يمكن لصديقك لصقه في صفحة المظهر"
+
+msgid "Ayar yedeği"
+msgstr "نسخة احتياطية للإعدادات"
+
+msgid "Ayarların yedeklendi"
+msgstr "تم حفظ إعداداتك"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "هذا الملف ليس نسخة من Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "هذا النص أطول من أن يتسع له رمز QR"
+
+msgid "Dosya indi"
+msgstr "تم تنزيل الملف"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "يعثر على رمز QR على الشاشة ويفتح محتواه أو ينسخه. لا تغادر الصورة حاسوبك."
+
+msgid "Geri yükle"
+msgstr "استعادة"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "شارك مظهرك برمز قصير. انسخ رمز صديقك ثم اضغط تطبيق."
+
+msgid "Göster"
+msgstr "إظهار"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "تم نسخ كلمة مرور Wi-Fi"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "يجب أن يظهر الرمز كاملًا، كبّره قليلًا وأعد المحاولة"
+
+msgid "Kod kopyalandı"
+msgstr "تم نسخ الرمز"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "يحوّل الرابط أو النص المنسوخ إلى رمز QR لتقرأه بهاتفك."
+
+msgid "Masaüstleri"
+msgstr "أسطح المكتب"
+
+msgid "Masaüstü {}"
+msgstr "سطح المكتب {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "تشمل ملاحظاتك ومهامك، ولا تشمل حساب بريدك."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "افتحها من هناك أو اسحبها إلى حيث تريد"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "تصمت الإشعارات أثناء اللعب ثم يصلك ملخص"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "الإشعارات أثناء اللعب: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "لم يُعثر على رمز QR"
+
+msgid "QR kod oku"
+msgstr "قراءة رمز QR"
+
+msgid "QR kod yap"
+msgstr "إنشاء رمز QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "تم نسخ الرابط من رمز QR"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "تم نسخ النص من رمز QR"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "أسطح مكتبك الافتراضية جنبًا إلى جنب. انقر أو مرّر للتبديل."
+
+msgid "Solis yedeği"
+msgstr "نسخة Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "ثم يتحول إلى رمز QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "لم يُعثر على رمز سمة"
+
+msgid "Tema kodu kopyalandı"
+msgstr "تم نسخ رمز السمة"
+
+msgid "Tema kodu"
+msgstr "رمز السمة"
+
+msgid "Yedek alınamadı"
+msgstr "تعذّر إنشاء النسخة"
+
+msgid "Yedek yüklenemedi"
+msgstr "تعذّرت استعادة النسخة"
+
+msgid "{} · tıkla, kopyala"
+msgstr "‏{} · انقر للنسخ"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "انسخ أولًا الرمز الذي أرسله صديقك"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "انسخ أولًا رابطًا أو نصًا"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "تم التنزيل. انقر للفتح، واضغط مطولًا للسحب."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "إظهار التنزيلات في الجزيرة"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "شبكة Wi-Fi بلا كلمة مرور"
+
+msgid "Giy"
+msgstr "تطبيق"
+
+msgid "Yedekle"
+msgstr "حفظ"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "نسخة Solis"

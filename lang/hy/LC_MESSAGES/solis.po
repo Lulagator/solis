@@ -3370,3 +3370,132 @@ msgstr "Միայն պատկերակներ"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Վահանակին միայն հավելվածներն են. վիջեթները պահվում են և վերադառնում այլ ոճով։"
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Ընկերդ կարող է տեղադրել այն Տեսք էջում"
+
+msgid "Ayar yedeği"
+msgstr "Կարգավորումների պատճեն"
+
+msgid "Ayarların yedeklendi"
+msgstr "Կարգավորումներդ պահպանվեցին"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Այս ֆայլը Solis-ի պատճեն չէ"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Այս տեքստը չափազանց երկար է QR կոդի համար"
+
+msgid "Dosya indi"
+msgstr "Ֆայլը ներբեռնվեց"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Գտնում է QR կոդը էկրանին և բացում կամ պատճենում բովանդակությունը։ Պատկերը չի լքում համակարգիչդ։"
+
+msgid "Geri yükle"
+msgstr "Վերականգնել"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Կիսվիր տեսքովդ կարճ կոդով։ Պատճենիր ընկերոջդ կոդը և սեղմիր Կիրառել։"
+
+msgid "Göster"
+msgstr "Ցույց տալ"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-ի գաղտնաբառը պատճենվեց"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Կոդը պետք է ամբողջությամբ երևա, մի փոքր մեծացրու և նորից փորձիր"
+
+msgid "Kod kopyalandı"
+msgstr "Կոդը պատճենվեց"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Պատճենված հղումը կամ տեքստը դարձնում է QR կոդ հեռախոսի համար։"
+
+msgid "Masaüstleri"
+msgstr "Աշխատասեղաններ"
+
+msgid "Masaüstü {}"
+msgstr "Աշխատասեղան {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Նշումներն ու գործերը ներառված են, փոստի հաշիվը՝ ոչ։"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Բացիր այնտեղ կամ քաշիր ուր ուզում ես"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Խաղի ժամանակ ծանուցումները լռում են, հետո ստանում ես ամփոփում"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Ծանուցումներ խաղի ընթացքում՝ {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR կոդ չգտնվեց"
+
+msgid "QR kod oku"
+msgstr "Կարդալ QR կոդ"
+
+msgid "QR kod yap"
+msgstr "Ստեղծել QR կոդ"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR կոդի հղումը պատճենվեց"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR կոդի տեքստը պատճենվեց"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Վիրտուալ աշխատասեղաններդ կողք կողքի։ Սեղմիր կամ պտտիր անիվը՝ անցնելու համար։"
+
+msgid "Solis yedeği"
+msgstr "Solis-ի պատճեն"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Հետո այն դառնում է QR կոդ"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Թեմայի կոդ չգտնվեց"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Թեմայի կոդը պատճենվեց"
+
+msgid "Tema kodu"
+msgstr "Թեմայի կոդ"
+
+msgid "Yedek alınamadı"
+msgstr "Պատճենը չստեղծվեց"
+
+msgid "Yedek yüklenemedi"
+msgstr "Պատճենը չվերականգնվեց"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · սեղմիր՝ պատճենելու համար"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Նախ պատճենիր ընկերոջդ ուղարկած կոդը"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Նախ պատճենիր հղում կամ տեքստ"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Ներբեռնվեց։ Սեղմիր՝ բացելու, պահիր՝ քաշելու համար։"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Ցույց տալ ներբեռնումները կղզում"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi ցանց առանց գաղտնաբառի"
+
+msgid "Giy"
+msgstr "Կիրառել"
+
+msgid "Yedekle"
+msgstr "Պահպանել"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-ի պատճեն"

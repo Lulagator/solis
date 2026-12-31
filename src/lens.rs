@@ -22,7 +22,7 @@ use crate::widgets::Kind;
 use crate::{App, Lens, catalog, clipboard, monitors, on_app, popup, with_app};
 
 /// Açık kutular görüntüye girmesin diye solmaları beklenir.
-const SETTLE: Duration = Duration::from_millis(300);
+pub const SETTLE: Duration = Duration::from_millis(300);
 /// Büyütecin gösterdiği karenin kenarı, piksel. Ortası belli olsun diye tek sayı.
 const ZOOM: i32 = 11;
 /// Bundan küçük seçim yanlışlıkla yapılmıştır.
@@ -203,7 +203,7 @@ fn show_text(app: &App, result: Result<String, String>) {
     app.notice.show(app, shown);
 }
 
-fn all_screens() -> Rect {
+pub fn all_screens() -> Rect {
     unsafe {
         let (left, top) = (GetSystemMetrics(SM_XVIRTUALSCREEN), GetSystemMetrics(SM_YVIRTUALSCREEN));
         Rect { left, top, right: left + GetSystemMetrics(SM_CXVIRTUALSCREEN), bottom: top + GetSystemMetrics(SM_CYVIRTUALSCREEN) }

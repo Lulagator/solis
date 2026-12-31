@@ -3370,3 +3370,132 @@ msgstr "Només icones"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "La barra només mostra apps; els teus ginys es guarden i tornen amb un altre estil."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "El teu amic el pot enganxar a la pàgina Aspecte"
+
+msgid "Ayar yedeği"
+msgstr "Còpia de la configuració"
+
+msgid "Ayarların yedeklendi"
+msgstr "La configuració s'ha desat"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Aquest fitxer no és una còpia de Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Aquest text és massa llarg per a un codi QR"
+
+msgid "Dosya indi"
+msgstr "Fitxer baixat"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Troba el codi QR a la pantalla i n'obre o en copia el contingut. La imatge no surt del teu ordinador."
+
+msgid "Geri yükle"
+msgstr "Restaura"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Comparteix el teu aspecte amb un codi curt. Copia el codi del teu amic i prem Aplica."
+
+msgid "Göster"
+msgstr "Mostra"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "S'ha copiat la contrasenya del Wi-Fi"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "El codi s'ha de veure sencer, amplia'l una mica i torna-ho a provar"
+
+msgid "Kod kopyalandı"
+msgstr "Codi copiat"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Converteix l'enllaç o el text copiat en un codi QR per al mòbil."
+
+msgid "Masaüstleri"
+msgstr "Escriptoris"
+
+msgid "Masaüstü {}"
+msgstr "Escriptori {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Hi ha les notes i les tasques, però no el compte de correu."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Obre'ls allà o arrossega'ls on vulguis"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Les notificacions callen mentre jugues i després reps un resum"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Notificacions mentre jugaves: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "No s'ha trobat cap codi QR"
+
+msgid "QR kod oku"
+msgstr "Llegeix un codi QR"
+
+msgid "QR kod yap"
+msgstr "Crea un codi QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "S'ha copiat l'enllaç del codi QR"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "S'ha copiat el text del codi QR"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Els teus escriptoris virtuals de costat. Fes clic o gira la roda per canviar."
+
+msgid "Solis yedeği"
+msgstr "Còpia de Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Després es converteix en un codi QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "No s'ha trobat cap codi de tema"
+
+msgid "Tema kodu kopyalandı"
+msgstr "S'ha copiat el codi de tema"
+
+msgid "Tema kodu"
+msgstr "Codi de tema"
+
+msgid "Yedek alınamadı"
+msgstr "No s'ha pogut fer la còpia"
+
+msgid "Yedek yüklenemedi"
+msgstr "No s'ha pogut restaurar la còpia"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · clic per copiar"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Copia primer el codi que t'ha enviat el teu amic"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Copia primer un enllaç o un text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Baixat. Clic per obrir, mantén per arrossegar."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Mostra les baixades a l'illa"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Xarxa Wi-Fi sense contrasenya"
+
+msgid "Giy"
+msgstr "Aplica"
+
+msgid "Yedekle"
+msgstr "Desa"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Còpia de Solis"

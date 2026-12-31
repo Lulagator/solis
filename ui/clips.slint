@@ -8,6 +8,8 @@ export struct ClipRow {
     text: string,
     detail: string,
     pinned: bool,
+    // Yazı; QR koda çevrilebilir.
+    written: bool,
 }
 
 // Emoji, GIF ya da sembol; yeri Rust'tan gelir.
@@ -37,6 +39,7 @@ export component Clips inherits Window {
     // Yazıyı biçimi olmadan yapıştırır.
     callback chosen-plain(int);
     callback removed(int);
+    callback coded(int);
     // Sabitler ya da bırakır; satırın yeni sırasını döndürür.
     callback pin(int) -> int;
     // Sabitlenmemiş kopya var mı?
@@ -161,6 +164,16 @@ export component Clips inherits Window {
                         label: @tr("Sil");
                         clicked => { root.removed(i); }
                     }
+                    if row.written: IconButton {
+                        visible: bin.visible;
+                        x: parent.width - 102px;
+                        y: bin.y;
+                        size: 28px;
+                        glyph: "\u{ED14}";
+                        tint: Theme.muted;
+                        label: @tr("QR kod yap");
+                        clicked => { root.coded(i); }
+                    }
                     pin := IconButton {
                         visible: row.pinned || bin.visible;
                         x: parent.width - 38px;
@@ -192,7 +205,7 @@ export component Clips inherits Window {
                 }
                 if row.picture.width == 0: HorizontalLayout {
                     padding-left: 11px;
-                    padding-right: current || touch.has-hover ? 76px : row.pinned ? 44px : 14px;
+                    padding-right: current || touch.has-hover ? (row.written ? 108px : 76px) : row.pinned ? 44px : 14px;
                     spacing: 11px;
                     VerticalLayout { alignment: center; Badge { size: 32px; glyph: row.glyph; } }
                     VerticalLayout {
@@ -205,7 +218,7 @@ export component Clips inherits Window {
                 }
             }
         }
-        if root.tab == 0: Trail { x: parent.width - 11px; top: list.y; view: list.height; full: list.content-height; at: list.content-y; }
+        if root.tab == 0: Trail { x: parent.width - 11px; top: list.y; view: list.height; full: list.content-height; at <=> list.content-y; }
 
         if root.strip > 0px: HorizontalLayout {
             x: 12px;
@@ -286,7 +299,7 @@ export component Clips inherits Window {
                 }
             }
         }
-        if root.tab != 0: Trail { x: parent.width - 11px; top: grid.y; view: grid.height; full: grid.content-height; at: grid.content-y; }
+        if root.tab != 0: Trail { x: parent.width - 11px; top: grid.y; view: grid.height; full: grid.content-height; at <=> grid.content-y; }
         if root.tab != 0 && root.cells.length == 0: VerticalLayout {
             x: 40px;
             y: grid.y;
@@ -421,6 +434,7 @@ export component Capture inherits Window {
     in property <bool> open;
     in property <bool> at-top;
     in property <image> picture;
+    in property <bool> code;
     callback hovered(bool);
     callback dragged();
     callback chosen();
@@ -431,10 +445,10 @@ export component Capture inherits Window {
     background: transparent;
     default-font-family: Theme.font;
     width: 300px;
-    height: 230px;
+    height: 256px;
 
     property <float> ratio: root.picture.width > 0 ? root.picture.height / root.picture.width : 0.6;
-    property <length> wide: min(208px, 118px / root.ratio);
+    property <length> wide: min(208px, (root.code ? 196px : 118px) / root.ratio);
     property <float> size: root.open ? 1 : 0;
     animate size { duration: root.open ? 360ms : 180ms; easing: Motion.soft; }
 

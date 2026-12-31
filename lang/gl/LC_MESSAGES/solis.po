@@ -3370,3 +3370,132 @@ msgstr "Só iconas"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "A barra só mostra apps; os teus widgets gárdanse e volven con outro estilo."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "O teu amigo pode pegalo na páxina Aspecto"
+
+msgid "Ayar yedeği"
+msgstr "Copia dos axustes"
+
+msgid "Ayarların yedeklendi"
+msgstr "Os teus axustes están gardados"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Este ficheiro non é unha copia de Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Este texto é longo de máis para un código QR"
+
+msgid "Dosya indi"
+msgstr "Ficheiro descargado"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Atopa o código QR na pantalla e abre ou copia o contido. A imaxe non sae do teu ordenador."
+
+msgid "Geri yükle"
+msgstr "Restaurar"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Comparte o teu aspecto cun código curto. Copia o código do teu amigo e preme Aplicar."
+
+msgid "Göster"
+msgstr "Amosar"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Contrasinal da Wi-Fi copiado"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "O código debe verse enteiro, amplíao un pouco e téntao de novo"
+
+msgid "Kod kopyalandı"
+msgstr "Código copiado"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Converte a ligazón ou o texto copiado nun código QR para o móbil."
+
+msgid "Masaüstleri"
+msgstr "Escritorios"
+
+msgid "Masaüstü {}"
+msgstr "Escritorio {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Inclúe as túas notas e tarefas, pero non a conta de correo."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Ábreos alí ou arrástraos onde queiras"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "As notificacións calan mentres xogas e despois recibes un resumo"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Notificacións mentres xogabas: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Non se atopou ningún código QR"
+
+msgid "QR kod oku"
+msgstr "Ler código QR"
+
+msgid "QR kod yap"
+msgstr "Crear código QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Ligazón do código QR copiada"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Texto do código QR copiado"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Os teus escritorios virtuais un ao lado do outro. Fai clic ou xira a roda para cambiar."
+
+msgid "Solis yedeği"
+msgstr "Copia de Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Despois convértese nun código QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Non se atopou ningún código de tema"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Código de tema copiado"
+
+msgid "Tema kodu"
+msgstr "Código de tema"
+
+msgid "Yedek alınamadı"
+msgstr "Non se puido facer a copia"
+
+msgid "Yedek yüklenemedi"
+msgstr "Non se puido restaurar a copia"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · clic para copiar"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Copia primeiro o código que che enviou o teu amigo"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Copia primeiro unha ligazón ou un texto"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Descargado. Clic para abrir, mantén para arrastrar."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Amosar as descargas na illa"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Rede Wi-Fi sen contrasinal"
+
+msgid "Giy"
+msgstr "Aplicar"
+
+msgid "Yedekle"
+msgstr "Gardar"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Copia de Solis"

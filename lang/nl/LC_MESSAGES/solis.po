@@ -3370,3 +3370,132 @@ msgstr "Alleen pictogrammen"
 
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "De balk toont alleen apps; je widgets blijven bewaard en komen terug met een andere stijl."
+
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Je vriend kan hem plakken op de pagina Uiterlijk"
+
+msgid "Ayar yedeği"
+msgstr "Back-up van instellingen"
+
+msgid "Ayarların yedeklendi"
+msgstr "Je instellingen zijn opgeslagen"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Dit bestand is geen Solis-back-up"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Deze tekst is te lang voor een QR-code"
+
+msgid "Dosya indi"
+msgstr "Bestand gedownload"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Vindt de QR-code op je scherm en opent of kopieert de inhoud. De afbeelding verlaat je computer niet."
+
+msgid "Geri yükle"
+msgstr "Terugzetten"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Deel je uiterlijk met een korte code. Kopieer de code van je vriend en klik op Toepassen."
+
+msgid "Göster"
+msgstr "Tonen"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wifi-wachtwoord gekopieerd"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "De hele code moet zichtbaar zijn, maak hem wat groter en probeer opnieuw"
+
+msgid "Kod kopyalandı"
+msgstr "Code gekopieerd"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Maakt van de gekopieerde link of tekst een QR-code om met je telefoon te scannen."
+
+msgid "Masaüstleri"
+msgstr "Bureaubladen"
+
+msgid "Masaüstü {}"
+msgstr "Bureaublad {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Je notities en taken zitten erin, je mailaccount niet."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Open ze daar of sleep ze waarheen je wilt"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Meldingen blijven stil tijdens het spelen, daarna krijg je een overzicht"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Meldingen tijdens het spelen: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Geen QR-code gevonden"
+
+msgid "QR kod oku"
+msgstr "QR-code lezen"
+
+msgid "QR kod yap"
+msgstr "QR-code maken"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Link uit de QR-code gekopieerd"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Tekst uit de QR-code gekopieerd"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Je virtuele bureaubladen naast elkaar. Klik erop of scrol om te wisselen."
+
+msgid "Solis yedeği"
+msgstr "Solis-back-up"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Daarna wordt het een QR-code"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Geen themacode gevonden"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Themacode gekopieerd"
+
+msgid "Tema kodu"
+msgstr "Themacode"
+
+msgid "Yedek alınamadı"
+msgstr "Back-up mislukt"
+
+msgid "Yedek yüklenemedi"
+msgstr "Back-up terugzetten mislukt"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klik om te kopiëren"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopieer eerst de code van je vriend"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopieer eerst een link of tekst"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Gedownload. Klik om te openen, houd vast om te slepen."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Downloads in het eiland tonen"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wifi-netwerk zonder wachtwoord"
+
+msgid "Giy"
+msgstr "Toepassen"
+
+msgid "Yedekle"
+msgstr "Opslaan"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-back-up"

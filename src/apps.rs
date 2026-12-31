@@ -1,7 +1,7 @@
 //! Açık pencerelerin listesi. Windows'un olaylarıyla güncellenir.
 
 use std::cell::{Cell, LazyCell, OnceCell, RefCell};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 use std::rc::Rc;
 use std::time::{Duration, Instant};
@@ -771,7 +771,13 @@ impl Apps {
             .map(|&hwnd| {
                 let (face, icon_number) = icon::of_window(hwnd, class(hwnd) == "ApplicationFrameWindow");
                 let menu_name = icon::app_id(hwnd).map(|id| format!("shell:AppsFolder\\{id}"));
-                Window { hwnd, title: title(hwnd), face, icon_number, program: program_of(hwnd, &processes), menu_name }
+                let mut program = program_of(hwnd, &processes);
+                // Tarayıcının ayrı profili kendi kısayolundan açılır; tarayıcı
+                // sabitlenmişse penceresi onun yanında kalır.
+                if let Some(own) = menu_name.as_ref().filter(|n| n.contains(".UserData.") && !self.is_pinned(&program) && is_listed(n)) {
+                    program.clone_from(own);
+                }
+                Window { hwnd, title: title(hwnd), face, icon_number, program, menu_name }
             })
             .collect();
         let fresh: Vec<HWND> = new.iter().map(|w| w.hwnd).collect();
@@ -1006,6 +1012,9 @@ impl Apps {
                     app.tiles.show_keyboard(app);
                     app.bar.update_fullscreen();
                     app.twins.each(|twin| twin.bar.update_fullscreen());
+                    if start_in_front() {
+                        crate::tuck::summon_beside(app, foreground());
+                    }
                     if desktop_in_front() {
                         above_desktop(app);
                     }
@@ -1184,10 +1193,32 @@ fn program_of(hwnd: HWND, processes: &Processes) -> String {
     let path = icon::exe_path(hwnd).unwrap_or_default();
     // Mağaza uygulamaları dosyasından değil kimliğinden açılır.
     let packaged = class(hwnd) == "ApplicationFrameWindow" || path.to_lowercase().contains("\\windowsapps\\");
-    match packaged.then(|| icon::any_id(hwnd)).flatten() {
-        Some(id) => format!("shell:AppsFolder\\{id}"),
+    // Tarayıcının uygulama yaptığı sitenin (Prime Video gibi) penceresi tarayıcının
+    // sürecindedir; dosyasıyla tanınırsa onun yerine boş tarayıcı açılır.
+    // Java gibi ortak programlarla açılanların da kısayolu varsa o geçer.
+    let own = || icon::app_id(hwnd).filter(|id| (is_site_app(id) || crate::tray::is_host(&path)) && is_listed(&shell_name(id)));
+    match if packaged { icon::any_id(hwnd) } else { own() } {
+        Some(id) => shell_name(&id),
         None => launcher(hwnd, &path, processes).unwrap_or(path),
     }
+}
+
+/// Başlat'ta bu adla bir uygulama var mı? Bulunan bir daha sorulmaz.
+fn is_listed(shell_name: &str) -> bool {
+    thread_local!(static FOUND: RefCell<HashSet<String>> = RefCell::default());
+    FOUND.with_borrow(|found| found.contains(shell_name))
+        || crate::catalog::display_name(shell_name).is_some() && FOUND.with_borrow_mut(|found| found.insert(shell_name.to_owned()))
+}
+
+fn shell_name(id: &str) -> String {
+    format!("shell:AppsFolder\\{id}")
+}
+
+/// Kimlik, tarayıcıyla kurulmuş bir site uygulamasının mı? Kimi tarayıcının
+/// kendi eki, kimi mağaza paketininki gibidir. Tarayıcının kendisi ve
+/// profilleri ("Chrome.UserData.Profile1") sayılmaz.
+fn is_site_app(id: &str) -> bool {
+    id.contains("._crx_") || id.contains('!')
 }
 
 /// Çalışan süreçler: numarası, onu başlatanın numarası ve dosya adı.
@@ -1361,6 +1392,15 @@ pub fn desktop_in_front() -> bool {
     matches!(class(foreground()).as_str(), "Progman" | "WorkerW")
 }
 
+/// Windows'un kendi Başlat'ı ya da araması mı açık?
+pub fn start_in_front() -> bool {
+    class(foreground()) == "Windows.UI.Core.CoreWindow"
+        && icon::exe_path(foreground()).is_some_and(|path| {
+            let file = file_name(&path.to_lowercase());
+            ["startmenuexperiencehost", "searchhost"].contains(&file.trim_end_matches(".exe"))
+        })
+}
+
 /// Ekranı kaplayan en üstteki pencere. Masaüstünün sağ tık menüsü ve Alt+Tab
 /// da öne geçer ama uygulama değildir, onlar sayılmaz.
 pub fn covering(screen: crate::geometry::Rect) -> Option<HWND> {
@@ -1508,6 +1548,16 @@ mod tests {
         assert!(!is_above("C:\\Windows\\explorer.exe", "C:\\Windows\\System32\\notepad.exe"));
         assert!(!is_above("C:\\Apps\\Other\\a.exe", "C:\\Apps\\Steam\\b.exe"));
         assert!(!is_above("C:\\Apps\\Steam\\a.exe", "C:\\Apps\\Steam\\b.exe"));
+    }
+
+    #[test]
+    fn a_site_installed_with_the_browser_is_not_the_browser() {
+        assert!(is_site_app("Chrome._crx_fmgjjmmmlfnkbppnc"));
+        assert!(is_site_app("Chrome.UserData.Profile1._crx_fmgjjmmmlfnkbppnc"));
+        assert!(is_site_app("www.primevideo.com-5F8F3B1C_3q5xc9v6xhjnp!App"));
+        for browser in ["MSEdge", "MSEdge.UserData.Profile1", "Chrome", "Chrome.UserData.Default"] {
+            assert!(!is_site_app(browser), "{browser}");
+        }
     }
 
     fn hwnd(n: usize) -> HWND {

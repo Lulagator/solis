@@ -21,6 +21,14 @@ mod packed;
 #[macro_use]
 mod lang;
 mod almanac;
+mod arrivals;
+mod backup;
+mod codes;
+mod desktops;
+mod play;
+mod qr;
+mod scan;
+mod wave;
 mod appbar;
 mod appearance;
 mod apps;
@@ -212,6 +220,10 @@ struct App {
     notice: NoticeBox,
     loudness: LoudnessBox,
     live: live::Live,
+    arrivals: arrivals::Arrivals,
+    desktops: desktops::Desktops,
+    play: play::Play,
+    wave: wave::Meter,
     config_path: PathBuf,
     charging: Cell<Option<bool>>,
     /// Duvar kağıdının en son okunan tonu.
@@ -361,6 +373,7 @@ fn run() -> Result<(), Box<dyn Error>> {
     let result = slint::run_event_loop_until_quit();
     restore_taskbar();
     screen::restore();
+    play::restore();
     with_app(|app| {
         app.usage.close(app);
         app.bar.remove();
@@ -450,6 +463,10 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         notice,
         loudness,
         live: Default::default(),
+        arrivals: Default::default(),
+        desktops: Default::default(),
+        play: Default::default(),
+        wave: Default::default(),
         config_path,
         charging: Cell::default(),
         tone: Cell::default(),
@@ -498,6 +515,8 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         app.show_bar()?;
         app.board.refresh();
         app.mail.start();
+        app.arrivals.sync(app);
+        catalog::worker(play::restore);
         app.tuck.sync(app);
         app.twins.sync(app);
         if let Some(welcome) = app.welcome.borrow().as_ref() {
@@ -571,6 +590,8 @@ fn show_battery(data: &Data, battery: &system::Battery) {
 /// Bardaki uygulama simgelerinin işleri; her ekranın barında aynıdır.
 fn connect(data: &Data) {
     data.on_flash_clicked(|| on_app(|app| app.live.clicked(app)));
+    data.on_flash_dragged(|| on_app(|app| app.live.drag(app)));
+    data.on_desktop_picked(|at| _ = with_app(|app| app.desktops.go(app, at as usize)));
     data.on_app_clicked(|row| {
         with_app(|app| {
             app.hide_tooltip();
@@ -660,6 +681,8 @@ impl App {
             self.sync_corner();
             self.tuck.sync(self);
             self.inbox.sync(self);
+            self.arrivals.sync(self);
+            self.play.sync(self);
             // Saatin saniyesi açılıp kapanmış olabilir.
             self.tiles.second(self);
             if start {
@@ -972,6 +995,7 @@ impl App {
         self.each_bar(|ui| Theme::get(ui).set_plain(config.surface.is_classic()));
         glass::set(config.theme.is_glass().then_some(colors.light));
         self.studio.sync(self);
+        self.wave.sync(self);
     }
 
     /// Geçişin noktaları sürüklenirken barlar kaydedilmeden o renkleri giyer.
@@ -1243,6 +1267,7 @@ impl App {
             self.tiles.minute(self);
             self.island.update_position();
         }
+        self.wave.sync(self);
         self.facts.sync(self);
         self.tiles.second(self);
     }
@@ -1254,6 +1279,7 @@ impl App {
         }
         self.twins.show();
         self.sync_sleep();
+        self.play.sync(self);
     }
 
     fn bar_moved(&self) {
@@ -1303,7 +1329,7 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_glass(config.theme.is_glass());
     theme.set_veil(glass::veil(config.solid));
     theme.set_snow(config.snow);
-    theme.set_still(config.is_still());
+    theme.set_still(config.is_still() || play::on());
     theme.set_haze(glass::haze(config.solid));
     theme.set_bare(config.surface == themes::Surface::Bare);
 }
@@ -1352,7 +1378,7 @@ fn on_key(action: keys::Action) {
     with_app(|app| match action {
         keys::Action::Start => {
             app.twins.sit_by_pointer(app);
-            tuck::reveal(app, app.here());
+            tuck::summon(app, app.here());
             app.search.toggle(app, true);
         }
         keys::Action::Clips => {
@@ -1422,6 +1448,7 @@ fn on_event(event: Event) {
     if matches!(event, Event::SessionEnding) {
         restore_taskbar();
         screen::restore();
+        play::restore();
         _ = with_app(|app| app.usage.close(app));
         return;
     }
@@ -1465,6 +1492,7 @@ fn on_event(event: Event) {
             screen::refresh_warm();
         }
         Event::Moved => app.bar_moved(),
+        Event::Shown => app.shown_changed(),
         Event::Sleep => app.sync_sleep(),
         Event::SessionEnding => {}
     });
