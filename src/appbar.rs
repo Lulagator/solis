@@ -7,6 +7,7 @@ use std::time::Duration;
 
 use slint::{Timer, TimerMode};
 use windows::Win32::Foundation::{HANDLE, HWND, LPARAM, LRESULT, POINT, RECT, WPARAM};
+use windows::Win32::Graphics::Gdi::{CreateRectRgn, SetWindowRgn};
 
 use windows::Win32::System::DataExchange::{AddClipboardFormatListener, RemoveClipboardFormatListener};
 use windows::Win32::System::Power::{POWERBROADCAST_SETTING, RegisterPowerSettingNotification};
@@ -89,6 +90,8 @@ pub struct AppBar {
     gone: Cell<bool>,
     /// Kayarken durması gereken yere uzaklığı, ekranın kenarına doğru.
     slide: Cell<i32>,
+    /// Kenarın ötesinde başka ekran var: kayan barın oraya taşan yanı kesilir.
+    clipped: Cell<bool>,
     pointer: Cell<bool>,
     /// Gizli masaüstündeki deneme kopyasında gerçek fare yok; yeri son mesajdan bilinir.
     test_at: Cell<Option<(i32, i32)>>,
@@ -138,6 +141,7 @@ impl AppBar {
             tucked: Cell::new(false),
             gone: Cell::new(false),
             slide: Cell::new(0),
+            clipped: Cell::new(false),
             pointer: Cell::new(false),
             test_at: Cell::default(),
             locked: Cell::new(false),
@@ -186,6 +190,7 @@ impl AppBar {
         if config.edge != self.config().edge {
             // Çekilmişse kayma payı eski kenara göredir.
             self.slide.set(0);
+            self.clip(0);
         }
         self.config.set(config);
         self.reposition();
@@ -232,9 +237,34 @@ impl AppBar {
 
     /// Barı yerinden `by` piksel kaydırır; ayrılan yer değişmez.
     pub fn slide(&self, by: i32) {
-        self.slide.set(by);
+        let leaving = by.abs() > self.slide.replace(by).abs();
+        // Dışarı giderken önce kesilir, dönerken önce taşınır: komşu ekrana taşmasın.
+        if leaving {
+            self.clip(by);
+        }
         // Yeri WM_WINDOWPOSCHANGING yazar.
         self.set_pos(None, to_win(self.rect()), SWP_NOACTIVATE | SWP_NOZORDER);
+        if !leaving {
+            self.clip(by);
+        }
+    }
+
+    /// Bir sonraki kayma, barın ekranı dışında kalan yanını gizlesin mi?
+    pub fn set_clipped(&self, on: bool) {
+        if self.clipped.replace(on) && !on {
+            let _ = unsafe { SetWindowRgn(self.hwnd, None, true) };
+        }
+    }
+
+    fn clip(&self, by: i32) {
+        if !self.clipped.get() {
+            return;
+        }
+        let Rect { left, top, right, bottom } = self.rect();
+        let Rect { left, top, right, bottom } = geometry::kept(right - left, bottom - top, self.config().edge, by);
+        // Bölge Windows'undur, verdikten sonra silinmez.
+        let region = (by != 0).then(|| unsafe { CreateRectRgn(left, top, right, bottom) });
+        let _ = unsafe { SetWindowRgn(self.hwnd, region, true) };
     }
 
     /// Barı şu an kimse göremez.

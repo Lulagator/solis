@@ -182,18 +182,12 @@ fn settle(app: &App, bar: &'static AppBar, hide: bool) {
     if away {
         app.hide_tooltip();
     }
-    // Kenarın ötesinde başka bir ekran varsa bar oraya kaymasın.
-    let jumps = has_neighbour(bar);
-    if jumps {
-        hiding.step.set(if away { STEPS } else { 0 });
-    }
+    // Kenarın ötesinde başka bir ekran varsa bar oraya taşmadan, kesilerek kayar.
+    bar.set_clipped(has_neighbour(bar));
     if !away {
         bar.set_gone(false);
         bar.slide(offset(bar));
         app.shown_changed();
-    }
-    if jumps {
-        return frame(app, bar);
     }
     hiding.slide.start(TimerMode::Repeated, FRAME, move || {
         with_app(|app| frame(app, bar));

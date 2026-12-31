@@ -98,6 +98,19 @@ pub fn beside(bar: Rect, edge: Edge, center: i32, (width, height): (i32, i32), g
     Spot { x, y: bar.top + y, from_top }
 }
 
+/// Kenara doğru `by` kadar kaymış barın kendi ekranında kalan parçası,
+/// pencerenin sol üst köşesine göre.
+pub fn kept(width: i32, height: i32, edge: Edge, by: i32) -> Rect {
+    let out = by.abs();
+    let all = Rect { left: 0, top: 0, right: width, bottom: height };
+    match edge {
+        Edge::Top => Rect { top: out.min(height), ..all },
+        Edge::Bottom => Rect { bottom: (height - out).max(0), ..all },
+        Edge::Left => Rect { left: out.min(width), ..all },
+        Edge::Right => Rect { right: (width - out).max(0), ..all },
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -173,5 +186,13 @@ mod tests {
         // Ekrandan uzun pencere: içeriğin yaslandığı uç görünür kalır.
         assert_eq!(spot(Edge::Left, 100, (300, 1200), Some(20)).1, 10);
         assert_eq!(spot(Edge::Left, 900, (300, 1200), Some(20)).1, 1080 - 1200 - 10);
+    }
+
+    #[test]
+    fn a_sliding_bar_loses_the_part_past_its_edge() {
+        assert_eq!(kept(100, 40, Edge::Bottom, 10), Rect { left: 0, top: 0, right: 100, bottom: 30 });
+        assert_eq!(kept(100, 40, Edge::Top, -10), Rect { left: 0, top: 10, right: 100, bottom: 40 });
+        assert_eq!(kept(40, 100, Edge::Right, 40), Rect { left: 0, top: 0, right: 0, bottom: 100 });
+        assert_eq!(kept(100, 40, Edge::Bottom, 0), Rect { left: 0, top: 0, right: 100, bottom: 40 });
     }
 }
