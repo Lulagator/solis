@@ -3295,3 +3295,9 @@ msgstr "아일랜드에 날씨 표시"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "끄면 시간을 표시합니다"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "화면마다 자기 앱만 표시"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "끄면 모든 바에 전부 표시됩니다"

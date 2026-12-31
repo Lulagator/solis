@@ -3295,3 +3295,9 @@ msgstr "Погода на острове"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "Если выключено, остров показывает время"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Каждый экран показывает свои приложения"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "Если выключено, на всех панелях видны все"

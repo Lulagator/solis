@@ -94,7 +94,7 @@ pub fn open_rest(app: &App, from: usize, center: f32) {
     app.close_popups();
     // Kutu açıkken pencere kapanmış, numarası başkasına geçmiş olabilir.
     let live = |app: &App, window: Option<HWND>, program: &str| window.filter(|hwnd| app.apps.program_of(*hwnd).as_deref() == Some(program));
-    let rest = app.apps.rest(from).into_iter().map(|(window, program, name, face)| {
+    let rest = app.apps.rest(app.here_screen().as_deref(), from).into_iter().map(|(window, program, name, face)| {
         let (open, more, label) = (program.clone(), program, name.clone());
         let click = move |app: &App| match live(app, window, &open) {
             Some(hwnd) => app.apps.toggle_window(hwnd),

@@ -3295,3 +3295,9 @@ msgstr "Tiempo en la isla"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "Desactivado: la isla muestra la hora"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Cada pantalla muestra sus propias apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "Si se desactiva, todas las barras muestran todas"

@@ -3295,3 +3295,9 @@ msgstr "灵动岛显示天气"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "关闭时显示时间"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "每个屏幕只显示自己的应用"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "关闭后每个任务栏都显示全部"

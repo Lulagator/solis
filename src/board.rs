@@ -743,17 +743,19 @@ impl Board {
     fn landing(&self, app: &App, program: &str, x: f32) -> (Landing, f32, f32) {
         let (face, layout, reserved) = (self.here(), self.laid(), self.reserved.get());
         let (total, alone) = (face.total(), app.apps.alone(program));
+        let screen = app.here_screen();
+        let count_of = |side| app.apps.count(screen.as_deref(), side);
         let each = if app.here().config().edge.is_upright() { 38.0 } else { 42.0 };
         let group = |kind: Kind| (kind == Kind::Apps || kind.side() > 0) && Some(kind.side()) != alone;
         let placed = layout.positions(total, reserved, |k| face.width(k));
         // Bir grubun içi: iki simgenin arası.
         let join = |kind: Kind, at: usize| {
             let left = placed.iter().find(|(k, _)| *k == kind).map_or(0.0, |(_, left)| *left);
-            let step = face.width(kind) / app.apps.count(kind.side()).max(1) as f32;
+            let step = face.width(kind) / count_of(kind.side()).max(1) as f32;
             (Landing::Group(kind.side(), at), left + at as f32 * step - 1.5, 3.0)
         };
         if let Some((kind, left)) = placed.iter().find(|(k, left)| group(*k) && (*left..left + face.width(*k)).contains(&x)) {
-            let count = app.apps.count(kind.side());
+            let count = count_of(kind.side());
             let at = (x - left) / face.width(*kind) * count as f32;
             return join(*kind, (at.round() as usize).min(count));
         }
@@ -762,7 +764,7 @@ impl Board {
             // Yan grupların hepsi dolu: en yakınına katılır.
             let middle = |(kind, left): &(Kind, f32)| (left + face.width(*kind) / 2.0 - x).abs();
             let near = placed.iter().filter(|(k, _)| k.side() > 0).min_by(|a, b| middle(a).total_cmp(&middle(b)));
-            return near.map_or((Landing::Group(0, usize::MAX), 0.0, 0.0), |(kind, _)| join(*kind, app.apps.count(kind.side())));
+            return near.map_or((Landing::Group(0, usize::MAX), 0.0, 0.0), |(kind, _)| join(*kind, count_of(kind.side())));
         };
         let kind = Kind::SIDES[side - 1];
         let width = |k: Kind| if k == kind && alone.is_none() { each } else { face.width(k) };
@@ -772,7 +774,7 @@ impl Board {
         let beside = after.beside(kind);
         // Komşusu zaten bir uygulama grubuysa ayrı bir grup açılmaz.
         if let Some(before) = beside[0].filter(|k| group(*k)) {
-            return join(before, app.apps.count(before.side()));
+            return join(before, count_of(before.side()));
         }
         if let Some(next) = beside[1].filter(|k| group(*k)) {
             return join(next, 0);
@@ -798,7 +800,10 @@ impl Board {
         let (landing, ..) = self.landing(app, program, x);
         self.mark(app, None, 0.0);
         match landing {
-            Landing::Group(side, at) => app.apps.settle(program, name, side, at),
+            Landing::Group(side, at) => {
+                let at = app.apps.position(app.here_screen().as_deref(), side, at);
+                app.apps.settle(program, name, side, at)
+            }
             Landing::New(side, zone, at) => {
                 if app.apps.alone(program) != Some(side) {
                     app.apps.clear_side(side);

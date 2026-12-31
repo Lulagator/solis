@@ -708,7 +708,6 @@ component AppsWidget inherits Rectangle {
     // 0 bütün uygulamalar, ötekiler başka widget'ların yanına taşınanlar.
     in property <int> group;
     property <[AppItem]> apps: root.group == 0 ? Data.apps : Data.side-apps[root.group - 1].items;
-    property <int> first: root.group == 0 ? 0 : Data.side-apps[root.group - 1].first;
     // Alt alta dururken simgeler biraz daha sık. Yer daralınca önce simgeler sıklaşır,
     // o da yetmezse kalanlar sondaki düğmede toplanır.
     property <length> loose: Data.upright ? 38px : 42px;
@@ -759,10 +758,10 @@ component AppsWidget inherits Rectangle {
     }
     function finish() {
         if (root.dragging) {
-            if (root.out) { Data.app-left(root.first + root.from, root.start + root.middle); }
-            else if (root.join >= 0) { Data.app-joined(root.first + root.from, root.first + root.join); }
-            else if (root.over) { Data.app-moved(root.first + root.from, root.first + root.under); }
-            else if (root.to != root.from) { Data.app-moved(root.first + root.from, root.first + root.to); }
+            if (root.out) { Data.app-left(root.apps[root.from].id, root.start + root.middle); }
+            else if (root.join >= 0) { Data.app-joined(root.apps[root.from].id, root.apps[root.join].id); }
+            else if (root.over) { Data.app-moved(root.apps[root.from].id, root.apps[root.under].id); }
+            else if (root.to != root.from) { Data.app-moved(root.apps[root.from].id, root.apps[root.to].id); }
             else { Data.app-drag(false); }
         }
         root.dragging = false;
@@ -793,12 +792,12 @@ component AppsWidget inherits Rectangle {
             joining: root.join == i || root.taker == i;
             away: root.near < 0 || root.dragging ? 9 : abs(i - root.near);
             // Sürükleyip bırakmak tıklamak değildir.
-            clicked => { if (!root.dragged) { Data.app-clicked(root.first + i); } }
-            another => { Data.app-another(root.first + i); }
-            scrolled(by) => { Data.app-scrolled(root.first + i, by); }
+            clicked => { if (!root.dragged) { Data.app-clicked(app.id); } }
+            another => { Data.app-another(app.id); }
+            scrolled(by) => { Data.app-scrolled(app.id, by); }
             hover-changed(on) => {
                 if (on) { root.near = i; } else if (root.near == i) { root.near = -1; }
-                if (!root.dragging) { Data.app-hovered(on ? root.first + i : -1, Data.upright ? button.absolute-position.y + button.height / 2 : button.absolute-position.x + button.width / 2); }
+                if (!root.dragging) { Data.app-hovered(on ? app.id : -1, Data.upright ? button.absolute-position.y + button.height / 2 : button.absolute-position.x + button.width / 2); }
             }
             pressed(x) => {
                 root.dragged = false;
@@ -815,7 +814,7 @@ component AppsWidget inherits Rectangle {
                         Data.app-hovered(-1, 0px);
                         Data.app-drag(true);
                     }
-                    if (root.dragging) { Data.app-over(root.first + i, root.out ? root.start + root.middle : -1px); }
+                    if (root.dragging) { Data.app-over(app.id, root.out ? root.start + root.middle : -1px); }
                 }
             }
             released => { root.finish(); }
@@ -837,7 +836,7 @@ component AppsWidget inherits Rectangle {
             Text { text: "+" + (root.apps.length - root.shown); color: Theme.text; font-size: 11px; font-weight: 600; horizontal-alignment: center; vertical-alignment: center; }
         }
         rest-touch := TouchArea {
-            clicked => { Data.apps-more(root.shown, Data.upright ? rest.absolute-position.y + rest.height / 2 : rest.absolute-position.x + rest.width / 2); }
+            clicked => { Data.apps-more(root.apps[root.shown].id, Data.upright ? rest.absolute-position.y + rest.height / 2 : rest.absolute-position.x + rest.width / 2); }
         }
     }
     // Üstüne dosya sürüklenen simge: bırakılırsa dosya onunla açılır.
@@ -847,7 +846,7 @@ component AppsWidget inherits Rectangle {
         ? floor(root.reach / root.button) : -1;
     property <int> taker: root.aimed >= 0 && root.aimed < root.shown && !root.apps[root.aimed].folder ? root.aimed : -1;
     changed taker => {
-        Data.files-aimed(root.group, root.taker < 0 ? -1 : root.first + root.taker, root.start + (root.taker + 0.5) * root.button);
+        Data.files-aimed(root.group, root.taker < 0 ? -1 : root.apps[root.taker].id, root.start + (root.taker + 0.5) * root.button);
     }
     // Son basışta sürükleme oldu mu? Tıklama haberi bırakmadan sonra da gelebilir.
     property <bool> dragged;

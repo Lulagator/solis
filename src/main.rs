@@ -388,8 +388,10 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         apps.adopt_taskbar_pins();
     }
     let data = Data::get(&ui);
-    data.set_apps(apps.model());
-    data.set_side_apps(apps.sides());
+    apps.set_per_screen(config.own_apps);
+    let (all, sides) = apps.models(None);
+    data.set_apps(all);
+    data.set_side_apps(sides);
     connect(&data);
     let board = Board::new(&ui, &dir, &config);
     let tiles = Tiles::new(&dir);
@@ -640,6 +642,7 @@ impl App {
             self.studio.config_changed(config, self.board.layout());
             show_edge(&self.ui, config.edge);
             self.bar.apply(config);
+            self.apps.set_per_screen(config.own_apps);
             self.twins.apply(self, config);
             self.sync_taskbar();
             self.sync_keys();
@@ -845,6 +848,11 @@ impl App {
             self.twins.sit(self, name.as_deref());
         }
         found
+    }
+
+    /// O barın ekranı; asıl bardaysa boş.
+    fn here_screen(&self) -> Option<String> {
+        self.twins.seat().map(|twin| twin.name().to_owned())
     }
 
     /// Kullanıcının başında olduğu bar.
@@ -1327,7 +1335,7 @@ fn on_key(action: keys::Action) {
         }
         keys::Action::Volume(0) => app.quick.mute_by_key(app),
         keys::Action::Volume(by) => app.quick.change_volume(app, audio::Device::Speaker, by as f32 * 0.02),
-        keys::Action::App(row) => match app.apps.folder(row) {
+        keys::Action::App(row) if let Some(row) = app.apps.id_on(None, row) => match app.apps.folder(row) {
             Some(folder) => {
                 app.close_popups();
                 app.twins.sit_by_pointer(app);

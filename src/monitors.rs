@@ -1,6 +1,6 @@
 //! Bilgisayara bağlı ekranlar.
 
-use windows::Win32::Foundation::{LPARAM, POINT, RECT};
+use windows::Win32::Foundation::{HWND, LPARAM, POINT, RECT};
 use windows::Win32::Graphics::Gdi::*;
 use windows::Win32::UI::HiDpi::{GetDpiForMonitor, MDT_EFFECTIVE_DPI};
 use windows::core::BOOL;
@@ -58,6 +58,11 @@ pub fn primary() -> Option<Monitor> {
 /// Noktanın üstünde olduğu, yoksa ona en yakın ekran.
 pub fn at(point: POINT) -> Monitor {
     Monitor::read(unsafe { MonitorFromPoint(point, MONITOR_DEFAULTTONEAREST) }).unwrap_or_default()
+}
+
+/// Pencerenin durduğu ekranın adı; küçültülmüşse küçültülmeden önceki.
+pub fn of_window(window: HWND) -> String {
+    Monitor::read(unsafe { MonitorFromWindow(window, MONITOR_DEFAULTTONEAREST) }).map(|m| m.name).unwrap_or_default()
 }
 
 pub fn all() -> Vec<Monitor> {

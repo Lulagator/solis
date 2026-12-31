@@ -3295,3 +3295,9 @@ msgstr "Weather on the island"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "When off, the island shows the time"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Each display shows its own apps"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "When off, every bar shows all of them"

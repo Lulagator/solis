@@ -3295,3 +3295,9 @@ msgstr "Météo sur l’îlot"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "Désactivé : l’îlot affiche l’heure"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "Chaque écran affiche ses propres applis"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "Désactivé : toutes les barres affichent tout"

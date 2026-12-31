@@ -2,6 +2,8 @@
 import { Theme } from "theme.slint";
 
 export struct AppItem {
+    // Bütün ekranların ortak listesindeki sırası; tıklamalar bununla bildirilir.
+    id: int,
     // Ekran okuyucu için.
     name: string,
     icon: image,

@@ -246,6 +246,8 @@ pub struct Config {
     pub start_with_windows: bool,
     /// Bar bağlı bütün ekranlarda dursun.
     pub every_screen: bool,
+    /// Her ekranın barı yalnızca o ekrandaki pencereleri göstersin.
+    pub own_apps: bool,
     /// Win+V'yi Solis'in kopyalama geçmişi açsın.
     pub replace_clipboard: bool,
     /// Alınan ekran görüntüsü adanın yanında belirsin.
@@ -292,6 +294,7 @@ impl Default for Config {
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
+            own_apps: true,
             replace_clipboard: true,
             show_captures: true,
             replace_volume: true,
@@ -391,6 +394,8 @@ impl Config {
              start_with_windows = {}\n\n\
              # Bar bağlı bütün ekranlarda dursun mu\n\
              every_screen = {}\n\n\
+             # Her ekranın barında yalnızca o ekrandaki pencereler mi dursun\n\
+             own_apps = {}\n\n\
              # Win+V Solis'in resimli kopyalama geçmişini açsın mı. Geçmiş yalnızca bellekte\n\
              # durur; sabitlediklerin şifrelenip .solis\\sabitler klasörüne yazılır\n\
              replace_clipboard = {}\n\n\
@@ -433,6 +438,7 @@ impl Config {
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
+            self.own_apps,
             self.replace_clipboard,
             self.show_captures,
             self.replace_volume,
@@ -662,6 +668,7 @@ mod tests {
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,
+                own_apps: !top,
                 replace_clipboard: !top,
                 show_captures: top,
                 replace_volume: !top,

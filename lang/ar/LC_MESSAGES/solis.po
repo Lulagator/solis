@@ -3295,3 +3295,9 @@ msgstr "الطقس على الجزيرة"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "عند الإيقاف تعرض الجزيرة الوقت"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "يعرض كل شاشة تطبيقاتها الخاصة"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "عند الإيقاف تظهر جميعها على كل الأشرطة"

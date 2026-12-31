@@ -113,6 +113,58 @@ struct Pins {
 /// Klasörün içindekiler (açık mı?) ve onlardan çizilen simge.
 type FolderIcon = (Vec<(String, bool)>, Face);
 
+/// Bir barın gösterdiği simgeler. Her satırın `id`si ortak listedeki sırasıdır.
+#[derive(Default)]
+struct View {
+    model: Rc<VecModel<AppItem>>,
+    /// Yan grupların simgeleri ve arayüze giden hali.
+    side_models: [Rc<VecModel<AppItem>>; SIDES],
+    sides: Rc<VecModel<SideApps>>,
+}
+
+impl View {
+    fn new() -> Rc<Self> {
+        let side_models: [Rc<VecModel<AppItem>>; SIDES] = Default::default();
+        let sides = Rc::new(side_models.iter().map(|m| SideApps { first: 0, items: m.clone().into() }).collect::<Vec<_>>().into());
+        Rc::new(Self { model: Rc::default(), side_models, sides })
+    }
+
+    fn group(&self, side: usize) -> &VecModel<AppItem> {
+        side.checked_sub(1).map_or(&self.model, |at| &self.side_models[at])
+    }
+
+    /// `rows`un `side_of`a göre gruplanmış hali.
+    fn show(&self, mut rows: Vec<AppItem>, side_of: impl Fn(&AppItem) -> usize) {
+        let starts: [usize; SIDES] = std::array::from_fn(|i| rows.iter().position(|row| side_of(row) > i).unwrap_or(rows.len()));
+        for side in (1..=SIDES).rev() {
+            let (first, model) = (starts[side - 1], &self.side_models[side - 1]);
+            crate::cards::sync_rows(model, rows.split_off(first));
+            if self.sides.row_data(side - 1).is_some_and(|old| old.first != first as i32) {
+                self.sides.set_row_data(side - 1, SideApps { first: first as i32, items: model.clone().into() });
+            }
+        }
+        crate::cards::sync_rows(&self.model, rows);
+    }
+}
+
+/// Bir ekranın barında duracak simgeler: ortak listedeki sırası ve başka
+/// ekrandaki penceresinin yerine duran sabit simge olup olmadığı.
+fn pick(slots: &[Slot], here: impl Fn(HWND) -> bool, pinned: impl Fn(&str) -> bool) -> Vec<(usize, bool)> {
+    let local = |slot: &Slot| slot.hwnd.is_invalid() || here(slot.hwnd);
+    let mut picked: Vec<(usize, bool)> = Vec::new();
+    for (i, slot) in slots.iter().enumerate() {
+        if local(slot) {
+            picked.push((i, false));
+        } else if pinned(&slot.program)
+            && !slots.iter().any(|s| same(&s.program, &slot.program) && local(s))
+            && !picked.iter().any(|(at, _)| same(&slots[*at].program, &slot.program))
+        {
+            picked.push((i, true));
+        }
+    }
+    picked
+}
+
 /// Bardaki bir simge: açık pencere, `hwnd` boşsa sabitlenmiş uygulama ya da klasör.
 #[derive(Clone, Debug, PartialEq, Eq)]
 struct Slot {
@@ -224,10 +276,12 @@ pub struct Apps {
     active: Cell<HWND>,
     /// Barda olmasa da haber gönderen pencerelerin işaretleri.
     marks: RefCell<HashMap<isize, Mark>>,
-    model: Rc<VecModel<AppItem>>,
-    /// Yan grupların simgeleri ve arayüze giden hali.
-    side_models: [Rc<VecModel<AppItem>>; SIDES],
-    sides: Rc<VecModel<SideApps>>,
+    /// Asıl barın simgeleri.
+    main: Rc<View>,
+    /// Öteki ekranlardaki barlar, ekran adıyla.
+    views: RefCell<Vec<(String, Rc<View>)>>,
+    /// Her bar yalnızca kendi ekranındaki pencereleri göstersin mi?
+    per_screen: Cell<bool>,
     /// Hangi yan gruplar barda? Kaldırılanın uygulamaları ötekilerin arasına döner.
     open_sides: Cell<[bool; SIDES]>,
     refresh: Timer,
@@ -290,14 +344,13 @@ impl Apps {
             crate::config::set_aside(&pin_file);
             Pins::default()
         });
-        let side_models: [Rc<VecModel<AppItem>>; SIDES] = Default::default();
         let apps = Rc::new(Self {
             windows: RefCell::default(),
             active: Cell::default(),
             marks: RefCell::default(),
-            model: Rc::default(),
-            sides: Rc::new(side_models.iter().map(|m| SideApps { first: 0, items: m.clone().into() }).collect::<Vec<_>>().into()),
-            side_models,
+            main: View::new(),
+            views: RefCell::default(),
+            per_screen: Cell::default(),
             open_sides: Cell::default(),
             refresh: Timer::default(),
             pins: RefCell::new(saved.apps),
@@ -320,6 +373,8 @@ impl Apps {
         for (first, last) in [
             (EVENT_SYSTEM_FOREGROUND, EVENT_SYSTEM_FOREGROUND),
             (EVENT_SYSTEM_MINIMIZESTART, EVENT_SYSTEM_MINIMIZEEND),
+            // Sürüklenip bırakılan pencere başka ekrana geçmiş olabilir.
+            (EVENT_SYSTEM_MOVESIZEEND, EVENT_SYSTEM_MOVESIZEEND),
             (EVENT_OBJECT_CLOAKED, EVENT_OBJECT_UNCLOAKED),
         ] {
             let flags = WINEVENT_OUTOFCONTEXT | WINEVENT_SKIPOWNPROCESS;
@@ -331,12 +386,35 @@ impl Apps {
         apps
     }
 
-    pub fn model(&self) -> ModelRc<AppItem> {
-        self.model.clone().into()
+    /// Ekranın barına verilecek simgeler; `None` asıl bardır.
+    pub fn models(&self, screen: Option<&str>) -> (ModelRc<AppItem>, ModelRc<SideApps>) {
+        let view = self.view(screen);
+        (view.model.clone().into(), view.sides.clone().into())
     }
 
-    pub fn sides(&self) -> ModelRc<SideApps> {
-        self.sides.clone().into()
+    fn view(&self, screen: Option<&str>) -> Rc<View> {
+        let found = screen.and_then(|name| self.views.borrow().iter().find(|(n, _)| n == name).map(|(_, v)| v.clone()));
+        found.unwrap_or_else(|| self.main.clone())
+    }
+
+    /// Öteki ekranlardaki barlar değişti.
+    pub fn set_screens(&self, names: &[String]) {
+        {
+            let mut views = self.views.borrow_mut();
+            views.retain(|(name, _)| names.contains(name));
+            for name in names {
+                if !views.iter().any(|(n, _)| n == name) {
+                    views.push((name.clone(), View::new()));
+                }
+            }
+        }
+        self.publish();
+    }
+
+    pub fn set_per_screen(&self, on: bool) {
+        if self.per_screen.replace(on) != on {
+            self.publish();
+        }
     }
 
     /// Programın durduğu grup; penceresi sabit simgesinin yanındadır.
@@ -345,9 +423,24 @@ impl Apps {
         if side > 0 && self.open_sides.get().get(side - 1) == Some(&true) { side } else { 0 }
     }
 
-    /// Gruptaki simge sayısı.
-    pub fn count(&self, side: usize) -> usize {
-        side.checked_sub(1).map_or(self.model.row_count(), |at| self.side_models[at].row_count())
+    /// Ekranın barında, gruptaki simge sayısı.
+    pub fn count(&self, screen: Option<&str>, side: usize) -> usize {
+        self.view(screen).group(side).row_count()
+    }
+
+    /// Ekranın barındaki `row` numaralı simgenin ortak listedeki sırası.
+    pub fn id_on(&self, screen: Option<&str>, row: usize) -> Option<usize> {
+        self.view(screen).model.row_data(row).map(|item| item.id as usize)
+    }
+
+    /// Bir barda grubun `at` numaralı yeri, bütün ekranları sayınca kaçıncı?
+    pub fn position(&self, screen: Option<&str>, side: usize, at: usize) -> usize {
+        let view = self.view(screen);
+        let group = view.group(side);
+        let slots = self.slots.borrow();
+        let members: Vec<usize> = (0..slots.len()).filter(|i| self.side_of(&slots[*i].program) == side).collect();
+        let whole = |row: usize| group.row_data(row).and_then(|item| members.iter().position(|i| *i == item.id as usize));
+        whole(at).or_else(|| whole(group.row_count().checked_sub(1)?).map(|last| last + 1)).unwrap_or(usize::MAX)
     }
 
     /// Simge kendi yan grubunda tek başınaysa o grup.
@@ -435,11 +528,13 @@ impl Apps {
         self.slot(index).map(|slot| slot.program).filter(|p| !p.starts_with(FOLDER))
     }
 
-    /// `from` ve sonrasında duran simgeler: penceresi, programı, adı ve görünüşü.
-    pub fn rest(&self, from: usize) -> Vec<(Option<HWND>, String, String, AppItem)> {
+    /// Ekranın barında `from` ve sonrasında duran simgeler: penceresi, programı,
+    /// adı ve görünüşü.
+    pub fn rest(&self, screen: Option<&str>, from: usize) -> Vec<(Option<HWND>, String, String, AppItem)> {
         let slots = self.slots.borrow();
-        let rest = slots.iter().take(self.model.row_count()).skip(from).filter_map(|slot| {
-            let face = self.row(slot)?;
+        let view = self.view(screen);
+        let rest = view.model.iter().skip_while(|item| item.id as usize != from).filter_map(|face| {
+            let slot = slots.get(face.id as usize)?;
             let window = Some(slot.hwnd).filter(|hwnd| !hwnd.is_invalid());
             let name = window.map_or_else(|| face.name.to_string(), |hwnd| title(hwnd).into());
             Some((window, slot.program.clone(), name, face))
@@ -969,16 +1064,42 @@ impl Apps {
         let mut slots = slots;
         slots.sort_by_cached_key(|slot| self.side_of(&slot.program));
         let (slots, mut rows): (Vec<Slot>, Vec<AppItem>) = slots.into_iter().filter_map(|slot| self.row(&slot).map(|row| (slot, row))).unzip();
-        let start = |side: usize| slots.iter().position(|slot| self.side_of(&slot.program) >= side).unwrap_or(slots.len());
-        for side in (1..=SIDES).rev() {
-            let (first, model) = (start(side), &self.side_models[side - 1]);
-            crate::cards::sync_rows(model, rows.split_off(first));
-            if self.sides.row_data(side - 1).is_some_and(|old| old.first != first as i32) {
-                self.sides.set_row_data(side - 1, SideApps { first: first as i32, items: model.clone().into() });
-            }
-        }
-        crate::cards::sync_rows(&self.model, rows);
+        rows.iter_mut().enumerate().for_each(|(i, row)| row.id = i as i32);
         self.slots.replace(slots);
+        self.fill(&rows);
+    }
+
+    /// Ortak listeyi barlara dağıtır.
+    fn fill(&self, rows: &[AppItem]) {
+        let slots = self.slots.borrow().clone();
+        let views = self.views.borrow().clone();
+        let side_of = |row: &AppItem| self.side_of(&slots[row.id as usize].program);
+        if views.is_empty() || !self.per_screen.get() {
+            self.main.show(rows.to_vec(), side_of);
+            views.iter().for_each(|(_, view)| view.show(rows.to_vec(), side_of));
+            return;
+        }
+        let screens: HashMap<isize, String> =
+            slots.iter().filter(|s| !s.hwnd.is_invalid()).map(|s| (s.hwnd.0 as isize, crate::monitors::of_window(s.hwnd))).collect();
+        let on = |hwnd: HWND| screens.get(&(hwnd.0 as isize)).map(String::as_str).unwrap_or_default();
+        let named = |name: &str| name.trim_end_matches(crate::twins::PRETEND).to_owned();
+        let taken: Vec<String> = views.iter().map(|(name, _)| named(name)).collect();
+        let part = |here: &dyn Fn(HWND) -> bool| -> Vec<AppItem> {
+            let picked = pick(&slots, here, |program| self.is_pinned(program));
+            picked
+                .into_iter()
+                .map(|(i, stand_in)| {
+                    let row = rows[i].clone();
+                    if stand_in { AppItem { closed: true, active: false, minimized: false, progress: 0.0, progress_state: 0, ..row } } else { row }
+                })
+                .collect()
+        };
+        // Barı olmayan ekrandaki pencere asıl barda durur.
+        self.main.show(part(&|hwnd| !taken.iter().any(|t| t == on(hwnd))), side_of);
+        for (name, view) in &views {
+            let mine = named(name);
+            view.show(part(&|hwnd| on(hwnd) == mine), side_of);
+        }
     }
 
     fn handle(&self, event: u32, hwnd: HWND) {
@@ -1033,7 +1154,7 @@ impl Apps {
 /// olan pencereler için gelir.
 pub fn shell_event(code: usize, hwnd: HWND) {
     with(|apps| match code as u32 {
-        HSHELL_WINDOWCREATED | HSHELL_WINDOWDESTROYED | HSHELL_WINDOWREPLACED => apps.reload_soon(),
+        HSHELL_WINDOWCREATED | HSHELL_WINDOWDESTROYED | HSHELL_WINDOWREPLACED | HSHELL_MONITORCHANGED => apps.reload_soon(),
         HSHELL_FLASH => {
             apps.renamed(hwnd);
             apps.called(hwnd);
@@ -1484,5 +1605,17 @@ mod tests {
         assert!(same("C:\\D\\app-1.0.9275\\Discord.exe", "c:\\d\\app-1.0.9300\\discord.exe"));
         assert!(!same("C:\\D\\app-1.0\\a.exe", "C:\\D\\app-1.0\\b.exe"));
         assert!(!same("C:\\D\\app-data\\a.exe", "C:\\D\\app-1.0\\a.exe"));
+    }
+
+    #[test]
+    fn each_screen_gets_its_own_windows_and_keeps_the_pins() {
+        let slot = |hwnd: usize, program: &str| Slot { hwnd: HWND(hwnd as *mut _), program: program.to_owned() };
+        let slots = [slot(1, "a"), slot(2, "b"), slot(0, "c"), slot(3, "a")];
+        let pinned = |p: &str| p == "a" || p == "c";
+        // 2 numaralı pencere bu ekranda: ötekilerden yalnızca sabitler, birer kez.
+        let here = pick(&slots, |h| h.0 as usize == 2, pinned);
+        assert_eq!(here, [(0, true), (1, false), (2, false)]);
+        let there = pick(&slots, |h| h.0 as usize != 2, pinned);
+        assert_eq!(there, [(0, false), (2, false), (3, false)]);
     }
 }

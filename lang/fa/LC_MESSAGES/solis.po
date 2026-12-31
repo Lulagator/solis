@@ -3295,3 +3295,9 @@ msgstr "هوا روی جزیره"
 
 msgid "Kapalıyken ada saati gösterir"
 msgstr "وقتی خاموش است جزیره ساعت را نشان می‌دهد"
+
+msgid "Her ekran kendi uygulamalarını göstersin"
+msgstr "هر نمایشگر برنامه‌های خودش را نشان دهد"
+
+msgid "Kapalıyken bütün barlarda hepsi durur"
+msgstr "در حالت خاموش، همه نوارها همه برنامه‌ها را نشان می‌دهند"

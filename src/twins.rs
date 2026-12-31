@@ -36,6 +36,12 @@ pub struct Twins {
     again: Cell<bool>,
 }
 
+impl Twin {
+    pub fn name(&self) -> &str {
+        &self.name
+    }
+}
+
 impl Drop for Twin {
     fn drop(&mut self) {
         self.bar.hiding.forget();
@@ -113,6 +119,7 @@ impl Twins {
             app.board.set_faces(self.faces());
         }
         drop(leave);
+        app.apps.set_screens(&wanted);
         for name in wanted {
             if self.list.borrow().iter().any(|t| t.name == name) {
                 continue;
@@ -234,6 +241,9 @@ impl Twin {
         let data = Data::get(&ui);
         crate::connect(&data);
         with_app(|app| {
+            let (all, sides) = app.apps.models(Some(name));
+            data.set_apps(all);
+            data.set_side_apps(sides);
             app.tiles.connect(&data);
             crate::island::connect_media(&data);
             crate::island::connect_hover(&data);
@@ -245,7 +255,7 @@ impl Twin {
 }
 
 /// Verilerin o anki hali; sonraki değişiklikler her bara ayrı ayrı yazılır.
-/// `apps-max-width` barın boyuna, `upright` yerine, `files-at`
+/// `apps` ve `side-apps` barın ekranına, `apps-max-width` barın boyuna, `upright` yerine, `files-at`
 /// farenin hangi barda olduğuna bağlıdır; onlar ayrıca verilir.
 macro_rules! copied {
     ($($get:ident $set:ident),* $(,)?) => {
@@ -266,8 +276,6 @@ copied! {
     get_start_normal set_start_normal,
     get_start_hover set_start_hover,
     get_start_open set_start_open,
-    get_apps set_apps,
-    get_side_apps set_side_apps,
     get_files_over set_files_over,
     get_asleep set_asleep,
     get_tiles set_tiles,
@@ -323,7 +331,7 @@ mod tests {
         let global = &source[source.find("export global Data").unwrap()..source.find("export component Equalizer").unwrap()];
         for line in global.lines().filter(|l| l.trim_start().starts_with("in property")) {
             let name = line.split('>').next_back().unwrap().split([';', ':']).next().unwrap().trim().replace('-', "_");
-            assert!(["apps_max_width", "upright", "files_at"].contains(&name.as_str()) || COPIED.contains(&format!("get_{name}").as_str()), "{name}");
+            assert!(["apps_max_width", "apps", "side_apps", "upright", "files_at"].contains(&name.as_str()) || COPIED.contains(&format!("get_{name}").as_str()), "{name}");
         }
     }
 
