@@ -3229,3 +3229,42 @@ msgstr "Украшения не двигаются, как и при эконо�
 
 msgid "Uygulamayı kapat"
 msgstr "Закрыть приложение"
+
+msgid "Barda hiç gösterme"
+msgstr "Никогда не показывать на панели"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Скрытые приложения"
+
+msgid "Bar hep gizlensin"
+msgstr "Всегда скрывать"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Подведите мышь к краю экрана, чтобы показать"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Показывать часто используемые"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "Раздел частых приложений в меню «Пуск»"
+
+msgid "Düğme resmi"
+msgstr "Картинка кнопки"
+
+msgid "Windows logosu"
+msgstr "Логотип Windows"
+
+msgid "Klasörden ekle…"
+msgstr "Добавить из папки…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "В этой папке нет картинок кнопок"
+
+msgid "Resim seç…"
+msgstr "Выбрать картинку…"
+
+msgid "Windows resmini kullan"
+msgstr "Картинка из Windows"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "Расположение файла не найдено"

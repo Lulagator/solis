@@ -325,7 +325,7 @@ impl AppBar {
     fn check_space(&'static self) {
         let Some(place) = self.rect.get().filter(|_| self.registered.get()) else { return };
         let Some(screen) = self.monitor() else { return };
-        let own = !self.config.get().hide_for_maximized;
+        let own = !self.config.get().tucks();
         // Açılışta Windows'un çubuğu henüz gizlenmemişken yer alınırsa bar onun
         // üstünde asılı kalır; altında boşluk olur.
         // Bar yerindeyken bile Windows'un çubuğu yerini tutmayı sürdürebiliyor;
@@ -364,7 +364,8 @@ impl AppBar {
     fn reposition(&'static self) {
         let Some(Monitor { area: screen, dpi, .. }) = self.monitor() else { return };
         let config = self.config.get();
-        let Config { edge, hide_for_maximized, .. } = config;
+        let Config { edge, .. } = config;
+        let tucks = config.tucks();
         let height = geometry::scale(config.thickness(), dpi);
 
         let mut data = self.data();
@@ -382,10 +383,10 @@ impl AppBar {
         }
         // Çekilen bar yer ayırmaz: büyüyen pencere bütün ekranı kaplar. Kaydı
         // yine de durur, tam ekran haberleri onunla gelir.
-        let kept = if hide_for_maximized { 0 } else { height };
+        let kept = if tucks { 0 } else { height };
         let mut asked = APPBARDATA { rc: to_win(geometry::strip(from_win(data.rc), edge, kept)), ..data };
         unsafe { SHAppBarMessage(ABM_SETPOS, &mut asked) };
-        if !hide_for_maximized {
+        if !tucks {
             data.rc = asked.rc;
         }
         let place = Some(from_win(data.rc));
@@ -422,7 +423,7 @@ impl AppBar {
     /// de çağrılır.
     pub fn update_fullscreen(&self) {
         // Yer ayrılmayınca büyütülmüş pencere de ekranı kaplar; onu `tuck` yönetir.
-        let counts = |hwnd| !(self.config.get().hide_for_maximized && crate::apps::is_maximized(hwnd));
+        let counts = |hwnd| !(self.config.get().tucks() && crate::apps::is_maximized(hwnd));
         let app = || self.monitor().and_then(|m| crate::apps::covering(m.area));
         let fullscreen = self.covered.get() && !crate::apps::desktop_in_front() && app().is_some_and(counts);
         if fullscreen == self.fullscreen.replace(fullscreen) {

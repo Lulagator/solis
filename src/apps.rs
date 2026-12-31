@@ -105,6 +105,9 @@ struct Pins {
     order: Vec<String>,
     #[serde(default)]
     apps: Vec<Pin>,
+    /// Barda hiç gösterilmeyen uygulamalar. Çalışmaya devam ederler.
+    #[serde(default)]
+    hidden: Vec<Pin>,
 }
 
 /// Klasörün içindekiler (açık mı?) ve onlardan çizilen simge.
@@ -167,6 +170,15 @@ fn arrange(before: &[Slot], windows: &[(HWND, &str)], pins: &[Pin], order: &[Str
     slots
 }
 
+/// Gizlenen uygulamaların ne penceresi ne de sabitlenmiş simgesi bara girer.
+fn shown(before: &[Slot], windows: &[(HWND, &str)], pins: &[Pin], order: &[String], hidden: &[Pin]) -> Vec<Slot> {
+    let visible = |program: &str| !hidden.iter().any(|app| same(&app.program, program));
+    let windows: Vec<(HWND, &str)> = windows.iter().copied().filter(|(_, program)| visible(program)).collect();
+    let pins: Vec<Pin> = pins.iter().filter(|pin| visible(&pin.program)).cloned().collect();
+    let before: Vec<Slot> = before.iter().filter(|slot| visible(&slot.program)).cloned().collect();
+    arrange(&before, &windows, &pins, order)
+}
+
 fn place(slots: &mut Vec<Slot>, slot: Slot, order: &[String]) {
     if slots.contains(&slot) {
         return;
@@ -220,6 +232,7 @@ pub struct Apps {
     open_sides: Cell<[bool; SIDES]>,
     refresh: Timer,
     pins: RefCell<Vec<Pin>>,
+    hidden: RefCell<Vec<Pin>>,
     order: RefCell<Vec<String>>,
     /// Bir simge sürükleniyor; sıra o sırada değişmesin.
     held: Cell<bool>,
@@ -289,6 +302,7 @@ impl Apps {
             refresh: Timer::default(),
             pins: RefCell::new(saved.apps),
             order: RefCell::new(saved.order),
+            hidden: RefCell::new(saved.hidden),
             held: Cell::default(),
             folder_icons: RefCell::default(),
             pin_faces: RefCell::default(),
@@ -479,6 +493,29 @@ impl Apps {
         self.pins.borrow().iter().any(|p| same(&p.program, program))
     }
 
+    /// Gizlenen uygulamaların programı ve adı.
+    pub fn hidden(&self) -> Vec<(String, String)> {
+        self.hidden.borrow().iter().map(|app| (app.program.clone(), app.name.clone())).collect()
+    }
+
+    pub fn hide(&self, program: &str, name: &str) {
+        self.change_hidden(|hidden| {
+            if !hidden.iter().any(|app| same(&app.program, program)) {
+                hidden.push(Pin::app(name, program));
+            }
+        });
+    }
+
+    pub fn unhide(&self, program: &str) {
+        self.change_hidden(|hidden| hidden.retain(|app| !same(&app.program, program)));
+    }
+
+    fn change_hidden(&self, change: impl FnOnce(&mut Vec<Pin>)) {
+        change(&mut self.hidden.borrow_mut());
+        self.save();
+        self.publish();
+    }
+
     pub fn toggle_pin(&self, program: &str, name: &str) {
         self.change_pins(|pins| match pins.iter().position(|p| same(&p.program, program)) {
             Some(at) => drop(pins.remove(at)),
@@ -523,7 +560,7 @@ impl Apps {
         if self.locked.take() {
             crate::config::set_aside(&self.pin_file);
         }
-        let pins = Pins { order: self.order.borrow().clone(), apps: self.pins.borrow().clone() };
+        let pins = Pins { order: self.order.borrow().clone(), apps: self.pins.borrow().clone(), hidden: self.hidden.borrow().clone() };
         crate::config::save_toml(&self.pin_file, &pins, "sabitlenenler");
     }
 
@@ -927,7 +964,7 @@ impl Apps {
         let slots = {
             let windows = self.windows.borrow();
             let open: Vec<(HWND, &str)> = windows.iter().map(|w| (w.hwnd, w.program.as_str())).collect();
-            arrange(&self.slots.borrow(), &open, &self.pins.borrow(), &self.order.borrow())
+            shown(&self.slots.borrow(), &open, &self.pins.borrow(), &self.order.borrow(), &self.hidden.borrow())
         };
         let mut slots = slots;
         slots.sort_by_cached_key(|slot| self.side_of(&slot.program));
@@ -1386,6 +1423,20 @@ mod tests {
     }
 
     #[test]
+    fn hidden_apps_stay_off_the_bar_even_when_pinned_or_open() {
+        let hwnd = |n: isize| HWND(n as *mut _);
+        let open = [(hwnd(1), "a"), (hwnd(2), "raycast"), (hwnd(3), "b")];
+        let pins = [Pin::app("R", "raycast")];
+        let programs = |slots: &[Slot]| slots.iter().map(|s| s.program.clone()).collect::<Vec<_>>();
+        let before = shown(&[], &open, &pins, &[], &[]);
+        assert!(programs(&before).contains(&"raycast".to_owned()));
+        let after = shown(&before, &open, &pins, &[], &[Pin::app("R", "RAYCAST")]);
+        assert_eq!(programs(&after), ["a", "b"]);
+        let saved = toml::to_string(&Pins { hidden: vec![Pin::app("R", "raycast")], ..Default::default() }).unwrap();
+        assert_eq!(toml::from_str::<Pins>(&saved).unwrap().hidden, [Pin::app("R", "raycast")]);
+    }
+
+    #[test]
     fn pinned_apps_keep_their_place_and_swallow_their_windows() {
         let open = [(hwnd(1), "a"), (hwnd(2), "b"), (hwnd(3), "a")];
         let pins = [pin("b"), pin("z")];
@@ -1420,7 +1471,7 @@ mod tests {
         let open = [(hwnd(1), "a"), (hwnd(2), "b")];
         let slots = arrange(&[], &open, &[pin("z"), folder.clone()], &[]);
         assert_eq!(text(&slots), "z folder:1 b2");
-        let saved = toml::to_string(&Pins { order: vec!["b".into()], apps: vec![pin("z"), folder.clone()] }).unwrap();
+        let saved = toml::to_string(&Pins { order: vec!["b".into()], apps: vec![pin("z"), folder.clone()], hidden: Vec::new() }).unwrap();
         let read: Pins = toml::from_str(&saved).unwrap();
         assert_eq!((read.order, read.apps), (vec!["b".to_owned()], vec![pin("z"), folder]));
         // Önceki sürümün dosyası.

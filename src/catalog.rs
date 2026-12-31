@@ -27,6 +27,8 @@ pub struct Program {
     pub name: String,
     /// `shell:AppsFolder` içindeki kimliği ya da kısayolunun yolu.
     pub id: String,
+    /// Belge, bağlantı, kaldırıcı ya da komut kısayolu: yalnızca aramada çıkar.
+    pub minor: bool,
 }
 
 /// Uygulamayı açan, simgesini ve bilgilerini veren kabuk adı.
@@ -55,7 +57,11 @@ pub fn programs(done: impl FnOnce(Vec<Program>) + Send + 'static) {
         Ok(items) => {
             let mut programs: Vec<Program> = items
                 .iter()
-                .filter_map(|item| Some(Program { name: name(item, SIGDN_NORMALDISPLAY)?, id: name(item, SIGDN_PARENTRELATIVEPARSING)? }))
+                .filter_map(|item| {
+                    let id = name(item, SIGDN_PARENTRELATIVEPARSING)?;
+                    let minor = !id.contains('!') && known_link(&id, None, || Link::of(item)).is_some_and(|l| l.is_minor());
+                    Some(Program { name: name(item, SIGDN_NORMALDISPLAY)?, id, minor })
+                })
                 .collect();
             add_shortcuts(&mut programs, &items);
             programs.sort_by_cached_key(|p| crate::matching::fold(&p.name));
@@ -95,6 +101,26 @@ impl Link {
         // Uyuyan ağ sürücüsünü yoklamak uzun sürer, oradakine güvenilir.
         let lost = path.get(1..3) == Some(":\\") && unsafe { GetDriveTypeW(&HSTRING::from(&path[..3])) } != DRIVE_REMOTE && !Path::new(&self.path).exists();
         !(removes || page || document || lost)
+    }
+
+    /// "Tümü" listesini kalabalıklaştıran kayıt mı?
+    fn is_minor(&self) -> bool {
+        if !self.is_program() {
+            return true;
+        }
+        let path = self.path.to_lowercase();
+        // Yolu olmayanlar Windows'un kendi öğeleri, `steam://` gibiler oyun.
+        if path.is_empty() || path.contains("://") || path.starts_with("::") {
+            return false;
+        }
+        let file = path.rsplit('\\').next().unwrap_or_default();
+        let kind = file.rsplit_once('.').map_or("", |(_, end)| end);
+        if !["exe", "msc", "cpl", "appref-ms", "bat", "cmd"].contains(&kind) {
+            // Uzantısız ya da belge: klasörler, ayar dosyaları.
+            return path.get(1..3) == Some(":\\");
+        }
+        let hosts = ["cmd.exe", "powershell.exe", "pwsh.exe", "wscript.exe", "cscript.exe", "notepad.exe", "net.exe", "sc.exe", "runcmdu.exe", "runcmda.exe"];
+        !self.arguments.trim().is_empty() && hosts.contains(&file)
     }
 
     fn key(&self) -> (String, String) {
@@ -137,7 +163,7 @@ fn missing(listed: Vec<Link>, found: Vec<(Link, String)>) -> Vec<Program> {
                 true
             }
         })
-        .map(|(link, path)| Program { name: link.name, id: path })
+        .map(|(link, path)| Program { minor: link.is_minor(), name: link.name, id: path })
         .collect()
 }
 
@@ -207,6 +233,20 @@ pub fn program_of(id: &str) -> String {
     let shell_name = shell_name(id);
     let item = unsafe { SHCreateItemFromParsingName(&HSTRING::from(&shell_name), None) }.ok();
     item.and_then(|item| target(&item)).unwrap_or(shell_name)
+}
+
+/// Uygulamanın klasöründe gösterilecek dosyası: kısayolu, açtığı dosya ya da
+/// Başlat menüsünde aynı adı taşıyan kısayol.
+pub fn place_of(id: &str, title: &str) -> Option<String> {
+    if is_shortcut(id) {
+        return Some(id.to_owned());
+    }
+    let item: Option<IShellItem> = unsafe { SHCreateItemFromParsingName(&HSTRING::from(shell_name(id)), None) }.ok();
+    let target = item.as_ref().and_then(Link::of).map(|l| l.path).filter(|p| Path::new(p).exists());
+    target.or_else(|| {
+        let wanted = crate::matching::fold(title);
+        shortcuts().into_iter().map(|(path, _)| path).find(|path| Path::new(path).file_stem().is_some_and(|s| crate::matching::fold(&s.to_string_lossy()) == wanted))
+    })
 }
 
 /// Windows'un görev çubuğuna sabitlenmiş programların adı ve yolu, eklendikleri

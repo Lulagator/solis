@@ -2,6 +2,19 @@
 
 **Türkçe:** `solis.exe` dosyasını indirip çalıştır. Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.4.0
+
+A personal fork of [Solis](https://github.com/canraenn9/solis). Updates now come from this repository.
+
+- **Hide apps from the bar:** right-click an icon, *Never show on taskbar*
+- **Weather** in Fahrenheit and mph
+- **Always auto-hide**, and a switch for the most used apps in Start
+- **Your picture** in Start, from your Windows account or a file
+- **Start button images:** import your own from a folder
+- The island shows the weather or your next reminder instead of a second clock
+- Start's full list shows apps only; documents and command shortcuts appear when you search
+- Fixed: *Open file location* did nothing for some apps
+
 ### New in 1.3.1
 
 - **Mail arrives sooner:** a lost connection to your mail server is now noticed within about a minute, Solis reconnects as soon as your network changes, and it looks at the inbox at least every four minutes

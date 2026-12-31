@@ -3229,3 +3229,42 @@ msgstr "装饰保持静止，开启节能模式时也一样"
 
 msgid "Uygulamayı kapat"
 msgstr "关闭应用"
+
+msgid "Barda hiç gösterme"
+msgstr "永远不在任务栏显示"
+
+msgid "Gizlenen uygulamalar"
+msgstr "隐藏的应用"
+
+msgid "Bar hep gizlensin"
+msgstr "始终自动隐藏"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "将鼠标移到屏幕边缘即可显示"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "显示常用应用"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "开始菜单中的常用应用部分"
+
+msgid "Düğme resmi"
+msgstr "按钮图片"
+
+msgid "Windows logosu"
+msgstr "Windows 徽标"
+
+msgid "Klasörden ekle…"
+msgstr "从文件夹添加…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "此文件夹中没有按钮图片"
+
+msgid "Resim seç…"
+msgstr "选择图片…"
+
+msgid "Windows resmini kullan"
+msgstr "使用 Windows 头像"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "未找到文件位置"

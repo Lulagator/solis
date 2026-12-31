@@ -1025,7 +1025,7 @@ impl Tiles {
         }
         let rain = f.hours.iter().map(|h| h.rain).max().unwrap_or(0);
         self.set(Kind::Rain, Tile { sub: tr("yağış").into(), ..ring(rain as f32 / 100.0, trf!("%{}", rain)) });
-        self.set(Kind::Wind, Tile { sub: trf!("km/sa {}", f.wind_from).into(), ..tile("\u{EBE6}", f.wind.to_string()) });
+        self.set(Kind::Wind, Tile { sub: format!("mph {}", f.wind_from).into(), ..tile("\u{EBE6}", f.wind.to_string()) });
         self.set(Kind::Humidity, Tile { sub: tr("nem").into(), ..ring(f.humidity as f32 / 100.0, trf!("%{}", f.humidity)) });
         self.set(Kind::Uv, Tile { sub: cards::uv_name(f.uv).into(), ..tile("\u{E706}", format!("UV {:.0}", f.uv)) });
         self.update_sun(f);

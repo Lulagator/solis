@@ -566,6 +566,9 @@ fn widget_items(app: &App, kind: Kind) -> Vec<Item> {
         items.push(item("\u{E8A7}", tr("Kartını aç"), move |app| app.tiles.open_card(app, kind)));
     }
     match kind {
+        Kind::Start => items.push(item("\u{E8B9}", tr("Düğme resmi"), |app| {
+            app.menu.show_page(Some(|app| pointer_items(app, Some(Kind::Start))), start_items(app));
+        }).page()),
         Kind::Island => items.push(item("\u{E8A7}", tr("Paneli aç"), |app| app.island.open_from_menu(app))),
         Kind::Tray => items.push(item("\u{E70E}", tr("Windows tepsisini göster"), |app| app.peek_taskbar())),
         Kind::Clock if !app.bar.config().edge.is_upright() => {
@@ -604,6 +607,43 @@ fn widget_items(app: &App, kind: Kind) -> Vec<Item> {
         }).page());
     }
     items.push(item("\u{E711}", tr("Bardan kaldır"), move |app| app.board.remove(kind)));
+    items
+}
+
+/// Başlat düğmesinin resimleri.
+fn start_items(app: &App) -> Vec<Item> {
+    let now = app.looks.choice.get().start_button.clone();
+    let mut items = vec![header(Image::default(), "\u{E8B9}", tr("Düğme resmi"))];
+    items.push(item("\u{E71D}", tr("Windows logosu"), |app| {
+        app.looks.choice.change(|c| c.start_button.clear());
+        app.show_looks();
+    }).check(now.is_empty()));
+    for (name, file) in app.looks.buttons() {
+        let (chosen, on) = (name.clone(), name == now);
+        let mut choice = item("", name, move |app| {
+            app.looks.choice.change(|c| c.start_button = chosen.clone());
+            app.show_looks();
+        })
+        .check(on);
+        choice.row.icon = crate::looks::preview(&file);
+        items.push(choice);
+    }
+    items.push(separator());
+    items.push(item("\u{E8B7}", tr("Klasörden ekle…"), |_| {
+        crate::catalog::worker(|| {
+            let Some(folder) = crate::looks::choose(true) else { return };
+            crate::on_app(move |app| match app.looks.import(&folder).first() {
+                Some(first) => {
+                    // Seçim yoksa ilk eklenen seçilir; ötekiler menüde durur.
+                    if app.looks.choice.get().start_button.is_empty() {
+                        app.looks.choice.change(|c| c.start_button = first.clone());
+                    }
+                    app.show_looks();
+                }
+                None => app.notice.show(app, crate::notice::News { glyph: "\u{E8B7}", name: tr("Bu klasörde düğme resmi yok").into(), ..Default::default() }),
+            });
+        });
+    }));
     items
 }
 
@@ -652,7 +692,7 @@ fn scene_items(app: &App) -> Vec<Item> {
 
 /// Barın kendi menüsü.
 fn general_items(app: &App) -> Vec<Item> {
-    vec![
+    let mut items = vec![
         item("\u{E70F}", tr("Barı düzenle"), |app| {
             app.studio.ui.set_page(0);
             app.set_editing(!app.bar.editing.get());
@@ -669,7 +709,12 @@ fn general_items(app: &App) -> Vec<Item> {
         item("\u{E7E8}", tr("Solis'i kapat"), |_| {
             let _ = slint::quit_event_loop();
         }),
-    ]
+    ];
+    if !app.apps.hidden().is_empty() {
+        let hidden = item("\u{ED1A}", tr("Gizlenen uygulamalar"), |app| app.menu.show_page(Some(general_items), hidden_items(app))).page();
+        items.insert(3, hidden);
+    }
+    items
 }
 
 fn app_items(app: &App, row: usize, program: &str) -> Vec<Item> {
@@ -677,6 +722,20 @@ fn app_items(app: &App, row: usize, program: &str) -> Vec<Item> {
     let title = app.apps.title(row).unwrap_or_default();
     let mut items = vec![header(app.apps.icon(row), "\u{E737}", title.clone())];
     items.extend(program_items(app, program, window));
+    if !program.is_empty() {
+        let p = program.to_owned();
+        items.push(separator());
+        items.push(item("\u{ED1A}", tr("Barda hiç gösterme"), move |_| {
+            crate::folders::named(p.clone(), |app, p, name| app.apps.hide(&p, &name));
+        }));
+    }
+    items
+}
+
+/// Gizlenenler; birine tıklayınca bara geri döner.
+fn hidden_items(app: &App) -> Vec<Item> {
+    let mut items = vec![header(Image::default(), "\u{ED1A}", tr("Gizlenen uygulamalar"))];
+    items.extend(app.apps.hidden().into_iter().map(|(program, name)| item("\u{E7B3}", name, move |app| app.apps.unhide(&program))));
     items
 }
 

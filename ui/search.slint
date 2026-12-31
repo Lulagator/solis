@@ -120,6 +120,7 @@ export component Search inherits Window {
     // Klasöre uygulama seçiliyorsa klasörün adı.
     in property <string> picking;
     in property <string> person;
+    in property <image> face;
     in-out property <int> selected: -1;
     in-out property <string> query <=> input.text;
     // Güç menüsü açık mı, klavyeyle seçilen satırı hangisi?
@@ -136,6 +137,7 @@ export component Search inherits Window {
     callback pin-moved(int, int);
     callback open-settings();
     callback open-person();
+    callback person-menu();
     callback dismissed();
     callback power(int);
 
@@ -476,6 +478,9 @@ export component Search inherits Window {
                 accessible-label: root.person;
                 accessible-action-default => { root.open-person(); }
                 clicked => { root.open-person(); }
+                pointer-event(event) => {
+                    if (event.button == PointerEventButton.right && event.kind == PointerEventKind.up) { root.person-menu(); }
+                }
                 Rectangle { border-radius: 14px; background: who.has-hover ? Theme.pill : transparent; }
                 Rectangle {
                     x: 6px;
@@ -483,7 +488,9 @@ export component Search inherits Window {
                     height: 28px;
                     border-radius: 14px;
                     background: @linear-gradient(135deg, Theme.accent.brighter(12%) 0%, Theme.accent.darker(14%) 100%);
-                    Icon { text: "\u{E77B}"; font-size: 14px; color: Theme.on-accent; }
+                    clip: true;
+                    if root.face.width == 0: Icon { text: "\u{E77B}"; font-size: 14px; color: Theme.on-accent; }
+                    if root.face.width > 0: Image { width: 100%; height: 100%; source: root.face; image-fit: cover; }
                 }
                 face-name := Text { x: 42px; width: parent.width - 48px; height: 100%; text: root.person; color: Theme.text; font-size: 12px; font-weight: 600; vertical-alignment: center; overflow: elide; }
             }

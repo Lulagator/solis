@@ -239,6 +239,27 @@ impl SearchBox {
             });
         });
         search.ui.set_person(std::env::var("USERNAME").unwrap_or_default().into());
+        search.ui.on_person_menu(|| {
+            with_app(|app| {
+                let items = vec![
+                    menu::item("\u{E8B9}", tr("Resim seç…"), |app| {
+                        app.search.close(false);
+                        catalog::worker(|| {
+                            let Some(file) = crate::looks::choose(false) else { return };
+                            crate::on_app(move |app| {
+                                app.looks.choice.change(|c| c.picture = file.to_string_lossy().into_owned());
+                                app.show_looks();
+                            });
+                        });
+                    }),
+                    menu::item("\u{E77B}", tr("Windows resmini kullan"), |app| {
+                        app.looks.choice.change(|c| c.picture.clear());
+                        app.show_looks();
+                    }),
+                ];
+                app.menu.open_at_pointer(app, items);
+            });
+        });
         search.ui.on_power(|which| {
             with_app(|app| {
                 app.search.close(true);
@@ -495,15 +516,15 @@ impl SearchBox {
                 let family = crate::uninstall::family(&id).map(str::to_owned);
                 if family.is_none() {
                     let id = id.clone();
+                    let title = entry.title.clone();
                     items.push(menu::item("\u{E838}", tr("Dosya konumunu aç"), move |app| {
                         app.search.close(false);
-                        let id = id.clone();
-                        // Kısayolun kendisi, kısayolu yoksa programın dosyası.
-                        catalog::worker(move || {
-                            let place = if catalog::is_shortcut(&id) { id } else { catalog::program_of(&id) };
-                            if !place.starts_with("shell:") {
-                                menu::reveal(&place);
-                            }
+                        let (id, title) = (id.clone(), title.clone());
+                        catalog::worker(move || match catalog::place_of(&id, &title) {
+                            Some(place) => menu::reveal(&place),
+                            None => crate::on_app(move |app| {
+                                app.notice.show(app, crate::notice::News { glyph: "\u{E838}", name: tr("Dosya konumu bulunamadı").into(), detail: title, ..Default::default() });
+                            }),
                         });
                     }));
                 }
@@ -618,8 +639,9 @@ impl SearchBox {
             vec![]
         };
         self.ui.set_pins(entries.len() as i32);
-        if !picking {
-            let tops = self.favorites(TOPS * 2 + entries.len()).into_iter().map(|(name, id)| Program { name, id });
+        let frequent = !start || crate::with_app(|app| app.bar.config().show_frequent).unwrap_or(true);
+        if !picking && frequent {
+            let tops = self.favorites(TOPS * 2 + entries.len()).into_iter().map(|(name, id)| Program { name, id, minor: false });
             let pinned = if start { self.pins.borrow().clone() } else { vec![] };
             entries.extend(tops.filter(|p| !pinned.contains(&p.id)).take(if start { TOPS } else { TOPS * 2 }).map(|p| program_entry(&p)));
         }
@@ -627,8 +649,10 @@ impl SearchBox {
         self.base.set(base);
         let mut letters = vec![];
         if start {
-            let firsts = first_letters(programs.iter().map(|(_, p)| p.name.as_str()));
-            entries.extend(programs.iter().map(|(_, p)| program_entry(p)));
+            // Klasöre uygulama seçerken hepsi durur.
+            let listed = || programs.iter().filter(|(_, p)| picking || !p.minor);
+            let firsts = first_letters(listed().map(|(_, p)| p.name.as_str()));
+            entries.extend(listed().map(|(_, p)| program_entry(p)));
             for (row, letter) in firsts {
                 letters.push(Letter { name: letter.as_str().into(), row: row as i32 });
                 entries[base + row].letter = letter;

@@ -65,6 +65,7 @@ mod jumps;
 mod keys;
 mod layout;
 mod lens;
+mod looks;
 mod live;
 mod logos;
 mod leftovers;
@@ -220,6 +221,7 @@ struct App {
     last_copy: Cell<u32>,
     lens: LensBox,
     profiles: Profiles,
+    looks: looks::Looks,
     scenes: Scenes,
     shelf: Shelf,
     snippets: Snippets,
@@ -454,6 +456,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         last_copy: Cell::default(),
         lens,
         profiles: Profiles::new(&dir),
+        looks: looks::Looks::new(&dir),
         scenes: Scenes::new(&dir),
         shelf: Shelf::new(&dir),
         snippets: Snippets::new(&dir),
@@ -477,6 +480,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
     });
     with_app(|app| {
         app.update_clock();
+        app.show_looks();
         app.update_battery();
         app.sync_keys();
         app.sync_corner();
@@ -653,6 +657,10 @@ impl App {
             }
         }
         self.board.reload();
+        self.show_clock_presence();
+        if self.looks.choice.reload() {
+            self.show_looks();
+        }
         self.tiles.reload(self);
         self.tiles.notes.reload();
         self.tiles.update_note();
@@ -791,6 +799,7 @@ impl App {
         }
         self.each_data(|data| show_clock(data, &clock.time, &long_date));
         self.island.update_sky();
+        self.show_clock_presence();
         self.tiles.minute(self);
         self.clock_timer.start(TimerMode::SingleShot, clock.next, || {
             with_app(|app| app.update_clock());
@@ -847,6 +856,26 @@ impl App {
         self.each_bar(|ui| set(&Data::get(ui)));
         set(&Data::get(self.island.panel()));
         set(&self.quick.data());
+    }
+
+    /// Barda saat varken ada havayı ya da sıradaki işi gösterir.
+    fn show_clock_presence(&self) {
+        use widgets::Kind;
+        let on = [Kind::Clock, Kind::Seconds, Kind::Analog, Kind::Flip].into_iter().any(|k| self.board.shows(k));
+        self.each_data(|data| data.set_clock_on_bar(on));
+    }
+
+    /// Seçilen Başlat düğmesini ve kullanıcının resmini ekrana yazar.
+    fn show_looks(&self) {
+        let states = self.looks.start_states();
+        self.each_data(|data| {
+            data.set_start_custom(states.is_some());
+            let [normal, hover, open] = states.clone().unwrap_or_default();
+            data.set_start_normal(normal);
+            data.set_start_hover(hover);
+            data.set_start_open(open);
+        });
+        self.search.ui().set_face(self.looks.picture());
     }
 
     fn appearance_changed(&self) {

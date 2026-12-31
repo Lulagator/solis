@@ -81,7 +81,7 @@ pub struct Forecast {
     pub days: Vec<Day>,
     pub hours: Vec<Hour>,
     pub humidity: i32,
-    /// km/sa.
+    /// mil/sa.
     pub wind: i32,
     pub wind_from: &'static str,
     pub uv: f32,
@@ -104,7 +104,7 @@ pub fn fetch(place: &Place, done: Done<Forecast>) {
         "/v1/forecast?latitude={:.2}&longitude={:.2}\
          &current=temperature_2m,apparent_temperature,weather_code,is_day,relative_humidity_2m,wind_speed_10m,wind_direction_10m\
          &hourly=temperature_2m,precipitation_probability,weather_code,is_day&forecast_hours=12\
-         &daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=5",
+         &daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=5&temperature_unit=fahrenheit&wind_speed_unit=mph",
         place.latitude, place.longitude
     );
     let air = format!(

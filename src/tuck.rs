@@ -75,11 +75,12 @@ fn bars(app: &App) -> Vec<&'static AppBar> {
 impl Tuck {
     /// Pencereler, öndeki pencere, ekranlar ya da ayar değişti.
     pub fn sync(&self, app: &App) {
-        let on = app.bar.config().hide_for_maximized;
-        self.follow(on);
+        let config = app.bar.config();
+        let (on, always) = (config.hide_for_maximized, config.hide_always);
+        self.follow(on && !always);
         let filled: Vec<HMONITOR> = if on { app.apps.windows_here().into_iter().filter_map(filled_screen).collect() } else { Vec::new() };
         for bar in bars(app) {
-            let hide = !filled.is_empty() && filled.contains(&screen_of(bar));
+            let hide = always || filled.contains(&screen_of(bar));
             if !hide {
                 bar.hiding.rest();
             }

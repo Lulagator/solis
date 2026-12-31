@@ -3229,3 +3229,42 @@ msgstr "Les décorations restent immobiles, aussi en économie d’énergie"
 
 msgid "Uygulamayı kapat"
 msgstr "Fermer l’application"
+
+msgid "Barda hiç gösterme"
+msgstr "Ne jamais afficher dans la barre"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Applications masquées"
+
+msgid "Bar hep gizlensin"
+msgstr "Toujours masquer"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Amenez la souris au bord de l’écran pour l’afficher"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Afficher les plus utilisés"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "La section des applis fréquentes dans Démarrer"
+
+msgid "Düğme resmi"
+msgstr "Image du bouton"
+
+msgid "Windows logosu"
+msgstr "Logo Windows"
+
+msgid "Klasörden ekle…"
+msgstr "Ajouter depuis un dossier…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "Aucune image de bouton dans ce dossier"
+
+msgid "Resim seç…"
+msgstr "Choisir une image…"
+
+msgid "Windows resmini kullan"
+msgstr "Utiliser l’image Windows"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "Emplacement introuvable"

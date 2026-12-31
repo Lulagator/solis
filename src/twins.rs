@@ -259,6 +259,11 @@ macro_rules! copied {
 
 copied! {
     get_flash set_flash,
+    get_clock_on_bar set_clock_on_bar,
+    get_start_custom set_start_custom,
+    get_start_normal set_start_normal,
+    get_start_hover set_start_hover,
+    get_start_open set_start_open,
     get_apps set_apps,
     get_side_apps set_side_apps,
     get_files_over set_files_over,

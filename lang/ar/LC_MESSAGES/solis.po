@@ -3229,3 +3229,42 @@ msgstr "تبقى الزينة ثابتة، وكذلك عند توفير الطا
 
 msgid "Uygulamayı kapat"
 msgstr "إغلاق التطبيق"
+
+msgid "Barda hiç gösterme"
+msgstr "عدم الإظهار في الشريط أبدًا"
+
+msgid "Gizlenen uygulamalar"
+msgstr "التطبيقات المخفية"
+
+msgid "Bar hep gizlensin"
+msgstr "إخفاء تلقائي دائمًا"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "حرّك الفأرة إلى حافة الشاشة لإظهاره"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "إظهار الأكثر استخدامًا"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "قسم التطبيقات المتكررة في ابدأ"
+
+msgid "Düğme resmi"
+msgstr "صورة الزر"
+
+msgid "Windows logosu"
+msgstr "شعار Windows"
+
+msgid "Klasörden ekle…"
+msgstr "إضافة من مجلد…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "لا توجد صور أزرار في هذا المجلد"
+
+msgid "Resim seç…"
+msgstr "اختر صورة…"
+
+msgid "Windows resmini kullan"
+msgstr "استخدم صورة Windows"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "لم يُعثر على موقع الملف"

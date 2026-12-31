@@ -3229,3 +3229,42 @@ msgstr "Os enfeites ficam parados, também com a economia de energia"
 
 msgid "Uygulamayı kapat"
 msgstr "Fechar aplicativo"
+
+msgid "Barda hiç gösterme"
+msgstr "Nunca mostrar na barra"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Aplicativos ocultos"
+
+msgid "Bar hep gizlensin"
+msgstr "Ocultar sempre"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Leve o rato à margem do ecrã para mostrar"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Mostrar os mais usados"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "A secção de apps frequentes no Iniciar"
+
+msgid "Düğme resmi"
+msgstr "Imagem do botão"
+
+msgid "Windows logosu"
+msgstr "Logótipo do Windows"
+
+msgid "Klasörden ekle…"
+msgstr "Adicionar de uma pasta…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "Não há imagens de botão nesta pasta"
+
+msgid "Resim seç…"
+msgstr "Escolher imagem…"
+
+msgid "Windows resmini kullan"
+msgstr "Usar a imagem do Windows"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "Local do ficheiro não encontrado"

@@ -132,7 +132,7 @@ component Label inherits Text {
 export component Studio inherits Window {
     // Pencerenin boyu; küçük ekranda daha azı verilir.
     in property <length> space-width: 960px;
-    in property <length> space-height: 490px;
+    in property <length> space-height: 530px;
     in-out property <int> page;
     in property <[PaletteItem]> items;
     in property <int> found;
@@ -506,7 +506,7 @@ export component Studio inherits Window {
             height: root.height - 108px;
             interactive: false;
             content-width: self.width;
-            content-height: max(self.height, 382px);
+            content-height: max(self.height, 420px);
             for card[i] in root.switches: Rectangle {
                 accessible-role: switch;
                 accessible-label: card.name;
@@ -567,7 +567,7 @@ export component Studio inherits Window {
                 }
             }
             Rectangle {
-                y: 9 * 38px;
+                y: 10 * 38px;
                 width: parent.width;
                 height: 40px;
                 border-radius: 13px;

@@ -3229,3 +3229,42 @@ msgstr "Verzierungen bewegen sich nicht, auch im Energiesparmodus"
 
 msgid "Uygulamayı kapat"
 msgstr "App schließen"
+
+msgid "Barda hiç gösterme"
+msgstr "Nie in der Taskleiste anzeigen"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Ausgeblendete Apps"
+
+msgid "Bar hep gizlensin"
+msgstr "Immer automatisch ausblenden"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Maus an den Bildschirmrand bewegen zum Einblenden"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Meistverwendete anzeigen"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "Der Bereich häufiger Apps im Startmenü"
+
+msgid "Düğme resmi"
+msgstr "Schaltflächenbild"
+
+msgid "Windows logosu"
+msgstr "Windows-Logo"
+
+msgid "Klasörden ekle…"
+msgstr "Aus Ordner hinzufügen…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "Keine Schaltflächenbilder in diesem Ordner"
+
+msgid "Resim seç…"
+msgstr "Bild auswählen…"
+
+msgid "Windows resmini kullan"
+msgstr "Windows-Bild verwenden"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "Speicherort nicht gefunden"

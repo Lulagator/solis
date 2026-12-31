@@ -202,6 +202,10 @@ pub struct Config {
     pub show_desktop: bool,
     /// Bir pencere ekranı kaplayınca bar çekilsin mi?
     pub hide_for_maximized: bool,
+    /// Bar pencere olmasa da çekilsin mi?
+    pub hide_always: bool,
+    /// Başlat ekranında en çok kullanılanlar görünsün mü?
+    pub show_frequent: bool,
     /// Ölçü widget'ları fare barın üstünde değilken de birkaç saniyede bir yenilensin mi?
     pub live_gauges: bool,
     pub start_with_windows: bool,
@@ -245,6 +249,8 @@ impl Default for Config {
             widget_colors: true,
             show_desktop: true,
             hide_for_maximized: false,
+            hide_always: false,
+            show_frequent: true,
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
@@ -262,6 +268,11 @@ impl Default for Config {
 }
 
 impl Config {
+    /// Bar yer ayırmadan çekilebilen bir bar mı?
+    pub fn tucks(&self) -> bool {
+        self.hide_for_maximized || self.hide_always
+    }
+
     /// Süsler dursun mu? Windows enerji tasarrufundayken de durur.
     pub fn is_still(&self) -> bool {
         self.calm || crate::screen::is_saving()
@@ -325,6 +336,10 @@ impl Config {
              # Bir pencere ekranı kaplayınca bar çekilsin mi. Fareyi ekranın kenarına\n\
              # götürünce geri gelir\n\
              hide_for_maximized = {}\n\n\
+             # Bar hep çekili mi dursun. Fareyi ekranın kenarına götürünce gelir\n\
+             hide_always = {}\n\n\
+             # Başlat ekranında en çok kullanılanlar görünsün mü\n\
+             show_frequent = {}\n\n\
              # İşlemci, bellek gibi göstergeler sürekli yenilensin mi. Kapalıyken fare barın\n\
              # üstündeyken canlıdır, diğer zamanlarda dakikada bir yenilenir\n\
              live_gauges = {}\n\n\
@@ -366,6 +381,8 @@ impl Config {
             self.widget_colors,
             self.show_desktop,
             self.hide_for_maximized,
+            self.hide_always,
+            self.show_frequent,
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
@@ -590,6 +607,8 @@ mod tests {
                 widget_colors: !top,
                 show_desktop: top,
                 hide_for_maximized: !top,
+                hide_always: top,
+                show_frequent: !top,
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,

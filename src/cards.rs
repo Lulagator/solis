@@ -342,7 +342,7 @@ impl Cards {
                     vec![
                         line("\u{E9CA}", trf!("Hissedilen {}°", f.feels_like)),
                         line("\u{EB42}", trf!("Nem %{}", f.humidity)),
-                        line("\u{EBE6}", trf!("{} km/sa {}", f.wind, f.wind_from)),
+                        line("\u{EBE6}", format!("{} mph {}", f.wind, f.wind_from)),
                         line("\u{E706}", format!("UV {}", finance::number(f.uv as f64, 1))),
                     ]
                 });

@@ -515,7 +515,10 @@ impl Board {
 
     fn save(&self) {
         write(&self.dir, &self.layout.borrow());
-        crate::with_app(|app| app.studio.layout_changed(&self.layout()));
+        crate::with_app(|app| {
+            app.studio.layout_changed(&self.layout());
+            app.show_clock_presence();
+        });
     }
 
     fn width(&self, kind: Kind) -> f32 {

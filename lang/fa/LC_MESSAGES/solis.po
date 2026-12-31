@@ -3229,3 +3229,42 @@ msgstr "تزئینات حرکت نمی‌کنند، هنگام صرفه‌جوی
 
 msgid "Uygulamayı kapat"
 msgstr "بستن برنامه"
+
+msgid "Barda hiç gösterme"
+msgstr "هرگز در نوار نشان داده نشود"
+
+msgid "Gizlenen uygulamalar"
+msgstr "برنامه‌های پنهان"
+
+msgid "Bar hep gizlensin"
+msgstr "همیشه پنهان شود"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "برای نمایش، ماوس را به لبه صفحه ببرید"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "نمایش پرکاربردها"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "بخش برنامه‌های پرتکرار در شروع"
+
+msgid "Düğme resmi"
+msgstr "تصویر دکمه"
+
+msgid "Windows logosu"
+msgstr "نشان Windows"
+
+msgid "Klasörden ekle…"
+msgstr "افزودن از پوشه…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "در این پوشه تصویر دکمه نیست"
+
+msgid "Resim seç…"
+msgstr "انتخاب تصویر…"
+
+msgid "Windows resmini kullan"
+msgstr "استفاده از تصویر Windows"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "محل فایل پیدا نشد"

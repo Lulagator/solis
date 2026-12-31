@@ -15,8 +15,8 @@ use crate::http::Call;
 use crate::{App, autostart, catalog, on_app};
 
 /// Kodun ve yayınların durduğu herkese açık depo.
-const RELEASES: &str = "/repos/canraenn9/solis/releases/latest";
-const DOWNLOADS: &str = "https://github.com/canraenn9/solis/releases/download/";
+const RELEASES: &str = "/repos/Lulagator/solis/releases/latest";
+const DOWNLOADS: &str = "https://github.com/Lulagator/solis/releases/download/";
 const FILE: &str = "solis.exe";
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 /// Eski bar kapanırken görev çubuğunu geri verir; yenisi onu bekler.

@@ -3229,3 +3229,42 @@ msgstr "장식이 움직이지 않습니다. 에너지 절약 중에도 마찬�
 
 msgid "Uygulamayı kapat"
 msgstr "앱 닫기"
+
+msgid "Barda hiç gösterme"
+msgstr "작업 표시줄에 표시 안 함"
+
+msgid "Gizlenen uygulamalar"
+msgstr "숨긴 앱"
+
+msgid "Bar hep gizlensin"
+msgstr "항상 자동 숨기기"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "마우스를 화면 가장자리로 옮기면 나타납니다"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "자주 사용하는 앱 표시"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "시작 화면의 자주 쓰는 앱 영역"
+
+msgid "Düğme resmi"
+msgstr "버튼 이미지"
+
+msgid "Windows logosu"
+msgstr "Windows 로고"
+
+msgid "Klasörden ekle…"
+msgstr "폴더에서 추가…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "이 폴더에 버튼 이미지가 없습니다"
+
+msgid "Resim seç…"
+msgstr "사진 선택…"
+
+msgid "Windows resmini kullan"
+msgstr "Windows 계정 사진 사용"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "파일 위치를 찾을 수 없습니다"

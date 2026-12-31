@@ -182,14 +182,22 @@ component ButtonWidget inherits Cell {
     if tile.text != "": Label { text: tile.text; }
 }
 
+component StartImage inherits Image {
+    in property <bool> hovered;
+    in property <bool> held;
+    source: self.held ? Data.start-open : self.hovered ? Data.start-hover : Data.start-normal;
+    image-fit: contain;
+}
+
 component StartWidget inherits Cell {
     pad: 8px;
     VerticalLayout {
         alignment: center;
         Rectangle {
-            width: 20px;
-            height: 20px;
-            WinLogo {
+            width: Data.start-custom ? 30px : 20px;
+            height: self.width;
+            if Data.start-custom: StartImage { width: 100%; height: 100%; hovered: root.has-hover; held: root.held; }
+            if !Data.start-custom: WinLogo {
                 size: min(root.held ? 18px : root.has-hover ? 23px : 20px, root.height - 6px);
                 apart: root.has-hover;
                 tone: root.hue;
@@ -1080,7 +1088,11 @@ component IslandWidget inherits Rectangle {
                 alignment: center;
                 DayPath { width: 26px; horizon: 14px; body: 8px; stroke: 1.5px; sun: Data.sun; night: Data.night; }
             }
-            if !Data.timer-over && !Data.media-active && !Data.timer-active: Label { text: Data.time; }
+            if !Data.timer-over && !Data.media-active && !Data.timer-active: Label {
+                text: Data.clock-on-bar && Data.day-note != "" ? Data.day-note : Data.time;
+                max-width: root.limit > 0px ? max(48px, root.limit - 68px) : 220px;
+                overflow: elide;
+            }
             // Kurulu alarm saatin yanında sessizce durur.
             if !Data.timer-over && !Data.media-active && !Data.timer-active && Data.alarm-text != "" && !(root.limit > 0px && root.limit < 176px): HorizontalLayout {
                 spacing: 4px;
@@ -1348,9 +1360,10 @@ component UprightWidget inherits VerticalLayout {
                 if (root.style == WidgetStyle.tile || root.style == WidgetStyle.button) && tile.glyph != "" && tile.icon.width == 0: Pop { glyph: tile.glyph; tint: cell.ink; on-tint: Theme.on-tint(item.hue); filled: tile.on; up: cell.has-hover; down: cell.held; }
                 if root.style == WidgetStyle.button && tile.icon.width > 0: OwnIcon { tile: root.tile; up: cell.has-hover; down: cell.held; }
                 if root.style == WidgetStyle.start: Rectangle {
-                    width: 24px;
-                    height: 24px;
-                    WinLogo { tone: item.hue; size: cell.held ? 18px : cell.has-hover ? 24px : 21px; apart: cell.has-hover; animate size { duration: 150ms; easing: Motion.bounce; } }
+                    width: Data.start-custom ? 30px : 24px;
+                    height: self.width;
+                    if Data.start-custom: StartImage { width: 100%; height: 100%; hovered: cell.has-hover; held: cell.held; }
+                    if !Data.start-custom: WinLogo { tone: item.hue; size: cell.held ? 18px : cell.has-hover ? 24px : 21px; apart: cell.has-hover; animate size { duration: 150ms; easing: Motion.bounce; } }
                 }
                 if root.style == WidgetStyle.search: Rectangle {
                     width: 34px;

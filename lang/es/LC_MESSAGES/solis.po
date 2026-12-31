@@ -3229,3 +3229,42 @@ msgstr "Los adornos no se mueven, tampoco con el ahorro de energía"
 
 msgid "Uygulamayı kapat"
 msgstr "Cerrar aplicación"
+
+msgid "Barda hiç gösterme"
+msgstr "No mostrar nunca en la barra"
+
+msgid "Gizlenen uygulamalar"
+msgstr "Aplicaciones ocultas"
+
+msgid "Bar hep gizlensin"
+msgstr "Ocultar siempre"
+
+msgid "Fareyi ekranın kenarına götürünce gelir"
+msgstr "Lleva el ratón al borde de la pantalla para mostrarla"
+
+msgid "En çok kullanılanlar görünsün"
+msgstr "Mostrar los más usados"
+
+msgid "Başlat ekranındaki sık açtıkların bölümü"
+msgstr "La sección de apps frecuentes en Inicio"
+
+msgid "Düğme resmi"
+msgstr "Imagen del botón"
+
+msgid "Windows logosu"
+msgstr "Logotipo de Windows"
+
+msgid "Klasörden ekle…"
+msgstr "Añadir desde una carpeta…"
+
+msgid "Bu klasörde düğme resmi yok"
+msgstr "No hay imágenes de botón en esta carpeta"
+
+msgid "Resim seç…"
+msgstr "Elegir imagen…"
+
+msgid "Windows resmini kullan"
+msgstr "Usar la imagen de Windows"
+
+msgid "Dosya konumu bulunamadı"
+msgstr "No se encontró la ubicación"
