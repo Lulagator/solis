@@ -2,6 +2,12 @@
 
 **Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir (ARM bilgisayarda `solis-arm64.exe`). Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.8.0
+
+- **Uptime Kuma:** a widget shows how many monitors are up, or how many are down and which one first; its card lists them all, down ones on top
+- **Connections:** a new settings page for your Kuma address and API key (create one in Kuma under *Settings > API Keys*). Both are kept in Windows Credential Manager, not in Solis' files or backups. Over `http://` the key crosses your network unencrypted
+- **Backup warning:** if the weekly backup is missing or more than 8 days old, Solis makes it again, and tells you how long you have gone without one if that fails
+
 ### New in 1.7.0
 
 Includes [Solis 1.5.0](https://github.com/canraenn9/solis/releases) by canraenn9.
