@@ -3691,3 +3691,18 @@ msgstr "Συνδέστε από τη σελίδα Συνδέσεις στις ρ
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Εκτός: {}"
+
+msgid "Hepsi açık"
+msgstr "Όλα λειτουργούν"
+
+msgid "{} / {} açık"
+msgstr "{} από {} λειτουργούν"
+
+msgid "{} monitör"
+msgstr "Οθόνες: {}"
+
+msgid "{} beri"
+msgstr "από {}"

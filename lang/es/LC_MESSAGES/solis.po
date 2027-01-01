@@ -3691,3 +3691,18 @@ msgstr "Conéctalo en la página Conexiones de los ajustes."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Caídos: {}"
+
+msgid "Hepsi açık"
+msgstr "Todo activo"
+
+msgid "{} / {} açık"
+msgstr "{} de {} activos"
+
+msgid "{} monitör"
+msgstr "Monitores: {}"
+
+msgid "{} beri"
+msgstr "desde {}"

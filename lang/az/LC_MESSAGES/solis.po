@@ -3691,3 +3691,18 @@ msgstr "Parametrlərdəki Bağlantılar səhifəsindən qoşun."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} işləmir"
+
+msgid "Hepsi açık"
+msgstr "Hamısı işləyir"
+
+msgid "{} / {} açık"
+msgstr "{1} monitordan {0} işləyir"
+
+msgid "{} monitör"
+msgstr "{} monitor"
+
+msgid "{} beri"
+msgstr "{} vaxtından"

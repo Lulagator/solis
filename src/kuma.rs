@@ -1,9 +1,12 @@
 //! Uptime Kuma: adresi ve API anahtarı Windows'un kasasında durur, monitörlerin
 //! hali `/metrics` sayfasından okunur.
 
+use std::collections::HashMap;
+
 use slint::{Image, Rgba8Pixel, SharedPixelBuffer};
 
 use crate::http::Call;
+use crate::lang::tr;
 use crate::vault;
 
 const KEY: &str = "kuma";
@@ -135,6 +138,27 @@ pub fn down(monitors: &[Monitor]) -> usize {
     monitors.iter().filter(|m| !m.up).count()
 }
 
+/// Kapalı her monitörün ilk görüldüğü an; açılan ya da silinen unutulur.
+pub fn track<T: Copy>(since: &mut HashMap<String, T>, monitors: &[Monitor], now: T) {
+    since.retain(|name, _| monitors.iter().any(|m| !m.up && m.name == *name));
+    for monitor in monitors.iter().filter(|m| !m.up) {
+        since.entry(monitor.name.clone()).or_insert(now);
+    }
+}
+
+/// Kartın sırtındaki büyük yazı ve altı. `since`, en eski kesintinin başı.
+pub fn headline(monitors: &[Monitor], since: Option<&str>) -> (String, String) {
+    let (all, down) = (monitors.len(), down(monitors));
+    if down == 0 {
+        return (tr("Hepsi açık").to_owned(), trf!("{} monitör", all));
+    }
+    let mut detail = trf!("{} / {} açık", all - down, all);
+    if let Some(since) = since {
+        detail = format!("{detail}\n{}", trf!("{} beri", since));
+    }
+    (trf!("{} kapalı", down), detail)
+}
+
 /// Barda ve ayarlarda yazan kısa hal.
 pub fn summary(monitors: &[Monitor]) -> String {
     match down(monitors) {
@@ -173,6 +197,18 @@ mod tests {
         assert_eq!(names, ["NAS \"big\", {old}", "Backup", "Plex"]);
         assert_eq!((down(&monitors), summary(&monitors)), (1, "✗ 1".to_owned()));
         assert_eq!(summary(&monitors[1..]), "✓ 2");
+    }
+
+    #[test]
+    fn an_outage_keeps_its_first_time_until_it_ends() {
+        let mut since = HashMap::new();
+        let mut monitors = read(METRICS);
+        track(&mut since, &monitors, 1);
+        track(&mut since, &monitors, 2);
+        assert_eq!(since.values().copied().collect::<Vec<_>>(), [1]);
+        monitors[0].up = true;
+        track(&mut since, &monitors, 3);
+        assert!(since.is_empty());
     }
 
     #[test]

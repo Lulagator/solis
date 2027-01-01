@@ -3691,3 +3691,18 @@ msgstr "Koppel dit op die Verbindings-bladsy in Instellings."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} af"
+
+msgid "Hepsi açık"
+msgstr "Alles aan"
+
+msgid "{} / {} açık"
+msgstr "{} van {} aan"
+
+msgid "{} monitör"
+msgstr "Monitors: {}"
+
+msgid "{} beri"
+msgstr "sedert {}"

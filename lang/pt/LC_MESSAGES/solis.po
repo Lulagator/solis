@@ -3691,3 +3691,18 @@ msgstr "Ligue na página Ligações das definições."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} fora do ar"
+
+msgid "Hepsi açık"
+msgstr "Tudo no ar"
+
+msgid "{} / {} açık"
+msgstr "{} de {} no ar"
+
+msgid "{} monitör"
+msgstr "Monitores: {}"
+
+msgid "{} beri"
+msgstr "desde {}"

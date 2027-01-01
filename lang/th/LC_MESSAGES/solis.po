@@ -3691,3 +3691,18 @@ msgstr "เชื่อมต่อจากหน้าการเชื่อ
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "ล่ม {} รายการ"
+
+msgid "Hepsi açık"
+msgstr "ทำงานครบ"
+
+msgid "{} / {} açık"
+msgstr "ทำงาน {} จาก {}"
+
+msgid "{} monitör"
+msgstr "{} มอนิเตอร์"
+
+msgid "{} beri"
+msgstr "ตั้งแต่ {}"

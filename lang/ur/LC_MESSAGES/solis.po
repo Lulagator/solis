@@ -3691,3 +3691,18 @@ msgstr "ترتیبات کے کنکشنز صفحے سے جوڑیں۔"
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} بند"
+
+msgid "Hepsi açık"
+msgstr "سب چالو"
+
+msgid "{} / {} açık"
+msgstr "{1} میں سے {0} چالو"
+
+msgid "{} monitör"
+msgstr "{} مانیٹر"
+
+msgid "{} beri"
+msgstr "{} سے"

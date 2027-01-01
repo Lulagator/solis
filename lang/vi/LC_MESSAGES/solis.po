@@ -3691,3 +3691,18 @@ msgstr "Kết nối tại trang Kết nối trong Cài đặt."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} ngừng"
+
+msgid "Hepsi açık"
+msgstr "Tất cả hoạt động"
+
+msgid "{} / {} açık"
+msgstr "{} trên {} hoạt động"
+
+msgid "{} monitör"
+msgstr "{} giám sát"
+
+msgid "{} beri"
+msgstr "từ {}"

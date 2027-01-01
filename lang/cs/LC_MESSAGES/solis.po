@@ -3691,3 +3691,18 @@ msgstr "Připojte na stránce Připojení v nastavení."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Mimo provoz: {}"
+
+msgid "Hepsi açık"
+msgstr "Vše běží"
+
+msgid "{} / {} açık"
+msgstr "Běží {} z {}"
+
+msgid "{} monitör"
+msgstr "Monitory: {}"
+
+msgid "{} beri"
+msgstr "od {}"

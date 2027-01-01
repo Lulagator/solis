@@ -3691,3 +3691,18 @@ msgstr "Konektatu ezarpenetako Konexioak orrian."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} erorita"
+
+msgid "Hepsi açık"
+msgstr "Dena martxan"
+
+msgid "{} / {} açık"
+msgstr "{1}(e)tik {0} martxan"
+
+msgid "{} monitör"
+msgstr "{} monitore"
+
+msgid "{} beri"
+msgstr "ordua: {}"

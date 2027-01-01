@@ -3691,3 +3691,18 @@ msgstr "Povežite na strani Povezave v nastavitvah."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Ne deluje: {}"
+
+msgid "Hepsi açık"
+msgstr "Vse deluje"
+
+msgid "{} / {} açık"
+msgstr "Deluje {} od {}"
+
+msgid "{} monitör"
+msgstr "Monitorji: {}"
+
+msgid "{} beri"
+msgstr "od {}"

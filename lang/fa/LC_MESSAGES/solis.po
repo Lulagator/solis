@@ -3691,3 +3691,18 @@ msgstr "از صفحهٔ اتصال‌ها در تنظیمات وصل کنید."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} قطع"
+
+msgid "Hepsi açık"
+msgstr "همه فعال"
+
+msgid "{} / {} açık"
+msgstr "{} از {} فعال"
+
+msgid "{} monitör"
+msgstr "{} پایشگر"
+
+msgid "{} beri"
+msgstr "از {}"

@@ -3691,3 +3691,18 @@ msgstr "Povežite na stranici Veze u podešavanjima."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Не ради: {}"
+
+msgid "Hepsi açık"
+msgstr "Све ради"
+
+msgid "{} / {} açık"
+msgstr "Ради {} од {}"
+
+msgid "{} monitör"
+msgstr "Монитора: {}"
+
+msgid "{} beri"
+msgstr "од {}"

@@ -3691,3 +3691,18 @@ msgstr "Параметрлердегі «Қосылымдар» бетінен �
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} істемейді"
+
+msgid "Hepsi açık"
+msgstr "Барлығы істеп тұр"
+
+msgid "{} / {} açık"
+msgstr "{1} ішінен {0} істеп тұр"
+
+msgid "{} monitör"
+msgstr "{} монитор"
+
+msgid "{} beri"
+msgstr "{} бастап"

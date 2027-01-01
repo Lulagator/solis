@@ -3691,3 +3691,18 @@ msgstr "Savienojiet iestatījumu lapā Savienojumi."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Nedarbojas: {}"
+
+msgid "Hepsi açık"
+msgstr "Viss darbojas"
+
+msgid "{} / {} açık"
+msgstr "Darbojas {} no {}"
+
+msgid "{} monitör"
+msgstr "Monitori: {}"
+
+msgid "{} beri"
+msgstr "kopš {}"

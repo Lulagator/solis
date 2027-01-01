@@ -505,6 +505,8 @@ component ListCard inherits StateCard {
     // Başlığın yanında önceki ve sonraki düğmeleri.
     in property <bool> browse: false;
     in property <bool> clickable: true;
+    // Büyük yazısı yalnızca sırtta duran kart bunu kapatır.
+    in property <bool> headline: true;
     HorizontalLayout {
         height: PanelData.spined && !root.browse ? 0px : 24px;
         visible: !PanelData.spined || root.browse;
@@ -513,7 +515,7 @@ component ListCard inherits StateCard {
         if root.browse: IconButton { size: 24px; glyph-size: 10px; glyph: "\u{E76B}"; tint: Theme.muted; clicked => { PanelData.card-action(root.index, 0); } }
         if root.browse: IconButton { size: 24px; glyph-size: 10px; glyph: "\u{E76C}"; tint: Theme.muted; clicked => { PanelData.card-action(root.index, 1); } }
     }
-    if root.state.big != "" && !PanelData.spined: Big { text: root.state.big; }
+    if root.headline && root.state.big != "" && !PanelData.spined: Big { text: root.state.big; }
     Lines {
         vertical-stretch: 1;
         card: root.index;
@@ -2067,7 +2069,7 @@ export component CardBody inherits Rectangle {
     if root.kind == CardKind.convert: ConvertCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.music: MusicCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.world || root.kind == CardKind.processes || root.kind == CardKind.disks || root.kind == CardKind.network
-        || root.kind == CardKind.markets || root.kind == CardKind.favorites || root.kind == CardKind.recent || root.kind == CardKind.deals || root.kind == CardKind.kuma: ListCard { index: root.index; hue: root.hue; name: root.name; }
+        || root.kind == CardKind.markets || root.kind == CardKind.favorites || root.kind == CardKind.recent || root.kind == CardKind.deals || root.kind == CardKind.kuma: ListCard { index: root.index; hue: root.hue; name: root.name; headline: root.kind != CardKind.kuma; }
     if root.kind == CardKind.gifts || root.kind == CardKind.limits: ListCard { index: root.index; hue: root.hue; name: root.name; wrap: true; }
     if root.kind == CardKind.news: ListCard { index: root.index; hue: root.hue; name: root.name; wrap: true; browse: true; }
     if root.kind == CardKind.usage: ListCard { index: root.index; hue: root.hue; name: root.name; browse: true; clickable: false; }

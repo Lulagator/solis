@@ -3691,3 +3691,18 @@ msgstr "חברו בדף החיבורים שבהגדרות."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} מושבתים"
+
+msgid "Hepsi açık"
+msgstr "הכול פעיל"
+
+msgid "{} / {} açık"
+msgstr "{} מתוך {} פעילים"
+
+msgid "{} monitör"
+msgstr "ניטורים: {}"
+
+msgid "{} beri"
+msgstr "מאז {}"

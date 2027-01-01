@@ -3691,3 +3691,18 @@ msgstr "सेटिंग्स के कनेक्शन पेज से �
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} बंद"
+
+msgid "Hepsi açık"
+msgstr "सब चालू"
+
+msgid "{} / {} açık"
+msgstr "{1} में से {0} चालू"
+
+msgid "{} monitör"
+msgstr "{} मॉनिटर"
+
+msgid "{} beri"
+msgstr "{} से"

@@ -694,7 +694,12 @@ impl Cards {
                 let sub = if monitors.is_empty() { String::new() } else { crate::kuma::summary(&monitors) };
                 // Kapalılar zaten önde; açık olanlar da görünsün, kart boş durmasın.
                 let lines = monitors.iter().map(|m| Line { value: if m.up { "✓" } else { "✗" }.into(), on: m.up, warn: !m.up, ..line("\u{E968}", m.name.as_str()) }).collect();
-                (CardState { note: note.into(), sub: sub.into(), ..none }, lines)
+                // Liste doluyken `note` ve `big` sırtta yazar.
+                // `value`: Kuma'ya ulaşılamadı; sırt kırmızıdan ayrı, kehribar olur.
+                let lost = crate::kuma::address().is_some() && matches!(app.feeds.kuma(), Some(Err(())));
+                let (big, note) = if lost { (tr("Bağlantı yok").to_owned(), note) } else if monitors.is_empty() { (String::new(), note) } else { crate::kuma::headline(&monitors, app.feeds.kuma_since().as_deref()) };
+                let warn = crate::kuma::down(&monitors) > 0;
+                (CardState { big: big.into(), note: note.into(), sub: sub.into(), warn, value: if lost { 1.0 } else { 0.0 }, ..none }, lines)
             }
             Card::Gifts => {
                 app.feeds.want_gifts();

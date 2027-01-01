@@ -3691,3 +3691,18 @@ msgstr "Sozlamalardagi Ulanishlar sahifasidan ulang."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} ta ishlamayapti"
+
+msgid "Hepsi açık"
+msgstr "Hammasi ishlayapti"
+
+msgid "{} / {} açık"
+msgstr "{1} tadan {0} tasi ishlayapti"
+
+msgid "{} monitör"
+msgstr "{} ta monitor"
+
+msgid "{} beri"
+msgstr "{} dan beri"

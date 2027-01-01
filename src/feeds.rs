@@ -8,6 +8,8 @@ use std::time::{Duration, Instant};
 use crate::finance::{self, Asset, Quote, Range};
 use crate::games::{self, Deal, Gift};
 use crate::kuma::{self, Monitor};
+use windows::Win32::Foundation::SYSTEMTIME;
+use windows::Win32::System::SystemInformation::GetLocalTime;
 use crate::news::{self, Item, Topic};
 use crate::limits::{self, Problem, Report};
 use crate::{App, catalog};
@@ -76,6 +78,8 @@ pub struct Feeds {
     deals: RefCell<Shelf<(), Vec<Deal>>>,
     limits: RefCell<Shelf<(), Vec<Report>>>,
     kuma: RefCell<Shelf<(), Vec<Monitor>>>,
+    /// Kesintilerin başı: sıralamak için geçen süre, yazmak için yerel saat.
+    kuma_since: RefCell<HashMap<String, (Instant, SYSTEMTIME)>>,
 }
 
 impl Feeds {
@@ -162,12 +166,29 @@ impl Feeds {
         let Some(turn) = self.kuma.borrow_mut().ask(&(), KUMA_AGE, Instant::now()) else { return };
         catalog::worker(move || {
             let monitors = kuma::fetch().inspect_err(|e| crate::log(&format!("Uptime Kuma okunamadı: {e}")));
-            arrived(move |app| app.feeds.kuma.borrow_mut().answer((), turn, monitors, Instant::now()));
+            arrived(move |app| {
+                // Yoldayken bağlantı değiştiyse kesinti saatleri de ona ait değildir.
+                if let (true, Ok(monitors)) = (app.feeds.kuma.borrow().asked.get(&()) == Some(&turn), &monitors) {
+                    let now = (Instant::now(), unsafe { GetLocalTime() });
+                    kuma::track(&mut app.feeds.kuma_since.borrow_mut(), monitors, now);
+                }
+                app.feeds.kuma.borrow_mut().answer((), turn, monitors, Instant::now());
+            });
         });
+    }
+
+    /// Şu anki kesintilerin en eskisinin saati; bugünden değilse günüyle.
+    pub fn kuma_since(&self) -> Option<String> {
+        let (_, at) = self.kuma_since.borrow().values().min_by_key(|(seen, _)| *seen).copied()?;
+        let today = unsafe { GetLocalTime() };
+        let time = crate::system::minutes(&at);
+        let same = (at.wYear, at.wMonth, at.wDay) == (today.wYear, today.wMonth, today.wDay);
+        Some(if same { time } else { format!("{} {time}", crate::lang::date(&at, "d MMM")) })
     }
 
     /// Adres değişince ya da bağlantı kesilince eldekiler atılır.
     pub fn forget_kuma(&self) {
+        self.kuma_since.borrow_mut().clear();
         let mut shelf = self.kuma.borrow_mut();
         shelf.ready.clear();
         shelf.failed.clear();

@@ -3691,3 +3691,18 @@ msgstr "Koppel dit op de pagina Verbindingen in Instellingen."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} offline"
+
+msgid "Hepsi açık"
+msgstr "Alles online"
+
+msgid "{} / {} açık"
+msgstr "{} van {} online"
+
+msgid "{} monitör"
+msgstr "Monitors: {}"
+
+msgid "{} beri"
+msgstr "sinds {}"

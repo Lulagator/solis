@@ -3691,3 +3691,18 @@ msgstr "Yhdistä asetusten Yhteydet-sivulla."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} alhaalla"
+
+msgid "Hepsi açık"
+msgstr "Kaikki toimii"
+
+msgid "{} / {} açık"
+msgstr "{} / {} toiminnassa"
+
+msgid "{} monitör"
+msgstr "Valvontoja: {}"
+
+msgid "{} beri"
+msgstr "{} alkaen"

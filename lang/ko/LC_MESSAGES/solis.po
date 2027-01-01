@@ -3691,3 +3691,18 @@ msgstr "설정의 연결 페이지에서 연결하세요."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{}개 중단"
+
+msgid "Hepsi açık"
+msgstr "모두 정상"
+
+msgid "{} / {} açık"
+msgstr "{1}개 중 {0}개 정상"
+
+msgid "{} monitör"
+msgstr "모니터 {}개"
+
+msgid "{} beri"
+msgstr "{}부터"

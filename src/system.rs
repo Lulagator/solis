@@ -17,11 +17,16 @@ pub struct Clock {
 
 pub fn clock() -> Clock {
     let now = unsafe { GetLocalTime() };
+    let passed = now.wSecond as u64 * 1000 + now.wMilliseconds as u64;
+    Clock { time: minutes(&now), date: crate::lang::date(&now, "d MMM ddd"), next: until_next_minute(passed) }
+}
+
+/// Windows'taki saat biçiminde, saniyesiz.
+pub fn minutes(now: &SYSTEMTIME) -> String {
     let mut time = [0u16; 64];
     // Boş yerel ad: kullanıcının Windows'taki bölge ayarı.
-    let time_len = unsafe { GetTimeFormatEx(PCWSTR::null(), TIME_NOSECONDS, Some(&now), PCWSTR::null(), Some(&mut time)) };
-    let passed = now.wSecond as u64 * 1000 + now.wMilliseconds as u64;
-    Clock { time: text(&time, time_len), date: crate::lang::date(&now, "d MMM ddd"), next: until_next_minute(passed) }
+    let len = unsafe { GetTimeFormatEx(PCWSTR::null(), TIME_NOSECONDS, Some(now), PCWSTR::null(), Some(&mut time)) };
+    text(&time, len)
 }
 
 /// Saniyesiyle, yine Windows'taki saat biçiminde.

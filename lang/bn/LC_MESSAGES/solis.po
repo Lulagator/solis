@@ -3691,3 +3691,18 @@ msgstr "সেটিংসের সংযোগ পাতা থেকে য�
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{}টি বন্ধ"
+
+msgid "Hepsi açık"
+msgstr "সব চালু"
+
+msgid "{} / {} açık"
+msgstr "{1}টির মধ্যে {0}টি চালু"
+
+msgid "{} monitör"
+msgstr "{}টি মনিটর"
+
+msgid "{} beri"
+msgstr "{} থেকে"

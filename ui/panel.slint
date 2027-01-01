@@ -158,11 +158,14 @@ component Spine inherits Rectangle {
     property <string> head: root.kind == CardKind.weather && PanelData.weather-city != "" ? PanelData.weather-city : root.dial || root.kept || root.state.title == "" ? card.name : root.state.title;
     property <string> note: root.kind == CardKind.weather ? PanelData.weather-text : root.kind == CardKind.calendar ? PanelData.weekday : root.kind == CardKind.clock ? Data.long-date
         : root.kind == CardKind.todos ? PanelData.todo-day : root.kind == CardKind.system && root.state.lines.length > 0 ? root.state.lines[0].title
+        : root.kind == CardKind.kuma ? (root.state.lines.length > 0 ? root.state.note : "")
         : root.kind == CardKind.hourly || root.kind == CardKind.air || root.kind == CardKind.devices || root.kind == CardKind.water || root.kind == CardKind.asset || root.kind == CardKind.music ? "" : root.state.sub;
-    property <bool> quiet: Theme.plain && card.hue < 1000;
-    property <color> ink: root.quiet ? Theme.text : Theme.on-tint(card.hue);
+    // Kapalı monitör varken sırt temadan bağımsız kırmızı, Kuma'ya ulaşılamazken kehribardır.
+    property <float> hue: root.kind != CardKind.kuma ? card.hue : root.state.warn ? 1025 : root.state.value > 0 ? 1075 : card.hue;
+    property <bool> quiet: Theme.plain && root.hue < 1000;
+    property <color> ink: root.quiet ? Theme.text : Theme.on-tint(root.hue);
     property <brush> paint: root.quiet ? Theme.hover : @linear-gradient(180deg, root.tone.brighter(8%) 0%, root.tone 45%, root.tone.darker(14%) 100%);
-    property <color> tone: Theme.tint(card.hue).with-alpha(Theme.glass ? 88% : 100%);
+    property <color> tone: Theme.tint(root.hue).with-alpha(Theme.glass ? 88% : 100%);
     property <bool> sky: root.kind == CardKind.weather || root.kind == CardKind.hourly;
     property <length> body: root.width - 22px;
     // Çizim kart açılırken yerine düşer.
@@ -227,7 +230,7 @@ component Spine inherits Rectangle {
             max-height: 56px;
             overflow: elide;
         }
-        if root.note != "": Text { text: root.note; color: root.ink; font-size: 12px; font-weight: 600; wrap: word-wrap; max-height: 34px; overflow: elide; }
+        if root.note != "": Text { text: root.note; color: root.ink; font-size: 12px; font-weight: 600; wrap: word-wrap; max-height: root.kind == CardKind.kuma ? 68px : 34px; overflow: elide; }
         if root.kind == CardKind.weather: Text { text: PanelData.weather-feels; color: root.ink.with-alpha(80%); font-size: 11px; wrap: word-wrap; }
     }
 }

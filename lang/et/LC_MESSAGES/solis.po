@@ -3691,3 +3691,18 @@ msgstr "Ühenda seadete lehel Ühendused."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} maas"
+
+msgid "Hepsi açık"
+msgstr "Kõik töötab"
+
+msgid "{} / {} açık"
+msgstr "{} / {} töötab"
+
+msgid "{} monitör"
+msgstr "Monitore: {}"
+
+msgid "{} beri"
+msgstr "alates {}"

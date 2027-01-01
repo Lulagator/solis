@@ -3691,3 +3691,18 @@ msgstr "Prijunkite nustatymų puslapyje „Ryšiai“."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Neveikia: {}"
+
+msgid "Hepsi açık"
+msgstr "Viskas veikia"
+
+msgid "{} / {} açık"
+msgstr "Veikia {} iš {}"
+
+msgid "{} monitör"
+msgstr "Monitorių: {}"
+
+msgid "{} beri"
+msgstr "nuo {}"

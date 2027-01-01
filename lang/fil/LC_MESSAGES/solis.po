@@ -3691,3 +3691,18 @@ msgstr "Ikonekta sa pahinang Mga koneksyon sa Mga setting."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} down"
+
+msgid "Hepsi açık"
+msgstr "Lahat gumagana"
+
+msgid "{} / {} açık"
+msgstr "{} sa {} ang gumagana"
+
+msgid "{} monitör"
+msgstr "{} monitor"
+
+msgid "{} beri"
+msgstr "mula {}"

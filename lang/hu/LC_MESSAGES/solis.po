@@ -3691,3 +3691,18 @@ msgstr "Csatlakoztassa a Beállítások Kapcsolatok lapján."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} leállt"
+
+msgid "Hepsi açık"
+msgstr "Minden működik"
+
+msgid "{} / {} açık"
+msgstr "{} / {} működik"
+
+msgid "{} monitör"
+msgstr "{} monitor"
+
+msgid "{} beri"
+msgstr "{} óta"

@@ -3691,3 +3691,18 @@ msgstr "Підключіть на сторінці «Підключення» в
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Не працює: {}"
+
+msgid "Hepsi açık"
+msgstr "Усе працює"
+
+msgid "{} / {} açık"
+msgstr "Працює {} з {}"
+
+msgid "{} monitör"
+msgstr "Моніторів: {}"
+
+msgid "{} beri"
+msgstr "з {}"

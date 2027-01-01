@@ -3691,3 +3691,18 @@ msgstr "Hubungkan di halaman Koneksi pada Setelan."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} mati"
+
+msgid "Hepsi açık"
+msgstr "Semua aktif"
+
+msgid "{} / {} açık"
+msgstr "{} dari {} aktif"
+
+msgid "{} monitör"
+msgstr "{} monitor"
+
+msgid "{} beri"
+msgstr "sejak {}"

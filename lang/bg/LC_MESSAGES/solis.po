@@ -3691,3 +3691,18 @@ msgstr "Свържете от страницата „Връзки“ в нас�
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Спрени: {}"
+
+msgid "Hepsi açık"
+msgstr "Всички работят"
+
+msgid "{} / {} açık"
+msgstr "Работят {} от {}"
+
+msgid "{} monitör"
+msgstr "Монитори: {}"
+
+msgid "{} beri"
+msgstr "от {}"

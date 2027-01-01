@@ -3691,3 +3691,18 @@ msgstr "Connecta-ho des de la pàgina Connexions de la configuració."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "Caiguts: {}"
+
+msgid "Hepsi açık"
+msgstr "Tot en línia"
+
+msgid "{} / {} açık"
+msgstr "{} de {} en línia"
+
+msgid "{} monitör"
+msgstr "Monitors: {}"
+
+msgid "{} beri"
+msgstr "des de {}"

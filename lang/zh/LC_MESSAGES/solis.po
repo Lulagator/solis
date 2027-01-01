@@ -3691,3 +3691,18 @@ msgstr "请在设置的“连接”页面中连接。"
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} 个离线"
+
+msgid "Hepsi açık"
+msgstr "全部在线"
+
+msgid "{} / {} açık"
+msgstr "{1} 个中 {0} 个在线"
+
+msgid "{} monitör"
+msgstr "{} 个监控"
+
+msgid "{} beri"
+msgstr "自 {} 起"

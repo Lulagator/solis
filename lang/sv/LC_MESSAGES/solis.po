@@ -3691,3 +3691,18 @@ msgstr "Anslut på sidan Anslutningar i inställningarna."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} nere"
+
+msgid "Hepsi açık"
+msgstr "Allt uppe"
+
+msgid "{} / {} açık"
+msgstr "{} av {} uppe"
+
+msgid "{} monitör"
+msgstr "Övervakare: {}"
+
+msgid "{} beri"
+msgstr "sedan {}"

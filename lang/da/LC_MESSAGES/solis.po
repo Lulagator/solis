@@ -3691,3 +3691,18 @@ msgstr "Tilslut på siden Forbindelser i indstillingerne."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} nede"
+
+msgid "Hepsi açık"
+msgstr "Alt oppe"
+
+msgid "{} / {} açık"
+msgstr "{} af {} oppe"
+
+msgid "{} monitör"
+msgstr "Monitorer: {}"
+
+msgid "{} beri"
+msgstr "siden {}"

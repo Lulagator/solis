@@ -3691,3 +3691,18 @@ msgstr "اربطه من صفحة الاتصالات في الإعدادات."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "متوقف: {}"
+
+msgid "Hepsi açık"
+msgstr "الكل يعمل"
+
+msgid "{} / {} açık"
+msgstr "{} من {} يعمل"
+
+msgid "{} monitör"
+msgstr "المراقبات: {}"
+
+msgid "{} beri"
+msgstr "منذ {}"

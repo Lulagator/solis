@@ -3691,3 +3691,18 @@ msgstr "დააკავშირეთ პარამეტრების �
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "გათიშული: {}"
+
+msgid "Hepsi açık"
+msgstr "ყველა მუშაობს"
+
+msgid "{} / {} açık"
+msgstr "მუშაობს {} / {}"
+
+msgid "{} monitör"
+msgstr "მონიტორი: {}"
+
+msgid "{} beri"
+msgstr "{}-დან"

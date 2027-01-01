@@ -3691,3 +3691,18 @@ msgstr "Lidheni te faqja Lidhjet te Cilësimet."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} jashtë pune"
+
+msgid "Hepsi açık"
+msgstr "Të gjitha punojnë"
+
+msgid "{} / {} açık"
+msgstr "{} nga {} punojnë"
+
+msgid "{} monitör"
+msgstr "{} monitorë"
+
+msgid "{} beri"
+msgstr "që nga {}"

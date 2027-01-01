@@ -3691,3 +3691,18 @@ msgstr "In den Einstellungen unter Verbindungen einrichten."
 
 msgid "Uptime Kuma"
 msgstr "Uptime Kuma"
+
+msgid "{} kapalı"
+msgstr "{} ausgefallen"
+
+msgid "Hepsi açık"
+msgstr "Alles läuft"
+
+msgid "{} / {} açık"
+msgstr "{} von {} online"
+
+msgid "{} monitör"
+msgstr "Monitore: {}"
+
+msgid "{} beri"
+msgstr "seit {}"
