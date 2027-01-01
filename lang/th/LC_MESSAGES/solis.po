@@ -3706,3 +3706,12 @@ msgstr "{} มอนิเตอร์"
 
 msgid "{} beri"
 msgstr "ตั้งแต่ {}"
+
+msgid "bekliyor"
+msgstr "รออยู่"
+
+msgid "{} bekliyor"
+msgstr "รออยู่ {} รายการ"
+
+msgid "Listeden kaldır"
+msgstr "นำออก"

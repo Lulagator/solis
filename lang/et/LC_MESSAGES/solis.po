@@ -3706,3 +3706,12 @@ msgstr "Monitore: {}"
 
 msgid "{} beri"
 msgstr "alates {}"
+
+msgid "bekliyor"
+msgstr "ootel"
+
+msgid "{} bekliyor"
+msgstr "Ootel: {}"
+
+msgid "Listeden kaldır"
+msgstr "Eemalda"

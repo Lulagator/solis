@@ -3706,3 +3706,12 @@ msgstr "ניטורים: {}"
 
 msgid "{} beri"
 msgstr "מאז {}"
+
+msgid "bekliyor"
+msgstr "ממתין"
+
+msgid "{} bekliyor"
+msgstr "{} ממתינים"
+
+msgid "Listeden kaldır"
+msgstr "הסרה"

@@ -3706,3 +3706,12 @@ msgstr "Monitoare: {}"
 
 msgid "{} beri"
 msgstr "de la {}"
+
+msgid "bekliyor"
+msgstr "în așteptare"
+
+msgid "{} bekliyor"
+msgstr "În așteptare: {}"
+
+msgid "Listeden kaldır"
+msgstr "Elimină"

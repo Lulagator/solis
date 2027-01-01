@@ -3706,3 +3706,12 @@ msgstr "Monitorių: {}"
 
 msgid "{} beri"
 msgstr "nuo {}"
+
+msgid "bekliyor"
+msgstr "laukiama"
+
+msgid "{} bekliyor"
+msgstr "Laukiama: {}"
+
+msgid "Listeden kaldır"
+msgstr "Pašalinti"

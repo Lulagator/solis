@@ -3706,3 +3706,12 @@ msgstr "{}টি মনিটর"
 
 msgid "{} beri"
 msgstr "{} থেকে"
+
+msgid "bekliyor"
+msgstr "অপেক্ষায়"
+
+msgid "{} bekliyor"
+msgstr "{}টি অপেক্ষায়"
+
+msgid "Listeden kaldır"
+msgstr "সরান"

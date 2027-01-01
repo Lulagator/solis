@@ -144,6 +144,9 @@ impl Cards {
         data.on_line_clicked(|card, line| {
             with_app(|app| app.cards.line_clicked(app, Card::ALL[card as usize], line as usize));
         });
+        data.on_line_dropped(|card, title| {
+            with_app(|app| app.cards.line_dropped(app, Card::ALL[card as usize], &title));
+        });
         data.on_card_action(|card, which| {
             with_app(|app| app.cards.action(app, Card::ALL[card as usize], which as usize));
         });
@@ -693,7 +696,14 @@ impl Cards {
                 let monitors = state.and_then(|s| s.ok()).unwrap_or_default();
                 let sub = if monitors.is_empty() { String::new() } else { crate::kuma::summary(&monitors) };
                 // Kapalılar zaten önde; açık olanlar da görünsün, kart boş durmasın.
-                let lines = monitors.iter().map(|m| Line { value: if m.up { "✓" } else { "✗" }.into(), on: m.up, warn: !m.up, ..line("\u{E968}", m.name.as_str()) }).collect();
+                let lines = monitors
+                    .iter()
+                    .map(|m| {
+                        let value = if !m.up { "✗" } else if m.waiting { "…" } else { "✓" };
+                        let detail = if m.waiting { tr("bekliyor") } else { "" };
+                        Line { value: value.into(), detail: detail.into(), on: m.up && !m.waiting, warn: !m.up, ..line("\u{E968}", m.name.as_str()) }
+                    })
+                    .collect();
                 // Liste doluyken `note` ve `big` sırtta yazar.
                 // `value`: Kuma'ya ulaşılamadı; sırt kırmızıdan ayrı, kehribar olur.
                 let lost = crate::kuma::address().is_some() && matches!(app.feeds.kuma(), Some(Err(())));
@@ -770,6 +780,17 @@ impl Cards {
                 };
                 (state, lines)
             }
+        }
+    }
+
+    /// Sağ tıkla seçilen bekleyen monitör listeden kaldırılır.
+    fn line_dropped(&self, app: &App, card: Card, title: &str) {
+        if card == Card::Kuma {
+            crate::kuma::remove(title);
+            app.feeds.drop_kuma(title);
+            app.tiles.feeds_changed(app);
+            self.refresh(app);
+            app.studio.kuma_changed(app);
         }
     }
 

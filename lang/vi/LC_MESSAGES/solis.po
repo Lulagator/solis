@@ -3706,3 +3706,12 @@ msgstr "{} giám sát"
 
 msgid "{} beri"
 msgstr "từ {}"
+
+msgid "bekliyor"
+msgstr "đang chờ"
+
+msgid "{} bekliyor"
+msgstr "{} đang chờ"
+
+msgid "Listeden kaldır"
+msgstr "Gỡ"

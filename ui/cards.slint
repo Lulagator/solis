@@ -83,6 +83,7 @@ export global PanelData {
     in property <string> decimal: ",";
     // Kart ve satır sırası.
     callback line-clicked(int, int);
+    callback line-dropped(int, string);
     callback card-action(int, int);
     callback card-text(int, string);
     callback card-scrolled(int, int);
@@ -413,6 +414,10 @@ component Lines inherits Rectangle {
     in property <bool> clickable: true;
     in property <bool> wrap: false;
     in property <length> gap: 6px;
+    // Sağ tık, açıklamalı (bekleyen) satırda "Listeden kaldır" çıkarır.
+    in property <bool> menu: false;
+    // Satırlar tazelenip yer değiştirebilir; seçilen adıyla tutulur.
+    property <string> armed;
     clip: true;
     flick := Flickable {
         interactive: false;
@@ -430,7 +435,21 @@ component Lines inherits Rectangle {
                 background: root.clickable && touch.has-hover ? Theme.hover : transparent;
                 touch := TouchArea {
                     enabled: root.clickable;
-                    clicked => { PanelData.line-clicked(root.card, i); }
+                    clicked => {
+                        if (root.menu && root.armed == line.title) {
+                            root.armed = "";
+                            PanelData.line-dropped(root.card, line.title);
+                        } else if (root.armed != "") {
+                            root.armed = "";
+                        } else {
+                            PanelData.line-clicked(root.card, i);
+                        }
+                    }
+                    pointer-event(event) => {
+                        if (root.menu && line.detail != "" && event.kind == PointerEventKind.up && event.button == PointerEventButton.right) {
+                            root.armed = root.armed == line.title ? "" : line.title;
+                        }
+                    }
                 }
                 VerticalLayout {
                     padding: 6px;
@@ -462,7 +481,14 @@ component Lines inherits Rectangle {
                             }
                             if line.detail != "": Soft { text: line.detail; font-size: 10px; }
                         }
-                        if line.value != "": Text {
+                        if root.menu && root.armed == line.title: Text {
+                            text: @tr("Listeden kaldır");
+                            color: Theme.warning;
+                            font-size: 11px;
+                            font-weight: 700;
+                            vertical-alignment: center;
+                        }
+                        if line.value != "" && !(root.menu && root.armed == line.title): Text {
                             text: line.value;
                             color: line.warn ? Theme.warning : line.on ? root.tint : Theme.text;
                             font-size: 12px;
@@ -507,6 +533,7 @@ component ListCard inherits StateCard {
     in property <bool> clickable: true;
     // Büyük yazısı yalnızca sırtta duran kart bunu kapatır.
     in property <bool> headline: true;
+    in property <bool> menu: false;
     HorizontalLayout {
         height: PanelData.spined && !root.browse ? 0px : 24px;
         visible: !PanelData.spined || root.browse;
@@ -523,6 +550,7 @@ component ListCard inherits StateCard {
         tint: root.tint;
         wrap: root.wrap;
         clickable: root.clickable;
+        menu: root.menu;
         if root.state.note != "" && root.state.lines.length == 0: Text {
             width: 100%;
             text: root.state.note;
@@ -2069,7 +2097,7 @@ export component CardBody inherits Rectangle {
     if root.kind == CardKind.convert: ConvertCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.music: MusicCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.world || root.kind == CardKind.processes || root.kind == CardKind.disks || root.kind == CardKind.network
-        || root.kind == CardKind.markets || root.kind == CardKind.favorites || root.kind == CardKind.recent || root.kind == CardKind.deals || root.kind == CardKind.kuma: ListCard { index: root.index; hue: root.hue; name: root.name; headline: root.kind != CardKind.kuma; }
+        || root.kind == CardKind.markets || root.kind == CardKind.favorites || root.kind == CardKind.recent || root.kind == CardKind.deals || root.kind == CardKind.kuma: ListCard { index: root.index; hue: root.hue; name: root.name; headline: root.kind != CardKind.kuma; menu: root.kind == CardKind.kuma; }
     if root.kind == CardKind.gifts || root.kind == CardKind.limits: ListCard { index: root.index; hue: root.hue; name: root.name; wrap: true; }
     if root.kind == CardKind.news: ListCard { index: root.index; hue: root.hue; name: root.name; wrap: true; browse: true; }
     if root.kind == CardKind.usage: ListCard { index: root.index; hue: root.hue; name: root.name; browse: true; clickable: false; }

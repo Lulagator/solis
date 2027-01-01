@@ -3706,3 +3706,12 @@ msgstr "{} monitor"
 
 msgid "{} beri"
 msgstr "{} vaxtından"
+
+msgid "bekliyor"
+msgstr "gözləyir"
+
+msgid "{} bekliyor"
+msgstr "{} gözləyir"
+
+msgid "Listeden kaldır"
+msgstr "Sil"

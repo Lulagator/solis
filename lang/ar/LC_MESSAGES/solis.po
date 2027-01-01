@@ -3706,3 +3706,12 @@ msgstr "المراقبات: {}"
 
 msgid "{} beri"
 msgstr "منذ {}"
+
+msgid "bekliyor"
+msgstr "قيد الانتظار"
+
+msgid "{} bekliyor"
+msgstr "قيد الانتظار: {}"
+
+msgid "Listeden kaldır"
+msgstr "إزالة"

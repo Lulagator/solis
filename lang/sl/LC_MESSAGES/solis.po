@@ -3706,3 +3706,12 @@ msgstr "Monitorji: {}"
 
 msgid "{} beri"
 msgstr "od {}"
+
+msgid "bekliyor"
+msgstr "čaka"
+
+msgid "{} bekliyor"
+msgstr "Čaka: {}"
+
+msgid "Listeden kaldır"
+msgstr "Odstrani"

@@ -3706,3 +3706,12 @@ msgstr "{} ta monitor"
 
 msgid "{} beri"
 msgstr "{} dan beri"
+
+msgid "bekliyor"
+msgstr "kutmoqda"
+
+msgid "{} bekliyor"
+msgstr "{} ta kutmoqda"
+
+msgid "Listeden kaldır"
+msgstr "Olib tashlash"

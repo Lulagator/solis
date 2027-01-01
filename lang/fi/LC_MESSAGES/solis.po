@@ -3706,3 +3706,12 @@ msgstr "Valvontoja: {}"
 
 msgid "{} beri"
 msgstr "{} alkaen"
+
+msgid "bekliyor"
+msgstr "odottaa"
+
+msgid "{} bekliyor"
+msgstr "Odottaa: {}"
+
+msgid "Listeden kaldır"
+msgstr "Poista"

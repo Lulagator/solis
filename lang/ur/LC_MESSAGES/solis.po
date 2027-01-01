@@ -3706,3 +3706,12 @@ msgstr "{} مانیٹر"
 
 msgid "{} beri"
 msgstr "{} سے"
+
+msgid "bekliyor"
+msgstr "منتظر"
+
+msgid "{} bekliyor"
+msgstr "{} منتظر"
+
+msgid "Listeden kaldır"
+msgstr "ہٹائیں"

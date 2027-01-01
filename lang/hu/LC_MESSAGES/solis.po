@@ -3706,3 +3706,12 @@ msgstr "{} monitor"
 
 msgid "{} beri"
 msgstr "{} óta"
+
+msgid "bekliyor"
+msgstr "várakozik"
+
+msgid "{} bekliyor"
+msgstr "{} várakozik"
+
+msgid "Listeden kaldır"
+msgstr "Eltávolítás"

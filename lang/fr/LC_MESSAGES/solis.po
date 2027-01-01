@@ -3706,3 +3706,12 @@ msgstr "Sondes : {}"
 
 msgid "{} beri"
 msgstr "depuis {}"
+
+msgid "bekliyor"
+msgstr "en attente"
+
+msgid "{} bekliyor"
+msgstr "En attente : {}"
+
+msgid "Listeden kaldır"
+msgstr "Retirer"

@@ -1,8 +1,12 @@
 //! Uptime Kuma: adresi ve API anahtarı Windows'un kasasında durur, monitörlerin
 //! hali `/metrics` sayfasından okunur.
 
-use std::collections::HashMap;
+use std::collections::{BTreeMap, HashMap};
+use std::path::PathBuf;
+use std::sync::Mutex;
+use std::time::{SystemTime, UNIX_EPOCH};
 
+use serde::{Deserialize, Serialize};
 use slint::{Image, Rgba8Pixel, SharedPixelBuffer};
 
 use crate::http::Call;
@@ -14,7 +18,77 @@ const KEY: &str = "kuma";
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Monitor {
     pub name: String,
+    /// Bekleyende son görülen hali.
     pub up: bool,
+    /// Eskiden görülmüş, son cevapta yok.
+    pub waiting: bool,
+}
+
+/// Kuma yeniden başlayınca `/metrics` yalnızca o günden beri bakılan monitörleri
+/// verir; ötekiler unutulmasın diye dosyada tutulur.
+#[derive(Default, Serialize, Deserialize)]
+#[serde(default)]
+struct Memory {
+    address: String,
+    seen: BTreeMap<String, Seen>,
+}
+
+#[derive(Clone, Copy, Serialize, Deserialize)]
+struct Seen {
+    up: bool,
+    /// Son görüldüğü an, Unix saniyesi.
+    at: u64,
+}
+
+/// Haftada bir bakılan monitör de geri dönebilsin.
+const KEPT: u64 = 8 * 24 * 60 * 60;
+
+/// Dosyayı hem okuyan iş parçacığı hem arayüz yazar.
+static FILE: Mutex<()> = Mutex::new(());
+
+fn path() -> Option<PathBuf> {
+    Some(crate::config::dir().ok()?.join("kuma.toml"))
+}
+
+fn with_memory<T>(change: impl FnOnce(&mut Memory) -> T) -> T {
+    let _turn = FILE.lock().unwrap_or_else(|e| e.into_inner());
+    let path = path();
+    let mut memory: Memory = path.as_ref().and_then(|p| std::fs::read_to_string(p).ok()).and_then(|t| toml::from_str(&t).ok()).unwrap_or_default();
+    let out = change(&mut memory);
+    if let Some(path) = path {
+        crate::config::save_toml(&path, &memory, "Uptime Kuma monitörleri");
+    }
+    out
+}
+
+impl Memory {
+    /// Cevaptaki monitörleri hatırlar, eksik kalanları ekler.
+    fn merge(&mut self, address: &str, mut live: Vec<Monitor>, now: u64) -> Vec<Monitor> {
+        if self.address != address {
+            *self = Memory { address: address.to_owned(), ..Default::default() };
+        }
+        for monitor in &live {
+            self.seen.insert(monitor.name.clone(), Seen { up: monitor.up, at: now });
+        }
+        self.seen.retain(|_, seen| now.saturating_sub(seen.at) <= KEPT);
+        let missing: Vec<Monitor> = self.seen.iter().filter(|(name, _)| !live.iter().any(|m| m.name == **name)).map(|(name, seen)| Monitor { name: name.clone(), up: seen.up, waiting: true }).collect();
+        live.extend(missing);
+        sort(&mut live);
+        live
+    }
+}
+
+/// Kapalılar, sonra bekleyenler, sonra açıklar.
+fn sort(monitors: &mut [Monitor]) {
+    monitors.sort_by_key(|m| (m.up, !m.waiting, m.name.to_lowercase()));
+}
+
+/// Kuma'dan silinmiş monitör sekiz gün beklemeden unutulur. Duruyorsa bir
+/// sonraki bakışında geri gelir.
+pub fn remove(name: &str) {
+    with_memory(|memory| {
+        memory.seen.remove(name);
+    });
 }
 
 #[derive(Debug, PartialEq, Eq)]
@@ -77,6 +151,10 @@ pub fn connect(address: &str, key: &str) -> bool {
 
 pub fn forget() {
     vault::remove(KEY);
+    let _turn = FILE.lock().unwrap_or_else(|e| e.into_inner());
+    if let Some(path) = path() {
+        let _ = std::fs::remove_file(path);
+    }
 }
 
 /// Bekletir, ayrı iş parçacığından çağrılmalı.
@@ -91,7 +169,11 @@ pub fn fetch() -> Result<Vec<Monitor>, String> {
     }
     let monitors = read(&body);
     // Monitörsüz cevap "her şey yolunda" gibi görünmesin.
-    if monitors.is_empty() { Err("monitör yok".into()) } else { Ok(monitors) }
+    if monitors.is_empty() {
+        return Err("monitör yok".into());
+    }
+    let now = SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs();
+    Ok(with_memory(|memory| memory.merge(&address, monitors, now)))
 }
 
 /// Kapalılar önde. Gruplar sayılmaz; bekleyen ve bakımdaki kapalı sayılmaz.
@@ -104,10 +186,10 @@ fn read(metrics: &str) -> Vec<Monitor> {
             if label(labels, "monitor_type").as_deref() == Some("group") {
                 return None;
             }
-            Some(Monitor { name: label(labels, "monitor_name")?, up: value.trim() != "0" })
+            Some(Monitor { name: label(labels, "monitor_name")?, up: value.trim() != "0", waiting: false })
         })
         .collect();
-    monitors.sort_by_key(|m| (m.up, m.name.to_lowercase()));
+    sort(&mut monitors);
     monitors
 }
 
@@ -149,10 +231,16 @@ pub fn track<T: Copy>(since: &mut HashMap<String, T>, monitors: &[Monitor], now:
 /// Kartın sırtındaki büyük yazı ve altı. `since`, en eski kesintinin başı.
 pub fn headline(monitors: &[Monitor], since: Option<&str>) -> (String, String) {
     let (all, down) = (monitors.len(), down(monitors));
+    let waiting = monitors.iter().filter(|m| m.waiting).count();
+    let up = monitors.iter().filter(|m| m.up && !m.waiting).count();
     if down == 0 {
-        return (tr("Hepsi açık").to_owned(), trf!("{} monitör", all));
+        // Görülmeyen varken "hepsi açık" denmez.
+        return match waiting {
+            0 => (tr("Hepsi açık").to_owned(), trf!("{} monitör", all)),
+            _ => (trf!("{} bekliyor", waiting), trf!("{} / {} açık", up, all)),
+        };
     }
-    let mut detail = trf!("{} / {} açık", all - down, all);
+    let mut detail = trf!("{} / {} açık", up, all);
     if let Some(since) = since {
         detail = format!("{detail}\n{}", trf!("{} beri", since));
     }
@@ -161,7 +249,9 @@ pub fn headline(monitors: &[Monitor], since: Option<&str>) -> (String, String) {
 
 /// Barda ve ayarlarda yazan kısa hal.
 pub fn summary(monitors: &[Monitor]) -> String {
+    let waiting = monitors.iter().filter(|m| m.waiting).count();
     match down(monitors) {
+        0 if waiting > 0 => format!("✓ {}/{}", monitors.len() - waiting, monitors.len()),
         0 => format!("✓ {}", monitors.len()),
         down => format!("✗ {down}"),
     }
@@ -209,6 +299,27 @@ mod tests {
         monitors[0].up = true;
         track(&mut since, &monitors, 3);
         assert!(since.is_empty());
+    }
+
+    #[test]
+    fn missing_monitors_wait_for_eight_days() {
+        let mut memory = Memory::default();
+        let all = memory.merge("a", read(METRICS), 100);
+        assert_eq!(all.len(), 3);
+        let only_plex: Vec<Monitor> = all.iter().filter(|m| m.name == "Plex").cloned().collect();
+        let later = memory.merge("a", only_plex.clone(), 100 + KEPT);
+        assert_eq!(later.iter().map(|m| (m.up, m.waiting)).collect::<Vec<_>>(), [(false, true), (true, true), (true, false)]);
+        assert_eq!((summary(&later), summary(&later[1..])), ("✗ 1".to_owned(), "✓ 1/2".to_owned()));
+        assert_eq!(memory.merge("a", only_plex.clone(), 101 + KEPT).len(), 1);
+    }
+
+    #[test]
+    fn a_removed_monitor_is_forgotten_and_a_new_address_starts_over() {
+        let mut memory = Memory::default();
+        memory.merge("a", read(METRICS), 1);
+        memory.seen.remove("Plex");
+        assert_eq!(memory.merge("a", Vec::new(), 2).len(), 2);
+        assert_eq!(memory.merge("b", Vec::new(), 3).len(), 0);
     }
 
     #[test]

@@ -3706,3 +3706,12 @@ msgstr "Monitors: {}"
 
 msgid "{} beri"
 msgstr "des de {}"
+
+msgid "bekliyor"
+msgstr "esperant"
+
+msgid "{} bekliyor"
+msgstr "Esperant: {}"
+
+msgid "Listeden kaldır"
+msgstr "Elimina"

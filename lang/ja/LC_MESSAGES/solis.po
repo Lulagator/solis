@@ -3706,3 +3706,12 @@ msgstr "モニター {} 件"
 
 msgid "{} beri"
 msgstr "{} から"
+
+msgid "bekliyor"
+msgstr "待機中"
+
+msgid "{} bekliyor"
+msgstr "{} 件待機中"
+
+msgid "Listeden kaldır"
+msgstr "削除"

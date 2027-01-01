@@ -3706,3 +3706,12 @@ msgstr "Монитори: {}"
 
 msgid "{} beri"
 msgstr "от {}"
+
+msgid "bekliyor"
+msgstr "изчаква"
+
+msgid "{} bekliyor"
+msgstr "Изчакващи: {}"
+
+msgid "Listeden kaldır"
+msgstr "Премахни"

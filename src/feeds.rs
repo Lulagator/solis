@@ -186,6 +186,14 @@ impl Feeds {
         Some(if same { time } else { format!("{} {time}", crate::lang::date(&at, "d MMM")) })
     }
 
+    /// Kaldırılan monitör bir sonraki okumayı beklemeden gider.
+    pub fn drop_kuma(&self, name: &str) {
+        if let Some((monitors, _)) = self.kuma.borrow_mut().ready.get_mut(&()) {
+            monitors.retain(|m| m.name != name);
+        }
+        self.kuma_since.borrow_mut().remove(name);
+    }
+
     /// Adres değişince ya da bağlantı kesilince eldekiler atılır.
     pub fn forget_kuma(&self) {
         self.kuma_since.borrow_mut().clear();

@@ -3706,3 +3706,12 @@ msgstr "Οθόνες: {}"
 
 msgid "{} beri"
 msgstr "από {}"
+
+msgid "bekliyor"
+msgstr "σε αναμονή"
+
+msgid "{} bekliyor"
+msgstr "Σε αναμονή: {}"
+
+msgid "Listeden kaldır"
+msgstr "Αφαίρεση"

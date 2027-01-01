@@ -3706,3 +3706,12 @@ msgstr "{} 個監控"
 
 msgid "{} beri"
 msgstr "自 {} 起"
+
+msgid "bekliyor"
+msgstr "等待中"
+
+msgid "{} bekliyor"
+msgstr "{} 個等待中"
+
+msgid "Listeden kaldır"
+msgstr "移除"

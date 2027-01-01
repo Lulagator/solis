@@ -3706,3 +3706,12 @@ msgstr "Monitorer: {}"
 
 msgid "{} beri"
 msgstr "siden {}"
+
+msgid "bekliyor"
+msgstr "venter"
+
+msgid "{} bekliyor"
+msgstr "{} venter"
+
+msgid "Listeden kaldır"
+msgstr "Fjern"

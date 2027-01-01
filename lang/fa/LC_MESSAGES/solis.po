@@ -3706,3 +3706,12 @@ msgstr "{} پایشگر"
 
 msgid "{} beri"
 msgstr "از {}"
+
+msgid "bekliyor"
+msgstr "در انتظار"
+
+msgid "{} bekliyor"
+msgstr "{} در انتظار"
+
+msgid "Listeden kaldır"
+msgstr "حذف"

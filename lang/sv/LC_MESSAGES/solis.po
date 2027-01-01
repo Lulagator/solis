@@ -3706,3 +3706,12 @@ msgstr "Övervakare: {}"
 
 msgid "{} beri"
 msgstr "sedan {}"
+
+msgid "bekliyor"
+msgstr "väntar"
+
+msgid "{} bekliyor"
+msgstr "{} väntar"
+
+msgid "Listeden kaldır"
+msgstr "Ta bort"
