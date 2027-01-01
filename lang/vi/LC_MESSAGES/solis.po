@@ -3670,3 +3670,6 @@ msgstr "Tự lưu hoặc khôi phục"
 
 msgid "Kopya kaydet"
 msgstr "Lưu bản sao"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Số ngày không có bản sao lưu: {}"

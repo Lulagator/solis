@@ -3670,3 +3670,6 @@ msgstr "Lagre eller gjenopprett manuelt"
 
 msgid "Kopya kaydet"
 msgstr "Lagre kopi"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dager uten sikkerhetskopi: {}"

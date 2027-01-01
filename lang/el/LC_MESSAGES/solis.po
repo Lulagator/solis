@@ -3670,3 +3670,6 @@ msgstr "Χειροκίνητη αποθήκευση ή επαναφορά"
 
 msgid "Kopya kaydet"
 msgstr "Αποθήκευση"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Ημέρες χωρίς αντίγραφο ασφαλείας: {}"

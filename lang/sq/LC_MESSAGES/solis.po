@@ -3670,3 +3670,6 @@ msgstr "Ruaj ose rikthe me dorë"
 
 msgid "Kopya kaydet"
 msgstr "Ruaj kopje"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Ditë pa kopje rezervë: {}"

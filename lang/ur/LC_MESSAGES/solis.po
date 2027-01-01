@@ -3670,3 +3670,6 @@ msgstr "خود محفوظ یا بحال کریں"
 
 msgid "Kopya kaydet"
 msgstr "کاپی محفوظ کریں"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "بیک اپ کے بغیر دن: {}"

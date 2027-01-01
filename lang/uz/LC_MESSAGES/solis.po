@@ -3670,3 +3670,6 @@ msgstr "Qo‘lda saqlash yoki tiklash"
 
 msgid "Kopya kaydet"
 msgstr "Nusxa saqlash"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Zaxira nusxasiz kunlar: {}"

@@ -16,6 +16,8 @@ use crate::{App, backup, catalog, config, looks, on_app, studio, with_app};
 
 const WEEK: u64 = 7 * 24 * 60 * 60;
 const DAY: u64 = 24 * 60 * 60;
+/// Bundan eski yedek bayattır: haftalık olandan bir gün pay.
+const STALE: u64 = 8 * DAY;
 
 /// Programı değiştirilebilen düğmeler, ayarlardaki sırayla: Windows'un açtığı.
 pub const PROGRAMS: [&str; 3] = ["ms-screenclip:", "taskmgr.exe", "explorer.exe"];
@@ -55,6 +57,12 @@ impl Choice {
         !self.backup_folder.is_empty() && now.saturating_sub(self.backup_done) >= WEEK
     }
 
+    /// Son sağlam yedek bayatladıysa kaç gün olduğu; hiç alınmadıysa yok.
+    fn overdue(&self, now: u64) -> Option<u64> {
+        let age = now.saturating_sub(self.backup_done);
+        (self.backup_done > 0 && age >= STALE).then_some(age / DAY)
+    }
+
     /// Ayarlardaki açıklama satırı.
     pub fn status(&self) -> String {
         if self.backup_folder.is_empty() {
@@ -64,6 +72,17 @@ impl Choice {
         let head = if self.backup_failed { format!("{} · {last}", tr("Yedek alınamadı")) } else { last };
         format!("{head} · {}", self.backup_folder)
     }
+}
+
+/// Kayıt ne derse desin, klasördeki dosya yoksa ya da eskiyse yedek yenilenir.
+/// Klasör yoksa (NAS kapalı) bir şey denmez; vakti gelince `due` dener.
+fn stale(chosen: &Path, now: u64) -> bool {
+    if !chosen.is_dir() {
+        return false;
+    }
+    let written = std::fs::metadata(chosen.join("Solis weekly.solis")).and_then(|file| file.modified());
+    let written = written.ok().and_then(|at| at.duration_since(UNIX_EPOCH).ok());
+    written.is_none_or(|at| now.saturating_sub(at.as_secs()) >= STALE)
 }
 
 pub struct Tools {
@@ -98,9 +117,25 @@ impl Tools {
 
     /// Açılıştan biraz sonra ve sonra her saat: hafta dolduysa yedeklenir.
     pub fn start(&self) {
-        let tick = || _ = with_app(|app| if app.tools.choice.get().due(now()) { app.tools.back_up() });
+        let tick = || _ = with_app(|app| app.tools.check());
         self.first.start(TimerMode::SingleShot, Duration::from_secs(2 * 60), tick);
         self.hourly.start(TimerMode::Repeated, Duration::from_secs(60 * 60), tick);
+    }
+
+    fn check(&self) {
+        let choice = self.choice.get().clone();
+        if choice.due(now()) {
+            return self.back_up();
+        }
+        if choice.backup_folder.is_empty() {
+            return;
+        }
+        // Ağ klasörüne bakmak arayüzü bekletmesin.
+        catalog::worker(move || {
+            if stale(Path::new(&choice.backup_folder), now()) {
+                on_app(|app| app.tools.back_up());
+            }
+        });
     }
 
     pub fn back_up(&self) {
@@ -130,7 +165,11 @@ impl Tools {
                 self.choice.change(|c| c.backup_failed = true);
                 if now().saturating_sub(self.told.get()) >= DAY {
                     self.told.set(now());
-                    app.notice.show(app, crate::notice::News { glyph: "\u{E7BA}", name: tr("Yedek alınamadı").into(), detail: e.to_string(), ..Default::default() });
+                    let detail = match self.choice.get().overdue(now()) {
+                        Some(days) => trf!("Yedek alınamayan gün sayısı: {}", days),
+                        None => e.to_string(),
+                    };
+                    app.notice.show(app, crate::notice::News { glyph: "\u{E7BA}", name: tr("Yedek alınamadı").into(), detail, ..Default::default() });
                 }
             }
         }
@@ -198,6 +237,20 @@ mod tests {
         let choice = Choice { backup_folder: "X:\\b".into(), backup_done: 1000, ..Default::default() };
         assert!(!choice.due(1000 + WEEK - 1) && choice.due(1000 + WEEK));
         assert!(!Choice::default().due(u64::MAX));
+    }
+
+    #[test]
+    fn an_old_or_missing_backup_file_is_noticed() {
+        let out = std::env::temp_dir().join(format!("solis-stale-{}", std::process::id()));
+        assert!(!stale(&out, now()));
+        fs::create_dir_all(&out).unwrap();
+        assert!(stale(&out, now()));
+        fs::write(out.join("Solis weekly.solis"), "x").unwrap();
+        assert!(!stale(&out, now()) && stale(&out, now() + 9 * DAY));
+        fs::remove_dir_all(out).unwrap();
+        let choice = Choice { backup_done: 1000, ..Default::default() };
+        assert_eq!((choice.overdue(1000 + STALE - 1), choice.overdue(1000 + 10 * DAY)), (None, Some(10)));
+        assert_eq!(Choice::default().overdue(u64::MAX), None);
     }
 
     #[test]

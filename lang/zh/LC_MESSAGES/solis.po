@@ -3670,3 +3670,6 @@ msgstr "手动保存或还原"
 
 msgid "Kopya kaydet"
 msgstr "保存副本"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "未备份天数：{}"

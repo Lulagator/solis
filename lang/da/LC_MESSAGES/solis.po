@@ -3670,3 +3670,6 @@ msgstr "Gem eller gendan manuelt"
 
 msgid "Kopya kaydet"
 msgstr "Gem kopi"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dage uden sikkerhedskopi: {}"

@@ -3670,3 +3670,6 @@ msgstr "Manuell sichern oder laden"
 
 msgid "Kopya kaydet"
 msgstr "Kopie sichern"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Tage ohne Sicherung: {}"

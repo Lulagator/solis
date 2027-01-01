@@ -3670,3 +3670,6 @@ msgstr "手動で保存または復元"
 
 msgid "Kopya kaydet"
 msgstr "コピーを保存"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "バックアップなしの日数: {}"

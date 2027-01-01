@@ -3670,3 +3670,6 @@ msgstr "Ručno spremi ili vrati"
 
 msgid "Kopya kaydet"
 msgstr "Spremi kopiju"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dana bez sigurnosne kopije: {}"

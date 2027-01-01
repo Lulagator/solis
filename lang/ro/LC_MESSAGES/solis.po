@@ -3670,3 +3670,6 @@ msgstr "Salvează sau restaurează manual"
 
 msgid "Kopya kaydet"
 msgstr "Salvează copie"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Zile fără copie de rezervă: {}"

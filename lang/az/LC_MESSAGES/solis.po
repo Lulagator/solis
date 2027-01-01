@@ -3670,3 +3670,6 @@ msgstr "Əl ilə saxla və ya bərpa et"
 
 msgid "Kopya kaydet"
 msgstr "Nüsxə saxla"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Ehtiyat nüsxəsiz günlər: {}"

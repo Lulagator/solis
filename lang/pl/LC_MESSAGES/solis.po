@@ -3670,3 +3670,6 @@ msgstr "Zapisz lub przywróć ręcznie"
 
 msgid "Kopya kaydet"
 msgstr "Zapisz kopię"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dni bez kopii zapasowej: {}"

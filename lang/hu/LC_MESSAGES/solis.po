@@ -3670,3 +3670,6 @@ msgstr "Kézi mentés vagy visszaállítás"
 
 msgid "Kopya kaydet"
 msgstr "Másolat mentése"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Napok biztonsági mentés nélkül: {}"

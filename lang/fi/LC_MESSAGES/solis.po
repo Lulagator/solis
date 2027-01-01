@@ -3670,3 +3670,6 @@ msgstr "Tallenna tai palauta käsin"
 
 msgid "Kopya kaydet"
 msgstr "Tallenna kopio"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Päiviä ilman varmuuskopiota: {}"

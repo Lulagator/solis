@@ -3670,3 +3670,6 @@ msgstr "Simpan atau pulihkan manual"
 
 msgid "Kopya kaydet"
 msgstr "Simpan salinan"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Hari tanpa cadangan: {}"

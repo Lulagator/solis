@@ -3670,3 +3670,6 @@ msgstr "Uložit nebo obnovit ručně"
 
 msgid "Kopya kaydet"
 msgstr "Uložit kopii"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dny bez zálohy: {}"

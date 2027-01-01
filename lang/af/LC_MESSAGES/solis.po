@@ -3670,3 +3670,6 @@ msgstr "Stoor of herstel met die hand"
 
 msgid "Kopya kaydet"
 msgstr "Stoor kopie"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dae sonder rugsteun: {}"

@@ -3670,3 +3670,6 @@ msgstr "Gorde edo leheneratu eskuz"
 
 msgid "Kopya kaydet"
 msgstr "Gorde kopia"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Babeskopiarik gabeko egunak: {}"

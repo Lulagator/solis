@@ -3670,3 +3670,6 @@ msgstr "Saglabāt vai atjaunot ar roku"
 
 msgid "Kopya kaydet"
 msgstr "Saglabāt kopiju"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dienas bez dublējuma: {}"

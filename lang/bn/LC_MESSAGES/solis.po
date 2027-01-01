@@ -3670,3 +3670,6 @@ msgstr "হাতে সংরক্ষণ বা পুনরুদ্ধার
 
 msgid "Kopya kaydet"
 msgstr "কপি সংরক্ষণ"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "ব্যাকআপ ছাড়া দিন: {}"

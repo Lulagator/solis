@@ -3670,3 +3670,6 @@ msgstr "Spara eller återställ manuellt"
 
 msgid "Kopya kaydet"
 msgstr "Spara kopia"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dagar utan säkerhetskopia: {}"

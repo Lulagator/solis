@@ -3670,3 +3670,6 @@ msgstr "Gardar ou restaurar á man"
 
 msgid "Kopya kaydet"
 msgstr "Gardar copia"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Días sen copia de seguridade: {}"

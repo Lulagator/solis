@@ -3670,3 +3670,6 @@ msgstr "Handmatig opslaan of herstellen"
 
 msgid "Kopya kaydet"
 msgstr "Kopie opslaan"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dagen zonder back-up: {}"

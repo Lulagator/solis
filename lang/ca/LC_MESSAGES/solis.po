@@ -3670,3 +3670,6 @@ msgstr "Desa o restaura a mà"
 
 msgid "Kopya kaydet"
 msgstr "Desa còpia"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dies sense còpia de seguretat: {}"

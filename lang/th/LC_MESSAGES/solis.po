@@ -3670,3 +3670,6 @@ msgstr "บันทึกหรือกู้คืนเอง"
 
 msgid "Kopya kaydet"
 msgstr "บันทึกสำเนา"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "จำนวนวันที่ไม่มีข้อมูลสำรอง: {}"

@@ -3670,3 +3670,6 @@ msgstr "Salvesta või taasta käsitsi"
 
 msgid "Kopya kaydet"
 msgstr "Salvesta koopia"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Päevi ilma varukoopiata: {}"

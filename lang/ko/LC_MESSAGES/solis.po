@@ -3670,3 +3670,6 @@ msgstr "직접 저장 또는 복원"
 
 msgid "Kopya kaydet"
 msgstr "사본 저장"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "백업 없이 지난 일수: {}"

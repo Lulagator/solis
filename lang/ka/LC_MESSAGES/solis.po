@@ -3670,3 +3670,6 @@ msgstr "ხელით შენახვა ან აღდგენა"
 
 msgid "Kopya kaydet"
 msgstr "ასლის შენახვა"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "დღეები სარეზერვო ასლის გარეშე: {}"

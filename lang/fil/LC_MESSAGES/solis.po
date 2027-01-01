@@ -3670,3 +3670,6 @@ msgstr "Mano-manong i-save o ibalik"
 
 msgid "Kopya kaydet"
 msgstr "I-save ang kopya"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Mga araw na walang backup: {}"

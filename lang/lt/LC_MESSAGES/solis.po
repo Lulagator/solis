@@ -3670,3 +3670,6 @@ msgstr "Įrašyti ar atkurti rankiniu būdu"
 
 msgid "Kopya kaydet"
 msgstr "Įrašyti kopiją"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dienos be atsarginės kopijos: {}"

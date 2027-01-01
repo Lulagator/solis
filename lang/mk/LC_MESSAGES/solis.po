@@ -3670,3 +3670,6 @@ msgstr "Рачно зачувај или врати"
 
 msgid "Kopya kaydet"
 msgstr "Зачувај копија"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Денови без резервна копија: {}"

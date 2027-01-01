@@ -3670,3 +3670,6 @@ msgstr "Save or restore a copy"
 
 msgid "Kopya kaydet"
 msgstr "Save copy"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Days without a backup: {}"

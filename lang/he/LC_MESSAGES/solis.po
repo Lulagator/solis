@@ -3670,3 +3670,6 @@ msgstr "שמירה או שחזור ידניים"
 
 msgid "Kopya kaydet"
 msgstr "שמירת עותק"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "ימים ללא גיבוי: {}"

@@ -3670,3 +3670,6 @@ msgstr "Պահել կամ վերականգնել ձեռքով"
 
 msgid "Kopya kaydet"
 msgstr "Պահել պատճենը"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Օրեր առանց պահուստի՝ {}"

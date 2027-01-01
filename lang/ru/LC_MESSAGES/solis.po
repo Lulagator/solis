@@ -3670,3 +3670,6 @@ msgstr "Сохранить или восстановить вручную"
 
 msgid "Kopya kaydet"
 msgstr "Сохранить копию"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Дней без резервной копии: {}"

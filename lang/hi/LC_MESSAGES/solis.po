@@ -3670,3 +3670,6 @@ msgstr "हाथ से सहेजें या बहाल करें"
 
 msgid "Kopya kaydet"
 msgstr "प्रति सहेजें"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "बिना बैकअप के दिन: {}"

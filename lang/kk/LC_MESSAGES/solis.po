@@ -3670,3 +3670,6 @@ msgstr "Қолмен сақтау не қалпына келтіру"
 
 msgid "Kopya kaydet"
 msgstr "Көшірме сақтау"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Сақтық көшірмесіз күндер: {}"

@@ -3670,3 +3670,6 @@ msgstr "Ročno shrani ali obnovi"
 
 msgid "Kopya kaydet"
 msgstr "Shrani kopijo"
+
+msgid "Yedek alınamayan gün sayısı: {}"
+msgstr "Dni brez varnostne kopije: {}"
