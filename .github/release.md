@@ -2,6 +2,17 @@
 
 **Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir (ARM bilgisayarda `solis-arm64.exe`). Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.7.0
+
+Includes [Solis 1.5.0](https://github.com/canraenn9/solis/releases) by canraenn9.
+
+- **From upstream:** redrawn cards, finished downloads on the island, one-click sign-in codes, a virtual desktops widget, QR codes, game mode, music bars that follow the sound, theme codes
+- **Calendar colour:** opened from the clock, it now takes the clock's colour
+- Fixed: notices without a colour of their own showed pink; they now follow your theme
+- **Tray arrow** sits left of the tray icons, as in Windows; a switch puts it back on the right
+- **One settings backup:** a single `.solis` file, now also holding your looks, program choices and Start button images. The weekly backup writes the same file
+- A backup folder made by 1.6.0 or earlier can't be loaded with *Restore*: make a new one after updating
+
 ### New in 1.6.0
 
 - **Clock opens the calendar:** a switch in *General*

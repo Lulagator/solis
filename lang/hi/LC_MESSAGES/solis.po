@@ -3371,6 +3371,135 @@ msgstr "सिर्फ़ आइकन"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "बार पर सिर्फ़ ऐप दिखते हैं; आपके विजेट सुरक्षित रहते हैं और दूसरी शैली पर लौट आते हैं।"
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "आपका दोस्त इसे रूप-रंग पेज पर पेस्ट कर सकता है"
+
+msgid "Ayar yedeği"
+msgstr "सेटिंग्स बैकअप"
+
+msgid "Ayarların yedeklendi"
+msgstr "आपकी सेटिंग्स सहेज ली गईं"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "यह फ़ाइल Solis बैकअप नहीं है"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "यह टेक्स्ट QR कोड के लिए बहुत लंबा है"
+
+msgid "Dosya indi"
+msgstr "फ़ाइल डाउनलोड हुई"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "स्क्रीन पर QR कोड ढूंढकर उसकी सामग्री खोलता या कॉपी करता है। तस्वीर आपके कंप्यूटर से बाहर नहीं जाती।"
+
+msgid "Geri yükle"
+msgstr "पुनर्स्थापित करें"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "अपना रूप छोटे कोड से साझा करें। दोस्त का कोड कॉपी करें और लागू करें दबाएं।"
+
+msgid "Göster"
+msgstr "दिखाएं"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "वाई-फ़ाई पासवर्ड कॉपी हुआ"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "पूरा कोड दिखना चाहिए, थोड़ा बड़ा करके फिर कोशिश करें"
+
+msgid "Kod kopyalandı"
+msgstr "कोड कॉपी हुआ"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "कॉपी किए लिंक या टेक्स्ट को फ़ोन से पढ़ने के लिए QR कोड में बदलता है।"
+
+msgid "Masaüstleri"
+msgstr "डेस्कटॉप"
+
+msgid "Masaüstü {}"
+msgstr "डेस्कटॉप {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "आपके नोट्स और काम शामिल हैं, मेल खाता नहीं।"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "वहीं खोलें या जहां चाहें खींचें"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "खेलते समय सूचनाएं शांत रहती हैं, फिर सारांश मिलता है"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "खेल के दौरान सूचनाएं: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "कोई QR कोड नहीं मिला"
+
+msgid "QR kod oku"
+msgstr "QR कोड पढ़ें"
+
+msgid "QR kod yap"
+msgstr "QR कोड बनाएं"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR कोड का लिंक कॉपी हुआ"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR कोड का टेक्स्ट कॉपी हुआ"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "आपके वर्चुअल डेस्कटॉप साथ-साथ। बदलने के लिए क्लिक या स्क्रॉल करें।"
+
+msgid "Solis yedeği"
+msgstr "Solis बैकअप"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "फिर यह QR कोड बन जाता है"
+
+msgid "Tema kodu bulunamadı"
+msgstr "कोई थीम कोड नहीं मिला"
+
+msgid "Tema kodu kopyalandı"
+msgstr "थीम कोड कॉपी हुआ"
+
+msgid "Tema kodu"
+msgstr "थीम कोड"
+
+msgid "Yedek alınamadı"
+msgstr "बैकअप नहीं बन सका"
+
+msgid "Yedek yüklenemedi"
+msgstr "बैकअप पुनर्स्थापित नहीं हो सका"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · कॉपी के लिए क्लिक करें"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "पहले दोस्त का भेजा कोड कॉपी करें"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "पहले कोई लिंक या टेक्स्ट कॉपी करें"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "डाउनलोड हुआ। खोलने के लिए क्लिक करें, खींचने के लिए दबाए रखें।"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "डाउनलोड आइलैंड में दिखाएं"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "बिना पासवर्ड वाला वाई-फ़ाई नेटवर्क"
+
+msgid "Giy"
+msgstr "लागू करें"
+
+msgid "Yedekle"
+msgstr "सहेजें"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis बैकअप"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "छिपे आइकन का तीर दाईं ओर"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "बंद होने पर Windows की तरह आइकन के बाईं ओर रहता है"
+
+msgid "Haftalık otomatik yedek"
+msgstr "साप्ताहिक स्वतः बैकअप"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "हाथ से सहेजें या बहाल करें"
+
+msgid "Kopya kaydet"
+msgstr "प्रति सहेजें"

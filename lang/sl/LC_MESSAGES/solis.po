@@ -3371,6 +3371,135 @@ msgstr "Samo ikone"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Vrstica kaže samo aplikacije; pripomočki so shranjeni in se vrnejo z drugim slogom."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Prijatelj jo lahko prilepi na strani Videz"
+
+msgid "Ayar yedeği"
+msgstr "Varnostna kopija nastavitev"
+
+msgid "Ayarların yedeklendi"
+msgstr "Nastavitve so shranjene"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Ta datoteka ni varnostna kopija Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "To besedilo je predolgo za kodo QR"
+
+msgid "Dosya indi"
+msgstr "Datoteka prenesena"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Najde kodo QR na zaslonu in odpre ali kopira vsebino. Slika ne zapusti računalnika."
+
+msgid "Geri yükle"
+msgstr "Obnovi"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Delite svoj videz s kratko kodo. Kopirajte prijateljevo kodo in kliknite Uporabi."
+
+msgid "Göster"
+msgstr "Pokaži"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Geslo za Wi-Fi kopirano"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Koda mora biti vidna v celoti, malo jo povečajte in poskusite znova"
+
+msgid "Kod kopyalandı"
+msgstr "Koda kopirana"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Kopirano povezavo ali besedilo spremeni v kodo QR za telefon."
+
+msgid "Masaüstleri"
+msgstr "Namizja"
+
+msgid "Masaüstü {}"
+msgstr "Namizje {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Zapiski in opravila so vključeni, poštni račun ni."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Odprite jih tam ali povlecite, kamor želite"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Med igranjem so obvestila tiha, nato dobite povzetek"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Obvestila med igranjem: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Koda QR ni najdena"
+
+msgid "QR kod oku"
+msgstr "Preberi kodo QR"
+
+msgid "QR kod yap"
+msgstr "Ustvari kodo QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Povezava iz kode QR kopirana"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Besedilo iz kode QR kopirano"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Vaša navidezna namizja eno ob drugem. Preklopite s klikom ali kolescem."
+
+msgid "Solis yedeği"
+msgstr "Kopija Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Nato postane koda QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Koda teme ni najdena"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Koda teme kopirana"
+
+msgid "Tema kodu"
+msgstr "Koda teme"
+
+msgid "Yedek alınamadı"
+msgstr "Varnostno kopiranje ni uspelo"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopije ni bilo mogoče obnoviti"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kliknite za kopiranje"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Najprej kopirajte kodo, ki jo je poslal prijatelj"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Najprej kopirajte povezavo ali besedilo"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Preneseno. Kliknite za odpiranje, držite za vlečenje."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Pokaži prenose na otoku"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Omrežje Wi-Fi brez gesla"
+
+msgid "Giy"
+msgstr "Uporabi"
+
+msgid "Yedekle"
+msgstr "Shrani"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Kopija Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Puščica skritih ikon na desni"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Ko je izklopljeno, je levo od ikon, kot v sistemu Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Tedenska samodejna kopija"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Ročno shrani ali obnovi"
+
+msgid "Kopya kaydet"
+msgstr "Shrani kopijo"

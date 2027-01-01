@@ -3371,6 +3371,135 @@ msgstr "Chỉ biểu tượng"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Thanh chỉ hiện ứng dụng; tiện ích được giữ lại và trở về khi đổi kiểu."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Bạn của bạn có thể dán mã ở trang Giao diện"
+
+msgid "Ayar yedeği"
+msgstr "Sao lưu cài đặt"
+
+msgid "Ayarların yedeklendi"
+msgstr "Đã sao lưu cài đặt của bạn"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Tệp này không phải bản sao lưu Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Văn bản này quá dài cho mã QR"
+
+msgid "Dosya indi"
+msgstr "Đã tải tệp xuống"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Tìm mã QR trên màn hình rồi mở hoặc sao chép nội dung. Hình ảnh không rời khỏi máy tính của bạn."
+
+msgid "Geri yükle"
+msgstr "Khôi phục"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Chia sẻ giao diện của bạn bằng một mã ngắn. Sao chép mã của bạn bè rồi nhấn Áp dụng."
+
+msgid "Göster"
+msgstr "Hiện"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Đã sao chép mật khẩu Wi-Fi"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Cần thấy toàn bộ mã, hãy phóng to một chút rồi thử lại"
+
+msgid "Kod kopyalandı"
+msgstr "Đã sao chép mã"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Biến liên kết hoặc văn bản đã sao chép thành mã QR để quét bằng điện thoại."
+
+msgid "Masaüstleri"
+msgstr "Màn hình nền"
+
+msgid "Masaüstü {}"
+msgstr "Màn hình nền {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Có cả ghi chú và việc cần làm, không có tài khoản thư."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Mở tại đó hoặc kéo đến nơi bạn muốn"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Thông báo im lặng khi bạn chơi, sau đó có bản tóm tắt"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Thông báo khi đang chơi: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Không tìm thấy mã QR"
+
+msgid "QR kod oku"
+msgstr "Đọc mã QR"
+
+msgid "QR kod yap"
+msgstr "Tạo mã QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Đã sao chép liên kết từ mã QR"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Đã sao chép văn bản từ mã QR"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Các màn hình nền ảo cạnh nhau. Nhấp hoặc cuộn để chuyển."
+
+msgid "Solis yedeği"
+msgstr "Bản sao lưu Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Sau đó sẽ thành mã QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Không tìm thấy mã chủ đề"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Đã sao chép mã chủ đề"
+
+msgid "Tema kodu"
+msgstr "Mã chủ đề"
+
+msgid "Yedek alınamadı"
+msgstr "Không thể sao lưu"
+
+msgid "Yedek yüklenemedi"
+msgstr "Không thể khôi phục bản sao lưu"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · nhấp để sao chép"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Trước tiên hãy sao chép mã bạn bè gửi"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Trước tiên hãy sao chép liên kết hoặc văn bản"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Đã tải xuống. Nhấp để mở, giữ để kéo."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Hiện tệp tải xuống trên đảo"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Mạng Wi-Fi không có mật khẩu"
+
+msgid "Giy"
+msgstr "Áp dụng"
+
+msgid "Yedekle"
+msgstr "Sao lưu"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Bản sao lưu Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Mũi tên biểu tượng ẩn ở bên phải"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Khi tắt, nằm bên trái các biểu tượng như trong Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Sao lưu tự động hằng tuần"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Tự lưu hoặc khôi phục"
+
+msgid "Kopya kaydet"
+msgstr "Lưu bản sao"

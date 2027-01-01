@@ -2537,8 +2537,8 @@ msgstr "언어"
 msgid "Güncellemeler Microsoft Store'dan gelir."
 msgstr "업데이트는 Microsoft Store에서 받습니다."
 
-msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
-msgstr "클릭하기 전에는 설치하지 않으며 정보를 보내지 않습니다."
+msgid "Yeni sürüme yalnızca sen basınca bakılır, hiçbir bilgi gönderilmez."
+msgstr "클릭할 때만 새 버전을 확인합니다. 어떤 정보도 보내지 않습니다."
 
 msgid "Güncelle"
 msgstr "업데이트"
@@ -3371,6 +3371,138 @@ msgstr "아이콘만"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "바에 앱만 보입니다. 위젯은 보관되며 다른 스타일로 바꾸면 돌아옵니다."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "친구가 모양 페이지에 붙여 넣으면 됩니다"
+
+msgid "Ayar yedeği"
+msgstr "설정 백업"
+
+msgid "Ayarların yedeklendi"
+msgstr "설정을 백업했습니다"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "이 파일은 Solis 백업이 아닙니다"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "QR 코드로 만들기에는 텍스트가 너무 깁니다"
+
+msgid "Dosya indi"
+msgstr "파일 다운로드 완료"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "화면의 QR 코드를 찾아 내용을 열거나 복사합니다. 이미지는 컴퓨터 밖으로 나가지 않습니다."
+
+msgid "Geri yükle"
+msgstr "복원"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "짧은 코드로 모양을 공유하세요. 친구의 코드를 복사하고 적용을(를) 누르세요."
+
+msgid "Göster"
+msgstr "보기"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi 비밀번호를 복사했습니다"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "코드 전체가 보이도록 조금 확대한 뒤 다시 시도하세요"
+
+msgid "Kod kopyalandı"
+msgstr "코드를 복사했습니다"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "복사한 링크나 텍스트를 휴대폰으로 읽을 QR 코드로 바꿉니다."
+
+msgid "Masaüstleri"
+msgstr "데스크톱"
+
+msgid "Masaüstü {}"
+msgstr "데스크톱 {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "메모와 할 일은 포함되고 메일 계정은 포함되지 않습니다."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "거기서 열거나 원하는 곳으로 끌어 놓으세요"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "게임 중에는 알림이 조용하고, 끝나면 요약이 표시됩니다"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "게임 중 받은 알림: {}개"
+
+msgid "QR kod bulunamadı"
+msgstr "QR 코드를 찾을 수 없습니다"
+
+msgid "QR kod oku"
+msgstr "QR 코드 읽기"
+
+msgid "QR kod yap"
+msgstr "QR 코드 만들기"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR 코드의 링크를 복사했습니다"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR 코드의 텍스트를 복사했습니다"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "가상 데스크톱을 나란히 보여 줍니다. 클릭하거나 스크롤해 전환하세요."
+
+msgid "Solis yedeği"
+msgstr "Solis 백업"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "그러면 QR 코드가 됩니다"
+
+msgid "Tema kodu bulunamadı"
+msgstr "테마 코드를 찾을 수 없습니다"
+
+msgid "Tema kodu kopyalandı"
+msgstr "테마 코드를 복사했습니다"
+
+msgid "Tema kodu"
+msgstr "테마 코드"
+
+msgid "Yedek alınamadı"
+msgstr "백업하지 못했습니다"
+
+msgid "Yedek yüklenemedi"
+msgstr "백업을 복원하지 못했습니다"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · 클릭하여 복사"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "먼저 친구가 보낸 코드를 복사하세요"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "먼저 링크나 텍스트를 복사하세요"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "다운로드 완료. 클릭하면 열리고, 누른 채 끌 수 있습니다."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "다운로드를 아일랜드에 표시"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "비밀번호 없는 Wi-Fi 네트워크"
+
+msgid "Giy"
+msgstr "적용"
+
+msgid "Yedekle"
+msgstr "백업"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis 백업"
+
+msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
+msgstr "클릭하기 전에는 설치하지 않으며 정보를 보내지 않습니다."
+
 msgid "Barda hiç gösterme"
 msgstr "작업 표시줄에 표시 안 함"
 
@@ -3497,9 +3629,6 @@ msgstr "선택한 폴더 없음"
 msgid "Son yedek: {}"
 msgstr "마지막 백업: {}"
 
-msgid "Yedek alınamadı"
-msgstr "백업 실패"
-
 msgid "Henüz yedek yok"
 msgstr "아직 백업 없음"
 
@@ -3526,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "숨겨진 아이콘 화살표를 오른쪽에 표시"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "끄면 Windows처럼 아이콘 왼쪽에 표시됩니다"
+
+msgid "Haftalık otomatik yedek"
+msgstr "주간 자동 백업"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "직접 저장 또는 복원"
+
+msgid "Kopya kaydet"
+msgstr "사본 저장"

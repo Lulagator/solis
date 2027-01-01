@@ -383,6 +383,8 @@ pub struct Config {
     pub icon_back: IconBack,
     /// Saate tıklayınca saat kartı yerine takvim açılsın.
     pub clock_calendar: bool,
+    /// Tepsideki ok simgelerin sağında (dikey barda altında) dursun; kapalıyken Windows gibi önde.
+    pub tray_arrow_right: bool,
     /// Ölçü widget'ları fare barın üstünde değilken de birkaç saniyede bir yenilensin mi?
     pub live_gauges: bool,
     pub start_with_windows: bool,
@@ -403,6 +405,10 @@ pub struct Config {
     pub news_place: NewsPlace,
     /// Uygulamanın simgesinde okunmamış bildirimlerinin sayısı dursun.
     pub show_badges: bool,
+    /// Biten indirme adada belirsin.
+    pub show_downloads: bool,
+    /// Oyun ekranı kaplayınca bildirimler sussun, çıkınca özetlensin.
+    pub game_mode: bool,
     /// Saat widget'ı saniyeyi de göstersin. Dik bara sığmaz.
     pub clock_seconds: bool,
     /// Yılbaşı süsü: barda renkli ışıklar.
@@ -442,6 +448,7 @@ impl Default for Config {
             hide_speed: HideSpeed::default(),
             icon_back: IconBack::default(),
             clock_calendar: false,
+            tray_arrow_right: false,
             live_gauges: false,
             start_with_windows: true,
             every_screen: true,
@@ -453,6 +460,8 @@ impl Default for Config {
             show_news: true,
             news_place: NewsPlace::Bar,
             show_badges: true,
+            show_downloads: true,
+            game_mode: true,
             clock_seconds: true,
             snow: false,
             calm: false,
@@ -558,6 +567,8 @@ impl Config {
              icon_back = \"{}\"\n\n\
              # Saate tıklayınca takvim mi açılsın\n\
              clock_calendar = {}\n\n\
+             # Tepsideki ok simgelerin sağında mı dursun; kapalıyken Windows gibi solunda\n\
+             tray_arrow_right = {}\n\n\
              # İşlemci, bellek gibi göstergeler sürekli yenilensin mi. Kapalıyken fare barın\n\
              # üstündeyken canlıdır, diğer zamanlarda dakikada bir yenilenir\n\
              live_gauges = {}\n\n\
@@ -582,6 +593,10 @@ impl Config {
              news_place = \"{}\"\n\n\
              # Uygulama simgelerinde okunmamış bildirim sayısı dursun mu\n\
              show_badges = {}\n\n\
+             # İnmesi biten dosya adada belirsin mi\n\
+             show_downloads = {}\n\n\
+             # Oyun modu: oyun açıkken bildirimler sussun, çıkınca özetlensin mi\n\
+             game_mode = {}\n\n\
              # Saat saniyeyi de göstersin mi\n\
              clock_seconds = {}\n\n\
              # Yılbaşı efekti: bara renkli ışıklar asılsın mı\n\
@@ -618,6 +633,7 @@ impl Config {
             self.hide_speed.id(),
             self.icon_back.id(),
             self.clock_calendar,
+            self.tray_arrow_right,
             self.live_gauges,
             self.start_with_windows,
             self.every_screen,
@@ -630,6 +646,8 @@ impl Config {
             names(NewsPlace::ALL, NewsPlace::id),
             self.news_place.id(),
             self.show_badges,
+            self.show_downloads,
+            self.game_mode,
             self.clock_seconds,
             self.snow,
             self.calm,
@@ -660,6 +678,8 @@ impl Config {
             replace_volume: false,
             show_news: false,
             show_badges: false,
+            show_downloads: false,
+            game_mode: false,
             start_with_windows: false,
             ..Self::default()
         }
@@ -857,6 +877,7 @@ mod tests {
                 hide_speed: if top { HideSpeed::Slow } else { HideSpeed::Fast },
                 icon_back: if top { IconBack::Square } else { IconBack::None },
                 clock_calendar: top,
+                tray_arrow_right: top,
                 live_gauges: !top,
                 start_with_windows: !top,
                 every_screen: top,
@@ -868,6 +889,8 @@ mod tests {
                 show_news: top,
                 news_place: if top { NewsPlace::TopRight } else { NewsPlace::Bar },
                 show_badges: !top,
+                show_downloads: top,
+                game_mode: !top,
                 clock_seconds: !top,
                 snow: true,
                 calm: top,

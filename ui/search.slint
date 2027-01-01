@@ -490,7 +490,7 @@ export component Search inherits Window {
                 }
             }
 
-            if !root.grid || root.letters.length <= 3: Trail { x: view.width + 4px; view: view.height; full: view.content-height; at: view.content-y; }
+            if !root.grid || root.letters.length <= 3: Trail { x: view.width + 4px; view: view.height; full: view.content-height; at <=> view.content-y; }
 
             // Seçilen sonucun ayrıntısı.
             if !root.grid && root.results.length > 0: Rectangle {

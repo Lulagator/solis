@@ -3371,6 +3371,135 @@ msgstr "Ikonoak soilik"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Barrak aplikazioak soilik erakusten ditu; widgetak gordeta daude eta beste estilo batekin itzultzen dira."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Zure lagunak Itxura orrian itsats dezake"
+
+msgid "Ayar yedeği"
+msgstr "Ezarpenen babeskopia"
+
+msgid "Ayarların yedeklendi"
+msgstr "Zure ezarpenak gorde dira"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Fitxategi hau ez da Solis kopia bat"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Testu hau luzeegia da QR kode baterako"
+
+msgid "Dosya indi"
+msgstr "Fitxategia deskargatu da"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Pantailako QR kodea aurkitu eta edukia ireki edo kopiatzen du. Irudia ez da zure ordenagailutik ateratzen."
+
+msgid "Geri yükle"
+msgstr "Leheneratu"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Partekatu zure itxura kode labur batekin. Kopiatu lagunaren kodea eta sakatu Aplikatu."
+
+msgid "Göster"
+msgstr "Erakutsi"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi pasahitza kopiatu da"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kode osoa ikusi behar da, handitu pixka bat eta saiatu berriro"
+
+msgid "Kod kopyalandı"
+msgstr "Kodea kopiatu da"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Kopiatutako esteka edo testua QR kode bihurtzen du telefonoz irakurtzeko."
+
+msgid "Masaüstleri"
+msgstr "Mahaigainak"
+
+msgid "Masaüstü {}"
+msgstr "Mahaigaina {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Oharrak eta zereginak barne daude, posta kontua ez."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Ireki bertan edo arrastatu nahi duzun lekura"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Jolastean jakinarazpenak isilik daude, gero laburpena jasoko duzu"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Jakinarazpenak jolasean: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Ez da QR koderik aurkitu"
+
+msgid "QR kod oku"
+msgstr "Irakurri QR kodea"
+
+msgid "QR kod yap"
+msgstr "Sortu QR kodea"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR kodeko esteka kopiatu da"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR kodeko testua kopiatu da"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Zure mahaigain birtualak elkarren ondoan. Egin klik edo biratu gurpila aldatzeko."
+
+msgid "Solis yedeği"
+msgstr "Solis kopia"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Gero QR kode bihurtuko da"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Ez da gai-koderik aurkitu"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Gai-kodea kopiatu da"
+
+msgid "Tema kodu"
+msgstr "Gai-kodea"
+
+msgid "Yedek alınamadı"
+msgstr "Ezin izan da kopia egin"
+
+msgid "Yedek yüklenemedi"
+msgstr "Ezin izan da kopia leheneratu"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · egin klik kopiatzeko"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopiatu lehenik lagunak bidalitako kodea"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopiatu lehenik esteka edo testu bat"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Deskargatuta. Egin klik irekitzeko, eutsi arrastatzeko."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Erakutsi deskargak uhartean"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Pasahitzik gabeko Wi-Fi sarea"
+
+msgid "Giy"
+msgstr "Aplikatu"
+
+msgid "Yedekle"
+msgstr "Gorde"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis kopia"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Ezkutuko ikonoen gezia eskuinean"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Desgaituta, ikonoen ezkerrean dago, Windowsen bezala"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Asteroko kopia automatikoa"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Gorde edo leheneratu eskuz"
+
+msgid "Kopya kaydet"
+msgstr "Gorde kopia"

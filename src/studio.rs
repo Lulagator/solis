@@ -50,7 +50,7 @@ impl Page {
 /// Aç kapa ayarları: simge, ad, açıklama, şimdiki hali, değiştiren, sayfası.
 pub type Switch = (&'static str, &'static str, &'static str, fn(&Config) -> bool, fn(&mut Config), Page);
 
-pub const SWITCHES: [Switch; 24] = [
+pub const SWITCHES: [Switch; 27] = [
     ("\u{E90E}", "Windows görev çubuğunu gizle", "Solis kapanınca kendiliğinden geri gelir", |c| c.hide_windows_taskbar, |c| {
         c.hide_windows_taskbar = !c.hide_windows_taskbar
     }, Page::Bar),
@@ -71,6 +71,7 @@ pub const SWITCHES: [Switch; 24] = [
     ("\u{E8BD}", "Simgelerde bildirim sayısı", "Uygulamaya bakınca kaybolur", |c| c.show_badges, |c| c.show_badges = !c.show_badges, Page::News),
     ("\u{E734}", "En çok kullanılanlar görünsün", "Başlat ekranındaki sık açtıkların bölümü", |c| c.show_frequent, |c| c.show_frequent = !c.show_frequent, Page::Bar),
     ("\u{E787}", "Saat takvimi açsın", "Kapalıyken saat kartı açılır", |c| c.clock_calendar, |c| c.clock_calendar = !c.clock_calendar, Page::Bar),
+    ("\u{E70E}", "Gizli simge oku sağda dursun", "Kapalıyken Windows'taki gibi simgelerin solunda", |c| c.tray_arrow_right, |c| c.tray_arrow_right = !c.tray_arrow_right, Page::Bar),
     ("\u{E706}", "Adada hava görünsün", "Kapalıyken ada saati gösterir", |c| c.island_weather, |c| c.island_weather = !c.island_weather, Page::Bar),
     ("\u{E7F4}", "Her ekran kendi uygulamalarını göstersin", "Kapalıyken bütün barlarda hepsi durur", |c| c.own_apps, |c| c.own_apps = !c.own_apps, Page::Bar),
     ("\u{E740}", "Pencere ekranı kaplayınca gizlensin", "Fareyi ekranın kenarına götürünce geri gelir", |c| c.hide_for_maximized, |c| {
@@ -79,6 +80,8 @@ pub const SWITCHES: [Switch; 24] = [
     ("\u{ED1A}", "Bar hep gizlensin", "Fareyi ekranın kenarına götürünce gelir", |c| c.hide_always, |c| c.hide_always = !c.hide_always, Page::Bar),
     ("\u{E917}", "Hava saatleri 24 saatlik", "Kapalıyken 9 PM gibi yazılır", |c| c.weather_24h, |c| c.weather_24h = !c.weather_24h, Page::Main),
     ("\u{E895}", "Haftada bir yeni sürüme baksın", "Yeni sürüm varsa hızlı ayarlarda nokta belirir", |c| c.check_updates, |c| c.check_updates = !c.check_updates, Page::Main),
+    ("\u{E896}", "İnen dosyalar adada belirsin", "Oradan açılır ya da istediğin yere sürüklenir", |c| c.show_downloads, |c| c.show_downloads = !c.show_downloads, Page::News),
+    ("\u{E7FC}", "Oyun modu", "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir", |c| c.game_mode, |c| c.game_mode = !c.game_mode, Page::News),
 ];
 
 #[derive(Clone, PartialEq)]
@@ -274,8 +277,6 @@ impl StudioBox {
         ui.on_update(|| _ = with_app(|app| app.updater.press(app)));
         ui.on_undo(|| _ = with_app(|app| app.studio.step(app, -1)));
         ui.on_redo(|| _ = with_app(|app| app.studio.step(app, 1)));
-        ui.on_export_settings(|| _ = with_app(|app| app.move_settings(false)));
-        ui.on_import_settings(|| _ = with_app(|app| app.move_settings(true)));
         ui.on_restore_previous(|| _ = with_app(|app| app.updater.restore(app)));
         ui.on_backup_choose(|| _ = with_app(|app| app.tools.choose(app, None)));
         ui.on_backup_now(|| _ = with_app(|app| app.tools.back_up()));
@@ -284,6 +285,10 @@ impl StudioBox {
         ui.on_program_reset(|at| _ = with_app(|app| app.tools.reset_program(app, at as usize)));
         ui.on_new_folder(|| _ = with_app(crate::folders::create));
         ui.on_open_file(|| _ = with_app(|app| app.edit_file("config.toml")));
+        ui.on_save_backup(crate::backup::save);
+        ui.on_load_backup(crate::backup::load);
+        ui.on_copy_code(|| _ = with_app(crate::backup::copy_code));
+        ui.on_wear_code(crate::backup::wear_copied);
         ui.on_record(|row| _ = with_app(|app| app.shortcuts.record(app, usize::try_from(row).ok())));
         ui.on_forget(|row| _ = with_app(|app| app.shortcuts.forget(app, row as usize)));
         ui.on_done(|| _ = with_app(|app| app.set_editing(false)));

@@ -3371,6 +3371,135 @@ msgstr "Kun ikoner"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Linjen viser kun apps; dine widgets gemmes og kommer tilbage med en anden stil."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Din ven kan indsætte den på siden Udseende"
+
+msgid "Ayar yedeği"
+msgstr "Sikkerhedskopi af indstillinger"
+
+msgid "Ayarların yedeklendi"
+msgstr "Dine indstillinger er gemt"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Filen er ikke en Solis-kopi"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Teksten er for lang til en QR-kode"
+
+msgid "Dosya indi"
+msgstr "Fil hentet"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Finder QR-koden på skærmen og åbner eller kopierer indholdet. Billedet forlader ikke din computer."
+
+msgid "Geri yükle"
+msgstr "Gendan"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Del dit udseende med en kort kode. Kopiér din vens kode, og klik på Anvend."
+
+msgid "Göster"
+msgstr "Vis"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-adgangskode kopieret"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Hele koden skal kunne ses, gør den lidt større og prøv igen"
+
+msgid "Kod kopyalandı"
+msgstr "Kode kopieret"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Laver det kopierede link eller den kopierede tekst om til en QR-kode til telefonen."
+
+msgid "Masaüstleri"
+msgstr "Skriveborde"
+
+msgid "Masaüstü {}"
+msgstr "Skrivebord {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Dine noter og opgaver er med, din mailkonto er ikke."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Åbn dem der, eller træk dem hvorhen du vil"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Notifikationer er stille, mens du spiller, og bagefter får du et overblik"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Notifikationer mens du spillede: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Ingen QR-kode fundet"
+
+msgid "QR kod oku"
+msgstr "Læs QR-kode"
+
+msgid "QR kod yap"
+msgstr "Lav QR-kode"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Link fra QR-koden kopieret"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Tekst fra QR-koden kopieret"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Dine virtuelle skriveborde side om side. Klik på et, eller rul for at skifte."
+
+msgid "Solis yedeği"
+msgstr "Solis-kopi"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Så bliver det til en QR-kode"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Ingen temakode fundet"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Temakode kopieret"
+
+msgid "Tema kodu"
+msgstr "Temakode"
+
+msgid "Yedek alınamadı"
+msgstr "Kopien kunne ikke laves"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopien kunne ikke gendannes"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klik for at kopiere"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopiér først koden fra din ven"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopiér først et link eller en tekst"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Hentet. Klik for at åbne, hold for at trække."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Vis hentede filer i øen"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi-netværk uden adgangskode"
+
+msgid "Giy"
+msgstr "Anvend"
+
+msgid "Yedekle"
+msgstr "Gem"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-kopi"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Pil til skjulte ikoner til højre"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Når slået fra, står den til venstre for ikonerne som i Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Ugentlig autobackup"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Gem eller gendan manuelt"
+
+msgid "Kopya kaydet"
+msgstr "Gem kopi"

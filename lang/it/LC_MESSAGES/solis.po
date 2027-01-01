@@ -3371,6 +3371,135 @@ msgstr "Solo icone"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "La barra mostra solo le app; i tuoi widget restano salvati e tornano con un altro stile."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Il tuo amico può incollarlo nella pagina Aspetto"
+
+msgid "Ayar yedeği"
+msgstr "Backup delle impostazioni"
+
+msgid "Ayarların yedeklendi"
+msgstr "Le tue impostazioni sono salvate"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Questo file non è un backup di Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Questo testo è troppo lungo per un codice QR"
+
+msgid "Dosya indi"
+msgstr "File scaricato"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Trova il codice QR sullo schermo e apre o copia il contenuto. L'immagine non lascia il tuo computer."
+
+msgid "Geri yükle"
+msgstr "Ripristina"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Condividi il tuo aspetto con un codice breve. Copia il codice del tuo amico e premi Applica."
+
+msgid "Göster"
+msgstr "Mostra"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Password del Wi-Fi copiata"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Il codice deve vedersi per intero, ingrandiscilo un po' e riprova"
+
+msgid "Kod kopyalandı"
+msgstr "Codice copiato"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Trasforma il link o il testo copiato in un codice QR da leggere col telefono."
+
+msgid "Masaüstleri"
+msgstr "Desktop"
+
+msgid "Masaüstü {}"
+msgstr "Desktop {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Note e attività sono incluse, il tuo account di posta no."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Aprili lì o trascinali dove vuoi"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Le notifiche tacciono mentre giochi, poi ricevi un riepilogo"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Notifiche mentre giocavi: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Nessun codice QR trovato"
+
+msgid "QR kod oku"
+msgstr "Leggi codice QR"
+
+msgid "QR kod yap"
+msgstr "Crea codice QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Link del codice QR copiato"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Testo del codice QR copiato"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "I tuoi desktop virtuali affiancati. Clicca o usa la rotella per cambiare."
+
+msgid "Solis yedeği"
+msgstr "Backup di Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Poi diventa un codice QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Nessun codice tema trovato"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Codice tema copiato"
+
+msgid "Tema kodu"
+msgstr "Codice tema"
+
+msgid "Yedek alınamadı"
+msgstr "Backup non riuscito"
+
+msgid "Yedek yüklenemedi"
+msgstr "Impossibile ripristinare il backup"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · clicca per copiare"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Copia prima il codice inviato dal tuo amico"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Copia prima un link o un testo"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Scaricato. Clicca per aprire, tieni premuto per trascinare."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Mostra i download nell'isola"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Rete Wi-Fi senza password"
+
+msgid "Giy"
+msgstr "Applica"
+
+msgid "Yedekle"
+msgstr "Salva"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Backup di Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Freccia delle icone nascoste a destra"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Se disattivato, sta a sinistra delle icone, come in Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Backup settimanale auto"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Salva o ripristina a mano"
+
+msgid "Kopya kaydet"
+msgstr "Salva copia"

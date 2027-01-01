@@ -3371,6 +3371,135 @@ msgstr "סמלים בלבד"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "הסרגל מציג רק אפליקציות; הווידג'טים שלך נשמרים וחוזרים עם סגנון אחר."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "החבר שלך יכול להדביק אותו בדף מראה"
+
+msgid "Ayar yedeği"
+msgstr "גיבוי הגדרות"
+
+msgid "Ayarların yedeklendi"
+msgstr "ההגדרות שלך גובו"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "הקובץ הזה אינו גיבוי של Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "הטקסט ארוך מדי לקוד QR"
+
+msgid "Dosya indi"
+msgstr "הקובץ הורד"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "מוצא את קוד ה-QR במסך ופותח או מעתיק את התוכן. התמונה לא יוצאת מהמחשב."
+
+msgid "Geri yükle"
+msgstr "שחזור"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "שתפו את המראה שלכם בקוד קצר. העתיקו את הקוד של החבר ולחצו על החלה."
+
+msgid "Göster"
+msgstr "הצגה"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "סיסמת ה-Wi-Fi הועתקה"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "הקוד צריך להיראות במלואו, הגדילו מעט ונסו שוב"
+
+msgid "Kod kopyalandı"
+msgstr "הקוד הועתק"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "הופך את הקישור או הטקסט שהועתק לקוד QR לסריקה בטלפון."
+
+msgid "Masaüstleri"
+msgstr "שולחנות עבודה"
+
+msgid "Masaüstü {}"
+msgstr "שולחן עבודה {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "הפתקים והמשימות כלולים, חשבון הדואר לא."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "פתחו אותם שם או גררו לאן שתרצו"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "ההתראות שקטות בזמן משחק, ואחריו מגיע סיכום"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "התראות בזמן המשחק: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "לא נמצא קוד QR"
+
+msgid "QR kod oku"
+msgstr "קריאת קוד QR"
+
+msgid "QR kod yap"
+msgstr "יצירת קוד QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "הקישור מקוד ה-QR הועתק"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "הטקסט מקוד ה-QR הועתק"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "שולחנות העבודה הווירטואליים זה לצד זה. לחצו או גללו כדי לעבור."
+
+msgid "Solis yedeği"
+msgstr "גיבוי Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "ואז הוא הופך לקוד QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "לא נמצא קוד ערכת נושא"
+
+msgid "Tema kodu kopyalandı"
+msgstr "קוד ערכת הנושא הועתק"
+
+msgid "Tema kodu"
+msgstr "קוד ערכת נושא"
+
+msgid "Yedek alınamadı"
+msgstr "הגיבוי נכשל"
+
+msgid "Yedek yüklenemedi"
+msgstr "שחזור הגיבוי נכשל"
+
+msgid "{} · tıkla, kopyala"
+msgstr "‏{} · לחצו להעתקה"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "העתיקו קודם את הקוד שהחבר שלח"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "העתיקו קודם קישור או טקסט"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "הורד. לחצו לפתיחה, החזיקו לגרירה."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "הצגת הורדות באי"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "רשת Wi-Fi ללא סיסמה"
+
+msgid "Giy"
+msgstr "החלה"
+
+msgid "Yedekle"
+msgstr "גיבוי"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "גיבוי Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "חץ הסמלים המוסתרים מימין"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "כשכבוי, הוא משמאל לסמלים, כמו ב-Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "גיבוי שבועי אוטומטי"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "שמירה או שחזור ידניים"
+
+msgid "Kopya kaydet"
+msgstr "שמירת עותק"

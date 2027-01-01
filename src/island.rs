@@ -654,6 +654,7 @@ impl Island {
                 if self.music_app() != before {
                     app.mixer.music_changed(app);
                 }
+                app.wave.sync(app);
             }
             Update::Cover(bytes) => {
                 let cover = bytes.and_then(|bytes| Image::load_from_data(&bytes, None).ok()).unwrap_or_default();
@@ -670,6 +671,10 @@ impl Island {
     }
 
     /// Müziği çalan uygulamanın Windows'taki kimliği, çalan yoksa boş.
+    pub fn is_playing(&self) -> bool {
+        self.playing.borrow().as_ref().is_some_and(|(p, _)| p.playing)
+    }
+
     pub fn music_app(&self) -> String {
         self.playing.borrow().as_ref().map(|(p, _)| p.app.clone()).unwrap_or_default()
     }
@@ -915,6 +920,7 @@ impl Island {
             .collect();
         drop(todos);
         let data = PanelData::get(&self.panel);
+        data.set_todos_left(rows.iter().filter(|row| !row.done).count() as i32);
         data.set_todos(ModelRc::new(VecModel::from(rows)));
         data.set_todo_day(self.day.get().map(|d| day_name(d, today)).unwrap_or_default().into());
         self.update_calendar();
@@ -985,6 +991,8 @@ impl Island {
             .collect();
         let data = PanelData::get(&self.panel);
         data.set_month(month.format("MMMM yyyy").into());
+        data.set_today(Date::today().format("d").into());
+        data.set_weekday(Date::today().format("dddd").into());
         data.set_days(ModelRc::new(VecModel::from(days)));
     }
 
@@ -1016,6 +1024,9 @@ impl Island {
             .collect();
         self.each(|data| data.set_hours(ModelRc::new(VecModel::from(hours.clone()))));
         if let Some(f) = forecast.as_ref() {
+            let ahead = || f.days.iter().skip(1).take(4);
+            let (coldest, warmest) = (ahead().map(|d| d.low as f32).fold(f32::MAX, f32::min), ahead().map(|d| d.high as f32).fold(f32::MIN, f32::max));
+            let place = |degrees: f32| ((degrees - coldest) / (warmest - coldest).max(1.0)).clamp(0.0, 1.0);
             let days: Vec<ForecastDay> = f
                 .days
                 .iter()
@@ -1026,6 +1037,8 @@ impl Island {
                     sky: day.sky as i32,
                     high: weather::degrees(day.high).into(),
                     low: weather::degrees(day.low).into(),
+                    from: place(day.low as f32),
+                    to: place(day.high as f32),
                 })
                 .collect();
             let data = PanelData::get(&self.panel);

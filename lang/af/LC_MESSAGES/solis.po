@@ -3371,6 +3371,135 @@ msgstr "Net ikone"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Die balk wys net toeps; jou legstukke word bewaar en kom terug met 'n ander styl."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Jou vriend kan dit op die bladsy Voorkoms plak"
+
+msgid "Ayar yedeği"
+msgstr "Rugsteun van instellings"
+
+msgid "Ayarların yedeklendi"
+msgstr "Jou instellings is gestoor"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Hierdie lêer is nie 'n Solis-rugsteun nie"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Hierdie teks is te lank vir 'n QR-kode"
+
+msgid "Dosya indi"
+msgstr "Lêer afgelaai"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Vind die QR-kode op jou skerm en maak die inhoud oop of kopieer dit. Die beeld verlaat nie jou rekenaar nie."
+
+msgid "Geri yükle"
+msgstr "Herstel"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Deel jou voorkoms met 'n kort kode. Kopieer jou vriend se kode en klik Pas toe."
+
+msgid "Göster"
+msgstr "Wys"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi-wagwoord gekopieer"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Die hele kode moet sigbaar wees, vergroot dit effens en probeer weer"
+
+msgid "Kod kopyalandı"
+msgstr "Kode gekopieer"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Verander die gekopieerde skakel of teks in 'n QR-kode vir jou foon."
+
+msgid "Masaüstleri"
+msgstr "Werkskerms"
+
+msgid "Masaüstü {}"
+msgstr "Werkskerm {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Jou notas en take is ingesluit, jou e-posrekening nie."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Maak dit daar oop of sleep dit waarheen jy wil"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Kennisgewings bly stil terwyl jy speel, daarna kry jy 'n opsomming"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Kennisgewings terwyl jy gespeel het: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Geen QR-kode gevind nie"
+
+msgid "QR kod oku"
+msgstr "Lees QR-kode"
+
+msgid "QR kod yap"
+msgstr "Maak QR-kode"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Skakel uit die QR-kode gekopieer"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Teks uit die QR-kode gekopieer"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Jou virtuele werkskerms langs mekaar. Klik op een of rol om te wissel."
+
+msgid "Solis yedeği"
+msgstr "Solis-rugsteun"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Dan word dit 'n QR-kode"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Geen temakode gevind nie"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Temakode gekopieer"
+
+msgid "Tema kodu"
+msgstr "Temakode"
+
+msgid "Yedek alınamadı"
+msgstr "Rugsteun het misluk"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kon nie die rugsteun herstel nie"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klik om te kopieer"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopieer eers die kode wat jou vriend gestuur het"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopieer eers 'n skakel of teks"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Afgelaai. Klik om oop te maak, hou om te sleep."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Wys aflaaie in die eiland"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi-netwerk sonder wagwoord"
+
+msgid "Giy"
+msgstr "Pas toe"
+
+msgid "Yedekle"
+msgstr "Stoor"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis-rugsteun"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Verborge-ikone-pyl aan die regterkant"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "As dit af is, links van die ikone, soos in Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Weeklikse outo-rugsteun"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Stoor of herstel met die hand"
+
+msgid "Kopya kaydet"
+msgstr "Stoor kopie"

@@ -84,11 +84,11 @@ fn write(dir: &Path, chosen: &Path) -> io::Result<()> {
     if !chosen.is_dir() {
         return Err(io::Error::from(io::ErrorKind::NotFound));
     }
-    let last = chosen.join("Solis settings");
-    if last.is_dir() {
-        backup::copy(&last, &chosen.join("Solis settings (previous)"))?;
+    let last = chosen.join("Solis weekly.solis");
+    if last.is_file() {
+        std::fs::copy(&last, chosen.join("Solis weekly (previous).solis"))?;
     }
-    backup::export(dir, chosen).map(drop)
+    std::fs::write(last, backup::pack(dir)?)
 }
 
 impl Tools {
@@ -211,8 +211,8 @@ mod tests {
         write(&dir, &out).unwrap();
         fs::write(dir.join("pins.toml"), "two").unwrap();
         write(&dir, &out).unwrap();
-        assert_eq!(fs::read_to_string(out.join("Solis settings").join("pins.toml")).unwrap(), "two");
-        assert_eq!(fs::read_to_string(out.join("Solis settings (previous)").join("pins.toml")).unwrap(), "one");
+        assert!(fs::read_to_string(out.join("Solis weekly.solis")).unwrap().contains("two"));
+        assert!(fs::read_to_string(out.join("Solis weekly (previous).solis")).unwrap().contains("one"));
         fs::remove_dir_all(root).unwrap();
     }
 }

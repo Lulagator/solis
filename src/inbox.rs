@@ -99,7 +99,7 @@ fn program(aumid: &str) -> String {
     KNOWN.lock().unwrap_or_else(|e| e.into_inner()).entry(aumid.to_owned()).or_insert_with(|| catalog::program_of(aumid)).clone()
 }
 
-fn now() -> i64 {
+pub fn now() -> i64 {
     std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |t| t.as_secs() as i64)
 }
 
@@ -117,6 +117,11 @@ fn read() -> Result<Option<Vec<Toast>>> {
     let mut all: Vec<Toast> = all.into_iter().filter_map(|n| toast(&n).ok()).collect();
     all.sort_by_key(|t| std::cmp::Reverse(t.time));
     Ok(Some(all))
+}
+
+/// O andan beri gelip hâlâ bekleyen bildirimlerin uygulamaları.
+pub fn since(at: i64) -> Vec<String> {
+    read().ok().flatten().unwrap_or_default().into_iter().filter(|t| t.time >= at).map(|t| t.app).collect()
 }
 
 fn refresh() {
@@ -152,7 +157,7 @@ unsafe trait IQuietHours: IUnknown {
 const QUIET_HOURS: GUID = GUID::from_u128(0xf53321fa_34f8_4b7f_b9a3_361877cb94cf);
 const EVERYTHING: &str = "Microsoft.QuietHoursProfile.Unrestricted";
 
-fn quiet() -> Result<bool> {
+pub fn quiet() -> Result<bool> {
     unsafe {
         let hours: IQuietHours = CoCreateInstance(&QUIET_HOURS, None, CLSCTX_LOCAL_SERVER)?;
         let mut name = PWSTR::null();
@@ -163,7 +168,7 @@ fn quiet() -> Result<bool> {
     }
 }
 
-fn set_quiet(on: bool) -> Result<()> {
+pub fn set_quiet(on: bool) -> Result<()> {
     unsafe {
         let hours: IQuietHours = CoCreateInstance(&QUIET_HOURS, None, CLSCTX_LOCAL_SERVER)?;
         hours.set_profile(if on { w!("Microsoft.QuietHoursProfile.PriorityOnly") } else { w!("Microsoft.QuietHoursProfile.Unrestricted") }).ok()
@@ -194,12 +199,19 @@ impl Inbox {
         catalog::worker(refresh);
     }
 
+    pub fn is_quiet(&self) -> bool {
+        self.quiet.get()
+    }
+
     /// Yeni gelen bildirim adada bir an görünür.
     fn tell(&self, app: &App, found: &[Toast]) {
         let before = self.newest.get();
         self.newest.set(found.iter().map(|t| (t.time, t.id)).chain(before).max().or(Some((0, 0))));
         // Açılıştan önce gelenler haber verilmez, rahatsız etme açıkken hiçbiri.
         let Some(toast) = fresh(before, found).filter(|_| !self.quiet.get() && app.bar.config().show_news) else { return };
+        if let Some(code) = crate::codes::find(&format!("{}\n{}", toast.title, toast.text)) {
+            return tell_code(app, code, &toast.app, hue(&toast.app));
+        }
         let title = if toast.title.is_empty() { &toast.app } else { &toast.title };
         let text = if toast.text.is_empty() && !toast.title.is_empty() { &toast.app } else { &toast.text };
         let flash = Flash { glyph: "\u{E7F4}".into(), title: crate::matching::one_line(title).into(), text: crate::matching::one_line(text).into(), hue: hue(&toast.app), ..Default::default() };
@@ -376,6 +388,25 @@ impl Inbox {
 fn waiting(toasts: &[Toast], program: &str, name: &str, since: i64) -> i32 {
     let its = |t: &&Toast| t.time > since && (!program.is_empty() && crate::apps::same(&t.program, program) || !name.is_empty() && t.app.eq_ignore_ascii_case(name));
     toasts.iter().filter(its).count() as i32
+}
+
+/// Giriş kodu: büyük yazılır, tıklayınca panoya gider. Win+V geçmişine girmez.
+pub fn tell_code(app: &App, code: String, from: &str, hue: f32) {
+    const SHOWN: std::time::Duration = std::time::Duration::from_secs(20);
+    // 482913 yerine 482 913 daha kolay okunur.
+    let shown = if code.len() == 6 { format!("{} {}", &code[..3], &code[3..]) } else { code.clone() };
+    let from = crate::matching::one_line(from);
+    let flash = Flash { glyph: "\u{E8D7}".into(), title: shown.as_str().into(), text: trf!("{} · tıkla, kopyala", from).into(), hue, ..Default::default() };
+    let copy = |code: String| -> crate::notice::Action {
+        Box::new(move |app| match crate::clipboard::set_secret(&code) {
+            Ok(()) => app.notice.show(app, News { glyph: "\u{E8D7}", name: tr("Kod kopyalandı").into(), hue: 150.0, ..Default::default() }),
+            Err(e) => crate::log(&format!("kod kopyalanamadı: {e}")),
+        })
+    };
+    if app.live.hold(app, flash, Some(copy(code.clone())), SHOWN) {
+        return;
+    }
+    app.notice.show(app, News { glyph: "\u{E8D7}", name: shown, detail: from, hue, action: Some((tr("Kopyala"), copy(code))), ..Default::default() });
 }
 
 /// Son görülenden sonra gelenlerin en yenisi.

@@ -3371,6 +3371,135 @@ msgstr "Iba ikony"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Lišta ukazuje iba aplikácie; widgety zostanú uložené a vrátia sa s iným štýlom."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Kamarát ho môže vložiť na stránke Vzhľad"
+
+msgid "Ayar yedeği"
+msgstr "Záloha nastavení"
+
+msgid "Ayarların yedeklendi"
+msgstr "Nastavenia sú zálohované"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Tento súbor nie je záloha Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Tento text je pre QR kód príliš dlhý"
+
+msgid "Dosya indi"
+msgstr "Súbor stiahnutý"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Nájde QR kód na obrazovke a otvorí alebo skopíruje jeho obsah. Obrázok neopustí váš počítač."
+
+msgid "Geri yükle"
+msgstr "Obnoviť"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Zdieľajte svoj vzhľad krátkym kódom. Skopírujte kód kamaráta a kliknite na Použiť."
+
+msgid "Göster"
+msgstr "Zobraziť"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Heslo k Wi-Fi skopírované"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kód musí byť vidieť celý, trochu ho zväčšite a skúste znova"
+
+msgid "Kod kopyalandı"
+msgstr "Kód skopírovaný"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Zmení skopírovaný odkaz alebo text na QR kód pre telefón."
+
+msgid "Masaüstleri"
+msgstr "Plochy"
+
+msgid "Masaüstü {}"
+msgstr "Plocha {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Poznámky a úlohy sú súčasťou, e-mailový účet nie."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Otvorte ich tam alebo presuňte, kam chcete"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Počas hry sú oznámenia stlmené, potom dostanete prehľad"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Oznámenia počas hry: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Nenašiel sa žiadny QR kód"
+
+msgid "QR kod oku"
+msgstr "Prečítať QR kód"
+
+msgid "QR kod yap"
+msgstr "Vytvoriť QR kód"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Odkaz z QR kódu skopírovaný"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Text z QR kódu skopírovaný"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Vaše virtuálne plochy vedľa seba. Prepnite kliknutím alebo kolieskom."
+
+msgid "Solis yedeği"
+msgstr "Záloha Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Potom sa zmení na QR kód"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Kód motívu sa nenašiel"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Kód motívu skopírovaný"
+
+msgid "Tema kodu"
+msgstr "Kód motívu"
+
+msgid "Yedek alınamadı"
+msgstr "Zálohu sa nepodarilo vytvoriť"
+
+msgid "Yedek yüklenemedi"
+msgstr "Zálohu sa nepodarilo obnoviť"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · kliknutím skopírujete"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Najprv skopírujte kód od kamaráta"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Najprv skopírujte odkaz alebo text"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Stiahnuté. Kliknutím otvoríte, podržaním presuniete."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Zobrazovať stiahnuté súbory na ostrove"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Sieť Wi-Fi bez hesla"
+
+msgid "Giy"
+msgstr "Použiť"
+
+msgid "Yedekle"
+msgstr "Zálohovať"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Záloha Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Šípka skrytých ikon vpravo"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Po vypnutí je naľavo od ikon ako vo Windowse"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Týždenná auto záloha"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Uložiť alebo obnoviť ručne"
+
+msgid "Kopya kaydet"
+msgstr "Uložiť kópiu"

@@ -203,6 +203,7 @@ impl Twins {
                 }
                 app.board.refresh();
             }
+            Event::Shown => app.shown_changed(),
             Event::Pointer => {
                 let over = self.list.borrow().iter().any(|t| t.name == name && t.bar.has_pointer());
                 if over {
@@ -300,6 +301,7 @@ copied! {
     get_battery_present set_battery_present,
     get_battery_charging set_battery_charging,
     get_battery_percent set_battery_percent,
+    get_wave set_wave,
     get_media_active set_media_active,
     get_media_playing set_media_playing,
     get_media_can_next set_media_can_next,

@@ -3371,6 +3371,135 @@ msgstr "Μόνο εικονίδια"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Η γραμμή δείχνει μόνο εφαρμογές· τα widget σου φυλάσσονται και επιστρέφουν με άλλο στιλ."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Ο φίλος σου μπορεί να τον επικολλήσει στη σελίδα Εμφάνιση"
+
+msgid "Ayar yedeği"
+msgstr "Αντίγραφο ρυθμίσεων"
+
+msgid "Ayarların yedeklendi"
+msgstr "Οι ρυθμίσεις σου αποθηκεύτηκαν"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Αυτό το αρχείο δεν είναι αντίγραφο του Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Το κείμενο είναι πολύ μεγάλο για κωδικό QR"
+
+msgid "Dosya indi"
+msgstr "Το αρχείο κατέβηκε"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Βρίσκει τον κωδικό QR στην οθόνη και ανοίγει ή αντιγράφει το περιεχόμενο. Η εικόνα δεν φεύγει από τον υπολογιστή σου."
+
+msgid "Geri yükle"
+msgstr "Επαναφορά"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Μοιράσου την εμφάνισή σου με έναν σύντομο κωδικό. Αντίγραψε τον κωδικό του φίλου σου και πάτησε Εφαρμογή."
+
+msgid "Göster"
+msgstr "Εμφάνιση"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Ο κωδικός Wi-Fi αντιγράφηκε"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Ο κωδικός πρέπει να φαίνεται ολόκληρος, μεγάλωσέ τον λίγο και δοκίμασε ξανά"
+
+msgid "Kod kopyalandı"
+msgstr "Ο κωδικός αντιγράφηκε"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Μετατρέπει τον σύνδεσμο ή το κείμενο που αντέγραψες σε κωδικό QR για το κινητό."
+
+msgid "Masaüstleri"
+msgstr "Επιφάνειες εργασίας"
+
+msgid "Masaüstü {}"
+msgstr "Επιφάνεια εργασίας {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Οι σημειώσεις και οι εργασίες σου περιλαμβάνονται, ο λογαριασμός αλληλογραφίας όχι."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Άνοιξέ τα εκεί ή σύρε τα όπου θέλεις"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Οι ειδοποιήσεις σιωπούν όσο παίζεις και μετά παίρνεις μια σύνοψη"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Ειδοποιήσεις όσο έπαιζες: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Δεν βρέθηκε κωδικός QR"
+
+msgid "QR kod oku"
+msgstr "Ανάγνωση κωδικού QR"
+
+msgid "QR kod yap"
+msgstr "Δημιουργία κωδικού QR"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Ο σύνδεσμος του κωδικού QR αντιγράφηκε"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Το κείμενο του κωδικού QR αντιγράφηκε"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Οι εικονικές επιφάνειες εργασίας σου δίπλα δίπλα. Κάνε κλικ ή κύλισε για αλλαγή."
+
+msgid "Solis yedeği"
+msgstr "Αντίγραφο Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Μετά γίνεται κωδικός QR"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Δεν βρέθηκε κωδικός θέματος"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Ο κωδικός θέματος αντιγράφηκε"
+
+msgid "Tema kodu"
+msgstr "Κωδικός θέματος"
+
+msgid "Yedek alınamadı"
+msgstr "Η δημιουργία αντιγράφου απέτυχε"
+
+msgid "Yedek yüklenemedi"
+msgstr "Η επαναφορά του αντιγράφου απέτυχε"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · κλικ για αντιγραφή"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Αντίγραψε πρώτα τον κωδικό του φίλου σου"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Αντίγραψε πρώτα έναν σύνδεσμο ή κείμενο"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Κατέβηκε. Κλικ για άνοιγμα, κράτα για μεταφορά."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Εμφάνιση λήψεων στο νησί"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Δίκτυο Wi-Fi χωρίς κωδικό"
+
+msgid "Giy"
+msgstr "Εφαρμογή"
+
+msgid "Yedekle"
+msgstr "Αποθήκευση"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Αντίγραφο Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Βέλος κρυφών εικονιδίων δεξιά"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Ανενεργό: αριστερά των εικονιδίων, όπως στα Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Εβδομαδιαίο αυτόματο"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Χειροκίνητη αποθήκευση ή επαναφορά"
+
+msgid "Kopya kaydet"
+msgstr "Αποθήκευση"

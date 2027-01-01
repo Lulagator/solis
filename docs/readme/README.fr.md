@@ -164,6 +164,16 @@ Enregistrez les applications de vos études, de vos jeux ou de votre travail ave
 - °C ou °F, km/h ou mph.
 - Masquez un widget sur un seul écran et réglez l’éclairage nocturne écran par écran.
 
+### 🪄 Moins d'allers-retours
+
+- **Téléchargements dans l'île.** Un fichier terminé y apparaît. Clique pour l'ouvrir ou fais-le glisser où tu veux.
+- **Codes de connexion.** Quand une notification ou un mail apporte un code, un clic le copie. Il n'est lu que sur ton PC.
+- **Bureaux virtuels sur la barre.** Clique sur l'un d'eux ou change avec la molette.
+- **QR codes.** Lis-en un à l'écran ou transforme un lien copié pour ton téléphone.
+- **Mode jeu.** Les notifications se taisent pendant un jeu en plein écran, puis tu reçois un résumé.
+- **Des barres de musique qui écoutent vraiment.** Elles bougent avec le son. Rien n'est enregistré, seul le niveau est lu.
+- **Codes de thème et sauvegarde.** Partage ton apparence avec un code court et garde tous tes réglages dans un fichier.
+
 ### 🎄 Lumières du Nouvel An
 
 Une guirlande de petites lumières s’allume le long de la barre, l’une après l’autre. Elle est désactivée par défaut ; l’interrupteur s’appelle **Effet Nouvel An**, dans **Apparence**.

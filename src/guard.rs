@@ -98,6 +98,7 @@ fn guard(pid: u32) -> Result<(), Box<dyn Error>> {
         WaitForSingleObject(bar, INFINITE);
     }
     crate::screen::restore();
+    crate::play::restore();
     // Explorer da aynı anda çökmüşse geri gelmesi için kısa süre tanı.
     let mut result = crate::taskbar::restore();
     for _ in 0..20 {

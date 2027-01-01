@@ -21,12 +21,19 @@ mod packed;
 #[macro_use]
 mod lang;
 mod almanac;
+mod arrivals;
+mod backup;
+mod codes;
+mod desktops;
+mod play;
+mod qr;
+mod scan;
+mod wave;
 mod appbar;
 mod appearance;
 mod apps;
 mod audio;
 mod autostart;
-mod backup;
 mod backlight;
 mod bluetooth;
 mod board;
@@ -215,6 +222,10 @@ struct App {
     notice: NoticeBox,
     loudness: LoudnessBox,
     live: live::Live,
+    arrivals: arrivals::Arrivals,
+    desktops: desktops::Desktops,
+    play: play::Play,
+    wave: wave::Meter,
     config_path: PathBuf,
     charging: Cell<Option<bool>>,
     /// Duvar kağıdının en son okunan tonu.
@@ -387,6 +398,7 @@ fn run() -> Result<(), Box<dyn Error>> {
     let result = slint::run_event_loop_until_quit();
     restore_taskbar();
     screen::restore();
+    play::restore();
     with_app(|app| {
         app.usage.close(app);
         app.bar.remove();
@@ -478,6 +490,10 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         notice,
         loudness,
         live: Default::default(),
+        arrivals: Default::default(),
+        desktops: Default::default(),
+        play: Default::default(),
+        wave: Default::default(),
         config_path,
         charging: Cell::default(),
         tone: Cell::default(),
@@ -531,6 +547,8 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         app.show_bar()?;
         app.board.refresh();
         app.mail.start();
+        app.arrivals.sync(app);
+        catalog::worker(play::restore);
         app.tuck.sync(app);
         app.twins.sync(app);
         if let Some(welcome) = app.welcome.borrow().as_ref() {
@@ -609,6 +627,8 @@ fn connect(data: &Data) {
     data.on_tray_menu(|row| _ = with_app(|app| app.tiles.tray_menu(app, row as usize)));
     data.on_tray_left(|row| _ = with_app(|app| app.tiles.tray_left(app, row as usize)));
     data.on_tray_moved(|from, to| _ = with_app(|app| app.tiles.tray_moved(app, from as usize, to as usize)));
+    data.on_flash_dragged(|| on_app(|app| app.live.drag(app)));
+    data.on_desktop_picked(|at| _ = with_app(|app| app.desktops.go(app, at as usize)));
     data.on_app_clicked(|row| {
         with_app(|app| {
             app.hide_tooltip();
@@ -702,6 +722,8 @@ impl App {
             // Hava saatlerinin yazımı değişmiş olabilir.
             self.island.show_weather(self);
             self.island.update_sky();
+            self.arrivals.sync(self);
+            self.play.sync(self);
             // Saatin saniyesi açılıp kapanmış olabilir.
             self.tiles.second(self);
             if start {
@@ -763,28 +785,6 @@ impl App {
         if let Err(e) = std::process::Command::new("notepad.exe").arg(path).spawn() {
             log(&format!("dosya açılamadı: {e}"));
         }
-    }
-
-    /// Ayarları bir klasöre kopyalar (`import` değilse) ya da oradan alır.
-    fn move_settings(&self, import: bool) {
-        // Seçme penceresi düzenleme penceresinin altında kalmasın.
-        self.set_editing(false);
-        catalog::worker(move || {
-            let Some(chosen) = looks::choose(true) else { return };
-            on_app(move |app| {
-                let Some(dir) = app.config_path.parent() else { return };
-                let done = if import {
-                    backup::import(dir, &chosen).and_then(|()| update::restart())
-                } else {
-                    backup::export(dir, &chosen).and_then(|made| std::process::Command::new("explorer.exe").arg(made).spawn().map(drop))
-                };
-                if let Err(e) = done {
-                    log(&format!("ayarlar taşınamadı: {e}"));
-                    let text = if e.kind() == std::io::ErrorKind::NotFound { lang::tr("Bu klasörde Solis ayarı yok") } else { lang::tr("Ayarlar kopyalanamadı") };
-                    app.menu.open(app, vec![menu::header(Default::default(), "\u{E7BA}", text)]);
-                }
-            });
-        });
     }
 
     fn sync_keys(&self) {
@@ -1057,6 +1057,7 @@ impl App {
         self.each_bar(|ui| Theme::get(ui).set_plain(config.surface.is_classic()));
         glass::set(config.theme.is_glass().then_some(colors.light));
         self.studio.sync(self);
+        self.wave.sync(self);
     }
 
     /// Geçişin noktaları sürüklenirken barlar kaydedilmeden o renkleri giyer.
@@ -1328,6 +1329,7 @@ impl App {
             self.tiles.minute(self);
             self.island.update_position();
         }
+        self.wave.sync(self);
         self.facts.sync(self);
         self.tiles.second(self);
     }
@@ -1339,6 +1341,7 @@ impl App {
         }
         self.twins.show();
         self.sync_sleep();
+        self.play.sync(self);
     }
 
     fn bar_moved(&self) {
@@ -1388,10 +1391,11 @@ fn paint(theme: Theme<'_>, config: &Config, colors: palette::Colors) {
     theme.set_glass(config.theme.is_glass());
     theme.set_veil(glass::veil(config.solid));
     theme.set_snow(config.snow);
-    theme.set_still(config.is_still());
+    theme.set_still(config.is_still() || play::on());
     theme.set_haze(glass::haze(config.solid));
     theme.set_bare(config.surface == themes::Surface::Bare);
     theme.set_icon_back(config.icon_back as i32);
+    theme.set_tray_arrow_right(config.tray_arrow_right);
 }
 
 /// Barın hazır görünüşü; yalnızca barlara uygulanır, açılan pencereler temada kalır.
@@ -1438,7 +1442,7 @@ fn on_key(action: keys::Action) {
     with_app(|app| match action {
         keys::Action::Start => {
             app.twins.sit_by_pointer(app);
-            tuck::reveal(app, app.here());
+            tuck::summon(app, app.here());
             app.search.toggle(app, true);
         }
         keys::Action::Clips => {
@@ -1510,6 +1514,7 @@ fn on_event(event: Event) {
     if matches!(event, Event::SessionEnding) {
         restore_taskbar();
         screen::restore();
+        play::restore();
         _ = with_app(|app| app.usage.close(app));
         return;
     }
@@ -1553,6 +1558,7 @@ fn on_event(event: Event) {
             screen::refresh_warm();
         }
         Event::Moved => app.bar_moved(),
+        Event::Shown => app.shown_changed(),
         Event::Sleep => app.sync_sleep(),
         Event::SessionEnding => {}
     });

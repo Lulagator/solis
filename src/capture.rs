@@ -15,9 +15,10 @@ use crate::widgets::Kind;
 use crate::{App, Capture, launch, monitors, popup, shelf, with_app};
 
 const WIDTH: f32 = 300.0;
-const HEIGHT: f32 = 230.0;
+const HEIGHT: f32 = 256.0;
 const GAP: f32 = 6.0;
 const SHOWN: Duration = Duration::from_secs(8);
+const CODE_SHOWN: Duration = Duration::from_secs(60);
 const FADE: Duration = Duration::from_millis(210);
 /// Ekran görüntüsü alan programlar.
 const TOOLS: [&str; 9] =
@@ -50,6 +51,8 @@ pub struct CaptureBox {
     /// Diske yazıldıysa dosyası.
     file: RefCell<Option<PathBuf>>,
     held: Cell<bool>,
+    /// Gösterilen bir QR kod: büyük durur, okutmaya vakit kalır.
+    code: Cell<bool>,
     timer: Timer,
 }
 
@@ -72,13 +75,23 @@ impl CaptureBox {
         });
         ui.on_dismissed(|| _ = with_app(|app| app.capture.close()));
         crate::catalog::worker(tidy);
-        Ok(Self { ui, hwnd, shot: RefCell::default(), file: RefCell::default(), held: Cell::default(), timer: Timer::default() })
+        Ok(Self { ui, hwnd, shot: RefCell::default(), file: RefCell::default(), held: Cell::default(), code: Cell::default(), timer: Timer::default() })
     }
 
     pub fn show(&self, app: &App, shot: Arc<Shot>) {
+        self.open(app, shot, false);
+    }
+
+    pub fn show_code(&self, app: &App, shot: Arc<Shot>) {
+        self.open(app, shot, true);
+    }
+
+    fn open(&self, app: &App, shot: Arc<Shot>, code: bool) {
         if app.here().is_fullscreen() || self.held.get() {
             return;
         }
+        self.code.set(code);
+        self.ui.set_code(code);
         self.ui.set_picture(Image::from_rgba8(shot.thumb.clone()));
         self.shot.replace(Some(shot));
         self.file.take();
@@ -95,7 +108,7 @@ impl CaptureBox {
     }
 
     fn wait(&self) {
-        self.timer.start(TimerMode::SingleShot, SHOWN, || _ = with_app(|app| app.capture.close()));
+        self.timer.start(TimerMode::SingleShot, if self.code.get() { CODE_SHOWN } else { SHOWN }, || _ = with_app(|app| app.capture.close()));
     }
 
     /// Fare üstündeyken gitmez.
@@ -124,7 +137,7 @@ impl CaptureBox {
     fn path(&self) -> Option<String> {
         if self.file.borrow().is_none() {
             let shot = self.shot.borrow().clone()?;
-            let path = folder().join(trf!("Ekran görüntüsü {}.png", stamp()));
+            let path = folder().join(if self.code.get() { trf!("QR kod {}.png", stamp()) } else { trf!("Ekran görüntüsü {}.png", stamp()) });
             let written = std::fs::create_dir_all(folder()).and_then(|()| std::fs::write(&path, &shot.png));
             if let Err(e) = written {
                 crate::log(&format!("ekran görüntüsü yazılamadı: {e}"));

@@ -3371,6 +3371,135 @@ msgstr "Tik piktogramos"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Juostoje matomos tik programos; valdikliai išsaugomi ir grįžta pakeitus stilių."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Draugas gali jį įklijuoti puslapyje Išvaizda"
+
+msgid "Ayar yedeği"
+msgstr "Nustatymų kopija"
+
+msgid "Ayarların yedeklendi"
+msgstr "Nustatymai išsaugoti"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Šis failas nėra Solis kopija"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Šis tekstas per ilgas QR kodui"
+
+msgid "Dosya indi"
+msgstr "Failas atsisiųstas"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Randa QR kodą ekrane ir atidaro arba nukopijuoja turinį. Vaizdas nepalieka kompiuterio."
+
+msgid "Geri yükle"
+msgstr "Atkurti"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Dalykis savo išvaizda trumpu kodu. Nukopijuok draugo kodą ir spausk Taikyti."
+
+msgid "Göster"
+msgstr "Rodyti"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi slaptažodis nukopijuotas"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Turi matytis visas kodas, šiek tiek jį padidink ir bandyk vėl"
+
+msgid "Kod kopyalandı"
+msgstr "Kodas nukopijuotas"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Nukopijuotą nuorodą ar tekstą paverčia QR kodu telefonui."
+
+msgid "Masaüstleri"
+msgstr "Darbalaukiai"
+
+msgid "Masaüstü {}"
+msgstr "Darbalaukis {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Užrašai ir užduotys įtraukti, pašto paskyra ne."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Atidaryk juos ten arba nuvilk, kur nori"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Žaidžiant pranešimai tyli, o vėliau gauni santrauką"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Pranešimai žaidimo metu: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR kodas nerastas"
+
+msgid "QR kod oku"
+msgstr "Skaityti QR kodą"
+
+msgid "QR kod yap"
+msgstr "Kurti QR kodą"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Nuoroda iš QR kodo nukopijuota"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Tekstas iš QR kodo nukopijuotas"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Tavo virtualūs darbalaukiai greta. Perjunk spustelėdamas arba slinkdamas."
+
+msgid "Solis yedeği"
+msgstr "Solis kopija"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Tada jis taps QR kodu"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Temos kodas nerastas"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Temos kodas nukopijuotas"
+
+msgid "Tema kodu"
+msgstr "Temos kodas"
+
+msgid "Yedek alınamadı"
+msgstr "Nepavyko sukurti kopijos"
+
+msgid "Yedek yüklenemedi"
+msgstr "Nepavyko atkurti kopijos"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · spustelėk, kad nukopijuotum"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Pirma nukopijuok draugo atsiųstą kodą"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Pirma nukopijuok nuorodą ar tekstą"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Atsisiųsta. Spustelėk, kad atidarytum, laikyk, kad vilktum."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Rodyti atsisiuntimus saloje"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi tinklas be slaptažodžio"
+
+msgid "Giy"
+msgstr "Taikyti"
+
+msgid "Yedekle"
+msgstr "Išsaugoti"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis kopija"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Paslėptų piktogramų rodyklė dešinėje"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Išjungus, ji yra piktogramų kairėje, kaip „Windows“"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Savaitinė auto kopija"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Įrašyti ar atkurti rankiniu būdu"
+
+msgid "Kopya kaydet"
+msgstr "Įrašyti kopiją"

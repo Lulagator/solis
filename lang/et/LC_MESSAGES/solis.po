@@ -3371,6 +3371,135 @@ msgstr "Ainult ikoonid"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Ribal on näha ainult rakendused; vidinad jäävad alles ja naasevad teise stiiliga."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Su sõber saab selle kleepida lehel Välimus"
+
+msgid "Ayar yedeği"
+msgstr "Seadete varukoopia"
+
+msgid "Ayarların yedeklendi"
+msgstr "Sinu seaded on salvestatud"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "See fail ei ole Solise koopia"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "See tekst on QR-koodi jaoks liiga pikk"
+
+msgid "Dosya indi"
+msgstr "Fail alla laaditud"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Leiab ekraanilt QR-koodi ja avab või kopeerib selle sisu. Pilt ei lahku sinu arvutist."
+
+msgid "Geri yükle"
+msgstr "Taasta"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Jaga oma välimust lühikese koodiga. Kopeeri sõbra kood ja vajuta Rakenda."
+
+msgid "Göster"
+msgstr "Näita"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi parool kopeeritud"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kogu kood peab näha olema, suurenda seda veidi ja proovi uuesti"
+
+msgid "Kod kopyalandı"
+msgstr "Kood kopeeritud"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Muudab kopeeritud lingi või teksti telefoni jaoks QR-koodiks."
+
+msgid "Masaüstleri"
+msgstr "Töölauad"
+
+msgid "Masaüstü {}"
+msgstr "Töölaud {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Märkmed ja ülesanded on kaasas, meilikonto mitte."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Ava need seal või lohista, kuhu soovid"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Mängu ajal on teavitused vaiksed, pärast saad kokkuvõtte"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Teavitusi mängu ajal: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR-koodi ei leitud"
+
+msgid "QR kod oku"
+msgstr "Loe QR-koodi"
+
+msgid "QR kod yap"
+msgstr "Loo QR-kood"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "QR-koodi link kopeeritud"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "QR-koodi tekst kopeeritud"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Sinu virtuaalsed töölauad kõrvuti. Vaheta klõpsates või kerides."
+
+msgid "Solis yedeği"
+msgstr "Solise koopia"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Siis saab sellest QR-kood"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Teemakoodi ei leitud"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Teemakood kopeeritud"
+
+msgid "Tema kodu"
+msgstr "Teemakood"
+
+msgid "Yedek alınamadı"
+msgstr "Varundamine ebaõnnestus"
+
+msgid "Yedek yüklenemedi"
+msgstr "Koopiat ei saanud taastada"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · klõpsa kopeerimiseks"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Kopeeri kõigepealt sõbra saadetud kood"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Kopeeri kõigepealt link või tekst"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Alla laaditud. Klõpsa avamiseks, hoia lohistamiseks."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Näita allalaadimisi saarel"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Paroolita Wi-Fi võrk"
+
+msgid "Giy"
+msgstr "Rakenda"
+
+msgid "Yedekle"
+msgstr "Salvesta"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solise koopia"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Peidetud ikoonide nool paremal"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Väljas olles on see ikoonidest vasakul, nagu Windowsis"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Iganädalane autovaru"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Salvesta või taasta käsitsi"
+
+msgid "Kopya kaydet"
+msgstr "Salvesta koopia"

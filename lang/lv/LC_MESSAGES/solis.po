@@ -3371,6 +3371,135 @@ msgstr "Tikai ikonas"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Joslā redzamas tikai lietotnes; logrīki tiek saglabāti un atgriežas ar citu stilu."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Draugs to var ielīmēt lapā Izskats"
+
+msgid "Ayar yedeği"
+msgstr "Iestatījumu kopija"
+
+msgid "Ayarların yedeklendi"
+msgstr "Iestatījumi ir saglabāti"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Šis fails nav Solis kopija"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Šis teksts ir pārāk garš QR kodam"
+
+msgid "Dosya indi"
+msgstr "Fails lejupielādēts"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Atrod QR kodu ekrānā un atver vai kopē tā saturu. Attēls neatstāj datoru."
+
+msgid "Geri yükle"
+msgstr "Atjaunot"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Dalies ar savu izskatu, izmantojot īsu kodu. Nokopē drauga kodu un spied Lietot."
+
+msgid "Göster"
+msgstr "Rādīt"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi parole nokopēta"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Kodam jābūt redzamam pilnībā, nedaudz palielini to un mēģini vēlreiz"
+
+msgid "Kod kopyalandı"
+msgstr "Kods nokopēts"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Pārvērš nokopēto saiti vai tekstu QR kodā, ko nolasīt ar tālruni."
+
+msgid "Masaüstleri"
+msgstr "Darbvirsmas"
+
+msgid "Masaüstü {}"
+msgstr "Darbvirsma {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Piezīmes un uzdevumi ir iekļauti, pasta konts nav."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Atver tos tur vai velc, kur vēlies"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Spēles laikā paziņojumi klusē, pēc tam saņem kopsavilkumu"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Paziņojumi spēles laikā: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "QR kods nav atrasts"
+
+msgid "QR kod oku"
+msgstr "Nolasīt QR kodu"
+
+msgid "QR kod yap"
+msgstr "Izveidot QR kodu"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Saite no QR koda nokopēta"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Teksts no QR koda nokopēts"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Tavas virtuālās darbvirsmas blakus. Noklikšķini vai ritini, lai pārslēgtu."
+
+msgid "Solis yedeği"
+msgstr "Solis kopija"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "Tad tas kļūst par QR kodu"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Motīva kods nav atrasts"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Motīva kods nokopēts"
+
+msgid "Tema kodu"
+msgstr "Motīva kods"
+
+msgid "Yedek alınamadı"
+msgstr "Kopiju neizdevās izveidot"
+
+msgid "Yedek yüklenemedi"
+msgstr "Kopiju neizdevās atjaunot"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · noklikšķini, lai kopētu"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Vispirms nokopē drauga sūtīto kodu"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Vispirms nokopē saiti vai tekstu"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Lejupielādēts. Klikšķini, lai atvērtu, turi, lai vilktu."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Rādīt lejupielādes salā"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi tīkls bez paroles"
+
+msgid "Giy"
+msgstr "Lietot"
+
+msgid "Yedekle"
+msgstr "Saglabāt"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis kopija"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Slēpto ikonu bultiņa labajā pusē"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Izslēgts: pa kreisi no ikonām, kā sistēmā Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Nedēļas auto kopija"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Saglabāt vai atjaunot ar roku"
+
+msgid "Kopya kaydet"
+msgstr "Saglabāt kopiju"

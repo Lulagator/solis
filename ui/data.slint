@@ -84,6 +84,9 @@ export struct ForecastDay {
     sky: int,
     high: string,
     low: string,
+    // Sıcaklık çizgisindeki yeri, 0 ile 1 arası.
+    from: float,
+    to: float,
 }
 
 // Kartlardaki satırların ortak biçimi. Boş alan çizilmez.
@@ -186,11 +189,24 @@ export struct Flash {
     value: string,
     level: float,
     hue: float,
+    // Tutulup sürüklenebilir: inen dosya.
+    drags: bool,
+}
+
+// Çalan parçanın o anki ses yüksekliği, 0 ile 1 arası.
+export struct Wave {
+    real: bool,
+    left: float,
+    middle: float,
+    right: float,
 }
 
 export global Data {
     in property <Flash> flash;
     callback flash-clicked();
+    callback flash-dragged();
+    callback desktop-picked(int);
+    in property <Wave> wave;
     in property <[AppItem]> apps;
     in property <[SideApps]> side-apps;
     in property <bool> files-over;
@@ -339,13 +355,13 @@ export component Equalizer inherits Rectangle {
     height: 14px;
     Timer {
         interval: 250ms;
-        running: root.playing && !Data.asleep && !Theme.still;
+        running: root.playing && !Data.wave.real && !Data.asleep && !Theme.still;
         triggered => { root.step = mod(root.step + 1, 11); }
     }
     for i in 3: Rectangle {
         x: i * 5px;
         width: 3px;
-        height: root.playing ? root.heights[mod(root.step * (i + 1) + i * 4, 11)] : 4px;
+        height: root.playing && Data.wave.real ? 3px + 11px * (i == 0 ? Data.wave.left : i == 1 ? Data.wave.middle : Data.wave.right) : root.playing ? root.heights[mod(root.step * (i + 1) + i * 4, 11)] : 4px;
         y: (parent.height - self.height) / 2;
         border-radius: 1.5px;
         background: root.tint;

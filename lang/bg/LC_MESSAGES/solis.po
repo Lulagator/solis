@@ -3371,6 +3371,135 @@ msgstr "Само икони"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "Лентата показва само приложения; джаджите се пазят и се връщат с друг стил."
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "Приятелят ти може да го постави на страницата Облик"
+
+msgid "Ayar yedeği"
+msgstr "Резервно копие на настройките"
+
+msgid "Ayarların yedeklendi"
+msgstr "Настройките са запазени"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "Този файл не е копие на Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "Този текст е твърде дълъг за QR код"
+
+msgid "Dosya indi"
+msgstr "Файлът е изтеглен"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "Намира QR кода на екрана и отваря или копира съдържанието. Изображението не напуска компютъра."
+
+msgid "Geri yükle"
+msgstr "Възстанови"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "Сподели своя облик с кратък код. Копирай кода на приятеля си и натисни Приложи."
+
+msgid "Göster"
+msgstr "Покажи"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Паролата за Wi-Fi е копирана"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "Кодът трябва да се вижда целият, увеличи го малко и опитай пак"
+
+msgid "Kod kopyalandı"
+msgstr "Кодът е копиран"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "Превръща копираната връзка или текст в QR код за телефона."
+
+msgid "Masaüstleri"
+msgstr "Работни плотове"
+
+msgid "Masaüstü {}"
+msgstr "Работен плот {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "Бележките и задачите са включени, пощенският акаунт не е."
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "Отвори ги там или ги плъзни където искаш"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "Докато играеш, известията мълчат, а после получаваш обобщение"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "Известия, докато играеше: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "Не е намерен QR код"
+
+msgid "QR kod oku"
+msgstr "Прочети QR код"
+
+msgid "QR kod yap"
+msgstr "Създай QR код"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "Връзката от QR кода е копирана"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "Текстът от QR кода е копиран"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "Виртуалните ти работни плотове един до друг. Щракни или превърти за смяна."
+
+msgid "Solis yedeği"
+msgstr "Копие на Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "След това става QR код"
+
+msgid "Tema kodu bulunamadı"
+msgstr "Не е намерен код на тема"
+
+msgid "Tema kodu kopyalandı"
+msgstr "Кодът на темата е копиран"
+
+msgid "Tema kodu"
+msgstr "Код на тема"
+
+msgid "Yedek alınamadı"
+msgstr "Копирането не успя"
+
+msgid "Yedek yüklenemedi"
+msgstr "Копието не можа да се възстанови"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · щракни за копиране"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "Първо копирай кода от приятеля си"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "Първо копирай връзка или текст"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "Изтеглено. Щракни за отваряне, задръж за плъзгане."
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "Показвай изтеглянията на острова"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "Wi-Fi мрежа без парола"
+
+msgid "Giy"
+msgstr "Приложи"
+
+msgid "Yedekle"
+msgstr "Запази"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Копие на Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "Стрелката за скритите икони отдясно"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "Когато е изключено, е отляво на иконите, както в Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "Седмично авто копие"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "Ръчно запазване или връщане"
+
+msgid "Kopya kaydet"
+msgstr "Запази копие"

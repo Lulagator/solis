@@ -296,6 +296,7 @@ impl ClipsBox {
         ui.set_cells(ModelRc::from(picks.cells.clone()));
         ui.on_chosen(|row| crate::on_app(move |app| app.clips.chosen(app, row as usize, false)));
         ui.on_chosen_plain(|row| crate::on_app(move |app| app.clips.chosen(app, row as usize, true)));
+        ui.on_coded(|row| crate::on_app(move |app| app.clips.code(app, row as usize)));
         ui.on_removed(|row| _ = with_app(|app| app.clips.remove(row as usize)));
         ui.on_pin(|row| with_app(|app| app.clips.pin(app, row as usize)).unwrap_or(row));
         ui.on_cleared(|| {
@@ -758,7 +759,7 @@ impl ClipsBox {
                 Copied::Files(_) => "\u{E8A5}",
             };
             shown.push(i);
-            rows.push(ClipRow { y, height, picture, glyph: glyph.into(), text: text.into(), detail: detail.into(), pinned: pin.is_some() });
+            rows.push(ClipRow { y, height, picture, glyph: glyph.into(), text: text.into(), detail: detail.into(), pinned: pin.is_some(), written: matches!(item, Copied::Text(..)) });
             y += height + BETWEEN;
         }
         self.ui.set_full((y - BETWEEN).max(0.0));
@@ -769,6 +770,18 @@ impl ClipsBox {
         self.ui.set_selected(if rewind { first } else { self.ui.get_selected() }.clamp(0, last));
         self.shown.replace(shown);
         self.rows.set_vec(rows);
+    }
+
+    /// Yazının QR kodu.
+    fn code(&self, app: &App, row: usize) {
+        let text = self.shown.borrow().get(row).and_then(|at| match &self.history.borrow().items.get(*at)?.item {
+            Copied::Text(text, _) => Some(text.clone()),
+            _ => None,
+        });
+        if let Some(text) = text {
+            self.close(true);
+            crate::scan::make(app, &text);
+        }
     }
 
     fn remove(&self, row: usize) {

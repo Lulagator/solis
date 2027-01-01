@@ -68,7 +68,7 @@ impl Job {
 
     fn run(self, app: &App) {
         app.twins.sit_by_pointer(app);
-        tuck::reveal(app, app.here());
+        if self == Self::Widget(Kind::Start) { tuck::summon(app, app.here()) } else { tuck::reveal(app, app.here()) }
         match self {
             Self::Widget(Kind::Start) => app.search.toggle(app, true),
             Self::Widget(Kind::QuickPanel) => {

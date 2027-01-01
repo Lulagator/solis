@@ -42,6 +42,8 @@ pub enum Event {
     Appearance,
     /// Barın yeri veya görünürlüğü değişti.
     Moved,
+    /// Bar yerinde duruyor, yalnızca görünürlüğü değişti; açık kutular kalır.
+    Shown,
     /// Fare barın üstüne geldi veya ayrıldı.
     Pointer,
     /// Panoya yeni bir şey kopyalandı.
@@ -84,6 +86,8 @@ pub struct AppBar {
     /// Windows'a göre öndeki pencere ekranı kaplıyor.
     covered: Cell<bool>,
     fullscreen: Cell<bool>,
+    /// Tam ekran uygulamanın üstüne kullanıcı çağırdı.
+    summoned: Cell<bool>,
     /// Windows'un görev çubuğu kısa süre gösterilirken bar çekilir.
     aside: Cell<bool>,
     /// Ekranı kaplayan pencere için kenara çekiliyor ya da çekildi.
@@ -140,6 +144,7 @@ impl AppBar {
             hiding: Default::default(),
             covered: Cell::new(false),
             fullscreen: Cell::new(false),
+            summoned: Cell::new(false),
             aside: Cell::new(false),
             tucked: Cell::new(false),
             gone: Cell::new(false),
@@ -224,7 +229,21 @@ impl AppBar {
     }
 
     pub fn is_hidden(&self) -> bool {
-        self.fullscreen.get() || self.aside.get() || self.gone.get()
+        self.fullscreen.get() && !self.summoned.get() || self.aside.get() || self.gone.get()
+    }
+
+    pub fn is_summoned(&self) -> bool {
+        self.summoned.get()
+    }
+
+    pub fn summon(&self, on: bool) {
+        if self.summoned.replace(on) != on {
+            // Çağrılmışken oyun kapandıysa bar yerine şimdi oturur.
+            (self.on_event)(if on || self.fullscreen.get() { Event::Shown } else { Event::Moved });
+            if on {
+                self.set_pos(Some(HWND_TOPMOST), RECT::default(), SWP_NOACTIVATE | SWP_NOMOVE | SWP_NOSIZE);
+            }
+        }
     }
 
     pub fn is_tucked(&self) -> bool {
@@ -485,7 +504,7 @@ impl AppBar {
         if fullscreen == self.fullscreen.replace(fullscreen) {
             return;
         }
-        (self.on_event)(Event::Moved);
+        (self.on_event)(if self.summoned.get() { Event::Shown } else { Event::Moved });
     }
 }
 
@@ -533,7 +552,7 @@ unsafe extern "system" fn subclass(
                 // Gösterilirken veya taşınırken kullanıcının penceresinden odağı alma.
                 pos.flags |= SWP_NOACTIVATE;
                 // Tam ekran bir oyunun üstünde açılırsa oyun bitene kadar beklesin.
-                if bar.fullscreen.get() {
+                if bar.fullscreen.get() && !bar.summoned.get() {
                     pos.flags &= !SWP_SHOWWINDOW;
                 }
             }

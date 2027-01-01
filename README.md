@@ -164,6 +164,16 @@ Save the apps you use for study, games or work together with their places on the
 - °C or °F, km/h or mph.
 - Hide a widget on one screen only, and turn the night light on for each screen by itself.
 
+### 🪄 Less running around
+
+- **Downloads on the island.** A finished download appears there. Click to open it, or drag it where you need it.
+- **Sign-in codes.** When a notification or mail brings a code, one click copies it. The code is read on your PC only.
+- **Virtual desktops on the bar.** Click one, or turn the wheel to switch.
+- **QR codes.** Read one from your screen, or turn a copied link into one for your phone.
+- **Game mode.** Notifications stay quiet while you play in full screen, and you get a summary afterwards.
+- **Music bars that really listen.** They move with the sound that is playing. The sound is not recorded, only its level is read.
+- **Theme codes and settings backup.** Share your look with a short code, and keep all your settings in one file.
+
 ### 🎄 New Year lights
 
 A string of small lights glows along the bar, one after another. It is off by default; the switch is **New Year effect** in **Look**.

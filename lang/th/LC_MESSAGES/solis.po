@@ -3371,6 +3371,135 @@ msgstr "เฉพาะไอคอน"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "แถบแสดงเฉพาะแอป วิดเจ็ตของคุณยังเก็บไว้และจะกลับมาเมื่อเปลี่ยนสไตล์"
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "เพื่อนของคุณวางได้ที่หน้า รูปลักษณ์"
+
+msgid "Ayar yedeği"
+msgstr "สำรองการตั้งค่า"
+
+msgid "Ayarların yedeklendi"
+msgstr "สำรองการตั้งค่าของคุณแล้ว"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "ไฟล์นี้ไม่ใช่ข้อมูลสำรองของ Solis"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "ข้อความนี้ยาวเกินไปสำหรับคิวอาร์โค้ด"
+
+msgid "Dosya indi"
+msgstr "ดาวน์โหลดไฟล์แล้ว"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "ค้นหาคิวอาร์โค้ดบนหน้าจอแล้วเปิดหรือคัดลอกเนื้อหา ภาพจะไม่ออกจากคอมพิวเตอร์ของคุณ"
+
+msgid "Geri yükle"
+msgstr "กู้คืน"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "แชร์รูปลักษณ์ของคุณด้วยโค้ดสั้น ๆ คัดลอกโค้ดของเพื่อนแล้วกด ใช้"
+
+msgid "Göster"
+msgstr "แสดง"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "คัดลอกรหัสผ่าน Wi-Fi แล้ว"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "ต้องเห็นโค้ดทั้งหมด ขยายเล็กน้อยแล้วลองอีกครั้ง"
+
+msgid "Kod kopyalandı"
+msgstr "คัดลอกรหัสแล้ว"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "เปลี่ยนลิงก์หรือข้อความที่คัดลอกเป็นคิวอาร์โค้ดเพื่อสแกนด้วยโทรศัพท์"
+
+msgid "Masaüstleri"
+msgstr "เดสก์ท็อป"
+
+msgid "Masaüstü {}"
+msgstr "เดสก์ท็อป {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "รวมโน้ตและงานของคุณ แต่ไม่รวมบัญชีอีเมล"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "เปิดจากตรงนั้นหรือลากไปที่ใดก็ได้"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "การแจ้งเตือนจะเงียบขณะเล่นเกม แล้วจะมีสรุปให้"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "การแจ้งเตือนขณะเล่นเกม: {}"
+
+msgid "QR kod bulunamadı"
+msgstr "ไม่พบคิวอาร์โค้ด"
+
+msgid "QR kod oku"
+msgstr "อ่านคิวอาร์โค้ด"
+
+msgid "QR kod yap"
+msgstr "สร้างคิวอาร์โค้ด"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "คัดลอกลิงก์จากคิวอาร์โค้ดแล้ว"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "คัดลอกข้อความจากคิวอาร์โค้ดแล้ว"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "เดสก์ท็อปเสมือนของคุณเรียงกัน คลิกหรือเลื่อนเพื่อสลับ"
+
+msgid "Solis yedeği"
+msgstr "ข้อมูลสำรอง Solis"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "จากนั้นจะกลายเป็นคิวอาร์โค้ด"
+
+msgid "Tema kodu bulunamadı"
+msgstr "ไม่พบโค้ดธีม"
+
+msgid "Tema kodu kopyalandı"
+msgstr "คัดลอกโค้ดธีมแล้ว"
+
+msgid "Tema kodu"
+msgstr "โค้ดธีม"
+
+msgid "Yedek alınamadı"
+msgstr "สำรองข้อมูลไม่สำเร็จ"
+
+msgid "Yedek yüklenemedi"
+msgstr "กู้คืนข้อมูลสำรองไม่สำเร็จ"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · คลิกเพื่อคัดลอก"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "คัดลอกโค้ดที่เพื่อนส่งมาก่อน"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "คัดลอกลิงก์หรือข้อความก่อน"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "ดาวน์โหลดแล้ว คลิกเพื่อเปิด กดค้างเพื่อลาก"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "แสดงไฟล์ดาวน์โหลดในเกาะ"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "เครือข่าย Wi-Fi ไม่มีรหัสผ่าน"
+
+msgid "Giy"
+msgstr "ใช้"
+
+msgid "Yedekle"
+msgstr "สำรอง"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "ข้อมูลสำรอง Solis"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "ลูกศรไอคอนที่ซ่อนอยู่ทางขวา"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "เมื่อปิด จะอยู่ทางซ้ายของไอคอนเหมือนใน Windows"
+
+msgid "Haftalık otomatik yedek"
+msgstr "สำรองอัตโนมัติรายสัปดาห์"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "บันทึกหรือกู้คืนเอง"
+
+msgid "Kopya kaydet"
+msgstr "บันทึกสำเนา"

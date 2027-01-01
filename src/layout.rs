@@ -74,10 +74,10 @@ impl Switch {
 }
 
 /// Hızlı panele tuş olarak konabilen widget'lar.
-pub const KEYS: [Kind; 54] = {
+pub const KEYS: [Kind; 56] = {
     use Kind::*;
     [
-        Picker, Snippets, Clipboard, Emoji, Snip, ReadText, Calculator, Password, Note, Agenda, Todo, Timer, Pomodoro, Stopwatch, Alarm, Habit, Water, Counter,
+        Picker, Snippets, Clipboard, Emoji, Snip, ReadText, ReadQr, MakeQr, Calculator, Password, Note, Agenda, Todo, Timer, Pomodoro, Stopwatch, Alarm, Habit, Water, Counter,
         Shelf, Scenes, Profiles, RecentFile, LatestDownload, Favorites, Explorer, Downloads, Documents, Pictures, Screenshots, Recycle, TaskView, WindowCount, TaskManager,
         Bars, Drives, Connection, Headset, Weather, Date, World, Convert, Markets, Headlines, FreeGame, Deals, AppTime, Controls, DarkMode, Notifications, Settings, Lock,
         Dice, Coin, Decide,
@@ -276,7 +276,11 @@ impl Layout {
     /// widget'a seçilen renk; hiçbirine seçilmediyse kartın kendisininki.
     pub fn card_hue(&self, card: Card, opener: Option<Kind>) -> f32 {
         let chosen = |kind: Kind| (kind.info().card == Some(card)).then(|| self.colors.get(&kind)?.hue()).flatten();
-        opener.and_then(chosen).or_else(|| Kind::ALL.iter().copied().filter(|k| self.zone(*k).is_some()).find_map(chosen)).unwrap_or(card.info().hue)
+        // Kartı açan widget'ın rengi, kart kendisinin olmasa da geçer (saat takvimi açınca).
+        opener.and_then(|kind| self.colors.get(&kind)?.hue()).or_else(|| Kind::ALL.iter().copied().filter(|k| self.zone(*k).is_some()).find_map(chosen))
+            // Takvimin bardaki widget'ı renksizse saatin rengi geçer; yenileme açanı unutur.
+            .or_else(|| (card == Card::Calendar && self.zone(Kind::Clock).is_some()).then(|| self.colors.get(&Kind::Clock)?.hue()).flatten())
+            .unwrap_or(card.info().hue)
     }
 
     pub fn set_color(&mut self, kind: Kind, color: Accent) {
@@ -769,6 +773,17 @@ mod tests {
         let mut layout = sample();
         layout.put(Clock, Zone::Right, 1);
         assert_eq!(layout, Layout { left: vec![], center: vec![Apps], right: vec![Ram, Clock, Battery], ..Layout::default() });
+    }
+
+    #[test]
+    fn the_calendar_keeps_the_clock_colour_after_a_refresh() {
+        let mut layout = Layout { right: vec![Clock], ..Layout::default() };
+        let own = Card::Calendar.info().hue;
+        assert_eq!(layout.card_hue(Card::Calendar, None), own);
+        layout.set_color(Clock, Accent::Blue);
+        assert_eq!(layout.card_hue(Card::Calendar, None), layout.hue(Clock));
+        layout.right.clear();
+        assert_eq!(layout.card_hue(Card::Calendar, None), own);
     }
 
     #[test]

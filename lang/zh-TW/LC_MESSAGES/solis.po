@@ -3371,6 +3371,135 @@ msgstr "僅圖示"
 msgid "Barda yalnızca uygulamalar görünür; widget'ların saklanır, stil değişince döner."
 msgstr "工作列只顯示應用程式；小工具會保留，換個樣式就回來。"
 
+msgid "Arkadaşın Görünüm sayfasına yapıştırsın"
+msgstr "朋友可以在「外觀」頁面貼上"
+
+msgid "Ayar yedeği"
+msgstr "設定備份"
+
+msgid "Ayarların yedeklendi"
+msgstr "你的設定已備份"
+
+msgid "Bu dosya bir Solis yedeği değil"
+msgstr "此檔案不是 Solis 備份"
+
+msgid "Bu yazı QR kod için çok uzun"
+msgstr "這段文字太長，無法產生 QR 碼"
+
+msgid "Dosya indi"
+msgstr "檔案已下載"
+
+msgid "Ekrandaki QR kodu bulup içindekini açar ya da kopyalar. Görüntü bilgisayarından çıkmaz."
+msgstr "找出螢幕上的 QR 碼，並開啟或複製其內容。圖片不會離開你的電腦。"
+
+msgid "Geri yükle"
+msgstr "還原"
+
+msgid "Görünüşünü kısa bir kodla paylaş. Arkadaşının kodunu kopyalayıp Giy'e bas."
+msgstr "用一段短代碼分享你的外觀。複製朋友的代碼，然後按「套用」。"
+
+msgid "Göster"
+msgstr "顯示"
+
+msgid "Kablosuz ağın şifresi kopyalandı"
+msgstr "Wi-Fi 密碼已複製"
+
+msgid "Kod ekranda tam görünsün, biraz büyütüp yeniden dene"
+msgstr "請讓 QR 碼完整顯示，稍微放大後再試一次"
+
+msgid "Kod kopyalandı"
+msgstr "代碼已複製"
+
+msgid "Kopyaladığın bağlantıyı ya da yazıyı QR koda çevirir, telefonla okutursun."
+msgstr "把複製的連結或文字變成 QR 碼，用手機掃描。"
+
+msgid "Masaüstleri"
+msgstr "桌面"
+
+msgid "Masaüstü {}"
+msgstr "桌面 {}"
+
+msgid "Notların ve yapılacakların da içinde olur, posta hesabın olmaz."
+msgstr "包含你的筆記和待辦事項，不包含郵件帳戶。"
+
+msgid "Oradan açılır ya da istediğin yere sürüklenir"
+msgstr "可在那裡開啟，或拖曳到任何位置"
+
+msgid "Oyundayken bildirimler susar, çıkınca kaçırdıkların özetlenir"
+msgstr "玩遊戲時通知保持安靜，結束後給你摘要"
+
+msgid "Oyundayken {} bildirim geldi"
+msgstr "遊戲期間的通知：{} 則"
+
+msgid "QR kod bulunamadı"
+msgstr "找不到 QR 碼"
+
+msgid "QR kod oku"
+msgstr "讀取 QR 碼"
+
+msgid "QR kod yap"
+msgstr "產生 QR 碼"
+
+msgid "QR koddaki bağlantı kopyalandı"
+msgstr "已複製 QR 碼中的連結"
+
+msgid "QR koddaki yazı kopyalandı"
+msgstr "已複製 QR 碼中的文字"
+
+msgid "Sanal masaüstlerin yan yana. Birine tıkla ya da tekerlekle geç."
+msgstr "你的虛擬桌面並排顯示。點按或捲動即可切換。"
+
+msgid "Solis yedeği"
+msgstr "Solis 備份"
+
+msgid "Sonra QR koda çevrilir"
+msgstr "然後會變成 QR 碼"
+
+msgid "Tema kodu bulunamadı"
+msgstr "找不到主題代碼"
+
+msgid "Tema kodu kopyalandı"
+msgstr "主題代碼已複製"
+
+msgid "Tema kodu"
+msgstr "主題代碼"
+
+msgid "Yedek alınamadı"
+msgstr "備份失敗"
+
+msgid "Yedek yüklenemedi"
+msgstr "無法還原備份"
+
+msgid "{} · tıkla, kopyala"
+msgstr "{} · 點按複製"
+
+msgid "Önce arkadaşının gönderdiği kodu kopyala"
+msgstr "請先複製朋友傳來的代碼"
+
+msgid "Önce bir bağlantı ya da yazı kopyala"
+msgstr "請先複製連結或文字"
+
+msgid "İndi. Tıkla aç, tutup sürükle."
+msgstr "已下載。點按開啟，按住拖曳。"
+
+msgid "İnen dosyalar adada belirsin"
+msgstr "在島上顯示下載的檔案"
+
+msgid "Şifresiz kablosuz ağ"
+msgstr "沒有密碼的 Wi-Fi 網路"
+
+msgid "Giy"
+msgstr "套用"
+
+msgid "Yedekle"
+msgstr "備份"
+
+msgid "QR kod {}.png"
+msgstr "QR {}.png"
+
+msgid "Solis ayarlarım"
+msgstr "Solis 備份"
+
 msgid "Sen basmadan kurulmaz, hiçbir bilgi gönderilmez."
 msgstr "Nothing installs until you click. No information is sent."
 
@@ -3500,9 +3629,6 @@ msgstr "No folder chosen"
 msgid "Son yedek: {}"
 msgstr "Last backup: {}"
 
-msgid "Yedek alınamadı"
-msgstr "Backup failed"
-
 msgid "Henüz yedek yok"
 msgstr "No backup yet"
 
@@ -3529,3 +3655,18 @@ msgstr "Back up now"
 
 msgid "Yedek alındı"
 msgstr "Backup done"
+
+msgid "Gizli simge oku sağda dursun"
+msgstr "隱藏圖示箭頭顯示在右側"
+
+msgid "Kapalıyken Windows'taki gibi simgelerin solunda"
+msgstr "關閉時位於圖示左側，與 Windows 相同"
+
+msgid "Haftalık otomatik yedek"
+msgstr "每週自動備份"
+
+msgid "Elle kaydet veya geri yükle"
+msgstr "手動儲存或還原"
+
+msgid "Kopya kaydet"
+msgstr "儲存副本"

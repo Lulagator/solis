@@ -20,7 +20,6 @@ const FADE: Duration = Duration::from_millis(250);
 
 pub type Action = Box<dyn FnOnce(&App)>;
 
-#[derive(Default)]
 pub struct News {
     pub glyph: &'static str,
     /// Simgesi işaretin yerine geçecek program.
@@ -32,6 +31,13 @@ pub struct News {
     pub share: Option<f32>,
     pub action: Option<(&'static str, Action)>,
     pub stay: bool,
+}
+
+/// Rengi söylenmeyen haber temanın vurgu renginde durur.
+impl Default for News {
+    fn default() -> Self {
+        Self { glyph: "", program: None, name: String::new(), detail: String::new(), hue: -1.0, share: None, action: None, stay: false }
+    }
 }
 
 pub struct NoticeBox {
