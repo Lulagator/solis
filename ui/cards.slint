@@ -3,7 +3,7 @@ import { SkyIcon } from "sky.slint";
 import { Data, TodoItem, DayCell, ForecastDay, PlaceItem, CardState, Line, Setting, SceneItem, SlotItem, MailLetter, NoticeRow } from "data.slint";
 
 export enum CardKind { clock, world, calendar, sun, moon, year, hourly, weather, air, todos, timer, pomodoro, habits, notes, water, system, processes, disks, network, devices, markets, asset, convert, news, favorites, recent, music, alarm, workend, break, counter, stopwatch, agenda,
-    profiles, scenes, shelf, snippets, gifts, deals, usage, limits, calculator, inbox, mail }
+    profiles, scenes, shelf, snippets, gifts, deals, usage, limits, calculator, inbox, mail, kuma }
 
 export global PanelData {
     in property <string> weather-city;
@@ -2067,7 +2067,7 @@ export component CardBody inherits Rectangle {
     if root.kind == CardKind.convert: ConvertCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.music: MusicCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.world || root.kind == CardKind.processes || root.kind == CardKind.disks || root.kind == CardKind.network
-        || root.kind == CardKind.markets || root.kind == CardKind.favorites || root.kind == CardKind.recent || root.kind == CardKind.deals: ListCard { index: root.index; hue: root.hue; name: root.name; }
+        || root.kind == CardKind.markets || root.kind == CardKind.favorites || root.kind == CardKind.recent || root.kind == CardKind.deals || root.kind == CardKind.kuma: ListCard { index: root.index; hue: root.hue; name: root.name; }
     if root.kind == CardKind.gifts || root.kind == CardKind.limits: ListCard { index: root.index; hue: root.hue; name: root.name; wrap: true; }
     if root.kind == CardKind.news: ListCard { index: root.index; hue: root.hue; name: root.name; wrap: true; browse: true; }
     if root.kind == CardKind.usage: ListCard { index: root.index; hue: root.hue; name: root.name; browse: true; clickable: false; }

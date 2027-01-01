@@ -3673,3 +3673,21 @@ msgstr "บันทึกสำเนา"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "จำนวนวันที่ไม่มีข้อมูลสำรอง: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "แสดงบริการที่ล่มอยู่"
+
+msgid "Bağlantılar"
+msgstr "การเชื่อมต่อ"
+
+msgid "Sunucu adresi"
+msgstr "ที่อยู่เซิร์ฟเวอร์"
+
+msgid "API anahtarı"
+msgstr "คีย์ API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "เชื่อมต่อจากหน้าการเชื่อมต่อในการตั้งค่า"
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

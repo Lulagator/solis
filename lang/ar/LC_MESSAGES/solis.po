@@ -3673,3 +3673,21 @@ msgstr "حفظ نسخة"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "أيام بلا نسخة احتياطية: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "يعرض الخدمات المتوقفة."
+
+msgid "Bağlantılar"
+msgstr "الاتصالات"
+
+msgid "Sunucu adresi"
+msgstr "عنوان الخادم"
+
+msgid "API anahtarı"
+msgstr "مفتاح API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "اربطه من صفحة الاتصالات في الإعدادات."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

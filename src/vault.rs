@@ -23,6 +23,18 @@ pub fn read(name: &str) -> Option<String> {
     }
 }
 
+/// Anahtarın yanında saklanan ad.
+pub fn who(name: &str) -> Option<String> {
+    unsafe {
+        let mut found = std::ptr::null_mut();
+        CredReadW(&target(name), CRED_TYPE_GENERIC, None, &mut found).ok()?;
+        let user = (*found).UserName;
+        let user = if user.is_null() { None } else { user.to_string().ok() };
+        CredFree(found.cast());
+        user.filter(|s| !s.is_empty())
+    }
+}
+
 pub fn write(name: &str, user: &str, secret: &str) -> Result<()> {
     let (target, user) = (target(name), HSTRING::from(user));
     let mut bytes = secret.as_bytes().to_vec();

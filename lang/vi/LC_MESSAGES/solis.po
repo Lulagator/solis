@@ -3673,3 +3673,21 @@ msgstr "Lưu bản sao"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Số ngày không có bản sao lưu: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Hiển thị các dịch vụ đang ngừng."
+
+msgid "Bağlantılar"
+msgstr "Kết nối"
+
+msgid "Sunucu adresi"
+msgstr "Địa chỉ máy chủ"
+
+msgid "API anahtarı"
+msgstr "Khóa API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Kết nối tại trang Kết nối trong Cài đặt."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

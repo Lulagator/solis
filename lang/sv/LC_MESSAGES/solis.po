@@ -3673,3 +3673,21 @@ msgstr "Spara kopia"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dagar utan säkerhetskopia: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Visar tjänster som ligger nere."
+
+msgid "Bağlantılar"
+msgstr "Anslutningar"
+
+msgid "Sunucu adresi"
+msgstr "Serveradress"
+
+msgid "API anahtarı"
+msgstr "API-nyckel"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Anslut på sidan Anslutningar i inställningarna."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

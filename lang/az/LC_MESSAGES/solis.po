@@ -3673,3 +3673,21 @@ msgstr "Nüsxə saxla"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Ehtiyat nüsxəsiz günlər: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "İşləməyən xidmətləri göstərir."
+
+msgid "Bağlantılar"
+msgstr "Bağlantılar"
+
+msgid "Sunucu adresi"
+msgstr "Server ünvanı"
+
+msgid "API anahtarı"
+msgstr "API açarı"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Parametrlərdəki Bağlantılar səhifəsindən qoşun."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

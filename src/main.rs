@@ -20,6 +20,7 @@ macro_rules! fit {
 mod packed;
 #[macro_use]
 mod lang;
+mod kuma;
 mod almanac;
 mod arrivals;
 mod backup;

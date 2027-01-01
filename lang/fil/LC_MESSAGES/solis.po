@@ -3673,3 +3673,21 @@ msgstr "I-save ang kopya"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Mga araw na walang backup: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Ipinapakita ang mga serbisyong hindi gumagana."
+
+msgid "Bağlantılar"
+msgstr "Mga koneksyon"
+
+msgid "Sunucu adresi"
+msgstr "Address ng server"
+
+msgid "API anahtarı"
+msgstr "API key"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Ikonekta sa pahinang Mga koneksyon sa Mga setting."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

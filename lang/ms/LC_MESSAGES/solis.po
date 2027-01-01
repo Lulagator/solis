@@ -3673,3 +3673,21 @@ msgstr "Simpan salinan"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Hari tanpa sandaran: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Memaparkan perkhidmatan yang terhenti."
+
+msgid "Bağlantılar"
+msgstr "Sambungan"
+
+msgid "Sunucu adresi"
+msgstr "Alamat pelayan"
+
+msgid "API anahtarı"
+msgstr "Kunci API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Sambungkan di halaman Sambungan dalam Tetapan."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

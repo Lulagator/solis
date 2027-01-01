@@ -3673,3 +3673,21 @@ msgstr "ذخیره نسخه"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "روزهای بدون پشتیبان: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "سرویس‌های از کار افتاده را نشان می‌دهد."
+
+msgid "Bağlantılar"
+msgstr "اتصال‌ها"
+
+msgid "Sunucu adresi"
+msgstr "نشانی سرور"
+
+msgid "API anahtarı"
+msgstr "کلید API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "از صفحهٔ اتصال‌ها در تنظیمات وصل کنید."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -3673,3 +3673,21 @@ msgstr "Gardar copia"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Días sen copia de seguridade: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Amosa os servizos caídos."
+
+msgid "Bağlantılar"
+msgstr "Conexións"
+
+msgid "Sunucu adresi"
+msgstr "Enderezo do servidor"
+
+msgid "API anahtarı"
+msgstr "Clave API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Conéctao na páxina Conexións da configuración."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -3673,3 +3673,21 @@ msgstr "Uložit kopii"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dny bez zálohy: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Zobrazuje nedostupné služby."
+
+msgid "Bağlantılar"
+msgstr "Připojení"
+
+msgid "Sunucu adresi"
+msgstr "Adresa serveru"
+
+msgid "API anahtarı"
+msgstr "Klíč API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Připojte na stránce Připojení v nastavení."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -3673,3 +3673,21 @@ msgstr "Stoor kopie"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dae sonder rugsteun: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Wys dienste wat af is."
+
+msgid "Bağlantılar"
+msgstr "Verbindings"
+
+msgid "Sunucu adresi"
+msgstr "Bedieneradres"
+
+msgid "API anahtarı"
+msgstr "API-sleutel"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Koppel dit op die Verbindings-bladsy in Instellings."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

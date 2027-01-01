@@ -3673,3 +3673,21 @@ msgstr "Shrani kopijo"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dni brez varnostne kopije: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Prikazuje nedelujoče storitve."
+
+msgid "Bağlantılar"
+msgstr "Povezave"
+
+msgid "Sunucu adresi"
+msgstr "Naslov strežnika"
+
+msgid "API anahtarı"
+msgstr "Ključ API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Povežite na strani Povezave v nastavitvah."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

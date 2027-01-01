@@ -3673,3 +3673,21 @@ msgstr "Salvesta koopia"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Päevi ilma varukoopiata: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Näitab maas olevaid teenuseid."
+
+msgid "Bağlantılar"
+msgstr "Ühendused"
+
+msgid "Sunucu adresi"
+msgstr "Serveri aadress"
+
+msgid "API anahtarı"
+msgstr "API võti"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Ühenda seadete lehel Ühendused."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

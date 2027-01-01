@@ -3673,3 +3673,21 @@ msgstr "Lagre kopi"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dager uten sikkerhetskopi: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Viser tjenester som er nede."
+
+msgid "Bağlantılar"
+msgstr "Tilkoblinger"
+
+msgid "Sunucu adresi"
+msgstr "Serveradresse"
+
+msgid "API anahtarı"
+msgstr "API-nøkkel"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Koble til på siden Tilkoblinger i innstillingene."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -3673,3 +3673,21 @@ msgstr "Salva copia"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Giorni senza backup: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Mostra i servizi non raggiungibili."
+
+msgid "Bağlantılar"
+msgstr "Connessioni"
+
+msgid "Sunucu adresi"
+msgstr "Indirizzo del server"
+
+msgid "API anahtarı"
+msgstr "Chiave API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Collegalo nella pagina Connessioni delle impostazioni."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

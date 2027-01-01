@@ -26,6 +26,7 @@ use crate::cards::{self, clock as hm};
 use crate::catalog;
 use crate::countdown::Countdown;
 use crate::feeds::SLOW_LIMITS;
+use crate::kuma;
 use crate::finance::{self, Asset, Range};
 use crate::lens::Job;
 use crate::matching::one_line;
@@ -656,6 +657,19 @@ impl Tiles {
                 None => tile("\u{E8EC}", missing(deals_failed)),
             });
         }
+        if app.board.shows(Kind::Kuma) {
+            let glyph = "\u{E968}";
+            let shown = match app.feeds.kuma() {
+                _ if kuma::address().is_none() => tile(glyph, "–"),
+                Some(Ok(monitors)) => {
+                    let first = monitors.first().filter(|m| !m.up).map(|m| m.name.clone()).unwrap_or_default();
+                    Tile { warn: kuma::down(&monitors) > 0, sub: first.into(), ..tile(glyph, kuma::summary(&monitors)) }
+                }
+                Some(Err(())) => Tile { warn: true, ..tile(glyph, "✗ ?") },
+                None => tile(glyph, "…"),
+            };
+            self.set(Kind::Kuma, Tile { icon: kuma::logo(), ..shown });
+        }
         if app.board.shows(Kind::Limits) {
             let reports = app.feeds.limits();
             // Önce dolmaya en yakın olan, tekerlekle programlar tek tek.
@@ -696,6 +710,9 @@ impl Tiles {
         }
         if app.board.shows(Kind::Limits) {
             app.feeds.want_limits(SLOW_LIMITS);
+        }
+        if app.board.shows(Kind::Kuma) {
+            app.feeds.want_kuma();
         }
         self.feeds_changed(app);
     }

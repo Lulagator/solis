@@ -3673,3 +3673,21 @@ msgstr "Nusxa saqlash"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Zaxira nusxasiz kunlar: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Ishlamayotgan xizmatlarni ko‘rsatadi."
+
+msgid "Bağlantılar"
+msgstr "Ulanishlar"
+
+msgid "Sunucu adresi"
+msgstr "Server manzili"
+
+msgid "API anahtarı"
+msgstr "API kaliti"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Sozlamalardagi Ulanishlar sahifasidan ulang."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

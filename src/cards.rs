@@ -681,6 +681,21 @@ impl Cards {
             }
             Card::Shelf => app.shelf.card(app),
             Card::Snippets => app.snippets.card(),
+            Card::Kuma => {
+                app.feeds.want_kuma();
+                let state = app.feeds.kuma();
+                let note = match &state {
+                    _ if crate::kuma::address().is_none() => tr("Ayarların Bağlantılar sayfasından bağla.").to_owned(),
+                    Some(Ok(monitors)) => crate::kuma::summary(monitors),
+                    Some(Err(())) => tr("Ulaşılamadı").to_owned(),
+                    None => tr("Yükleniyor…").to_owned(),
+                };
+                let monitors = state.and_then(|s| s.ok()).unwrap_or_default();
+                let sub = if monitors.is_empty() { String::new() } else { crate::kuma::summary(&monitors) };
+                // Kapalılar zaten önde; açık olanlar da görünsün, kart boş durmasın.
+                let lines = monitors.iter().map(|m| Line { value: if m.up { "✓" } else { "✗" }.into(), on: m.up, warn: !m.up, ..line("\u{E968}", m.name.as_str()) }).collect();
+                (CardState { note: note.into(), sub: sub.into(), ..none }, lines)
+            }
             Card::Gifts => {
                 app.feeds.want_gifts();
                 let now = crate::games::now();
@@ -811,6 +826,7 @@ impl Cards {
                 let link = app.feeds.news(self.topic.get()).get(row).map(|item| item.link.clone());
                 self.leave_to(app, link);
             }
+            Card::Kuma => self.leave_to(app, crate::kuma::address()),
             // Liste o anda değişmiş olabilir; satırda yazan oyun açılır.
             Card::Gifts => {
                 let title = self.title_of(card, row);

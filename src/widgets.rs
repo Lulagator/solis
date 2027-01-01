@@ -198,6 +198,8 @@ kinds! {
     Uptime Tile 4 195 (System) "\u{E7E8}" "Açık kalma süresi" "Bilgisayar ne kadar süredir açık.";
     Keyboard Tile 4 260 () "\u{E765}" "Klavye dili" "Yazdığın dil. Tıkla ya da tekerlekle öbür klavyeye geç.";
 
+    Kuma Tile 4 130 (Kuma) "\u{E968}" "Uptime Kuma" "Kapalı servisleri gösterir.";
+
     Markets Button 5 155 (Markets) "\u{E9D2}" "Piyasalar" "Döviz, altın, kripto ve borsa bir arada.";
     Dollar Quote 5 145 (Asset) "\u{E9D2}" "Dolar" "Dolar kaç lira.";
     Euro Quote 5 260 (Asset) "\u{E9D2}" "Euro" "Euro kaç lira.";
@@ -312,6 +314,7 @@ cards! {
     Calculator "\u{E8EF}" 220 1 "Hesap makinesi";
     Inbox "\u{E91C}" 30 2 "Bildirimler";
     Mail "\u{E715}" 215 2 "Posta";
+    Kuma "\u{E968}" 130 1 "Uptime Kuma";
 }
 
 impl Kind {

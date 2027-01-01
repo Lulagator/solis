@@ -3673,3 +3673,21 @@ msgstr "प्रति सहेजें"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "बिना बैकअप के दिन: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "बंद पड़ी सेवाएँ दिखाता है।"
+
+msgid "Bağlantılar"
+msgstr "कनेक्शन"
+
+msgid "Sunucu adresi"
+msgstr "सर्वर का पता"
+
+msgid "API anahtarı"
+msgstr "API कुंजी"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "सेटिंग्स के कनेक्शन पेज से जोड़ें।"
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -8,6 +8,7 @@ use std::rc::Rc;
 use slint::{ComponentHandle, Model, ModelRc, SharedString, VecModel};
 use windows::Win32::Foundation::HWND;
 
+use crate::kuma;
 use crate::lang::tr;
 use crate::cards::list;
 use crate::config::{Align, Config, Edge, HideSpeed, IconBack, Language, MAX_HEIGHT, MIN_HEIGHT, MIN_SOLID, NewsPlace, Units};
@@ -30,10 +31,11 @@ pub enum Page {
     News,
     Keys,
     Main,
+    Links,
 }
 
 impl Page {
-    pub const ALL: [Self; 6] = [Self::Widgets, Self::Look, Self::Bar, Self::News, Self::Keys, Self::Main];
+    pub const ALL: [Self; 7] = [Self::Widgets, Self::Look, Self::Bar, Self::News, Self::Keys, Self::Main, Self::Links];
 
     pub fn face(self) -> (&'static str, &'static str) {
         match self {
@@ -43,6 +45,7 @@ impl Page {
             Self::News => ("\u{EA8F}", tr("Bildirimler")),
             Self::Keys => ("\u{E765}", tr("Kısayollar")),
             Self::Main => ("\u{E713}", tr("Genel")),
+            Self::Links => ("\u{E71B}", tr("Bağlantılar")),
         }
     }
 }
@@ -292,6 +295,11 @@ impl StudioBox {
         ui.on_record(|row| _ = with_app(|app| app.shortcuts.record(app, usize::try_from(row).ok())));
         ui.on_forget(|row| _ = with_app(|app| app.shortcuts.forget(app, row as usize)));
         ui.on_done(|| _ = with_app(|app| app.set_editing(false)));
+        ui.on_kuma_connect(|address, key| _ = with_app(|app| app.studio.kuma_connect(app, &address, &key)));
+        ui.on_kuma_forget(|| _ = with_app(|app| {
+            kuma::forget();
+            app.studio.kuma_reset(app);
+        }));
         Ok(Self {
             ui,
             hwnd,
@@ -311,7 +319,43 @@ impl StudioBox {
         }
     }
 
+    fn kuma_connect(&self, app: &App, address: &str, key: &str) {
+        if !kuma::connect(address, key) {
+            return self.ui.set_kuma_status(tr("Ulaşılamadı").into());
+        }
+        self.leave_keyboard();
+        self.kuma_reset(app);
+    }
+
+    fn kuma_reset(&self, app: &App) {
+        app.feeds.forget_kuma();
+        app.feeds.want_kuma();
+        app.tiles.feeds_changed(app);
+        app.cards.refresh(app);
+        self.kuma_changed(app);
+    }
+
+    /// Bağlantılar sayfasındaki adres ve hal.
+    pub fn kuma_changed(&self, app: &App) {
+        let address = kuma::address();
+        let status = match (&address, app.feeds.kuma()) {
+            (None, _) => String::new(),
+            (_, Some(Ok(monitors))) => {
+                let down: Vec<&str> = monitors.iter().filter(|m| !m.up).map(|m| m.name.as_str()).collect();
+                let summary = kuma::summary(&monitors);
+                if down.is_empty() { summary } else { format!("{summary} · {}", down.join(", ")) }
+            }
+            (_, Some(Err(()))) => tr("Ulaşılamadı").to_owned(),
+            (_, None) => tr("Yükleniyor…").to_owned(),
+        };
+        self.ui.set_kuma_on(address.is_some());
+        self.ui.set_kuma_address(address.unwrap_or_default().into());
+        self.ui.set_kuma_status(status.into());
+    }
+
     pub fn opened(&self, app: &App) {
+        app.feeds.want_kuma();
+        self.kuma_changed(app);
         let start = State { layout: app.board.layout(), config: app.bar.config() };
         self.history.replace(History { states: vec![start], at: 0 });
         self.ui.invoke_reset();

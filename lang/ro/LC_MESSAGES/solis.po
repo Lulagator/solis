@@ -3673,3 +3673,21 @@ msgstr "Salvează copie"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Zile fără copie de rezervă: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Arată serviciile căzute."
+
+msgid "Bağlantılar"
+msgstr "Conexiuni"
+
+msgid "Sunucu adresi"
+msgstr "Adresa serverului"
+
+msgid "API anahtarı"
+msgstr "Cheie API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Conectați din pagina Conexiuni din setări."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

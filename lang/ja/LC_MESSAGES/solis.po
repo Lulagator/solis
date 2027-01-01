@@ -3673,3 +3673,21 @@ msgstr "コピーを保存"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "バックアップなしの日数: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "停止しているサービスを表示します。"
+
+msgid "Bağlantılar"
+msgstr "接続"
+
+msgid "Sunucu adresi"
+msgstr "サーバーのアドレス"
+
+msgid "API anahtarı"
+msgstr "API キー"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "設定の「接続」ページから接続してください。"
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

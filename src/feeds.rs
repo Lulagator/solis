@@ -7,6 +7,7 @@ use std::time::{Duration, Instant};
 
 use crate::finance::{self, Asset, Quote, Range};
 use crate::games::{self, Deal, Gift};
+use crate::kuma::{self, Monitor};
 use crate::news::{self, Item, Topic};
 use crate::limits::{self, Problem, Report};
 use crate::{App, catalog};
@@ -19,6 +20,8 @@ const GAMES_AGE: Duration = Duration::from_secs(60 * 60);
 pub const SLOW_LIMITS: Duration = Duration::from_secs(10 * 60);
 /// Kartı açan güncelini görmek ister.
 pub const FRESH_LIMITS: Duration = Duration::from_secs(60);
+/// Bir servisin kapandığı çabuk görülsün.
+const KUMA_AGE: Duration = Duration::from_secs(60);
 /// Hata sonrası bu kadar beklenir.
 const RETRY: Duration = Duration::from_secs(60);
 
@@ -72,6 +75,7 @@ pub struct Feeds {
     gifts: RefCell<Shelf<(), Vec<Gift>>>,
     deals: RefCell<Shelf<(), Vec<Deal>>>,
     limits: RefCell<Shelf<(), Vec<Report>>>,
+    kuma: RefCell<Shelf<(), Vec<Monitor>>>,
 }
 
 impl Feeds {
@@ -142,6 +146,34 @@ impl Feeds {
         });
     }
 
+    /// Son deneme olmadıysa eski liste gösterilmez: kapanan servis açık sanılmasın.
+    pub fn kuma(&self) -> Option<Result<Vec<Monitor>, ()>> {
+        let shelf = self.kuma.borrow();
+        if shelf.failed.contains_key(&()) {
+            return Some(Err(()));
+        }
+        shelf.ready.get(&()).map(|(monitors, _)| Ok(monitors.clone()))
+    }
+
+    pub fn want_kuma(&self) {
+        if kuma::address().is_none() {
+            return;
+        }
+        let Some(turn) = self.kuma.borrow_mut().ask(&(), KUMA_AGE, Instant::now()) else { return };
+        catalog::worker(move || {
+            let monitors = kuma::fetch().inspect_err(|e| crate::log(&format!("Uptime Kuma okunamadı: {e}")));
+            arrived(move |app| app.feeds.kuma.borrow_mut().answer((), turn, monitors, Instant::now()));
+        });
+    }
+
+    /// Adres değişince ya da bağlantı kesilince eldekiler atılır.
+    pub fn forget_kuma(&self) {
+        let mut shelf = self.kuma.borrow_mut();
+        shelf.ready.clear();
+        shelf.failed.clear();
+        shelf.asked.clear();
+    }
+
     /// Epic ve Steam'in son denemesi olmadı mı?
     pub fn games_failed(&self) -> (bool, bool) {
         (self.gifts.borrow().failed.contains_key(&()), self.deals.borrow().failed.contains_key(&()))
@@ -163,6 +195,7 @@ fn arrived(store: impl FnOnce(&App) + Send + 'static) {
         app.tiles.feeds_changed(app);
         app.cards.refresh(app);
         app.search.prices_changed();
+        app.studio.kuma_changed(app);
     });
 }
 

@@ -3673,3 +3673,21 @@ msgstr "保存副本"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "未备份天数：{}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "显示已停止的服务。"
+
+msgid "Bağlantılar"
+msgstr "连接"
+
+msgid "Sunucu adresi"
+msgstr "服务器地址"
+
+msgid "API anahtarı"
+msgstr "API 密钥"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "请在设置的“连接”页面中连接。"
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

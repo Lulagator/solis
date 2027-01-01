@@ -3673,3 +3673,21 @@ msgstr "Zapisz kopię"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dni bez kopii zapasowej: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Pokazuje niedziałające usługi."
+
+msgid "Bağlantılar"
+msgstr "Połączenia"
+
+msgid "Sunucu adresi"
+msgstr "Adres serwera"
+
+msgid "API anahtarı"
+msgstr "Klucz API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Połącz na stronie Połączenia w ustawieniach."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

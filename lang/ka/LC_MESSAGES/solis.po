@@ -3673,3 +3673,21 @@ msgstr "ასლის შენახვა"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "დღეები სარეზერვო ასლის გარეშე: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "აჩვენებს გათიშულ სერვისებს."
+
+msgid "Bağlantılar"
+msgstr "კავშირები"
+
+msgid "Sunucu adresi"
+msgstr "სერვერის მისამართი"
+
+msgid "API anahtarı"
+msgstr "API გასაღები"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "დააკავშირეთ პარამეტრების „კავშირები“ გვერდიდან."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

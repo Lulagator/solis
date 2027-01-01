@@ -187,6 +187,7 @@ fn tile(kind: Kind) -> Tile {
     match kind {
         Kind::FreeGame => return shop("Kayıp Orman", "3 sa 12 dk kaldı"),
         Kind::Deals => return shop("Yıldız Yolu", "-%75 $4,99"),
+        Kind::Kuma => return shop("✓ 31", ""),
         Kind::Keyboard => return Tile { glyph: info.glyph.into(), text: "TR 2".into(), chars: 2, ..Default::default() },
         Kind::Limits => return Tile { text: "%42".into(), sub: "Claude".into(), value: 0.42, chars: 4, ..Default::default() },
         Kind::AppTime => return shop("Tarayıcı", "2 sa 14 dk"),

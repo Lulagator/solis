@@ -204,7 +204,7 @@ export component Studio inherits Window {
     // Pencerenin boyu; küçük ekranda daha azı verilir.
     in property <length> space-width: 820px;
     in property <length> space-height: 470px;
-    // 0 widget'lar, 1 görünüm, 2 bar, 3 bildirimler, 4 kısayollar, 5 genel.
+    // 0 widget'lar, 1 görünüm, 2 bar, 3 bildirimler, 4 kısayollar, 5 genel, 6 bağlantılar.
     in-out property <int> page;
     in property <[PaletteItem]> items;
     in property <int> found;
@@ -269,7 +269,7 @@ export component Studio inherits Window {
     in property <[SwitchCard]> news-switches;
     in property <[SwitchCard]> key-switches;
     in property <[SwitchCard]> main-switches;
-    property <[string]> titles: [@tr("Widget'lar"), @tr("Görünüm"), @tr("Bar"), @tr("Bildirimler"), @tr("Kısayollar"), @tr("Genel")];
+    property <[string]> titles: [@tr("Widget'lar"), @tr("Görünüm"), @tr("Bar"), @tr("Bildirimler"), @tr("Kısayollar"), @tr("Genel"), @tr("Bağlantılar")];
     property <length> sheet-at;
     property <length> sheet-full;
     in property <[string]> news-places;
@@ -340,6 +340,11 @@ export component Studio inherits Window {
     callback copy-code();
     callback wear-code();
     callback done();
+    in property <string> kuma-address;
+    in property <string> kuma-status;
+    in property <bool> kuma-on;
+    callback kuma-connect(string, string);
+    callback kuma-forget();
 
     public function reset() {
         find.text = "";
@@ -382,7 +387,7 @@ export component Studio inherits Window {
                 WinLogo { size: 22px; }
                 Snug { width: 118px; text: @tr("Ayarlar"); family: Theme.display; size: 16px; weight: 700; align: left; }
             }
-            property <length> step: min(40px, (root.height - 116px) / 6);
+            property <length> step: min(40px, (root.height - 116px) / 7);
             Rectangle {
                 x: 10px;
                 y: 58px + root.page * parent.step;
@@ -397,7 +402,7 @@ export component Studio inherits Window {
                 y: 58px + i * parent.step;
                 width: parent.width - 20px;
                 height: parent.step - 4px;
-                glyph: ["\u{E71D}", "\u{E790}", "\u{E90E}", "\u{EA8F}", "\u{E765}", "\u{E713}"][i];
+                glyph: ["\u{E71D}", "\u{E790}", "\u{E90E}", "\u{EA8F}", "\u{E765}", "\u{E713}", "\u{E71B}"][i];
                 name: name;
                 chosen: i == root.page;
                 clicked => { root.open-page(i); root.record(-1); root.leave-keyboard(); }
@@ -750,7 +755,7 @@ export component Studio inherits Window {
                     Slider { x: parent.width - self.width - 16px; width: 274px; wheel: false; label: @tr("Kalınlık"); value: root.size; moved(to) => { root.size = to; } released => { root.set-size(root.size); } }
                 }
 
-                for card in root.page == 1 ? root.look-switches : root.page == 2 ? root.bar-switches : root.page == 3 ? root.news-switches : root.page == 4 ? root.key-switches : root.main-switches: SwitchRow {
+                for card in root.page == 1 ? root.look-switches : root.page == 2 ? root.bar-switches : root.page == 3 ? root.news-switches : root.page == 4 ? root.key-switches : root.page == 5 ? root.main-switches : []: SwitchRow {
                     card: card;
                     flipped => { root.flip(card.at); }
                 }
@@ -835,6 +840,35 @@ export component Studio inherits Window {
                         text: line.waits ? @tr("Tuşlara bas") : row.keys != "" ? row.keys : @tr("Tuş ata");
                         clicked => { root.record(line.waits ? -1 : i); }
                     }
+                }
+
+                // Bağlantılar: evdeki servisler.
+                if root.page == 6: Setting {
+                    glyph: "\u{E968}";
+                    tint: root.kuma-on ? Theme.accent : Theme.muted;
+                    name: "Uptime Kuma";
+                    detail: root.kuma-status;
+                    taken: root.kuma-on ? 136px : 0px;
+                    if root.kuma-on: Chip { x: parent.width - 136px; width: 128px; text: @tr("Durdur"); clicked => { root.kuma-forget(); } }
+                }
+                if root.page == 6: HorizontalLayout {
+                    height: 34px;
+                    spacing: 6px;
+                    address := Field {
+                        text: root.kuma-address;
+                        placeholder: @tr("Sunucu adresi");
+                        wants-keyboard => { root.wants-keyboard(); }
+                        escaped => { root.leave-keyboard(); }
+                        accepted => { secret.take-focus(); }
+                    }
+                    secret := Field {
+                        input-type: InputType.password;
+                        placeholder: @tr("API anahtarı");
+                        wants-keyboard => { root.wants-keyboard(); }
+                        escaped => { root.leave-keyboard(); }
+                        accepted => { root.kuma-connect(address.text, self.text); }
+                    }
+                    Chip { text: @tr("Bağlan"); filled: true; clicked => { root.kuma-connect(address.text, secret.text); secret.text = ""; } }
                 }
 
                 // Genel: dil ve güncelleme.

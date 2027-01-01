@@ -3673,3 +3673,21 @@ msgstr "Αποθήκευση"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Ημέρες χωρίς αντίγραφο ασφαλείας: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Δείχνει τις υπηρεσίες που είναι εκτός."
+
+msgid "Bağlantılar"
+msgstr "Συνδέσεις"
+
+msgid "Sunucu adresi"
+msgstr "Διεύθυνση διακομιστή"
+
+msgid "API anahtarı"
+msgstr "Κλειδί API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Συνδέστε από τη σελίδα Συνδέσεις στις ρυθμίσεις."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

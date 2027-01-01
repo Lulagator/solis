@@ -3673,3 +3673,21 @@ msgstr "Kopie opslaan"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dagen zonder back-up: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Toont diensten die niet werken."
+
+msgid "Bağlantılar"
+msgstr "Verbindingen"
+
+msgid "Sunucu adresi"
+msgstr "Serveradres"
+
+msgid "API anahtarı"
+msgstr "API-sleutel"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Koppel dit op de pagina Verbindingen in Instellingen."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

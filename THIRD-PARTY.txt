@@ -3,6 +3,7 @@ The Slint crates (slint, i-slint-*) are used under GPL-3.0-only.
 
 Data in the program:
 Emoji, their order and names  |  Unicode License V3 (below)  |  Unicode emoji data and CLDR, https://unicode.org
+Uptime Kuma logo  |  CC BY 4.0  |  selfh.st/icons, https://github.com/selfhst/icons; Uptime Kuma by Louis Lam, https://github.com/louislam/uptime-kuma
 Symbols and their names  |  Unicode License V3 (below)  |  Unicode Character Database, https://unicode.org
 
 Shown in the GIF tab, loaded from the site itself when the tab is open; none of it is part of the program:

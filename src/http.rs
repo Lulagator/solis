@@ -55,6 +55,12 @@ pub struct Call<'a> {
     pub patient: bool,
     /// Yeni sürümün dosyası gibi uzun cevaplar.
     pub most: usize,
+    /// Sıfırsa HTTPS'in kendi kapısı.
+    pub port: u16,
+    /// Ev ağındaki sunucular için şifresiz HTTP.
+    pub plain: bool,
+    /// İsteğe eklenecek başlık satırı.
+    pub headers: &'a str,
 }
 
 impl Call<'_> {
@@ -79,7 +85,7 @@ fn request(call: &Call) -> Result<(u32, Vec<u8>)> {
             0,
         ))?;
         WinHttpSetTimeouts(session.0, 5000, 5000, 8000, if call.patient { 180_000 } else { 8000 })?;
-        let connection = Handle::new(WinHttpConnect(session.0, &HSTRING::from(call.host), INTERNET_DEFAULT_HTTPS_PORT, 0))?;
+        let connection = Handle::new(WinHttpConnect(session.0, &HSTRING::from(call.host), if call.port == 0 { INTERNET_DEFAULT_HTTPS_PORT } else { call.port }, 0))?;
         let request = Handle::new(WinHttpOpenRequest(
             connection.0,
             w!("GET"),
@@ -87,9 +93,10 @@ fn request(call: &Call) -> Result<(u32, Vec<u8>)> {
             PCWSTR::null(),
             PCWSTR::null(),
             std::ptr::null(),
-            WINHTTP_FLAG_SECURE,
+            if call.plain { WINHTTP_OPEN_REQUEST_FLAGS(0) } else { WINHTTP_FLAG_SECURE },
         ))?;
-        WinHttpSendRequest(request.0, None, None, 0, 0, 0)?;
+        let headers: Vec<u16> = call.headers.encode_utf16().collect();
+        WinHttpSendRequest(request.0, (!headers.is_empty()).then_some(headers.as_slice()), None, 0, 0, 0)?;
         WinHttpReceiveResponse(request.0, std::ptr::null_mut())?;
 
         let (mut status, mut size) = (0u32, 4u32);

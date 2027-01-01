@@ -3673,3 +3673,21 @@ msgstr "Ruaj kopje"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Ditë pa kopje rezervë: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Tregon shërbimet që nuk punojnë."
+
+msgid "Bağlantılar"
+msgstr "Lidhjet"
+
+msgid "Sunucu adresi"
+msgstr "Adresa e serverit"
+
+msgid "API anahtarı"
+msgstr "Çelësi API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Lidheni te faqja Lidhjet te Cilësimet."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -3673,3 +3673,21 @@ msgstr "Сохранить копию"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Дней без резервной копии: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Показывает недоступные службы."
+
+msgid "Bağlantılar"
+msgstr "Подключения"
+
+msgid "Sunucu adresi"
+msgstr "Адрес сервера"
+
+msgid "API anahtarı"
+msgstr "Ключ API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Подключите на странице «Подключения» в настройках."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

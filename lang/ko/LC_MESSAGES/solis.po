@@ -3673,3 +3673,21 @@ msgstr "사본 저장"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "백업 없이 지난 일수: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "중단된 서비스를 보여 줍니다."
+
+msgid "Bağlantılar"
+msgstr "연결"
+
+msgid "Sunucu adresi"
+msgstr "서버 주소"
+
+msgid "API anahtarı"
+msgstr "API 키"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "설정의 연결 페이지에서 연결하세요."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

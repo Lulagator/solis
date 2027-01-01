@@ -3673,3 +3673,21 @@ msgstr "Gorde kopia"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Babeskopiarik gabeko egunak: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Erorita dauden zerbitzuak erakusten ditu."
+
+msgid "Bağlantılar"
+msgstr "Konexioak"
+
+msgid "Sunucu adresi"
+msgstr "Zerbitzariaren helbidea"
+
+msgid "API anahtarı"
+msgstr "API gakoa"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Konektatu ezarpenetako Konexioak orrian."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

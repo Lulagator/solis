@@ -3673,3 +3673,21 @@ msgstr "Tallenna kopio"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Päiviä ilman varmuuskopiota: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Näyttää alhaalla olevat palvelut."
+
+msgid "Bağlantılar"
+msgstr "Yhteydet"
+
+msgid "Sunucu adresi"
+msgstr "Palvelimen osoite"
+
+msgid "API anahtarı"
+msgstr "API-avain"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Yhdistä asetusten Yhteydet-sivulla."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

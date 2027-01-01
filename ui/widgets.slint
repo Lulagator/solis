@@ -103,13 +103,45 @@ component Cell inherits Rectangle {
     }
 }
 
+component AppFace inherits Rectangle {
+    in property <AppItem> app;
+    // Simgenin boyu, 22 ile 30 arası.
+    in property <float> size: 22;
+    property <length> side: clamp(round(root.size), 22, 30) * 1px;
+    if app.folder && !Theme.logos: Rectangle {
+        width: min(30px, root.width, root.height);
+        height: self.width;
+        border-radius: 9px;
+        background: Theme.pill;
+        border-width: 1px;
+        border-color: Theme.line;
+    }
+    if app.icon.width > 0: Photo { width: root.side; height: root.side; source: app.icon; }
+    if app.icon.width == 0: Icon { text: app.folder ? "\u{E8B7}" : "\u{E737}"; font-size: app.folder ? 14px : 16px; color: app.folder ? Theme.muted : Theme.text; }
+}
+
+// Windows'un kendi parçasının simgesi: rengine ve zeminine dokunulmaz.
+component OwnIcon inherits Rectangle {
+    in property <Tile> tile;
+    in property <bool> up;
+    in property <bool> down;
+    width: 26px;
+    height: 26px;
+    AppFace {
+        app: { icon: tile.icon };
+        size: root.down ? 22 : root.up ? 28 : 24;
+        animate size { duration: 140ms; easing: Motion.bounce; }
+    }
+}
+
 component TileWidget inherits Cell {
     in property <Tile> tile;
     // Simgesiz widget'larda (saat, tarih, hafta) yazılar üst üste durur.
     property <bool> stacked: tile.glyph == "" && tile.sub != "" && tile.text != "";
     if tile.glyph != "": VerticalLayout {
         alignment: center;
-        Pop { glyph: tile.glyph; tint: tile.warn && root.hue < 1000 ? Theme.warning : root.tint; on-tint: Theme.on-tint(root.hue); filled: tile.on; up: root.has-hover; down: root.held; }
+        if tile.icon.width == 0: Pop { glyph: tile.glyph; tint: tile.warn && root.hue < 1000 ? Theme.warning : root.tint; on-tint: Theme.on-tint(root.hue); filled: tile.on; up: root.has-hover; down: root.held; }
+        if tile.icon.width > 0: OwnIcon { tile: root.tile; up: root.has-hover; down: root.held; }
     }
     if root.stacked: VerticalLayout {
         alignment: center;
@@ -140,37 +172,6 @@ component TileWidget inherits Cell {
         color: tile.warn ? Theme.warning : root.hue >= 1000 && tile.glyph == "" && tile.sub == "" ? root.tint : Theme.text;
     }
     if tile.sub != "" && !root.stacked && !root.brief: Small { text: tile.sub; tight: root.tight; }
-}
-
-component AppFace inherits Rectangle {
-    in property <AppItem> app;
-    // Simgenin boyu, 22 ile 30 arası.
-    in property <float> size: 22;
-    property <length> side: clamp(round(root.size), 22, 30) * 1px;
-    if app.folder && !Theme.logos: Rectangle {
-        width: min(30px, root.width, root.height);
-        height: self.width;
-        border-radius: 9px;
-        background: Theme.pill;
-        border-width: 1px;
-        border-color: Theme.line;
-    }
-    if app.icon.width > 0: Photo { width: root.side; height: root.side; source: app.icon; }
-    if app.icon.width == 0: Icon { text: app.folder ? "\u{E8B7}" : "\u{E737}"; font-size: app.folder ? 14px : 16px; color: app.folder ? Theme.muted : Theme.text; }
-}
-
-// Windows'un kendi parçasının simgesi: rengine ve zeminine dokunulmaz.
-component OwnIcon inherits Rectangle {
-    in property <Tile> tile;
-    in property <bool> up;
-    in property <bool> down;
-    width: 26px;
-    height: 26px;
-    AppFace {
-        app: { icon: tile.icon };
-        size: root.down ? 22 : root.up ? 28 : 24;
-        animate size { duration: 140ms; easing: Motion.bounce; }
-    }
 }
 
 // Bir sanal masaüstü: üstünde durulan geniş ve dolu, ötekiler ince.
@@ -1618,7 +1619,7 @@ component UprightWidget inherits VerticalLayout {
             if cell.drawn: HorizontalLayout {
                 alignment: center;
                 if (root.style == WidgetStyle.tile || root.style == WidgetStyle.button) && tile.glyph != "" && tile.icon.width == 0: Pop { glyph: tile.glyph; tint: cell.ink; on-tint: Theme.on-tint(item.hue); filled: tile.on; up: cell.has-hover; down: cell.held; }
-                if root.style == WidgetStyle.button && tile.icon.width > 0: OwnIcon { tile: root.tile; up: cell.has-hover; down: cell.held; }
+                if (root.style == WidgetStyle.tile || root.style == WidgetStyle.button) && tile.icon.width > 0: OwnIcon { tile: root.tile; up: cell.has-hover; down: cell.held; }
                 if root.style == WidgetStyle.start: Rectangle {
                     width: Data.start-custom ? 30px : 24px;
                     height: self.width;

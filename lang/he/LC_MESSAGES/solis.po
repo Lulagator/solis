@@ -3673,3 +3673,21 @@ msgstr "שמירת עותק"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "ימים ללא גיבוי: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "מציג שירותים שאינם פועלים."
+
+msgid "Bağlantılar"
+msgstr "חיבורים"
+
+msgid "Sunucu adresi"
+msgstr "כתובת השרת"
+
+msgid "API anahtarı"
+msgstr "מפתח API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "חברו בדף החיבורים שבהגדרות."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

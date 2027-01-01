@@ -3673,3 +3673,21 @@ msgstr "Simpan salinan"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Hari tanpa cadangan: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Menampilkan layanan yang mati."
+
+msgid "Bağlantılar"
+msgstr "Koneksi"
+
+msgid "Sunucu adresi"
+msgstr "Alamat server"
+
+msgid "API anahtarı"
+msgstr "Kunci API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Hubungkan di halaman Koneksi pada Setelan."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

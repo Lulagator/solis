@@ -394,6 +394,7 @@ impl Board {
 
     /// Ayarlardaki listede Windows'un parçaları kendi simgeleriyle durur.
     pub fn load_icons(&self) {
+        update(&self.palette, index(Kind::Kuma), |item| item.icon = crate::kuma::logo());
         for kind in Kind::ALL.iter().copied() {
             let Some(program) = kind.program() else { continue };
             if self.palette.row_data(index(kind)).is_none_or(|item| item.icon.size().width > 0) {

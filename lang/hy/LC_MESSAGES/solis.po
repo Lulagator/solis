@@ -3673,3 +3673,21 @@ msgstr "Պահել պատճենը"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Օրեր առանց պահուստի՝ {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Ցույց է տալիս չաշխատող ծառայությունները։"
+
+msgid "Bağlantılar"
+msgstr "Կապեր"
+
+msgid "Sunucu adresi"
+msgstr "Սերվերի հասցեն"
+
+msgid "API anahtarı"
+msgstr "API բանալի"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Միացրեք կարգավորումների «Կապեր» էջից։"
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

@@ -3673,3 +3673,21 @@ msgstr "Įrašyti kopiją"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dienos be atsarginės kopijos: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Rodo neveikiančias paslaugas."
+
+msgid "Bağlantılar"
+msgstr "Ryšiai"
+
+msgid "Sunucu adresi"
+msgstr "Serverio adresas"
+
+msgid "API anahtarı"
+msgstr "API raktas"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Prijunkite nustatymų puslapyje „Ryšiai“."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

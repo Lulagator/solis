@@ -3673,3 +3673,21 @@ msgstr "Көшірме сақтау"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Сақтық көшірмесіз күндер: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Істемей тұрған қызметтерді көрсетеді."
+
+msgid "Bağlantılar"
+msgstr "Қосылымдар"
+
+msgid "Sunucu adresi"
+msgstr "Сервер мекенжайы"
+
+msgid "API anahtarı"
+msgstr "API кілті"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Параметрлердегі «Қосылымдар» бетінен қосыңыз."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

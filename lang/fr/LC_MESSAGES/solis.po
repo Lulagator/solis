@@ -3673,3 +3673,21 @@ msgstr "Enregistrer"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Jours sans sauvegarde : {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Affiche les services en panne."
+
+msgid "Bağlantılar"
+msgstr "Connexions"
+
+msgid "Sunucu adresi"
+msgstr "Adresse du serveur"
+
+msgid "API anahtarı"
+msgstr "Clé API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Connectez-le sur la page Connexions des paramètres."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

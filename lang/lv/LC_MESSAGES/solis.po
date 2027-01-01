@@ -3673,3 +3673,21 @@ msgstr "Saglabāt kopiju"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dienas bez dublējuma: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Rāda nedarbojošos pakalpojumus."
+
+msgid "Bağlantılar"
+msgstr "Savienojumi"
+
+msgid "Sunucu adresi"
+msgstr "Servera adrese"
+
+msgid "API anahtarı"
+msgstr "API atslēga"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Savienojiet iestatījumu lapā Savienojumi."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

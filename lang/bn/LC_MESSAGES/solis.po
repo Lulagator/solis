@@ -3673,3 +3673,21 @@ msgstr "কপি সংরক্ষণ"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "ব্যাকআপ ছাড়া দিন: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "বন্ধ থাকা পরিষেবা দেখায়।"
+
+msgid "Bağlantılar"
+msgstr "সংযোগ"
+
+msgid "Sunucu adresi"
+msgstr "সার্ভারের ঠিকানা"
+
+msgid "API anahtarı"
+msgstr "API কী"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "সেটিংসের সংযোগ পাতা থেকে যুক্ত করুন।"
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

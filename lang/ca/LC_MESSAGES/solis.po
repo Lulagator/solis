@@ -3673,3 +3673,21 @@ msgstr "Desa còpia"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Dies sense còpia de seguretat: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Mostra els serveis caiguts."
+
+msgid "Bağlantılar"
+msgstr "Connexions"
+
+msgid "Sunucu adresi"
+msgstr "Adreça del servidor"
+
+msgid "API anahtarı"
+msgstr "Clau API"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Connecta-ho des de la pàgina Connexions de la configuració."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

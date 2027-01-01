@@ -3673,3 +3673,21 @@ msgstr "Másolat mentése"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Napok biztonsági mentés nélkül: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "A leállt szolgáltatásokat mutatja."
+
+msgid "Bağlantılar"
+msgstr "Kapcsolatok"
+
+msgid "Sunucu adresi"
+msgstr "Kiszolgáló címe"
+
+msgid "API anahtarı"
+msgstr "API-kulcs"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Csatlakoztassa a Beállítások Kapcsolatok lapján."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"

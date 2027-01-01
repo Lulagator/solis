@@ -3673,3 +3673,21 @@ msgstr "Зачувај копија"
 
 msgid "Yedek alınamayan gün sayısı: {}"
 msgstr "Денови без резервна копија: {}"
+
+msgid "Kapalı servisleri gösterir."
+msgstr "Ги прикажува услугите што не работат."
+
+msgid "Bağlantılar"
+msgstr "Врски"
+
+msgid "Sunucu adresi"
+msgstr "Адреса на серверот"
+
+msgid "API anahtarı"
+msgstr "API клуч"
+
+msgid "Ayarların Bağlantılar sayfasından bağla."
+msgstr "Поврзете од страницата „Врски“ во поставките."
+
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"
