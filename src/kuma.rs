@@ -22,6 +22,8 @@ pub struct Monitor {
     pub up: bool,
     /// Eskiden görülmüş, son cevapta yok.
     pub waiting: bool,
+    /// Kuma'daki numarası; kendi sayfası bununla açılır.
+    pub id: Option<u32>,
 }
 
 /// Kuma yeniden başlayınca `/metrics` yalnızca o günden beri bakılan monitörleri
@@ -35,6 +37,8 @@ struct Memory {
 
 #[derive(Clone, Copy, Serialize, Deserialize)]
 struct Seen {
+    #[serde(default)]
+    id: Option<u32>,
     up: bool,
     /// Son görüldüğü an, Unix saniyesi.
     at: u64,
@@ -68,10 +72,10 @@ impl Memory {
             *self = Memory { address: address.to_owned(), ..Default::default() };
         }
         for monitor in &live {
-            self.seen.insert(monitor.name.clone(), Seen { up: monitor.up, at: now });
+            self.seen.insert(monitor.name.clone(), Seen { id: monitor.id, up: monitor.up, at: now });
         }
         self.seen.retain(|_, seen| now.saturating_sub(seen.at) <= KEPT);
-        let missing: Vec<Monitor> = self.seen.iter().filter(|(name, _)| !live.iter().any(|m| m.name == **name)).map(|(name, seen)| Monitor { name: name.clone(), up: seen.up, waiting: true }).collect();
+        let missing: Vec<Monitor> = self.seen.iter().filter(|(name, _)| !live.iter().any(|m| m.name == **name)).map(|(name, seen)| Monitor { name: name.clone(), up: seen.up, waiting: true, id: seen.id }).collect();
         live.extend(missing);
         sort(&mut live);
         live
@@ -140,6 +144,14 @@ pub fn server(address: &str) -> Option<Server> {
     Some(Server { plain, host: host.to_owned(), port: port.unwrap_or(if plain { 80 } else { 443 }), base })
 }
 
+/// Monitörün kendi sayfası; numarası bilinmiyorsa panonun kendisi.
+pub fn page(address: &str, id: Option<u32>) -> Option<String> {
+    let server = server(address)?;
+    let scheme = if server.plain { "http" } else { "https" };
+    let monitor = id.map(|id| format!("/{id}")).unwrap_or_default();
+    Some(format!("{scheme}://{}:{}{}/dashboard{monitor}", server.host, server.port, server.base))
+}
+
 /// Kayıtlı adres; bağlanmadıysa `None`.
 pub fn address() -> Option<String> {
     vault::who(KEY)
@@ -186,7 +198,7 @@ fn read(metrics: &str) -> Vec<Monitor> {
             if label(labels, "monitor_type").as_deref() == Some("group") {
                 return None;
             }
-            Some(Monitor { name: label(labels, "monitor_name")?, up: value.trim() != "0", waiting: false })
+            Some(Monitor { name: label(labels, "monitor_name")?, up: value.trim() != "0", waiting: false, id: label(labels, "monitor_id").and_then(|id| id.parse().ok()) })
         })
         .collect();
     sort(&mut monitors);
@@ -320,6 +332,13 @@ mod tests {
         memory.seen.remove("Plex");
         assert_eq!(memory.merge("a", Vec::new(), 2).len(), 2);
         assert_eq!(memory.merge("b", Vec::new(), 3).len(), 0);
+    }
+
+    #[test]
+    fn a_row_opens_its_own_monitor() {
+        assert_eq!(page("192.168.1.5:3001", Some(7)).as_deref(), Some("http://192.168.1.5:3001/dashboard/7"));
+        assert_eq!(page("https://example.com/kuma/dashboard/2", Some(9)).as_deref(), Some("https://example.com:443/kuma/dashboard/9"));
+        assert_eq!(page("http://nas:3001", None).as_deref(), Some("http://nas:3001/dashboard"));
     }
 
     #[test]

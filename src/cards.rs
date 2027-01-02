@@ -852,7 +852,13 @@ impl Cards {
                 let link = app.feeds.news(self.topic.get()).get(row).map(|item| item.link.clone());
                 self.leave_to(app, link);
             }
-            Card::Kuma => self.leave_to(app, crate::kuma::address()),
+            // Liste o anda değişmiş olabilir; satırda yazan monitör açılır.
+            Card::Kuma => {
+                let title = self.title_of(card, row);
+                let id = app.feeds.kuma().and_then(Result::ok).and_then(|all| all.into_iter().find(|m| m.name == title)).and_then(|m| m.id);
+                let page = crate::kuma::address().and_then(|address| crate::kuma::page(&address, id));
+                self.leave_to(app, page);
+            }
             // Liste o anda değişmiş olabilir; satırda yazan oyun açılır.
             Card::Gifts => {
                 let title = self.title_of(card, row);

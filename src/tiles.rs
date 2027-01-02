@@ -252,6 +252,11 @@ fn clock_ticks(app: &App) -> bool {
     config.clock_seconds && !config.edge.is_upright()
 }
 
+/// Dik barda "6:29 PM" sığmaz; ÖÖ/ÖS kendi satırına iner.
+fn stacked(time: &str) -> String {
+    time.split_whitespace().collect::<Vec<_>>().join("\n")
+}
+
 impl Tiles {
     pub fn new(dir: &std::path::Path) -> Self {
         let file = dir.join("widgets.toml");
@@ -320,7 +325,8 @@ impl Tiles {
     fn set(&self, kind: Kind, mut tile: Tile) {
         for text in [&mut tile.text, &mut tile.sub] {
             // Haber başlığı gibi dışarıdan gelen yazılar satır sonu taşıyabilir; barda tek satır var.
-            if text.contains(['\n', '\r']) {
+            // Dik barın saati bilerek satırlara bölünür.
+            if kind != Kind::Clock && text.contains(['\n', '\r']) {
                 *text = one_line(text).into();
             }
         }
@@ -409,7 +415,9 @@ impl Tiles {
     fn show_clock(&self, app: &App, now: &SYSTEMTIME) {
         let clock = system::clock();
         let time = if clock_ticks(app) { system::seconds(now) } else { clock.time };
-        self.set(Kind::Clock, Tile { chars: time.chars().count() as i32, sub: clock.date.into(), ..tile("", time) });
+        let time = if app.bar.config().edge.is_upright() { stacked(&time) } else { time };
+        let chars = time.lines().map(|line| line.chars().count()).max().unwrap_or(0) as i32;
+        self.set(Kind::Clock, Tile { chars, sub: clock.date.into(), ..tile("", time) });
     }
 
     /// Her dakika başında.
@@ -1707,6 +1715,13 @@ fn tray_icon(row: &tray::Row) -> Image {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn an_upright_clock_takes_a_line_per_part() {
+        assert_eq!(stacked("6:29 PM"), "6:29\nPM");
+        assert_eq!(stacked("6:29\u{202f}PM"), "6:29\nPM");
+        assert_eq!(stacked("18:29"), "18:29");
+    }
 
     #[test]
     fn passwords_mix_every_kind_of_character() {

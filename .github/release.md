@@ -2,6 +2,11 @@
 
 **Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir (ARM bilgisayarda `solis-arm64.exe`). Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.8.1
+
+- **Uptime Kuma:** clicking a monitor in the card opens that monitor's page
+- Fixed: on a vertical bar the clock was cut off; AM/PM now has its own line
+
 ### New in 1.8.0
 
 - **Uptime Kuma:** a widget shows how many monitors are up, or how many are down and which one first; its card lists them all, down ones on top
