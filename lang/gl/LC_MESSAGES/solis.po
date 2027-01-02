@@ -3718,3 +3718,12 @@ msgstr "Quitar"
 
 msgid "Hepsini aç"
 msgstr "Abrir todo"
+
+msgid "Son kapatılanlar"
+msgstr "Pechadas hai pouco"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "As aplicacións que pechaches. Preme para abrilas de novo."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Aínda non pechaches nada"

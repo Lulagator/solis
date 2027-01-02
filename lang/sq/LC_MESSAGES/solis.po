@@ -3718,3 +3718,12 @@ msgstr "Hiqe"
 
 msgid "Hepsini aç"
 msgstr "Hapi të gjitha"
+
+msgid "Son kapatılanlar"
+msgstr "Të mbyllura së fundi"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Aplikacionet që keni mbyllur. Klikoni për t’i rihapur."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Ende s’keni mbyllur gjë"

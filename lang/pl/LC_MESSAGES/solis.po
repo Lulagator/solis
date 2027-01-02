@@ -3718,3 +3718,12 @@ msgstr "Usuń"
 
 msgid "Hepsini aç"
 msgstr "Otwórz wszystkie"
+
+msgid "Son kapatılanlar"
+msgstr "Ostatnio zamknięte"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Zamknięte aplikacje. Kliknij, aby otworzyć ponownie."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Nic jeszcze nie zamknięto"

@@ -3718,3 +3718,12 @@ msgstr "Հեռացնել"
 
 msgid "Hepsini aç"
 msgstr "Բացել բոլորը"
+
+msgid "Son kapatılanlar"
+msgstr "Վերջերս փակվածներ"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Ձեր փակած ծրագրերը։ Սեղմեք՝ նորից բացելու համար։"
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Դեռ ոչինչ չեք փակել"

@@ -3718,3 +3718,12 @@ msgstr "Poista"
 
 msgid "Hepsini aç"
 msgstr "Avaa kaikki"
+
+msgid "Son kapatılanlar"
+msgstr "Äskettäin suljetut"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Sulkemasi sovellukset. Avaa uudelleen napsauttamalla."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Et ole vielä sulkenut mitään"

@@ -3718,3 +3718,12 @@ msgstr "Alisin"
 
 msgid "Hepsini aç"
 msgstr "Buksan lahat"
+
+msgid "Son kapatılanlar"
+msgstr "Kamakailang isinara"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Mga app na isinara mo. I-click para buksan muli."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Wala ka pang isinara"

@@ -267,7 +267,7 @@ impl Cards {
             crate::on_app(move |app| {
                 if let Some(pixels) = pixels {
                     app.cards.icons.borrow_mut().insert(name, Image::from_rgba8_premultiplied(pixels));
-                    app.cards.refresh_only(app, &[Card::Favorites, Card::Recent, Card::Processes, Card::Shelf, Card::Usage, Card::Scenes, Card::Inbox]);
+                    app.cards.refresh_only(app, &[Card::Favorites, Card::Recent, Card::Closed, Card::Processes, Card::Shelf, Card::Usage, Card::Scenes, Card::Inbox]);
                     app.mixer.show(app);
                     app.quick.icon_came(app);
                 }
@@ -667,6 +667,15 @@ impl Cards {
                     .collect();
                 (none, lines)
             }
+            Card::Closed => {
+                let lines = app
+                    .apps
+                    .closed()
+                    .into_iter()
+                    .map(|c| Line { icon: self.icon(&c.program), detail: recent::ago(c.at).into(), ..line("\u{E737}", c.name.as_str()) })
+                    .collect();
+                (CardState { note: tr("Henüz bir şey kapatmadın").into(), ..none }, lines)
+            }
             Card::Recent => {
                 let files = if self.downloads.get() { &facts.downloads } else { &facts.opened };
                 let lines = files
@@ -884,6 +893,10 @@ impl Cards {
                 let id = app.search.favorites(row + 1).pop().map(|(_, id)| catalog::shell_name(&id));
                 self.leave_to(app, id);
             }
+            Card::Closed => {
+                let program = app.apps.closed().get(row).map(|c| crate::apps::newest(&c.program));
+                self.leave_to(app, program);
+            }
             Card::Recent => {
                 let path = {
                     let facts = app.facts.now();
@@ -895,6 +908,10 @@ impl Cards {
             _ => {}
         }
         self.refresh_only(app, &[card]);
+    }
+
+    pub fn closed_changed(&self, app: &App) {
+        self.refresh_only(app, &[Card::Closed]);
     }
 
     fn title_of(&self, card: Card, row: usize) -> String {

@@ -4,6 +4,7 @@ use std::cell::{Cell, LazyCell, OnceCell, RefCell};
 use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 use std::rc::Rc;
+use std::time::SystemTime;
 use std::time::{Duration, Instant};
 
 use serde::{Deserialize, Serialize};
@@ -186,6 +187,26 @@ struct Slot {
     program: String,
 }
 
+#[derive(Clone)]
+pub struct Closed {
+    pub program: String,
+    pub name: String,
+    pub at: SystemTime,
+}
+
+/// Hatırlanan kapatılmış program sayısı.
+const CLOSED_KEPT: usize = 10;
+
+fn remember(closed: &mut Vec<Closed>, latest: Closed) {
+    closed.retain(|c| !same(&c.program, &latest.program));
+    closed.insert(0, latest);
+    closed.truncate(CLOSED_KEPT);
+}
+
+fn still_there(hwnd: HWND) -> bool {
+    unsafe { IsWindow(Some(hwnd)).as_bool() && IsWindowVisible(hwnd).as_bool() }
+}
+
 /// Programın karşılaştırılan adı. Discord gibi uygulamalar her sürümde
 /// `app-1.0.9275` gibi yeni bir klasöre taşınır, o parça sayılmaz.
 fn key(program: &str) -> String {
@@ -287,6 +308,8 @@ pub struct FolderApp {
 
 pub struct Apps {
     windows: RefCell<Vec<Window>>,
+    /// Bu oturumda kapatılan programlar, en yenisi önde. Diske yazılmaz.
+    closed: RefCell<Vec<Closed>>,
     active: Cell<HWND>,
     /// Barda olmasa da haber gönderen pencerelerin işaretleri.
     marks: RefCell<HashMap<isize, Mark>>,
@@ -361,6 +384,7 @@ impl Apps {
         });
         let apps = Rc::new(Self {
             windows: RefCell::default(),
+            closed: RefCell::default(),
             active: Cell::default(),
             marks: RefCell::default(),
             main: View::new(),
@@ -918,6 +942,28 @@ impl Apps {
         }
     }
 
+    /// Son penceresi de kapanan program listeye girer, yeniden açılan çıkar.
+    fn note_closed(&self, gone: Vec<String>) {
+        let open: Vec<String> = self.windows.borrow().iter().map(|w| w.program.clone()).collect();
+        self.closed.borrow_mut().retain(|c| !open.iter().any(|p| same(p, &c.program)));
+        for program in gone {
+            if !crate::folders::can_hold(&program) || open.iter().any(|p| same(p, &program)) {
+                continue;
+            }
+            crate::folders::named(program, |app, program, name| {
+                // Adı okunurken yeniden açılmış olabilir.
+                if app.apps.windows_of(&program).is_empty() {
+                    remember(&mut app.apps.closed.borrow_mut(), Closed { program, name, at: SystemTime::now() });
+                    app.cards.closed_changed(app);
+                }
+            });
+        }
+    }
+
+    pub fn closed(&self) -> Vec<Closed> {
+        self.closed.borrow().clone()
+    }
+
     /// `open_program` gibi, ama açık pencereyi asla küçültmez.
     /// Kapalıysa başlatılacak adı döner; başlatmak çağıranın işi.
     pub fn show_program(&self, program: &str) -> Option<String> {
@@ -962,6 +1008,8 @@ impl Apps {
             })
             .collect();
         let fresh: Vec<HWND> = new.iter().map(|w| w.hwnd).collect();
+        // Başka sanal masaüstündeki pencere listeden düşer ama kapanmış değildir.
+        let gone: Vec<String> = self.windows.borrow().iter().filter(|w| !open.contains(&w.hwnd) && !still_there(w.hwnd)).map(|w| w.program.clone()).collect();
         {
             let mut windows = self.windows.borrow_mut();
             windows.retain(|w| open.contains(&w.hwnd));
@@ -972,6 +1020,7 @@ impl Apps {
         }
         self.follow_versions();
         self.lend_faces();
+        self.note_closed(gone);
         // Yeni açılan pencere simgesini biraz sonra veriyor olabilir.
         let late: Vec<HWND> = self.windows.borrow().iter().filter(|w| fresh.contains(&w.hwnd) && w.face.icon.size().width == 0).map(|w| w.hwnd).collect();
         if !late.is_empty() {
@@ -1827,6 +1876,20 @@ mod tests {
         assert_eq!(text(&arrange(&[], &more, &[pin("b")], &order)), "c3 a1 a5 b2 d4");
         let kept = merge_order(&["x", "c", "y", "a"].map(String::from), ["a", "c", "a"].map(String::from).into_iter());
         assert_eq!(kept, ["x", "a", "c", "y"]);
+    }
+
+    #[test]
+    fn closed_programs_are_newest_first_once_each() {
+        let mut closed = Vec::new();
+        let shut = |program: &str| Closed { program: program.into(), name: program.into(), at: SystemTime::now() };
+        for program in ["a", "b", "A"] {
+            remember(&mut closed, shut(program));
+        }
+        assert_eq!(closed.iter().map(|c| c.program.as_str()).collect::<Vec<_>>(), ["A", "b"]);
+        for n in 0..20 {
+            remember(&mut closed, shut(&n.to_string()));
+        }
+        assert_eq!((closed.len(), closed[0].program.as_str()), (CLOSED_KEPT, "19"));
     }
 
     #[test]

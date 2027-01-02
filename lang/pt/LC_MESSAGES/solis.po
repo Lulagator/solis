@@ -3718,3 +3718,12 @@ msgstr "Remover"
 
 msgid "Hepsini aç"
 msgstr "Abrir tudo"
+
+msgid "Son kapatılanlar"
+msgstr "Fechados recentemente"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Os aplicativos que você fechou. Clique para abrir de novo."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Nada fechado ainda"

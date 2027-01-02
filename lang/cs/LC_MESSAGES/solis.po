@@ -3718,3 +3718,12 @@ msgstr "Odebrat"
 
 msgid "Hepsini aç"
 msgstr "Otevřít vše"
+
+msgid "Son kapatılanlar"
+msgstr "Nedávno zavřené"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Aplikace, které jste zavřeli. Kliknutím je znovu otevřete."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Zatím jste nic nezavřeli"

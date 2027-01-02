@@ -3718,3 +3718,12 @@ msgstr "นำออก"
 
 msgid "Hepsini aç"
 msgstr "เปิดทั้งหมด"
+
+msgid "Son kapatılanlar"
+msgstr "ปิดล่าสุด"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "แอปที่คุณปิด คลิกเพื่อเปิดอีกครั้ง"
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "ยังไม่ได้ปิดอะไรเลย"

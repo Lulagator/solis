@@ -3718,3 +3718,12 @@ msgstr "Olib tashlash"
 
 msgid "Hepsini aç"
 msgstr "Hammasini ochish"
+
+msgid "Son kapatılanlar"
+msgstr "Yaqinda yopilganlar"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Siz yopgan ilovalar. Qayta ochish uchun bosing."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Hali hech narsa yopilmadi"

@@ -3718,3 +3718,12 @@ msgstr "हटाएँ"
 
 msgid "Hepsini aç"
 msgstr "सभी खोलें"
+
+msgid "Son kapatılanlar"
+msgstr "हाल ही में बंद किए गए"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "आपके बंद किए ऐप। दोबारा खोलने के लिए क्लिक करें।"
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "अभी तक कुछ बंद नहीं किया"

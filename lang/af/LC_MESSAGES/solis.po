@@ -3718,3 +3718,12 @@ msgstr "Verwyder"
 
 msgid "Hepsini aç"
 msgstr "Maak alles oop"
+
+msgid "Son kapatılanlar"
+msgstr "Onlangs toegemaak"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Programme wat jy toegemaak het. Klik om weer oop te maak."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Nog niks toegemaak nie"

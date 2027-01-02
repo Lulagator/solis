@@ -3718,3 +3718,12 @@ msgstr "Eemalda"
 
 msgid "Hepsini aç"
 msgstr "Ava kõik"
+
+msgid "Son kapatılanlar"
+msgstr "Hiljuti suletud"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Sinu suletud rakendused. Klõpsa, et uuesti avada."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Midagi pole veel suletud"

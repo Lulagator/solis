@@ -3718,3 +3718,12 @@ msgstr "제거"
 
 msgid "Hepsini aç"
 msgstr "모두 열기"
+
+msgid "Son kapatılanlar"
+msgstr "최근에 닫은 항목"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "닫은 앱입니다. 클릭하면 다시 열립니다."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "아직 닫은 항목이 없습니다"

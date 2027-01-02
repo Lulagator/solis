@@ -3718,3 +3718,12 @@ msgstr "Ukloni"
 
 msgid "Hepsini aç"
 msgstr "Otvori sve"
+
+msgid "Son kapatılanlar"
+msgstr "Nedavno zatvoreno"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Aplikacije koje ste zatvorili. Kliknite za ponovno otvaranje."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Još ništa niste zatvorili"

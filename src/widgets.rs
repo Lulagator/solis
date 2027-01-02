@@ -220,6 +220,7 @@ kinds! {
     Culture Tile 6 330 (News) "\u{E8D6}" "Kültür ve sanat" "Kültür ve sanattan son haberler.";
 
     Favorites Button 7 270 (Favorites) "\u{E734}" "Sık açtıkların" "En çok açtığın uygulamalar.";
+    Closed Button 7 200 (Closed) "\u{E7A7}" "Son kapatılanlar" "Kapattığın uygulamalar. Tıklayınca yeniden açılır.";
     RecentFile Tile 7 215 (Recent) "\u{E81C}" "Son dosya" "En son açtığın dosya.";
     LatestDownload Tile 7 150 (Recent) "\u{E896}" "Son indirilen" "En son inen dosya. Tıklayınca listesi açılır.";
     WindowCount Tile 7 240 () "\u{E737}" "Pencere sayısı" "Açık pencerelerin sayısı. Tıklayınca pencere geçişi açılır.";
@@ -296,6 +297,7 @@ cards! {
     News "\u{E789}" 20 2 "Haberler";
     Favorites "\u{E734}" 270 1 "Sık açtıkların";
     Recent "\u{E81C}" 215 1 "Son dosyalar";
+    Closed "\u{E7A7}" 200 1 "Son kapatılanlar";
     Music "\u{E8D6}" 350 1 "Müzik";
     Alarm "\u{EA8F}" 25 1 "Alarm";
     Workend "\u{E821}" 70 1 "Mesai bitimi";

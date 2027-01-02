@@ -74,11 +74,11 @@ impl Switch {
 }
 
 /// Hızlı panele tuş olarak konabilen widget'lar.
-pub const KEYS: [Kind; 56] = {
+pub const KEYS: [Kind; 57] = {
     use Kind::*;
     [
         Picker, Snippets, Clipboard, Emoji, Snip, ReadText, ReadQr, MakeQr, Calculator, Password, Note, Agenda, Todo, Timer, Pomodoro, Stopwatch, Alarm, Habit, Water, Counter,
-        Shelf, Scenes, Profiles, RecentFile, LatestDownload, Favorites, Explorer, Downloads, Documents, Pictures, Screenshots, Recycle, TaskView, WindowCount, TaskManager,
+        Shelf, Scenes, Profiles, RecentFile, LatestDownload, Favorites, Closed, Explorer, Downloads, Documents, Pictures, Screenshots, Recycle, TaskView, WindowCount, TaskManager,
         Bars, Drives, Connection, Headset, Weather, Date, World, Convert, Markets, Headlines, FreeGame, Deals, AppTime, Controls, DarkMode, Notifications, Settings, Lock,
         Dice, Coin, Decide,
     ]

@@ -3718,3 +3718,12 @@ msgstr "সরান"
 
 msgid "Hepsini aç"
 msgstr "সব খুলুন"
+
+msgid "Son kapatılanlar"
+msgstr "সম্প্রতি বন্ধ করা"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "আপনার বন্ধ করা অ্যাপ। আবার খুলতে ক্লিক করুন।"
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "এখনও কিছু বন্ধ করেননি"

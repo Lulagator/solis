@@ -3718,3 +3718,12 @@ msgstr "הסרה"
 
 msgid "Hepsini aç"
 msgstr "פתח הכול"
+
+msgid "Son kapatılanlar"
+msgstr "נסגרו לאחרונה"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "אפליקציות שסגרת. לחצו כדי לפתוח שוב."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "עדיין לא סגרת כלום"

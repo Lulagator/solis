@@ -3718,3 +3718,12 @@ msgstr "Eltávolítás"
 
 msgid "Hepsini aç"
 msgstr "Összes megnyitása"
+
+msgid "Son kapatılanlar"
+msgstr "Nemrég bezártak"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "A bezárt alkalmazások. Kattintson az újranyitáshoz."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Még semmit sem zárt be"

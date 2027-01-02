@@ -3718,3 +3718,12 @@ msgstr "Elimină"
 
 msgid "Hepsini aç"
 msgstr "Deschide tot"
+
+msgid "Son kapatılanlar"
+msgstr "Închise recent"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Aplicațiile pe care le-ați închis. Clic pentru a le redeschide."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Nu ați închis încă nimic"

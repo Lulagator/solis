@@ -3718,3 +3718,12 @@ msgstr "Жою"
 
 msgid "Hepsini aç"
 msgstr "Барлығын ашу"
+
+msgid "Son kapatılanlar"
+msgstr "Жақында жабылғандар"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Сіз жапқан қолданбалар. Қайта ашу үшін басыңыз."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Әлі ештеңе жаппадыңыз"

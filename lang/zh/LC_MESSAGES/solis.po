@@ -3718,3 +3718,12 @@ msgstr "移除"
 
 msgid "Hepsini aç"
 msgstr "全部打开"
+
+msgid "Son kapatılanlar"
+msgstr "最近关闭"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "你关闭过的应用。点击即可重新打开。"
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "还没有关闭任何应用"

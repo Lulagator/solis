@@ -3718,3 +3718,12 @@ msgstr "Sil"
 
 msgid "Hepsini aç"
 msgstr "Hamısını aç"
+
+msgid "Son kapatılanlar"
+msgstr "Son bağlananlar"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Bağladığınız tətbiqlər. Yenidən açmaq üçün klikləyin."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Hələ heç nə bağlamamısınız"

@@ -3718,3 +3718,12 @@ msgstr "Gỡ"
 
 msgid "Hepsini aç"
 msgstr "Mở tất cả"
+
+msgid "Son kapatılanlar"
+msgstr "Đã đóng gần đây"
+
+msgid "Kapattığın uygulamalar. Tıklayınca yeniden açılır."
+msgstr "Các ứng dụng bạn đã đóng. Bấm để mở lại."
+
+msgid "Henüz bir şey kapatmadın"
+msgstr "Chưa đóng gì cả"
