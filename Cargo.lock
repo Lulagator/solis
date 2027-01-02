@@ -4016,7 +4016,7 @@ dependencies = [
 
 [[package]]
 name = "solis"
-version = "1.8.1"
+version = "1.9.0"
 dependencies = [
  "embed-manifest",
  "i-slint-core",

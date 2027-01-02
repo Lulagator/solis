@@ -2,6 +2,13 @@
 
 **Türkçe:** Kurmak için `Solis.msi`, kurmadan çalıştırmak için `solis.exe` indir (ARM bilgisayarda `solis-arm64.exe`). Dosya henüz imzalı olmadığı için Windows SmartScreen uyarısı gösterebilir: *Ek bilgi > Yine de çalıştır*.
 
+### New in 1.9.0
+
+- **Folder pins:** pin a folder, drive or network share to the bar (right-click the bar, *Pin a folder*); click it to list what is inside
+- **Recently closed:** a widget lists the apps you closed since Solis started; click one to open it again
+- **Open all:** an app folder can now open every app in it with one click
+- Notification, mail, reminder and agenda times follow your Windows 12 or 24 hour setting
+
 ### New in 1.8.1
 
 - **Uptime Kuma:** clicking a monitor in the card opens that monitor's page
