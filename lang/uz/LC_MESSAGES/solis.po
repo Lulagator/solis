@@ -3727,3 +3727,9 @@ msgstr "Siz yopgan ilovalar. Qayta ochish uchun bosing."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Hali hech narsa yopilmadi"
+
+msgid "Klasör sabitle"
+msgstr "Jildni mahkamlash"
+
+msgid "Explorer'da aç"
+msgstr "Explorer’da ochish"

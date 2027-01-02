@@ -3727,3 +3727,9 @@ msgstr "Sulkemasi sovellukset. Avaa uudelleen napsauttamalla."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Et ole vielä sulkenut mitään"
+
+msgid "Klasör sabitle"
+msgstr "Kiinnitä kansio"
+
+msgid "Explorer'da aç"
+msgstr "Avaa Resurssienhallinnassa"

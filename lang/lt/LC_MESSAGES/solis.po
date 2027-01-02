@@ -3727,3 +3727,9 @@ msgstr "Jūsų uždarytos programos. Spustelėkite, kad atidarytumėte vėl."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Dar nieko neuždarėte"
+
+msgid "Klasör sabitle"
+msgstr "Prisegti aplanką"
+
+msgid "Explorer'da aç"
+msgstr "Atidaryti naršyklėje"

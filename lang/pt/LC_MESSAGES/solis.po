@@ -3727,3 +3727,9 @@ msgstr "Os aplicativos que você fechou. Clique para abrir de novo."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Nada fechado ainda"
+
+msgid "Klasör sabitle"
+msgstr "Fixar uma pasta"
+
+msgid "Explorer'da aç"
+msgstr "Abrir no Explorador"

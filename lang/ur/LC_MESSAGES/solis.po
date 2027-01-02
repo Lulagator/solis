@@ -3727,3 +3727,9 @@ msgstr "آپ کی بند کی ہوئی ایپس۔ دوبارہ کھولنے کے
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "ابھی تک کچھ بند نہیں کیا"
+
+msgid "Klasör sabitle"
+msgstr "فولڈر پن کریں"
+
+msgid "Explorer'da aç"
+msgstr "Explorer میں کھولیں"

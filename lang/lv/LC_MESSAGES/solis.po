@@ -3727,3 +3727,9 @@ msgstr "Jūsu aizvērtās lietotnes. Noklikšķiniet, lai atvērtu vēlreiz."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Vēl nekas nav aizvērts"
+
+msgid "Klasör sabitle"
+msgstr "Piespraust mapi"
+
+msgid "Explorer'da aç"
+msgstr "Atvērt pārlūkā"

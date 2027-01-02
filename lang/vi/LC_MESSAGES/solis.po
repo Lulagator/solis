@@ -3727,3 +3727,9 @@ msgstr "Các ứng dụng bạn đã đóng. Bấm để mở lại."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Chưa đóng gì cả"
+
+msgid "Klasör sabitle"
+msgstr "Ghim thư mục"
+
+msgid "Explorer'da aç"
+msgstr "Mở trong Explorer"

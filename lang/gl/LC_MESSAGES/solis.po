@@ -3727,3 +3727,9 @@ msgstr "As aplicacións que pechaches. Preme para abrilas de novo."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Aínda non pechaches nada"
+
+msgid "Klasör sabitle"
+msgstr "Fixar un cartafol"
+
+msgid "Explorer'da aç"
+msgstr "Abrir no Explorador"

@@ -3727,3 +3727,9 @@ msgstr "Appar du har stängt. Klicka för att öppna igen."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Inget stängt ännu"
+
+msgid "Klasör sabitle"
+msgstr "Fäst en mapp"
+
+msgid "Explorer'da aç"
+msgstr "Öppna i Utforskaren"

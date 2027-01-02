@@ -3727,3 +3727,9 @@ msgstr "Apps, du har lukket. Klik for at åbne igen."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Du har ikke lukket noget endnu"
+
+msgid "Klasör sabitle"
+msgstr "Fastgør mappe"
+
+msgid "Explorer'da aç"
+msgstr "Åbn i Stifinder"

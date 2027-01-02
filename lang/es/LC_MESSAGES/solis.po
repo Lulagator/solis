@@ -3727,3 +3727,9 @@ msgstr "Las aplicaciones que has cerrado. Haz clic para volver a abrirlas."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Aún no has cerrado nada"
+
+msgid "Klasör sabitle"
+msgstr "Anclar una carpeta"
+
+msgid "Explorer'da aç"
+msgstr "Abrir en el Explorador"

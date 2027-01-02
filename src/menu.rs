@@ -751,6 +751,7 @@ fn general_items(app: &App) -> Vec<Item> {
     }
     items.extend([
         item("\u{E8B7}", tr("Yeni klasör"), crate::folders::create),
+        item("\u{E718}", tr("Klasör sabitle"), |_| crate::dirs::pin()),
         item("\u{E748}", tr("Profiller"), |app| app.menu.show_page(Some(general_items), profile_items(app))).page(),
         item("\u{E90D}", tr("Pencere düzenleri"), |app| app.menu.show_page(Some(general_items), scene_items(app))).page(),
         item("\u{E9D9}", tr("Görev Yöneticisi"), |_| launch("taskmgr.exe")),
@@ -788,6 +789,9 @@ fn hidden_app_items(app: &App) -> Vec<Item> {
 }
 
 pub fn program_items(app: &App, program: &str, window: Option<HWND>) -> Vec<Item> {
+    if let Some(path) = program.strip_prefix(crate::dirs::PREFIX) {
+        return crate::dirs::pin_items(app, program, path);
+    }
     let mut items = Vec::new();
     let known = crate::folders::can_hold(program);
     // Dosyası olmayan mağaza uygulamalarının klasörü açılamaz.

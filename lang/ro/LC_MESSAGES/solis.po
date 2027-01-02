@@ -3727,3 +3727,9 @@ msgstr "Aplicațiile pe care le-ați închis. Clic pentru a le redeschide."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Nu ați închis încă nimic"
+
+msgid "Klasör sabitle"
+msgstr "Fixează un folder"
+
+msgid "Explorer'da aç"
+msgstr "Deschide în Explorer"

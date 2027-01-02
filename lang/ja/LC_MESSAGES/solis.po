@@ -3727,3 +3727,9 @@ msgstr "閉じたアプリです。クリックすると再び開きます。"
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "まだ何も閉じていません"
+
+msgid "Klasör sabitle"
+msgstr "フォルダーをピン留め"
+
+msgid "Explorer'da aç"
+msgstr "エクスプローラーで開く"

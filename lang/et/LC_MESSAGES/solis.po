@@ -3727,3 +3727,9 @@ msgstr "Sinu suletud rakendused. Klõpsa, et uuesti avada."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Midagi pole veel suletud"
+
+msgid "Klasör sabitle"
+msgstr "Kinnita kaust"
+
+msgid "Explorer'da aç"
+msgstr "Ava Exploreris"

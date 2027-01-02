@@ -3727,3 +3727,9 @@ msgstr "Itxi dituzun aplikazioak. Egin klik berriro irekitzeko."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Oraindik ez duzu ezer itxi"
+
+msgid "Klasör sabitle"
+msgstr "Ainguratu karpeta"
+
+msgid "Explorer'da aç"
+msgstr "Ireki arakatzailean"

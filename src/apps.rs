@@ -347,7 +347,10 @@ thread_local! {
 /// Sabitlenmiş programın simgesini okur; Windows veremezse (açılışın yoğunluğu, süren
 /// bir güncelleme) `FACE_RETRY` aralıklarıyla yeniden dener.
 fn read_face(program: String, tried: usize) {
-    crate::catalog::icons(vec![program], move |program, pixels| {
+    // Sabitlenen klasörün simgesi yolundan okunur, kayıt yine kendi adıyla durur.
+    let path = program.strip_prefix(crate::dirs::PREFIX).unwrap_or(&program).to_owned();
+    crate::catalog::icons(vec![path], move |_, pixels| {
+        let program = program.clone();
         // Uygulamanın geri kalanı beklenmez: bar ondan önce görünür.
         let _ = slint::invoke_from_event_loop(move || match pixels {
             Some(pixels) => with(|apps| {

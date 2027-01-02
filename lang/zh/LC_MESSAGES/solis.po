@@ -3727,3 +3727,9 @@ msgstr "你关闭过的应用。点击即可重新打开。"
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "还没有关闭任何应用"
+
+msgid "Klasör sabitle"
+msgstr "固定文件夹"
+
+msgid "Explorer'da aç"
+msgstr "在资源管理器中打开"

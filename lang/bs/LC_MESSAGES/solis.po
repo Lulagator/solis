@@ -3727,3 +3727,9 @@ msgstr "Aplikacije koje ste zatvorili. Kliknite za ponovno otvaranje."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Još ništa niste zatvorili"
+
+msgid "Klasör sabitle"
+msgstr "Prikači folder"
+
+msgid "Explorer'da aç"
+msgstr "Otvori u Exploreru"

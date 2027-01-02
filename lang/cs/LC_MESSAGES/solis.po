@@ -3727,3 +3727,9 @@ msgstr "Aplikace, které jste zavřeli. Kliknutím je znovu otevřete."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Zatím jste nic nezavřeli"
+
+msgid "Klasör sabitle"
+msgstr "Připnout složku"
+
+msgid "Explorer'da aç"
+msgstr "Otevřít v Průzkumníkovi"

@@ -3727,3 +3727,9 @@ msgstr "Aplikacionet që keni mbyllur. Klikoni për t’i rihapur."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Ende s’keni mbyllur gjë"
+
+msgid "Klasör sabitle"
+msgstr "Gozhdo një dosje"
+
+msgid "Explorer'da aç"
+msgstr "Hape në Explorer"

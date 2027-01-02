@@ -3727,3 +3727,9 @@ msgstr "Ձեր փակած ծրագրերը։ Սեղմեք՝ նորից բացե�
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Դեռ ոչինչ չեք փակել"
+
+msgid "Klasör sabitle"
+msgstr "Ամրացնել թղթապանակ"
+
+msgid "Explorer'da aç"
+msgstr "Բացել Explorer-ում"

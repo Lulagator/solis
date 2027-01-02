@@ -3727,3 +3727,9 @@ msgstr "닫은 앱입니다. 클릭하면 다시 열립니다."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "아직 닫은 항목이 없습니다"
+
+msgid "Klasör sabitle"
+msgstr "폴더 고정"
+
+msgid "Explorer'da aç"
+msgstr "탐색기에서 열기"

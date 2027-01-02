@@ -3727,3 +3727,9 @@ msgstr "Bağladığınız tətbiqlər. Yenidən açmaq üçün klikləyin."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Hələ heç nə bağlamamısınız"
+
+msgid "Klasör sabitle"
+msgstr "Qovluq sancaqla"
+
+msgid "Explorer'da aç"
+msgstr "Explorer-də aç"

@@ -3727,3 +3727,9 @@ msgstr "Mga app na isinara mo. I-click para buksan muli."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Wala ka pang isinara"
+
+msgid "Klasör sabitle"
+msgstr "Mag-pin ng folder"
+
+msgid "Explorer'da aç"
+msgstr "Buksan sa Explorer"

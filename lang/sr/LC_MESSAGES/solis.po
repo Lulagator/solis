@@ -3727,3 +3727,9 @@ msgstr "Апликације које сте затворили. Кликнит�
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Још ништа нисте затворили"
+
+msgid "Klasör sabitle"
+msgstr "Закачи фасциклу"
+
+msgid "Explorer'da aç"
+msgstr "Отвори у Explorer-у"

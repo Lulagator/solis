@@ -3727,3 +3727,9 @@ msgstr "আপনার বন্ধ করা অ্যাপ। আবার �
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "এখনও কিছু বন্ধ করেননি"
+
+msgid "Klasör sabitle"
+msgstr "ফোল্ডার পিন করুন"
+
+msgid "Explorer'da aç"
+msgstr "Explorer-এ খুলুন"

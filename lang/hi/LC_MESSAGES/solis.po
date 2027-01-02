@@ -3727,3 +3727,9 @@ msgstr "आपके बंद किए ऐप। दोबारा खोल�
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "अभी तक कुछ बंद नहीं किया"
+
+msgid "Klasör sabitle"
+msgstr "फ़ोल्डर पिन करें"
+
+msgid "Explorer'da aç"
+msgstr "Explorer में खोलें"

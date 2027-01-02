@@ -3727,3 +3727,9 @@ msgstr "برنامه‌هایی که بسته‌اید. برای باز کردن
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "هنوز چیزی نبسته‌اید"
+
+msgid "Klasör sabitle"
+msgstr "سنجاق کردن پوشه"
+
+msgid "Explorer'da aç"
+msgstr "باز کردن در Explorer"

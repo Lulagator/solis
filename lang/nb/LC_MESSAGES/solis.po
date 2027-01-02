@@ -3727,3 +3727,9 @@ msgstr "Apper du har lukket. Klikk for å åpne igjen."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Ingenting lukket ennå"
+
+msgid "Klasör sabitle"
+msgstr "Fest en mappe"
+
+msgid "Explorer'da aç"
+msgstr "Åpne i Utforsker"

@@ -3727,3 +3727,9 @@ msgstr "Les aplicacions que has tancat. Feu clic per tornar-les a obrir."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Encara no has tancat res"
+
+msgid "Klasör sabitle"
+msgstr "Fixa una carpeta"
+
+msgid "Explorer'da aç"
+msgstr "Obre a l’Explorador"

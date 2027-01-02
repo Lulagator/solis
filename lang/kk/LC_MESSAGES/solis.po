@@ -3727,3 +3727,9 @@ msgstr "Сіз жапқан қолданбалар. Қайта ашу үшін �
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Әлі ештеңе жаппадыңыз"
+
+msgid "Klasör sabitle"
+msgstr "Қалтаны бекіту"
+
+msgid "Explorer'da aç"
+msgstr "Explorer-де ашу"

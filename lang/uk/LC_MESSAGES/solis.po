@@ -3727,3 +3727,9 @@ msgstr "Закриті вами програми. Клацніть, щоб ві�
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Ви ще нічого не закривали"
+
+msgid "Klasör sabitle"
+msgstr "Закріпити папку"
+
+msgid "Explorer'da aç"
+msgstr "Відкрити в Провіднику"

@@ -3727,3 +3727,9 @@ msgstr "Aplikacije, ki ste jih zaprli. Kliknite za ponovno odpiranje."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Nič še niste zaprli"
+
+msgid "Klasör sabitle"
+msgstr "Pripni mapo"
+
+msgid "Explorer'da aç"
+msgstr "Odpri v Raziskovalcu"

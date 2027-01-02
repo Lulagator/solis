@@ -3727,3 +3727,9 @@ msgstr "Apps die je hebt gesloten. Klik om opnieuw te openen."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Nog niets gesloten"
+
+msgid "Klasör sabitle"
+msgstr "Map vastmaken"
+
+msgid "Explorer'da aç"
+msgstr "Openen in Verkenner"

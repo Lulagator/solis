@@ -3727,3 +3727,9 @@ msgstr "אפליקציות שסגרת. לחצו כדי לפתוח שוב."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "עדיין לא סגרת כלום"
+
+msgid "Klasör sabitle"
+msgstr "הצמדת תיקייה"
+
+msgid "Explorer'da aç"
+msgstr "פתיחה בסייר"

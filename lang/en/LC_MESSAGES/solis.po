@@ -3727,3 +3727,9 @@ msgstr "Apps you have closed. Click to open one again."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Nothing closed yet"
+
+msgid "Klasör sabitle"
+msgstr "Pin a folder"
+
+msgid "Explorer'da aç"
+msgstr "Open in Explorer"

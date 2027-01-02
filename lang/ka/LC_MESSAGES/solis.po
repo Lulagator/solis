@@ -3727,3 +3727,9 @@ msgstr "თქვენ მიერ დახურული აპები. �
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "ჯერ არაფერი დაგიხურავთ"
+
+msgid "Klasör sabitle"
+msgstr "საქაღალდის მიმაგრება"
+
+msgid "Explorer'da aç"
+msgstr "Explorer-ში გახსნა"

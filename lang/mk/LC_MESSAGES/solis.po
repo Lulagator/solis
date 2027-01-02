@@ -3727,3 +3727,9 @@ msgstr "Апликациите што сте ги затвориле. Кликн
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Сè уште ништо не сте затвориле"
+
+msgid "Klasör sabitle"
+msgstr "Прикачи папка"
+
+msgid "Explorer'da aç"
+msgstr "Отвори во Explorer"

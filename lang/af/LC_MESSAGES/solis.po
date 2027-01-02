@@ -3727,3 +3727,9 @@ msgstr "Programme wat jy toegemaak het. Klik om weer oop te maak."
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "Nog niks toegemaak nie"
+
+msgid "Klasör sabitle"
+msgstr "Maak vouer vas"
+
+msgid "Explorer'da aç"
+msgstr "Maak in Verkenner oop"

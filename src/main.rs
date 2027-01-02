@@ -26,6 +26,7 @@ mod arrivals;
 mod backup;
 mod codes;
 mod desktops;
+mod dirs;
 mod play;
 mod qr;
 mod scan;
@@ -1477,6 +1478,9 @@ fn on_key(action: keys::Action) {
 /// Dosya, klasör, program veya `ms-settings:` gibi bir adres açar.
 fn launch(what: &str) {
     with_app(App::make_way);
+    if let Some(path) = what.strip_prefix(dirs::PREFIX) {
+        return dirs::open(path.to_owned());
+    }
     // Ekran alıntısı, Görev Yöneticisi ve Dosya Gezgini'nin yerine başkası seçilmiş olabilir.
     let own = with_app(|app| app.tools.choice.get().instead(what, |path| path.is_file())).flatten();
     search::open(own.as_deref().unwrap_or(what), false);
@@ -1487,6 +1491,8 @@ fn launch(what: &str) {
 fn launch_in_turn(programs: Vec<String>) {
     with_app(App::make_way);
     let programs = programs.into_iter().map(|what| {
+        // Toplu açışta klasörün listesi değil kendisi açılır.
+        let what = what.strip_prefix(dirs::PREFIX).map(str::to_owned).unwrap_or(what);
         let own = with_app(|app| app.tools.choice.get().instead(&what, |path| path.is_file())).flatten();
         own.map_or(what, |own| own.to_owned())
     });

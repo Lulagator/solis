@@ -3727,3 +3727,9 @@ msgstr "التطبيقات التي أغلقتها. انقر لإعادة فتح
 
 msgid "Henüz bir şey kapatmadın"
 msgstr "لم تغلق شيئًا بعد"
+
+msgid "Klasör sabitle"
+msgstr "تثبيت مجلد"
+
+msgid "Explorer'da aç"
+msgstr "فتح في المستكشف"
