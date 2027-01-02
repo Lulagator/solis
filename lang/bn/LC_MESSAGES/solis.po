@@ -3715,3 +3715,6 @@ msgstr "{}টি অপেক্ষায়"
 
 msgid "Listeden kaldır"
 msgstr "সরান"
+
+msgid "Hepsini aç"
+msgstr "সব খুলুন"

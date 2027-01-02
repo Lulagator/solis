@@ -3715,3 +3715,6 @@ msgstr "Czeka: {}"
 
 msgid "Listeden kaldır"
 msgstr "Usuń"
+
+msgid "Hepsini aç"
+msgstr "Otwórz wszystkie"

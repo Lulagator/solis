@@ -3715,3 +3715,6 @@ msgstr "{} ta kutmoqda"
 
 msgid "Listeden kaldır"
 msgstr "Olib tashlash"
+
+msgid "Hepsini aç"
+msgstr "Hammasini ochish"

@@ -3715,3 +3715,6 @@ msgstr "Čaka: {}"
 
 msgid "Listeden kaldır"
 msgstr "Odstrani"
+
+msgid "Hepsini aç"
+msgstr "Odpri vse"

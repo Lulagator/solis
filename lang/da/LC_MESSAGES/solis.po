@@ -3715,3 +3715,6 @@ msgstr "{} venter"
 
 msgid "Listeden kaldır"
 msgstr "Fjern"
+
+msgid "Hepsini aç"
+msgstr "Åbn alle"

@@ -3715,3 +3715,6 @@ msgstr "Čeká: {}"
 
 msgid "Listeden kaldır"
 msgstr "Odebrat"
+
+msgid "Hepsini aç"
+msgstr "Otevřít vše"

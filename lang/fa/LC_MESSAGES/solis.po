@@ -3715,3 +3715,6 @@ msgstr "{} در انتظار"
 
 msgid "Listeden kaldır"
 msgstr "حذف"
+
+msgid "Hepsini aç"
+msgstr "باز کردن همه"

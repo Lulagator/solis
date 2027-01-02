@@ -3715,3 +3715,6 @@ msgstr "Ootel: {}"
 
 msgid "Listeden kaldır"
 msgstr "Eemalda"
+
+msgid "Hepsini aç"
+msgstr "Ava kõik"

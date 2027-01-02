@@ -3715,3 +3715,6 @@ msgstr "Սպասում են՝ {}"
 
 msgid "Listeden kaldır"
 msgstr "Հեռացնել"
+
+msgid "Hepsini aç"
+msgstr "Բացել բոլորը"

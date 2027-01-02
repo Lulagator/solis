@@ -29,6 +29,11 @@ pub fn minutes(now: &SYSTEMTIME) -> String {
     text(&time, len)
 }
 
+/// Gece yarısından beri geçen dakika, Windows'taki saat biçiminde.
+pub fn at(minute: u32) -> String {
+    minutes(&SYSTEMTIME { wYear: 2000, wMonth: 1, wDay: 1, wHour: (minute / 60 % 24) as u16, wMinute: (minute % 60) as u16, ..Default::default() })
+}
+
 /// Saniyesiyle, yine Windows'taki saat biçiminde.
 pub fn seconds(now: &SYSTEMTIME) -> String {
     let mut time = [0u16; 64];

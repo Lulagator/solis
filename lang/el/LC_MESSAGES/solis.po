@@ -3715,3 +3715,6 @@ msgstr "Σε αναμονή: {}"
 
 msgid "Listeden kaldır"
 msgstr "Αφαίρεση"
+
+msgid "Hepsini aç"
+msgstr "Άνοιγμα όλων"

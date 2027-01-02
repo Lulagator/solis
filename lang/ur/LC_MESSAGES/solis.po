@@ -3715,3 +3715,6 @@ msgstr "{} منتظر"
 
 msgid "Listeden kaldır"
 msgstr "ہٹائیں"
+
+msgid "Hepsini aç"
+msgstr "سب کھولیں"

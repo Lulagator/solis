@@ -156,7 +156,7 @@ fn inside_items(app: &App, program: &str, window: Option<HWND>) -> Vec<Item> {
 
 /// Bardaki klasöre sağ tıklanınca.
 pub fn items(app: &App, folder: &str, name: &str) -> Vec<Item> {
-    let [open_it, add, gone] = [folder.to_owned(), folder.to_owned(), folder.to_owned()];
+    let [open_it, add, all, gone] = [folder.to_owned(), folder.to_owned(), folder.to_owned(), folder.to_owned()];
     let mut items = vec![
         header(Default::default(), "\u{E8B7}", name),
         item("\u{E838}", tr("Aç ve adını değiştir"), move |app| {
@@ -167,8 +167,18 @@ pub fn items(app: &App, folder: &str, name: &str) -> Vec<Item> {
     if app.apps.folder_apps(folder).is_some_and(|(_, apps)| apps.len() < crate::apps::FOLDER_ROOM) {
         items.push(item("\u{E710}", tr("Uygulama ekle"), move |app| app.search.pick_for(app, &add)));
     }
+    if app.apps.folder_apps(folder).is_some_and(|(_, apps)| !apps.is_empty()) {
+        items.push(item("\u{E8A7}", tr("Hepsini aç"), move |app| open_all(app, &all)));
+    }
     items.push(item("\u{E8F4}", tr("Klasörü dağıt"), move |app| app.apps.dissolve(&gone)));
     items
+}
+
+/// Klasördeki her uygulama: kapalı olan başlar, açık olan öne gelir.
+fn open_all(app: &App, folder: &str) {
+    let Some((_, apps)) = app.apps.folder_apps(folder) else { return };
+    let closed = apps.iter().filter_map(|inside| app.apps.show_program(&inside.program)).collect();
+    crate::launch_in_turn(closed);
 }
 
 /// "Klasöre koy" sayfası.

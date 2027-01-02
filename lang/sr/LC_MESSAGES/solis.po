@@ -3715,3 +3715,6 @@ msgstr "На чекању: {}"
 
 msgid "Listeden kaldır"
 msgstr "Уклони"
+
+msgid "Hepsini aç"
+msgstr "Отвори све"

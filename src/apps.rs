@@ -918,6 +918,19 @@ impl Apps {
         }
     }
 
+    /// `open_program` gibi, ama açık pencereyi asla küçültmez.
+    /// Kapalıysa başlatılacak adı döner; başlatmak çağıranın işi.
+    pub fn show_program(&self, program: &str) -> Option<String> {
+        let mine = self.windows_of(program);
+        match by_recency().into_iter().find(|h| mine.contains(h)) {
+            Some(window) => {
+                popup::focus(window);
+                None
+            }
+            None => Some(newest(program)),
+        }
+    }
+
     /// Art arda gelen olayları tek yenilemede toplar.
     fn reload_soon(&self) {
         if !self.refresh.running() {

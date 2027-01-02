@@ -3715,3 +3715,6 @@ msgstr "Gaida: {}"
 
 msgid "Listeden kaldır"
 msgstr "Noņemt"
+
+msgid "Hepsini aç"
+msgstr "Atvērt visu"

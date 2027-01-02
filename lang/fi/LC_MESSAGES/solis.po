@@ -3715,3 +3715,6 @@ msgstr "Odottaa: {}"
 
 msgid "Listeden kaldır"
 msgstr "Poista"
+
+msgid "Hepsini aç"
+msgstr "Avaa kaikki"

@@ -3715,3 +3715,6 @@ msgstr "{} menunggu"
 
 msgid "Listeden kaldır"
 msgstr "Buang"
+
+msgid "Hepsini aç"
+msgstr "Buka semua"

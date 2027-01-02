@@ -3715,3 +3715,6 @@ msgstr "{} đang chờ"
 
 msgid "Listeden kaldır"
 msgstr "Gỡ"
+
+msgid "Hepsini aç"
+msgstr "Mở tất cả"

@@ -3715,3 +3715,6 @@ msgstr "Ожидают: {}"
 
 msgid "Listeden kaldır"
 msgstr "Убрать"
+
+msgid "Hepsini aç"
+msgstr "Открыть всё"

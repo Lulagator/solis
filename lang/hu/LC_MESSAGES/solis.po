@@ -3715,3 +3715,6 @@ msgstr "{} várakozik"
 
 msgid "Listeden kaldır"
 msgstr "Eltávolítás"
+
+msgid "Hepsini aç"
+msgstr "Összes megnyitása"

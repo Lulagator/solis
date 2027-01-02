@@ -3715,3 +3715,6 @@ msgstr "{} 件待機中"
 
 msgid "Listeden kaldır"
 msgstr "削除"
+
+msgid "Hepsini aç"
+msgstr "すべて開く"

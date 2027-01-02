@@ -3715,3 +3715,6 @@ msgstr "Чекаат: {}"
 
 msgid "Listeden kaldır"
 msgstr "Отстрани"
+
+msgid "Hepsini aç"
+msgstr "Отвори ги сите"

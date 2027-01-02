@@ -3715,3 +3715,6 @@ msgstr "Изчакващи: {}"
 
 msgid "Listeden kaldır"
 msgstr "Премахни"
+
+msgid "Hepsini aç"
+msgstr "Отвори всички"

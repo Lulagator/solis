@@ -3715,3 +3715,6 @@ msgstr "{} wag"
 
 msgid "Listeden kaldır"
 msgstr "Verwyder"
+
+msgid "Hepsini aç"
+msgstr "Maak alles oop"

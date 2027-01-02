@@ -913,7 +913,7 @@ impl Island {
                 TodoItem {
                     text: todo.text.as_str().into(),
                     done: todo.done,
-                    day: [date.map(|d| day_name(d, today)), todo.time.clone()].into_iter().flatten().collect::<Vec<_>>().join(" ").into(),
+                    day: [date.map(|d| day_name(d, today)), todo.minute().map(crate::system::at)].into_iter().flatten().collect::<Vec<_>>().join(" ").into(),
                     late: !todo.done && date.is_some_and(|d| d < today),
                 }
             })
@@ -957,7 +957,7 @@ impl Island {
     fn next_todo(&self, now: u32) -> Option<String> {
         let today = Date::today();
         let todos = self.todos.borrow();
-        todos.of_day(today, today).into_iter().map(|i| &todos.items()[i]).filter(|t| !t.done && t.date() == Some(today) && t.minute() >= Some(now)).find_map(|t| Some(format!("{} {}", t.time.as_deref()?, t.text)))
+        todos.of_day(today, today).into_iter().map(|i| &todos.items()[i]).filter(|t| !t.done && t.date() == Some(today) && t.minute() >= Some(now)).find_map(|t| Some(format!("{} {}", crate::system::at(t.minute()?), t.text)))
     }
 
     /// Önce sıradaki saatli iş, yoksa kalan işler, o da yoksa hava.
@@ -965,8 +965,8 @@ impl Island {
         let today = Date::today();
         let todos = self.todos.borrow();
         let left: Vec<_> = todos.of_day(today, today).into_iter().map(|i| &todos.items()[i]).filter(|t| !t.done).collect();
-        if let Some((time, todo)) = left.iter().filter(|t| t.date() == Some(today) && t.minute() >= Some(now)).find_map(|t| Some((t.time.as_deref()?, t))) {
-            return format!("{time} {}", todo.text);
+        if let Some((time, todo)) = left.iter().filter(|t| t.date() == Some(today) && t.minute() >= Some(now)).find_map(|t| Some((t.minute()?, t))) {
+            return format!("{} {}", crate::system::at(time), todo.text);
         }
         match (left.len(), forecast) {
             (0, Some(f)) => format!("{} {}", weather::degrees(f.temperature), f.text),

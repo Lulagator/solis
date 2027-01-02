@@ -3715,3 +3715,6 @@ msgstr "ელოდება: {}"
 
 msgid "Listeden kaldır"
 msgstr "ამოშლა"
+
+msgid "Hepsini aç"
+msgstr "ყველას გახსნა"

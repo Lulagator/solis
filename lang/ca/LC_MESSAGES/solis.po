@@ -3715,3 +3715,6 @@ msgstr "Esperant: {}"
 
 msgid "Listeden kaldır"
 msgstr "Elimina"
+
+msgid "Hepsini aç"
+msgstr "Obre-ho tot"

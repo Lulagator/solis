@@ -3715,3 +3715,6 @@ msgstr "{} naghihintay"
 
 msgid "Listeden kaldır"
 msgstr "Alisin"
+
+msgid "Hepsini aç"
+msgstr "Buksan lahat"

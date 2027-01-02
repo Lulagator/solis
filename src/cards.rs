@@ -192,7 +192,7 @@ impl Cards {
             let today = Date::today();
             let found = crate::when::read(&text, today, almanac::minute_of_day());
             let day = found.day.or(found.minute.map(|_| today)).map(|d| crate::island::day_name(d, today));
-            let time = found.minute.map(|m| format!("{:02}:{:02}", m / 60, m % 60));
+            let time = found.minute.map(crate::system::at);
             [day, time].into_iter().flatten().collect::<Vec<_>>().join(" ").into()
         });
         data.on_card_scrolled(|card, by| {
@@ -1036,7 +1036,7 @@ impl Cards {
         let day = found.day.unwrap_or(today);
         app.island.change_todos(|todos| todos.remind(&title, day, minute));
         self.refresh_only(app, &[Card::Agenda]);
-        format!("{} {:02}:{:02}", crate::island::day_name(day, today), minute / 60, minute % 60)
+        format!("{} {}", crate::island::day_name(day, today), crate::system::at(minute))
     }
 
     fn agenda_index(&self, app: &App, row: usize) -> Option<usize> {
@@ -1055,7 +1055,7 @@ impl Cards {
                     let todo = &todos.items()[i];
                     let late = !todo.done && todo.date().is_some_and(|d| d < today);
                     Line {
-                        value: todo.time.clone().unwrap_or_default().into(),
+                        value: todo.minute().map(crate::system::at).unwrap_or_default().into(),
                         detail: todo.date().filter(|_| late).map(|d| crate::island::day_name(d, today)).unwrap_or_default().into(),
                         share: todo.minute().filter(|_| !late).map_or(-1.0, |m| m as f32 / 1440.0),
                         on: todo.done,

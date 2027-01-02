@@ -3715,3 +3715,6 @@ msgstr "Laukiama: {}"
 
 msgid "Listeden kaldır"
 msgstr "Pašalinti"
+
+msgid "Hepsini aç"
+msgstr "Atidaryti viską"

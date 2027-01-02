@@ -3715,3 +3715,6 @@ msgstr "{} zain"
 
 msgid "Listeden kaldır"
 msgstr "Kendu"
+
+msgid "Hepsini aç"
+msgstr "Ireki guztiak"

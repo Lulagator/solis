@@ -100,7 +100,7 @@ pub fn when(seconds: i64) -> String {
         }
     }
     let date = Date::new(local.wYear as i32, local.wMonth as u32, local.wDay as u32);
-    if date == Date::today() { format!("{:02}:{:02}", local.wHour, local.wMinute) } else { date.format("d MMM") }
+    if date == Date::today() { crate::system::minutes(&local) } else { date.format("d MMM") }
 }
 
 /// Ayın takvim sayfası: pazartesiyle başlayan 6 hafta.

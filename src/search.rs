@@ -1232,6 +1232,18 @@ pub fn open(what: &str, admin: bool) {
     crate::catalog::worker(move || open_now(&what, admin));
 }
 
+/// Hepsini tek iş parçacığında, biri bitmeden ötekine geçmeden açar.
+pub fn open_in_turn(all: Vec<String>) {
+    crate::catalog::worker(move || {
+        for (at, what) in all.iter().enumerate() {
+            if at > 0 {
+                std::thread::sleep(std::time::Duration::from_millis(700));
+            }
+            open_now(what, false);
+        }
+    });
+}
+
 /// Windows cevap verene kadar bekler. Arama kutusu öne geçme hakkını kapanmadan
 /// önce yeni pencereye böyle devreder.
 fn open_now(what: &str, admin: bool) {

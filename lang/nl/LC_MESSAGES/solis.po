@@ -3715,3 +3715,6 @@ msgstr "{} wachtend"
 
 msgid "Listeden kaldır"
 msgstr "Verwijderen"
+
+msgid "Hepsini aç"
+msgstr "Alles openen"

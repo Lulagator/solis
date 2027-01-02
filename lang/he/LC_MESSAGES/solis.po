@@ -3715,3 +3715,6 @@ msgstr "{} ממתינים"
 
 msgid "Listeden kaldır"
 msgstr "הסרה"
+
+msgid "Hepsini aç"
+msgstr "פתח הכול"

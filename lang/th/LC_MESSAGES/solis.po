@@ -3715,3 +3715,6 @@ msgstr "รออยู่ {} รายการ"
 
 msgid "Listeden kaldır"
 msgstr "นำออก"
+
+msgid "Hepsini aç"
+msgstr "เปิดทั้งหมด"

@@ -3715,3 +3715,6 @@ msgstr "În așteptare: {}"
 
 msgid "Listeden kaldır"
 msgstr "Elimină"
+
+msgid "Hepsini aç"
+msgstr "Deschide tot"

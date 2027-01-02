@@ -1482,6 +1482,17 @@ fn launch(what: &str) {
     search::open(own.as_deref().unwrap_or(what), false);
 }
 
+/// Birkaç programı sırayla başlatır: aynı anda istenince Windows mağaza
+/// uygulamalarını (Paint gibi) açamayabiliyor.
+fn launch_in_turn(programs: Vec<String>) {
+    with_app(App::make_way);
+    let programs = programs.into_iter().map(|what| {
+        let own = with_app(|app| app.tools.choice.get().instead(&what, |path| path.is_file())).flatten();
+        own.map_or(what, |own| own.to_owned())
+    });
+    search::open_in_turn(programs.collect());
+}
+
 fn lock() {
     if let Err(e) = unsafe { windows::Win32::System::Shutdown::LockWorkStation() } {
         log(&format!("bilgisayar kilitlenemedi: {e}"));

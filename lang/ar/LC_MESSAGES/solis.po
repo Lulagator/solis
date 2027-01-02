@@ -3715,3 +3715,6 @@ msgstr "قيد الانتظار: {}"
 
 msgid "Listeden kaldır"
 msgstr "إزالة"
+
+msgid "Hepsini aç"
+msgstr "فتح الكل"

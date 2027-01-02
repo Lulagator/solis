@@ -3715,3 +3715,6 @@ msgstr "Agardando: {}"
 
 msgid "Listeden kaldır"
 msgstr "Quitar"
+
+msgid "Hepsini aç"
+msgstr "Abrir todo"
