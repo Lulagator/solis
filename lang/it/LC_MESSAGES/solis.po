@@ -3733,3 +3733,12 @@ msgstr "Aggiungi una cartella"
 
 msgid "Explorer'da aç"
 msgstr "Apri in Esplora file"
+
+msgid "Yenilikler"
+msgstr "Novità"
+
+msgid "Her sürümde neler değişti."
+msgstr "Cosa è cambiato in ogni versione."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Aggiornato alla {}"

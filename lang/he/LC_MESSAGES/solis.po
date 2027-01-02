@@ -3733,3 +3733,12 @@ msgstr "הצמדת תיקייה"
 
 msgid "Explorer'da aç"
 msgstr "פתיחה בסייר"
+
+msgid "Yenilikler"
+msgstr "מה חדש"
+
+msgid "Her sürümde neler değişti."
+msgstr "מה השתנה בכל גרסה."
+
+msgid "{} sürümüne güncellendi"
+msgstr "עודכן לגרסה {}"

@@ -3733,3 +3733,12 @@ msgstr "釘選資料夾"
 
 msgid "Explorer'da aç"
 msgstr "在檔案總管中開啟"
+
+msgid "Yenilikler"
+msgstr "新功能"
+
+msgid "Her sürümde neler değişti."
+msgstr "各版本的變更內容。"
+
+msgid "{} sürümüne güncellendi"
+msgstr "已更新至 {}"

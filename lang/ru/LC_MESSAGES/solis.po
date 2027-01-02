@@ -3733,3 +3733,12 @@ msgstr "Закрепить папку"
 
 msgid "Explorer'da aç"
 msgstr "Открыть в Проводнике"
+
+msgid "Yenilikler"
+msgstr "Что нового"
+
+msgid "Her sürümde neler değişti."
+msgstr "Что изменилось в каждой версии."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Обновлено до {}"

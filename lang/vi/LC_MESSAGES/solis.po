@@ -3733,3 +3733,12 @@ msgstr "Ghim thư mục"
 
 msgid "Explorer'da aç"
 msgstr "Mở trong Explorer"
+
+msgid "Yenilikler"
+msgstr "Có gì mới"
+
+msgid "Her sürümde neler değişti."
+msgstr "Những thay đổi trong từng phiên bản."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Đã cập nhật lên {}"

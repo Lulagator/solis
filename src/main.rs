@@ -135,6 +135,7 @@ mod usage;
 mod watch;
 mod weather;
 mod welcome;
+mod whatsnew;
 mod widgets;
 mod when;
 mod wifi;
@@ -541,6 +542,7 @@ async fn setup(dir: PathBuf) -> Result<(), Box<dyn Error>> {
         app.sync_corner();
         app.sync_autostart();
         app.updater.start();
+        whatsnew::announce(first);
         app.tools.start();
         app.tiles.devices_changed(app);
         app.island.update_todos();

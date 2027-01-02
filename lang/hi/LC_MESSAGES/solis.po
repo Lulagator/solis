@@ -3733,3 +3733,12 @@ msgstr "फ़ोल्डर पिन करें"
 
 msgid "Explorer'da aç"
 msgstr "Explorer में खोलें"
+
+msgid "Yenilikler"
+msgstr "नया क्या है"
+
+msgid "Her sürümde neler değişti."
+msgstr "हर संस्करण में क्या बदला।"
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} पर अपडेट किया गया"

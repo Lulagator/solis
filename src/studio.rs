@@ -16,7 +16,7 @@ use crate::layout::Layout;
 use crate::ramp::{self, Dot, Ramp};
 use crate::themes::{Accent, Shape, Style, Surface, Theme};
 use crate::widgets::{GROUPS, Kind};
-use crate::{App, Bead, RampDot, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
+use crate::{App, Bead, NoteLine, RampDot, VersionNotes, Studio, SwitchCard, ThemeCard, change_config, popup, quick, with_app};
 
 const SIZE: (f32, f32) = (820.0, 470.0);
 /// Geri alınabilen adım sayısı.
@@ -32,10 +32,11 @@ pub enum Page {
     Keys,
     Main,
     Links,
+    Notes,
 }
 
 impl Page {
-    pub const ALL: [Self; 7] = [Self::Widgets, Self::Look, Self::Bar, Self::News, Self::Keys, Self::Main, Self::Links];
+    pub const ALL: [Self; 8] = [Self::Widgets, Self::Look, Self::Bar, Self::News, Self::Keys, Self::Main, Self::Links, Self::Notes];
 
     pub fn face(self) -> (&'static str, &'static str) {
         match self {
@@ -46,6 +47,7 @@ impl Page {
             Self::Keys => ("\u{E765}", tr("Kısayollar")),
             Self::Main => ("\u{E713}", tr("Genel")),
             Self::Links => ("\u{E71B}", tr("Bağlantılar")),
+            Self::Notes => ("\u{E789}", tr("Yenilikler")),
         }
     }
 }
@@ -218,6 +220,11 @@ impl StudioBox {
         popup::prepare(hwnd, false);
         crate::glass::watch(hwnd, &ui);
         ui.set_groups(list(beads()));
+        let notes = crate::whatsnew::versions().into_iter().map(|version| VersionNotes {
+            number: version.number.into(),
+            lines: list(version.lines.into_iter().map(|(text, bullet)| NoteLine { text: text.into(), bullet }).collect()),
+        });
+        ui.set_versions(list(notes.collect()));
         ui.on_drag_started(|row| _ = with_app(|app| app.board.drag_started(Kind::ALL[row as usize], true)));
         ui.on_drag_moved(|| _ = with_app(|app| app.board.drag_moved()));
         ui.on_drag_ended(|| _ = with_app(|app| app.board.drag_ended()));

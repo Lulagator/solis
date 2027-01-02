@@ -3733,3 +3733,12 @@ msgstr "فولڈر پن کریں"
 
 msgid "Explorer'da aç"
 msgstr "Explorer میں کھولیں"
+
+msgid "Yenilikler"
+msgstr "نیا کیا ہے"
+
+msgid "Her sürümde neler değişti."
+msgstr "ہر ورژن میں کیا بدلا۔"
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} پر اپ ڈیٹ ہو گیا"

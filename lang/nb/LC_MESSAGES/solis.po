@@ -3733,3 +3733,12 @@ msgstr "Fest en mappe"
 
 msgid "Explorer'da aç"
 msgstr "Åpne i Utforsker"
+
+msgid "Yenilikler"
+msgstr "Nyheter"
+
+msgid "Her sürümde neler değişti."
+msgstr "Hva som er endret i hver versjon."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Oppdatert til {}"

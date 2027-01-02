@@ -3733,3 +3733,12 @@ msgstr "Ordner anheften"
 
 msgid "Explorer'da aç"
 msgstr "Im Explorer öffnen"
+
+msgid "Yenilikler"
+msgstr "Neuigkeiten"
+
+msgid "Her sürümde neler değişti."
+msgstr "Was sich in jeder Version geändert hat."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Auf {} aktualisiert"

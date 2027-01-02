@@ -3733,3 +3733,12 @@ msgstr "Anclar una carpeta"
 
 msgid "Explorer'da aç"
 msgstr "Abrir en el Explorador"
+
+msgid "Yenilikler"
+msgstr "Novedades"
+
+msgid "Her sürümde neler değişti."
+msgstr "Qué cambió en cada versión."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Actualizado a la {}"

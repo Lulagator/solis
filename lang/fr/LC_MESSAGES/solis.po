@@ -3733,3 +3733,12 @@ msgstr "Épingler un dossier"
 
 msgid "Explorer'da aç"
 msgstr "Ouvrir dans l’Explorateur"
+
+msgid "Yenilikler"
+msgstr "Nouveautés"
+
+msgid "Her sürümde neler değişti."
+msgstr "Ce qui a changé dans chaque version."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Mis à jour vers la version {}"

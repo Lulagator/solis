@@ -3733,3 +3733,12 @@ msgstr "Kiinnitä kansio"
 
 msgid "Explorer'da aç"
 msgstr "Avaa Resurssienhallinnassa"
+
+msgid "Yenilikler"
+msgstr "Uutta"
+
+msgid "Her sürümde neler değişti."
+msgstr "Mikä muuttui kussakin versiossa."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Päivitetty versioon {}"

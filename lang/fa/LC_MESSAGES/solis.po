@@ -3733,3 +3733,12 @@ msgstr "سنجاق کردن پوشه"
 
 msgid "Explorer'da aç"
 msgstr "باز کردن در Explorer"
+
+msgid "Yenilikler"
+msgstr "تازه‌ها"
+
+msgid "Her sürümde neler değişti."
+msgstr "آنچه در هر نسخه تغییر کرد."
+
+msgid "{} sürümüne güncellendi"
+msgstr "به {} به‌روزرسانی شد"

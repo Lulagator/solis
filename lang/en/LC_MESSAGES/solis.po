@@ -3733,3 +3733,12 @@ msgstr "Pin a folder"
 
 msgid "Explorer'da aç"
 msgstr "Open in Explorer"
+
+msgid "Yenilikler"
+msgstr "What's new"
+
+msgid "Her sürümde neler değişti."
+msgstr "What changed in each version."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Updated to {}"

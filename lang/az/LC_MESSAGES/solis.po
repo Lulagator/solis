@@ -3733,3 +3733,12 @@ msgstr "Qovluq sancaqla"
 
 msgid "Explorer'da aç"
 msgstr "Explorer-də aç"
+
+msgid "Yenilikler"
+msgstr "Yeniliklər"
+
+msgid "Her sürümde neler değişti."
+msgstr "Hər versiyada nə dəyişib."
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} versiyasına yeniləndi"

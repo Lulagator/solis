@@ -3733,3 +3733,12 @@ msgstr "폴더 고정"
 
 msgid "Explorer'da aç"
 msgstr "탐색기에서 열기"
+
+msgid "Yenilikler"
+msgstr "새로운 기능"
+
+msgid "Her sürümde neler değişti."
+msgstr "버전별 변경 사항입니다."
+
+msgid "{} sürümüne güncellendi"
+msgstr "{}(으)로 업데이트됨"

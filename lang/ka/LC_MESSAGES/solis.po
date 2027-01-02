@@ -3733,3 +3733,12 @@ msgstr "საქაღალდის მიმაგრება"
 
 msgid "Explorer'da aç"
 msgstr "Explorer-ში გახსნა"
+
+msgid "Yenilikler"
+msgstr "რა არის ახალი"
+
+msgid "Her sürümde neler değişti."
+msgstr "რა შეიცვალა თითოეულ ვერსიაში."
+
+msgid "{} sürümüne güncellendi"
+msgstr "განახლდა {} ვერსიამდე"

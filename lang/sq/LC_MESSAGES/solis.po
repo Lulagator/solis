@@ -3733,3 +3733,12 @@ msgstr "Gozhdo një dosje"
 
 msgid "Explorer'da aç"
 msgstr "Hape në Explorer"
+
+msgid "Yenilikler"
+msgstr "Çfarë ka të re"
+
+msgid "Her sürümde neler değişti."
+msgstr "Çfarë ndryshoi në çdo version."
+
+msgid "{} sürümüne güncellendi"
+msgstr "U përditësua në {}"

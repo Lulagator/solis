@@ -3733,3 +3733,12 @@ msgstr "Fixar un cartafol"
 
 msgid "Explorer'da aç"
 msgstr "Abrir no Explorador"
+
+msgid "Yenilikler"
+msgstr "Novidades"
+
+msgid "Her sürümde neler değişti."
+msgstr "Que cambiou en cada versión."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Actualizado á {}"

@@ -3733,3 +3733,12 @@ msgstr "Fixa una carpeta"
 
 msgid "Explorer'da aç"
 msgstr "Obre a l’Explorador"
+
+msgid "Yenilikler"
+msgstr "Novetats"
+
+msgid "Her sürümde neler değişti."
+msgstr "Què ha canviat a cada versió."
+
+msgid "{} sürümüne güncellendi"
+msgstr "S'ha actualitzat a la {}"

@@ -3733,3 +3733,12 @@ msgstr "Map vastmaken"
 
 msgid "Explorer'da aç"
 msgstr "Openen in Verkenner"
+
+msgid "Yenilikler"
+msgstr "Wat is er nieuw"
+
+msgid "Her sürümde neler değişti."
+msgstr "Wat er in elke versie is veranderd."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Bijgewerkt naar {}"

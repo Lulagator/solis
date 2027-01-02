@@ -3733,3 +3733,12 @@ msgstr "تثبيت مجلد"
 
 msgid "Explorer'da aç"
 msgstr "فتح في المستكشف"
+
+msgid "Yenilikler"
+msgstr "ما الجديد"
+
+msgid "Her sürümde neler değişti."
+msgstr "ما الذي تغيّر في كل إصدار."
+
+msgid "{} sürümüne güncellendi"
+msgstr "تم التحديث إلى {}"

@@ -3733,3 +3733,12 @@ msgstr "Piespraust mapi"
 
 msgid "Explorer'da aç"
 msgstr "Atvērt pārlūkā"
+
+msgid "Yenilikler"
+msgstr "Kas jauns"
+
+msgid "Her sürümde neler değişti."
+msgstr "Kas mainījies katrā versijā."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Atjaunināts uz {}"

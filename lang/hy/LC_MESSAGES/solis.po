@@ -3733,3 +3733,12 @@ msgstr "Ամրացնել թղթապանակ"
 
 msgid "Explorer'da aç"
 msgstr "Բացել Explorer-ում"
+
+msgid "Yenilikler"
+msgstr "Ինչն է նոր"
+
+msgid "Her sürümde neler değişti."
+msgstr "Ինչ է փոխվել յուրաքանչյուր տարբերակում։"
+
+msgid "{} sürümüne güncellendi"
+msgstr "Թարմացվել է մինչև {}"

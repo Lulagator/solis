@@ -3733,3 +3733,12 @@ msgstr "Kinnita kaust"
 
 msgid "Explorer'da aç"
 msgstr "Ava Exploreris"
+
+msgid "Yenilikler"
+msgstr "Mis on uut"
+
+msgid "Her sürümde neler değişti."
+msgstr "Mis igas versioonis muutus."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Uuendatud versioonile {}"

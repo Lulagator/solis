@@ -3733,3 +3733,12 @@ msgstr "フォルダーをピン留め"
 
 msgid "Explorer'da aç"
 msgstr "エクスプローラーで開く"
+
+msgid "Yenilikler"
+msgstr "新着情報"
+
+msgid "Her sürümde neler değişti."
+msgstr "各バージョンの変更点です。"
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} に更新しました"

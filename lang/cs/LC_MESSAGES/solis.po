@@ -3733,3 +3733,12 @@ msgstr "Připnout složku"
 
 msgid "Explorer'da aç"
 msgstr "Otevřít v Průzkumníkovi"
+
+msgid "Yenilikler"
+msgstr "Co je nového"
+
+msgid "Her sürümde neler değişti."
+msgstr "Co se v jednotlivých verzích změnilo."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Aktualizováno na {}"

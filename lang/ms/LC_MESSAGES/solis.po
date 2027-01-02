@@ -3733,3 +3733,12 @@ msgstr "Semat folder"
 
 msgid "Explorer'da aç"
 msgstr "Buka dalam Explorer"
+
+msgid "Yenilikler"
+msgstr "Apa yang baharu"
+
+msgid "Her sürümde neler değişti."
+msgstr "Apa yang berubah dalam setiap versi."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Dikemas kini kepada {}"

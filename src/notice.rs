@@ -31,12 +31,14 @@ pub struct News {
     pub share: Option<f32>,
     pub action: Option<(&'static str, Action)>,
     pub stay: bool,
+    /// Alarm sayılmadan uzun durur.
+    pub long: bool,
 }
 
 /// Rengi söylenmeyen haber temanın vurgu renginde durur.
 impl Default for News {
     fn default() -> Self {
-        Self { glyph: "", program: None, name: String::new(), detail: String::new(), hue: -1.0, share: None, action: None, stay: false }
+        Self { glyph: "", program: None, name: String::new(), detail: String::new(), hue: -1.0, share: None, action: None, stay: false, long: false }
     }
 }
 
@@ -120,7 +122,7 @@ impl NoticeBox {
             return crate::log(&format!("haber gösterilemedi: {e}"));
         }
         self.ui.set_open(true);
-        self.timer.start(TimerMode::SingleShot, if news.stay { STAY } else { SHOWN }, || {
+        self.timer.start(TimerMode::SingleShot, if news.stay || news.long { STAY } else { SHOWN }, || {
             with_app(|app| app.notice.close());
         });
     }

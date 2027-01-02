@@ -3733,3 +3733,12 @@ msgstr "ปักหมุดโฟลเดอร์"
 
 msgid "Explorer'da aç"
 msgstr "เปิดใน Explorer"
+
+msgid "Yenilikler"
+msgstr "มีอะไรใหม่"
+
+msgid "Her sürümde neler değişti."
+msgstr "สิ่งที่เปลี่ยนไปในแต่ละเวอร์ชัน"
+
+msgid "{} sürümüne güncellendi"
+msgstr "อัปเดตเป็น {} แล้ว"

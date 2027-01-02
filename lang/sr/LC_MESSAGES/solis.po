@@ -3733,3 +3733,12 @@ msgstr "Закачи фасциклу"
 
 msgid "Explorer'da aç"
 msgstr "Отвори у Explorer-у"
+
+msgid "Yenilikler"
+msgstr "Шта је ново"
+
+msgid "Her sürümde neler değişti."
+msgstr "Шта се променило у свакој верзији."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Ажурирано на {}"

@@ -3733,3 +3733,12 @@ msgstr "Maak vouer vas"
 
 msgid "Explorer'da aç"
 msgstr "Maak in Verkenner oop"
+
+msgid "Yenilikler"
+msgstr "Wat is nuut"
+
+msgid "Her sürümde neler değişti."
+msgstr "Wat in elke weergawe verander het."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Opgedateer na {}"

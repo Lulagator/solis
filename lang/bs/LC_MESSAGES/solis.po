@@ -3733,3 +3733,12 @@ msgstr "Prikači folder"
 
 msgid "Explorer'da aç"
 msgstr "Otvori u Exploreru"
+
+msgid "Yenilikler"
+msgstr "Šta je novo"
+
+msgid "Her sürümde neler değişti."
+msgstr "Šta se promijenilo u svakoj verziji."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Ažurirano na {}"

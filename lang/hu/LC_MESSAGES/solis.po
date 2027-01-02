@@ -3733,3 +3733,12 @@ msgstr "Mappa rögzítése"
 
 msgid "Explorer'da aç"
 msgstr "Megnyitás az Intézőben"
+
+msgid "Yenilikler"
+msgstr "Újdonságok"
+
+msgid "Her sürümde neler değişti."
+msgstr "Mi változott az egyes verziókban."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Frissítve erre: {}"

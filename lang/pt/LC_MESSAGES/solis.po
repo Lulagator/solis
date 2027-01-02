@@ -3733,3 +3733,12 @@ msgstr "Fixar uma pasta"
 
 msgid "Explorer'da aç"
 msgstr "Abrir no Explorador"
+
+msgid "Yenilikler"
+msgstr "Novidades"
+
+msgid "Her sürümde neler değişti."
+msgstr "O que mudou em cada versão."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Atualizado para a {}"

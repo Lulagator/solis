@@ -3733,3 +3733,12 @@ msgstr "Καρφίτσωμα φακέλου"
 
 msgid "Explorer'da aç"
 msgstr "Άνοιγμα στην Εξερεύνηση"
+
+msgid "Yenilikler"
+msgstr "Τι νέο υπάρχει"
+
+msgid "Her sürümde neler değişti."
+msgstr "Τι άλλαξε σε κάθε έκδοση."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Ενημερώθηκε σε {}"

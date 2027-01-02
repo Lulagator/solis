@@ -3733,3 +3733,12 @@ msgstr "Қалтаны бекіту"
 
 msgid "Explorer'da aç"
 msgstr "Explorer-де ашу"
+
+msgid "Yenilikler"
+msgstr "Не жаңалық"
+
+msgid "Her sürümde neler değişti."
+msgstr "Әр нұсқада не өзгерді."
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} нұсқасына жаңартылды"

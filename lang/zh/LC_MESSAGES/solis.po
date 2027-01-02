@@ -3733,3 +3733,12 @@ msgstr "固定文件夹"
 
 msgid "Explorer'da aç"
 msgstr "在资源管理器中打开"
+
+msgid "Yenilikler"
+msgstr "新功能"
+
+msgid "Her sürümde neler değişti."
+msgstr "每个版本的更改内容。"
+
+msgid "{} sürümüne güncellendi"
+msgstr "已更新到 {}"

@@ -3733,3 +3733,12 @@ msgstr "Закачване на папка"
 
 msgid "Explorer'da aç"
 msgstr "Отваряне в Explorer"
+
+msgid "Yenilikler"
+msgstr "Какво ново"
+
+msgid "Her sürümde neler değişti."
+msgstr "Какво се промени във всяка версия."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Обновено до {}"

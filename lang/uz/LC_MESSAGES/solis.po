@@ -3733,3 +3733,12 @@ msgstr "Jildni mahkamlash"
 
 msgid "Explorer'da aç"
 msgstr "Explorer’da ochish"
+
+msgid "Yenilikler"
+msgstr "Yangiliklar"
+
+msgid "Her sürümde neler değişti."
+msgstr "Har bir versiyada nima o‘zgardi."
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} versiyasiga yangilandi"

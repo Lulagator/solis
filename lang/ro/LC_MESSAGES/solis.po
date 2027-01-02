@@ -3733,3 +3733,12 @@ msgstr "Fixează un folder"
 
 msgid "Explorer'da aç"
 msgstr "Deschide în Explorer"
+
+msgid "Yenilikler"
+msgstr "Noutăți"
+
+msgid "Her sürümde neler değişti."
+msgstr "Ce s-a schimbat în fiecare versiune."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Actualizat la {}"

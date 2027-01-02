@@ -3733,3 +3733,12 @@ msgstr "Prisegti aplanką"
 
 msgid "Explorer'da aç"
 msgstr "Atidaryti naršyklėje"
+
+msgid "Yenilikler"
+msgstr "Kas naujo"
+
+msgid "Her sürümde neler değişti."
+msgstr "Kas pasikeitė kiekvienoje versijoje."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Atnaujinta į {}"

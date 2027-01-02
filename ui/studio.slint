@@ -13,6 +13,10 @@ export struct PaletteItem {
     on-board: bool,
 }
 
+// Bir sürümün notları.
+export struct NoteLine { text: string, bullet: bool }
+export struct VersionNotes { number: string, lines: [NoteLine] }
+
 export struct Bead { name: string, glyph: string, hue: float }
 
 export struct ThemeCard {
@@ -204,11 +208,13 @@ export component Studio inherits Window {
     // Pencerenin boyu; küçük ekranda daha azı verilir.
     in property <length> space-width: 820px;
     in property <length> space-height: 470px;
-    // 0 widget'lar, 1 görünüm, 2 bar, 3 bildirimler, 4 kısayollar, 5 genel, 6 bağlantılar.
+    // 0 widget'lar, 1 görünüm, 2 bar, 3 bildirimler, 4 kısayollar, 5 genel, 6 bağlantılar, 7 yenilikler.
     in-out property <int> page;
     in property <[PaletteItem]> items;
     in property <int> found;
     in property <[Bead]> groups;
+    in property <[VersionNotes]> versions;
+    property <int> version-at: 0;
     in-out property <int> group: 0;
     property <string> hint;
     property <length> side: 180px;
@@ -269,7 +275,7 @@ export component Studio inherits Window {
     in property <[SwitchCard]> news-switches;
     in property <[SwitchCard]> key-switches;
     in property <[SwitchCard]> main-switches;
-    property <[string]> titles: [@tr("Widget'lar"), @tr("Görünüm"), @tr("Bar"), @tr("Bildirimler"), @tr("Kısayollar"), @tr("Genel"), @tr("Bağlantılar")];
+    property <[string]> titles: [@tr("Widget'lar"), @tr("Görünüm"), @tr("Bar"), @tr("Bildirimler"), @tr("Kısayollar"), @tr("Genel"), @tr("Bağlantılar"), @tr("Yenilikler")];
     property <length> sheet-at;
     property <length> sheet-full;
     in property <[string]> news-places;
@@ -351,6 +357,7 @@ export component Studio inherits Window {
         root.hint = "";
         root.choosing-language = false;
         shelf.content-y = 0px;
+        root.version-at = 0;
     }
     public function open-page(page: int) {
         root.page = page;
@@ -387,7 +394,7 @@ export component Studio inherits Window {
                 WinLogo { size: 22px; }
                 Snug { width: 118px; text: @tr("Ayarlar"); family: Theme.display; size: 16px; weight: 700; align: left; }
             }
-            property <length> step: min(40px, (root.height - 116px) / 7);
+            property <length> step: min(40px, (root.height - 116px) / 8);
             Rectangle {
                 x: 10px;
                 y: 58px + root.page * parent.step;
@@ -402,7 +409,7 @@ export component Studio inherits Window {
                 y: 58px + i * parent.step;
                 width: parent.width - 20px;
                 height: parent.step - 4px;
-                glyph: ["\u{E71D}", "\u{E790}", "\u{E90E}", "\u{EA8F}", "\u{E765}", "\u{E713}", "\u{E71B}"][i];
+                glyph: ["\u{E71D}", "\u{E790}", "\u{E90E}", "\u{EA8F}", "\u{E765}", "\u{E713}", "\u{E71B}", "\u{E789}"][i];
                 name: name;
                 chosen: i == root.page;
                 clicked => { root.open-page(i); root.record(-1); root.leave-keyboard(); }
@@ -440,6 +447,7 @@ export component Studio inherits Window {
                 : root.page == 0 ? @tr("Bara sürükle veya tıkla. Kaldırmak için bardan dışarı çek.")
                 : root.page == 2 && root.surface == 3 ? @tr("Klasik düzenin widget'ları ayrı saklanır; geri dönünce eskiler olduğu gibi gelir.")
                 : root.recording >= 0 ? @tr("Vazgeçmek için Esc, silmek için Backspace")
+                : root.page == 7 ? @tr("Her sürümde neler değişti.")
                 : root.page == 4 ? @tr("Tuşlarına tıkla, sonra istediğin tuşlara birlikte bas.") : @tr("Seçtiğin hemen uygulanır.");
             color: Theme.muted;
             font-size: 11px;
@@ -569,7 +577,50 @@ export component Studio inherits Window {
         }
         if root.page == 0: Trail { x: parent.width - 12px; top: shelf.y; view: shelf.height; full: shelf.content-height; at <=> shelf.content-y; }
 
-        if root.page != 0: sheet := Flickable {
+        // Yenilikler: solda sürümler, sağda seçilenin notları; ikisi ayrı kayar.
+        if root.page == 7: Rectangle {
+            x: root.sheet-x;
+            y: root.sheet-y;
+            width: root.across-width;
+            height: root.height - self.y - 16px;
+            numbers := Flickable {
+                x: 0px;
+                width: 108px;
+                interactive: false;
+                content-height: max(self.height, root.versions.length * 34px);
+                for version[i] in root.versions: Chip {
+                    x: 0px;
+                    y: i * 34px;
+                    width: 96px;
+                    text: version.number;
+                    filled: i == root.version-at;
+                    clicked => { root.version-at = i; notes.content-y = 0px; }
+                }
+            }
+            Trail { x: 101px; top: 0px; view: numbers.height; full: numbers.content-height; at <=> numbers.content-y; }
+            notes := Flickable {
+                x: 120px;
+                width: parent.width - self.x - 8px;
+                interactive: false;
+                content-width: self.width;
+                content-height: max(self.height, note-rows.preferred-height);
+                note-rows := VerticalLayout {
+                    y: 0px;
+                    width: 100%;
+                    height: self.preferred-height;
+                    spacing: 8px;
+                    Text { text: "Solis " + root.versions[root.version-at].number; color: Theme.text; font-family: Theme.display; font-size: 16px; font-weight: 700; }
+                    for line in root.versions[root.version-at].lines: HorizontalLayout {
+                        spacing: 8px;
+                        if line.bullet: Text { width: 8px; text: "•"; color: Theme.accent; font-size: 12px; vertical-alignment: top; }
+                        Text { horizontal-stretch: 1; text: line.text; color: Theme.text; font-size: 12px; wrap: word-wrap; horizontal-alignment: left; }
+                    }
+                }
+            }
+            Trail { x: parent.width - 4px; top: 0px; view: notes.height; full: notes.content-height; at <=> notes.content-y; }
+        }
+
+        if root.page != 0 && root.page != 7: sheet := Flickable {
             x: root.sheet-x;
             y: root.sheet-y;
             width: root.across-width;
@@ -962,7 +1013,7 @@ export component Studio inherits Window {
                 }
             }
         }
-        if root.page != 0: Trail { x: parent.width - 12px; top: root.sheet-y; view: root.height - root.sheet-y - 16px; full: root.sheet-full; at <=> root.sheet-at; }
+        if root.page != 0 && root.page != 7: Trail { x: parent.width - 12px; top: root.sheet-y; view: root.height - root.sheet-y - 16px; full: root.sheet-full; at <=> root.sheet-at; }
         Bezel { corner: parent.border-radius; }
     }
     property <string> search-text: find.text;

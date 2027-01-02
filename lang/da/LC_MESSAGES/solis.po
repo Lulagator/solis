@@ -3733,3 +3733,12 @@ msgstr "Fastgør mappe"
 
 msgid "Explorer'da aç"
 msgstr "Åbn i Stifinder"
+
+msgid "Yenilikler"
+msgstr "Nyheder"
+
+msgid "Her sürümde neler değişti."
+msgstr "Hvad der er ændret i hver version."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Opdateret til {}"

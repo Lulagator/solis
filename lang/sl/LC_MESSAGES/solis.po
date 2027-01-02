@@ -3733,3 +3733,12 @@ msgstr "Pripni mapo"
 
 msgid "Explorer'da aç"
 msgstr "Odpri v Raziskovalcu"
+
+msgid "Yenilikler"
+msgstr "Kaj je novega"
+
+msgid "Her sürümde neler değişti."
+msgstr "Kaj se je spremenilo v posamezni različici."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Posodobljeno na {}"

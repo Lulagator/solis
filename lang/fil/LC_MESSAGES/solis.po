@@ -3733,3 +3733,12 @@ msgstr "Mag-pin ng folder"
 
 msgid "Explorer'da aç"
 msgstr "Buksan sa Explorer"
+
+msgid "Yenilikler"
+msgstr "Ano'ng bago"
+
+msgid "Her sürümde neler değişti."
+msgstr "Ano ang nagbago sa bawat bersyon."
+
+msgid "{} sürümüne güncellendi"
+msgstr "Na-update sa {}"

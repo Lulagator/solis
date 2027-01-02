@@ -3733,3 +3733,12 @@ msgstr "Ainguratu karpeta"
 
 msgid "Explorer'da aç"
 msgstr "Ireki arakatzailean"
+
+msgid "Yenilikler"
+msgstr "Berritasunak"
+
+msgid "Her sürümde neler değişti."
+msgstr "Bertsio bakoitzean zer aldatu den."
+
+msgid "{} sürümüne güncellendi"
+msgstr "{} bertsiora eguneratuta"
